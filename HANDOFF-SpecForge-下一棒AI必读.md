@@ -33,7 +33,7 @@ SpecForge（造游工坊）以单仓公开主仓 **`speai/web-game-and-app-build
 - **M2 旧探针/测试同步**：`smoke-workbench` 37、`probe-workbench-ia` 42、`probe-beta-ui` 25、`audit-en` 82 步、`probe-live-beta`、`probe-webapps` 142（含 12 个 PWA 真实离线用例）及 `catalog-filter.test.ts` 58 均更新到 155/12。
 - 第六轮收口：根 `fbfab17`、3D `db8bbe2`（3D 独立仓历史；源码已快照进公开仓）；2D 0.34.0 的 48 项 dirty 在本轮仍原样保留、不提交。
 - 素材：1,455 件 / 293.32 MiB（CC BY 949 / CC0 506）；游戏 GameSpec 143 份；80 条 Wan2.2 过场视频；3D Studio 7 项外观槽位全 20 模板。
-- 历史发布：公开快照 `38105ef`（v0.3.0-alpha.1）已部署线上（Actions run `53123452442` 成功），线上 smoke 37/37、英文专项 7/7、线上 Web 应用 62/62，记录见 `docs/05` §8。本轮 `v0.3.0-beta.1`：公开快照 **`bc17aed4cfca96c2edf96b104e2db7b7a5e5b494`**（父 `f850771`）已推送 `main`，Actions run **`53131110048`** 成功；线上 `index--v6A3wGF.js` 与本地 dist 字节一致，线上 `probe:live` **7/7**、`smoke:workbench` **37/37**、`probe:webapps` **142/142**（含从线上导出 PWA 的真实 Service Worker 离线复验 12/12），记录见 `docs/05` §9。
+- 历史发布：公开快照 `38105ef`（v0.3.0-alpha.1）已部署线上（Actions run `53123452442` 成功），线上 smoke 37/37、英文专项 7/7、线上 Web 应用 62/62，记录见 `docs/05` §8。本轮 `v0.3.0-beta.1`：代码快照 **`bc17aed4cfca96c2edf96b104e2db7b7a5e5b494`**（父 `f850771`）已推送 `main`，Actions run **`53131110048`** 成功；文档/探针补充快照 **`bfd1a5f8450ec72a3daa71af5f70bd41edfeba83`**（父 `bc17aed`，tree `14950f943977ac06367282fbe66655c404c53cb8`）已推送，Actions run **`53134450521`** 成功。线上 `index--v6A3wGF.js` 与本地 dist 字节一致，线上 `probe:live` **7/7**、`smoke:workbench` **37/37**、`probe:webapps` **142/142**（含从线上导出 PWA 的真实 Service Worker 离线复验 12/12），记录见 `docs/05` §9。
 
 ## 4. 仍未验证 / 待办
 
