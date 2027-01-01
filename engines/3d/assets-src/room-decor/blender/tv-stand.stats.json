@@ -1,0 +1,154 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\tv-stand.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\tv-stand.glb",
+  "bytes": 75300,
+  "elapsedMs": 365.4,
+  "scene": "Scene",
+  "objectCount": 15,
+  "objectsByType": {
+    "MESH": 15
+  },
+  "meshes": [
+    {
+      "name": "Cabinet",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "TopSlab",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Front-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Knob-1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Foot-1a",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Foot-1b",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Front1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Knob1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Foot1a",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Foot1b",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "TVStand",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "MetalDark"
+      ]
+    },
+    {
+      "name": "TVNeck",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "MetalDark"
+      ]
+    },
+    {
+      "name": "TVFrame",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "MetalDark"
+      ]
+    },
+    {
+      "name": "TVScreen",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "ScreenDark"
+      ]
+    },
+    {
+      "name": "Soundbar",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "MetalDark"
+      ]
+    }
+  ],
+  "totalVertices": 592,
+  "totalTriangles": 1124,
+  "materials": [
+    "Metal",
+    "MetalDark",
+    "Palette",
+    "ScreenDark",
+    "Wood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

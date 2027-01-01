@@ -1,0 +1,393 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:physics-screw",
+  "engine": "2d",
+  "slug": "physics-screw",
+  "title": "螺丝拆板",
+  "titleEn": "Screw Boards",
+  "category": {
+    "id": "puzzle",
+    "label": "网格益智"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.473Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "按层叠放的木板、机芯和舱板被各色螺丝固定着：点掉上层螺丝才能露出下面被压住的，同色三颗自动清空，一块板的螺丝全部拧下就整板掉落。三套主题九关，工具盘塞满掉一颗心。",
+  "stats": {
+    "nodes": 7,
+    "verified": 7,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 2,
+    "assetsBytes": 1169880
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L1 循环 BGM：跨引擎复用 3d:cube-turn:bgm-wood（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:physics-screw:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id physics-screw · 内核 kernel-physics-screw · 2 项可调玩法 · 特性：三套主题（木工坊 / 钟表铺 / 飞行舱）× 五槽 / 四槽工具盘 / 层叠压板解锁 + 同色三颗自动清空 + 整板掉落露出下层螺丝 / 提示高亮 + 三心容错 + 三星评星与最佳得分保存 · Canvas 程序化绘制",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:physics-screw:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/physics-screw/game.config.json",
+          "bytes": 735,
+          "sha256": "2ba25ca08569331d40f9d3c40c4f03ba796ee8404feda0defe5ad247b5501d63"
+        },
+        {
+          "path": "engines/2d/apps/physics-screw/package.json",
+          "bytes": 402,
+          "sha256": "f56660d25b7138cbd88be4d0020f770b24e32ae22640866828fa4c0bba560559"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 physics-screw · 默认主题 cream · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/physics-screw/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:physics-screw:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-physics-screw",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-physics-screw/src/index.ts",
+          "bytes": 27379,
+          "sha256": "2bd6e10ab39fa8df61fd2718883be99e4e42a22463c4ff6990c933f6090a48a7"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 134 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-physics-screw/test/physics-screw.test.ts"
+      ]
+    },
+    {
+      "id": "2d:physics-screw:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/physics-screw/index.html",
+          "bytes": 971,
+          "sha256": "f686cf498e539659f0bd6c8a36f003e0a0fa7c9a0b1ce050159766514c4cc7a8"
+        },
+        {
+          "path": "engines/2d/apps/physics-screw/src/boot.ts",
+          "bytes": 45911,
+          "sha256": "03be5b787434b5ff41eb02492c64343aad8dd34024081bf28b5846d7cd867d74"
+        },
+        {
+          "path": "engines/2d/apps/physics-screw/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/physics-screw/src/main.ts",
+          "bytes": 626,
+          "sha256": "4819f5e68208bd542a9d7ef91d044a760a1752fcc5055e8295efc9de891ae1a4"
+        },
+        {
+          "path": "engines/2d/apps/physics-screw/src/runtime.ts",
+          "bytes": 2748,
+          "sha256": "94f39f426beb401114ba4299fc12cfc9e565a69cfe7be2038c5cb369125e1e03"
+        },
+        {
+          "path": "engines/2d/apps/physics-screw/src/shell.ts",
+          "bytes": 2389,
+          "sha256": "fcc422b4680c7a419453d69a38cd2c474494be4c76b7c1154d16b7576927687b"
+        },
+        {
+          "path": "engines/2d/apps/physics-screw/src/style.css",
+          "bytes": 2719,
+          "sha256": "5e3cb8355840e0b1127da6cff5310bdebe4d5d13c18d17fe00bf04f15f48ea5b"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/physics-screw@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/physics-screw/package.json"
+      ]
+    },
+    {
+      "id": "2d:physics-screw:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/physics-screw.js",
+          "bytes": 97475,
+          "sha256": "0ff960de8984190ae3b31a73150146999f50c9ff75d3e1adbe563e7eb573ac82"
+        },
+        {
+          "path": "engines/2d/examples/physics-screw-midnight-cockpit-four.html",
+          "bytes": 99571,
+          "sha256": "5aac9a3046c62f625da85b46d02921991b47b568f09e68926723132df722c7f3"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 95.2 KB · 示例 97.2 KB（physics-screw-midnight-cockpit-four.html）",
+      "evidence": [
+        "engines/2d/examples/physics-screw-midnight-cockpit-four.html"
+      ]
+    },
+    {
+      "id": "2d:physics-screw:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20263135,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/physics-screw/keyart.webp",
+          "bytes": 8472,
+          "sha256": "b851b6276ed7114fb6aae5c759f39fca2a10791a89602e443e7fc049601d34b1"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（8.3 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/physics-screw/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:physics-screw:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:cube-turn:bgm-wood）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Cozy acoustic folk-jazz for a wooden puzzle workshop， warm marimba melody， plucked nylon guitar， soft upright bass， light shaker and cajon， friendly handcrafted atmosphere， natural warm mix， gentle steady groove， seamless loop. BPM 96. Key C major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123105,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/bgm/bgm-wood.mp3",
+          "bytes": 1161408,
+          "sha256": "0bb4a6cfcef989da24748409d114c44de178569426427e77a78eebcf3f686787"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:cube-turn:bgm-wood（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；源曲循环首尾能量差 ≤6 dB 且码率达标，2D 运行时直接内联源文件；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/cube-turn/public/assets/audio/bgm/bgm-wood.mp3"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 134 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-physics-screw/test/physics-screw.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "physics-screw-midnight-cockpit-four.html 存在 · 99,571 B · sha256 5aac9a3046c6…",
+      "evidence": "engines/2d/examples/physics-screw-midnight-cockpit-four.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹按计划不加（puzzle 网格拼图品类）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=physics-screw 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/physics-screw/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-physics-screw/test/physics-screw.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/physics-screw.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/physics-screw-midnight-cockpit-four.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    }
+  ]
+}

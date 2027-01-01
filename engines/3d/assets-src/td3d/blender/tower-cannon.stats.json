@@ -1,0 +1,220 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\blender\\tower-cannon.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\models\\tower-cannon.glb",
+  "bytes": 127988,
+  "elapsedMs": 396.1,
+  "scene": "Scene",
+  "objectCount": 24,
+  "objectsByType": {
+    "MESH": 23,
+    "EMPTY": 1
+  },
+  "meshes": [
+    {
+      "name": "TowerCannon_Base0",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "TowerCannonStone"
+      ]
+    },
+    {
+      "name": "TowerCannon_Base1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "TowerCannonBronze"
+      ]
+    },
+    {
+      "name": "TowerCannon_BaseRing",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "TowerCannonBronze"
+      ]
+    },
+    {
+      "name": "TowerCannon_Body",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "TowerCannonIron"
+      ]
+    },
+    {
+      "name": "TowerCannon_Buttress0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerCannonStone"
+      ]
+    },
+    {
+      "name": "TowerCannon_Buttress1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerCannonStone"
+      ]
+    },
+    {
+      "name": "TowerCannon_Buttress2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerCannonStone"
+      ]
+    },
+    {
+      "name": "TowerCannon_Buttress3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerCannonStone"
+      ]
+    },
+    {
+      "name": "TowerCannon_Buttress4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerCannonStone"
+      ]
+    },
+    {
+      "name": "TowerCannon_Buttress5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerCannonStone"
+      ]
+    },
+    {
+      "name": "TowerCannon_FrontPlate",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerCannonBronzeDark"
+      ]
+    },
+    {
+      "name": "TowerCannon_TurretBase",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "TowerCannonStone"
+      ]
+    },
+    {
+      "name": "TowerCannon_TurretRing",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "TowerCannonBronze"
+      ]
+    },
+    {
+      "name": "TowerCannon_Mantlet",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerCannonBronze"
+      ]
+    },
+    {
+      "name": "TowerCannon_Barrel",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "TowerCannonIron"
+      ]
+    },
+    {
+      "name": "TowerCannon_BarrelBandA",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "TowerCannonBronze"
+      ]
+    },
+    {
+      "name": "TowerCannon_MuzzleRing",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "TowerCannonBronze"
+      ]
+    },
+    {
+      "name": "TowerCannon_MuzzleGlow",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "TowerCannonEmber"
+      ]
+    },
+    {
+      "name": "TowerCannon_Bomb",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "TowerCannonIron"
+      ]
+    },
+    {
+      "name": "TowerCannon_Bomb2",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "TowerCannonIron"
+      ]
+    },
+    {
+      "name": "TowerCannon_SideWheelL",
+      "vertices": 84,
+      "triangles": 168,
+      "materials": [
+        "TowerCannonBronzeDark"
+      ]
+    },
+    {
+      "name": "TowerCannon_SideWheelR",
+      "vertices": 84,
+      "triangles": 168,
+      "materials": [
+        "TowerCannonBronzeDark"
+      ]
+    },
+    {
+      "name": "TowerCannon_Stripe",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "TowerCannonRed"
+      ]
+    }
+  ],
+  "totalVertices": 1458,
+  "totalTriangles": 2844,
+  "materials": [
+    "TowerCannonBronze",
+    "TowerCannonBronzeDark",
+    "TowerCannonEmber",
+    "TowerCannonIron",
+    "TowerCannonRed",
+    "TowerCannonStone"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

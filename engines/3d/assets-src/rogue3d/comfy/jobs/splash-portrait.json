@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "312dfe04-d291-4cd4-bba1-a9e221910c69",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 20401,
+  "promptText": "竖屏游戏启动画面：俯视等距视角的立体微缩桌游地牢房间，蓝色铠甲方块骑士举剑站在房间下方，前方是紫蓝旋涡传送门，周围有史莱姆、骷髅、符文石像与冰晶，远处隐约可见冰窖与图书馆的拱门，火把暖光与传送门冷光交织，电影级光影，3D渲染质感，竖构图，高细节，高完成度，无文字，无人物。",
+  "overrides": {
+    "5": {
+      "text": "竖屏游戏启动画面：俯视等距视角的立体微缩桌游地牢房间，蓝色铠甲方块骑士举剑站在房间下方，前方是紫蓝旋涡传送门，周围有史莱姆、骷髅、符文石像与冰晶，远处隐约可见冰窖与图书馆的拱门，火把暖光与传送门冷光交织，电影级光影，3D渲染质感，竖构图，高细节，高完成度，无文字，无人物。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1536
+    },
+    "8": {
+      "seed": 20401
+    },
+    "10": {
+      "filename_prefix": "rogue3d/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "rogue3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\textures\\splash-portrait.png",
+  "bytes": 2006260,
+  "queueWaitAndRunMs": 6245,
+  "polls": 7,
+  "totalMs": 6301,
+  "wallMs": 6369,
+  "statsFile": null
+}

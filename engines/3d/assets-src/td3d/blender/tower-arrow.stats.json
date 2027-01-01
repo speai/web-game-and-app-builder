@@ -1,0 +1,205 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\blender\\tower-arrow.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\models\\tower-arrow.glb",
+  "bytes": 89636,
+  "elapsedMs": 382.7,
+  "scene": "Scene",
+  "objectCount": 23,
+  "objectsByType": {
+    "MESH": 21,
+    "EMPTY": 2
+  },
+  "meshes": [
+    {
+      "name": "TowerArrow_Base0",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "TowerArrowStone"
+      ]
+    },
+    {
+      "name": "TowerArrow_Base1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "TowerArrowGold"
+      ]
+    },
+    {
+      "name": "TowerArrow_BaseRing",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "TowerArrowGold"
+      ]
+    },
+    {
+      "name": "TowerArrow_Body",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "TowerArrowWood"
+      ]
+    },
+    {
+      "name": "TowerArrow_Post0",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "TowerArrowTealDark"
+      ]
+    },
+    {
+      "name": "TowerArrow_Post1",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "TowerArrowTealDark"
+      ]
+    },
+    {
+      "name": "TowerArrow_Post2",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "TowerArrowTealDark"
+      ]
+    },
+    {
+      "name": "TowerArrow_Post3",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "TowerArrowTealDark"
+      ]
+    },
+    {
+      "name": "TowerArrow_Deck",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "TowerArrowWood"
+      ]
+    },
+    {
+      "name": "TowerArrow_DeckRing",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "TowerArrowGold"
+      ]
+    },
+    {
+      "name": "TowerArrow_Banner",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerArrowTeal"
+      ]
+    },
+    {
+      "name": "TowerArrow_BannerTip",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "TowerArrowGold"
+      ]
+    },
+    {
+      "name": "TowerArrow_HeadBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerArrowTealDark"
+      ]
+    },
+    {
+      "name": "TowerArrow_Pivot",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "TowerArrowGold"
+      ]
+    },
+    {
+      "name": "TowerArrow_Stock",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerArrowWood"
+      ]
+    },
+    {
+      "name": "TowerArrow_BowL",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerArrowTeal"
+      ]
+    },
+    {
+      "name": "TowerArrow_BowR",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerArrowTeal"
+      ]
+    },
+    {
+      "name": "TowerArrow_Bolt",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "TowerArrowGlow"
+      ]
+    },
+    {
+      "name": "TowerArrow_Tip",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "TowerArrowGlow"
+      ]
+    },
+    {
+      "name": "TowerArrow_Gem_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TowerArrowCrystal"
+      ]
+    },
+    {
+      "name": "TowerArrow_Gem_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TowerArrowCrystal"
+      ]
+    }
+  ],
+  "totalVertices": 922,
+  "totalTriangles": 1768,
+  "materials": [
+    "TowerArrowCrystal",
+    "TowerArrowGlow",
+    "TowerArrowGold",
+    "TowerArrowStone",
+    "TowerArrowTeal",
+    "TowerArrowTealDark",
+    "TowerArrowWood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

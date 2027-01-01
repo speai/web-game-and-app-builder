@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "e72f2cc9-e667-4660-a772-f0a5336e64f5",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9221,
+  "promptText": "横版温馨插画：一间奶油原木风格的精致小客厅剖面，圆润布艺沙发、钓鱼落地灯发出暖黄光、龟背竹、圆形羊毛地毯、原木茶几与几幅油画挂在奶油色墙上，左侧大窗透进柔和午后阳光，画面中央留出干净柔和的浅色区域，整体低饱和暖色调，高级 3D 渲染插画质感，无文字无水印。",
+  "overrides": {
+    "5": {
+      "text": "横版温馨插画：一间奶油原木风格的精致小客厅剖面，圆润布艺沙发、钓鱼落地灯发出暖黄光、龟背竹、圆形羊毛地毯、原木茶几与几幅油画挂在奶油色墙上，左侧大窗透进柔和午后阳光，画面中央留出干净柔和的浅色区域，整体低饱和暖色调，高级 3D 渲染插画质感，无文字无水印。"
+    },
+    "7": {
+      "width": 1984,
+      "height": 896
+    },
+    "8": {
+      "seed": 9221
+    },
+    "10": {
+      "filename_prefix": "games3d/roomdecor/splash-landscape"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-landscape_00001_.png",
+    "subfolder": "games3d\\roomdecor",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\textures\\splash-landscape.png",
+  "bytes": 2037668,
+  "queueWaitAndRunMs": 7151,
+  "polls": 8,
+  "totalMs": 7193,
+  "wallMs": 7258,
+  "statsFile": null
+}

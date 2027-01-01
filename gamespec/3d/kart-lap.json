@@ -1,0 +1,1499 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:kart-lap",
+  "engine": "3d",
+  "slug": "kart-lap",
+  "title": "迷你卡丁",
+  "titleEn": "Kart Lap",
+  "category": {
+    "id": "sports",
+    "label": "竞速街机",
+    "labelEn": "Arcade Racing"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:26.537Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "三主题闭合赛道上的旗舰街机卡丁车：金湾海岸（落日 · 棕榈 · 灯塔）、霓虹都市（午夜 · 霓虹 · 高架灯河）、雪山回环（极光 · 松林 · 冰雪回环）。22 个 Blender 5.3 原创 GLB 布景与 4 辆可换色卡丁车，ComfyUI（Z-Image Turbo）天空 / 路面 / 法线 / 横幅贴图与图标启动屏，3 首原创 BGM 与 16 个音效。3-2-1-GO 发车灯、漂移蓄力两级小喷、加速带、3 名 AI 对手与车车碰撞、最快圈 / 总成绩本地榜；计时赛 / 三站杯赛 / 每日赛道三模式，全屏移动端触控 + 键盘双操作与沉浸式 HUD。",
+  "stats": {
+    "nodes": 25,
+    "verified": 25,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 63,
+    "assetsBytes": 13251633
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；本模板 22 件赛道 / 卡丁车 / 布景 GLB、三主题天空 / 路面 / 法线 / 横幅贴图与图标启动屏由本地 Blender 5.3 与 ComfyUI（Z-Image Turbo）生成，3 首循环 BGM 与 16 个音效为程序化合成（CC0-1.0）",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:kart-lap:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/kart-lap/art-bible.md",
+          "bytes": 8764,
+          "sha256": "0f0816c49429e2296b30e1fbc9b1d2ef3835e1afecd163a218961e5d5231259b"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/kart-lap/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-kart-lap/package.json",
+          "bytes": 327,
+          "sha256": "1881c416427f8d946a7914b460e73d0c789292cc6b87be9d09cfe35191d119d0"
+        },
+        {
+          "path": "engines/3d/examples/kart-lap/kart-lap-1.1.0-single.json",
+          "bytes": 9703,
+          "sha256": "f5033d3cc4971e444d47f9cf7b97b0aad8f99d58b8bddd01da9ac232f3e7a10e"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（计时赛 / 杯赛 / 每日赛道）· 内核包 kernel-kart-lap",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-kart-lap/package.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-kart-lap",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-kart-lap/src/index.ts",
+          "bytes": 55,
+          "sha256": "8954b120c8734ed742f67b9f222d9f9c754b65f4e99a1256e6b264d61cbde195"
+        },
+        {
+          "path": "engines/3d/packages/kernel-kart-lap/src/race.ts",
+          "bytes": 29225,
+          "sha256": "8f64161e71b8bd1c4677df15c325eb06fbb464b1229fe9af453a45a996225a6b"
+        },
+        {
+          "path": "engines/3d/packages/kernel-kart-lap/src/tracks.ts",
+          "bytes": 10469,
+          "sha256": "dfb9ccf1ce232c8a870134d2e26c2a9b2649a32254268b70b5936ec436b01dcd"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "3 个源文件 · 单测 1 个文件 / 252 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-kart-lap/test/kernel-kart-lap.test.ts"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（22 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/kart.glb",
+          "bytes": 194236,
+          "sha256": "5d1ed39805dc08cbfad9b0dcd48babf4b1ff9625cbe906acdcd040f82584287a",
+          "label": "kart"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/start-arch.glb",
+          "bytes": 102340,
+          "sha256": "602116a4eee26f0d20e783b40e03a565cfc450e440a47a5565e192d8c8a6cdb7",
+          "label": "start-arch"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/grandstand.glb",
+          "bytes": 219684,
+          "sha256": "c9b5ee57b668badb5ef570d067769ddfa90d9bce63a2bfd234a7834be0d429d8",
+          "label": "grandstand"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/palm.glb",
+          "bytes": 51092,
+          "sha256": "7657c70045b7f46b2035d3f0793a7b225fe1fdf0bb5af3b99ebba13ba6266fef",
+          "label": "palm"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/lighthouse.glb",
+          "bytes": 57844,
+          "sha256": "d4e03a265d055041bdd4f59302ea1e90d9208aa70bf47048487f7389ea3da230",
+          "label": "lighthouse"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/beach-umbrella.glb",
+          "bytes": 10148,
+          "sha256": "82b7284fc025453e18db5fb444875742ce0463ee867db8a90451c90eedb27592",
+          "label": "beach-umbrella"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/surfboard.glb",
+          "bytes": 10876,
+          "sha256": "a79e71af5b2a788dcc68c4c453649095808723b1fc085aa721d7c056ccda1aa8",
+          "label": "surfboard"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/cone.glb",
+          "bytes": 13956,
+          "sha256": "eacf7aea02334aca97c3f0f67e1eaff5b140e95d8f0852eb57951aba8c0d7fa6",
+          "label": "cone"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/tire-stack.glb",
+          "bytes": 35880,
+          "sha256": "c909be30515be114b26141adead639d5e4fa88a086d5df674c086caca8de6816",
+          "label": "tire-stack"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/neon-tower-a.glb",
+          "bytes": 81372,
+          "sha256": "4c4ad29e16938df99dbdb21b5252da5d9cc513a06ce0acae33ee54a21eb82b0a",
+          "label": "neon-tower-a"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/neon-tower-b.glb",
+          "bytes": 98844,
+          "sha256": "b55725f75ee4a6b01004dbc3ffd5682396701eba61f435d114edd1ebf3ebc924",
+          "label": "neon-tower-b"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/neon-arch.glb",
+          "bytes": 42924,
+          "sha256": "0739ad965f95e9b9686dcd20751ecea3380a985f7477db46876e941b5284106d",
+          "label": "neon-arch"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/streetlight.glb",
+          "bytes": 8564,
+          "sha256": "6794c43a2137ab9ea89f81d2fb05dd22ad85048a4e6d7d61ac601bb77e0a1278",
+          "label": "streetlight"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/holo-sign.glb",
+          "bytes": 18556,
+          "sha256": "1e2fd0443f4ffa852d855f91e5138f91d563662e1ceede45b8f055f01f863c44",
+          "label": "holo-sign"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/snow-pine.glb",
+          "bytes": 17288,
+          "sha256": "fdd57390218dfc4f3a027718ab7343aeb16f89cd4d4521f071b63f38644c73ad",
+          "label": "snow-pine"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/snow-rock.glb",
+          "bytes": 12028,
+          "sha256": "4d332bab7c6ba1100e247bac4a6b7e5c9c8f3d3c3462f49e420b44467e3b0401",
+          "label": "snow-rock"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/snow-crystal.glb",
+          "bytes": 7304,
+          "sha256": "0618215e41fdd1ffd26904ecd29f4bd2770dfe8326fd2c81337f17b93423ce7a",
+          "label": "snow-crystal"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/snow-lodge.glb",
+          "bytes": 60632,
+          "sha256": "a91a6e323688fb467efcc3ead2ba2e145f16026a72d4e91a8324cfffe548d71d",
+          "label": "snow-lodge"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/snowman.glb",
+          "bytes": 87972,
+          "sha256": "63ac9dfabe5fd676b73f2fd514ce5c85700ec3fa8f752632d2d0ab09a543272f",
+          "label": "snowman"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/flag.glb",
+          "bytes": 12816,
+          "sha256": "656c37c6e76090089275dd4006bb77648bb29b697222d34c6adaed4d558d4214",
+          "label": "flag"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/billboard.glb",
+          "bytes": 21752,
+          "sha256": "b39fa1653e82f8cc241d3ea040e3ceb77ad119d3f13fd97c0c2a002ef73c3fcd",
+          "label": "billboard"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/models/mountain.glb",
+          "bytes": 24392,
+          "sha256": "71567223ce395956b9c77e723124fcc8462fe011a02b262321c19121a55d1b30",
+          "label": "mountain"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/kart-lap/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/kart-lap/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:comfy:tex-kartlap-sky-coast",
+      "stage": "texture",
+      "title": "金湾海岸落日天空全景",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "超宽幅全景天空插画：海边落日时分的橙粉色晚霞，柔和金色阳光从海平线洒下，层层粉紫与暖橙渐变云朵，远处海面泛着金色波光，画面干净通透，动画电影级背景概念图，无文字无人物无建筑，横向构图。",
+      "seed": 9201,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-sky-coast.jpg",
+          "bytes": 36979,
+          "sha256": "9da6573e98753bd0c19cb69676c61ac23b90084a2726c02ac2305da8ec7277e0",
+          "label": "tex-kartlap-sky-coast"
+        }
+      ],
+      "durationMs": 3223,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-kartlap-sky-coast · 1024×512 · 服务端 3146 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · 母版出图（apps/kart-lap/public/assets/textures/tex-kartlap-sky-coast.png）未入库，此处指向由母版派生的发布文件：tex-kartlap-sky-coast",
+      "evidence": [
+        "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-sky-coast.json",
+        "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:comfy:tex-kartlap-sky-neon",
+      "stage": "texture",
+      "title": "霓虹都市夜空全景",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "超宽幅全景夜空插画：深蓝紫色未来都市夜空，青蓝与品红霓虹光晕染出的云层，远处摩天楼天际线剪影带着点点灯光，星光稀疏，赛博朋克动画电影级背景，无文字无人物，横向构图。",
+      "seed": 9211,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-sky-neon.jpg",
+          "bytes": 63723,
+          "sha256": "da795bdfd54427254b465518dbb5c6aa9ad8a17625d13ee0c9b74e2bdde24ab6",
+          "label": "tex-kartlap-sky-neon"
+        }
+      ],
+      "durationMs": 2176,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-kartlap-sky-neon · 1024×512 · 服务端 2112 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · 母版出图（apps/kart-lap/public/assets/textures/tex-kartlap-sky-neon.png）未入库，此处指向由母版派生的发布文件：tex-kartlap-sky-neon",
+      "evidence": [
+        "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-sky-neon.json",
+        "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:comfy:tex-kartlap-sky-snow",
+      "stage": "texture",
+      "title": "雪山回环清晨天空全景",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "超宽幅全景天空插画：高原雪山清晨的淡蓝色天空，柔和粉金晨曦洒在云层上，远处连绵的雪峰轮廓，空气清澈通透，宁静冬日氛围，动画电影级背景概念图，无文字无人物，横向构图。",
+      "seed": 9221,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-sky-snow.jpg",
+          "bytes": 51361,
+          "sha256": "a46ebc6d83b40652d88a8531401f39b46a27349b9a48edf27963dc56fefb8b59",
+          "label": "tex-kartlap-sky-snow"
+        }
+      ],
+      "durationMs": 2171,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-kartlap-sky-snow · 1024×512 · 服务端 2107 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · 母版出图（apps/kart-lap/public/assets/textures/tex-kartlap-sky-snow.png）未入库，此处指向由母版派生的发布文件：tex-kartlap-sky-snow",
+      "evidence": [
+        "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-sky-snow.json",
+        "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:comfy:tex-kartlap-road-coast",
+      "stage": "texture",
+      "title": "金湾海岸路面基色（可平铺）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续无缝平铺材质贴图：温暖浅灰色的细腻沥青赛道地面，均匀细小的砂砾颗粒与极淡的暖橙色细点，被阳光晒暖的哑光质感，颜色均匀干净，无裂缝无文字无标线，垂直俯拍平面视角，光照均匀，四边可无缝拼接，高端游戏 PBR 地面材质贴图。",
+      "seed": 9231,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-road-coast.jpg",
+          "bytes": 193460,
+          "sha256": "f77928df36b8c88a94d285f5c7051e81cbff8bae653f4639e228f8754ac25c20",
+          "label": "tex-kartlap-road-coast"
+        }
+      ],
+      "durationMs": 4212,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-kartlap-road-coast · 1024×1024 · 服务端 4138 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · 母版出图（apps/kart-lap/public/assets/textures/tex-kartlap-road-coast.png）未入库，此处指向由母版派生的发布文件：tex-kartlap-road-coast",
+      "evidence": [
+        "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-road-coast.json",
+        "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:comfy:tex-kartlap-road-neon",
+      "stage": "texture",
+      "title": "霓虹都市湿沥青路面基色（可平铺）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续无缝平铺材质贴图：深蓝黑色湿润沥青赛道地面，细腻的颗粒纹理，表面带有极淡的青蓝与品红色霓虹反光光斑，颜色均匀克制，无裂缝无文字无标线，垂直俯拍平面视角，光照均匀，四边可无缝拼接，高端游戏 PBR 地面材质贴图。",
+      "seed": 9241,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-road-neon.jpg",
+          "bytes": 299613,
+          "sha256": "ad8bc783714cc8a2b7bfa1d06599709b938d229fee63c9e936e66e08172e2606",
+          "label": "tex-kartlap-road-neon"
+        }
+      ],
+      "durationMs": 4198,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-kartlap-road-neon · 1024×1024 · 服务端 4134 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · 母版出图（apps/kart-lap/public/assets/textures/tex-kartlap-road-neon.png）未入库，此处指向由母版派生的发布文件：tex-kartlap-road-neon",
+      "evidence": [
+        "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-road-neon.json",
+        "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:comfy:tex-kartlap-road-snow",
+      "stage": "texture",
+      "title": "雪山回环压实雪面路面基色（可平铺）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续无缝平铺材质贴图：被压实的雪地赛道路面，淡蓝白色细腻雪粒与浅浅的冰晶纹理，均匀干净的冷色调，无脚印无文字无标线，垂直俯拍平面视角，光照均匀，四边可无缝拼接，高端游戏 PBR 地面材质贴图。",
+      "seed": 9251,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-road-snow.jpg",
+          "bytes": 226131,
+          "sha256": "839298465b8eabf3df731788261dc282ef6bbc6929d6e440d1ce5495d3f8f723",
+          "label": "tex-kartlap-road-snow"
+        }
+      ],
+      "durationMs": 4220,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-kartlap-road-snow · 1024×1024 · 服务端 4154 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · 母版出图（apps/kart-lap/public/assets/textures/tex-kartlap-road-snow.png）未入库，此处指向由母版派生的发布文件：tex-kartlap-road-snow",
+      "evidence": [
+        "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-road-snow.json",
+        "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:comfy:tex-kartlap-banner-coast",
+      "stage": "texture",
+      "title": "金湾海岸起点拱门 / 广告牌横幅",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "宽幅赛车赛事横幅平面设计：橙红与奶油白几何色块，左右两侧黑白方格旗图案，中间金色放射状条纹与圆形太阳徽章，热带海滨日落配色，扁平矢量插画风格，干净大方，无任何文字无字母无数字，正面平视。",
+      "seed": 9261,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-banner-coast.jpg",
+          "bytes": 55885,
+          "sha256": "7143981d375f0525691ec46693013fdf804791b7d84d379f9e5eb7a57949215c",
+          "label": "tex-kartlap-banner-coast"
+        }
+      ],
+      "durationMs": 2182,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-kartlap-banner-coast · 1024×512 · 服务端 2113 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · 母版出图（apps/kart-lap/public/assets/textures/tex-kartlap-banner-coast.png）未入库，此处指向由母版派生的发布文件：tex-kartlap-banner-coast",
+      "evidence": [
+        "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-banner-coast.json",
+        "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:comfy:tex-kartlap-banner-neon",
+      "stage": "texture",
+      "title": "霓虹都市起点拱门 / 全息招牌横幅",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "宽幅赛博朋克赛车赛事横幅平面设计：深蓝底色，青色与品红色霓虹发光几何线条，斜向速度条纹和圆形光晕徽章，左右黑白方格旗，扁平矢量插画风格，高对比度，无任何文字无字母无数字，正面平视。",
+      "seed": 9271,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-banner-neon.jpg",
+          "bytes": 50235,
+          "sha256": "9312cb818c37b207f48fbc761c01125dfb5276d59b55cdbe3113eb3501149a7d",
+          "label": "tex-kartlap-banner-neon"
+        }
+      ],
+      "durationMs": 2178,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-kartlap-banner-neon · 1024×512 · 服务端 2111 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · 母版出图（apps/kart-lap/public/assets/textures/tex-kartlap-banner-neon.png）未入库，此处指向由母版派生的发布文件：tex-kartlap-banner-neon",
+      "evidence": [
+        "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-banner-neon.json",
+        "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:comfy:tex-kartlap-banner-snow",
+      "stage": "texture",
+      "title": "雪山回环起点拱门 / 广告牌横幅",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "宽幅冬季赛车赛事横幅平面设计：冰蓝色与纯白几何色块，雪山剪影、冰晶雪花图案和暖金色点缀，左右黑白方格旗，扁平矢量插画风格，清爽高级，无任何文字无字母无数字，正面平视。",
+      "seed": 9281,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-banner-snow.jpg",
+          "bytes": 38754,
+          "sha256": "bb8535815fb27c99e4904d8e94e34efad7ab605a679944d700049ae44375a7fc",
+          "label": "tex-kartlap-banner-snow"
+        }
+      ],
+      "durationMs": 2321,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-kartlap-banner-snow · 1024×512 · 服务端 2246 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · 母版出图（apps/kart-lap/public/assets/textures/tex-kartlap-banner-snow.png）未入库，此处指向由母版派生的发布文件：tex-kartlap-banner-snow",
+      "evidence": [
+        "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-banner-snow.json",
+        "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版（派生 icon-512/192、maskable、apple-touch）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "方形移动应用图标 3D 渲染：一辆珊瑚红色圆润卡通卡丁车正面四分之三视角，黑色轮胎，白色头盔车手，车灯发光，停在暖金色落日赛道起跑线上，背景是橙粉渐变天空与柔和阳光，色彩鲜明饱满，精致 C4D 盲盒质感，中央构图，无文字无边框，高细节。",
+      "seed": 9291,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/icons/icon-512.png",
+          "bytes": 334736,
+          "sha256": "19003534b03e3a3ff394389c2ee015adbd21bd97923a4276198bcf0f60a6b1ab",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/icons/icon-192.png",
+          "bytes": 61604,
+          "sha256": "d7dee4cd39bfc58be06500826f17f6ac219df757e24f7a488822ca5e6a54b359",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/icons/icon-maskable-512.png",
+          "bytes": 201737,
+          "sha256": "1af989d9c2bba0d9e37374724ae403c4f95df913a704c81452038f9fa67f06dc",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/icons/apple-touch-icon.png",
+          "bytes": 47256,
+          "sha256": "06d31d6deaf04bed16ba5664d328d3c47b2016d9f8dfe6c0babab9ff166878e6",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": 4242,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4176 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · 母版出图（apps/kart-lap/public/icons/icon-master.png）未入库，此处指向由母版派生的发布文件：icon-512、icon-192、icon-maskable-512、apple-touch-icon",
+      "evidence": [
+        "engines/3d/assets-src/kart-lap/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "竖屏启动屏",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖版手机游戏启动屏插画：落日海滨赛道上，一辆珊瑚红卡通卡丁车飞驰而过带起金色光尘，远处棕榈树剪影、灯塔与橙粉晚霞，速度感线条，动画电影质感，画面上下留出干净天空与路面空间，中央主体，无文字无标志，高细节。",
+      "seed": 9301,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/ui/splash-portrait.webp",
+          "bytes": 64838,
+          "sha256": "f06f6f40861c84a8865668c1223a1fb08b6228ea56791bd7e5bc9eb767715751",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/ui/splash-landscape.webp",
+          "bytes": 80274,
+          "sha256": "654e25c136d6aee2358351ec31b235fea7151cd381e0b1a8631c058a7e47a662",
+          "label": "splash-landscape"
+        }
+      ],
+      "durationMs": 7320,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 896×1984 · 服务端 7254 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · 母版出图（apps/kart-lap/public/assets/ui/splash-portrait.png）未入库，此处指向由母版派生的发布文件：splash-portrait、splash-landscape",
+      "evidence": [
+        "engines/3d/assets-src/kart-lap/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "横屏启动屏",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横版手机游戏启动屏插画：落日海滨赛道，一辆珊瑚红卡通卡丁车与蓝色卡丁车并排竞速，金色光尘与速度感线条，远处棕榈树、灯塔和橙粉晚霞天空，动画电影质感，右侧与中央为视觉主体，左侧留出干净天空，无文字无标志，高细节。",
+      "seed": 9311,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/ui/splash-portrait.webp",
+          "bytes": 64838,
+          "sha256": "f06f6f40861c84a8865668c1223a1fb08b6228ea56791bd7e5bc9eb767715751",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/ui/splash-landscape.webp",
+          "bytes": 80274,
+          "sha256": "654e25c136d6aee2358351ec31b235fea7151cd381e0b1a8631c058a7e47a662",
+          "label": "splash-landscape"
+        }
+      ],
+      "durationMs": 7311,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1984×896 · 服务端 7247 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · 母版出图（apps/kart-lap/public/assets/ui/splash-landscape.png）未入库，此处指向由母版派生的发布文件：splash-portrait、splash-landscape",
+      "evidence": [
+        "engines/3d/assets-src/kart-lap/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 15 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-sky-coast.jpg",
+          "bytes": 36979,
+          "sha256": "9da6573e98753bd0c19cb69676c61ac23b90084a2726c02ac2305da8ec7277e0",
+          "label": "tex-kartlap-sky-coast"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-sky-neon.jpg",
+          "bytes": 63723,
+          "sha256": "da795bdfd54427254b465518dbb5c6aa9ad8a17625d13ee0c9b74e2bdde24ab6",
+          "label": "tex-kartlap-sky-neon"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-sky-snow.jpg",
+          "bytes": 51361,
+          "sha256": "a46ebc6d83b40652d88a8531401f39b46a27349b9a48edf27963dc56fefb8b59",
+          "label": "tex-kartlap-sky-snow"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-banner-coast.jpg",
+          "bytes": 55885,
+          "sha256": "7143981d375f0525691ec46693013fdf804791b7d84d379f9e5eb7a57949215c",
+          "label": "tex-kartlap-banner-coast"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-banner-neon.jpg",
+          "bytes": 50235,
+          "sha256": "9312cb818c37b207f48fbc761c01125dfb5276d59b55cdbe3113eb3501149a7d",
+          "label": "tex-kartlap-banner-neon"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-banner-snow.jpg",
+          "bytes": 38754,
+          "sha256": "bb8535815fb27c99e4904d8e94e34efad7ab605a679944d700049ae44375a7fc",
+          "label": "tex-kartlap-banner-snow"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-road-coast.jpg",
+          "bytes": 193460,
+          "sha256": "f77928df36b8c88a94d285f5c7051e81cbff8bae653f4639e228f8754ac25c20",
+          "label": "tex-kartlap-road-coast"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-road-neon.jpg",
+          "bytes": 299613,
+          "sha256": "ad8bc783714cc8a2b7bfa1d06599709b938d229fee63c9e936e66e08172e2606",
+          "label": "tex-kartlap-road-neon"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/textures/tex-kartlap-road-snow.jpg",
+          "bytes": 226131,
+          "sha256": "839298465b8eabf3df731788261dc282ef6bbc6929d6e440d1ce5495d3f8f723",
+          "label": "tex-kartlap-road-snow"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/ui/splash-portrait.webp",
+          "bytes": 64838,
+          "sha256": "f06f6f40861c84a8865668c1223a1fb08b6228ea56791bd7e5bc9eb767715751",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/ui/splash-landscape.webp",
+          "bytes": 80274,
+          "sha256": "654e25c136d6aee2358351ec31b235fea7151cd381e0b1a8631c058a7e47a662",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/icons/icon-512.png",
+          "bytes": 334736,
+          "sha256": "19003534b03e3a3ff394389c2ee015adbd21bd97923a4276198bcf0f60a6b1ab",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/icons/icon-192.png",
+          "bytes": 61604,
+          "sha256": "d7dee4cd39bfc58be06500826f17f6ac219df757e24f7a488822ca5e6a54b359",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/icons/icon-maskable-512.png",
+          "bytes": 201737,
+          "sha256": "1af989d9c2bba0d9e37374724ae403c4f95df913a704c81452038f9fa67f06dc",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/icons/apple-touch-icon.png",
+          "bytes": 47256,
+          "sha256": "06d31d6deaf04bed16ba5664d328d3c47b2016d9f8dfe6c0babab9ff166878e6",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:bgm:bgm-coast-breeze",
+      "stage": "audio",
+      "title": "BGM · bgm-coast-breeze",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Bright coastal kart racing anthem, driving four-on-the-floor drums, sunny saw lead melody, bouncy bass, surf-rock guitar accents, joyful high-speed summer race, energetic glossy mix, seamless loop.",
+      "seed": 2026123128,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/bgm-coast-breeze.mp3",
+          "bytes": 1161414,
+          "sha256": "c1af23300d390e45dcde68ae5e9b64d7569270acb518fc5d197ced31bbe6ddf6",
+          "label": "bgm-coast-breeze"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "124 BPM · D major · 母带 58s 无缝循环 · -16.41 LUFS · TP -4.28 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:07.441Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:bgm:bgm-neon-pulse",
+      "stage": "audio",
+      "title": "BGM · bgm-neon-pulse",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Energetic neon synthwave racing music, fast stereo arpeggios, punchy kick, square and saw lead, octave synth bass, retro-futuristic night city speed, loud exciting full mix, seamless loop.",
+      "seed": 2026123129,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/bgm-neon-pulse.mp3",
+          "bytes": 1161412,
+          "sha256": "dff299270b627e39efa3590cb33e6166f739f0b4ac742c85f3d9b1117a57b917",
+          "label": "bgm-neon-pulse"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "132 BPM · A minor · 母带 58s 无缝循环 · -16.42 LUFS · TP -3.86 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:10.478Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:bgm:bgm-frost-drift",
+      "stage": "audio",
+      "title": "BGM · bgm-frost-drift",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Icy snow mountain kart race, sparkling bell melody, airy cool pads, square bass, crisp light drums, fast drifting groove, exhilarating winter wonderland speed, clean wide mix, seamless loop.",
+      "seed": 2026123130,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/bgm-frost-drift.mp3",
+          "bytes": 1161413,
+          "sha256": "1cf1716364fb0cb8c74e2dad1b36eb4d308aa7e3ceb7fccca86bba7f03dbaade",
+          "label": "bgm-frost-drift"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "118 BPM · E minor · 母带 58s 无缝循环 · -16.42 LUFS · TP -3.6 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:13.520Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（16 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-countdown.mp3",
+          "bytes": 3334,
+          "sha256": "08e5408962a2d816721e3f4035fc4b8aa951630d484266eef468e63d538f3e5a",
+          "label": "sfx-countdown"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-go.mp3",
+          "bytes": 8820,
+          "sha256": "bebe86b3c34f14db94d0dd5acaac95eed6fde6f7941d3e71ea08c00d1f66cb77",
+          "label": "sfx-go"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-lap.mp3",
+          "bytes": 8820,
+          "sha256": "fd96e0b73dab919070830657e50cd350b4b361260831a32855094cd977e673f4",
+          "label": "sfx-lap"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-final-lap.mp3",
+          "bytes": 11380,
+          "sha256": "566c9d8526014635264a70ca0ef765266bb9c178a21519968eee86fdc3cf65d0",
+          "label": "sfx-final-lap"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-boost.mp3",
+          "bytes": 6992,
+          "sha256": "ab6a2e1efd2befc796f25f9468b8580e1301d49d4366e75844c5aac638ba92e1",
+          "label": "sfx-boost"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-drift.mp3",
+          "bytes": 8089,
+          "sha256": "387c525c772847ae69d2bed247afee9854d8b8790666d5e81f53016e59928508",
+          "label": "sfx-drift"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-drift-boost.mp3",
+          "bytes": 5894,
+          "sha256": "72b58f7605210a16cdf2fc43b35fa7aef54cd31451f99d1d6e73957c1888fc91",
+          "label": "sfx-drift-boost"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-wall.mp3",
+          "bytes": 4066,
+          "sha256": "10f4c2d5491c67f16d8afa1ff164fe1d5b3ba32624a636063fcae941e35f6176",
+          "label": "sfx-wall"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-bump.mp3",
+          "bytes": 3334,
+          "sha256": "0969ecc73a6cf955aeade6e42b16bb1a187b050ec949b4fdcf4b9319496bd6c0",
+          "label": "sfx-bump"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-engine.mp3",
+          "bytes": 28934,
+          "sha256": "346fe95297041eba9d8b6436f0fc56fc8d50a30f2ea079e5ef62b78236046414",
+          "label": "sfx-engine"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-win.mp3",
+          "bytes": 31860,
+          "sha256": "6de0d63b572838e82254f088c54fd2af5ad36d7c009d17f47cf0964b1791ec4e",
+          "label": "sfx-win"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-lose.mp3",
+          "bytes": 24912,
+          "sha256": "7b1948f75c935f62f1c85c4263443f328baf0078c0196b006e1823d688c54dcb",
+          "label": "sfx-lose"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-ui-tap.mp3",
+          "bytes": 2237,
+          "sha256": "b2a231c3c2ed93a41616b76c5534227ef643b360fc33a5e2b0edfa67c1ce430b",
+          "label": "sfx-ui-tap"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-ui-confirm.mp3",
+          "bytes": 2969,
+          "sha256": "820b6d311466b8aad594bcc86156b414131dc7a4797dcbafb2998dffe5669d5b",
+          "label": "sfx-ui-confirm"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-ui-cancel.mp3",
+          "bytes": 3334,
+          "sha256": "1f46173b580b759b16f50f4f9ffa41bb6610c24c0e2a56c3fc8a8cdc97a83100",
+          "label": "sfx-ui-cancel"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/sfx-star.mp3",
+          "bytes": 8089,
+          "sha256": "cd319a0e4fe3456b60d9632f305318aaeba0993b56001f399d8debf57e3eba60",
+          "label": "sfx-star"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/kart-lap/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/package.json",
+          "bytes": 339,
+          "sha256": "5d9f8e23d0d53ccc4be83d54a1acd57d5c9c03923b21b6c383b929ceecebac15"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/index.html",
+          "bytes": 4710,
+          "sha256": "2bef00fd488c94332ae18a49cef51aa2e70371b3c870bfc959c06224d0372b9d"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "14260e814e58779697ab6fd2abfb3ebba0a7a7db1bfc47e5d0df3c98bf9c72f4"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/src/audio.ts",
+          "bytes": 7615,
+          "sha256": "1e567777921b86b5aea72184dd854e214b2e6dec82bc0bfa54763a46c4994e1e"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/src/i18n.ts",
+          "bytes": 8694,
+          "sha256": "d7e7ca1aaa369800c2cc662d4ea3b7ef54a02397c9aabbdfb95ac59819d76d17"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/src/main.ts",
+          "bytes": 46481,
+          "sha256": "35ca62df40918a8a814c05b82d8ddebff4de84fbdcfbe1ab5c998eade197c837"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/src/options.ts",
+          "bytes": 9726,
+          "sha256": "921b0d41ca96c0db6641042a8251966341f5698c7c77cc3dee3881b2cbcd0def"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/src/scene.ts",
+          "bytes": 68168,
+          "sha256": "23736cd76e934509f6abf5739ea4494f5054f1a6390a08539cedf9e7b7f850e7"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/src/style.css",
+          "bytes": 33218,
+          "sha256": "f203193ee83638d2ac3853e6d67cf29b884c91b01638c370afef95b21e129edd"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/src/ui.ts",
+          "bytes": 28157,
+          "sha256": "f8391237e99cf9e041dc07f50d069971fe7c7b4e6c91aa362e5e63c6ce8f0aa9"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/kart-lap-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/kart-lap/package.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/kart-lap/manifest.json",
+          "bytes": 6064,
+          "sha256": "079205d1dd61cd00a9923b3146279f2ce380544014c389465cce125163cb692f"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/kart-lap/app.js",
+          "bytes": 1176661,
+          "sha256": "362346d03960516bf2f79719f9dc834978c2362c18a11c2f99ef82e5d371ebb3"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/kart-lap/app.css",
+          "bytes": 24134,
+          "sha256": "52e6d4b149d56b66e5ecb379393393826cc15de947385a5a4dc5911308984867"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/dist/index.html",
+          "bytes": 4889,
+          "sha256": "a13a2b938cf963f60491b3e9bd7d80034cb5bcc48ab029b9a4ef9fd3b11249c6"
+        }
+      ],
+      "durationMs": 776,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:50:02.265Z · dist 71 文件 / 8.23 MB · app.js 1,176,661 B · app.css 24,134 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/kart-lap/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/kart-lap/kart-lap-1.1.0-single.html",
+          "bytes": 8344202,
+          "sha256": "0c9a657c21f7575304591f161c46bb00efbc2e31bc2b3bef37583958a5621e8e"
+        },
+        {
+          "path": "engines/3d/examples/kart-lap/kart-lap-1.1.0-web.zip",
+          "bytes": 6410893,
+          "sha256": "45a4b12e9bdb28f18ace9360eec153a032b7d67c759f300c8ba6a6165bec5851"
+        }
+      ],
+      "durationMs": 1268,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 7.96 MB（软 15 / 硬 20 MB）· 内联 54 文件（23 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 641 ms / 首屏 1137 ms） · Web ZIP 73 条目",
+      "evidence": [
+        "engines/3d/examples/kart-lap/kart-lap-1.1.0-single.json",
+        "engines/3d/examples/kart-lap/kart-lap-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:kart-lap:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头低机位跟随卡丁车在海岸公路飞驰，车轮扬起细尘，棕榈树向后掠过，海面波光粼粼，夕阳金色余晖闪烁，速度感强烈但画面稳定，电影级运镜，无文字",
+      "seed": 20261248,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/ui/splash-landscape.webp",
+          "bytes": 80274,
+          "sha256": "654e25c136d6aee2358351ec31b235fea7151cd381e0b1a8631c058a7e47a662",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/video/intro.mp4",
+          "bytes": 1204491,
+          "sha256": "6990f14be4cdc0595ff66400d86c7fdbf0d8cef8ab3f3fe01ee9583f37d21fe9",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/video/intro-master.mp4",
+          "bytes": 2813388,
+          "sha256": "693cda6b621288fb1c7413936708cc0be4fe7296a7b47d60581a33d91e66438c",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/video/outro.mp4",
+          "bytes": 769690,
+          "sha256": "0db3b4b65848165d57a92be1d59da45d9a39d42f681dae4f53353b2d9893e55a",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/video/transition.mp4",
+          "bytes": 1652371,
+          "sha256": "04bcad667bdda44d55dd2eca27d955ae64e441363d45a2dae854dc099b29f8d9",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1689430,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 1.15 MB · SSIM 0.924 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 2.68 MB · SSIM 0.946 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 0.73 MB · SSIM 0.922 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.58 MB · SSIM 0.923 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/kart-lap/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/kart-lap-intro-fast-20261231T082242.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/kart-lap-strip.jpg",
+        "engines/3d/apps/kart-lap/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/kart-lap-intro-master-20261231T140325.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/kart-lap-master-strip.jpg",
+        "engines/3d/apps/kart-lap/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/kart-lap-outro-fast-20261231T155905.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/kart-lap-outro-strip.jpg",
+        "engines/3d/apps/kart-lap/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/kart-lap-transition-fast-20261231T165847.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/kart-lap-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.924（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.946（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.922（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.923（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "12/12 项通过 · app v0.25.0 · 载入 769 ms",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-kart-lap-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "12/12 项通过 · app v0.25.0",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-kart-lap-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 67/67 · AppFeel 8/8 · 矩阵 46/46 · 探针 6/6 · 安全区 6/6 · 运行时 1/1",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-kart-lap-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 1 · 待补 0",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-kart-lap-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 641 ms / 首屏 1137 ms · 内联 54 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/kart-lap/kart-lap-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 252 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-kart-lap/test/kernel-kart-lap.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/kart-lap/assets.manifest.json",
+      "role": "manifest",
+      "note": "63 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/kart-lap/kart-lap-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-kart-lap/test/kernel-kart-lap.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "12 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-sky-coast.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-sky-neon.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-sky-snow.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-road-coast.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-road-neon.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-road-snow.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-banner-coast.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-banner-neon.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-banner-snow.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/kart-lap/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/kart-lap/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 71 文件"
+    },
+    {
+      "path": "engines/3d/examples/kart-lap/kart-lap-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 73 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-kart-lap-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-kart-lap-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-kart-lap-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-kart-lap-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

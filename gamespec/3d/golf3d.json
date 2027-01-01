@@ -1,0 +1,1634 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:golf3d",
+  "engine": "3d",
+  "slug": "golf3d",
+  "title": "迷你高尔夫",
+  "titleEn": "Mini Golf 3D",
+  "category": {
+    "id": "sports",
+    "label": "体育",
+    "labelEn": "Sports"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:26.364Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "三座精雕细琢的三维迷你高尔夫世界：阳光花园、碧海沙滩与霓虹太空，共 18 洞。按住球道拖动瞄准、调节力度出杆，虚线显示真实物理预测的球路；风车、移动光墙、弹力柱、沙坑、水池、加速带与坡度让每一洞都有独特解法。三模式（18 洞巡回 / 每日一洞 / 一杆挑战）+ 一杆进洞、小鸟球计分与星级、提示与托管；Blender 5.3 程序化建模 14 个 GLB（约 7 万三角面）、本地 ComfyUI（Z-Image Turbo）15 张 1024² 贴图与 12 张派生法线、程序化高尔夫球凹坑法线、3 首世界 BGM 与 16 个原创音效。",
+  "stats": {
+    "nodes": 31,
+    "verified": 31,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 71,
+    "assetsBytes": 22969998
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；本模板三世界球道 / 围栏 / 机关 / 奖杯 GLB、高尔夫球凹坑法线与音频为原创 / 程序化生成（CC0-1.0），15 张世界贴图、图标与启动屏由本地 ComfyUI（Z-Image Turbo）生成",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:golf3d:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/golf3d/art-bible.md",
+          "bytes": 12586,
+          "sha256": "c7d8074ed2577724a32a280fed8b46e9451a150442721753dad90d7930d5a31a"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:golf3d:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-golf3d/package.json",
+          "bytes": 325,
+          "sha256": "9dfc21c4495e873e8a7fa709a04843339cc4cea3c8bc66b4453d47e249855268"
+        },
+        {
+          "path": "engines/3d/examples/golf3d/golf3d-1.1.0-single.json",
+          "bytes": 10016,
+          "sha256": "dfed3f368c4224c58fbc4d202cfe90b9a8aec42f43058b0242266a981e72e615"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（18 洞巡回 / 每日一洞 / 一杆挑战）· 内核包 kernel-golf3d",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-golf3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-golf3d",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-golf3d/src/holes.ts",
+          "bytes": 8224,
+          "sha256": "5e1a05805ae86b463c641c105b8184f3b2a83d1a2d77cc0a1b7f011b4859bab5"
+        },
+        {
+          "path": "engines/3d/packages/kernel-golf3d/src/index.ts",
+          "bytes": 29015,
+          "sha256": "88b79c33abb3b9619aaddafee136dc031c3b0a528b996906dd9f1c3a816fffbe"
+        },
+        {
+          "path": "engines/3d/packages/kernel-golf3d/src/solutions.ts",
+          "bytes": 1545,
+          "sha256": "dd6b5965a96d869724f12db3a78e3db5fb7017b857baafaf99deb36c2286e779"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "3 个源文件 · 单测 1 个文件 / 512 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-golf3d/test/kernel-golf3d.test.ts"
+      ]
+    },
+    {
+      "id": "3d:golf3d:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（14 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/models/green.glb",
+          "bytes": 94188,
+          "sha256": "7b07c092e5fc69f4a200d24c28952384d1e1a576607fc538ce8aa2beb63d13e6",
+          "label": "green"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/models/rail.glb",
+          "bytes": 32056,
+          "sha256": "73c2839fc21565c9b62ebb1dec0abaceafd0f4d6d9a4cd1ed924e714d2581960",
+          "label": "rail"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/models/corner.glb",
+          "bytes": 25320,
+          "sha256": "639315a854ae6c99bd363009ec6188f615756b291c68d631b63963f5ffd37a32",
+          "label": "corner"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/models/windmill.glb",
+          "bytes": 73504,
+          "sha256": "7f0b0209d4942f68b44db04abaf497a69e4201b3e9987eb0e120096ece2cd001",
+          "label": "windmill"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/models/mover.glb",
+          "bytes": 47740,
+          "sha256": "63c91577fec29fb248a29b38873de5736e57ee4b06b62237a8a444870961fa74",
+          "label": "mover"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/models/bumper.glb",
+          "bytes": 54468,
+          "sha256": "3e63cb2461137b5cc0a4ce73e0483185638cfbbbf6db67c8504040108f51ab83",
+          "label": "bumper"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/models/boost.glb",
+          "bytes": 71148,
+          "sha256": "ddfcaea2e8276bae7efbf6510acaca959b7200f6cb847ae13b4bcd9d7fbf9c7a",
+          "label": "boost"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/models/cup-flag.glb",
+          "bytes": 38092,
+          "sha256": "952c99f7d7ba3f78a1b45731b12650837d8854809d2225635647d8feb3278944",
+          "label": "cup-flag"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/models/ball.glb",
+          "bytes": 53808,
+          "sha256": "c074dc8163bcd2d9546a8ced26fa55a9f4ce0ca132cf2116f8a06daf69474a32",
+          "label": "ball"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/models/putter.glb",
+          "bytes": 43216,
+          "sha256": "647614995567dbbffd788ca9a0b33ff9235aa75c70bef3735841bc5231e01548",
+          "label": "putter"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/models/trophy.glb",
+          "bytes": 69600,
+          "sha256": "6cd1860e43267effeae75a61237bf7e19aa5d0918b9d0616f018f76153c15cec",
+          "label": "trophy"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/models/env-garden.glb",
+          "bytes": 721128,
+          "sha256": "0764cd8616b21a38ef66f954c5c2964dc5618d0ebb5c47ac15fdeda7e4b419bd",
+          "label": "env-garden"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/models/env-island.glb",
+          "bytes": 867896,
+          "sha256": "1f50c1a80f496808e11e5623dd9e2bec2542f2d8af65870a96b5c6ed961d25de",
+          "label": "env-island"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/models/env-space.glb",
+          "bytes": 555140,
+          "sha256": "b3162bc7cdfd7d6be87cf212f72bcfee313bbea8a9f5a8456b3888acaa916179",
+          "label": "env-space"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/golf3d/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/golf3d/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-garden-fairway",
+      "stage": "texture",
+      "title": "garden 庄园花园果岭草皮基色（球道顶面）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：欧式庄园迷你高尔夫果岭的顶级修剪短绒草坪，饱满清透的翡翠绿色，极细密均匀的草叶纤维质感，带一点点黄金时刻暖阳浸润的通透感，完全素色无图案无条纹无文字，平面正交微距正俯拍，光照均匀柔和，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 7201,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-garden-fairway.jpg",
+          "bytes": 556651,
+          "sha256": "376ac4440286ffd1c5ff96d0ee3696fbf3a88be1b0f76b7f2680d390fe4d4755",
+          "label": "tex-golf3d-garden-fairway"
+        }
+      ],
+      "durationMs": 15576,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-garden-fairway · 1024×1024 · 服务端 15504 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-garden-fairway.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-garden-fairway",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-garden-fairway.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-island-fairway",
+      "stage": "texture",
+      "title": "island 热带海岛果岭草皮基色（球道顶面）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：热带海岛度假村迷你高尔夫球道的鲜亮纯草坪，均匀柔和的黄绿色短草，草叶细密整齐，阳光通透清爽，完全纯色草皮，没有任何花朵、杂草、落叶、图案与文字，平面正交微距正俯拍，光照均匀柔和，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 7302,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-island-fairway.jpg",
+          "bytes": 617093,
+          "sha256": "2ecce110c73b564bc1264d0317f55f19957a8cb254e42da60ff102ca6664fb44",
+          "label": "tex-golf3d-island-fairway"
+        }
+      ],
+      "durationMs": 4449,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-island-fairway · 1024×1024 · 服务端 4373 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-island-fairway.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-island-fairway",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-island-fairway.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-space-fairway",
+      "stage": "texture",
+      "title": "space 太空站果岭合成球道基色（球道顶面）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：未来太空站零重力迷你高尔夫球道的深空蓝黑色合成草皮材质，表面有极细密的抗氧化纤维纹理与隐约的六边形微网格压纹，深蓝底色中透出克制的青蓝色冷光微辉，哑光细腻不反光，无文字无标志，平面正交微距正俯拍，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。",
+      "seed": 7203,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-space-fairway.jpg",
+          "bytes": 392820,
+          "sha256": "1f55512f06dde1f468810f5cf9b97e9cd827528540f0866618d476ed6969bd91",
+          "label": "tex-golf3d-space-fairway"
+        }
+      ],
+      "durationMs": 4264,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-space-fairway · 1024×1024 · 服务端 4175 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-space-fairway.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-space-fairway",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-space-fairway.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-garden-rail",
+      "stage": "texture",
+      "title": "garden 庄园白漆木栏与石质围边基色（围栏）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：欧式庄园花园围栏的象牙白手工刷漆实木饰面，细腻温润的漆面与极淡的天然木纹，边缘略微做旧的典雅质感，干净高级无污渍无文字，平面正交微距拍摄，光照均匀柔和，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 7211,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-garden-rail.jpg",
+          "bytes": 125007,
+          "sha256": "8fc532eb0e5f6a159c618490a5813bb8ded6218aa3584262496bc2121f403553",
+          "label": "tex-golf3d-garden-rail"
+        }
+      ],
+      "durationMs": 4228,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-garden-rail · 1024×1024 · 服务端 4144 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-garden-rail.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-garden-rail",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-garden-rail.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-island-rail",
+      "stage": "texture",
+      "title": "island 海岛风化硬木与藤编围栏基色（围栏）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：热带海岛码头与度假球场的风化暖棕色硬木与细密藤编饰面，天然木纹清晰，阳光晒白的柔和质感，带着海风岁月痕迹，干净整洁无文字，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 7212,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-island-rail.jpg",
+          "bytes": 329406,
+          "sha256": "98e367f0e37279493eefb2cbefb464e400e7e247f0f88ce66285ef1347b55456",
+          "label": "tex-golf3d-island-rail"
+        }
+      ],
+      "durationMs": 4272,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-island-rail · 1024×1024 · 服务端 4202 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-island-rail.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-island-rail",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-island-rail.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-space-rail",
+      "stage": "texture",
+      "title": "space 太空站碳纤金属护栏基色（围栏）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：未来太空站护栏的哑光黑碳纤维编织面板与深枪灰阳极氧化铝金属饰面，规则细密的碳纤维斜纹，接缝处有极细的冷青色发光线条若隐若现，无文字无标志，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。",
+      "seed": 7213,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-space-rail.jpg",
+          "bytes": 268894,
+          "sha256": "2035da84a2679039c79deccbcdb69b0586cf0cb5721cc03c7c05dc1ae3213539",
+          "label": "tex-golf3d-space-rail"
+        }
+      ],
+      "durationMs": 4267,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-space-rail · 1024×1024 · 服务端 4194 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-space-rail.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-space-rail",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-space-rail.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-garden-ground",
+      "stage": "texture",
+      "title": "garden 花园小径石板与苔藓地面基色（球场外环境地面）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：欧式庄园花园的浅暖米色天然石板小径与石缝间细碎苔藓、细砾石，石板纹理自然古朴，阳光柔和的黄金时刻暖调，干净高级无文字，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 7221,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-garden-ground.jpg",
+          "bytes": 296590,
+          "sha256": "f65eb9e957de9ba88a5ff8cd19d07779c259c0332a2fe3609bcb03a72d41ead1",
+          "label": "tex-golf3d-garden-ground"
+        }
+      ],
+      "durationMs": 4230,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-garden-ground · 1024×1024 · 服务端 4155 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-garden-ground.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-garden-ground",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-garden-ground.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-island-ground",
+      "stage": "texture",
+      "title": "island 海岛白沙与浅水贝壳地面基色（球场外环境地面）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：热带海岛的珊瑚白沙浅滩，细软洁白的沙粒带着浅浅的湿沙水痕与零星微小贝壳碎屑，清澈见底的碧绿海水边缘微微透亮，阳光明媚清透，无文字，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 7222,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-island-ground.jpg",
+          "bytes": 159182,
+          "sha256": "c4be1cfd1b57eff7d7c64faa232d65921443fc261b530568ceb6baa62071e758",
+          "label": "tex-golf3d-island-ground"
+        }
+      ],
+      "durationMs": 4247,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-island-ground · 1024×1024 · 服务端 4167 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-island-ground.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-island-ground",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-island-ground.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-space-ground",
+      "stage": "texture",
+      "title": "space 太空站甲板与星尘地面基色（球场外环境地面）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：未来太空站或月球基地的银灰色金属甲板地面，细密的防滑微纹理与极细的装甲拼接缝，缝隙中透出微弱的冷蓝色能量光晕，表面散布细微星尘质感，冷峻高级无文字无标志，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。",
+      "seed": 7223,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-space-ground.jpg",
+          "bytes": 299212,
+          "sha256": "d43c0f4bc91d2091988ddd1c4e27583263faaeea9d81b5159f0698a76c256d45",
+          "label": "tex-golf3d-space-ground"
+        }
+      ],
+      "durationMs": 4257,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-space-ground · 1024×1024 · 服务端 4182 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-space-ground.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-space-ground",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-space-ground.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-garden-sand",
+      "stage": "texture",
+      "title": "garden 暖金沙坑基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图，纯沙地特写：极其平整均匀的暖金色高尔夫沙坑细沙，颗粒细腻如糖粉，表面光滑平顺只有非常浅的细小风纹，没有任何脚印、坑洞、凹槽、石块或杂物，黄金时刻暖阳，干净无文字，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 7341,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-garden-sand.jpg",
+          "bytes": 370378,
+          "sha256": "2a1833983230f2eec92217ece200ed36084f38b73f85c7ed587f5fc204bf9c47",
+          "label": "tex-golf3d-garden-sand"
+        }
+      ],
+      "durationMs": 4365,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-garden-sand · 1024×1024 · 服务端 4295 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-garden-sand.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-garden-sand",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-garden-sand.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-island-sand",
+      "stage": "texture",
+      "title": "island 珊瑚白沙坑基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：热带海岛的珊瑚白细沙，洁白细腻的沙粒中夹杂极细小的粉白珊瑚碎屑与贝壳微粒，阳光明媚清透，干净无文字，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 7232,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-island-sand.jpg",
+          "bytes": 252852,
+          "sha256": "9e38228fa7bc301ff11bfa8103bbc3661e27636539aae527aa88f1189d8e8ed2",
+          "label": "tex-golf3d-island-sand"
+        }
+      ],
+      "durationMs": 4235,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-island-sand · 1024×1024 · 服务端 4162 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-island-sand.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-island-sand",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-island-sand.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-space-sand",
+      "stage": "texture",
+      "title": "space 银河月尘沙坑基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图，纯沙地特写：外星星球的银灰色月尘细沙，极其细腻均匀的细沙颗粒表面，像干燥的细盐与火山灰混合的平顺质地，有非常柔和的细小沙纹，灰银色基调中点缀极细碎的淡蓝色微光晶粒，没有任何大坑、凹洞、石块或图案，冷冽干净，无文字，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。",
+      "seed": 7343,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-space-sand.jpg",
+          "bytes": 423986,
+          "sha256": "3eb15cf4a4a5dbcf6097efaa3cb11d81485068252248abdd2d83a4ddec8462db",
+          "label": "tex-golf3d-space-sand"
+        }
+      ],
+      "durationMs": 4226,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-space-sand · 1024×1024 · 服务端 4155 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-space-sand.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-space-sand",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-space-sand.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-art-garden",
+      "stage": "texture",
+      "title": "garden 世界主题主视觉（菜单/世界选择画）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形唯美写实 3D 渲染插画：黄金时刻的欧式庄园花园迷你高尔夫球场，精致修剪的翡翠绿十八洞果岭蜿蜒在花坛与绿篱之间，白色木风车障碍与红色三角小旗，一架白色石桥横跨清澈小溪，远处暖光中的庄园玻璃花房与喷泉，郁金香与绣球花盛放，金色夕阳光束与柔美体积光，电影级构图，色彩浓郁通透，高端旗舰手游主视觉质感，无文字，无画框。",
+      "seed": 7241,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-art-garden.jpg",
+          "bytes": 260699,
+          "sha256": "62f5f518bc331a1fd01f925f01c57cbb8c4c5cfae6621f467a956a0a8f883142",
+          "label": "tex-golf3d-art-garden"
+        }
+      ],
+      "durationMs": 4243,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-art-garden · 1024×1024 · 服务端 4167 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-art-garden.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-art-garden",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-art-garden.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-art-island",
+      "stage": "texture",
+      "title": "island 世界主题主视觉（菜单/世界选择画）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形夏日唯美写实 3D 渲染插画：碧蓝清澈的热带海岛迷你高尔夫球场，翡翠绿果岭沿着木栈道延伸在绿松石色潟湖之上，高高的椰子树与茅草遮阳亭，木质风车与彩色小旗，珊瑚礁与白色沙滩，远处海平线与洁白积云，明亮通透的夏日阳光，水面波光粼粼，电影级构图，高端旗舰手游主视觉质感，无文字，无画框。",
+      "seed": 7242,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-art-island.jpg",
+          "bytes": 283359,
+          "sha256": "6cfbbc0ee450e5c7ad60ffdd5e8b42c0134c1b73808435d07e70e1b31faa0b0d",
+          "label": "tex-golf3d-art-island"
+        }
+      ],
+      "durationMs": 4229,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-art-island · 1024×1024 · 服务端 4155 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-art-island.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-art-island",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-art-island.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:tex-golf3d-art-space",
+      "stage": "texture",
+      "title": "space 世界主题主视觉（菜单/世界选择画）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形史诗科幻写实 3D 渲染插画：未来轨道太空站上的迷你高尔夫球场，发光青蓝与紫色能量球道悬浮在透明穹顶之下，金属甲板与全息风车障碍，霓虹小旗，穹顶外是壮丽的环形星云与巨大的蔚蓝行星，星际战舰剪影与点点星尘，冷蓝紫色调与高光霓虹对比，电影级广角构图，高端旗舰科幻手游主视觉质感，无文字，无画框。",
+      "seed": 7243,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-art-space.jpg",
+          "bytes": 226993,
+          "sha256": "e4d55f755dd11fa57fe31967695295f73c2873050b97699c6f0f87cb4ba9ce92",
+          "label": "tex-golf3d-art-space"
+        }
+      ],
+      "durationMs": 4228,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-golf3d-art-space · 1024×1024 · 服务端 4157 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json · 母版出图（apps/golf3d/public/assets/textures/tex-golf3d-art-space.png）未入库，此处指向由母版派生的发布文件：tex-golf3d-art-space",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-art-space.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版（再由 Pillow 派生 512 / 192 / maskable / apple-touch）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标设计：近距离特写一块精致鲜亮的翡翠绿迷你高尔夫果岭，一个精致球洞中插着红白相间的旗杆与小三角旗，洞边一颗洁白光亮的高尔夫球正滚向球洞，后方一座可爱的白色木风车障碍，翠绿草坪环绕着白色木围栏，背景是黄金时刻的金色阳光与虚化的花园花丛，3D 写实渲染旗舰手游图标质感，中心构图，色彩饱满鲜亮，立体光影，干净醒目，无文字。",
+      "seed": 7251,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/golf3d/comfy/selected/icon-master.png",
+          "bytes": 1396885,
+          "sha256": "3fbe0b67f51e709f11d79767c07cf69d633aa195e8d252847cb0b27381976b0c"
+        }
+      ],
+      "durationMs": 4230,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4156 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "竖屏启动屏主视觉（转 WebP 1170×2532）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖屏手机游戏主视觉插画：黄金时刻的欧式庄园花园迷你高尔夫球场全景，画面中下方是蜿蜒的翡翠绿果岭球道，白色木风车障碍与红色小旗林立，一颗白色高尔夫球在球道上滚动，四周盛开郁金香与绣球花，远处是带玻璃花房的典雅庄园与喷泉，金色夕阳穿过树梢洒下温暖体积光，画面顶部留出大面积柔和暖金色渐变天空用于标题，电影级写实 3D 渲染，浅景深，高细节，高端旗舰手游质感，无文字。",
+      "seed": 7261,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/golf3d/comfy/selected/splash-portrait.png",
+          "bytes": 1732519,
+          "sha256": "9778b9834b92f3ffad7f93130aec7a11fb510edb348dd9dcf55538b615915f7f"
+        }
+      ],
+      "durationMs": 5238,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 768×1664 · 服务端 5164 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "横屏启动屏主视觉（转 WebP 2532×1170）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横屏宽幅手机游戏主视觉插画：黄金时刻欧式庄园花园迷你高尔夫球场全景，蜿蜒的翡翠绿果岭球道串联白色风车障碍、小石桥与红色小旗，四周是盛放的花坛与绿篱，左侧远处有喷泉，右侧玻璃花房与庄园建筑在金色逆光中，一颗白色高尔夫球停在发球台等待推杆，金色夕阳光束与体积光，广角电影级构图，写实 3D 渲染，高细节，高端旗舰手游质感，无文字。",
+      "seed": 7262,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/golf3d/comfy/selected/splash-landscape.png",
+          "bytes": 2040140,
+          "sha256": "cb9e431c8f66112174e0c52e5148f4ba88db93351b684893d44c89d4aeb33d6e"
+        }
+      ],
+      "durationMs": 5268,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1664×768 · 服务端 5198 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json",
+      "evidence": [
+        "engines/3d/assets-src/golf3d/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 21 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-garden-fairway.jpg",
+          "bytes": 556651,
+          "sha256": "376ac4440286ffd1c5ff96d0ee3696fbf3a88be1b0f76b7f2680d390fe4d4755",
+          "label": "tex-golf3d-garden-fairway"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-garden-rail.jpg",
+          "bytes": 125007,
+          "sha256": "8fc532eb0e5f6a159c618490a5813bb8ded6218aa3584262496bc2121f403553",
+          "label": "tex-golf3d-garden-rail"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-garden-ground.jpg",
+          "bytes": 296590,
+          "sha256": "f65eb9e957de9ba88a5ff8cd19d07779c259c0332a2fe3609bcb03a72d41ead1",
+          "label": "tex-golf3d-garden-ground"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-garden-sand.jpg",
+          "bytes": 370378,
+          "sha256": "2a1833983230f2eec92217ece200ed36084f38b73f85c7ed587f5fc204bf9c47",
+          "label": "tex-golf3d-garden-sand"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-art-garden.jpg",
+          "bytes": 260699,
+          "sha256": "62f5f518bc331a1fd01f925f01c57cbb8c4c5cfae6621f467a956a0a8f883142",
+          "label": "tex-golf3d-art-garden"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-island-fairway.jpg",
+          "bytes": 617093,
+          "sha256": "2ecce110c73b564bc1264d0317f55f19957a8cb254e42da60ff102ca6664fb44",
+          "label": "tex-golf3d-island-fairway"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-island-rail.jpg",
+          "bytes": 329406,
+          "sha256": "98e367f0e37279493eefb2cbefb464e400e7e247f0f88ce66285ef1347b55456",
+          "label": "tex-golf3d-island-rail"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-island-ground.jpg",
+          "bytes": 159182,
+          "sha256": "c4be1cfd1b57eff7d7c64faa232d65921443fc261b530568ceb6baa62071e758",
+          "label": "tex-golf3d-island-ground"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-island-sand.jpg",
+          "bytes": 252852,
+          "sha256": "9e38228fa7bc301ff11bfa8103bbc3661e27636539aae527aa88f1189d8e8ed2",
+          "label": "tex-golf3d-island-sand"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-art-island.jpg",
+          "bytes": 283359,
+          "sha256": "6cfbbc0ee450e5c7ad60ffdd5e8b42c0134c1b73808435d07e70e1b31faa0b0d",
+          "label": "tex-golf3d-art-island"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-space-fairway.jpg",
+          "bytes": 392820,
+          "sha256": "1f55512f06dde1f468810f5cf9b97e9cd827528540f0866618d476ed6969bd91",
+          "label": "tex-golf3d-space-fairway"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-space-rail.jpg",
+          "bytes": 268894,
+          "sha256": "2035da84a2679039c79deccbcdb69b0586cf0cb5721cc03c7c05dc1ae3213539",
+          "label": "tex-golf3d-space-rail"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-space-ground.jpg",
+          "bytes": 299212,
+          "sha256": "d43c0f4bc91d2091988ddd1c4e27583263faaeea9d81b5159f0698a76c256d45",
+          "label": "tex-golf3d-space-ground"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-space-sand.jpg",
+          "bytes": 423986,
+          "sha256": "3eb15cf4a4a5dbcf6097efaa3cb11d81485068252248abdd2d83a4ddec8462db",
+          "label": "tex-golf3d-space-sand"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/textures/tex-golf3d-art-space.jpg",
+          "bytes": 226993,
+          "sha256": "e4d55f755dd11fa57fe31967695295f73c2873050b97699c6f0f87cb4ba9ce92",
+          "label": "tex-golf3d-art-space"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 176500,
+          "sha256": "89c550487aca940bb97af119cbea86b4615d27a2688c9ff309304d4acd99e374",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 246098,
+          "sha256": "025b86827f92d43ef1d406ac929e10acaec8f6c37cd2a3b4acc34b0e6fe5f618",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/icons/icon-512.png",
+          "bytes": 474181,
+          "sha256": "de22146bdc488f60de05ccb9d4f56012383665288afac300270479b856adf876",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/icons/icon-192.png",
+          "bytes": 84631,
+          "sha256": "2bc3bb496af519eb278706f8cd90f5034c78e83a01e358bda0ac6a74de97f97a",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/icons/icon-maskable-512.png",
+          "bytes": 284815,
+          "sha256": "f8eacaec99eac2317c52ff7800a93112fd6a201d76570430371e47afe3daa0e5",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/icons/apple-touch-icon.png",
+          "bytes": 65154,
+          "sha256": "69b976fefd2585238fc1b8b352b3d22fb53a0754ada717a9dd2a252dbe4d9508",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:golf3d:bgm:bgm-garden",
+      "stage": "audio",
+      "title": "BGM · bgm-garden",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Elegant golden-hour garden waltz in 3/4, harp arpeggios, lush warm strings, flute melody, celesta sparkles, light French horn, refined joyful resort mood, wide airy orchestral mix, seamless loop.",
+      "seed": 2026123113,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/bgm-garden.mp3",
+          "bytes": 1161404,
+          "sha256": "6449619bb406c2fe2dac1c3e0eaca857f8971b62d0e80ad96935ac1730cde3b1",
+          "label": "bgm-garden"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "92 BPM · G major · 母带 58s 无缝循环 · -16.45 LUFS · TP -2.11 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:20.254Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:golf3d:bgm:bgm-island",
+      "stage": "audio",
+      "title": "BGM · bgm-island",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Breezy tropical island reggae-pop for a sunny golf resort, offbeat ukulele strums, marimba melody, round melodic bass, light shakers and congas, relaxed cheerful vacation vibe, bright open mix, seamless loop.",
+      "seed": 2026123114,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/bgm-island.mp3",
+          "bytes": 1161404,
+          "sha256": "f813c128504e1f51ec4930b504fe246b6459ad954a75193a4cb7db0d6c840b53",
+          "label": "bgm-island"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "100 BPM · C major · 母带 58s 无缝循环 · -16.43 LUFS · TP -3.82 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:23.294Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:golf3d:bgm:bgm-space",
+      "stage": "audio",
+      "title": "BGM · bgm-space",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Futuristic orbital station ambient synth, wide evolving pads, sixteenth-note stereo arpeggios, deep gentle sub pulse, starlight bells, smooth sci-fi golf theme, polished cinematic stereo mix, seamless loop.",
+      "seed": 2026123115,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/bgm-space.mp3",
+          "bytes": 1161403,
+          "sha256": "48d17a75d8f4d9437e9519b830c687c29ab6afee68e114593c28a51638794bc2",
+          "label": "bgm-space"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "104 BPM · E minor · 母带 58s 无缝循环 · -16.44 LUFS · TP -7.08 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:26.319Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:golf3d:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（16 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-ui-tap.mp3",
+          "bytes": 2132,
+          "sha256": "4e6614a2551e4bbe32c050a2a4fbce9790644d7e8c529a1af1560b9484edb07b",
+          "label": "sfx-ui.tap"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-ui-confirm.mp3",
+          "bytes": 5058,
+          "sha256": "9a32a4e52e86b9767f777612253420b05a39f6b66b78c070e6867fc8c65af2d0",
+          "label": "sfx-ui.confirm"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-ui-cancel.mp3",
+          "bytes": 4640,
+          "sha256": "6666bcae6ef41ac5bcef47eee16d878ae78157f3fae9c72716cf41b5434a1dd6",
+          "label": "sfx-ui.cancel"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-ui-toggle.mp3",
+          "bytes": 2132,
+          "sha256": "df1d33ed9e0325904dbb60e7d8e6b7e2cf24967084b384bde5d68c294433da1a",
+          "label": "sfx-ui.toggle"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-ui-error.mp3",
+          "bytes": 5058,
+          "sha256": "dd38b787d85e5220c82ea347bc8e77b3dc5178d39dfef99e401e6c655101fe71",
+          "label": "sfx-ui.error"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-putt.mp3",
+          "bytes": 5058,
+          "sha256": "271520396c7a590696dfb01119887f6865d63463b60615aeb238cea33bf5f0a8",
+          "label": "sfx-putt"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-wall.mp3",
+          "bytes": 3804,
+          "sha256": "920a03fd88018c729d28673eb66888e9680427465040ae328e6cc6cb76a352aa",
+          "label": "sfx-wall"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-bumper.mp3",
+          "bytes": 6730,
+          "sha256": "4723e95148205ee565255a0fdedff380480e823adb1485a81adf7c7cf9810c42",
+          "label": "sfx-bumper"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-sand.mp3",
+          "bytes": 7148,
+          "sha256": "00279d6ce30eeba063401fb06bd2722ef1c42bcb1b804a07803f624c96dbd19d",
+          "label": "sfx-sand"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-water.mp3",
+          "bytes": 10074,
+          "sha256": "a135d0dda00cce4c2a2eb9e9be98c81ca06acca26f52ea306d55ef6f9c94aff2",
+          "label": "sfx-water"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-boost.mp3",
+          "bytes": 7566,
+          "sha256": "13f43af58bd80d02ac9159fa2812868ffe1b8f9039b603c3247f275c219b71ff",
+          "label": "sfx-boost"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-cup.mp3",
+          "bytes": 11537,
+          "sha256": "25dec500e4702def39bec5dc23f5a99d66aad501ce91adcee70bf494d1496696",
+          "label": "sfx-cup"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-ace.mp3",
+          "bytes": 23554,
+          "sha256": "a1daad77c0906bbfdc50f67e5de6228a36a4e2a35cf8d22ddd206e32affbe4d8",
+          "label": "sfx-ace"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-birdie.mp3",
+          "bytes": 11537,
+          "sha256": "db86499a7023fd289392d8346ac4e51bf5214c035159b208bff9d7fd53570902",
+          "label": "sfx-birdie"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-win.mp3",
+          "bytes": 45497,
+          "sha256": "2ac2458ec30a5c7217156d67171708c460a656d91540715830d83576004b2941",
+          "label": "sfx-win"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/sfx-lose.mp3",
+          "bytes": 35570,
+          "sha256": "430f4d34e1d9020dcb3ea8fd73ac2340a97fa6c4ca5b312c384ee7cc5f66bcdd",
+          "label": "sfx-lose"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/golf3d/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:golf3d:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/package.json",
+          "bytes": 342,
+          "sha256": "606338d6c3e267bac347ad8f4d1265a258bd774c34704c5213e109d47cb91544"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/index.html",
+          "bytes": 4674,
+          "sha256": "d95bbdeac732db944426f0311a7f78488f84c2c91a1d6e159b88925901b8bf87"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "1cdba6cf4bad006db4879de7169ab38c9579efa28295c68a71c72560c85d6ffa"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/src/audio.ts",
+          "bytes": 2181,
+          "sha256": "eff05ac86d07d52bf651453f172f624ceb82a3fb77a07d400162fd63c6221e28"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/src/i18n.ts",
+          "bytes": 12710,
+          "sha256": "e550a118df72be2c978fe445574e834b2c52c305863ca0dc20a29c1a4dfff7c4"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/src/main.ts",
+          "bytes": 51834,
+          "sha256": "ed8145abd8448a0c02bd3424d9968922234bf3e25f3855bb3bb72d412313112f"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/src/options.ts",
+          "bytes": 10351,
+          "sha256": "0a5278f800541386a2d7c2c5221baa9c4dea8a3d588eaa2f9dac2e723a38e3f1"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/src/scene.ts",
+          "bytes": 47907,
+          "sha256": "b6a05b1155a33748e8be9ba692441aee9c1b1ee7eaf5130760243884477fb008"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/src/style.css",
+          "bytes": 30623,
+          "sha256": "3c565dfb96318e90b7c1f706eb4d8dd47e641ff65b32a0746b4eac5a38d92bd3"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/src/ui.ts",
+          "bytes": 27982,
+          "sha256": "23da8a944ab1889ef260734637ce25b2065159fc3910315623c3d83f7391b0b7"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/golf3d-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/golf3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/golf3d/manifest.json",
+          "bytes": 6988,
+          "sha256": "7c29ab7d3fe0d1bc764145515cefe0768579f51bb133211d54a60baa2d927824"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/golf3d/app.js",
+          "bytes": 1182933,
+          "sha256": "879a26a3e2a7413a5854ad2ceac96d0a22738f84e4620fdcc089edfc1aaa8711"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/golf3d/app.css",
+          "bytes": 22894,
+          "sha256": "9963443a614866f69b05ae8a12431d37c73601780537ae8b2f9e7c2864068bed"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/dist/index.html",
+          "bytes": 4853,
+          "sha256": "de5f316ff0403668819b279c87059fdbee0e1af40036c6a911bb6a075c9e9b09"
+        }
+      ],
+      "durationMs": 761,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:59.981Z · dist 79 文件 / 15.02 MB · app.js 1,182,933 B · app.css 22,894 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/golf3d/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/golf3d/golf3d-1.1.0-single.html",
+          "bytes": 15755840,
+          "sha256": "a9980e478ce882e07a0744695a17f7c2b51497faac2244b7d09827e1dbcf7232"
+        },
+        {
+          "path": "engines/3d/examples/golf3d/golf3d-1.1.0-web.zip",
+          "bytes": 12184978,
+          "sha256": "8244ccecc12bcec7fb36ff0ebd0f4aa02c84142f253524c686c99d4bf5e39fbe"
+        }
+      ],
+      "durationMs": 1352,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 15.03 MB（软 15 / 硬 20 MB）· 内联 62 文件（15 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 1191 ms / 首屏 1217 ms） · Web ZIP 81 条目",
+      "evidence": [
+        "engines/3d/examples/golf3d/golf3d-1.1.0-single.json",
+        "engines/3d/examples/golf3d/golf3d-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:golf3d:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头沿果岭缓慢向前推进，迷你高尔夫球在草坪上滚动，红旗随风轻摆，风车缓缓转动，玻璃温室与庄园在晨光中闪耀，花朵摇曳，阳光温暖流动，画面稳定连贯，无文字",
+      "seed": 20261245,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 246098,
+          "sha256": "025b86827f92d43ef1d406ac929e10acaec8f6c37cd2a3b4acc34b0e6fe5f618",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/video/intro.mp4",
+          "bytes": 1499945,
+          "sha256": "b57cb63ab66571ff27b30a3c81ca310a7aeddf41e9284f8730194278ec94618d",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/video/intro-master.mp4",
+          "bytes": 3660594,
+          "sha256": "747ae5519f4f8a80526b29a440c9a6c55f2858170006a2465b644252a4a70903",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/video/outro.mp4",
+          "bytes": 2138970,
+          "sha256": "4a4042a36d7e9b5af9ee179a3340eb32ccd693346261cd86005db2ce4826b0f9",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/video/transition.mp4",
+          "bytes": 1741839,
+          "sha256": "5e88b9384f57e5858aa2c782cac455ac9f8d3c948f3f61e39adff384f88d5dfa",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1729018,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 1.43 MB · SSIM 0.793 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 3.49 MB · SSIM 0.843 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 2.04 MB · SSIM 0.794 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.66 MB · SSIM 0.793 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/golf3d/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/golf3d-intro-fast-20261231T081350.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/golf3d-strip.jpg",
+        "engines/3d/apps/golf3d/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/golf3d-intro-master-20261231T130403.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/golf3d-master-strip.jpg",
+        "engines/3d/apps/golf3d/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/golf3d-outro-fast-20261231T154948.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/golf3d-outro-strip.jpg",
+        "engines/3d/apps/golf3d/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/golf3d-transition-fast-20261231T164955.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/golf3d-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.793（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.843（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.794（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.793（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "20/20 项通过 · app v0.22.0 · 载入 636 ms",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-golf3d-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "12/12 项通过 · app v0.22.0",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-golf3d-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 62/62 · AppFeel 8/8 · 矩阵 46/46 · 探针 4/4 · 安全区 3/3 · 运行时 1/1",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-golf3d-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 5 · 待补 0",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-golf3d-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 1191 ms / 首屏 1217 ms · 内联 62 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/golf3d/golf3d-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 512 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-golf3d/test/kernel-golf3d.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/golf3d/assets.manifest.json",
+      "role": "manifest",
+      "note": "71 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/golf3d/golf3d-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-golf3d/test/kernel-golf3d.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "18 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-garden-fairway.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-island-fairway.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-space-fairway.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-garden-rail.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-island-rail.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-space-rail.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-garden-ground.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-island-ground.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-space-ground.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-garden-sand.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-island-sand.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-space-sand.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-art-garden.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-art-island.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/tex-golf3d-art-space.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/golf3d/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/golf3d/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 79 文件"
+    },
+    {
+      "path": "engines/3d/examples/golf3d/golf3d-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 81 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-golf3d-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-golf3d-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-golf3d-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-golf3d-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

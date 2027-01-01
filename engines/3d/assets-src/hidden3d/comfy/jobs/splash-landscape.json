@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "76e55e9d-c26a-4076-ae28-d12e437f6dd5",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 10411,
+  "promptText": "横屏游戏启动画面：三座精致的立体微缩房间剖面并排陈列在深色展台上——左侧月光魔法阁楼、中间暖金灯光玩具店、右侧青蓝海底观景舱，每个房间里都藏满精致小物件，金色放大镜悬浮在前景，电影级光影，3D渲染质感，宽银幕构图，高细节，高完成度，无文字，无人物。",
+  "overrides": {
+    "5": {
+      "text": "横屏游戏启动画面：三座精致的立体微缩房间剖面并排陈列在深色展台上——左侧月光魔法阁楼、中间暖金灯光玩具店、右侧青蓝海底观景舱，每个房间里都藏满精致小物件，金色放大镜悬浮在前景，电影级光影，3D渲染质感，宽银幕构图，高细节，高完成度，无文字，无人物。"
+    },
+    "7": {
+      "width": 1536,
+      "height": 1024
+    },
+    "8": {
+      "seed": 10411
+    },
+    "10": {
+      "filename_prefix": "hidden3d/splash-landscape"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-landscape_00001_.png",
+    "subfolder": "hidden3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\textures\\splash-landscape.png",
+  "bytes": 1767287,
+  "queueWaitAndRunMs": 6177,
+  "polls": 7,
+  "totalMs": 6235,
+  "wallMs": 6298,
+  "statsFile": null
+}

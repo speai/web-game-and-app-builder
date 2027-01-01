@@ -1,0 +1,154 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\blender\\crystal-ball.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\models\\crystal-ball.glb",
+  "bytes": 84640,
+  "elapsedMs": 364.0,
+  "scene": "Scene",
+  "objectCount": 15,
+  "objectsByType": {
+    "MESH": 15
+  },
+  "meshes": [
+    {
+      "name": "Base",
+      "vertices": 120,
+      "triangles": 236,
+      "materials": [
+        "Mahogany"
+      ]
+    },
+    {
+      "name": "BaseRim",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Claw0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "ClawTip0",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowViolet"
+      ]
+    },
+    {
+      "name": "Claw1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "ClawTip1",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowViolet"
+      ]
+    },
+    {
+      "name": "Claw2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "ClawTip2",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowViolet"
+      ]
+    },
+    {
+      "name": "Ball",
+      "vertices": 288,
+      "triangles": 572,
+      "materials": [
+        "GlowViolet"
+      ]
+    },
+    {
+      "name": "Core",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowPink"
+      ]
+    },
+    {
+      "name": "Band",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "Glass"
+      ]
+    },
+    {
+      "name": "Spark0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GlowPink"
+      ]
+    },
+    {
+      "name": "Spark1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GlowPink"
+      ]
+    },
+    {
+      "name": "Spark2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GlowPink"
+      ]
+    },
+    {
+      "name": "Spark3",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GlowPink"
+      ]
+    }
+  ],
+  "totalVertices": 1248,
+  "totalTriangles": 2440,
+  "materials": [
+    "Glass",
+    "GlowPink",
+    "GlowViolet",
+    "Gold",
+    "Mahogany"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\blender\\target-ring.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hoops\\public\\assets\\models\\target-ring.glb",
+  "bytes": 39044,
+  "elapsedMs": 350.9,
+  "scene": "HP_target-ring",
+  "objectCount": 2,
+  "objectsByType": {
+    "MESH": 2
+  },
+  "meshes": [
+    {
+      "name": "TargetRing_grp",
+      "vertices": 384,
+      "triangles": 720,
+      "materials": [
+        "TargetRing"
+      ]
+    },
+    {
+      "name": "TargetGlow_grp",
+      "vertices": 224,
+      "triangles": 444,
+      "materials": [
+        "TargetGlow"
+      ]
+    }
+  ],
+  "totalVertices": 608,
+  "totalTriangles": 1164,
+  "materials": [
+    "TargetGlow",
+    "TargetRing"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

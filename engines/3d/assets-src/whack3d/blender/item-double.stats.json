@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\blender\\item-double.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\whack3d\\public\\assets\\models\\item-double.glb",
+  "bytes": 7480,
+  "elapsedMs": 336.8,
+  "scene": "WK_item-double",
+  "objectCount": 2,
+  "objectsByType": {
+    "MESH": 2
+  },
+  "meshes": [
+    {
+      "name": "DoubleStarBig",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "PickupGold"
+      ]
+    },
+    {
+      "name": "ItemGold_grp",
+      "vertices": 40,
+      "triangles": 72,
+      "materials": [
+        "ItemGold"
+      ]
+    }
+  ],
+  "totalVertices": 60,
+  "totalTriangles": 108,
+  "materials": [
+    "ItemGold",
+    "PickupGold"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

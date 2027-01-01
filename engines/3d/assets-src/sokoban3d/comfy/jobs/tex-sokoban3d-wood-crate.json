@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "2962d4ab-1f87-446e-9ed1-f72652260396",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3602,
+  "promptText": "正方形游戏材质贴图：浅松木条横向拼接的箱板正面，每条木板有清晰木纹、圆铜钉和轻微磨损的边角，板间深色缝隙，暖色柔光，正交平面，光照均匀，高级手绘 PBR 材质，无文字。",
+  "overrides": {
+    "5": {
+      "text": "正方形游戏材质贴图：浅松木条横向拼接的箱板正面，每条木板有清晰木纹、圆铜钉和轻微磨损的边角，板间深色缝隙，暖色柔光，正交平面，光照均匀，高级手绘 PBR 材质，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3602
+    },
+    "10": {
+      "filename_prefix": "games3d/sokoban3d/tex-wood-crate"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-wood-crate_00002_.png",
+    "subfolder": "games3d\\sokoban3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\textures\\tex-sokoban3d-wood-crate.png",
+  "bytes": 948548,
+  "queueWaitAndRunMs": 4104,
+  "polls": 5,
+  "totalMs": 4150,
+  "wallMs": 4214,
+  "statsFile": null
+}

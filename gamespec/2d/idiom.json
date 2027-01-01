@@ -1,0 +1,447 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:idiom",
+  "engine": "2d",
+  "slug": "idiom",
+  "title": "猜成语",
+  "titleEn": "Idiom Quiz",
+  "category": {
+    "id": "quiz",
+    "label": "问答知识"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.240Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "看释义四选一猜成语：60 个常用成语分三档题库，可选首字提示，每局 10 / 15 / 20 题。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1222737
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:rogue3d:bgm-library-secrets（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:idiom:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id idiom · 内核 kernel-idiom · 3 项可调玩法 · 特性：三档题库 · 60 个成语 / 首字提示可开关 / 连对计分 · 历史最佳",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:idiom:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/quiz-idiom/game.config.json",
+          "bytes": 532,
+          "sha256": "ab5a5cd2434dcabc177a76b5b4e87e93de2019d5c2e4b03e908c403f3a9a0e3f"
+        },
+        {
+          "path": "engines/2d/apps/quiz-idiom/package.json",
+          "bytes": 365,
+          "sha256": "ce434c022e2bec186da7b3e4dbf0d0fe5646a143da7fb37ed1f2fa5f70295121"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 quiz-idiom · 默认主题 sakura · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/quiz-idiom/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:idiom:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-idiom",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-idiom/src/idioms.ts",
+          "bytes": 4877,
+          "sha256": "042ea661ea05e3726801ffe0174c3a600c19ee019c59aa05dee85a39f4a1ca8a"
+        },
+        {
+          "path": "engines/2d/packages/kernel-idiom/src/index.ts",
+          "bytes": 409,
+          "sha256": "47b64e1f29422a016a79dc1bedab6128f00275d93ac417271b10f088878e2817"
+        },
+        {
+          "path": "engines/2d/packages/kernel-idiom/src/kernel.ts",
+          "bytes": 4700,
+          "sha256": "687fc35fc84880c155c78420fcbde4519de6195fa3b46a869f901fdd0b7864cd"
+        },
+        {
+          "path": "engines/2d/packages/kernel-idiom/src/types.ts",
+          "bytes": 1601,
+          "sha256": "1184359594364a507f0e0372f94631cd9680220e647310e8751c4d69a9fb99d4"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "4 个源文件 · 单测 1 个文件 / 158 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-idiom/test/kernel-idiom.test.ts"
+      ]
+    },
+    {
+      "id": "2d:idiom:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/quiz-idiom/index.html",
+          "bytes": 923,
+          "sha256": "da3b7bf21df45a6c147ba9e2e1588cb771bf2bb5fc6c470bf922232a7ab33626"
+        },
+        {
+          "path": "engines/2d/apps/quiz-idiom/src/boot.ts",
+          "bytes": 7128,
+          "sha256": "9230a9abf5dc32b29bed85935f4c35755b258b1aec43a8c838979ec18594d7ed"
+        },
+        {
+          "path": "engines/2d/apps/quiz-idiom/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/quiz-idiom/src/main.ts",
+          "bytes": 582,
+          "sha256": "f5c1e2be73f793e49c8f9437dab693f586117c55e5b002575ba66dcff05359d8"
+        },
+        {
+          "path": "engines/2d/apps/quiz-idiom/src/runtime.ts",
+          "bytes": 2623,
+          "sha256": "179b193c4564c384f8b08b65e0eb632ff91b0426cb2886406fd4854acf424e9e"
+        },
+        {
+          "path": "engines/2d/apps/quiz-idiom/src/shell.ts",
+          "bytes": 2238,
+          "sha256": "cac68a2d5fdb24ed25abf8e98c8e9b28d8d91d5bd77a81283beebd81edf4b537"
+        },
+        {
+          "path": "engines/2d/apps/quiz-idiom/src/style.css",
+          "bytes": 6710,
+          "sha256": "0f13523f11813883265e6815ef2a70af6b1b42c69e50503272822e907cf63ae4"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/quiz-idiom@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/quiz-idiom/package.json"
+      ]
+    },
+    {
+      "id": "2d:idiom:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/idiom.js",
+          "bytes": 67485,
+          "sha256": "b0a78a3f47ca0858e6a3b31a3a44e7e06b65e6035074bbf8599dad349bb6f46d"
+        },
+        {
+          "path": "engines/2d/examples/idiom-sakura-15-hint.html",
+          "bytes": 69482,
+          "sha256": "2f3ca956a97a2b950a4dfbec202d816d8effd94918271a5af6fcd91746f2f4a3"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 65.9 KB · 示例 67.9 KB（idiom-sakura-15-hint.html）",
+      "evidence": [
+        "engines/2d/examples/idiom-sakura-15-hint.html"
+      ]
+    },
+    {
+      "id": "2d:idiom:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20261452,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/idiom/keyart.webp",
+          "bytes": 46418,
+          "sha256": "94848f5f92eb63cac7bc857e2b38cbac5b4c857e943cd22f6f5a1475610f545f"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（45.3 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/idiom/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:idiom:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:rogue3d:bgm-library-secrets）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Arcane library mystery， plucked harpsichord， pizzicato upright bass， mysterious celesta and glockenspiel， soft ticking percussion， curious stealthy dungeon exploration， detailed intimate mix， seamless loop. BPM 96. Key E minor. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123155,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/bgm-library-secrets.mp3",
+          "bytes": 1161415,
+          "sha256": "e0f3090bf196c46988915b2ecc911cd6e3d3db43fffbdd6c1027bec8250c54dc"
+        },
+        {
+          "path": "library/2d/bgm-loops/rogue3d__bgm-library-secrets.mp3",
+          "bytes": 1062364,
+          "sha256": "fdef6b4e767e726cb5d0e48e42b523fd0832d5c47a5ec4bcb625cbfbf7be7eb4",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.35s–55.35s，2s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:rogue3d:bgm-library-secrets（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.35s–55.35s + 2s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1037.5 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/rogue3d/public/assets/audio/bgm-library-secrets.mp3",
+        "library/2d/bgm-loops/rogue3d__bgm-library-secrets.mp3"
+      ]
+    },
+    {
+      "id": "2d:idiom:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：明亮纸感底纹，浅米色纸面上清晰的淡蓝横线、小星芒与彩色铅笔短线组成规则重复图案，色彩柔和清晰可辨。淡淡的横线纸纹、细小星芒与铅笔短线平铺，四边连续，整体均匀。平铺单元大小均匀、重复节奏清晰可见，色彩明快但不过分抢眼、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20277661,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/idiom/texture.webp",
+          "bytes": 14904,
+          "sha256": "379be0ad9e1356fc32a7e24fef2b938e3c3cf522df1258b80cfd95cab3859cac"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（14.6 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/idiom/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 158 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-idiom/test/kernel-idiom.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "idiom-sakura-15-hint.html 存在 · 69,482 B · sha256 2f3ca956a97a…",
+      "evidence": "engines/2d/examples/idiom-sakura-15-hint.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=idiom 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/quiz-idiom/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-idiom/test/kernel-idiom.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/idiom.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/idiom-sakura-15-hint.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

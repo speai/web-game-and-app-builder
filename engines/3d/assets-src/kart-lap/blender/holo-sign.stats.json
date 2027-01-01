@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\blender\\holo-sign.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\models\\holo-sign.glb",
+  "bytes": 18556,
+  "elapsedMs": 372.5,
+  "scene": "Scene",
+  "objectCount": 6,
+  "objectsByType": {
+    "MESH": 6
+  },
+  "meshes": [
+    {
+      "name": "Pole",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "MetalDark"
+      ]
+    },
+    {
+      "name": "Board",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Banner"
+      ]
+    },
+    {
+      "name": "FrameTop",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "NeonCyan"
+      ]
+    },
+    {
+      "name": "FrameBot",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "NeonPink"
+      ]
+    },
+    {
+      "name": "FrameL",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "NeonPurple"
+      ]
+    },
+    {
+      "name": "FrameR",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "NeonPurple"
+      ]
+    }
+  ],
+  "totalVertices": 108,
+  "totalTriangles": 192,
+  "materials": [
+    "Banner",
+    "MetalDark",
+    "NeonCyan",
+    "NeonPink",
+    "NeonPurple"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

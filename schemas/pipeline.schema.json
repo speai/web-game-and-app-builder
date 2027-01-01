@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://specforge.local/schemas/pipeline.schema.json",
+  "title": "SpecForge GameSpec（制作档案）",
+  "description": "跨引擎通用的制作档案：只汇总仓库里已有的事实（manifest / ledger / briefs / probes / tests / docs），没有记录的一律留 null 或标 unverified / missing，不编造提示词、耗时与通过状态。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "engine",
+    "slug",
+    "title",
+    "version",
+    "engineVersion",
+    "generatedAt",
+    "generatedBy",
+    "summary",
+    "stats",
+    "licenseSummary",
+    "nodes",
+    "gates",
+    "unverified",
+    "sources"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+:[a-z0-9-]+$" },
+    "engine": { "enum": ["2d", "3d"] },
+    "slug": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "titleEn": { "type": "string" },
+    "category": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label"],
+      "properties": {
+        "id": { "type": "string" },
+        "label": { "type": "string" },
+        "labelEn": { "type": "string" }
+      }
+    },
+    "version": { "type": "string", "minLength": 1 },
+    "engineVersion": { "type": "string", "minLength": 1 },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "generatedBy": { "type": "string" },
+    "summary": { "type": "string" },
+    "stats": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nodes", "verified", "unverified", "missing", "gates", "gatesPassed", "gatesFailed", "assets", "assetsBytes"],
+      "properties": {
+        "nodes": { "type": "integer", "minimum": 1 },
+        "verified": { "type": "integer", "minimum": 0 },
+        "unverified": { "type": "integer", "minimum": 0 },
+        "missing": { "type": "integer", "minimum": 0 },
+        "gates": { "type": "integer", "minimum": 0 },
+        "gatesPassed": { "type": "integer", "minimum": 0 },
+        "gatesFailed": { "type": "integer", "minimum": 0 },
+        "assets": { "type": "integer", "minimum": 0 },
+        "assetsBytes": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "licenseSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code", "assets", "models", "outbound"],
+      "properties": {
+        "code": { "type": "string" },
+        "assets": { "type": "string" },
+        "models": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["token", "name", "license", "decision"],
+            "properties": {
+              "token": { "type": "string" },
+              "name": { "type": "string" },
+              "license": { "type": "string" },
+              "decision": { "enum": ["approved", "rejected", "unverified"] },
+              "commercialUse": { "type": "string" },
+              "outputTerms": { "type": "string" },
+              "source": { "type": "string" }
+            }
+          }
+        },
+        "outbound": { "type": "string" }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/node" }
+    },
+    "gates": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/gate" }
+    },
+    "unverified": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "role"],
+        "properties": {
+          "path": { "type": "string" },
+          "role": {
+            "enum": ["catalog", "manifest", "ledger", "brief", "master", "job", "probe", "example", "bundle", "doc", "test", "source", "config"]
+          },
+          "note": { "type": "string" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "fileRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path"],
+      "properties": {
+        "path": { "type": "string", "minLength": 1 },
+        "bytes": { "type": "integer", "minimum": 0 },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "label": { "type": "string" },
+        "note": { "type": "string" }
+      }
+    },
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "stage", "title", "tool", "status", "outputs", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "stage": {
+          "enum": ["brief", "spec", "kernel", "model", "texture", "audio", "video", "assembly", "adapt", "export", "gate", "doc"]
+        },
+        "title": { "type": "string", "minLength": 1 },
+        "tool": { "type": ["string", "null"] },
+        "model": { "type": ["string", "null"] },
+        "prompt": { "type": ["string", "null"] },
+        "seed": { "type": ["integer", "string", "null"] },
+        "inputs": { "type": "array", "items": { "type": "string" } },
+        "outputs": { "type": "array", "items": { "$ref": "#/$defs/fileRef" } },
+        "durationMs": { "type": ["number", "null"] },
+        "status": { "enum": ["verified", "unverified", "missing"] },
+        "license": { "type": ["string", "null"] },
+        "note": { "type": ["string", "null"] },
+        "evidence": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "kind", "status", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "kind": { "enum": ["unit", "probe", "budget", "e2e", "audit", "example", "manual"] },
+        "status": { "enum": ["pass", "fail", "unknown", "missing"] },
+        "detail": { "type": "string" },
+        "date": { "type": "string" },
+        "evidence": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

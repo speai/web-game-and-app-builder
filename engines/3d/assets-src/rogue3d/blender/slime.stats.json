@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\slime.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\slime.glb",
+  "bytes": 94148,
+  "elapsedMs": 354.0,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "slime",
+      "vertices": 1556,
+      "triangles": 3072,
+      "materials": [
+        "R_Slime",
+        "R_GlowGreen",
+        "R_Black",
+        "R_IceWhite"
+      ]
+    }
+  ],
+  "totalVertices": 1556,
+  "totalTriangles": 3072,
+  "materials": [
+    "R_Black",
+    "R_GlowGreen",
+    "R_IceWhite",
+    "R_Slime"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

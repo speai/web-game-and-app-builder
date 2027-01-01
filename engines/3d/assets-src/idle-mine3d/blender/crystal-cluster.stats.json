@@ -1,0 +1,110 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\blender\\crystal-cluster.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\models\\crystal-cluster.glb",
+  "bytes": 46000,
+  "elapsedMs": 363.1,
+  "scene": "Scene",
+  "objectCount": 9,
+  "objectsByType": {
+    "MESH": 9
+  },
+  "meshes": [
+    {
+      "name": "Base",
+      "vertices": 84,
+      "triangles": 140,
+      "materials": [
+        "RockDark",
+        "Rock",
+        "RockDeep"
+      ]
+    },
+    {
+      "name": "Giant0",
+      "vertices": 13,
+      "triangles": 22,
+      "materials": [
+        "CrystalCyan"
+      ]
+    },
+    {
+      "name": "Giant1",
+      "vertices": 13,
+      "triangles": 22,
+      "materials": [
+        "CrystalViolet"
+      ]
+    },
+    {
+      "name": "Giant2",
+      "vertices": 13,
+      "triangles": 22,
+      "materials": [
+        "CrystalBlue"
+      ]
+    },
+    {
+      "name": "Giant3",
+      "vertices": 13,
+      "triangles": 22,
+      "materials": [
+        "CrystalViolet"
+      ]
+    },
+    {
+      "name": "Giant4",
+      "vertices": 13,
+      "triangles": 22,
+      "materials": [
+        "CrystalCyan"
+      ]
+    },
+    {
+      "name": "Giant5",
+      "vertices": 13,
+      "triangles": 22,
+      "materials": [
+        "CrystalBlue"
+      ]
+    },
+    {
+      "name": "Giant6",
+      "vertices": 13,
+      "triangles": 22,
+      "materials": [
+        "CrystalCyan"
+      ]
+    },
+    {
+      "name": "Rubble",
+      "vertices": 72,
+      "triangles": 120,
+      "materials": [
+        "Rock",
+        "RockDark"
+      ]
+    }
+  ],
+  "totalVertices": 247,
+  "totalTriangles": 414,
+  "materials": [
+    "CrystalBlue",
+    "CrystalCyan",
+    "CrystalViolet",
+    "Rock",
+    "RockDark",
+    "RockDeep"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

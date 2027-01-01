@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\blender\\platform-night.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hop-platform\\public\\assets\\models\\platform-night.glb",
+  "bytes": 456116,
+  "elapsedMs": 352.0,
+  "scene": "hop_platform-night",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "PlatformMesh",
+      "vertices": 824,
+      "triangles": 1594,
+      "materials": [
+        "DeckNight",
+        "PlatformObsidian",
+        "PlatformGold",
+        "PlatformStarGlow",
+        "PlatformNebula"
+      ]
+    }
+  ],
+  "totalVertices": 824,
+  "totalTriangles": 1594,
+  "materials": [
+    "DeckNight",
+    "PlatformGold",
+    "PlatformNebula",
+    "PlatformObsidian",
+    "PlatformStarGlow"
+  ],
+  "images": [
+    "tex-hop-platform-night-normal.jpg",
+    "tex-hop-platform-night.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

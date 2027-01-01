@@ -1,0 +1,274 @@
+{
+  "generatedAt": "2026-12-28T10:42:38.984Z",
+  "ok": true,
+  "softWarnings": 0,
+  "pending": 0,
+  "checks": [
+    {
+      "name": "JS gzip（入口 chunk 合计）",
+      "actual": 322449,
+      "soft": 1258291.2,
+      "hard": 1677721.6,
+      "status": "pass",
+      "detail": "index+three gzip=0.31 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）",
+      "unit": "bytes",
+      "display": {
+        "name": "JS gzip（入口 chunk 合计）",
+        "status": "PASS",
+        "actual": "0.31 MB",
+        "soft": "1.20 MB",
+        "hard": "1.60 MB",
+        "detail": "index+three gzip=0.31 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）"
+      }
+    },
+    {
+      "name": "首包（html+css+入口 js，gzip）",
+      "actual": 333623,
+      "soft": 2621440,
+      "hard": 3145728,
+      "status": "pass",
+      "detail": "html 1966B + css 9208B + js 322449B",
+      "unit": "bytes",
+      "display": {
+        "name": "首包（html+css+入口 js，gzip）",
+        "status": "PASS",
+        "actual": "0.32 MB",
+        "soft": "2.50 MB",
+        "hard": "3.00 MB",
+        "detail": "html 1966B + css 9208B + js 322449B"
+      }
+    },
+    {
+      "name": "GLB 模型合计",
+      "actual": 3246360,
+      "soft": 3670016,
+      "hard": 5242880,
+      "status": "pass",
+      "detail": "25 个 GLB",
+      "unit": "bytes",
+      "display": {
+        "name": "GLB 模型合计",
+        "status": "PASS",
+        "actual": "3.10 MB",
+        "soft": "3.50 MB",
+        "hard": "5.00 MB",
+        "detail": "25 个 GLB"
+      }
+    },
+    {
+      "name": "贴图合计",
+      "actual": 843569,
+      "soft": 1572864,
+      "hard": 4718592,
+      "status": "pass",
+      "detail": "9 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）",
+      "unit": "bytes",
+      "display": {
+        "name": "贴图合计",
+        "status": "PASS",
+        "actual": "0.80 MB",
+        "soft": "1.50 MB",
+        "hard": "4.50 MB",
+        "detail": "9 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）"
+      }
+    },
+    {
+      "name": "音频合计",
+      "actual": 1488078,
+      "soft": 2097152,
+      "hard": 3145728,
+      "status": "pass",
+      "detail": "3 首 BGM + 20 个 SFX（程序化合成 mp3）",
+      "unit": "bytes",
+      "display": {
+        "name": "音频合计",
+        "status": "PASS",
+        "actual": "1.42 MB",
+        "soft": "2.00 MB",
+        "hard": "3.00 MB",
+        "detail": "3 首 BGM + 20 个 SFX（程序化合成 mp3）"
+      }
+    },
+    {
+      "name": "UI 图合计（启动屏 + 图标）",
+      "actual": 863958,
+      "soft": 1048576,
+      "hard": 1572864,
+      "status": "pass",
+      "detail": "splash ×2 + icons ×4",
+      "unit": "bytes",
+      "display": {
+        "name": "UI 图合计（启动屏 + 图标）",
+        "status": "PASS",
+        "actual": "0.82 MB",
+        "soft": "1.00 MB",
+        "hard": "1.50 MB",
+        "detail": "splash ×2 + icons ×4"
+      }
+    },
+    {
+      "name": "资产总计",
+      "actual": 6441965,
+      "soft": 10485760,
+      "hard": 12582912,
+      "status": "pass",
+      "detail": "manifest 63 项",
+      "unit": "bytes",
+      "display": {
+        "name": "资产总计",
+        "status": "PASS",
+        "actual": "6.14 MB",
+        "soft": "10.00 MB",
+        "hard": "12.00 MB",
+        "detail": "manifest 63 项"
+      }
+    },
+    {
+      "name": "PWA 套件 zip",
+      "actual": 5140442,
+      "soft": 13631488,
+      "hard": 16777216,
+      "status": "pass",
+      "detail": "examples/sokoban3d/sokoban3d-0.12.0-web.zip",
+      "unit": "bytes",
+      "display": {
+        "name": "PWA 套件 zip",
+        "status": "PASS",
+        "actual": "4.90 MB",
+        "soft": "13.00 MB",
+        "hard": "16.00 MB",
+        "detail": "examples/sokoban3d/sokoban3d-0.12.0-web.zip"
+      }
+    },
+    {
+      "name": "单文件 HTML",
+      "actual": 10147716,
+      "soft": 15728640,
+      "hard": 20971520,
+      "status": "pass",
+      "detail": "examples/sokoban3d/sokoban3d-0.12.0-single.html",
+      "unit": "bytes",
+      "display": {
+        "name": "单文件 HTML",
+        "status": "PASS",
+        "actual": "9.68 MB",
+        "soft": "15.00 MB",
+        "hard": "20.00 MB",
+        "detail": "examples/sokoban3d/sokoban3d-0.12.0-single.html"
+      }
+    },
+    {
+      "name": "draw calls 峰值",
+      "actual": 80,
+      "soft": 140,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-28-sokoban3d-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "draw calls 峰值",
+        "status": "PASS",
+        "actual": "80",
+        "soft": "140",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-28-sokoban3d-smoke.json"
+      }
+    },
+    {
+      "name": "三角面峰值",
+      "actual": 48302,
+      "soft": 320000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-28-sokoban3d-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "三角面峰值",
+        "status": "PASS",
+        "actual": "48,302",
+        "soft": "320,000",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-28-sokoban3d-smoke.json"
+      }
+    },
+    {
+      "name": "显存占用（估算）",
+      "actual": 120,
+      "soft": 256,
+      "hard": null,
+      "status": "pass",
+      "detail": "textures=33 geometries=107（粗估 2.5MB/贴图 + 0.35MB/几何）",
+      "unit": "MB-est",
+      "display": {
+        "name": "显存占用（估算）",
+        "status": "PASS",
+        "actual": "120 MB(est)",
+        "soft": "256",
+        "hard": "n/a",
+        "detail": "textures=33 geometries=107（粗估 2.5MB/贴图 + 0.35MB/几何）"
+      }
+    },
+    {
+      "name": "加载耗时（navigate → ready）",
+      "actual": 639,
+      "soft": 5000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-28-sokoban3d-smoke.json",
+      "unit": "ms",
+      "display": {
+        "name": "加载耗时（navigate → ready）",
+        "status": "PASS",
+        "actual": "639 ms",
+        "soft": "5000 ms",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-28-sokoban3d-smoke.json"
+      }
+    }
+  ],
+  "build": {
+    "entryJs": [
+      {
+        "file": "assets/index-Bf0dUFJo.js",
+        "bytes": 461054,
+        "gzip": 172855
+      },
+      {
+        "file": "assets/three-DYFWEeXo.js",
+        "bytes": 593895,
+        "gzip": 147752
+      },
+      {
+        "file": "game-config.js",
+        "bytes": 225,
+        "gzip": 241
+      },
+      {
+        "file": "sw.js",
+        "bytes": 3608,
+        "gzip": 1601
+      }
+    ],
+    "lazyJs": [
+      {
+        "file": "assets/basis_transcoder-o4Hde_L7.js",
+        "bytes": 57529,
+        "gzip": 15169
+      }
+    ],
+    "cssBytes": 43814,
+    "cssGzip": 9208,
+    "htmlBytes": 4266,
+    "htmlGzip": 1966,
+    "distTotalBytes": 8140747,
+    "pwaZip": {
+      "file": "examples/sokoban3d/sokoban3d-0.12.0-web.zip",
+      "bytes": 5140442
+    },
+    "singleHtml": {
+      "file": "examples/sokoban3d/sokoban3d-0.12.0-single.html",
+      "bytes": 10147716
+    }
+  },
+  "probe": "docs/probes/2026-12-28-sokoban3d-smoke.json"
+}

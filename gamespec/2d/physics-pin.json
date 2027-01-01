@@ -1,0 +1,401 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:physics-pin",
+  "engine": "2d",
+  "slug": "physics-pin",
+  "title": "拔针解谜",
+  "titleEn": "Pull the Pin",
+  "category": {
+    "id": "puzzle",
+    "label": "网格益智"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.470Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "轻点插销，彩球便沿着斜导板滑进同色槽位：留住导板、拔掉挡路的横杆，让每颗球各归其位。三个关卡包各三关，双槽与三槽两种布局，拔得越省星越多，三颗心用完结束挑战。",
+  "stats": {
+    "nodes": 7,
+    "verified": 7,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 2,
+    "assetsBytes": 1168011
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L1 循环 BGM：跨引擎复用 3d:sokoban3d:bgm-cabin（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:physics-pin:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id physics-pin · 内核 kernel-physics-pin · 2 项可调玩法 · 特性：三关包（齿轮工坊 / 暖阳花园 / 星港舱室）× 双槽 / 三槽 / 圆刚体 + 静态线段碰撞物理 · 悬停高亮与「导板别拔」防误触提示 / 拔针计步评星 + 三心容错 + 最佳得分保存 · Canvas 程序化绘制",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:physics-pin:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/physics-pin/game.config.json",
+          "bytes": 680,
+          "sha256": "9e9909e6f8a9815819511a5a4d9eae684d4f38eee3f368b56403dda679f43433"
+        },
+        {
+          "path": "engines/2d/apps/physics-pin/package.json",
+          "bytes": 427,
+          "sha256": "878f5b273594a7c9e2c982af1a3c838d9a63c639d75dd54ccd51d79b075b56f0"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 physics-pin · 默认主题 cream · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/physics-pin/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:physics-pin:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-physics-pin",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-physics-pin/src/index.ts",
+          "bytes": 20950,
+          "sha256": "5a2b018aa9aa2bd923dd47774b8b411c7b1d816b5ff0dd3896252bca9c57f75e"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 174 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-physics-pin/test/physics-pin.test.ts"
+      ]
+    },
+    {
+      "id": "2d:physics-pin:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/physics-pin/index.html",
+          "bytes": 967,
+          "sha256": "ce969cf33a1e0637aee78377416fa44b5f4521e9f50e44738e3c9125c15c549c"
+        },
+        {
+          "path": "engines/2d/apps/physics-pin/src/boot.ts",
+          "bytes": 47315,
+          "sha256": "1304afac7d3662c7182c102438dbb5de86d9d2abdeb9b6f72c61222920d9412b"
+        },
+        {
+          "path": "engines/2d/apps/physics-pin/src/css.d.ts",
+          "bytes": 78,
+          "sha256": "f7455d5b3585cfe6157b4325d5e9364794b5e893fc7cc60d64b4ba5eb5389d13"
+        },
+        {
+          "path": "engines/2d/apps/physics-pin/src/main.ts",
+          "bytes": 616,
+          "sha256": "7121eb31fc34239a3a8ecee647ee87170e8fe6c3c2a50a2875952ce98fa0988f"
+        },
+        {
+          "path": "engines/2d/apps/physics-pin/src/runtime.ts",
+          "bytes": 2765,
+          "sha256": "b7b26711402c985edb7f656c3ad22f75ce2619c236b2d84bdb0b049c18146cfe"
+        },
+        {
+          "path": "engines/2d/apps/physics-pin/src/shell.ts",
+          "bytes": 2258,
+          "sha256": "75559d2b6d96f8812b454bfe2a3df02ec5384b0907e057a8d51f7f0e3d79f2ce"
+        },
+        {
+          "path": "engines/2d/apps/physics-pin/src/style.css",
+          "bytes": 1809,
+          "sha256": "38b0bdabca3c0f69a504c4c64fbd9cc8c1c187b726322083091735c599991eb9"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/physics-pin@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/physics-pin/package.json"
+      ]
+    },
+    {
+      "id": "2d:physics-pin:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/physics-pin.js",
+          "bytes": 95118,
+          "sha256": "81e69787063489df1ca03b2bb550f818185b1b91216c4125f5226754e9d8eb62"
+        },
+        {
+          "path": "engines/2d/examples/physics-pin-cream-garden-three.html",
+          "bytes": 97223,
+          "sha256": "6f5536b1a6364c1aa537d2827e87020ee323a8a55b7aa7f7376b6e5ffccaea9b"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 92.9 KB · 示例 94.9 KB（physics-pin-cream-garden-three.html）",
+      "evidence": [
+        "engines/2d/examples/physics-pin-cream-garden-three.html"
+      ]
+    },
+    {
+      "id": "2d:physics-pin:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20263101,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/physics-pin/keyart.webp",
+          "bytes": 6602,
+          "sha256": "eecdb7996b178650e620e437bae00251bea0e318cf6b5b652fe2890878fbf399"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（6.4 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/physics-pin/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:physics-pin:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:sokoban3d:bgm-cabin）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Cozy wooden cabin puzzle music， warm acoustic guitar， soft piano melody， upright bass， gentle brushed percussion， calm thoughtful fireside mood， natural intimate mix， seamless loop. BPM 92. Key G major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123142,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/bgm/bgm-cabin.mp3",
+          "bytes": 1161409,
+          "sha256": "db7d2135c05e52d2da2264f9c1671d41a5e18bf619532a15d79c5cfdd5928268"
+        },
+        {
+          "path": "library/2d/bgm-loops/sokoban3d__bgm-cabin.mp3",
+          "bytes": 1003252,
+          "sha256": "5cfa706912e62a2c5b71f1f62cd366eecb92f283674f0ea393b52810e220bbc2",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.15s–52.45s，2.25s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:sokoban3d:bgm-cabin（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.15s–52.45s + 2.25s 等功率交叠 + 首尾 4ms 抗毛刺微坡，979.7 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/sokoban3d/public/assets/audio/bgm/bgm-cabin.mp3",
+        "library/2d/bgm-loops/sokoban3d__bgm-cabin.mp3"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 174 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-physics-pin/test/physics-pin.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "physics-pin-cream-garden-three.html 存在 · 97,223 B · sha256 6f5536b1a636…",
+      "evidence": "engines/2d/examples/physics-pin-cream-garden-three.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹按计划不加（puzzle 网格拼图品类）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=physics-pin 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/physics-pin/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-physics-pin/test/physics-pin.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/physics-pin.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/physics-pin-cream-garden-three.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    }
+  ]
+}

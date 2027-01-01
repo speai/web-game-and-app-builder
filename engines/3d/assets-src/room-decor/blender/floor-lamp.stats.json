@@ -1,0 +1,88 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\floor-lamp.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\floor-lamp.glb",
+  "bytes": 37568,
+  "elapsedMs": 360.2,
+  "scene": "Scene",
+  "objectCount": 7,
+  "objectsByType": {
+    "MESH": 7
+  },
+  "meshes": [
+    {
+      "name": "Base",
+      "vertices": 144,
+      "triangles": 284,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Pole",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "ArcA",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "ArcB",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Shade",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "ShadeRim",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "Bulb",
+      "vertices": 128,
+      "triangles": 252,
+      "materials": [
+        "Glow"
+      ]
+    }
+  ],
+  "totalVertices": 528,
+  "totalTriangles": 1032,
+  "materials": [
+    "Glow",
+    "Metal",
+    "Palette"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

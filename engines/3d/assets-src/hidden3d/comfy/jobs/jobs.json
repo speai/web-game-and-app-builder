@@ -1,0 +1,234 @@
+{
+  "note": "hidden3d 找物房间（Find It 3D）ComfyUI 出图任务清单（3 张场景壁画 + 3 张可平铺墙纸 + 3 张可平铺地板 + 图标母版 + 2 张启动屏 = 12 张）。全部共用 z-image-hidden3d.json（z_image_turbo_int8_convrot + qwen_3_4b + ae，均为 docs/data/model-licenses.csv 已批准宽松许可模型，可完全免费商用、输出无使用限制；禁用 FLUX dev / FLUX.2 klein 9B / Qwen-Image-2.1）。",
+  "workflow": "assets-src/hidden3d/comfy/workflows/z-image-hidden3d.json",
+  "jobs": [
+    {
+      "id": "tex-hidden-attic-mural",
+      "ok": true,
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-attic-mural.png",
+      "seed": 10301,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/hidden3d/comfy/workflows/z-image-hidden3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "attic 场景菜单背景壁画 / 场景卡",
+      "bytes": 761271,
+      "wallMs": 2625,
+      "completedAt": "2026-12-30T08:24:03.196Z",
+      "serverRunMs": 2426
+    },
+    {
+      "id": "tex-hidden-toys-mural",
+      "ok": true,
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-toys-mural.png",
+      "seed": 10311,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/hidden3d/comfy/workflows/z-image-hidden3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "toys 场景菜单背景壁画 / 场景卡",
+      "bytes": 663930,
+      "wallMs": 2248,
+      "completedAt": "2026-12-30T08:24:05.445Z",
+      "serverRunMs": 2058
+    },
+    {
+      "id": "tex-hidden-sub-mural",
+      "ok": true,
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-sub-mural.png",
+      "seed": 10321,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/hidden3d/comfy/workflows/z-image-hidden3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "sub 场景菜单背景壁画 / 场景卡",
+      "bytes": 758922,
+      "wallMs": 2250,
+      "completedAt": "2026-12-30T08:24:07.697Z",
+      "serverRunMs": 2061
+    },
+    {
+      "id": "tex-hidden-attic-wall",
+      "ok": true,
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-attic-wall.png",
+      "seed": 10331,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hidden3d/comfy/workflows/z-image-hidden3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "attic-shell 墙面基色贴图（可平铺，派生法线）",
+      "bytes": 1504975,
+      "wallMs": 4260,
+      "completedAt": "2026-12-30T08:24:11.957Z",
+      "serverRunMs": 4089
+    },
+    {
+      "id": "tex-hidden-toys-wall",
+      "ok": true,
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-toys-wall.png",
+      "seed": 10341,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hidden3d/comfy/workflows/z-image-hidden3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "toys-shell 墙面基色贴图（可平铺，派生法线）",
+      "bytes": 1160815,
+      "wallMs": 4261,
+      "completedAt": "2026-12-30T08:24:16.219Z",
+      "serverRunMs": 4085
+    },
+    {
+      "id": "tex-hidden-sub-wall",
+      "ok": true,
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-sub-wall.png",
+      "seed": 10351,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hidden3d/comfy/workflows/z-image-hidden3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "sub-shell 墙面基色贴图（可平铺，派生法线）",
+      "bytes": 1454803,
+      "wallMs": 4300,
+      "completedAt": "2026-12-30T08:24:20.521Z",
+      "serverRunMs": 4117
+    },
+    {
+      "id": "tex-hidden-attic-floor",
+      "ok": true,
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-attic-floor.png",
+      "seed": 10361,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hidden3d/comfy/workflows/z-image-hidden3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "attic-shell 地板基色贴图（可平铺）",
+      "bytes": 1369413,
+      "wallMs": 4302,
+      "completedAt": "2026-12-30T08:24:24.824Z",
+      "serverRunMs": 4124
+    },
+    {
+      "id": "tex-hidden-toys-floor",
+      "ok": true,
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-toys-floor.png",
+      "seed": 10371,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hidden3d/comfy/workflows/z-image-hidden3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "toys-shell 地板基色贴图（可平铺）",
+      "bytes": 1823999,
+      "wallMs": 4267,
+      "completedAt": "2026-12-30T08:24:29.092Z",
+      "serverRunMs": 4070
+    },
+    {
+      "id": "tex-hidden-sub-floor",
+      "ok": true,
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-sub-floor.png",
+      "seed": 10381,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hidden3d/comfy/workflows/z-image-hidden3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "sub-shell 地板基色贴图（可平铺）",
+      "bytes": 2171899,
+      "wallMs": 4296,
+      "completedAt": "2026-12-30T08:24:33.388Z",
+      "serverRunMs": 4109
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "apps/hidden3d/public/assets/textures/icon-master.png",
+      "seed": 10391,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hidden3d/comfy/workflows/z-image-hidden3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "PWA 图标母版（派生 icon-512/192/maskable/apple-touch）",
+      "bytes": 1085930,
+      "wallMs": 4266,
+      "completedAt": "2026-12-30T08:24:37.656Z",
+      "serverRunMs": 4094
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "apps/hidden3d/public/assets/textures/splash-portrait.png",
+      "seed": 10401,
+      "width": 1024,
+      "height": 1536,
+      "workflow": "assets-src/hidden3d/comfy/workflows/z-image-hidden3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "竖屏启动屏（1170×2532 WebP）",
+      "bytes": 1985190,
+      "wallMs": 6376,
+      "completedAt": "2026-12-30T08:24:44.032Z",
+      "serverRunMs": 6181
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "apps/hidden3d/public/assets/textures/splash-landscape.png",
+      "seed": 10411,
+      "width": 1536,
+      "height": 1024,
+      "workflow": "assets-src/hidden3d/comfy/workflows/z-image-hidden3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "横屏启动屏（2532×1170 WebP）",
+      "bytes": 1767287,
+      "wallMs": 6358,
+      "completedAt": "2026-12-30T08:24:50.390Z",
+      "serverRunMs": 6177
+    }
+  ]
+}

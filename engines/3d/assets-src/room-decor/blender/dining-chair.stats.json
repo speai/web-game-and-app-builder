@@ -1,0 +1,95 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\dining-chair.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\dining-chair.glb",
+  "bytes": 35352,
+  "elapsedMs": 367.5,
+  "scene": "Scene",
+  "objectCount": 8,
+  "objectsByType": {
+    "MESH": 8
+  },
+  "meshes": [
+    {
+      "name": "Seat",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "FrontLeg-1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "BackLeg-1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "FrontLeg1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "BackLeg1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "BackRest",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "BackTop",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Stretcher",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "Wood"
+      ]
+    }
+  ],
+  "totalVertices": 264,
+  "totalTriangles": 496,
+  "materials": [
+    "Palette",
+    "Wood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

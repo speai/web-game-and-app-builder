@@ -1,0 +1,96 @@
+{
+  "note": "td3d 立体塔防 ComfyUI 出图任务清单（6 张 1024² 三主题地面/路径基色 + 图标母版 + 2 张启动屏）。所有任务共用 z-image-td3d.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/td3d/comfy/workflows/z-image-td3d.json",
+  "jobs": [
+    {
+      "id": "tex-td3d-grass-ground",
+      "out": "apps/td3d/public/assets/textures/tex-td3d-grass-ground.png",
+      "seed": 6101,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/td3d/tex-grass-ground",
+      "use": "翠风草原地面基色（运行时贴到 TdGround 材质）",
+      "prompt": "正方形四方连续平铺材质贴图：明亮清新的卡通风格翠绿草地，短绒草叶细密均匀，点缀少量三叶草与极小的白色和黄色野花，色调鲜润通透，微缩沙盘质感，平面正交俯视，光照均匀柔和，无高光无阴影，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。"
+    },
+    {
+      "id": "tex-td3d-grass-path",
+      "out": "apps/td3d/public/assets/textures/tex-td3d-grass-path.png",
+      "seed": 6102,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/td3d/tex-grass-path",
+      "use": "翠风草原路径基色（流场路径地砖贴图）",
+      "prompt": "正方形四方连续平铺材质贴图：卡通奇幻风格的古老暖米色石板小路，大小不一的圆角鹅卵石与青石板整齐镶嵌，石缝间夹着少量青苔，表面细腻温润，微缩沙盘质感，平面正交俯视，光照均匀柔和，无高光无阴影，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。"
+    },
+    {
+      "id": "tex-td3d-snow-ground",
+      "out": "apps/td3d/public/assets/textures/tex-td3d-snow-ground.png",
+      "seed": 6103,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/td3d/tex-snow-ground",
+      "use": "霜峰雪原地面基色",
+      "prompt": "正方形四方连续平铺材质贴图：纯净的卡通风格雪原雪地，细腻白雪表面带有柔和的风纹起伏与细小闪烁的冰晶颗粒，淡蓝白冷色调，局部透出浅冰蓝色阴影层次，微缩沙盘质感，平面正交俯视，光照均匀柔和，无高光无硬阴影，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。"
+    },
+    {
+      "id": "tex-td3d-snow-path",
+      "out": "apps/td3d/public/assets/textures/tex-td3d-snow-path.png",
+      "seed": 6104,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/td3d/tex-snow-path",
+      "use": "霜峰雪原路径基色（冰封石板路）",
+      "prompt": "正方形四方连续平铺材质贴图：卡通奇幻风格的冰封蓝灰色石板路，圆角冰蚀石块整齐镶嵌，石缝间填着细碎白雪与淡青色冰晶，表面带柔和的霜花纹理，冷冽清澈，微缩沙盘质感，平面正交俯视，光照均匀柔和，无高光无硬阴影，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。"
+    },
+    {
+      "id": "tex-td3d-lava-ground",
+      "out": "apps/td3d/public/assets/textures/tex-td3d-lava-ground.png",
+      "seed": 6105,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/td3d/tex-lava-ground",
+      "use": "熔心火山地面基色",
+      "prompt": "正方形四方连续平铺材质贴图：卡通奇幻风格的深褐黑色火山玄武岩地面，不规则的暗色冷却岩壳板块，板块裂缝间透出细窄的橙红色熔岩微光，火山灰与焦黑颗粒质感，整体偏暗以衬托路径，微缩沙盘质感，平面正交俯视，光照均匀，无高光，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。"
+    },
+    {
+      "id": "tex-td3d-lava-path",
+      "out": "apps/td3d/public/assets/textures/tex-td3d-lava-path.png",
+      "seed": 6106,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/td3d/tex-lava-path",
+      "use": "熔心火山路径基色（黑曜石熔岩地砖）",
+      "prompt": "正方形四方连续平铺材质贴图：卡通奇幻风格的暗紫灰色黑曜石地砖道路，规整圆角方形与六边形石砖镶嵌，砖缝间流淌细窄明亮的橙黄熔岩发光线条，砖面有轻微火山玻璃反光与余烬斑点，炽热神秘，微缩沙盘质感，平面正交俯视，光照均匀，无高光，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。"
+    },
+    {
+      "id": "icon-master",
+      "out": "assets-src/td3d/comfy/selected/icon-master.png",
+      "seed": 6111,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/td3d/icon-master",
+      "use": "应用图标母版（再由 Pillow 派生 512 / 192 / maskable / apple-touch）",
+      "prompt": "手机游戏应用图标设计：一座闪闪发光的蓝水晶魔法防御塔矗立在翠绿浮空小岛中央，塔顶悬浮金色能量球，前方蜿蜒石板路上有几只圆滚滚的卡通史莱姆与举盾小怪正在进攻，背景是碧蓝天空与淡淡云朵，3D 卡通渲染旗舰手游图标质感，Q 版微缩沙盘，中心构图，色彩鲜明，光影立体，干净醒目，无文字。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "assets-src/td3d/comfy/selected/splash-portrait.png",
+      "seed": 6121,
+      "width": 768,
+      "height": 1664,
+      "prefix": "games3d/td3d/splash-portrait",
+      "use": "竖屏启动屏主视觉（转 WebP 1170×2532）",
+      "prompt": "竖屏手机游戏主视觉插画：三座漂浮在云海之上的奇幻微缩沙盘岛屿纵向层叠——上方是阳光明媚的翠绿草原浮岛，岛上有蓝水晶箭塔与蜿蜒石板路；中间是飘雪的冰峰浮岛与冰晶魔法塔；下方是熔岩流淌的火山浮岛与烈焰炮台；圆滚滚的卡通史莱姆、举盾卫士与幼狼沿路进攻，魔法光芒与飞弹划出弧线；顶部留出大面积干净蓝天渐变用于标题，电影级 3D 卡通渲染，体积光，高细节，史诗塔防氛围，无文字。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "assets-src/td3d/comfy/selected/splash-landscape.png",
+      "seed": 6122,
+      "width": 1664,
+      "height": 768,
+      "prefix": "games3d/td3d/splash-landscape",
+      "use": "横屏启动屏主视觉（转 WebP 2532×1170）",
+      "prompt": "横屏宽幅手机游戏主视觉插画：云海之上三座奇幻微缩沙盘浮岛横向铺开——左侧阳光翠绿草原浮岛配蓝水晶箭塔与石板路，中央冰封雪原浮岛配冰晶塔，右侧熔岩火山浮岛配烈焰炮台与黑曜石路；圆滚滚的卡通史莱姆、举盾卫士、飞行小精灵与远古石泰坦沿路进攻，魔法飞弹与闪电划出弧线；广角电影级构图，3D 卡通渲染，体积光，高细节，史诗塔防氛围，无文字。"
+    }
+  ]
+}

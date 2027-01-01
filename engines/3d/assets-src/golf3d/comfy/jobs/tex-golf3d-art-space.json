@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "dae88727-e3a0-4a19-8ec8-846d50326afa",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 7243,
+  "promptText": "正方形史诗科幻写实 3D 渲染插画：未来轨道太空站上的迷你高尔夫球场，发光青蓝与紫色能量球道悬浮在透明穹顶之下，金属甲板与全息风车障碍，霓虹小旗，穹顶外是壮丽的环形星云与巨大的蔚蓝行星，星际战舰剪影与点点星尘，冷蓝紫色调与高光霓虹对比，电影级广角构图，高端旗舰科幻手游主视觉质感，无文字，无画框。",
+  "overrides": {
+    "5": {
+      "text": "正方形史诗科幻写实 3D 渲染插画：未来轨道太空站上的迷你高尔夫球场，发光青蓝与紫色能量球道悬浮在透明穹顶之下，金属甲板与全息风车障碍，霓虹小旗，穹顶外是壮丽的环形星云与巨大的蔚蓝行星，星际战舰剪影与点点星尘，冷蓝紫色调与高光霓虹对比，电影级广角构图，高端旗舰科幻手游主视觉质感，无文字，无画框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 7243
+    },
+    "10": {
+      "filename_prefix": "games3d/golf3d/art-space"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "art-space_00001_.png",
+    "subfolder": "games3d\\golf3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\textures\\tex-golf3d-art-space.png",
+  "bytes": 1491124,
+  "queueWaitAndRunMs": 4102,
+  "polls": 5,
+  "totalMs": 4157,
+  "wallMs": 4228,
+  "statsFile": null
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "0745512e-e48d-476d-9140-e5ad4485abd3",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 20311,
+  "promptText": "微缩立体桌游冰窖房间全景壁画：俯视等距视角，幽蓝冰晶砌成的霜冻地窖密室，墙壁与地面嵌着半透明冰砖与冰锥，发光冰晶灯与霜雾弥漫，冰封的木桶与宝箱散落角落，中央一扇紫蓝旋涡传送门映在冰面上，冷青色与紫色辉光，精致可爱的方块风格，电影级光影，3D渲染质感，横幅构图，高细节，无文字，无人物。",
+  "overrides": {
+    "5": {
+      "text": "微缩立体桌游冰窖房间全景壁画：俯视等距视角，幽蓝冰晶砌成的霜冻地窖密室，墙壁与地面嵌着半透明冰砖与冰锥，发光冰晶灯与霜雾弥漫，冰封的木桶与宝箱散落角落，中央一扇紫蓝旋涡传送门映在冰面上，冷青色与紫色辉光，精致可爱的方块风格，电影级光影，3D渲染质感，横幅构图，高细节，无文字，无人物。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 512
+    },
+    "8": {
+      "seed": 20311
+    },
+    "10": {
+      "filename_prefix": "rogue3d/ice-mural"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "ice-mural_00001_.png",
+    "subfolder": "rogue3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\textures\\tex-rogue-ice-mural.png",
+  "bytes": 971699,
+  "queueWaitAndRunMs": 2066,
+  "polls": 3,
+  "totalMs": 2127,
+  "wallMs": 2192,
+  "statsFile": null
+}

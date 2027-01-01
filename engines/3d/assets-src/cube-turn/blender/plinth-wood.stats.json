@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\blender\\plinth-wood.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\cube-turn\\public\\assets\\models\\plinth-wood.glb",
+  "bytes": 346968,
+  "elapsedMs": 369.1,
+  "scene": "ct_plinth-wood",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "PlinthWoodMesh",
+      "vertices": 992,
+      "triangles": 1912,
+      "materials": [
+        "WalnutDark",
+        "WoodGrain",
+        "BrassCorner"
+      ]
+    }
+  ],
+  "totalVertices": 992,
+  "totalTriangles": 1912,
+  "materials": [
+    "BrassCorner",
+    "WalnutDark",
+    "WoodGrain"
+  ],
+  "images": [
+    "tex-cube-wood-normal.jpg",
+    "tex-cube-wood.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

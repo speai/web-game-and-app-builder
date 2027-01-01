@@ -1,0 +1,105 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\blender\\cave-post.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\models\\cave-post.glb",
+  "bytes": 36976,
+  "elapsedMs": 358.0,
+  "scene": "Scene",
+  "objectCount": 9,
+  "objectsByType": {
+    "MESH": 9
+  },
+  "meshes": [
+    {
+      "name": "Post",
+      "vertices": 60,
+      "triangles": 116,
+      "materials": [
+        "WoodDark"
+      ]
+    },
+    {
+      "name": "PostCap",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "Ring",
+      "vertices": 84,
+      "triangles": 168,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "Arm",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "ArmBrace",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "WoodDark"
+      ]
+    },
+    {
+      "name": "Chain",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "LampCap",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "LampGlass",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "GlowWarm"
+      ]
+    },
+    {
+      "name": "LampBase",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "IronDark"
+      ]
+    }
+  ],
+  "totalVertices": 340,
+  "totalTriangles": 648,
+  "materials": [
+    "GlowWarm",
+    "IronDark",
+    "Wood",
+    "WoodDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

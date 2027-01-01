@@ -1,0 +1,703 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\blender\\env-space.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\models\\env-space.glb",
+  "bytes": 555140,
+  "elapsedMs": 652.3,
+  "scene": "Scene",
+  "objectCount": 83,
+  "objectsByType": {
+    "MESH": 83
+  },
+  "meshes": [
+    {
+      "name": "PylonBase0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "Pylon0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalDark"
+      ]
+    },
+    {
+      "name": "PylonBand00",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "PylonBand01",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceGlowMagenta"
+      ]
+    },
+    {
+      "name": "PylonBand02",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "PylonCap0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "PylonGem0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "PylonBase1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "Pylon1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalDark"
+      ]
+    },
+    {
+      "name": "PylonBand10",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceGlowMagenta"
+      ]
+    },
+    {
+      "name": "PylonBand11",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "PylonBand12",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceGlowMagenta"
+      ]
+    },
+    {
+      "name": "PylonCap1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "PylonGem1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "SpaceGlowMagenta"
+      ]
+    },
+    {
+      "name": "PylonBase2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "Pylon2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalDark"
+      ]
+    },
+    {
+      "name": "PylonBand20",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "PylonBand21",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceGlowMagenta"
+      ]
+    },
+    {
+      "name": "PylonBand22",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "PylonCap2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "PylonGem2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "PylonBase3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "Pylon3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalDark"
+      ]
+    },
+    {
+      "name": "PylonBand30",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceGlowMagenta"
+      ]
+    },
+    {
+      "name": "PylonBand31",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "PylonBand32",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceGlowMagenta"
+      ]
+    },
+    {
+      "name": "PylonCap3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "PylonGem3",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "SpaceGlowMagenta"
+      ]
+    },
+    {
+      "name": "DishBase",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "SpaceMetalDark"
+      ]
+    },
+    {
+      "name": "DishMast",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "DishBowl",
+      "vertices": 140,
+      "triangles": 276,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "DishStrut0",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "DishStrut1",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "DishStrut2",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "DishStrut3",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "DishFeed",
+      "vertices": 114,
+      "triangles": 224,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "Crystal0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "SpaceGlowMagenta"
+      ]
+    },
+    {
+      "name": "CrystalHalo0",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "SpaceGlowMagenta"
+      ]
+    },
+    {
+      "name": "Crystal1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "SpaceCrystal"
+      ]
+    },
+    {
+      "name": "CrystalHalo1",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "Crystal2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "SpaceCrystal"
+      ]
+    },
+    {
+      "name": "CrystalHalo2",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "Crystal3",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "SpaceGlowMagenta"
+      ]
+    },
+    {
+      "name": "CrystalHalo3",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "SpaceGlowMagenta"
+      ]
+    },
+    {
+      "name": "Crystal4",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "SpaceCrystal"
+      ]
+    },
+    {
+      "name": "CrystalHalo4",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "Crystal5",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "SpaceGlowMagenta"
+      ]
+    },
+    {
+      "name": "CrystalHalo5",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "SpaceGlowMagenta"
+      ]
+    },
+    {
+      "name": "Crystal6",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "SpaceCrystal"
+      ]
+    },
+    {
+      "name": "CrystalHalo6",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "Asteroid0",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "SpaceRock"
+      ]
+    },
+    {
+      "name": "Asteroid1",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "SpaceRockDark"
+      ]
+    },
+    {
+      "name": "Asteroid2",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "SpaceRock"
+      ]
+    },
+    {
+      "name": "Asteroid3",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "SpaceRockDark"
+      ]
+    },
+    {
+      "name": "Asteroid4",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "SpaceRock"
+      ]
+    },
+    {
+      "name": "Asteroid5",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "SpaceRockDark"
+      ]
+    },
+    {
+      "name": "AsteroidFloatA",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "SpaceRock"
+      ]
+    },
+    {
+      "name": "AsteroidFloatB",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "SpaceRockDark"
+      ]
+    },
+    {
+      "name": "Planet",
+      "vertices": 610,
+      "triangles": 1216,
+      "materials": [
+        "SpacePlanet"
+      ]
+    },
+    {
+      "name": "PlanetRing",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "SpaceRing"
+      ]
+    },
+    {
+      "name": "LandingPad",
+      "vertices": 180,
+      "triangles": 356,
+      "materials": [
+        "SpaceMetalDark"
+      ]
+    },
+    {
+      "name": "LandingRing",
+      "vertices": 180,
+      "triangles": 360,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "LandingStripe0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "LandingStripe1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "LandingStripe2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "SolarPanel-10",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "SolarFrame-10",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "SolarPost-10",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "SpaceMetalDark"
+      ]
+    },
+    {
+      "name": "SolarPanel-11",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "SolarFrame-11",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "SolarPost-11",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "SpaceMetalDark"
+      ]
+    },
+    {
+      "name": "SolarPanel-12",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "SolarFrame-12",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "SolarPost-12",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "SpaceMetalDark"
+      ]
+    },
+    {
+      "name": "SolarPanel10",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "SolarFrame10",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "SolarPost10",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "SpaceMetalDark"
+      ]
+    },
+    {
+      "name": "SolarPanel11",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "SolarFrame11",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "SolarPost11",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "SpaceMetalDark"
+      ]
+    },
+    {
+      "name": "SolarPanel12",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "SolarFrame12",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpaceMetalLight"
+      ]
+    },
+    {
+      "name": "SolarPost12",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "SpaceMetalDark"
+      ]
+    }
+  ],
+  "totalVertices": 5664,
+  "totalTriangles": 11032,
+  "materials": [
+    "GolfGlow",
+    "SpaceCrystal",
+    "SpaceGlowMagenta",
+    "SpaceMetalDark",
+    "SpaceMetalLight",
+    "SpacePanel",
+    "SpacePlanet",
+    "SpaceRing",
+    "SpaceRock",
+    "SpaceRockDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

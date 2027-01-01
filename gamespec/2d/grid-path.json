@@ -1,0 +1,393 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:grid-path",
+  "engine": "2d",
+  "slug": "grid-path",
+  "title": "一笔画",
+  "titleEn": "One Stroke",
+  "category": {
+    "id": "puzzle",
+    "label": "网格益智"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.339Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "从左上角起笔，一笔经过棋盘上的全部格子并停在终点。",
+  "stats": {
+    "nodes": 7,
+    "verified": 7,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 2,
+    "assetsBytes": 1169826
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L1 循环 BGM：跨引擎复用 3d:golf3d:bgm-island（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:grid-path:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id grid-path · 内核 kernel-path · 2 项可调玩法 · 特性：5×5 / 6×6 / 7×7 三档棋盘 · 确定性生成棋盘与参考解 / 按住拖动或逐格点按画线 · 撤销 · 下一步提示 / 计时 / 悠闲双模式 · 根据步数、提示与用时计分",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:grid-path:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/grid-path/game.config.json",
+          "bytes": 551,
+          "sha256": "42adef74bd518140a9d1797d6bff66bba1734510be4b5adc5fef29572a5330d7"
+        },
+        {
+          "path": "engines/2d/apps/grid-path/package.json",
+          "bytes": 390,
+          "sha256": "4cdacdc9ef118fbb4009c1bd9344ca4326083985f8af6f1feb698e5130d31aa5"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 grid-path · 默认主题 sakura · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/grid-path/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:grid-path:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-path",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-path/src/index.ts",
+          "bytes": 10194,
+          "sha256": "f8b717d5a9409b326af06d31fbc0822ae82bad1a136a13f7f6b6b3d4d0ec0fa4"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 135 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-path/test/kernel-path.test.ts"
+      ]
+    },
+    {
+      "id": "2d:grid-path:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/grid-path/index.html",
+          "bytes": 995,
+          "sha256": "14064dc1d4a12b4f184aa1c7d5d2237d878ac1900d85988196a1c768f6a98ca2"
+        },
+        {
+          "path": "engines/2d/apps/grid-path/src/boot.ts",
+          "bytes": 12312,
+          "sha256": "7c377d3309b901adf3317dee8f3a98fc1420b21a8fb8ab10e499a576ea49a0d5"
+        },
+        {
+          "path": "engines/2d/apps/grid-path/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/grid-path/src/main.ts",
+          "bytes": 576,
+          "sha256": "2839bccb858e7316b79a7d40bc79cdbcdfbcb770738d2cfa79c90d5976284c67"
+        },
+        {
+          "path": "engines/2d/apps/grid-path/src/runtime.ts",
+          "bytes": 2327,
+          "sha256": "329c9d27d0ad64ad07fcea6a716d9bc9e9e774e0baa88e79348913ad751ee8d2"
+        },
+        {
+          "path": "engines/2d/apps/grid-path/src/shell.ts",
+          "bytes": 2467,
+          "sha256": "a2abb5e87273ee7f4042a5a4c17b926b7b7ba20eeeee46b52a50f833d6b5d2a4"
+        },
+        {
+          "path": "engines/2d/apps/grid-path/src/style.css",
+          "bytes": 4154,
+          "sha256": "c62a1c99ab18f2ac6290c3ee05a88c2fbcb0ebbb4055fcf4583ce71c68599bcd"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/grid-path@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/grid-path/package.json"
+      ]
+    },
+    {
+      "id": "2d:grid-path:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/grid-path.js",
+          "bytes": 67633,
+          "sha256": "a73fd9466a567a504409e0257742ef38416fa14760165963108ab6a43fae58f1"
+        },
+        {
+          "path": "engines/2d/examples/grid-path-midnight-5x5-relaxed.html",
+          "bytes": 69821,
+          "sha256": "6be6d2eb3ae0f7747438a8c095459bf0bd665159647f16de7423bc4df47b8733"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 66.0 KB · 示例 68.2 KB（grid-path-midnight-5x5-relaxed.html）",
+      "evidence": [
+        "engines/2d/examples/grid-path-midnight-5x5-relaxed.html"
+      ]
+    },
+    {
+      "id": "2d:grid-path:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20262047,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/grid-path/keyart.webp",
+          "bytes": 8422,
+          "sha256": "5c4f8e6d4e9e9fecb4dc177af7c9c7f5be2bc0282d6df3219b5822fa2b5d68c3"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（8.2 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/grid-path/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:grid-path:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:golf3d:bgm-island）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Breezy tropical island reggae-pop for a sunny golf resort， offbeat ukulele strums， marimba melody， round melodic bass， light shakers and congas， relaxed cheerful vacation vibe， bright open mix， seamless loop. BPM 100. Key C major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123114,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/golf3d/public/assets/audio/bgm-island.mp3",
+          "bytes": 1161404,
+          "sha256": "f813c128504e1f51ec4930b504fe246b6459ad954a75193a4cb7db0d6c840b53"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:golf3d:bgm-island（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；源曲循环首尾能量差 ≤6 dB 且码率达标，2D 运行时直接内联源文件；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/golf3d/public/assets/audio/bgm-island.mp3"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 135 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-path/test/kernel-path.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "grid-path-midnight-5x5-relaxed.html 存在 · 69,821 B · sha256 6be6d2eb3ae0…",
+      "evidence": "engines/2d/examples/grid-path-midnight-5x5-relaxed.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹按计划不加（puzzle 网格拼图品类）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=grid-path 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/grid-path/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-path/test/kernel-path.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/grid-path.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/grid-path-midnight-5x5-relaxed.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    }
+  ]
+}

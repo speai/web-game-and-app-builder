@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\workflows\\z-image-escape-room.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "16d79a61-5644-4d71-920b-2bc5d6c39ee2",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 4122,
+  "promptText": "横屏宽幅手机游戏主视觉插画：三个神秘房间横向铺开——左侧烛光温暖的书房书架，中央青色发光的量子实验室与一扇半开的发光古老木门，右侧月夜幽灵船舱的舷窗与航海图；金色钥匙与星尘悬浮在门前，四周漂浮萤火与薄雾；深蓝墨绿电影级构图，体积光，高细节，神秘史诗感，无文字。",
+  "overrides": {
+    "5": {
+      "text": "横屏宽幅手机游戏主视觉插画：三个神秘房间横向铺开——左侧烛光温暖的书房书架，中央青色发光的量子实验室与一扇半开的发光古老木门，右侧月夜幽灵船舱的舷窗与航海图；金色钥匙与星尘悬浮在门前，四周漂浮萤火与薄雾；深蓝墨绿电影级构图，体积光，高细节，神秘史诗感，无文字。"
+    },
+    "7": {
+      "width": 1664,
+      "height": 768
+    },
+    "8": {
+      "seed": 4122
+    },
+    "10": {
+      "filename_prefix": "games3d/escape-room/splash-landscape"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-landscape_00001_.png",
+    "subfolder": "games3d\\escape-room",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\selected\\splash-landscape.png",
+  "bytes": 1574966,
+  "queueWaitAndRunMs": 5120,
+  "polls": 6,
+  "totalMs": 5166,
+  "wallMs": 5229,
+  "statsFile": null
+}

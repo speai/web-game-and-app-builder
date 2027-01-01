@@ -1,0 +1,141 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\blender\\spellbook.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\models\\spellbook.glb",
+  "bytes": 86160,
+  "elapsedMs": 365.6,
+  "scene": "Scene",
+  "objectCount": 13,
+  "objectsByType": {
+    "MESH": 13
+  },
+  "meshes": [
+    {
+      "name": "Pages",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "CoverTop",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "CoverBottom",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Spine",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Crimson"
+      ]
+    },
+    {
+      "name": "Corner-0.24_-0.32",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Corner-0.24_0.32",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Corner0.24_-0.32",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Corner0.24_0.32",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "RuneRing",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "GlowGold"
+      ]
+    },
+    {
+      "name": "RuneGem",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GlowViolet"
+      ]
+    },
+    {
+      "name": "Clasp",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Brass"
+      ]
+    },
+    {
+      "name": "Ribbon",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Red"
+      ]
+    },
+    {
+      "name": "PageMark",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Red"
+      ]
+    }
+  ],
+  "totalVertices": 676,
+  "totalTriangles": 1304,
+  "materials": [
+    "Brass",
+    "Cream",
+    "Crimson",
+    "GlowGold",
+    "GlowViolet",
+    "Gold",
+    "Purple",
+    "Red"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

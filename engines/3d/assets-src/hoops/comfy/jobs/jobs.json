@@ -1,0 +1,120 @@
+{
+  "note": "hoops ComfyUI 出图任务清单。所有任务共用 z-image-hoops.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/hoops/comfy/workflows/z-image-hoops.json",
+  "jobs": [
+    {
+      "id": "tex-hoops-street-asphalt",
+      "ok": true,
+      "out": "apps/hoops/public/assets/textures/tex-hoops-street-asphalt.png",
+      "seed": 3301,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hoops/comfy/workflows/z-image-hoops.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "env-street 街头球场柏油地面贴图（同时嵌入 env-street.glb）",
+      "bytes": 1840396,
+      "wallMs": 4267,
+      "completedAt": "2026-12-29T00:38:37.903Z",
+      "serverRunMs": 4099
+    },
+    {
+      "id": "tex-hoops-park-confetti",
+      "ok": true,
+      "out": "apps/hoops/public/assets/textures/tex-hoops-park-confetti.png",
+      "seed": 3302,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hoops/comfy/workflows/z-image-hoops.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "env-park 游乐园嘉年华彩绘木板地面贴图（同时嵌入 env-park.glb）",
+      "bytes": 1396205,
+      "wallMs": 4268,
+      "completedAt": "2026-12-29T00:38:42.172Z",
+      "serverRunMs": 4103
+    },
+    {
+      "id": "tex-hoops-beach-boardwalk",
+      "ok": true,
+      "out": "apps/hoops/public/assets/textures/tex-hoops-beach-boardwalk.png",
+      "seed": 3303,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hoops/comfy/workflows/z-image-hoops.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "env-beach 海滩栈道木板贴图（同时嵌入 env-beach.glb）",
+      "bytes": 1595583,
+      "wallMs": 4271,
+      "completedAt": "2026-12-29T00:38:46.443Z",
+      "serverRunMs": 4095
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "assets-src/hoops/comfy/selected/icon-master.png",
+      "seed": 3311,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hoops/comfy/workflows/z-image-hoops.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母版（再由 PIL 派生 512 / 192 / maskable / apple-touch）",
+      "bytes": 1010226,
+      "wallMs": 4281,
+      "completedAt": "2026-12-27T23:59:47.295Z",
+      "serverRunMs": 4107
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "assets-src/hoops/comfy/selected/splash-portrait.png",
+      "seed": 3321,
+      "width": 768,
+      "height": 1664,
+      "workflow": "assets-src/hoops/comfy/workflows/z-image-hoops.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "启动屏主视觉（竖屏，转 WebP 1170×2532）",
+      "bytes": 1307661,
+      "wallMs": 5305,
+      "completedAt": "2026-12-27T23:59:52.600Z",
+      "serverRunMs": 5141
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "assets-src/hoops/comfy/selected/splash-landscape.png",
+      "seed": 3322,
+      "width": 1664,
+      "height": 768,
+      "workflow": "assets-src/hoops/comfy/workflows/z-image-hoops.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "启动屏主视觉（横屏，转 WebP 2532×1170）",
+      "bytes": 1471625,
+      "wallMs": 5516,
+      "completedAt": "2026-12-27T23:59:58.117Z",
+      "serverRunMs": 5146
+    }
+  ]
+}

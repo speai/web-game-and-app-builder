@@ -1,0 +1,427 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:arcade-grow",
+  "engine": "2d",
+  "slug": "arcade-grow",
+  "title": "大鱼吃小鱼",
+  "titleEn": "Fish Growth",
+  "category": {
+    "id": "arcade",
+    "label": "街机反应"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.435Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "操控一条小鱼在海底追着更小的鱼吃，每吃一条体型就大一圈；碰到更大的鱼会掉一颗心。60 / 90 秒两档时长与三种难度，2 秒内连吃倍率最高 ×3。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1230322
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:hidden3d:bgm-sub-dive（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:arcade-grow:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id arcade-grow · 内核 kernel-arcade-grow · 2 项可调玩法 · 特性：吃鱼变大 · 7 档鱼群 · 2 秒连吃最高 ×3 / 轻松 / 标准 / 硬核三档难度 · 3 / 3 / 2 颗心 / 鼠标、触屏拖动、方向键（WASD）都能操控",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:arcade-grow:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/arcade-grow/game.config.json",
+          "bytes": 640,
+          "sha256": "3556c9f1d9de68bc6211599bd084d40ecfacc6a1a89dc3d5e8b91162939b52b2"
+        },
+        {
+          "path": "engines/2d/apps/arcade-grow/package.json",
+          "bytes": 372,
+          "sha256": "4f6e7f8692c005402024a3d818bbf70ecebd67baf613401974ab053be32b6416"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 arcade-grow · 默认主题 mint · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/arcade-grow/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:arcade-grow:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-arcade-grow",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-arcade-grow/src/index.ts",
+          "bytes": 16459,
+          "sha256": "b6c503779642ae852edcc671e2bf183156110afca372407018144ebb8694fab6"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 384 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-arcade-grow/test/arcade-grow.test.ts"
+      ]
+    },
+    {
+      "id": "2d:arcade-grow:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/arcade-grow/index.html",
+          "bytes": 920,
+          "sha256": "a2b951c519acb7acb6abe45623b52fcd7086b6f7a9653e3a4e8113a94064d479"
+        },
+        {
+          "path": "engines/2d/apps/arcade-grow/src/boot.ts",
+          "bytes": 14316,
+          "sha256": "678b1a9efba7b3e8c588784dbf5d7ac562c726b9e8bc075f70343ba0ef467758"
+        },
+        {
+          "path": "engines/2d/apps/arcade-grow/src/main.ts",
+          "bytes": 614,
+          "sha256": "15bcb599061b21709e1d910f5b58962a1f253a90d5e6742c11654b6b4d85ec6f"
+        },
+        {
+          "path": "engines/2d/apps/arcade-grow/src/runtime.ts",
+          "bytes": 2742,
+          "sha256": "195dc6a5b274f182824ee045106121528583bd830fd516923d5f7966eb917502"
+        },
+        {
+          "path": "engines/2d/apps/arcade-grow/src/shell.ts",
+          "bytes": 3472,
+          "sha256": "891af51570335f2e76b381407091eb75fdf5188b105adae965c07a2ea495c174"
+        },
+        {
+          "path": "engines/2d/apps/arcade-grow/src/style.css",
+          "bytes": 6929,
+          "sha256": "76f18469c5258cbe6ca53eda1de968a020184f1f2d8cae7ec47f6c42af0900b0"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "5 个源文件（@games/arcade-grow@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/arcade-grow/package.json"
+      ]
+    },
+    {
+      "id": "2d:arcade-grow:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/arcade-grow.js",
+          "bytes": 74770,
+          "sha256": "f7a7b439e41a8376c4644a8ea6c254433634d0601a784e8a772743c8b5973da7"
+        },
+        {
+          "path": "engines/2d/examples/arcade-grow-mint-90-easy.html",
+          "bytes": 77028,
+          "sha256": "2ad263dbc1cd332a837a87a05482d9934af5ee90beca0506c84305eb4cbd86f2"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 73.0 KB · 示例 75.2 KB（arcade-grow-mint-90-easy.html）",
+      "evidence": [
+        "engines/2d/examples/arcade-grow-mint-90-easy.html"
+      ]
+    },
+    {
+      "id": "2d:arcade-grow:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20262846,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/arcade-grow/keyart.webp",
+          "bytes": 60042,
+          "sha256": "cf46071497a97f96a8c7ae7c30a4de0a5592539886ef1fe19a109e6c1042e067"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（58.6 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/arcade-grow/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:arcade-grow:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:hidden3d:bgm-sub-dive）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Deep underwater ambient for a submarine cabin， slow soft sub kick， sonar bell pings， warm dark pads， gentle bubbles and shimmering textures， mysterious calm exploration， spacious cinematic mix， seamless loop. BPM 80. Key A minor. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123118,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/bgm-sub-dive.mp3",
+          "bytes": 1161410,
+          "sha256": "c520adef216c2e9f993821fe02f795a595208aa3cfa8f181ed2ad70bffea405b"
+        },
+        {
+          "path": "library/2d/bgm-loops/hidden3d__bgm-sub-dive.mp3",
+          "bytes": 1033032,
+          "sha256": "c3eada8683d0c0eb049dcc56f60805ebfcdefb3c276bfb469f368b64e591bc03",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.75s–55.05s，2.75s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:hidden3d:bgm-sub-dive（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.75s–55.05s + 2.75s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1008.8 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/hidden3d/public/assets/audio/bgm-sub-dive.mp3",
+        "library/2d/bgm-loops/hidden3d__bgm-sub-dive.mp3"
+      ]
+    },
+    {
+      "id": "2d:arcade-grow:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：深色赛博霓虹底纹，暗蓝紫底色上青色与粉红光轨、细网格与速度线重复排布，色彩鲜明不抢主体。细密等距网格上叠淡淡霓虹光斑与斜向光束，四边图案连续可无缝衔接，整体均匀。低对比度、柔和均匀、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20295331,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/arcade-grow/texture.webp",
+          "bytes": 8870,
+          "sha256": "de143c4e12fa2b12bc182288034958b8868ed06619cc1d6c1740db4a5662f08f"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（8.7 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/arcade-grow/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 384 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-arcade-grow/test/arcade-grow.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "arcade-grow-mint-90-easy.html 存在 · 77,028 B · sha256 2ad263dbc1cd…",
+      "evidence": "engines/2d/examples/arcade-grow-mint-90-easy.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=arcade-grow 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/arcade-grow/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-arcade-grow/test/arcade-grow.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/arcade-grow.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/arcade-grow-mint-90-easy.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

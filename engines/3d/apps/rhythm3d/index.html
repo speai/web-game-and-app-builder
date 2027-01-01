@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0a0620" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="立体音轨（Beat Lane）— 旗舰级 3D 音乐节奏游戏：霓虹 / 赛博 / 星际三大主题舞台，三首原创曲目，曲目挑战 / 每日曲目 / 无尽冲分三模式，三轨音符落线点击，强霓虹 Bloom 与节拍灯光，支持全屏与离线安装。" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="立体音轨" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>立体音轨 · Beat Lane</title>
+    <script src="/game-config.js"></script>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #0a0620;
+        color: #f3efff;
+        overflow: hidden;
+        overscroll-behavior: none;
+        -webkit-tap-highlight-color: transparent;
+        -webkit-user-select: none;
+        user-select: none;
+        font-family: 'PingFang SC', 'HarmonyOS Sans SC', 'Noto Sans SC', 'Microsoft YaHei UI', system-ui, -apple-system, sans-serif;
+      }
+      #boot {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: grid;
+        place-items: center;
+        background: #0a0620 center / cover no-repeat;
+        background-image: url('./assets/ui/splash-landscape.webp');
+        transition: opacity 0.45s ease, visibility 0.45s ease;
+      }
+      @media (orientation: portrait) {
+        #boot {
+          background-image: url('./assets/ui/splash-portrait.webp');
+        }
+      }
+      #boot::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(90% 60% at 50% 45%, rgba(10, 6, 32, 0.05) 0%, rgba(5, 2, 18, 0.74) 100%);
+      }
+      #boot.is-done {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      #boot .boot-card {
+        position: relative;
+        display: grid;
+        justify-items: center;
+        gap: 14px;
+        width: min(78vw, 340px);
+        text-align: center;
+        margin-top: 28vh;
+      }
+      #boot .boot-icon {
+        width: 92px;
+        height: 92px;
+        border-radius: 24px;
+        box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 140, 240, 0.22);
+      }
+      #boot .boot-brand {
+        font-size: 26px;
+        font-weight: 900;
+        letter-spacing: 0.1em;
+        color: #fff3ff;
+        text-shadow: 0 0 24px rgba(255, 60, 230, 0.55);
+      }
+      #boot .boot-sub {
+        font-size: 14px;
+        letter-spacing: 0.2em;
+        color: rgba(240, 230, 255, 0.84);
+      }
+      #boot .boot-bar {
+        width: 100%;
+        height: 6px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.14);
+        overflow: hidden;
+      }
+      #boot .boot-bar > span {
+        display: block;
+        width: 0%;
+        height: 100%;
+        border-radius: inherit;
+        background: linear-gradient(90deg, #ff2bd6, #8a6cff 55%, #23e6ff);
+        transition: width 0.18s ease;
+      }
+      #boot .boot-status {
+        font-size: 13px;
+        color: rgba(240, 232, 255, 0.86);
+        min-height: 1.4em;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app" class="game-root" data-phase="boot">
+      <canvas id="gl" class="game-canvas" aria-label="立体音轨 3D 画面"></canvas>
+      <div id="stage" data-scheme="both"></div>
+      <div id="ui"></div>
+    </div>
+
+    <div id="boot" role="status" aria-live="polite">
+      <div class="boot-card">
+        <img class="boot-icon" src="./icons/icon-192.png" alt="" width="92" height="92" />
+        <div class="boot-brand">BEAT LANE</div>
+        <div class="boot-sub">立体音轨 · v1.1.0</div>
+        <div class="boot-bar"><span id="boot-bar"></span></div>
+        <div class="boot-status" id="boot-status">正在调音…</div>
+      </div>
+    </div>
+
+    <noscript>需要启用 JavaScript 才能运行「立体音轨」。</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\crate.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\crate.glb",
+  "bytes": 86272,
+  "elapsedMs": 350.2,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "crate",
+      "vertices": 616,
+      "triangles": 1188,
+      "materials": [
+        "R_Wood",
+        "R_WoodDark",
+        "R_Brass"
+      ]
+    }
+  ],
+  "totalVertices": 616,
+  "totalTriangles": 1188,
+  "materials": [
+    "R_Brass",
+    "R_Wood",
+    "R_WoodDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

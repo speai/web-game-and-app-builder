@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\ice-lantern.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\ice-lantern.glb",
+  "bytes": 51676,
+  "elapsedMs": 338.0,
+  "scene": "s3_ice-lantern",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "IceLanternMesh",
+      "vertices": 406,
+      "triangles": 784,
+      "materials": [
+        "IceLampBase",
+        "IceLampGlow",
+        "IceLampHot",
+        "IceLampSnow"
+      ]
+    }
+  ],
+  "totalVertices": 406,
+  "totalTriangles": 784,
+  "materials": [
+    "IceLampBase",
+    "IceLampGlow",
+    "IceLampHot",
+    "IceLampSnow"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

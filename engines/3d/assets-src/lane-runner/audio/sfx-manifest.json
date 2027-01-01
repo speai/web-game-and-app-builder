@@ -1,0 +1,144 @@
+{
+  "source": "procedural synthesis (numpy), self-authored original audio, no ML model used",
+  "license": "self-authored",
+  "sampleRate": 44100,
+  "bgm": {
+    "bgm-neon-drive": {
+      "file": "bgm-neon-drive.mp3",
+      "bytes": 640566,
+      "seconds": 64.0,
+      "rms": 0.3104,
+      "peak": 0.9
+    },
+    "bgm-canyon-pulse": {
+      "file": "bgm-canyon-pulse.mp3",
+      "bytes": 600599,
+      "seconds": 60.0,
+      "rms": 0.3129,
+      "peak": 0.9
+    }
+  },
+  "sfx": {
+    "ui.tap": {
+      "file": "sfx-ui-tap.mp3",
+      "bytes": 1087,
+      "seconds": 0.075
+    },
+    "ui.confirm": {
+      "file": "sfx-ui-confirm.mp3",
+      "bytes": 2341,
+      "seconds": 0.22
+    },
+    "ui.cancel": {
+      "file": "sfx-ui-cancel.mp3",
+      "bytes": 1923,
+      "seconds": 0.18
+    },
+    "ui.toggle": {
+      "file": "sfx-ui-toggle.mp3",
+      "bytes": 1296,
+      "seconds": 0.09
+    },
+    "ui.error": {
+      "file": "sfx-ui-error.mp3",
+      "bytes": 2550,
+      "seconds": 0.24
+    },
+    "ui.countdown": {
+      "file": "sfx-ui-countdown.mp3",
+      "bytes": 1923,
+      "seconds": 0.16
+    },
+    "ui.go": {
+      "file": "sfx-ui-go.mp3",
+      "bytes": 2968,
+      "seconds": 0.3
+    },
+    "ui.win": {
+      "file": "sfx-ui-win.mp3",
+      "bytes": 7775,
+      "seconds": 0.9
+    },
+    "ui.lose": {
+      "file": "sfx-ui-lose.mp3",
+      "bytes": 6521,
+      "seconds": 0.75
+    },
+    "game.coin": {
+      "file": "sfx-game-coin.mp3",
+      "bytes": 2132,
+      "seconds": 0.2
+    },
+    "game.combo": {
+      "file": "sfx-game-combo.mp3",
+      "bytes": 2968,
+      "seconds": 0.3
+    },
+    "game.combo-break": {
+      "file": "sfx-game-combo-break.mp3",
+      "bytes": 2968,
+      "seconds": 0.3
+    },
+    "game.jump": {
+      "file": "sfx-game-jump.mp3",
+      "bytes": 2132,
+      "seconds": 0.2
+    },
+    "game.land": {
+      "file": "sfx-game-land.mp3",
+      "bytes": 1923,
+      "seconds": 0.18
+    },
+    "game.slide": {
+      "file": "sfx-game-slide.mp3",
+      "bytes": 3386,
+      "seconds": 0.34
+    },
+    "game.dash": {
+      "file": "sfx-game-dash.mp3",
+      "bytes": 5058,
+      "seconds": 0.55
+    },
+    "game.hit": {
+      "file": "sfx-game-hit.mp3",
+      "bytes": 2759,
+      "seconds": 0.28
+    },
+    "game.shield": {
+      "file": "sfx-game-shield.mp3",
+      "bytes": 4013,
+      "seconds": 0.42
+    },
+    "game.powerup": {
+      "file": "sfx-game-powerup.mp3",
+      "bytes": 3386,
+      "seconds": 0.36
+    },
+    "game.powerdown": {
+      "file": "sfx-game-powerdown.mp3",
+      "bytes": 2968,
+      "seconds": 0.3
+    },
+    "obj.magnet": {
+      "file": "sfx-obj-magnet.mp3",
+      "bytes": 3386,
+      "seconds": 0.36
+    },
+    "obj.metal-hit": {
+      "file": "sfx-obj-metal-hit.mp3",
+      "bytes": 4013,
+      "seconds": 0.42
+    },
+    "game.score": {
+      "file": "sfx-game-score.mp3",
+      "bytes": 2341,
+      "seconds": 0.22
+    },
+    "sport.whistle": {
+      "file": "sfx-sport-whistle.mp3",
+      "bytes": 4013,
+      "seconds": 0.42
+    }
+  },
+  "totalBytes": 1316995
+}

@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\blender\\platform-garden.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hop-platform\\public\\assets\\models\\platform-garden.glb",
+  "bytes": 678320,
+  "elapsedMs": 359.4,
+  "scene": "hop_platform-garden",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "PlatformMesh",
+      "vertices": 2288,
+      "triangles": 4494,
+      "materials": [
+        "DeckGarden",
+        "PlatformStone",
+        "PlatformMoss",
+        "PlatformBloom",
+        "PlatformPollen"
+      ]
+    }
+  ],
+  "totalVertices": 2288,
+  "totalTriangles": 4494,
+  "materials": [
+    "DeckGarden",
+    "PlatformBloom",
+    "PlatformMoss",
+    "PlatformPollen",
+    "PlatformStone"
+  ],
+  "images": [
+    "tex-hop-platform-garden-normal.jpg",
+    "tex-hop-platform-garden.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

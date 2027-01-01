@@ -1,0 +1,94 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\blender\\hoop.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hoops\\public\\assets\\models\\hoop.glb",
+  "bytes": 374748,
+  "elapsedMs": 385.6,
+  "scene": "HP_hoop",
+  "objectCount": 7,
+  "objectsByType": {
+    "MESH": 7
+  },
+  "meshes": [
+    {
+      "name": "RimOrange_grp",
+      "vertices": 576,
+      "triangles": 1128,
+      "materials": [
+        "RimOrange"
+      ]
+    },
+    {
+      "name": "SteelBlue_grp",
+      "vertices": 196,
+      "triangles": 368,
+      "materials": [
+        "SteelBlue"
+      ]
+    },
+    {
+      "name": "Backboard",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "BoardAcrylic"
+      ]
+    },
+    {
+      "name": "BoardFrame_grp",
+      "vertices": 256,
+      "triangles": 480,
+      "materials": [
+        "BoardFrame"
+      ]
+    },
+    {
+      "name": "BoardPad",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "BoardPad"
+      ]
+    },
+    {
+      "name": "SteelDark_grp",
+      "vertices": 120,
+      "triangles": 228,
+      "materials": [
+        "SteelDark"
+      ]
+    },
+    {
+      "name": "Net",
+      "vertices": 1200,
+      "triangles": 1920,
+      "materials": [
+        "NetCord"
+      ]
+    }
+  ],
+  "totalVertices": 2460,
+  "totalTriangles": 4340,
+  "materials": [
+    "BoardAcrylic",
+    "BoardFrame",
+    "BoardPad",
+    "NetCord",
+    "RimOrange",
+    "SteelBlue",
+    "SteelDark"
+  ],
+  "images": [
+    "tex-hoops-backboard.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,1534 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:diorama",
+  "engine": "3d",
+  "slug": "diorama",
+  "title": "小岛沙盘",
+  "titleEn": "Tiny Isle 3D",
+  "category": {
+    "id": "puzzle",
+    "label": "创意沙盘",
+    "labelEn": "Creative Diorama"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:25.996Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "在 3D 海面底座上自由摆放 24 件原创微缩模型（8 建筑 / 8 植被 / 8 装饰）：7×7 / 9×9 / 11×11 三档小岛、晴朗 / 细雨 / 飘雪 / 薄雾四种天气、昼夜流转（96 秒一天，入夜灯窗亮起）、12 个每日主题挑战、邻接协同评分、最大 210 字符分享码、拍照模式移轴明信片与本地自动存档。Blender 30 件原创模型 + ComfyUI 贴图 + 3 首原创 BGM。",
+  "stats": {
+    "nodes": 25,
+    "verified": 25,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 78,
+    "assetsBytes": 14725563
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；9 张地形 / 建筑贴图、图标与启动屏由本地 ComfyUI（Z-Image Turbo）生成",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:diorama:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/diorama/art-bible.md",
+          "bytes": 7853,
+          "sha256": "84d020389c55700a116a4227835764151f1241cada51282974cb41896567056e"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/diorama/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:diorama:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-diorama/package.json",
+          "bytes": 282,
+          "sha256": "5ef89ac5e77de65cc02df8cfa4fd7cdfa034aef8ae7ec32e9fb94c28c8746470"
+        },
+        {
+          "path": "engines/3d/examples/diorama/diorama-1.1.0-single.json",
+          "bytes": 10885,
+          "sha256": "4f4e6d7ce779c27455d7a189af30de5e941b4929b6e0b5dc93e2d2e9a14a2c41"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（自由沙盘 / 每日主题 / 主题挑战）· 内核包 kernel-diorama",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-diorama/package.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-diorama",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-diorama/src/codec.ts",
+          "bytes": 8416,
+          "sha256": "867597918724a8d7172f4072434e2d4a7f1f2246c60c0b88b324db1a0260c808"
+        },
+        {
+          "path": "engines/3d/packages/kernel-diorama/src/index.ts",
+          "bytes": 634,
+          "sha256": "a1004a42da38190d9c06be50f6790d62ca631e5444ff2ffd96256af9604cdd50"
+        },
+        {
+          "path": "engines/3d/packages/kernel-diorama/src/score.ts",
+          "bytes": 6940,
+          "sha256": "c5369d5de64b1dcf41f821865d9a485a3a9a1fe20740a24c8f97d2004899daaa"
+        },
+        {
+          "path": "engines/3d/packages/kernel-diorama/src/state.ts",
+          "bytes": 9721,
+          "sha256": "504be4d0f8ba9266a0dc89540a2759d61079153621a7132f1c24866b61b8f740"
+        },
+        {
+          "path": "engines/3d/packages/kernel-diorama/src/terrain.ts",
+          "bytes": 8504,
+          "sha256": "5819597996cad99c27c62b71be8e682f82474e28d7aad6bb6204a82a0cb80f05"
+        },
+        {
+          "path": "engines/3d/packages/kernel-diorama/src/types.ts",
+          "bytes": 13785,
+          "sha256": "1447eccac3bcfe97810a34d727cf7067610a8f4e16edc4579f964e7aef0caf3f"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件 · 单测 1 个文件 / 671 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-diorama/test/kernel-diorama.test.ts"
+      ]
+    },
+    {
+      "id": "3d:diorama:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（30 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/base-island.glb",
+          "bytes": 20740,
+          "sha256": "77408b274cebb0b94bf4cd694a939a20dbb7a598134a90cdca51bc5aa6eac4c2",
+          "label": "base-island"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/tile-grass.glb",
+          "bytes": 47756,
+          "sha256": "6cb0119de320ffaf27d4d7e34d6b1b61aabdd0fb4c5e709e4a913231ed597e6a",
+          "label": "tile-grass"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/tile-sand.glb",
+          "bytes": 16576,
+          "sha256": "8650d2324fedc98231c18b92107dfc3184a4fe0cfb653c28742f79109e44c94d",
+          "label": "tile-sand"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/tile-water.glb",
+          "bytes": 47900,
+          "sha256": "e48c6e442665b0a87b4c8c5fc8cd555ae5e0d25ba4f91efc625ab7ebde8aa03b",
+          "label": "tile-water"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/tile-rock.glb",
+          "bytes": 23384,
+          "sha256": "229cf218dd45736f41dad6dbc167be8839521562973038a55092ca51e45ab347",
+          "label": "tile-rock"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/tile-path.glb",
+          "bytes": 16572,
+          "sha256": "97323a0b2175c33de5f150af4698bb41f8563fdbf678e5860c2cf1ff377e6a87",
+          "label": "tile-path"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/house-cottage.glb",
+          "bytes": 124732,
+          "sha256": "8918474b4d09b6f1a8be5293997dbbd19701bd8307393f9ed3042733cb470d87",
+          "label": "house-cottage"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/house-cabin.glb",
+          "bytes": 77696,
+          "sha256": "1af5f5d89ca2c163ee4e959be7def6ad2678958247c818c57bc934c1ad35dcde",
+          "label": "house-cabin"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/windmill.glb",
+          "bytes": 162152,
+          "sha256": "b010b8c6e0f19a0af52722f512fc55ebe68aa4487ea04e6d68955c05ee732b75",
+          "label": "windmill"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/lighthouse.glb",
+          "bytes": 96796,
+          "sha256": "4cc4d621bfed05ea4b0df60e8fe1fc77091778a03cadabdda8fc3984f7d473e5",
+          "label": "lighthouse"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/tower-stone.glb",
+          "bytes": 144456,
+          "sha256": "6e084afb39badc65cfb8f0384f8fcc66aed5f92a5cb5cb5ccf440a4f21bb9eb3",
+          "label": "tower-stone"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/chapel.glb",
+          "bytes": 203052,
+          "sha256": "30fd069c466ab923f4c9f4a593f985f0420a51d785f66e1d2693c0d15a6a92e1",
+          "label": "chapel"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/cafe.glb",
+          "bytes": 242880,
+          "sha256": "05cf4a986b7e86ac9dad26c98e671626e061ec3184caf8c27a926c4f983bbe42",
+          "label": "cafe"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/barn.glb",
+          "bytes": 170904,
+          "sha256": "d68be72b320e59135b4addf33dbad0a56ae65b0f8babbbdb5126e373133c46cc",
+          "label": "barn"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/tree-pine.glb",
+          "bytes": 29024,
+          "sha256": "dabb6e1d349189473e4780c4e1112507232839c87da04375f865aba9cd8dc756",
+          "label": "tree-pine"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/tree-oak.glb",
+          "bytes": 26656,
+          "sha256": "47113b8e6b716ce1a1d535f59ca5b24e84ea3aa046f49a2e14030b9655ac9158",
+          "label": "tree-oak"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/tree-sakura.glb",
+          "bytes": 35504,
+          "sha256": "a3d202413930168096fb48199ac955fea8b79ee8c7e9e1f10e1c5cec37542712",
+          "label": "tree-sakura"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/tree-palm.glb",
+          "bytes": 68932,
+          "sha256": "2566fa7a6c34677bebd47205937fa45f9e55b27a4cd2c8006cfac97dad36010a",
+          "label": "tree-palm"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/tree-birch.glb",
+          "bytes": 37532,
+          "sha256": "537b46fa8f73b63aad54336e2893069f0c9be510ddbeb48e365f5cf6c0701ce9",
+          "label": "tree-birch"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/bush.glb",
+          "bytes": 18508,
+          "sha256": "a8e3f2fa88236ef1eaad205bf60371030307cf8ad7fe4457cc14202f16343b2c",
+          "label": "bush"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/flowers.glb",
+          "bytes": 84940,
+          "sha256": "8ea499b35f88366f78f4856239f671f60a266a69635792f323b644422b05b1dc",
+          "label": "flowers"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/reeds.glb",
+          "bytes": 68064,
+          "sha256": "b26f987bbbce38636ef70b1b47963a465bc6d6c3f7d433041f8d505c4aea9c95",
+          "label": "reeds"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/dock.glb",
+          "bytes": 125032,
+          "sha256": "0fdf1e73fb8f5dc5a13ad6527883ad2c61546da49d057e0d953925e25e7da3bf",
+          "label": "dock"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/boat.glb",
+          "bytes": 91052,
+          "sha256": "de39fa9515b2554c348f1d76b5e68f38344b86b98efd347baaf0d9da06afe26e",
+          "label": "boat"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/rock-s.glb",
+          "bytes": 16844,
+          "sha256": "27966b47b42dd1a4f18f210d18975fea2c2923def77aedecc587af569ba04849",
+          "label": "rock-s"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/rock-l.glb",
+          "bytes": 16744,
+          "sha256": "0b9f382085f2b7298074060d6d8461c9dcd5ca8c89c521bc5f2d072e02ff4a8c",
+          "label": "rock-l"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/fence.glb",
+          "bytes": 93176,
+          "sha256": "11b4f33e808bfa9c66637a60d76d373794e48228ffb3f4d192d580eaab188d5f",
+          "label": "fence"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/bench.glb",
+          "bytes": 116752,
+          "sha256": "43ee2f14c83ad645f79fc7690214182151a9b9580b1253c33c6ea2ffda9ddc15",
+          "label": "bench"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/lamp.glb",
+          "bytes": 82448,
+          "sha256": "a233cfb6bee072e7635cf45d7db93df3571fa4bdefa087c60e8749b55c71252d",
+          "label": "lamp"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/models/well.glb",
+          "bytes": 85336,
+          "sha256": "5b02b26a741a0e658a3a1989bc2665852eff96de92567b831e5ce9daa0d68617",
+          "label": "well"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/diorama/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/diorama/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:comfy:tex-diorama-grass",
+      "stage": "texture",
+      "title": "草地地形砖顶面贴图（嵌入 tile-grass.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：葱郁的微缩风格草地俯视图，嫩绿与草绿交错的短草，点缀零星三叶草与小草花，柔和自然光，光照均匀，无方向性阴影，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。",
+      "seed": 3901,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-grass.jpg",
+          "bytes": 533930,
+          "sha256": "d432f1ba3e0bd3bf3037c399ea4943ef69e26a6768009b3a0a424b1954dd15ed",
+          "label": "tex-diorama-grass"
+        }
+      ],
+      "durationMs": 14456,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-diorama-grass · 1024×1024 · 服务端 14372 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json · 母版出图（apps/diorama/public/assets/textures/tex-diorama-grass.png）未入库，此处指向由母版派生的发布文件：tex-diorama-grass",
+      "evidence": [
+        "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-grass.json",
+        "engines/3d/assets-src/diorama/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:comfy:tex-diorama-sand",
+      "stage": "texture",
+      "title": "沙滩地形砖顶面贴图（嵌入 tile-sand.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：温暖奶油金色的细沙滩俯视图，有柔和的风吹沙纹与少量细小贝壳碎粒，颗粒细腻，柔和暖光，光照均匀，无方向性阴影，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。",
+      "seed": 3902,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-sand.jpg",
+          "bytes": 271759,
+          "sha256": "28019c499e8e5d4c7491657ea93a21387d10d4612dc5d73b1bd2b440706a316f",
+          "label": "tex-diorama-sand"
+        }
+      ],
+      "durationMs": 4204,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-diorama-sand · 1024×1024 · 服务端 4142 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json · 母版出图（apps/diorama/public/assets/textures/tex-diorama-sand.png）未入库，此处指向由母版派生的发布文件：tex-diorama-sand",
+      "evidence": [
+        "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-sand.json",
+        "engines/3d/assets-src/diorama/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:comfy:tex-diorama-water",
+      "stage": "texture",
+      "title": "海水地形砖顶面贴图（嵌入 tile-water.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：清澈的绿松石色浅海湾水面俯视图，柔和的水波涟漪与细腻网纹焦散，边缘泛淡淡青白光，色彩通透干净，光照均匀，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。",
+      "seed": 3903,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-water.jpg",
+          "bytes": 344282,
+          "sha256": "7039a3c8aa8585e418bc453ce00a5210b15f21387c051cac3f463dbb3cfccd70",
+          "label": "tex-diorama-water"
+        }
+      ],
+      "durationMs": 4209,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-diorama-water · 1024×1024 · 服务端 4148 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json · 母版出图（apps/diorama/public/assets/textures/tex-diorama-water.png）未入库，此处指向由母版派生的发布文件：tex-diorama-water",
+      "evidence": [
+        "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-water.json",
+        "engines/3d/assets-src/diorama/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:comfy:tex-diorama-rock",
+      "stage": "texture",
+      "title": "岩石地形砖顶面贴图（嵌入 tile-rock.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：暖灰色花岗岩山岩俯视图，岩石块面有自然裂纹与浅色石英脉，缝隙间点缀少量嫩绿青苔，粗粝立体质感，柔和自然光，光照均匀，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。",
+      "seed": 3904,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-rock.jpg",
+          "bytes": 402358,
+          "sha256": "98bfaa4bfaf9868ca583c9f7671d0d1fec331c2c8029d38c15b0cd3b2283e128",
+          "label": "tex-diorama-rock"
+        }
+      ],
+      "durationMs": 4222,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-diorama-rock · 1024×1024 · 服务端 4159 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json · 母版出图（apps/diorama/public/assets/textures/tex-diorama-rock.png）未入库，此处指向由母版派生的发布文件：tex-diorama-rock",
+      "evidence": [
+        "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-rock.json",
+        "engines/3d/assets-src/diorama/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:comfy:tex-diorama-path",
+      "stage": "texture",
+      "title": "小路地形砖顶面贴图（嵌入 tile-path.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：奶油米色与浅暖灰的小块鹅卵石步道俯视图，石块圆润、缝隙间有细草与小石子，柔和自然光，光照均匀，无方向性阴影，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。",
+      "seed": 3905,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-path.jpg",
+          "bytes": 410987,
+          "sha256": "c13f3b473319420944a24e6a6564e6bcda12e5b6f9ace84a648b85c9815fb189",
+          "label": "tex-diorama-path"
+        }
+      ],
+      "durationMs": 4211,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-diorama-path · 1024×1024 · 服务端 4149 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json · 母版出图（apps/diorama/public/assets/textures/tex-diorama-path.png）未入库，此处指向由母版派生的发布文件：tex-diorama-path",
+      "evidence": [
+        "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-path.json",
+        "engines/3d/assets-src/diorama/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:comfy:tex-diorama-plaster",
+      "stage": "texture",
+      "title": "奶油灰泥墙面贴图（嵌入 house-cottage / cafe / chapel 等建筑）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：温暖奶油白的细腻灰泥墙面，带轻微手工批刮纹理与柔和斑点，干净整洁，柔和暖光，无方向性阴影，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。",
+      "seed": 3906,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-plaster.jpg",
+          "bytes": 166396,
+          "sha256": "0816b54c1887b9c6d1b7f17db75657d5d28f1bb91d80848586c3085e28163952",
+          "label": "tex-diorama-plaster"
+        }
+      ],
+      "durationMs": 4212,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-diorama-plaster · 1024×1024 · 服务端 4150 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json · 母版出图（apps/diorama/public/assets/textures/tex-diorama-plaster.png）未入库，此处指向由母版派生的发布文件：tex-diorama-plaster",
+      "evidence": [
+        "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-plaster.json",
+        "engines/3d/assets-src/diorama/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:comfy:tex-diorama-roof",
+      "stage": "texture",
+      "title": "珊瑚陶瓦屋顶贴图（嵌入 house-cottage / chapel / cafe 等建筑）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：珊瑚橘红色陶土瓦片屋顶俯视图，一排排圆润弧形瓦片整齐叠压，瓦面有细腻陶土颗粒与柔和色差，边缝清晰，柔和自然光，光照均匀，无方向性阴影，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。",
+      "seed": 3907,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-roof.jpg",
+          "bytes": 244616,
+          "sha256": "a32703734a0680dfc777d67a14b2d075a068bf2c40183094bb990c6a0153c1e2",
+          "label": "tex-diorama-roof"
+        }
+      ],
+      "durationMs": 4196,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-diorama-roof · 1024×1024 · 服务端 4135 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json · 母版出图（apps/diorama/public/assets/textures/tex-diorama-roof.png）未入库，此处指向由母版派生的发布文件：tex-diorama-roof",
+      "evidence": [
+        "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-roof.json",
+        "engines/3d/assets-src/diorama/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:comfy:tex-diorama-wood",
+      "stage": "texture",
+      "title": "暖木贴图（嵌入 base-island / dock / bench / house-cabin / windmill 等）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：蜂蜜色与浅焦糖色相间的细长橡木板条，木纹温润清晰、有细小木节，板缝深棕细致，柔和清漆光泽，正交俯视平铺，光照均匀，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。",
+      "seed": 3908,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-wood.jpg",
+          "bytes": 238826,
+          "sha256": "0b320b1582cb4fef32f9aa9ba7abb20e769f05faa1ee8740427b60700387c3f3",
+          "label": "tex-diorama-wood"
+        }
+      ],
+      "durationMs": 4215,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-diorama-wood · 1024×1024 · 服务端 4155 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json · 母版出图（apps/diorama/public/assets/textures/tex-diorama-wood.png）未入库，此处指向由母版派生的发布文件：tex-diorama-wood",
+      "evidence": [
+        "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-wood.json",
+        "engines/3d/assets-src/diorama/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:comfy:tex-diorama-stone",
+      "stage": "texture",
+      "title": "浅色石砖贴图（嵌入 tower-stone / chapel / well / lighthouse 等）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：浅暖灰与米色的规整石砖砌墙面，砖块带圆润倒角与细腻石质颗粒，砖缝深灰清晰，柔和暖光，无方向性阴影，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。",
+      "seed": 3909,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-stone.jpg",
+          "bytes": 412077,
+          "sha256": "c6258b6af726d2bf844c84b3dba7161ee7c9494a626596f51fd6114ce0417b39",
+          "label": "tex-diorama-stone"
+        }
+      ],
+      "durationMs": 4189,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-diorama-stone · 1024×1024 · 服务端 4125 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json · 母版出图（apps/diorama/public/assets/textures/tex-diorama-stone.png）未入库，此处指向由母版派生的发布文件：tex-diorama-stone",
+      "evidence": [
+        "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-stone.json",
+        "engines/3d/assets-src/diorama/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版（process_comfy.py 派生 4 个尺寸）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标，居中构图：一座圆润可爱的微缩立体海上小岛，绿草覆盖的岛上有红白条纹灯塔、奶油墙珊瑚顶的小屋、松树与樱花树、木栈桥与小帆船，四周是清澈的绿松石色海水，柔和金色阳光与淡淡光晕，移轴微缩摄影质感，圆润 3D 皮克斯风格渲染，干净无文字，高级 3D 沙盘游戏图标，纯白外底尽量少。",
+      "seed": 3911,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/diorama/comfy/selected/icon-master.png",
+          "bytes": 817625,
+          "sha256": "aaaecdc91d76da54817f03dd0e8ef7cef2b005ce5be7804afa609a7d675b19da"
+        }
+      ],
+      "durationMs": 4216,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4151 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json",
+      "evidence": [
+        "engines/3d/assets-src/diorama/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/diorama/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "竖屏启动屏（导出 WebP 1170×2532）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖版手机游戏启动屏插画：可爱 3D 皮克斯风格的微缩立体海上小岛沙盘，居中浮在清澈的绿松石色海面上，岛上有红白条纹灯塔、奶油墙珊瑚顶小屋、风车、松树与樱花树、木栈桥与小帆船，远处有柔和晨雾与金色阳光，移轴微缩摄影质感，画面上方留出大片干净的天空渐变柔光空间，无文字，高级 3D 沙盘游戏启动页，竖构图。",
+      "seed": 3912,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/diorama/comfy/selected/splash-portrait.png",
+          "bytes": 1281561,
+          "sha256": "139a5514b60e358a0b991e98390fcc9aeef2da185fbd2cfdd736e4952db29fe3"
+        }
+      ],
+      "durationMs": 5274,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 768×1664 · 服务端 5213 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json",
+      "evidence": [
+        "engines/3d/assets-src/diorama/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/diorama/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "横屏启动屏（导出 WebP 2532×1170）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横版手机游戏启动屏插画：可爱 3D 皮克斯风格的微缩立体海上小岛沙盘，居中浮在清澈的绿松石色海面上，岛上有红白条纹灯塔、奶油墙珊瑚顶小屋、风车、松树与樱花树、木栈桥与小帆船，远处有柔和晨雾与金色阳光，移轴微缩摄影质感，左右两侧留出干净的海天渐变柔光空间，无文字，高级 3D 沙盘游戏启动页，横构图。",
+      "seed": 3913,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/diorama/comfy/selected/splash-landscape.png",
+          "bytes": 1334358,
+          "sha256": "22d6e134f72ad50f8a08cc97b147aeefe477ed5035fac650a35ae47e85109111"
+        }
+      ],
+      "durationMs": 5466,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1664×768 · 服务端 5404 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json",
+      "evidence": [
+        "engines/3d/assets-src/diorama/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/diorama/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 15 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-grass.jpg",
+          "bytes": 533930,
+          "sha256": "d432f1ba3e0bd3bf3037c399ea4943ef69e26a6768009b3a0a424b1954dd15ed",
+          "label": "tex-diorama-grass"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-sand.jpg",
+          "bytes": 271759,
+          "sha256": "28019c499e8e5d4c7491657ea93a21387d10d4612dc5d73b1bd2b440706a316f",
+          "label": "tex-diorama-sand"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-water.jpg",
+          "bytes": 344282,
+          "sha256": "7039a3c8aa8585e418bc453ce00a5210b15f21387c051cac3f463dbb3cfccd70",
+          "label": "tex-diorama-water"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-rock.jpg",
+          "bytes": 402358,
+          "sha256": "98bfaa4bfaf9868ca583c9f7671d0d1fec331c2c8029d38c15b0cd3b2283e128",
+          "label": "tex-diorama-rock"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-path.jpg",
+          "bytes": 410987,
+          "sha256": "c13f3b473319420944a24e6a6564e6bcda12e5b6f9ace84a648b85c9815fb189",
+          "label": "tex-diorama-path"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-plaster.jpg",
+          "bytes": 166396,
+          "sha256": "0816b54c1887b9c6d1b7f17db75657d5d28f1bb91d80848586c3085e28163952",
+          "label": "tex-diorama-plaster"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-roof.jpg",
+          "bytes": 244616,
+          "sha256": "a32703734a0680dfc777d67a14b2d075a068bf2c40183094bb990c6a0153c1e2",
+          "label": "tex-diorama-roof"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-wood.jpg",
+          "bytes": 238826,
+          "sha256": "0b320b1582cb4fef32f9aa9ba7abb20e769f05faa1ee8740427b60700387c3f3",
+          "label": "tex-diorama-wood"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/textures/tex-diorama-stone.jpg",
+          "bytes": 412077,
+          "sha256": "c6258b6af726d2bf844c84b3dba7161ee7c9494a626596f51fd6114ce0417b39",
+          "label": "tex-diorama-stone"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/ui/splash-portrait.webp",
+          "bytes": 89702,
+          "sha256": "061acca8e0bd47f36ed526dabc3da7873daf6161cda8ab4071746d1fd2e39be0",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/ui/splash-landscape.webp",
+          "bytes": 90606,
+          "sha256": "24dc77d0766fab64d9eee2bae384b3b1beb7c6a2b4e8b4faf58c0b1b0a8531c9",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/icons/icon-512.png",
+          "bytes": 362063,
+          "sha256": "b682929e7a625cb2824bff6fc1219a03760e0e17bdaaccc31c091ecf933f8e08",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/icons/icon-192.png",
+          "bytes": 67004,
+          "sha256": "55f493189e123f2e7ca084fc165541ed653efc90b2316024f274cabbc050f7d5",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/icons/icon-maskable-512.png",
+          "bytes": 219710,
+          "sha256": "51d8e89fb10b6253db5a8fc6ca74c8a1b77f53cfccca4c89cfcb85cba53a5b32",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/icons/apple-touch-icon.png",
+          "bytes": 52045,
+          "sha256": "f1e77d3abca2a81effbeac222261eb21f8c89752149228bddbde956c77a70817",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:diorama:bgm:bgm-isle",
+      "stage": "audio",
+      "title": "BGM · bgm-isle",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Breezy tropical island miniature music, ukulele strums, sunny marimba melody, warm round bass, light congas and shakers, relaxed happy vacation mood, bright open acoustic mix, seamless loop.",
+      "seed": 2026123107,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/bgm/bgm-isle.mp3",
+          "bytes": 1161404,
+          "sha256": "f2eb53fcb6cb4659fe84fc686b9e17be7ef262a0dbad844d369a77e3948b5506",
+          "label": "bgm-isle"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "102 BPM · G major · 母带 58s 无缝循环 · -16.43 LUFS · TP -1.96 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:05:59.602Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:diorama:bgm:bgm-dusk",
+      "stage": "audio",
+      "title": "BGM · bgm-dusk",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Golden-hour ambient folk for a tiny dusk diorama, warm acoustic guitar arpeggios, soft string swells, music-box hints, gentle glockenspiel, peaceful nostalgic mood, lush spacious mix, seamless loop.",
+      "seed": 2026123108,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/bgm/bgm-dusk.mp3",
+          "bytes": 1161404,
+          "sha256": "f8f1b6092c75383f7bd1e4d10361cc7dafef4cc5f4f91a73a31f512f2a60df05",
+          "label": "bgm-dusk"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "78 BPM · D major · 母带 58s 无缝循环 · -16.51 LUFS · TP -1.83 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:03.423Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:diorama:bgm:bgm-daily",
+      "stage": "audio",
+      "title": "BGM · bgm-daily",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Cozy daily-life chillhop for a miniature diorama, mellow electric piano chords, soft brushed drums, warm round bass, subtle kalimba melody, gentle optimistic morning mood, clean lo-fi warmth, seamless loop.",
+      "seed": 2026123109,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/bgm/bgm-daily.mp3",
+          "bytes": 1161405,
+          "sha256": "932b847d9df7681982033957099f5d295dbf8c7a7a33c7c2a803c6a52f3786e0",
+          "label": "bgm-daily"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "86 BPM · F major · 母带 58s 无缝循环 · -16.44 LUFS · TP -2.09 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:06.323Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:diorama:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（16 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/place.mp3",
+          "bytes": 15507,
+          "sha256": "e00186bddd34964f99519b8ffb9ae59d25ca712b5e33631e8f8fbe942de26d42",
+          "label": "sfx-place"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/remove.mp3",
+          "bytes": 15507,
+          "sha256": "2821d9c74bf3d8ee4aa5af61bc3b6e96507ca486113ce540fb8009125105b604",
+          "label": "sfx-remove"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/rotate.mp3",
+          "bytes": 14671,
+          "sha256": "969b4149a8161f191b4b0f1539a9e7b9137ca847cd484e4707674321056bc032",
+          "label": "sfx-rotate"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/click.mp3",
+          "bytes": 2132,
+          "sha256": "d23f82a3771d0940eaf2e96b2e591503ff167fb8cc50a93ed74e54c2173d40b4",
+          "label": "sfx-click"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/back.mp3",
+          "bytes": 16343,
+          "sha256": "e6312551fa9b610b6253f93f3f97309a04965a692ffd399cebcf1229d6858dc7",
+          "label": "sfx-back"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/confirm.mp3",
+          "bytes": 15925,
+          "sha256": "1056904a1740bb21d78fa9b8d1caa34bf3fb8e6715a211d2e6ab83f6c54e731f",
+          "label": "sfx-confirm"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/invalid.mp3",
+          "bytes": 3804,
+          "sha256": "c0ef716f0c87e5c42dc0810d9ce08b9acb6bec54f11a0de8e6949dc8e744e9a1",
+          "label": "sfx-invalid"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/weather.mp3",
+          "bytes": 14671,
+          "sha256": "757f33bb1e85181aeb736d8289ba61d2d31e60bce6df2a7f3b40be3e9f46d17a",
+          "label": "sfx-weather"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/time.mp3",
+          "bytes": 15925,
+          "sha256": "8bff59bf0c13c777229a49af8adf8832c0f6a95154d765e8a1212066af084881",
+          "label": "sfx-time"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/photo.mp3",
+          "bytes": 2968,
+          "sha256": "869b5ec3cff90f11452c0e13e8c1b8e5addcddea6d659573242c3a06a315d8d8",
+          "label": "sfx-photo"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/undo.mp3",
+          "bytes": 15507,
+          "sha256": "60db89f392685ddd138b95fd76576298f16eb6eda558e13279661c74c93edb0b",
+          "label": "sfx-undo"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/redo.mp3",
+          "bytes": 15507,
+          "sha256": "0c6aa1654ee01ef24cf314ae906ad9d120db13c889af09002a2dffbb5eb9bcd9",
+          "label": "sfx-redo"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/star.mp3",
+          "bytes": 15507,
+          "sha256": "2f921475c4ed47cbb8f9a0a4f2089aa6720c700166a2138d47004d2a73bd441a",
+          "label": "sfx-star"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/themeDone.mp3",
+          "bytes": 23448,
+          "sha256": "b8e6ee3113e17113e5c191824117e902ba96369d4f51d0e429ef48f9bc2aad1d",
+          "label": "sfx-themeDone"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/share.mp3",
+          "bytes": 15925,
+          "sha256": "8f7ac8ca67a5774af6027ed1e7b43e54abff04dbd767ef38b233b7fe96144e74",
+          "label": "sfx-share"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/audio/sfx/reset.mp3",
+          "bytes": 16761,
+          "sha256": "7547602d046463cf81cd1876264d139d6375cad2d8edd164efd25fcbe6dcdfea",
+          "label": "sfx-reset"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/diorama/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/diorama/audio/sfx-manifest.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/package.json",
+          "bytes": 314,
+          "sha256": "a9d5614480c04b1cb4bed03c769e2e02efe2ca4ccacecef8b95974e0ede2dae5"
+        },
+        {
+          "path": "engines/3d/apps/diorama/index.html",
+          "bytes": 4125,
+          "sha256": "6c512d3ea72e6d893612b68df1d4fac10f46a8de7e9c57e117bd0e1e4540e69f"
+        },
+        {
+          "path": "engines/3d/apps/diorama/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "39980ddff058759d050183263eea38a6526e439dc81a4d211962a14f5aaa4482"
+        },
+        {
+          "path": "engines/3d/apps/diorama/src/audio.ts",
+          "bytes": 3242,
+          "sha256": "7287d62cedc754967add07cdcaa8baeb7b6a1e775730de0977fecdd1fde40d55"
+        },
+        {
+          "path": "engines/3d/apps/diorama/src/i18n.ts",
+          "bytes": 14959,
+          "sha256": "060a17c6b063afd9e70f5606c983253065dfee90973c798003c09f1fbe0b5ec3"
+        },
+        {
+          "path": "engines/3d/apps/diorama/src/main.ts",
+          "bytes": 79292,
+          "sha256": "7d2bdabd8c86189407e759dfb859df83385ed06fc7ff414ed7cc6d19f1f17d76"
+        },
+        {
+          "path": "engines/3d/apps/diorama/src/options.ts",
+          "bytes": 8770,
+          "sha256": "d21cc03d2de1f985a4d54f19f21bb2465adee8dc4d633caf5320b2b28e37d898"
+        },
+        {
+          "path": "engines/3d/apps/diorama/src/scene.ts",
+          "bytes": 51158,
+          "sha256": "c93258a197fa92738152ca886f7718263d8f45210d4ebc5a8b20a373462604c0"
+        },
+        {
+          "path": "engines/3d/apps/diorama/src/style.css",
+          "bytes": 41822,
+          "sha256": "9314b07b4f54b6a1e6b7c0289c3e125d7489f821e9b515b1b00afaba852d9d65"
+        },
+        {
+          "path": "engines/3d/apps/diorama/src/ui.ts",
+          "bytes": 51197,
+          "sha256": "c1b0a9563cc0c9792a88681b271166535d9586060af353c5700f68969a884e7c"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/diorama-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/diorama/package.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/diorama/manifest.json",
+          "bytes": 7275,
+          "sha256": "a7d6fa1035d9d31097796c70e33da26ee0bd7ef8927517ae8402691b3b373e19"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/diorama/app.js",
+          "bytes": 1224384,
+          "sha256": "6a86b968fd261ba420ec1c75c943fe754865b3b415cd2cb8711b3183590a9c21"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/diorama/app.css",
+          "bytes": 31575,
+          "sha256": "e552b5af6b426a4d89e7eb45713526870bfa3c580c28af34dce218fb3d7f4e88"
+        },
+        {
+          "path": "engines/3d/apps/diorama/dist/index.html",
+          "bytes": 4304,
+          "sha256": "cdaa50b90d14a9646dfca1c1dab5af98f133ec7b36abd5eb006b564950973761"
+        }
+      ],
+      "durationMs": 777,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:55.387Z · dist 86 文件 / 12.75 MB · app.js 1,224,384 B · app.css 31,575 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/diorama/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/diorama/diorama-1.1.0-single.html",
+          "bytes": 13585294,
+          "sha256": "00211125833b38d86f9a5232a5757e6a3f81caecbbd1cbb84415cf7ee8999c75"
+        },
+        {
+          "path": "engines/3d/examples/diorama/diorama-1.1.0-web.zip",
+          "bytes": 10202574,
+          "sha256": "fb7132f1043b35ef8815fd3dcf2bc50c06b8fb1e23e2ee3bea51c72f8d7057f0"
+        }
+      ],
+      "durationMs": 1331,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 12.96 MB（软 15 / 硬 20 MB）· 内联 69 文件（31 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 1173 ms / 首屏 1174 ms） · Web ZIP 88 条目",
+      "evidence": [
+        "engines/3d/examples/diorama/diorama-1.1.0-single.json",
+        "engines/3d/examples/diorama/diorama-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:diorama:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头沿环岛缓慢巡航，碧蓝海面上的迷你小岛，红白灯塔与风车缓缓转动，小屋炊烟袅袅，帆船轻轻摇摆，海浪拍岸泛起白色浪花，白云漂移，阳光波光粼粼，画面稳定连贯，无文字",
+      "seed": 20261239,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/ui/splash-landscape.webp",
+          "bytes": 90606,
+          "sha256": "24dc77d0766fab64d9eee2bae384b3b1beb7c6a2b4e8b4faf58c0b1b0a8531c9",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/diorama/public/assets/video/intro.mp4",
+          "bytes": 548051,
+          "sha256": "a46f79598c2c543c28a45fde5887dc4a344270829323cf62f447f690b8e41908",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/video/intro-master.mp4",
+          "bytes": 1282674,
+          "sha256": "68c33c84c3dcc2a248fd2155e8c0c33d5bfc45651f1057da6017e77716945070",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/video/outro.mp4",
+          "bytes": 611304,
+          "sha256": "70e4443e3d9ee4f589e035b6a6698a3092b178cfd46cde8b96b27c91f435162a",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/diorama/public/assets/video/transition.mp4",
+          "bytes": 783410,
+          "sha256": "c029cd863d9acab03ad7bc0ef2a0bc94bf6347e3853d751476dc5984ee58f35f",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1740358,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.062s · 0.52 MB · SSIM 0.917 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 1.22 MB · SSIM 0.942 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 0.58 MB · SSIM 0.918 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 0.75 MB · SSIM 0.919 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/diorama/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/diorama-intro-fast-20261231T075124.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/diorama-strip.jpg",
+        "engines/3d/apps/diorama/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/diorama-intro-master-20261231T110823.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/diorama-master-strip.jpg",
+        "engines/3d/apps/diorama/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/diorama-outro-fast-20261231T152614.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/diorama-outro-strip.jpg",
+        "engines/3d/apps/diorama/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/diorama-transition-fast-20261231T163221.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/diorama-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.062s · 首帧 SSIM 0.917（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.942（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.918（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.919（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "24/24 项通过 · app v0.17.1 · 载入 976 ms",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-diorama-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "11/11 项通过 · app v0.17.1",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-diorama-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 36/36 · 视口探测 23 项",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-diorama-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 1 · 待补 0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-diorama-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 1173 ms / 首屏 1174 ms · 内联 69 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/diorama/diorama-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 671 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-diorama/test/kernel-diorama.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/diorama/assets.manifest.json",
+      "role": "manifest",
+      "note": "78 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/diorama/diorama-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-diorama/test/kernel-diorama.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "12 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-grass.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-sand.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-water.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-rock.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-path.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-plaster.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-roof.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-wood.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/comfy/jobs/tex-diorama-stone.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/assets-src/diorama/audio/sfx-manifest.json",
+      "role": "manifest"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/diorama/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 86 文件"
+    },
+    {
+      "path": "engines/3d/examples/diorama/diorama-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 88 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-diorama-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-diorama-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-diorama-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-diorama-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

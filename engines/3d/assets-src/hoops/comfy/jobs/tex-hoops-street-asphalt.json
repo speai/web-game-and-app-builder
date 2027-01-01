@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\comfy\\workflows\\z-image-hoops.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "ef949c6a-a6d1-4d48-b5aa-63b0b370a421",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3301,
+  "promptText": "正方形四方连续平铺材质贴图：画面完全被均匀的深炭灰色柏油沥青路面填满，没有边框、没有砖块、没有球场线条、没有边缘装饰；细密的沥青颗粒与零星细小修补裂纹均匀分布，质感写实细腻，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高清游戏材质贴图，无文字。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：画面完全被均匀的深炭灰色柏油沥青路面填满，没有边框、没有砖块、没有球场线条、没有边缘装饰；细密的沥青颗粒与零星细小修补裂纹均匀分布，质感写实细腻，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高清游戏材质贴图，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3301
+    },
+    "10": {
+      "filename_prefix": "games3d/hoops/tex-hoops-street-asphalt"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-hoops-street-asphalt_00003_.png",
+    "subfolder": "games3d\\hoops",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hoops\\public\\assets\\textures\\tex-hoops-street-asphalt.png",
+  "bytes": 1840396,
+  "queueWaitAndRunMs": 4099,
+  "polls": 5,
+  "totalMs": 4145,
+  "wallMs": 4207,
+  "statsFile": null
+}

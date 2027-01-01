@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\spike-trap.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\spike-trap.glb",
+  "bytes": 57736,
+  "elapsedMs": 347.3,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "spike-trap",
+      "vertices": 896,
+      "triangles": 1748,
+      "materials": [
+        "R_Iron",
+        "R_Brass",
+        "R_Steel",
+        "R_GlowRed"
+      ]
+    }
+  ],
+  "totalVertices": 896,
+  "totalTriangles": 1748,
+  "materials": [
+    "R_Brass",
+    "R_GlowRed",
+    "R_Iron",
+    "R_Steel"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

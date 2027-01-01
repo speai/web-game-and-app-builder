@@ -1,0 +1,234 @@
+{
+  "note": "diorama（小岛沙盘 / Tiny Isle）ComfyUI 出图任务清单。模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，Apache-2.0 等宽松许可，输出无使用限制（见 docs/data/model-licenses.csv approved）。",
+  "workflow": "assets-src/diorama/comfy/workflows/z-image-diorama.json",
+  "jobs": [
+    {
+      "id": "tex-diorama-grass",
+      "ok": true,
+      "out": "apps/diorama/public/assets/textures/tex-diorama-grass.png",
+      "seed": 3901,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/diorama/comfy/workflows/z-image-diorama.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "草地地形砖顶面贴图（嵌入 tile-grass.glb）",
+      "bytes": 2542889,
+      "wallMs": 14519,
+      "completedAt": "2026-12-29T00:37:09.867Z",
+      "serverRunMs": 14308
+    },
+    {
+      "id": "tex-diorama-sand",
+      "ok": true,
+      "out": "apps/diorama/public/assets/textures/tex-diorama-sand.png",
+      "seed": 3902,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/diorama/comfy/workflows/z-image-diorama.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "沙滩地形砖顶面贴图（嵌入 tile-sand.glb）",
+      "bytes": 1906689,
+      "wallMs": 4263,
+      "completedAt": "2026-12-29T00:37:14.131Z",
+      "serverRunMs": 4095
+    },
+    {
+      "id": "tex-diorama-water",
+      "ok": true,
+      "out": "apps/diorama/public/assets/textures/tex-diorama-water.png",
+      "seed": 3903,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/diorama/comfy/workflows/z-image-diorama.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "海水地形砖顶面贴图（嵌入 tile-water.glb）",
+      "bytes": 1970496,
+      "wallMs": 4265,
+      "completedAt": "2026-12-29T00:37:18.397Z",
+      "serverRunMs": 4074
+    },
+    {
+      "id": "tex-diorama-rock",
+      "ok": true,
+      "out": "apps/diorama/public/assets/textures/tex-diorama-rock.png",
+      "seed": 3904,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/diorama/comfy/workflows/z-image-diorama.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "岩石地形砖顶面贴图（嵌入 tile-rock.glb）",
+      "bytes": 2163695,
+      "wallMs": 4278,
+      "completedAt": "2026-12-29T00:37:22.676Z",
+      "serverRunMs": 4110
+    },
+    {
+      "id": "tex-diorama-path",
+      "ok": true,
+      "out": "apps/diorama/public/assets/textures/tex-diorama-path.png",
+      "seed": 3905,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/diorama/comfy/workflows/z-image-diorama.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "小路地形砖顶面贴图（嵌入 tile-path.glb）",
+      "bytes": 2192788,
+      "wallMs": 4270,
+      "completedAt": "2026-12-29T00:37:26.947Z",
+      "serverRunMs": 4099
+    },
+    {
+      "id": "tex-diorama-plaster",
+      "ok": true,
+      "out": "apps/diorama/public/assets/textures/tex-diorama-plaster.png",
+      "seed": 3906,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/diorama/comfy/workflows/z-image-diorama.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "奶油灰泥墙面贴图（嵌入 house-cottage / cafe / chapel 等建筑）",
+      "bytes": 1514064,
+      "wallMs": 4270,
+      "completedAt": "2026-12-29T00:37:31.219Z",
+      "serverRunMs": 4093
+    },
+    {
+      "id": "tex-diorama-roof",
+      "ok": true,
+      "out": "apps/diorama/public/assets/textures/tex-diorama-roof.png",
+      "seed": 3907,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/diorama/comfy/workflows/z-image-diorama.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "珊瑚陶瓦屋顶贴图（嵌入 house-cottage / chapel / cafe 等建筑）",
+      "bytes": 1644181,
+      "wallMs": 4253,
+      "completedAt": "2026-12-29T00:37:35.472Z",
+      "serverRunMs": 4099
+    },
+    {
+      "id": "tex-diorama-wood",
+      "ok": true,
+      "out": "apps/diorama/public/assets/textures/tex-diorama-wood.png",
+      "seed": 3908,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/diorama/comfy/workflows/z-image-diorama.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "暖木贴图（嵌入 base-island / dock / bench / house-cabin / windmill 等）",
+      "bytes": 1589307,
+      "wallMs": 4273,
+      "completedAt": "2026-12-29T00:37:39.747Z",
+      "serverRunMs": 4111
+    },
+    {
+      "id": "tex-diorama-stone",
+      "ok": true,
+      "out": "apps/diorama/public/assets/textures/tex-diorama-stone.png",
+      "seed": 3909,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/diorama/comfy/workflows/z-image-diorama.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "浅色石砖贴图（嵌入 tower-stone / chapel / well / lighthouse 等）",
+      "bytes": 2205436,
+      "wallMs": 4249,
+      "completedAt": "2026-12-29T00:37:43.996Z",
+      "serverRunMs": 4079
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "assets-src/diorama/comfy/selected/icon-master.png",
+      "seed": 3911,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/diorama/comfy/workflows/z-image-diorama.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母版（process_comfy.py 派生 4 个尺寸）",
+      "bytes": 817625,
+      "wallMs": 4274,
+      "completedAt": "2026-12-28T11:54:08.627Z",
+      "serverRunMs": 4106
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "assets-src/diorama/comfy/selected/splash-portrait.png",
+      "seed": 3912,
+      "width": 768,
+      "height": 1664,
+      "workflow": "assets-src/diorama/comfy/workflows/z-image-diorama.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "竖屏启动屏（导出 WebP 1170×2532）",
+      "bytes": 1281561,
+      "wallMs": 5330,
+      "completedAt": "2026-12-28T11:54:13.957Z",
+      "serverRunMs": 5155
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "assets-src/diorama/comfy/selected/splash-landscape.png",
+      "seed": 3913,
+      "width": 1664,
+      "height": 768,
+      "workflow": "assets-src/diorama/comfy/workflows/z-image-diorama.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "横屏启动屏（导出 WebP 2532×1170）",
+      "bytes": 1334358,
+      "wallMs": 5526,
+      "completedAt": "2026-12-28T11:54:19.483Z",
+      "serverRunMs": 5127
+    }
+  ]
+}

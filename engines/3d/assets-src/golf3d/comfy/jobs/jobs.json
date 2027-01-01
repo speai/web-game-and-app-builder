@@ -1,0 +1,348 @@
+{
+  "note": "golf3d 迷你高尔夫 ComfyUI 出图任务清单（三世界 × 果岭草皮 / 围栏饰面 / 环境地面 / 沙坑 / 主题主视觉 = 15 张 1024² + 图标母版 + 2 张启动屏 = 18 张）。所有任务共用 z-image-golf3d.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+  "jobs": [
+    {
+      "id": "tex-golf3d-garden-fairway",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-garden-fairway.png",
+      "seed": 7201,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "garden 庄园花园果岭草皮基色（球道顶面）",
+      "bytes": 2608990,
+      "wallMs": 15653,
+      "completedAt": "2026-12-29T23:52:46.188Z",
+      "serverRunMs": 15405
+    },
+    {
+      "id": "tex-golf3d-island-fairway",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-island-fairway.png",
+      "seed": 7302,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "island 热带海岛果岭草皮基色（球道顶面）",
+      "bytes": 2712928,
+      "wallMs": 4521,
+      "completedAt": "2026-12-29T23:55:31.051Z",
+      "serverRunMs": 4275
+    },
+    {
+      "id": "tex-golf3d-space-fairway",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-space-fairway.png",
+      "seed": 7203,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "space 太空站果岭合成球道基色（球道顶面）",
+      "bytes": 2256964,
+      "wallMs": 4330,
+      "completedAt": "2026-12-29T23:52:54.824Z",
+      "serverRunMs": 4108
+    },
+    {
+      "id": "tex-golf3d-garden-rail",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-garden-rail.png",
+      "seed": 7211,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "garden 庄园白漆木栏与石质围边基色（围栏）",
+      "bytes": 1040817,
+      "wallMs": 4299,
+      "completedAt": "2026-12-29T23:52:59.125Z",
+      "serverRunMs": 4084
+    },
+    {
+      "id": "tex-golf3d-island-rail",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-island-rail.png",
+      "seed": 7212,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "island 海岛风化硬木与藤编围栏基色（围栏）",
+      "bytes": 1891185,
+      "wallMs": 4341,
+      "completedAt": "2026-12-29T23:53:03.468Z",
+      "serverRunMs": 4117
+    },
+    {
+      "id": "tex-golf3d-space-rail",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-space-rail.png",
+      "seed": 7213,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "space 太空站碳纤金属护栏基色（围栏）",
+      "bytes": 1473388,
+      "wallMs": 4331,
+      "completedAt": "2026-12-29T23:53:07.799Z",
+      "serverRunMs": 4114
+    },
+    {
+      "id": "tex-golf3d-garden-ground",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-garden-ground.png",
+      "seed": 7221,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "garden 花园小径石板与苔藓地面基色（球场外环境地面）",
+      "bytes": 1939044,
+      "wallMs": 4297,
+      "completedAt": "2026-12-29T23:53:12.097Z",
+      "serverRunMs": 4098
+    },
+    {
+      "id": "tex-golf3d-island-ground",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-island-ground.png",
+      "seed": 7222,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "island 海岛白沙与浅水贝壳地面基色（球场外环境地面）",
+      "bytes": 1354952,
+      "wallMs": 4319,
+      "completedAt": "2026-12-29T23:53:16.418Z",
+      "serverRunMs": 4105
+    },
+    {
+      "id": "tex-golf3d-space-ground",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-space-ground.png",
+      "seed": 7223,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "space 太空站甲板与星尘地面基色（球场外环境地面）",
+      "bytes": 1968570,
+      "wallMs": 4325,
+      "completedAt": "2026-12-29T23:53:20.743Z",
+      "serverRunMs": 4121
+    },
+    {
+      "id": "tex-golf3d-garden-sand",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-garden-sand.png",
+      "seed": 7341,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "garden 暖金沙坑基色",
+      "bytes": 2229357,
+      "wallMs": 4435,
+      "completedAt": "2026-12-29T23:56:01.610Z",
+      "serverRunMs": 4221
+    },
+    {
+      "id": "tex-golf3d-island-sand",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-island-sand.png",
+      "seed": 7232,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "island 珊瑚白沙坑基色",
+      "bytes": 1849499,
+      "wallMs": 4302,
+      "completedAt": "2026-12-29T23:53:29.365Z",
+      "serverRunMs": 4099
+    },
+    {
+      "id": "tex-golf3d-space-sand",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-space-sand.png",
+      "seed": 7343,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "space 银河月尘沙坑基色",
+      "bytes": 2370731,
+      "wallMs": 4292,
+      "completedAt": "2026-12-29T23:56:05.904Z",
+      "serverRunMs": 4102
+    },
+    {
+      "id": "tex-golf3d-art-garden",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-art-garden.png",
+      "seed": 7241,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "garden 世界主题主视觉（菜单/世界选择画）",
+      "bytes": 1594131,
+      "wallMs": 4313,
+      "completedAt": "2026-12-29T23:53:38.003Z",
+      "serverRunMs": 4093
+    },
+    {
+      "id": "tex-golf3d-art-island",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-art-island.png",
+      "seed": 7242,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "island 世界主题主视觉（菜单/世界选择画）",
+      "bytes": 1659021,
+      "wallMs": 4310,
+      "completedAt": "2026-12-29T23:53:42.313Z",
+      "serverRunMs": 4109
+    },
+    {
+      "id": "tex-golf3d-art-space",
+      "ok": true,
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-art-space.png",
+      "seed": 7243,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "space 世界主题主视觉（菜单/世界选择画）",
+      "bytes": 1491124,
+      "wallMs": 4297,
+      "completedAt": "2026-12-29T23:53:46.612Z",
+      "serverRunMs": 4102
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "assets-src/golf3d/comfy/selected/icon-master.png",
+      "seed": 7251,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母版（再由 Pillow 派生 512 / 192 / maskable / apple-touch）",
+      "bytes": 1396885,
+      "wallMs": 4295,
+      "completedAt": "2026-12-29T23:53:50.907Z",
+      "serverRunMs": 4086
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "assets-src/golf3d/comfy/selected/splash-portrait.png",
+      "seed": 7261,
+      "width": 768,
+      "height": 1664,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "竖屏启动屏主视觉（转 WebP 1170×2532）",
+      "bytes": 1732519,
+      "wallMs": 5305,
+      "completedAt": "2026-12-29T23:53:56.213Z",
+      "serverRunMs": 5097
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "assets-src/golf3d/comfy/selected/splash-landscape.png",
+      "seed": 7262,
+      "width": 1664,
+      "height": 768,
+      "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "横屏启动屏主视觉（转 WebP 2532×1170）",
+      "bytes": 2040140,
+      "wallMs": 5336,
+      "completedAt": "2026-12-29T23:54:01.550Z",
+      "serverRunMs": 5124
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "edbdb86f-17b2-4eda-9074-11b4a2df04b5",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 8401,
+  "promptText": "正方形移动应用游戏图标：深紫蓝色渐变背景上，三条由近及远透视汇聚的霓虹发光音轨（左品红、中冰蓝、右亮紫），近景中央一枚立体的发光六边形音符水晶徽章带金色光环，背景有柔和的霓虹光晕与细小星点，强烈立体感与发光质感，居中构图，圆角正方形图标底，画面内绝对无文字无字母无数字无标志，高端旗舰手游图标，超精细 3D 渲染。",
+  "overrides": {
+    "5": {
+      "text": "正方形移动应用游戏图标：深紫蓝色渐变背景上，三条由近及远透视汇聚的霓虹发光音轨（左品红、中冰蓝、右亮紫），近景中央一枚立体的发光六边形音符水晶徽章带金色光环，背景有柔和的霓虹光晕与细小星点，强烈立体感与发光质感，居中构图，圆角正方形图标底，画面内绝对无文字无字母无数字无标志，高端旗舰手游图标，超精细 3D 渲染。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 8401
+    },
+    "10": {
+      "filename_prefix": "games3d/rhythm3d/icon"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "icon_00001_.png",
+    "subfolder": "games3d\\rhythm3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\textures\\icon-master.png",
+  "bytes": 856116,
+  "queueWaitAndRunMs": 4083,
+  "polls": 5,
+  "totalMs": 4127,
+  "wallMs": 4189,
+  "statsFile": null
+}

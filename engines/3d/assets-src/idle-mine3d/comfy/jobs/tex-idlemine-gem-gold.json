@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "dec62372-3283-4494-879e-4a8eddde4888",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9371,
+  "promptText": "游戏矿石道具特写：一块嵌满闪亮金块与白色石英脉的矿石，暖金色金属反光，深棕色渐变背景，中心构图，棚拍轮廓光，材质厚重华丽，高完成度，无文字。",
+  "overrides": {
+    "5": {
+      "text": "游戏矿石道具特写：一块嵌满闪亮金块与白色石英脉的矿石，暖金色金属反光，深棕色渐变背景，中心构图，棚拍轮廓光，材质厚重华丽，高完成度，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 9371
+    },
+    "10": {
+      "filename_prefix": "games3d/idlemine/gem-gold"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "gem-gold_00001_.png",
+    "subfolder": "games3d\\idlemine",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\textures\\tex-idlemine-gem-gold.png",
+  "bytes": 1389145,
+  "queueWaitAndRunMs": 4100,
+  "polls": 5,
+  "totalMs": 4174,
+  "wallMs": 4239,
+  "statsFile": null
+}

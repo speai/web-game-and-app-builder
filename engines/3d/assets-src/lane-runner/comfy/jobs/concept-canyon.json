@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "b2d9d29c-af6b-4dde-9b82-772c3b1e00a2",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 1202,
+  "promptText": "游戏概念美术：赤岩峡谷的日落追逐，一条三车道公路在巨大的红色砂岩台地与石柱之间笔直延伸，路面略带暖色反光，路缘嵌着暖橙色发光灯带；画面下方中央是一个背着发光蓝色能量背包的跑者背影正向前奔跑；两侧是高耸的层叠红岩、天然石拱门与发光的青色水晶簇，空气中有温暖的金色尘雾，远景是燃烧般的橙红色晚霞与紫色云层；电影级游戏概念设计，强烈冷暖对比，干净利落的构图，画面通透，无文字。",
+  "overrides": {
+    "5": {
+      "text": "游戏概念美术：赤岩峡谷的日落追逐，一条三车道公路在巨大的红色砂岩台地与石柱之间笔直延伸，路面略带暖色反光，路缘嵌着暖橙色发光灯带；画面下方中央是一个背着发光蓝色能量背包的跑者背影正向前奔跑；两侧是高耸的层叠红岩、天然石拱门与发光的青色水晶簇，空气中有温暖的金色尘雾，远景是燃烧般的橙红色晚霞与紫色云层；电影级游戏概念设计，强烈冷暖对比，干净利落的构图，画面通透，无文字。"
+    },
+    "7": {
+      "width": 768,
+      "height": 1344
+    },
+    "8": {
+      "seed": 1202
+    },
+    "10": {
+      "filename_prefix": "games3d/lane-runner/concept-canyon"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "concept-canyon_00001_.png",
+    "subfolder": "games3d\\lane-runner",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\selected\\concept-canyon.png",
+  "bytes": 1381121,
+  "queueWaitAndRunMs": 4101,
+  "polls": 5,
+  "totalMs": 4190,
+  "wallMs": 4269,
+  "statsFile": null
+}

@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\floor-garden.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\floor-garden.glb",
+  "bytes": 19184,
+  "elapsedMs": 340.7,
+  "scene": "s3_floor-garden",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "FloorGardenMesh",
+      "vertices": 136,
+      "triangles": 256,
+      "materials": [
+        "FloorGarden",
+        "FloorGardenEdge",
+        "FloorGardenMoss"
+      ]
+    }
+  ],
+  "totalVertices": 136,
+  "totalTriangles": 256,
+  "materials": [
+    "FloorGarden",
+    "FloorGardenEdge",
+    "FloorGardenMoss"
+  ],
+  "images": [
+    "tex-sokoban3d-stone-cobble-normal.jpg",
+    "tex-sokoban3d-stone-cobble.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

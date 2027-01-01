@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:arcade-racer",
+  "engine": "2d",
+  "slug": "arcade-racer",
+  "title": "极速车道",
+  "titleEn": "Turbo Lanes",
+  "category": {
+    "id": "arcade",
+    "label": "街机反应"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.467Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "三条车道里连续变道躲避车流，擦着车身掠过还能叠连击分。按住氮气冲刺提速，金币与擦车补充氮气；三条主题赛道、两台手感不同的车与两档难度，冲击最远里程与最高分。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1224486
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:kart-lap:bgm-neon-pulse（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:arcade-racer:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id arcade-racer · 内核 kernel-arcade-racer · 3 项可调玩法 · 特性：三车道变道 + 按住氮气冲刺 · 拖屏 / 按钮 / 键盘三操控 / 三条主题赛道 × 两台座驾（小钢炮 / 肌肉车）× 两档难度 / 擦车连击 + 金币拾心 + 车损无敌帧 + 最佳成绩保存 · Canvas 程序化绘制",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:arcade-racer:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/arcade-racer/game.config.json",
+          "bytes": 655,
+          "sha256": "42a224da58e58b204660f8cc6540809735d039c5abb5f819f0aba8762048866b"
+        },
+        {
+          "path": "engines/2d/apps/arcade-racer/package.json",
+          "bytes": 427,
+          "sha256": "52c1313b1f64b5e581a79368d22fc68bc40f6d76ee505ca67bbb9c3b7c19d2f8"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 arcade-racer · 默认主题 cream · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/arcade-racer/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:arcade-racer:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-arcade-racer",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-arcade-racer/src/index.ts",
+          "bytes": 16572,
+          "sha256": "270cdc0ef6cc69364f69c8b13885599bd3bdc3afe837e8a4056032d0a75149c9"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 177 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-arcade-racer/test/racer.test.ts"
+      ]
+    },
+    {
+      "id": "2d:arcade-racer:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/arcade-racer/index.html",
+          "bytes": 919,
+          "sha256": "ed43eb569086883b201481ac2b54d0104da6c21aa99736e655203c49ca6e215c"
+        },
+        {
+          "path": "engines/2d/apps/arcade-racer/src/boot.ts",
+          "bytes": 38592,
+          "sha256": "758916a4e53be8e67e3cc34d894918b8ba8a430f6d0e109c9750df90220613e4"
+        },
+        {
+          "path": "engines/2d/apps/arcade-racer/src/css.d.ts",
+          "bytes": 78,
+          "sha256": "f7455d5b3585cfe6157b4325d5e9364794b5e893fc7cc60d64b4ba5eb5389d13"
+        },
+        {
+          "path": "engines/2d/apps/arcade-racer/src/main.ts",
+          "bytes": 622,
+          "sha256": "d29d15fdde6682dce5a6ec9beddd61c46190641fde54c0118b130ef6be7da13f"
+        },
+        {
+          "path": "engines/2d/apps/arcade-racer/src/runtime.ts",
+          "bytes": 2961,
+          "sha256": "ebc5f3e0fe51d909b38ef189539b48b4f0f0628e86dfac643c0fb8230646d51b"
+        },
+        {
+          "path": "engines/2d/apps/arcade-racer/src/shell.ts",
+          "bytes": 3208,
+          "sha256": "081f06e1882f2bc337510aabba82b5a4fa06a5a29442d42df639b2c4804718a2"
+        },
+        {
+          "path": "engines/2d/apps/arcade-racer/src/style.css",
+          "bytes": 3875,
+          "sha256": "90a9dd0b908c4a586adb3cb8ba7ce5ecba7decc822078202f9bec98e1dc7c915"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/arcade-racer@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/arcade-racer/package.json"
+      ]
+    },
+    {
+      "id": "2d:arcade-racer:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/arcade-racer.js",
+          "bytes": 89512,
+          "sha256": "ded89785bf87fd7d39b06a8080d8e2e3e3cc0a116e6f1919c632b5bdd94e1216"
+        },
+        {
+          "path": "engines/2d/examples/arcade-racer-midnight-night-muscle-hard.html",
+          "bytes": 91671,
+          "sha256": "2a41735a5229f303d6b84428f9117e68851c1298931a19ca2aae215f109a1777"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 87.4 KB · 示例 89.5 KB（arcade-racer-midnight-night-muscle-hard.html）",
+      "evidence": [
+        "engines/2d/examples/arcade-racer-midnight-night-muscle-hard.html"
+      ]
+    },
+    {
+      "id": "2d:arcade-racer:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20263067,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/arcade-racer/keyart.webp",
+          "bytes": 54362,
+          "sha256": "ed54397bd9648763aa355b9ee9fee8881b4571f4e4066452d97ad869b02b6443"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（53.1 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/arcade-racer/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:arcade-racer:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:kart-lap:bgm-neon-pulse）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Energetic neon synthwave racing music， fast stereo arpeggios， punchy kick， square and saw lead， octave synth bass， retro-futuristic night city speed， loud exciting full mix， seamless loop. BPM 132. Key A minor. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123129,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/kart-lap/public/assets/audio/bgm-neon-pulse.mp3",
+          "bytes": 1161412,
+          "sha256": "dff299270b627e39efa3590cb33e6166f739f0b4ac742c85f3d9b1117a57b917"
+        },
+        {
+          "path": "library/2d/bgm-loops/kart-lap__bgm-neon-pulse.mp3",
+          "bytes": 1110328,
+          "sha256": "b4fa8eb37cde0105156977b2c43967740b69956ae9d4e61d5472fde0b5d323bc",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.45s–57.85s，2s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:kart-lap:bgm-neon-pulse（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.45s–57.85s + 2s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1084.3 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/kart-lap/public/assets/audio/bgm-neon-pulse.mp3",
+        "library/2d/bgm-loops/kart-lap__bgm-neon-pulse.mp3"
+      ]
+    },
+    {
+      "id": "2d:arcade-racer:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：深色赛博霓虹底纹，暗蓝紫底色上青色与粉红光轨、细网格与速度线重复排布，色彩鲜明不抢主体。细密等距网格上叠淡淡霓虹光斑与斜向光束，四边图案连续可无缝衔接，整体均匀。低对比度、柔和均匀、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20297749,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/arcade-racer/texture.webp",
+          "bytes": 8712,
+          "sha256": "802d734e4d689b7252ffe6c701dde9c1374671abbaa9496f7fbf8ee979d14640"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（8.5 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/arcade-racer/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 177 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-arcade-racer/test/racer.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "arcade-racer-midnight-night-muscle-hard.html 存在 · 91,671 B · sha256 2a41735a5229…",
+      "evidence": "engines/2d/examples/arcade-racer-midnight-night-muscle-hard.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=arcade-racer 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/arcade-racer/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-arcade-racer/test/racer.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/arcade-racer.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/arcade-racer-midnight-night-muscle-hard.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:fruit-merge",
+  "engine": "2d",
+  "slug": "fruit-merge",
+  "title": "水果罐罐",
+  "titleEn": "Fruit Merge",
+  "category": {
+    "id": "casual",
+    "label": "休闲创意"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.271Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "水果罐罐：拖动落点、松手投放水果，两个相同水果碰撞合成下一级，樱桃一路合成到西瓜，水果堆过警戒线即结束。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1225095
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:match3-3d:bgm-candy（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:fruit-merge:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id fruit-merge · 内核 kernel-fruit-merge · 2 项可调玩法 · 特性：真实圆形物理堆叠 / 11 级水果进化 · 连锁合并 / 三档节奏 · 落点辅助线",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:fruit-merge:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/physics-fruit-merge/game.config.json",
+          "bytes": 583,
+          "sha256": "14a45010edcb19512897eafc10d25bc92287902f442b9f81e086b6f38632baab"
+        },
+        {
+          "path": "engines/2d/apps/physics-fruit-merge/package.json",
+          "bytes": 406,
+          "sha256": "f3efa271a8c9cb4bda6d7c8b2972fa7bab3d3d62fb86d05b334fc31c2428dfaa"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 physics-fruit-merge · 默认主题 cream · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/physics-fruit-merge/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:fruit-merge:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-fruit-merge",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-fruit-merge/src/index.ts",
+          "bytes": 50,
+          "sha256": "524882b7fc219af68660a40d155a04c30013e4ab3d159a0c8cb0b9feb80ef00c"
+        },
+        {
+          "path": "engines/2d/packages/kernel-fruit-merge/src/kernel.ts",
+          "bytes": 11819,
+          "sha256": "75c3dbbcbab3d6454de7da8e03e6ddd25a58bb65718238c0de1803cd1303520e"
+        },
+        {
+          "path": "engines/2d/packages/kernel-fruit-merge/src/types.ts",
+          "bytes": 2271,
+          "sha256": "29a1a117f4e0224bd5167e4922ed446f3cff21ffb4aed86a7f28a4e385482d54"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "3 个源文件 · 单测 1 个文件 / 288 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-fruit-merge/test/kernel-fruit-merge.test.ts"
+      ]
+    },
+    {
+      "id": "2d:fruit-merge:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/physics-fruit-merge/index.html",
+          "bytes": 926,
+          "sha256": "58141cc9c85e9d864e88f1ccc14009c0354c2cacc7d16575ea4cf7073e458c02"
+        },
+        {
+          "path": "engines/2d/apps/physics-fruit-merge/src/boot.ts",
+          "bytes": 19030,
+          "sha256": "0b0211cc0901f5d7df64bca38929fdff91e1edebbc76ac816a40d34c04ce848f"
+        },
+        {
+          "path": "engines/2d/apps/physics-fruit-merge/src/css.d.ts",
+          "bytes": 100,
+          "sha256": "dcc33b9ed7d4ec4971e309a4bbd5f28e39291a8b25a56c502ea614478f07ccdc"
+        },
+        {
+          "path": "engines/2d/apps/physics-fruit-merge/src/main.ts",
+          "bytes": 612,
+          "sha256": "e7bcbcf7a452a5f9984e84c3637a46e8e684c4b3932d8a8c5354366dc0be888f"
+        },
+        {
+          "path": "engines/2d/apps/physics-fruit-merge/src/runtime.ts",
+          "bytes": 2639,
+          "sha256": "2acec0918e5dc357911a509deb561680d31f7820dac63e15fbdc7baef75b9134"
+        },
+        {
+          "path": "engines/2d/apps/physics-fruit-merge/src/shell.ts",
+          "bytes": 1791,
+          "sha256": "9307112e9520b3d465ef15939cfcd0e016e419841a0a7512d13d6042da616066"
+        },
+        {
+          "path": "engines/2d/apps/physics-fruit-merge/src/style.css",
+          "bytes": 1078,
+          "sha256": "40cb667caaf07aeefa648428527bc537420e765fb604b6b19a3e8123bd8f050f"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/physics-fruit-merge@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/physics-fruit-merge/package.json"
+      ]
+    },
+    {
+      "id": "2d:fruit-merge:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/fruit-merge.js",
+          "bytes": 77065,
+          "sha256": "af53dc72f85f1e92c8606d44a72247c3c4955a5b302c72a486ae044d6509a7a6"
+        },
+        {
+          "path": "engines/2d/examples/fruit-merge-cream-brisk-noguide.html",
+          "bytes": 79163,
+          "sha256": "82f108254a4cfe3ca033e06e2f8e768feb18d9c85d8e007c4acb2568a17a2f32"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 75.3 KB · 示例 77.3 KB（fruit-merge-cream-brisk-noguide.html）",
+      "evidence": [
+        "engines/2d/examples/fruit-merge-cream-brisk-noguide.html"
+      ]
+    },
+    {
+      "id": "2d:fruit-merge:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20261622,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/fruit-merge/keyart.webp",
+          "bytes": 58474,
+          "sha256": "e251a040682f7b5bc197f3d195cf19778ba3024534fb4e0231b5901917b20714"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（57.1 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/fruit-merge/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:fruit-merge:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:match3-3d:bgm-candy）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Playful candy pop puzzle music， bubbly marimba， bright plucks， bouncy bass， light claps and shaker， sweet cheerful melody， colorful glossy production， seamless loop. BPM 116. Key C major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123133,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/bgm/bgm-candy.mp3",
+          "bytes": 1161409,
+          "sha256": "b95ebdd907faf09c8fcdac10fc0cef60ed50846d59e47956f660713e11b14d4a"
+        },
+        {
+          "path": "library/2d/bgm-loops/match3-3d__bgm-candy.mp3",
+          "bytes": 1103092,
+          "sha256": "5c9ecc8886daaeb27e3429fcee63c77c4efc1c8a10320580e9698d2e8ad93bc9",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.35s–56.65s，1.25s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:match3-3d:bgm-candy（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.35s–56.65s + 1.25s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1077.2 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/match3-3d/public/assets/audio/bgm/bgm-candy.mp3",
+        "library/2d/bgm-loops/match3-3d__bgm-candy.mp3"
+      ]
+    },
+    {
+      "id": "2d:fruit-merge:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：温暖治愈系手绘底纹，奶油底色上若隐若现的咖啡渍、花叶与小圆点，粉彩水彩晕染，细腻柔和。小圆点、细枝叶与淡彩水渍重复平铺，四边连续，整体均匀。低对比度、柔和均匀、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20296168,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/fruit-merge/texture.webp",
+          "bytes": 5212,
+          "sha256": "e7ae385b9e237978503feb83f6bb127d35330a805fd5ff22136b14d9911a91bd"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（5.1 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/fruit-merge/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 288 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-fruit-merge/test/kernel-fruit-merge.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "fruit-merge-cream-brisk-noguide.html 存在 · 79,163 B · sha256 82f108254a4c…",
+      "evidence": "engines/2d/examples/fruit-merge-cream-brisk-noguide.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=fruit-merge 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/physics-fruit-merge/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-fruit-merge/test/kernel-fruit-merge.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/fruit-merge.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/fruit-merge-cream-brisk-noguide.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

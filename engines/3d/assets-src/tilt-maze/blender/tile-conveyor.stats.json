@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\blender\\tile-conveyor.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\tilt-maze\\public\\assets\\models\\tile-conveyor.glb",
+  "bytes": 57480,
+  "elapsedMs": 339.0,
+  "scene": "TM_tile-conveyor",
+  "objectCount": 2,
+  "objectsByType": {
+    "MESH": 2
+  },
+  "meshes": [
+    {
+      "name": "ConvBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ConvBelt"
+      ]
+    },
+    {
+      "name": "ConvArrow_grp",
+      "vertices": 336,
+      "triangles": 648,
+      "materials": [
+        "ConvArrow"
+      ]
+    }
+  ],
+  "totalVertices": 392,
+  "totalTriangles": 756,
+  "materials": [
+    "ConvArrow",
+    "ConvBelt"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

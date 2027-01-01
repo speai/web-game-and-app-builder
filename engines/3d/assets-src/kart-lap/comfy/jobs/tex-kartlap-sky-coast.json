@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "bddf83bf-64fa-4365-8f2c-14ae2e9aa7bb",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9201,
+  "promptText": "超宽幅全景天空插画：海边落日时分的橙粉色晚霞，柔和金色阳光从海平线洒下，层层粉紫与暖橙渐变云朵，远处海面泛着金色波光，画面干净通透，动画电影级背景概念图，无文字无人物无建筑，横向构图。",
+  "overrides": {
+    "5": {
+      "text": "超宽幅全景天空插画：海边落日时分的橙粉色晚霞，柔和金色阳光从海平线洒下，层层粉紫与暖橙渐变云朵，远处海面泛着金色波光，画面干净通透，动画电影级背景概念图，无文字无人物无建筑，横向构图。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 512
+    },
+    "8": {
+      "seed": 9201
+    },
+    "10": {
+      "filename_prefix": "games3d/kartlap/sky-coast"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "sky-coast_00001_.png",
+    "subfolder": "games3d\\kartlap",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\textures\\tex-kartlap-sky-coast.png",
+  "bytes": 461133,
+  "queueWaitAndRunMs": 3070,
+  "polls": 4,
+  "totalMs": 3146,
+  "wallMs": 3223,
+  "statsFile": null
+}

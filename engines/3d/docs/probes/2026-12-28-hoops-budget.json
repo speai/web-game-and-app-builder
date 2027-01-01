@@ -1,0 +1,274 @@
+{
+  "generatedAt": "2026-12-28T02:50:36.435Z",
+  "ok": true,
+  "softWarnings": 0,
+  "pending": 0,
+  "checks": [
+    {
+      "name": "JS gzip（入口 chunk 合计）",
+      "actual": 312300,
+      "soft": 1258291.2,
+      "hard": 1677721.6,
+      "status": "pass",
+      "detail": "index+three gzip=0.30 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）",
+      "unit": "bytes",
+      "display": {
+        "name": "JS gzip（入口 chunk 合计）",
+        "status": "PASS",
+        "actual": "0.30 MB",
+        "soft": "1.20 MB",
+        "hard": "1.60 MB",
+        "detail": "index+three gzip=0.30 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）"
+      }
+    },
+    {
+      "name": "首包（html+css+入口 js，gzip）",
+      "actual": 319910,
+      "soft": 2621440,
+      "hard": 3145728,
+      "status": "pass",
+      "detail": "html 2087B + css 5523B + js 312300B",
+      "unit": "bytes",
+      "display": {
+        "name": "首包（html+css+入口 js，gzip）",
+        "status": "PASS",
+        "actual": "0.31 MB",
+        "soft": "2.50 MB",
+        "hard": "3.00 MB",
+        "detail": "html 2087B + css 5523B + js 312300B"
+      }
+    },
+    {
+      "name": "GLB 模型合计",
+      "actual": 2386136,
+      "soft": 3670016,
+      "hard": 5242880,
+      "status": "pass",
+      "detail": "7 个 GLB",
+      "unit": "bytes",
+      "display": {
+        "name": "GLB 模型合计",
+        "status": "PASS",
+        "actual": "2.28 MB",
+        "soft": "3.50 MB",
+        "hard": "5.00 MB",
+        "detail": "7 个 GLB"
+      }
+    },
+    {
+      "name": "贴图合计",
+      "actual": 225105,
+      "soft": 1572864,
+      "hard": 4718592,
+      "status": "pass",
+      "detail": "3 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）",
+      "unit": "bytes",
+      "display": {
+        "name": "贴图合计",
+        "status": "PASS",
+        "actual": "0.21 MB",
+        "soft": "1.50 MB",
+        "hard": "4.50 MB",
+        "detail": "3 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）"
+      }
+    },
+    {
+      "name": "音频合计",
+      "actual": 625211,
+      "soft": 2097152,
+      "hard": 3145728,
+      "status": "pass",
+      "detail": "3 首 BGM + 19 个 SFX（程序化合成 mp3）",
+      "unit": "bytes",
+      "display": {
+        "name": "音频合计",
+        "status": "PASS",
+        "actual": "0.60 MB",
+        "soft": "2.00 MB",
+        "hard": "3.00 MB",
+        "detail": "3 首 BGM + 19 个 SFX（程序化合成 mp3）"
+      }
+    },
+    {
+      "name": "UI 图合计（启动屏 + 图标）",
+      "actual": 845633,
+      "soft": 1048576,
+      "hard": 1572864,
+      "status": "pass",
+      "detail": "splash ×2 + icons ×4",
+      "unit": "bytes",
+      "display": {
+        "name": "UI 图合计（启动屏 + 图标）",
+        "status": "PASS",
+        "actual": "0.81 MB",
+        "soft": "1.00 MB",
+        "hard": "1.50 MB",
+        "detail": "splash ×2 + icons ×4"
+      }
+    },
+    {
+      "name": "资产总计",
+      "actual": 4082085,
+      "soft": 10485760,
+      "hard": 12582912,
+      "status": "pass",
+      "detail": "manifest 38 项",
+      "unit": "bytes",
+      "display": {
+        "name": "资产总计",
+        "status": "PASS",
+        "actual": "3.89 MB",
+        "soft": "10.00 MB",
+        "hard": "12.00 MB",
+        "detail": "manifest 38 项"
+      }
+    },
+    {
+      "name": "PWA 套件 zip",
+      "actual": 3033790,
+      "soft": 13631488,
+      "hard": 16777216,
+      "status": "pass",
+      "detail": "examples/hoops/hoops-0.9.0-web.zip",
+      "unit": "bytes",
+      "display": {
+        "name": "PWA 套件 zip",
+        "status": "PASS",
+        "actual": "2.89 MB",
+        "soft": "13.00 MB",
+        "hard": "16.00 MB",
+        "detail": "examples/hoops/hoops-0.9.0-web.zip"
+      }
+    },
+    {
+      "name": "单文件 HTML",
+      "actual": 7010508,
+      "soft": 15728640,
+      "hard": 20971520,
+      "status": "pass",
+      "detail": "examples/hoops/hoops-0.9.0-single.html",
+      "unit": "bytes",
+      "display": {
+        "name": "单文件 HTML",
+        "status": "PASS",
+        "actual": "6.69 MB",
+        "soft": "15.00 MB",
+        "hard": "20.00 MB",
+        "detail": "examples/hoops/hoops-0.9.0-single.html"
+      }
+    },
+    {
+      "name": "draw calls 峰值",
+      "actual": 46,
+      "soft": 140,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-28-hoops-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "draw calls 峰值",
+        "status": "PASS",
+        "actual": "46",
+        "soft": "140",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-28-hoops-smoke.json"
+      }
+    },
+    {
+      "name": "三角面峰值",
+      "actual": 20728,
+      "soft": 320000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-28-hoops-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "三角面峰值",
+        "status": "PASS",
+        "actual": "20,728",
+        "soft": "320,000",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-28-hoops-smoke.json"
+      }
+    },
+    {
+      "name": "显存占用（估算）",
+      "actual": 70,
+      "soft": 256,
+      "hard": null,
+      "status": "pass",
+      "detail": "textures=24 geometries=29（粗估 2.5MB/贴图 + 0.35MB/几何）",
+      "unit": "MB-est",
+      "display": {
+        "name": "显存占用（估算）",
+        "status": "PASS",
+        "actual": "70 MB(est)",
+        "soft": "256",
+        "hard": "n/a",
+        "detail": "textures=24 geometries=29（粗估 2.5MB/贴图 + 0.35MB/几何）"
+      }
+    },
+    {
+      "name": "加载耗时（navigate → ready）",
+      "actual": 383,
+      "soft": 5000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-28-hoops-smoke.json",
+      "unit": "ms",
+      "display": {
+        "name": "加载耗时（navigate → ready）",
+        "status": "PASS",
+        "actual": "383 ms",
+        "soft": "5000 ms",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-28-hoops-smoke.json"
+      }
+    }
+  ],
+  "build": {
+    "entryJs": [
+      {
+        "file": "assets/index-BiLh70P2.js",
+        "bytes": 429300,
+        "gzip": 162725
+      },
+      {
+        "file": "assets/three-DYFWEeXo.js",
+        "bytes": 593895,
+        "gzip": 147752
+      },
+      {
+        "file": "game-config.js",
+        "bytes": 225,
+        "gzip": 241
+      },
+      {
+        "file": "sw.js",
+        "bytes": 3506,
+        "gzip": 1582
+      }
+    ],
+    "lazyJs": [
+      {
+        "file": "assets/basis_transcoder-o4Hde_L7.js",
+        "bytes": 57529,
+        "gzip": 15169
+      }
+    ],
+    "cssBytes": 22761,
+    "cssGzip": 5523,
+    "htmlBytes": 4938,
+    "htmlGzip": 2087,
+    "distTotalBytes": 5724788,
+    "pwaZip": {
+      "file": "examples/hoops/hoops-0.9.0-web.zip",
+      "bytes": 3033790
+    },
+    "singleHtml": {
+      "file": "examples/hoops/hoops-0.9.0-single.html",
+      "bytes": 7010508
+    }
+  },
+  "probe": "docs/probes/2026-12-28-hoops-smoke.json"
+}

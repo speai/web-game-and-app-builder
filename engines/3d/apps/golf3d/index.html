@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#07140c" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="迷你高尔夫（Mini Golf 3D）— 旗舰级 3D 迷你高尔夫游戏：花园 / 海岛 / 太空三世界 18 洞，18 洞巡回 / 每日一洞 / 一杆挑战三模式，风车、移动光墙、弹力柱、沙坑水池与加速带，支持全屏与离线安装。" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="迷你高尔夫" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>迷你高尔夫 · Mini Golf 3D</title>
+    <script src="/game-config.js"></script>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #07140c;
+        color: #f6efe0;
+        overflow: hidden;
+        overscroll-behavior: none;
+        -webkit-tap-highlight-color: transparent;
+        -webkit-user-select: none;
+        user-select: none;
+        font-family: 'PingFang SC', 'HarmonyOS Sans SC', 'Noto Sans SC', 'Microsoft YaHei UI', system-ui, -apple-system, sans-serif;
+      }
+      #boot {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: grid;
+        place-items: center;
+        background: #07140c center / cover no-repeat;
+        background-image: url('./assets/ui/splash-landscape.webp');
+        transition: opacity 0.45s ease, visibility 0.45s ease;
+      }
+      @media (orientation: portrait) {
+        #boot {
+          background-image: url('./assets/ui/splash-portrait.webp');
+        }
+      }
+      #boot::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(90% 60% at 50% 45%, rgba(7, 20, 12, 0.06) 0%, rgba(4, 10, 6, 0.72) 100%);
+      }
+      #boot.is-done {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      #boot .boot-card {
+        position: relative;
+        display: grid;
+        justify-items: center;
+        gap: 14px;
+        width: min(78vw, 340px);
+        text-align: center;
+        margin-top: 28vh;
+      }
+      #boot .boot-icon {
+        width: 92px;
+        height: 92px;
+        border-radius: 24px;
+        box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 220, 160, 0.18);
+      }
+      #boot .boot-brand {
+        font-size: 26px;
+        font-weight: 900;
+        letter-spacing: 0.1em;
+        color: #fff3da;
+        text-shadow: 0 0 24px rgba(120, 230, 150, 0.45);
+      }
+      #boot .boot-sub {
+        font-size: 14px;
+        letter-spacing: 0.2em;
+        color: rgba(255, 240, 220, 0.82);
+      }
+      #boot .boot-bar {
+        width: 100%;
+        height: 6px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.14);
+        overflow: hidden;
+      }
+      #boot .boot-bar > span {
+        display: block;
+        width: 0%;
+        height: 100%;
+        border-radius: inherit;
+        background: linear-gradient(90deg, #2f9e5b, #ffe08a 55%, #ffd166);
+        transition: width 0.18s ease;
+      }
+      #boot .boot-status {
+        font-size: 13px;
+        color: rgba(255, 240, 220, 0.86);
+        min-height: 1.4em;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app" class="game-root" data-phase="boot">
+      <canvas id="gl" class="game-canvas" aria-label="迷你高尔夫 3D 画面"></canvas>
+      <div id="stage" data-scheme="both"></div>
+      <div id="ui"></div>
+    </div>
+
+    <div id="boot" role="status" aria-live="polite">
+      <div class="boot-card">
+        <img class="boot-icon" src="./icons/icon-192.png" alt="" width="92" height="92" />
+        <div class="boot-brand">MINI GOLF 3D</div>
+        <div class="boot-sub">迷你高尔夫 · v1.1.0</div>
+        <div class="boot-bar"><span id="boot-bar"></span></div>
+        <div class="boot-status" id="boot-status">正在铺设球道…</div>
+      </div>
+    </div>
+
+    <noscript>需要启用 JavaScript 才能运行「迷你高尔夫」。</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

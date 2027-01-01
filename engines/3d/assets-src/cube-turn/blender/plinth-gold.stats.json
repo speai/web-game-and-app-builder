@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\blender\\plinth-gold.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\cube-turn\\public\\assets\\models\\plinth-gold.glb",
+  "bytes": 427920,
+  "elapsedMs": 380.2,
+  "scene": "ct_plinth-gold",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "PlinthGoldMesh",
+      "vertices": 2240,
+      "triangles": 4404,
+      "materials": [
+        "GoldFiligree",
+        "GoldDeep",
+        "GoldBright"
+      ]
+    }
+  ],
+  "totalVertices": 2240,
+  "totalTriangles": 4404,
+  "materials": [
+    "GoldBright",
+    "GoldDeep",
+    "GoldFiligree"
+  ],
+  "images": [
+    "tex-cube-gold-normal.jpg",
+    "tex-cube-gold.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

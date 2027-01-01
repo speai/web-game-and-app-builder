@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\igloo-dome.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\igloo-dome.glb",
+  "bytes": 74848,
+  "elapsedMs": 342.8,
+  "scene": "s3_igloo-dome",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "IglooDomeMesh",
+      "vertices": 1172,
+      "triangles": 2300,
+      "materials": [
+        "IglooSnow",
+        "IglooIceRing",
+        "IglooSnowShade",
+        "IglooWarm",
+        "IglooDeep"
+      ]
+    }
+  ],
+  "totalVertices": 1172,
+  "totalTriangles": 2300,
+  "materials": [
+    "IglooDeep",
+    "IglooIceRing",
+    "IglooSnow",
+    "IglooSnowShade",
+    "IglooWarm"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

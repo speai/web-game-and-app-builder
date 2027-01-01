@@ -1,0 +1,1596 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:hidden3d",
+  "engine": "3d",
+  "slug": "hidden3d",
+  "title": "找物房间",
+  "titleEn": "Find It 3D",
+  "category": {
+    "id": "puzzle",
+    "label": "找物解谜",
+    "labelEn": "Hidden Object"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:26.655Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "三场景 3D 找物：魔法阁楼、玩具店、海底舱，各 10 件物品。限时 90 秒（7 件）、禅意（10 件不限时）、每日挑战（75 秒 ×1.2 倍分），连击、误点扣时、提示光柱与放大镜。",
+  "stats": {
+    "nodes": 25,
+    "verified": 25,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 80,
+    "assetsBytes": 15409404
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；本模板 39 个 GLB、场景壁画 / PBR 贴图与图标启动屏由本地 Blender 5.3 与 ComfyUI（Z-Image Turbo）生成，3 BGM 与 16 SFX 为程序化合成（CC0-1.0）",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:hidden3d:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/hidden3d/art-bible.md",
+          "bytes": 6387,
+          "sha256": "953afdca3f9f17997c586b52576de949b095a53bb981ae127cccf5ed7969fb4c"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/hidden3d/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-hidden3d/package.json",
+          "bytes": 327,
+          "sha256": "5971cac214a45d6e88695ce811bd6c3d82b148dcd40a5281c65af9c13e892917"
+        },
+        {
+          "path": "engines/3d/examples/hidden3d/hidden3d-1.1.0-single.json",
+          "bytes": 11624,
+          "sha256": "34e72b1ebc542098b7cbadf59563a36148d5abff3488b0e060711254688a900e"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 5 项 · 模式 3 个（限时寻物 / 禅意寻物 / 每日挑战）· 内核包 kernel-hidden3d",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-hidden3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-hidden3d",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-hidden3d/src/hidden.ts",
+          "bytes": 16253,
+          "sha256": "4784a231aeef8448bc3c6abce8ffc942bd6aacca678c4a50409be5122b5c3025"
+        },
+        {
+          "path": "engines/3d/packages/kernel-hidden3d/src/index.ts",
+          "bytes": 567,
+          "sha256": "f38da35a38a160fa7a822f9b5a2a63f2ad45df3d39b74622e6669b632e1665e7"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "2 个源文件 · 单测 1 个文件 / 368 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-hidden3d/test/kernel-hidden3d.test.ts"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（39 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/attic-shell.glb",
+          "bytes": 225664,
+          "sha256": "552e6fb433ba507c4f7bee057a226fce3264c8f9378edf2e980a65e124d9e8e8",
+          "label": "attic-shell"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/toys-shell.glb",
+          "bytes": 227496,
+          "sha256": "52de1c11aa9e19c0a177ef64c71c1a678881a7f3baf0b7469c19d653fbd8d161",
+          "label": "toys-shell"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/sub-shell.glb",
+          "bytes": 319504,
+          "sha256": "2a84e9e9f0cb568f4cca0ebc65e1b612916b8221ec35940029426d97e5d4c7d8",
+          "label": "sub-shell"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/shelf.glb",
+          "bytes": 64488,
+          "sha256": "20ff75a32251eedbbe6550edf50e14c4f333d0e8600dc1674b09c6b35d08d788",
+          "label": "shelf"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/rug.glb",
+          "bytes": 42528,
+          "sha256": "d2778d466f5eca6f5f72588d24cfd13ad48455bc59d5e231c6a47a1169a9ac50",
+          "label": "rug"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/chest.glb",
+          "bytes": 75880,
+          "sha256": "4ca3deea7fefad916319e3f58a8746475cbf70d2525675a443c05bcc0c511ea7",
+          "label": "chest"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/floor-lamp.glb",
+          "bytes": 42568,
+          "sha256": "4bd330ebfcb9cabf3d99fd41a28158196f64dbc5eb70d605df5d31d24e815d3e",
+          "label": "floor-lamp"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/cushion.glb",
+          "bytes": 36020,
+          "sha256": "2a4925224428344014e84c00bdf060fdf71b7050cdf97379bf906d643de300d2",
+          "label": "cushion"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/crate.glb",
+          "bytes": 93864,
+          "sha256": "290ef97119ebfbd8c59ff9aa1aaae3506ebff56c4150e96ab8cbbdb9ff9f1c26",
+          "label": "crate"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/spellbook.glb",
+          "bytes": 86160,
+          "sha256": "5a40e80b68890ea28030245d05d865726d50d88e30aa94522f146a1314979221",
+          "label": "spellbook"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/crystal-ball.glb",
+          "bytes": 84640,
+          "sha256": "9dc5d6a3dd8a62237a6b169cd8be1bef1b29beb61392eb9b56bd84784dcf63dc",
+          "label": "crystal-ball"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/owl.glb",
+          "bytes": 144388,
+          "sha256": "080be17dba3fa66630f379609792ae58a4692a64f2da88ccea36b543dcec5d2f",
+          "label": "owl"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/potion.glb",
+          "bytes": 53388,
+          "sha256": "72006af0cc0fad8a43dd3ba396b64d4977d1ac7b73feb1eae9c94e9278160035",
+          "label": "potion"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/candle.glb",
+          "bytes": 44188,
+          "sha256": "e2e2363feabea2b4d62a25122cd86e1ade46e5c18810b8d80e9b52f9fa6a8ff5",
+          "label": "candle"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/key.glb",
+          "bytes": 47348,
+          "sha256": "e91e8026997554cf3cc170481eca7145c92c0ac66ed30ef3ff4eeb4083692f45",
+          "label": "key"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/pocket-watch.glb",
+          "bytes": 94872,
+          "sha256": "f657a748743a63517d18afd4f4fc4040d5d2afb92b88d9dc0794d5cc311fe0a4",
+          "label": "pocket-watch"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/mushroom.glb",
+          "bytes": 85484,
+          "sha256": "2234284be409cb42b12a23638d0506ff7809f9f4139ca001dc5c5f50b7d7db7d",
+          "label": "mushroom"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/teapot.glb",
+          "bytes": 111892,
+          "sha256": "1cf81339864b705c3efb09f2e03bb02729c4ef35d96f1014876f61d31669bf9b",
+          "label": "teapot"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/wand.glb",
+          "bytes": 36896,
+          "sha256": "e3cf834cc7228983e990b5efd83331abeb89b1057f755713d959b52f115e6cc6",
+          "label": "wand"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/teddy.glb",
+          "bytes": 161192,
+          "sha256": "7c8bfe146968cdf8dc8b948fdc4fff9375edab89d531e94ba06f79907919991e",
+          "label": "teddy"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/robot.glb",
+          "bytes": 190392,
+          "sha256": "78113637784b0f15739846d528934049e6412d160ea9444d1a0060babfce1a0f",
+          "label": "robot"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/rocket.glb",
+          "bytes": 92080,
+          "sha256": "66a00b2d9a9c676629af7988c084c6b3746213b9116a91239eaeb5e7073e710e",
+          "label": "rocket"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/blocks.glb",
+          "bytes": 65576,
+          "sha256": "19a1c727f39af39aee60c60894886dc9a5b3d0616990e8e8df9ced8ca0bad6c2",
+          "label": "blocks"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/drum.glb",
+          "bytes": 232224,
+          "sha256": "4e47b335247d4c6a74ccaf030eb62913f837db4928266cef565834db6bf762c1",
+          "label": "drum"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/top.glb",
+          "bytes": 101120,
+          "sha256": "455644b2fc38732d374b2c3c02b6926e000b095add5997e2a9ef4ebfd7a7b5ba",
+          "label": "top"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/train.glb",
+          "bytes": 134964,
+          "sha256": "b6851748fd0bff1f2afffd83800097d978e10b9ab1f1cc4920990651921a8eae",
+          "label": "train"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/kite.glb",
+          "bytes": 35972,
+          "sha256": "34b0e63158148e8925eac82cf709ef89b64c09307363a3c9f296be503bb2770f",
+          "label": "kite"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/ball.glb",
+          "bytes": 82796,
+          "sha256": "3ab9f253078f41121548d9fb37706c71a96e19c1bf7442f74a08530bef3dcb9f",
+          "label": "ball"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/dino.glb",
+          "bytes": 221772,
+          "sha256": "7c318f8ebb1af2e02b53edd3e0cac61c08b4d58397163ac6018ff65f883462ab",
+          "label": "dino"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/dive-helmet.glb",
+          "bytes": 226588,
+          "sha256": "0b3c3819f28741d75ab7873ba770bced9036415fda722c8dd42432c092197cb2",
+          "label": "dive-helmet"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/shell.glb",
+          "bytes": 127736,
+          "sha256": "e1236540cfc358f8162f887cfdc960814bc79f6801a837c9f651b21d6afc49af",
+          "label": "shell"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/starfish.glb",
+          "bytes": 198840,
+          "sha256": "88a9de26b4deec44f4d08dc4ac9744e5662719c493b1f1a8c3574f5c90c29890",
+          "label": "starfish"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/pearl.glb",
+          "bytes": 101020,
+          "sha256": "d048ef1ed55be1927f9fadb861376937b44721b7b49cdf6f6abc8700a6877c50",
+          "label": "pearl"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/anchor.glb",
+          "bytes": 98616,
+          "sha256": "ee425596efab6f47577c539495c6be0cb05bd762ae56cc4479647421e3d9af81",
+          "label": "anchor"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/compass.glb",
+          "bytes": 90260,
+          "sha256": "23808616b55d4aef615901f20c6e92b456cc5d96307e994d6b0100d8e3c47340",
+          "label": "compass"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/message-bottle.glb",
+          "bytes": 88724,
+          "sha256": "4700046e601dfb2f4db372ea742d7b5b6e3dab01a775e0974d0dfb3a88fdc02d",
+          "label": "message-bottle"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/octopus.glb",
+          "bytes": 275224,
+          "sha256": "889904628a7dee8cfa0756f82625557c0407537a784af83c787b00b744a1c867",
+          "label": "octopus"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/seahorse.glb",
+          "bytes": 183844,
+          "sha256": "acaeeb65e4bb942e59f4d84bc2cd26bd9ce0200e52397c7d4f8ea11455ecb17e",
+          "label": "seahorse"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/models/bubble-lamp.glb",
+          "bytes": 122632,
+          "sha256": "e28b0c28bd2e8db0c254847cff68888886be8aeeaeffdbc3f1d33da568974e69",
+          "label": "bubble-lamp"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/hidden3d/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/hidden3d/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:comfy:tex-hidden-attic-mural",
+      "stage": "texture",
+      "title": "attic 场景菜单背景壁画 / 场景卡",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "魔法阁楼的微缩立体场景全景壁画：月光透过圆形阁楼窗洒进旧木屋，粗木横梁，堆叠的古书、发光水晶球、猫头鹰摆件、魔药瓶、黄铜烛台与悬浮的紫金色星尘，暖色烛光与冷色月光交织，电影级光影，3D渲染质感，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+      "seed": 10301,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-attic-mural.jpg",
+          "bytes": 106432,
+          "sha256": "1b8c2474f5e04082733fc4de22b832b75cd1c2150117141a31ff1cdab2dc68be",
+          "label": "tex-hidden-attic-mural"
+        }
+      ],
+      "durationMs": 2559,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hidden-attic-mural · 1024×512 · 服务端 2496 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json · 母版出图（apps/hidden3d/public/assets/textures/tex-hidden-attic-mural.png）未入库，此处指向由母版派生的发布文件：tex-hidden-attic-mural",
+      "evidence": [
+        "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-attic-mural.json",
+        "engines/3d/assets-src/hidden3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:comfy:tex-hidden-toys-mural",
+      "stage": "texture",
+      "title": "toys 场景菜单背景壁画 / 场景卡",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "复古玩具店的微缩立体橱窗全景壁画：夜晚打烊后的温暖玩具店，金色橱窗灯光，彩色三角旗，架子上摆满泰迪熊、铁皮机器人、玩具火箭、小火车、军鼓、陀螺和风筝，奶白与青绿配色，暖金色灯光与红色点缀，电影级光影，3D渲染质感，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+      "seed": 10311,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-toys-mural.jpg",
+          "bytes": 112250,
+          "sha256": "bf93083210394b0cb7f48b3ec903d5ada6470c70b1015065054191ed9d46b349",
+          "label": "tex-hidden-toys-mural"
+        }
+      ],
+      "durationMs": 2184,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hidden-toys-mural · 1024×512 · 服务端 2121 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json · 母版出图（apps/hidden3d/public/assets/textures/tex-hidden-toys-mural.png）未入库，此处指向由母版派生的发布文件：tex-hidden-toys-mural",
+      "evidence": [
+        "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-toys-mural.json",
+        "engines/3d/assets-src/hidden3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:comfy:tex-hidden-sub-mural",
+      "stage": "texture",
+      "title": "sub 场景菜单背景壁画 / 场景卡",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "蒸汽朋克海底观景舱的微缩立体全景壁画：巨大的黄铜舷窗外是深蓝海底与成群发光鱼影，舱内铜管、铆钉金属板、青色灯带，潜水头盔、船锚、发光珍珠、海星、小章鱼与漂流瓶点缀其间，深蓝与青色冷光配黄铜暖色高光，电影级光影，3D渲染质感，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+      "seed": 10321,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-sub-mural.jpg",
+          "bytes": 115422,
+          "sha256": "9d656874b7c6750303597dbbcdb88a64ef11721e5313b49838d1b75f5b62ff61",
+          "label": "tex-hidden-sub-mural"
+        }
+      ],
+      "durationMs": 2188,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hidden-sub-mural · 1024×512 · 服务端 2122 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json · 母版出图（apps/hidden3d/public/assets/textures/tex-hidden-sub-mural.png）未入库，此处指向由母版派生的发布文件：tex-hidden-sub-mural",
+      "evidence": [
+        "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-sub-mural.json",
+        "engines/3d/assets-src/hidden3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:comfy:tex-hidden-attic-wall",
+      "stage": "texture",
+      "title": "attic-shell 墙面基色贴图（可平铺，派生法线）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可平铺无缝做旧深棕色实木木板墙纹理，竖向拼接的旧橡木护墙板，细腻木纹、节疤与岁月磨损，温暖胡桃木色调，均匀受光无强阴影，俯视正交 PBR 基色贴图，正方形，无文字，无边框。",
+      "seed": 10331,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-attic-wall.jpg",
+          "bytes": 185554,
+          "sha256": "255fa5c658a61187edc3a4db7f9447201e14291e73cbe3b9b3e32d617aabbf9e",
+          "label": "tex-hidden-attic-wall"
+        }
+      ],
+      "durationMs": 4196,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hidden-attic-wall · 1024×1024 · 服务端 4131 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json · 母版出图（apps/hidden3d/public/assets/textures/tex-hidden-attic-wall.png）未入库，此处指向由母版派生的发布文件：tex-hidden-attic-wall",
+      "evidence": [
+        "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-attic-wall.json",
+        "engines/3d/assets-src/hidden3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:comfy:tex-hidden-toys-wall",
+      "stage": "texture",
+      "title": "toys-shell 墙面基色贴图（可平铺，派生法线）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可平铺无缝复古儿童玩具店墙纸纹理，奶油白底色配青绿色细竖条纹与小金色星星波点，柔和哑光纸质，干净整齐的重复图案，均匀受光，正交 PBR 基色贴图，正方形，无文字，无边框。",
+      "seed": 10341,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-toys-wall.jpg",
+          "bytes": 146490,
+          "sha256": "2480e231cb6a00cca7908eeb5b0f3f2dc2e354d9c3a63e1057e68b5e67b2dfaa",
+          "label": "tex-hidden-toys-wall"
+        }
+      ],
+      "durationMs": 4193,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hidden-toys-wall · 1024×1024 · 服务端 4124 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json · 母版出图（apps/hidden3d/public/assets/textures/tex-hidden-toys-wall.png）未入库，此处指向由母版派生的发布文件：tex-hidden-toys-wall",
+      "evidence": [
+        "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-toys-wall.json",
+        "engines/3d/assets-src/hidden3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:comfy:tex-hidden-sub-wall",
+      "stage": "texture",
+      "title": "sub-shell 墙面基色贴图（可平铺，派生法线）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可平铺无缝深海军蓝铆钉金属舱壁板纹理，整齐的矩形钢板拼缝与圆形铆钉，做旧船漆与细微划痕，钢蓝色调带冷色金属光泽，均匀受光，正交 PBR 基色贴图，正方形，无文字，无边框。",
+      "seed": 10351,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-sub-wall.jpg",
+          "bytes": 146830,
+          "sha256": "91fa08abc3da82840fb07892239d0839b2a27276d06a2b4c2816021658587ba4",
+          "label": "tex-hidden-sub-wall"
+        }
+      ],
+      "durationMs": 4240,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hidden-sub-wall · 1024×1024 · 服务端 4175 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json · 母版出图（apps/hidden3d/public/assets/textures/tex-hidden-sub-wall.png）未入库，此处指向由母版派生的发布文件：tex-hidden-sub-wall",
+      "evidence": [
+        "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-sub-wall.json",
+        "engines/3d/assets-src/hidden3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:comfy:tex-hidden-attic-floor",
+      "stage": "texture",
+      "title": "attic-shell 地板基色贴图（可平铺）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可平铺无缝做旧深色橡木地板纹理，平行铺设的长条木地板，清晰的木纹与板缝，深暖棕色带柔和琥珀光泽，俯视正交均匀受光，PBR 基色贴图，正方形，无文字，无边框。",
+      "seed": 10361,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-attic-floor.jpg",
+          "bytes": 135520,
+          "sha256": "80edbe73d825435e174b6888f35255fe0b2e05274d56a7eb77150a2e41e66199",
+          "label": "tex-hidden-attic-floor"
+        }
+      ],
+      "durationMs": 4237,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hidden-attic-floor · 1024×1024 · 服务端 4172 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json · 母版出图（apps/hidden3d/public/assets/textures/tex-hidden-attic-floor.png）未入库，此处指向由母版派生的发布文件：tex-hidden-attic-floor",
+      "evidence": [
+        "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-attic-floor.json",
+        "engines/3d/assets-src/hidden3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:comfy:tex-hidden-toys-floor",
+      "stage": "texture",
+      "title": "toys-shell 地板基色贴图（可平铺）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可平铺无缝复古棋盘格地胶纹理，奶油白与青绿色大方格交替，清脆红色细镶边，轻微做旧磨砂质感，明亮饱和的玩具店配色，俯视正交均匀受光，PBR 基色贴图，正方形，无文字，无边框。",
+      "seed": 10371,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-toys-floor.jpg",
+          "bytes": 206096,
+          "sha256": "0182002cefedb074b9ff3f49a68bd1c9496c3f16fbedb0568fd2d19673bc0e04",
+          "label": "tex-hidden-toys-floor"
+        }
+      ],
+      "durationMs": 4202,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hidden-toys-floor · 1024×1024 · 服务端 4128 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json · 母版出图（apps/hidden3d/public/assets/textures/tex-hidden-toys-floor.png）未入库，此处指向由母版派生的发布文件：tex-hidden-toys-floor",
+      "evidence": [
+        "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-toys-floor.json",
+        "engines/3d/assets-src/hidden3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:comfy:tex-hidden-sub-floor",
+      "stage": "texture",
+      "title": "sub-shell 地板基色贴图（可平铺）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可平铺无缝深蓝灰钢制防滑甲板纹理，菱形花纹钢板与铆钉边框，做旧拉丝金属与细微水渍，冷色工业质感，俯视正交均匀受光，PBR 基色贴图，正方形，无文字，无边框。",
+      "seed": 10381,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-sub-floor.jpg",
+          "bytes": 309529,
+          "sha256": "c7a2de62ed87a1f83ca70822ecb1581b5f14ad7944fa71bfae5dccf2d803aa55",
+          "label": "tex-hidden-sub-floor"
+        }
+      ],
+      "durationMs": 4234,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hidden-sub-floor · 1024×1024 · 服务端 4169 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json · 母版出图（apps/hidden3d/public/assets/textures/tex-hidden-sub-floor.png）未入库，此处指向由母版派生的发布文件：tex-hidden-sub-floor",
+      "evidence": [
+        "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-sub-floor.json",
+        "engines/3d/assets-src/hidden3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:comfy:icon-master",
+      "stage": "texture",
+      "title": "PWA 图标母版（派生 icon-512/192/maskable/apple-touch）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标：一把精致金色放大镜悬在微缩立体魔法阁楼小房间上方，房间里藏着猫头鹰摆件、发光水晶球、泰迪熊、魔药瓶与黄铜钥匙，暖色烛光与冷色月光交织，饱和鲜明，3D渲染质感，主体居中，圆角方形构图，极致精致，无文字。",
+      "seed": 10391,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/icons/icon-512.png",
+          "bytes": 350507,
+          "sha256": "73d5f312f46a43578e587a66e885b1ba9645c55c805c824b1ef7d5e7c1524125",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/icons/icon-192.png",
+          "bytes": 62846,
+          "sha256": "921d12f6759f7f380b4b573b0dba0506d636d0f254d5146202883449ace62abb",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/icons/icon-maskable-512.png",
+          "bytes": 209607,
+          "sha256": "2fe4b56de2544467c1d070070dfe38833f7090619f84b46b0216d2d249a96254",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/icons/apple-touch-icon.png",
+          "bytes": 48551,
+          "sha256": "3ad1dadf61d08f21e84d7f7063f7d5e94f6950041558683c7fa6a8bb8ffb5061",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": 4207,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4142 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json · 母版出图（apps/hidden3d/public/assets/textures/icon-master.png）未入库，此处指向由母版派生的发布文件：icon-512、icon-192、icon-maskable-512、apple-touch-icon",
+      "evidence": [
+        "engines/3d/assets-src/hidden3d/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/hidden3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "竖屏启动屏（1170×2532 WebP）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖屏游戏启动画面：精致的立体微缩魔法阁楼剖面房间，圆窗透入冷蓝月光，木梁与壁炉架上摆满魔法书、水晶球、猫头鹰摆件、烛台与发光蘑菇，漂浮金色星尘，下方是玩具店与海底舱的小小一角，电影级光影，3D渲染质感，竖构图，高细节，高完成度，无文字，无人物。",
+      "seed": 10401,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 143192,
+          "sha256": "f469245879e2d0113f09dbd5c7f8cbee90f89192ae7f95415f1b4a906dc08565",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 111792,
+          "sha256": "c1b17527c5b0e0387496fd078b7d2c8f37b360138b0e279ff5e7128c6f2718bb",
+          "label": "splash-landscape"
+        }
+      ],
+      "durationMs": 6309,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 1024×1536 · 服务端 6241 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json · 母版出图（apps/hidden3d/public/assets/textures/splash-portrait.png）未入库，此处指向由母版派生的发布文件：splash-portrait、splash-landscape",
+      "evidence": [
+        "engines/3d/assets-src/hidden3d/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/hidden3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "横屏启动屏（2532×1170 WebP）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横屏游戏启动画面：三座精致的立体微缩房间剖面并排陈列在深色展台上——左侧月光魔法阁楼、中间暖金灯光玩具店、右侧青蓝海底观景舱，每个房间里都藏满精致小物件，金色放大镜悬浮在前景，电影级光影，3D渲染质感，宽银幕构图，高细节，高完成度，无文字，无人物。",
+      "seed": 10411,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 143192,
+          "sha256": "f469245879e2d0113f09dbd5c7f8cbee90f89192ae7f95415f1b4a906dc08565",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 111792,
+          "sha256": "c1b17527c5b0e0387496fd078b7d2c8f37b360138b0e279ff5e7128c6f2718bb",
+          "label": "splash-landscape"
+        }
+      ],
+      "durationMs": 6298,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1536×1024 · 服务端 6235 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json · 母版出图（apps/hidden3d/public/assets/textures/splash-landscape.png）未入库，此处指向由母版派生的发布文件：splash-portrait、splash-landscape",
+      "evidence": [
+        "engines/3d/assets-src/hidden3d/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/hidden3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 15 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-attic-mural.jpg",
+          "bytes": 106432,
+          "sha256": "1b8c2474f5e04082733fc4de22b832b75cd1c2150117141a31ff1cdab2dc68be",
+          "label": "tex-hidden-attic-mural"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-toys-mural.jpg",
+          "bytes": 112250,
+          "sha256": "bf93083210394b0cb7f48b3ec903d5ada6470c70b1015065054191ed9d46b349",
+          "label": "tex-hidden-toys-mural"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-sub-mural.jpg",
+          "bytes": 115422,
+          "sha256": "9d656874b7c6750303597dbbcdb88a64ef11721e5313b49838d1b75f5b62ff61",
+          "label": "tex-hidden-sub-mural"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-attic-wall.jpg",
+          "bytes": 185554,
+          "sha256": "255fa5c658a61187edc3a4db7f9447201e14291e73cbe3b9b3e32d617aabbf9e",
+          "label": "tex-hidden-attic-wall"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-toys-wall.jpg",
+          "bytes": 146490,
+          "sha256": "2480e231cb6a00cca7908eeb5b0f3f2dc2e354d9c3a63e1057e68b5e67b2dfaa",
+          "label": "tex-hidden-toys-wall"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-sub-wall.jpg",
+          "bytes": 146830,
+          "sha256": "91fa08abc3da82840fb07892239d0839b2a27276d06a2b4c2816021658587ba4",
+          "label": "tex-hidden-sub-wall"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-attic-floor.jpg",
+          "bytes": 135520,
+          "sha256": "80edbe73d825435e174b6888f35255fe0b2e05274d56a7eb77150a2e41e66199",
+          "label": "tex-hidden-attic-floor"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-toys-floor.jpg",
+          "bytes": 206096,
+          "sha256": "0182002cefedb074b9ff3f49a68bd1c9496c3f16fbedb0568fd2d19673bc0e04",
+          "label": "tex-hidden-toys-floor"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/textures/tex-hidden-sub-floor.jpg",
+          "bytes": 309529,
+          "sha256": "c7a2de62ed87a1f83ca70822ecb1581b5f14ad7944fa71bfae5dccf2d803aa55",
+          "label": "tex-hidden-sub-floor"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 143192,
+          "sha256": "f469245879e2d0113f09dbd5c7f8cbee90f89192ae7f95415f1b4a906dc08565",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 111792,
+          "sha256": "c1b17527c5b0e0387496fd078b7d2c8f37b360138b0e279ff5e7128c6f2718bb",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/icons/icon-512.png",
+          "bytes": 350507,
+          "sha256": "73d5f312f46a43578e587a66e885b1ba9645c55c805c824b1ef7d5e7c1524125",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/icons/icon-192.png",
+          "bytes": 62846,
+          "sha256": "921d12f6759f7f380b4b573b0dba0506d636d0f254d5146202883449ace62abb",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/icons/icon-maskable-512.png",
+          "bytes": 209607,
+          "sha256": "2fe4b56de2544467c1d070070dfe38833f7090619f84b46b0216d2d249a96254",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/icons/apple-touch-icon.png",
+          "bytes": 48551,
+          "sha256": "3ad1dadf61d08f21e84d7f7063f7d5e94f6950041558683c7fa6a8bb8ffb5061",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:bgm:bgm-attic-musicbox",
+      "stage": "audio",
+      "title": "BGM · bgm-attic-musicbox",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Whimsical mysterious attic music box tune, celesta melody, pizzicato strings, soft shaker, airy pad, sneaking curious quest mood, crisp detailed mix, gentle groove, seamless loop.",
+      "seed": 2026123116,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/bgm-attic-musicbox.mp3",
+          "bytes": 1161416,
+          "sha256": "25b87ccdbb9569623647e0a318203f430f82b684042e8b7f1992356b529e1f96",
+          "label": "bgm-attic-musicbox"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "96 BPM · D minor · 母带 58s 无缝循环 · -16.91 LUFS · TP -1.83 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:10:02.331Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:bgm:bgm-toys-march",
+      "stage": "audio",
+      "title": "BGM · bgm-toys-march",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Playful toy shop march, xylophone melody, tuba bass, snare and handclaps, trombone accents, bright circus energy, mischievous hidden-object fun, vivid studio mix, seamless loop.",
+      "seed": 2026123117,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/bgm-toys-march.mp3",
+          "bytes": 1161412,
+          "sha256": "3464b3f9689dbce040bc30b503e0d1b3c40aa7d37fd8c700f51ba3064072c825",
+          "label": "bgm-toys-march"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "112 BPM · C major · 母带 58s 无缝循环 · -16.43 LUFS · TP -3.57 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:33.131Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:bgm:bgm-sub-dive",
+      "stage": "audio",
+      "title": "BGM · bgm-sub-dive",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Deep underwater ambient for a submarine cabin, slow soft sub kick, sonar bell pings, warm dark pads, gentle bubbles and shimmering textures, mysterious calm exploration, spacious cinematic mix, seamless loop.",
+      "seed": 2026123118,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/bgm-sub-dive.mp3",
+          "bytes": 1161410,
+          "sha256": "c520adef216c2e9f993821fe02f795a595208aa3cfa8f181ed2ad70bffea405b",
+          "label": "bgm-sub-dive"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "80 BPM · A minor · 母带 58s 无缝循环 · -16.35 LUFS · TP -1.88 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:37.014Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（16 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-tap.mp3",
+          "bytes": 3334,
+          "sha256": "df6e81088c685834aabeaaeb632d60764659ab46b84af7358f22b46493c9e884",
+          "label": "sfx-tap"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-crit.mp3",
+          "bytes": 6992,
+          "sha256": "309c890e05b1ad4d997c4ddd77b4fa82e79b23a95097c8b19ecf5d04cbb619b2",
+          "label": "sfx-crit"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-break.mp3",
+          "bytes": 8820,
+          "sha256": "51397e272ac58422b99693067897f35f3a523092f8ac2297de285fba303601c4",
+          "label": "sfx-break"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-layer.mp3",
+          "bytes": 16500,
+          "sha256": "c1d33a1526a79c728ffa5fe1cd342f4596a78c57a600b98a83513e557ba46680",
+          "label": "sfx-layer"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-buy.mp3",
+          "bytes": 8820,
+          "sha256": "1102483dddce75c6f68d0cf2108cca744b75e7ec051396c129ec050433d46bd1",
+          "label": "sfx-buy"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-deny.mp3",
+          "bytes": 5894,
+          "sha256": "7c4e104464c63602e277ca8dfef0b3ea81f6ed7a0c524df6b39f09761223dc1a",
+          "label": "sfx-deny"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-cart.mp3",
+          "bytes": 11014,
+          "sha256": "a345dfe5864c2efdf2c8a1aa869c9a1b468cb6e51e641b0ed4dcc971d6043fda",
+          "label": "sfx-cart"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-gem.mp3",
+          "bytes": 9186,
+          "sha256": "4052c6c3c3803347e649016a646c1fed0cb1eec4c84444f2399418dac93ca463",
+          "label": "sfx-gem"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-offline.mp3",
+          "bytes": 15037,
+          "sha256": "eefc1e21eb2b13b84e1a6ae21f37cf659645458ab29fa2bdeec4e124f0ed8523",
+          "label": "sfx-offline"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-timeup.mp3",
+          "bytes": 13574,
+          "sha256": "0a4363dbd9bdbc7dc1b714e19fea49a02202de644c583f1555af281bb4931303",
+          "label": "sfx-timeup"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-win.mp3",
+          "bytes": 31860,
+          "sha256": "6de0d63b572838e82254f088c54fd2af5ad36d7c009d17f47cf0964b1791ec4e",
+          "label": "sfx-win"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-lose.mp3",
+          "bytes": 24912,
+          "sha256": "7b1948f75c935f62f1c85c4263443f328baf0078c0196b006e1823d688c54dcb",
+          "label": "sfx-lose"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-ui-tap.mp3",
+          "bytes": 2237,
+          "sha256": "b2a231c3c2ed93a41616b76c5534227ef643b360fc33a5e2b0edfa67c1ce430b",
+          "label": "sfx-ui-tap"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-ui-confirm.mp3",
+          "bytes": 3334,
+          "sha256": "d169ec98f1d245e1a0c625c79deb0f3ffe36452fd826ccc7a1d13bb772182899",
+          "label": "sfx-ui-confirm"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-ui-cancel.mp3",
+          "bytes": 3334,
+          "sha256": "1f46173b580b759b16f50f4f9ffa41bb6610c24c0e2a56c3fc8a8cdc97a83100",
+          "label": "sfx-ui-cancel"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/sfx-star.mp3",
+          "bytes": 8089,
+          "sha256": "cd319a0e4fe3456b60d9632f305318aaeba0993b56001f399d8debf57e3eba60",
+          "label": "sfx-star"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/hidden3d/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/package.json",
+          "bytes": 373,
+          "sha256": "c5bb736f737b47aed6b762f31bcb54262c61d86682346026a569e6a83eae1ab7"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/index.html",
+          "bytes": 4695,
+          "sha256": "b72321ee5df7bc4d1f62011059eef66e8c79028712533d32ae43958fe0e157c0"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "7149f77f3d7f8dc38f12d77920fe54785337360f50116da48d36764fc0ea22ca"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/src/audio.ts",
+          "bytes": 5480,
+          "sha256": "4be739a4703bb54c18c033dd46132335373cfa298a907a0b0d9b4ac1b265b249"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/src/i18n.ts",
+          "bytes": 9685,
+          "sha256": "1d52b3a056871270456ec58e39f820b298a8a13cc83ab35e21e8fd2539bcc737"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/src/main.ts",
+          "bytes": 44636,
+          "sha256": "da26b7f6d53245b72deeba9887aeba4ff4d2337eea035fd8e8738f2f1aba6e8c"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/src/options.ts",
+          "bytes": 10248,
+          "sha256": "bf4780cc3f030fb4c026fb4d48185c4d4bc49a82f852f26f75c282c8a7219934"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/src/scene.ts",
+          "bytes": 43918,
+          "sha256": "fd35be0ef4da68723895e60df13a65083c4b014fe2d953ef0a031e97312dd5c1"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/src/style.css",
+          "bytes": 40013,
+          "sha256": "c3488b5db903149995eedc6a47c21e95d6b358af0feda21425d1d5ea3cbb7e17"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/src/ui.ts",
+          "bytes": 23598,
+          "sha256": "2608f50d8ed8918c16242a41749a7100ae247d0bb57189911adfafca8a687068"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 hidden3d@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/hidden3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/hidden3d/manifest.json",
+          "bytes": 7401,
+          "sha256": "ff5fd89ff8fba1821bd1b64bc61776811f29d1180e49c668db3203a778438bd2"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/hidden3d/app.js",
+          "bytes": 1280944,
+          "sha256": "b3c64fc16a432113ca2670304c8fd8d7b4bb56354c4e0dd45485e050877bf96e"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/hidden3d/app.css",
+          "bytes": 31514,
+          "sha256": "3896d2c58364df34d35021fbe81ad7fd63e3b184298b177f77f6f9464434962a"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/dist/index.html",
+          "bytes": 4873,
+          "sha256": "2bbd15d3129598bad86098faddb1439498a45e956f20b1098b013a2974d298e8"
+        }
+      ],
+      "durationMs": 957,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:50:04.175Z · dist 89 文件 / 12.32 MB · app.js 1,280,944 B · app.css 31,514 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/hidden3d/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/hidden3d/hidden3d-1.1.0-single.html",
+          "bytes": 10012740,
+          "sha256": "c9a3bd87f44e41bfc8dcc906ace0f00421e5f2e1026c3ab61da1809c1adbca5a"
+        },
+        {
+          "path": "engines/3d/examples/hidden3d/hidden3d-1.1.0-web.zip",
+          "bytes": 7683085,
+          "sha256": "b807f4ff62040918917eafab780e0cd0fe5a318b5e50a34734663a01d0b0d11c"
+        }
+      ],
+      "durationMs": 1320,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 9.55 MB（软 15 / 硬 20 MB）· 内联 71 文件（40 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 599 ms / 首屏 953 ms） · Web ZIP 90 条目",
+      "evidence": [
+        "engines/3d/examples/hidden3d/hidden3d-1.1.0-single.json",
+        "engines/3d/examples/hidden3d/hidden3d-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:hidden3d:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头缓慢横移扫过三间并排的微缩房间剖面：阁楼、厨房与水族箱，水族箱里小鱼游动，灯光柔和闪烁，各房间珍藏的小物件微微泛光，画面稳定连贯，无文字",
+      "seed": 20261250,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 111792,
+          "sha256": "c1b17527c5b0e0387496fd078b7d2c8f37b360138b0e279ff5e7128c6f2718bb",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/video/intro.mp4",
+          "bytes": 912989,
+          "sha256": "a679fb21fcd7ca75a0d1780a156b7f32139aaf9e550db52a3e428ba30f632615",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/video/intro-master.mp4",
+          "bytes": 1461789,
+          "sha256": "bd24464166e90f7c453dc8626dbd2bca0c5c099dba991fdfe0735598e6b2f298",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/video/outro.mp4",
+          "bytes": 663523,
+          "sha256": "96b51000e106b696aabeb6f45f3c089f33ad928ae9de6f88aef5053888cc21f4",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/video/transition.mp4",
+          "bytes": 1386332,
+          "sha256": "9417a7a157e9a1279db86276192046ebe16ae2c20684dfd3df550e2d0af6779d",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1683984,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 0.87 MB · SSIM 0.880 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 1.39 MB · SSIM 0.917 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 0.63 MB · SSIM 0.883 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.32 MB · SSIM 0.881 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/hidden3d/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/hidden3d-intro-fast-20261231T082833.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/hidden3d-strip.jpg",
+        "engines/3d/apps/hidden3d/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/hidden3d-intro-master-20261231T144220.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/hidden3d-master-strip.jpg",
+        "engines/3d/apps/hidden3d/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/hidden3d-outro-fast-20261231T160526.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/hidden3d-outro-strip.jpg",
+        "engines/3d/apps/hidden3d/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/hidden3d-transition-fast-20261231T170438.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/hidden3d-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.880（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.917（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.883（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.881（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "12/12 项通过 · app v0.27.0 · 载入 418 ms",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-hidden3d-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "12/12 项通过 · app v0.28.0",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-hidden3d-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 67/67 · AppFeel 8/8 · 矩阵 46/46 · 探针 6/6 · 安全区 6/6 · 运行时 1/1",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-hidden3d-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 4 · 待补 0",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-hidden3d-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 599 ms / 首屏 953 ms · 内联 71 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/hidden3d/hidden3d-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 368 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-hidden3d/test/kernel-hidden3d.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/hidden3d/assets.manifest.json",
+      "role": "manifest",
+      "note": "80 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/hidden3d/hidden3d-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-hidden3d/test/kernel-hidden3d.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "12 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-attic-mural.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-toys-mural.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-sub-mural.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-attic-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-toys-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-sub-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-attic-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-toys-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/comfy/jobs/tex-hidden-sub-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hidden3d/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/hidden3d/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 89 文件"
+    },
+    {
+      "path": "engines/3d/examples/hidden3d/hidden3d-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 90 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-hidden3d-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-hidden3d-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-hidden3d-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-hidden3d-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

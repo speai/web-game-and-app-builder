@@ -1,0 +1,177 @@
+{
+  "note": "escape-room ComfyUI 出图任务清单（6 张 1024² 主题 PBR 基色 + 图标母版 + 2 张启动屏）。所有任务共用 z-image-escape-room.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/escape-room/comfy/workflows/z-image-escape-room.json",
+  "jobs": [
+    {
+      "id": "tex-escape-study-wall",
+      "ok": true,
+      "out": "apps/escape-room/public/assets/textures/tex-escape-study-wall.png",
+      "seed": 4101,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/escape-room/comfy/workflows/z-image-escape-room.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "书房墙面维多利亚大马士革壁纸（运行时贴到 StudyWallPaper 材质）",
+      "bytes": 2021756,
+      "wallMs": 4280,
+      "completedAt": "2026-12-29T11:00:18.123Z",
+      "serverRunMs": 4085
+    },
+    {
+      "id": "tex-escape-study-floor",
+      "ok": true,
+      "out": "apps/escape-room/public/assets/textures/tex-escape-study-floor.png",
+      "seed": 4102,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/escape-room/comfy/workflows/z-image-escape-room.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "书房深胡桃鱼骨拼木地板（运行时贴到 StudyFloor 材质）",
+      "bytes": 1408638,
+      "wallMs": 4260,
+      "completedAt": "2026-12-29T11:00:22.385Z",
+      "serverRunMs": 4089
+    },
+    {
+      "id": "tex-escape-lab-wall",
+      "ok": true,
+      "out": "apps/escape-room/public/assets/textures/tex-escape-lab-wall.png",
+      "seed": 4103,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/escape-room/comfy/workflows/z-image-escape-room.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "量子实验室拉丝金属墙板（运行时贴到 LabWallPanel 材质）",
+      "bytes": 1263832,
+      "wallMs": 4282,
+      "completedAt": "2026-12-29T11:00:26.668Z",
+      "serverRunMs": 4107
+    },
+    {
+      "id": "tex-escape-lab-floor",
+      "ok": true,
+      "out": "apps/escape-room/public/assets/textures/tex-escape-lab-floor.png",
+      "seed": 4104,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/escape-room/comfy/workflows/z-image-escape-room.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "量子实验室深色环氧地面（运行时贴到 LabFloor 材质）",
+      "bytes": 1745546,
+      "wallMs": 4263,
+      "completedAt": "2026-12-29T11:00:30.931Z",
+      "serverRunMs": 4101
+    },
+    {
+      "id": "tex-escape-cabin-wall",
+      "ok": true,
+      "out": "apps/escape-room/public/assets/textures/tex-escape-cabin-wall.png",
+      "seed": 4105,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/escape-room/comfy/workflows/z-image-escape-room.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "幽灵船舱斑驳铆接铁板墙（运行时贴到 CabinWall 材质）",
+      "bytes": 1548570,
+      "wallMs": 4266,
+      "completedAt": "2026-12-29T11:00:35.199Z",
+      "serverRunMs": 4102
+    },
+    {
+      "id": "tex-escape-cabin-floor",
+      "ok": true,
+      "out": "apps/escape-room/public/assets/textures/tex-escape-cabin-floor.png",
+      "seed": 4106,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/escape-room/comfy/workflows/z-image-escape-room.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "幽灵船舱风化橡木甲板（运行时贴到 CabinFloor 材质）",
+      "bytes": 1631639,
+      "wallMs": 4277,
+      "completedAt": "2026-12-29T11:00:39.476Z",
+      "serverRunMs": 4105
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "assets-src/escape-room/comfy/selected/icon-master.png",
+      "seed": 4111,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/escape-room/comfy/workflows/z-image-escape-room.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母版（再由 Pillow 派生 512 / 192 / maskable / apple-touch）",
+      "bytes": 1047941,
+      "wallMs": 14590,
+      "completedAt": "2026-12-29T11:00:09.977Z",
+      "serverRunMs": 14348
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "assets-src/escape-room/comfy/selected/splash-portrait.png",
+      "seed": 4121,
+      "width": 768,
+      "height": 1664,
+      "workflow": "assets-src/escape-room/comfy/workflows/z-image-escape-room.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "竖屏启动屏主视觉（转 WebP 1170×2532）",
+      "bytes": 1409296,
+      "wallMs": 5505,
+      "completedAt": "2026-12-29T11:00:44.982Z",
+      "serverRunMs": 5320
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "assets-src/escape-room/comfy/selected/splash-landscape.png",
+      "seed": 4122,
+      "width": 1664,
+      "height": 768,
+      "workflow": "assets-src/escape-room/comfy/workflows/z-image-escape-room.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "横屏启动屏主视觉（转 WebP 2532×1170）",
+      "bytes": 1574966,
+      "wallMs": 5286,
+      "completedAt": "2026-12-29T11:00:50.270Z",
+      "serverRunMs": 5120
+    }
+  ]
+}

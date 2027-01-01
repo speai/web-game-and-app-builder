@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "f318438a-0d49-4550-8052-9c9410a580e0",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 10321,
+  "promptText": "蒸汽朋克海底观景舱的微缩立体全景壁画：巨大的黄铜舷窗外是深蓝海底与成群发光鱼影，舱内铜管、铆钉金属板、青色灯带，潜水头盔、船锚、发光珍珠、海星、小章鱼与漂流瓶点缀其间，深蓝与青色冷光配黄铜暖色高光，电影级光影，3D渲染质感，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+  "overrides": {
+    "5": {
+      "text": "蒸汽朋克海底观景舱的微缩立体全景壁画：巨大的黄铜舷窗外是深蓝海底与成群发光鱼影，舱内铜管、铆钉金属板、青色灯带，潜水头盔、船锚、发光珍珠、海星、小章鱼与漂流瓶点缀其间，深蓝与青色冷光配黄铜暖色高光，电影级光影，3D渲染质感，游戏场景背景，横幅构图，高细节，无文字，无人物。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 512
+    },
+    "8": {
+      "seed": 10321
+    },
+    "10": {
+      "filename_prefix": "hidden3d/sub-mural"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "sub-mural_00001_.png",
+    "subfolder": "hidden3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\textures\\tex-hidden-sub-mural.png",
+  "bytes": 758922,
+  "queueWaitAndRunMs": 2061,
+  "polls": 3,
+  "totalMs": 2122,
+  "wallMs": 2188,
+  "statsFile": null
+}

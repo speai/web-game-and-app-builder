@@ -1,0 +1,279 @@
+{
+  "ok": true,
+  "blender": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+  "models": [
+    {
+      "name": "gem-red",
+      "glb": "apps/match3-3d/public/assets/models/gem-red.glb",
+      "bytes": 12888,
+      "triangles": 316,
+      "vertices": 164,
+      "objects": 1,
+      "materials": [
+        "RubyRedBody",
+        "RubyRedCore",
+        "RubyRedGold"
+      ],
+      "nodes": [
+        "GemMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "gem-orange",
+      "glb": "apps/match3-3d/public/assets/models/gem-orange.glb",
+      "bytes": 23912,
+      "triangles": 456,
+      "vertices": 232,
+      "objects": 1,
+      "materials": [
+        "AmberOrangeBody",
+        "AmberOrangeCore",
+        "AmberOrangeGold"
+      ],
+      "nodes": [
+        "GemMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "gem-yellow",
+      "glb": "apps/match3-3d/public/assets/models/gem-yellow.glb",
+      "bytes": 11376,
+      "triangles": 276,
+      "vertices": 144,
+      "objects": 1,
+      "materials": [
+        "CitrineYellowBody",
+        "CitrineYellowCore",
+        "CitrineYellowGold"
+      ],
+      "nodes": [
+        "GemMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "gem-green",
+      "glb": "apps/match3-3d/public/assets/models/gem-green.glb",
+      "bytes": 12312,
+      "triangles": 300,
+      "vertices": 156,
+      "objects": 1,
+      "materials": [
+        "EmeraldGreenBody",
+        "EmeraldGreenCore",
+        "EmeraldGreenGold"
+      ],
+      "nodes": [
+        "GemMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "gem-blue",
+      "glb": "apps/match3-3d/public/assets/models/gem-blue.glb",
+      "bytes": 11976,
+      "triangles": 292,
+      "vertices": 152,
+      "objects": 1,
+      "materials": [
+        "SapphireBlueBody",
+        "SapphireBlueCore",
+        "SapphireBlueGold"
+      ],
+      "nodes": [
+        "GemMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "gem-purple",
+      "glb": "apps/match3-3d/public/assets/models/gem-purple.glb",
+      "bytes": 13400,
+      "triangles": 280,
+      "vertices": 144,
+      "objects": 1,
+      "materials": [
+        "AmethystPurpleBody",
+        "AmethystPurpleCore",
+        "AmethystPurpleGold"
+      ],
+      "nodes": [
+        "GemMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "gem-rainbow",
+      "glb": "apps/match3-3d/public/assets/models/gem-rainbow.glb",
+      "bytes": 20156,
+      "triangles": 440,
+      "vertices": 240,
+      "objects": 1,
+      "materials": [
+        "PrismRainbowBody",
+        "PrismRainbowCore",
+        "PrismRainbowGold"
+      ],
+      "nodes": [
+        "GemMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "gem-ring",
+      "glb": "apps/match3-3d/public/assets/models/gem-ring.glb",
+      "bytes": 18184,
+      "triangles": 592,
+      "vertices": 304,
+      "objects": 1,
+      "materials": [
+        "SpecialGold",
+        "SpecialWhite"
+      ],
+      "nodes": [
+        "RingMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tray-candy",
+      "glb": "apps/match3-3d/public/assets/models/tray-candy.glb",
+      "bytes": 592100,
+      "triangles": 7536,
+      "vertices": 3920,
+      "objects": 1,
+      "materials": [
+        "TrayDot",
+        "TrayPadA",
+        "TrayPadB",
+        "TrayRim",
+        "TrayTopCandy",
+        "TrayTrim"
+      ],
+      "nodes": [
+        "TrayMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tray-ice",
+      "glb": "apps/match3-3d/public/assets/models/tray-ice.glb",
+      "bytes": 742548,
+      "triangles": 6576,
+      "vertices": 3448,
+      "objects": 1,
+      "materials": [
+        "TrayDot",
+        "TrayPadA",
+        "TrayPadB",
+        "TrayRim",
+        "TrayTopIce",
+        "TrayTrim"
+      ],
+      "nodes": [
+        "TrayMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tray-night",
+      "glb": "apps/match3-3d/public/assets/models/tray-night.glb",
+      "bytes": 699528,
+      "triangles": 6640,
+      "vertices": 3480,
+      "objects": 1,
+      "materials": [
+        "TrayDot",
+        "TrayPadA",
+        "TrayPadB",
+        "TrayRim",
+        "TrayTopNight",
+        "TrayTrim"
+      ],
+      "nodes": [
+        "TrayMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "jar",
+      "glb": "apps/match3-3d/public/assets/models/jar.glb",
+      "bytes": 47244,
+      "triangles": 1500,
+      "vertices": 762,
+      "objects": 1,
+      "materials": [
+        "JarBody",
+        "JarCream",
+        "JarGold",
+        "JarStar"
+      ],
+      "nodes": [
+        "JarMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "env-candy",
+      "glb": "apps/match3-3d/public/assets/models/env-candy.glb",
+      "bytes": 293056,
+      "triangles": 10052,
+      "vertices": 5148,
+      "objects": 1,
+      "materials": [
+        "EnvBerry",
+        "EnvCream",
+        "EnvGlow",
+        "EnvGold",
+        "EnvMint",
+        "EnvPink"
+      ],
+      "nodes": [
+        "EnvMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "env-ice",
+      "glb": "apps/match3-3d/public/assets/models/env-ice.glb",
+      "bytes": 131720,
+      "triangles": 3904,
+      "vertices": 2068,
+      "objects": 1,
+      "materials": [
+        "EnvDeep",
+        "EnvGlow",
+        "EnvGold",
+        "EnvIce",
+        "EnvSnow"
+      ],
+      "nodes": [
+        "EnvMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "env-night",
+      "glb": "apps/match3-3d/public/assets/models/env-night.glb",
+      "bytes": 204268,
+      "triangles": 6620,
+      "vertices": 3462,
+      "objects": 1,
+      "materials": [
+        "EnvCream",
+        "EnvGlow",
+        "EnvGold",
+        "EnvNight",
+        "EnvPurple",
+        "EnvStar"
+      ],
+      "nodes": [
+        "EnvMesh"
+      ],
+      "exportMs": null
+    }
+  ],
+  "builtAt": "2026-12-29T00:43:01.417Z"
+}

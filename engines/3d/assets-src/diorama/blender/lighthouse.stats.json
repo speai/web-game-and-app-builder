@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\lighthouse.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\lighthouse.glb",
+  "bytes": 96796,
+  "elapsedMs": 344.1,
+  "scene": "dio_lighthouse",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "LighthouseMesh",
+      "vertices": 1116,
+      "triangles": 2128,
+      "materials": [
+        "StoneBrick",
+        "LightWhite",
+        "LightRed",
+        "StoneDark",
+        "IronDark",
+        "LampRoom",
+        "Brass",
+        "WoodDark",
+        "GlassWarm"
+      ]
+    }
+  ],
+  "totalVertices": 1116,
+  "totalTriangles": 2128,
+  "materials": [
+    "Brass",
+    "GlassWarm",
+    "IronDark",
+    "LampRoom",
+    "LightRed",
+    "LightWhite",
+    "StoneBrick",
+    "StoneDark",
+    "WoodDark"
+  ],
+  "images": [
+    "tex-diorama-plaster-normal.jpg",
+    "tex-diorama-plaster.jpg",
+    "tex-diorama-roof-normal.jpg",
+    "tex-diorama-roof.jpg",
+    "tex-diorama-stone-normal.jpg",
+    "tex-diorama-stone.jpg",
+    "tex-diorama-wood-normal.jpg",
+    "tex-diorama-wood.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

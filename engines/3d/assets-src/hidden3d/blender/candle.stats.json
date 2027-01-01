@@ -1,0 +1,123 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\blender\\candle.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\models\\candle.glb",
+  "bytes": 44188,
+  "elapsedMs": 373.3,
+  "scene": "Scene",
+  "objectCount": 11,
+  "objectsByType": {
+    "MESH": 11
+  },
+  "meshes": [
+    {
+      "name": "Dish",
+      "vertices": 132,
+      "triangles": 260,
+      "materials": [
+        "Brass"
+      ]
+    },
+    {
+      "name": "DishRim",
+      "vertices": 132,
+      "triangles": 264,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Handle",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "Brass"
+      ]
+    },
+    {
+      "name": "Candle",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Drip0",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Drip1",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Drip2",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Wick",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "Black"
+      ]
+    },
+    {
+      "name": "FlameOuter",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "GlowGold"
+      ]
+    },
+    {
+      "name": "FlameCore",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "GlowWarm"
+      ]
+    },
+    {
+      "name": "Glow",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "GlowWarm"
+      ]
+    }
+  ],
+  "totalVertices": 568,
+  "totalTriangles": 1100,
+  "materials": [
+    "Black",
+    "Brass",
+    "Cream",
+    "GlowGold",
+    "GlowWarm",
+    "Gold"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

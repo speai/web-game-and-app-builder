@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\blender\\cubie.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\cube-turn\\public\\assets\\models\\cubie.glb",
+  "bytes": 14808,
+  "elapsedMs": 1885.1,
+  "scene": "ct_cubie",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "CubieMesh",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "CubieBody"
+      ]
+    }
+  ],
+  "totalVertices": 96,
+  "totalTriangles": 188,
+  "materials": [
+    "CubieBody"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

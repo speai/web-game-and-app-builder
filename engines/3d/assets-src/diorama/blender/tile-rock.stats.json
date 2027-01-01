@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\tile-rock.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\tile-rock.glb",
+  "bytes": 23384,
+  "elapsedMs": 337.6,
+  "scene": "dio_tile-rock",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "TileRockMesh",
+      "vertices": 184,
+      "triangles": 336,
+      "materials": [
+        "RockSide",
+        "RockTop",
+        "RockBump",
+        "RockMoss"
+      ]
+    }
+  ],
+  "totalVertices": 184,
+  "totalTriangles": 336,
+  "materials": [
+    "RockBump",
+    "RockMoss",
+    "RockSide",
+    "RockTop"
+  ],
+  "images": [
+    "tex-diorama-rock-normal.jpg",
+    "tex-diorama-rock.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

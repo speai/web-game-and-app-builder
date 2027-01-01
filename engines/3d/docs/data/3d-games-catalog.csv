@@ -1,0 +1,21 @@
+id,cat,nameCn,nameEn,play,modes,hook,kernel,wave,form,camera,art,note
+lane-runner,C1,车道疾跑,Lane Dash,三车道自动前进，换道、跳跃、滑铲躲开障碍，收集金币冲高分,无尽 / 每日挑战 / 计时冲刺,霓虹暮色城市、峡谷、雪原三主题渐进，全套 Blender 角色与场景资产，追尾镜头速度感,kernel-lane-runner,F1,无尽,FollowCam,Blender 角色与障碍金币与三段场景套件；ComfyUI 霓虹招牌与路面贴图及启动屏；Bloom 与拖尾粒子,旗舰 01 样板；验证追尾相机、车道生成、InstancedMesh、对象池与全屏 App 体验
+tilt-maze,C2,迷宫滚球,Tilt Maze,倾斜盘面让滚球避开深坑，收集星星后滚到终点,关卡 / 限时挑战 / 每日谜题,玻璃与金属质感盘面，庭院、机械、星象三主题，翻板与移动挡板与传送带机关,kernel-tilt-maze,F1,关卡,TopDownCam,Blender 盘面与机关与滚球模型加烘焙 AO；ComfyUI 玉石金属贴图；clearcoat 材质,旗舰 02；验证球体碰撞、机关、关卡可解性校验与确定性回放
+whack3d,C3,地鼠三洞,Whack 3D,地鼠从 3D 地洞冒头，点中得分，别打炸弹,经典 60 秒 / 生存 / 每日挑战,花园、厨房、工坊三场景，6 个 Q 版角色带骨骼动画，锤子与冰冻与双倍道具,kernel-whack3d,F1,限时,TopDownCam,Blender 地鼠角色与场景套件；ComfyUI 角色皮肤贴图；挤压回弹动画,旗舰 03；验证点击射线、骨骼动画、DOM 投影与灯光
+hoops,C3,投篮机,Hoop Shot,拖拽蓄力把篮球投进 3D 篮筐，连续命中加分,限时 60 秒 / 连中挑战 / 每日挑战,街头球场、游乐园、海滩黄昏三场景，篮球拖尾与篮网摆动与命中特效,kernel-hoops,F1,限时,FollowCam,Blender 篮板篮筐与球场与观众道具；ComfyUI 涂鸦地面贴图；Bloom 灯光,旗舰 04；解析弹道、拖拽瞄准、体育展示感
+hop-platform,C1,高空跳台,Sky Hopper,连续踩平台向上跳，躲开移动平台与弹簧，收集星星登顶,关卡 / 无尽爬塔 / 每日挑战,花园、云海、星夜三世界浮空岛，Q 版角色跳跃动画与落点特效,kernel-hop-platform,F2,关卡,FollowCam,Blender 角色骨骼动画与浮岛弹簧机关模型；ComfyUI 云海背景与材质贴图,平台跳跃考落脚判定、关卡数据与可解性校验
+match3-3d,C2,立体三消,Cube Match,在 3D 棋盘上交换相邻方块，三连消除并触发连锁,经典关卡 / 限时 / 无尽,糖果宝石材质透射加清漆，爆炸与彩虹特殊块与连锁大特效,kernel-match3-3d,F2,关卡,TopDownCam,Blender 宝石方块与罐子与礼盒；ComfyUI 糖果贴图；Bloom 高光,立体棋盘、交换动画、死局重排与消除爽感
+sokoban3d,C2,立体推箱,Box Push 3D,在 3D 房间里把所有箱子推到目标点,关卡 24 关 / 每日一关 / 限步挑战,木屋、庭院、冰屋三主题房间，精致木箱与地毯与壁炉道具,kernel-sokoban3d,F2,关卡,TopDownCam,Blender 房间套件与箱子与目标点模型；ComfyUI 木纹石纹贴图；柔和室内光,关卡包必须带 BFS 可解性证明；撤销与提示系统
+diorama,C5,小岛沙盘,Tiny Isle,在微缩小岛上摆放建筑、树木与天气，打造自己的立体小世界,自由沙盘 / 每日主题 / 拍照分享,微缩移轴感与昼夜天气循环，Blender 全套微缩建筑与植被,kernel-diorama,F2,沙盒,OrbitCam,Blender 20 个以上微缩建筑与植被；ComfyUI 天空与贴图；DOF 加柔和阴影,网格存档不超过 16KB；分享码；画质展示位
+cube-turn,C2,方块转面,Cube Turn,转动立方体每一层，把每个面都恢复同色,限时复原 / 步数挑战 / 每日打乱,金、木、水晶三套方块材质，倒角高光与旋转动画,kernel-cube-turn,F3,限时,OrbitCam,Blender 高倒角方块模型；ComfyUI 金属与木纹贴图；环境反射 IBL,层旋转动画与复原校验；只用通用描述名
+bowling,C3,保龄球道,Strike Lane,蓄力与旋转掷球，击倒全部球瓶,经典 10 局 / 限时冲分 / 每日挑战,复古霓虹、经典木纹、太空三球馆，球瓶倒飞动画与全中特效,kernel-bowling,F3,回合,LaneCam,Blender 球道与球瓶与球模型；ComfyUI 木地板与霓虹贴图；聚光灯氛围,简化运动学球瓶；旋转与球速与落点三选项
+escape-room,C6,密室开门,One Room Out,点击房间里的线索与机关，找到钥匙打开房门,三主题房间 / 限时逃脱 / 每日谜题,书房、实验室、船舱三间高精度 Blender 房间，烛光与手电动态光,kernel-escape-room,F3,关卡,FirstPersonCam,Blender 高精度房间与道具加烘焙光照；ComfyUI 油画木纹金属贴图；SSAO 与 Bloom,点击拾取与线索状态机；卡关 30 秒提示按钮
+td3d,C7,立体塔防,Tower Defense 3D,在 3D 地图上建塔，挡住一波波怪物,战役 12 关 / 无尽波次 / 每日挑战,5 种塔与 8 种怪，草地、雪原、熔岩三地图，弹道与爆炸特效,kernel-td3d,F3,关卡,TopDownCam,Blender 塔与怪与地图套件；ComfyUI 地形贴图；Bloom 爆炸特效,格子寻路与射程；建塔后必须仍有活路
+pool3d,C3,台球清台,Pool Clear,瞄准击球，把台面彩球全部打进袋,清台模式 / 限时挑战 / 每日球局,精致球房场景，台球清漆反射与台呢质感,kernel-pool3d,F4,回合,TopDownCam,Blender 台球桌与球与球杆；ComfyUI 台呢与木纹贴图；球体 clearcoat,简化弹性碰撞；瞄准线与力度条
+golf3d,C3,迷你高尔夫,Mini Golf 3D,逐洞推杆进洞，避开风车、坡道与沙坑,18 洞巡回 / 每日一洞 / 一杆挑战,花园、海岛、太空三世界，18 个 Blender 手工球道,kernel-golf3d,F4,关卡,FollowCam,Blender 球道与风车与障碍与旗杆；ComfyUI 草地沙地贴图；室外光照,轻量坡度与风；杆数与标准杆计分
+rhythm3d,C4,立体音轨,Beat Lane,三轨音符落到判定线时点击，跟上节奏拿高分,曲目挑战 / 无尽模式 / 每日曲目,霓虹音浪舞台，音符与判定特效随节拍爆闪，强 Bloom 氛围,kernel-rhythm3d,F4,限时,LaneCam,Blender 舞台与音箱与音符；ComfyUI 霓虹背景；本地生成或程序化 BGM,谱面数据与判定窗口；音频偏移校准
+room-decor,C5,房间装扮,Cozy Room,摆放家具、换壁纸与配色，布置一间温暖的小房间,自由装修 / 主题任务 / 拍照分享,家具套件多配色，昼夜灯光切换，柔光室内氛围,kernel-room-decor,F4,沙盒,OrbitCam,Blender 30 个以上家具与灯具；ComfyUI 壁纸与装饰画；SSAO 室内光,槽位吸附；分享码；存档体积受限
+kart-lap,C1,迷你卡丁,Kart Lap,环道卡丁车三圈竞速，漂移过弯、吃加速带，与 AI 车手争第一,计时赛 / 杯赛 / 每日赛道,海滨、霓虹都市、雪山三条主题赛道，漂移胎痕与氮气特效,kernel-kart-lap,F5,回合,FollowCam,Blender 卡丁车与赛道套件；ComfyUI 看板与天空贴图；速度线与引擎粒子,样条赛道与轻量运动学；确定性 AI 驾驶
+idle-mine3d,C5,放置小矿,Idle Mine,挖矿、升级矿车与矿工，离线也能持续产出,经典放置 / 限时冲刺 / 每日签到,矿洞、水晶、熔岩三层矿道，矿车跑动与宝石闪光,kernel-idle-mine3d,F5,挂机,OrbitCam,Blender 矿车与矿工与矿石与矿洞；ComfyUI 岩壁与宝石贴图；点光氛围,离线收益纯函数；切后台暂停渲染
+hidden3d,C6,找物房间,Find It 3D,在立体房间里按清单找出隐藏物品,三场景 / 限时找物 / 每日清单,魔法阁楼、玩具店、海底舱三套高密度精致场景，可缩放环视,kernel-hidden3d,F5,浏览,OrbitCam,Blender 高密度场景摆件；ComfyUI 主题贴图与清单插画；柔和光照,射线拾取与放大镜；提示冷却
+rogue3d,C7,迷你肉鸽,Rogue Cubes,每局随机房间，组合技能与祝福，打穿十层地牢,冒险模式 / 每日挑战 / 无尽模式,地牢、冰窖、图书馆三主题房间，自动攻击与技能特效,kernel-rogue3d,F5,回合,TopDownCam,Blender 主角与怪物与房间机关；ComfyUI 地牢贴图；技能粒子,确定性随机；Build 组合 12 种以上

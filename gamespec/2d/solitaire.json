@@ -1,0 +1,442 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:solitaire",
+  "engine": "2d",
+  "slug": "solitaire",
+  "title": "纸牌接龙",
+  "titleEn": "Solitaire",
+  "category": {
+    "id": "board",
+    "label": "棋类对弈"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.248Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "经典克朗代克纸牌接龙：七列牌阵、四色基础牌堆，发 1 张或发 3 张，自动翻牌、无限撤销与一键收牌。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1209209
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:room-decor:bgm-cream-morning（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:solitaire:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id solitaire · 内核 kernel-solitaire · 1 项可调玩法 · 特性：发 1 张 / 发 3 张两种难度 / 自动翻牌 · 无限撤销 / 一键收牌 · 最佳步数记录",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:solitaire:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/cards-solitaire/game.config.json",
+          "bytes": 543,
+          "sha256": "19bb4240bb4c9aba6e379023fab13f4c9ee2bd0676c04d48c31cd971166fa971"
+        },
+        {
+          "path": "engines/2d/apps/cards-solitaire/package.json",
+          "bytes": 374,
+          "sha256": "ba36c876df4b90091ac576341e38ede678ae8bb6bc4119c8e2fab686c1dbc236"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 cards-solitaire · 默认主题 cream · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/cards-solitaire/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:solitaire:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-solitaire",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-solitaire/src/index.ts",
+          "bytes": 50,
+          "sha256": "524882b7fc219af68660a40d155a04c30013e4ab3d159a0c8cb0b9feb80ef00c"
+        },
+        {
+          "path": "engines/2d/packages/kernel-solitaire/src/kernel.ts",
+          "bytes": 11533,
+          "sha256": "0788de37b9c12b71c5a4acd75787bde419756b07d2ab4bcf9ccaf73f28fdb034"
+        },
+        {
+          "path": "engines/2d/packages/kernel-solitaire/src/types.ts",
+          "bytes": 2471,
+          "sha256": "45a66371b7ce2ec3b1fad776d5c8ee918f7b99b8673961b714d1e7cbd1ff9cf9"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "3 个源文件 · 单测 1 个文件 / 448 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-solitaire/test/kernel-solitaire.test.ts"
+      ]
+    },
+    {
+      "id": "2d:solitaire:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/cards-solitaire/index.html",
+          "bytes": 925,
+          "sha256": "c76925b2ded5af4947e9e9080449fa84a3528e124a6790f4b2beb733eae531ce"
+        },
+        {
+          "path": "engines/2d/apps/cards-solitaire/src/boot.ts",
+          "bytes": 20084,
+          "sha256": "57244a1513420c2e418368e1174cbb55e9d23654054975bd3e19fdff2c99c8b4"
+        },
+        {
+          "path": "engines/2d/apps/cards-solitaire/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/cards-solitaire/src/main.ts",
+          "bytes": 606,
+          "sha256": "1b6f48a698712744e01bd08bd2ecc0b474165dd6864e70566ee495edb0f7181e"
+        },
+        {
+          "path": "engines/2d/apps/cards-solitaire/src/runtime.ts",
+          "bytes": 2526,
+          "sha256": "d9ecc0b4fd761ca2dff3260686c4f1afe7bacc21fbee1263a5955bdba9c35ce9"
+        },
+        {
+          "path": "engines/2d/apps/cards-solitaire/src/shell.ts",
+          "bytes": 3154,
+          "sha256": "f36e8f5cf99341db8ce83cefd5468577a5fa2a00908540878f990dc00cd6a07b"
+        },
+        {
+          "path": "engines/2d/apps/cards-solitaire/src/style.css",
+          "bytes": 6750,
+          "sha256": "feb49ccce93093dda9536a6f70c2c51d4aef7c92890254e24c2fb816b4983100"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/cards-solitaire@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/cards-solitaire/package.json"
+      ]
+    },
+    {
+      "id": "2d:solitaire:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/solitaire.js",
+          "bytes": 77636,
+          "sha256": "d042594f3b6448f3e5102bf126ff191ec067eb55553a1c823673dc781e220268"
+        },
+        {
+          "path": "engines/2d/examples/solitaire-ember-draw3.html",
+          "bytes": 79667,
+          "sha256": "4b10c35fd1e4d7303938aade27cc022dd4b25993b53ae81f5c39f2b7777e5570"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 75.8 KB · 示例 77.8 KB（solitaire-ember-draw3.html）",
+      "evidence": [
+        "engines/2d/examples/solitaire-ember-draw3.html"
+      ]
+    },
+    {
+      "id": "2d:solitaire:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静。画面元素：木纹、玉石棋子与细腻织物纹理的抽象静物，暖光斜照，典雅安静，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20261503,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/solitaire/keyart.webp",
+          "bytes": 41538,
+          "sha256": "ea4aa615184549be2c6d743a3a220e947e2e69ff1803e32fa752760fd14837c1"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（40.6 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/solitaire/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:solitaire:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:room-decor:bgm-cream-morning）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Warm cream-morning interior decorating music， mellow electric piano seventh chords， kalimba pentatonic melody， soft shaker， airy pad， gentle hopeful sunlight mood， cozy clean mix， seamless loop. BPM 84. Key C major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123139,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/bgm-cream-morning.mp3",
+          "bytes": 1161419,
+          "sha256": "d5a107c79f1b4b93ab22ac542c94b1f988e35ace69918abcd848a4fc818d573f"
+        },
+        {
+          "path": "library/2d/bgm-loops/room-decor__bgm-cream-morning.mp3",
+          "bytes": 1075320,
+          "sha256": "40c67dba83a88e7995b2732fdf2bd2fb5c9776e03aa335524a4e2182d07672f7",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.45s–56.35s，2.25s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:room-decor:bgm-cream-morning（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.45s–56.35s + 2.25s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1050.1 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/room-decor/public/assets/audio/bgm-cream-morning.mp3",
+        "library/2d/bgm-loops/room-decor__bgm-cream-morning.mp3"
+      ]
+    },
+    {
+      "id": "2d:solitaire:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：温润木质纹理与玉石细纹叠加的典雅底纹，胡桃木与暖米色，细腻织物感，低对比度。细木纹与规则菱形暗纹平铺，玉石微光点缀，四边连续，整体均匀。低对比度、柔和均匀、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20291363,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/solitaire/texture.webp",
+          "bytes": 6252,
+          "sha256": "b5ae256f79d4ce53417aad05ec73dc42ca58af4e7d7a83974633b82617c83a2f"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（6.1 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/solitaire/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 448 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-solitaire/test/kernel-solitaire.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "solitaire-ember-draw3.html 存在 · 79,667 B · sha256 4b10c35fd1e4…",
+      "evidence": "engines/2d/examples/solitaire-ember-draw3.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=solitaire 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/cards-solitaire/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-solitaire/test/kernel-solitaire.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/solitaire.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/solitaire-ember-draw3.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

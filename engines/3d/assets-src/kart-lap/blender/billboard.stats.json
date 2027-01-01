@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\blender\\billboard.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\models\\billboard.glb",
+  "bytes": 21752,
+  "elapsedMs": 373.8,
+  "scene": "Scene",
+  "objectCount": 8,
+  "objectsByType": {
+    "MESH": 8
+  },
+  "meshes": [
+    {
+      "name": "Post-1.9",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "MetalDark"
+      ]
+    },
+    {
+      "name": "Post1.9",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "MetalDark"
+      ]
+    },
+    {
+      "name": "Board",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Banner"
+      ]
+    },
+    {
+      "name": "FrameTop",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "FrameBot",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Lamp-2.2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Glow"
+      ]
+    },
+    {
+      "name": "Lamp2.2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Glow"
+      ]
+    },
+    {
+      "name": "BackBrace",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "MetalDark"
+      ]
+    }
+  ],
+  "totalVertices": 136,
+  "totalTriangles": 240,
+  "materials": [
+    "Banner",
+    "Glow",
+    "Metal",
+    "MetalDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

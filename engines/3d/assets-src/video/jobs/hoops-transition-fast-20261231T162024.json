@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "brief": "hoops-transition",
+  "app": "hoops",
+  "slot": "video:transition",
+  "tier": "fast",
+  "createdAt": "2026-12-31T16:20:24.325Z",
+  "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+  "width": 832,
+  "height": 384,
+  "frames": 49,
+  "fps": 16,
+  "seed": 20261324,
+  "overrides": {
+    "3": {
+      "shift": 5
+    },
+    "4": {
+      "shift": 5
+    },
+    "8": {
+      "image": "g3d-intro-hoops.webp"
+    },
+    "10": {
+      "text": "镜头快速推近并轻微旋转，篮球在空中划出弧线落入篮筐，球网轻轻摆动，棕榈叶随风摇曳，远处摩天轮灯光闪耀，夕阳余晖与海面波光流动，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字"
+    },
+    "11": {
+      "text": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW"
+    },
+    "12": {
+      "width": 832,
+      "height": 384,
+      "length": 49
+    },
+    "13": {
+      "steps": 20,
+      "cfg": 3.5,
+      "noise_seed": 20261324
+    },
+    "14": {
+      "steps": 20,
+      "cfg": 3.5
+    },
+    "16": {
+      "fps": 16
+    },
+    "17": {
+      "filename_prefix": "g3d-video/hoops-transition-fast"
+    }
+  },
+  "output": "D:/ComfyUI/output/g3d-video/hoops-transition-fast.mp4",
+  "bytes": 1784239,
+  "sha256": "2220a7f140ad6e481413ed0b8fc38644331d2663743848e8de92aa6fdd10864e",
+  "wallMs": 190520,
+  "promptId": "ff081ae8-e0b8-4014-a3ac-6d229419cfb3",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "models": [
+    "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+    "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+    "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "wan_2.1_vae.safetensors",
+    "clip_vision_h.safetensors"
+  ],
+  "status": "generated-unreviewed",
+  "note": "未抽帧评审、未入包、未入库、未签发授权；评审通过后按 briefs.json measured 登记。"
+}

@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:merge-orders",
+  "engine": "2d",
+  "slug": "merge-orders",
+  "title": "合成订单",
+  "titleEn": "Merge Orders",
+  "category": {
+    "id": "merge",
+    "label": "数字合并"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.405Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "点选数字块，再点相邻的相同数字合并翻倍；合成出当前订单数字（或更大）即自动交付并消耗方块。3 到 5 份订单依次升级，每份订单都有独立倒计时。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1174575
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:whack3d:bgm-kitchen-swing（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:merge-orders:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id merge-orders · 内核 kernel-merge-orders · 2 项可调玩法 · 特性：相邻同数合并翻倍 · 达到订单数字自动交付 / 3 / 4 / 5 份订单（8 → 16 → 32 → 64 → 128）× 4×4 / 5×5 棋盘 / 每份订单独立倒计时 · 无可合并自动整理 · 超时或死局结束 · 原创暖色数字块",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:merge-orders:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/merge-orders/game.config.json",
+          "bytes": 720,
+          "sha256": "bbe29d9d4060e76d00a86e649cda3f8f2a422387b70c167fce8dd02a79bf18ad"
+        },
+        {
+          "path": "engines/2d/apps/merge-orders/package.json",
+          "bytes": 401,
+          "sha256": "55689b4dfe3cb23aed6e55108c0b2b71cc806b6bbd7817fc15e024d7e562494a"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 merge-orders · 默认主题 cream · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/merge-orders/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:merge-orders:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-merge-orders",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-merge-orders/src/index.ts",
+          "bytes": 13844,
+          "sha256": "a5ac0f1b0118f5ee89a58f0e442b227a024dcb05792ec792cfeb40e8b777e16e"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 404 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-merge-orders/test/merge-orders.test.ts"
+      ]
+    },
+    {
+      "id": "2d:merge-orders:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/merge-orders/index.html",
+          "bytes": 945,
+          "sha256": "568742ce88a41a3d840be13459d3b96099af7b5993732943f91536e85c677907"
+        },
+        {
+          "path": "engines/2d/apps/merge-orders/src/boot.ts",
+          "bytes": 14536,
+          "sha256": "b2c8f9253f29dbabce7ae4e22a24c33ce55454822364bfeebae2f7136f866300"
+        },
+        {
+          "path": "engines/2d/apps/merge-orders/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/merge-orders/src/main.ts",
+          "bytes": 588,
+          "sha256": "1e5b4376c720163d2e91655d8059da983c0d4173544ac01464d39d48f6405b99"
+        },
+        {
+          "path": "engines/2d/apps/merge-orders/src/runtime.ts",
+          "bytes": 2764,
+          "sha256": "9080a3dfb405754e082fa2fb6221a5a9599d7c5b1708e2124007ec2a85e0dc82"
+        },
+        {
+          "path": "engines/2d/apps/merge-orders/src/shell.ts",
+          "bytes": 2706,
+          "sha256": "49e2469c9fedcc9ba28cc7d61e562551fa972e23def7fb6b3ae0f7361da27c94"
+        },
+        {
+          "path": "engines/2d/apps/merge-orders/src/style.css",
+          "bytes": 9882,
+          "sha256": "9550a7ef8a70625f65b732f0cefdfe8842578fb7ef536f3141c60cc48ed3c3d2"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/merge-orders@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/merge-orders/package.json"
+      ]
+    },
+    {
+      "id": "2d:merge-orders:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/orders.js",
+          "bytes": 75736,
+          "sha256": "06fbb974687794b80c1e119a572b957bbfdf96d1fa9263d96afdbfa4aeb180a8"
+        },
+        {
+          "path": "engines/2d/examples/merge-orders-ember-5-orders.html",
+          "bytes": 77833,
+          "sha256": "8e2db9fb498e31a55f2d4d4e3c1298cedc15c10f000e35706d0a9fbf961c434d"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 74.0 KB · 示例 76.0 KB（merge-orders-ember-5-orders.html）",
+      "evidence": [
+        "engines/2d/examples/merge-orders-ember-5-orders.html"
+      ]
+    },
+    {
+      "id": "2d:merge-orders:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：极简扁平矢量插画，柔和马卡龙配色，干净通透，留白舒适。画面元素：奶油白、蜜桃粉、薄荷绿与淡蓝的圆角方块像软糖一样层叠漂浮在柔和渐变空间里，微微发光，柔和体积光，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20262557,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/merge-orders/keyart.webp",
+          "bytes": 9474,
+          "sha256": "9cc5ee7442572d632bbacbbf1ba7258a8ec3d789bef66cfdae268adb28e0259c"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（9.3 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/merge-orders/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:merge-orders:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:whack3d:bgm-kitchen-swing）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Playful kitchen swing jazz， walking bass， bright vibraphone melody， brushed snare， cheeky brass stabs， upbeat cooking-show energy， lively warm studio mix， seamless loop. BPM 126. Key F major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123151,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/bgm-kitchen-swing.mp3",
+          "bytes": 1161413,
+          "sha256": "7fc3195e17b6450c2830ad2683094e51fac2703f02d017a99482dca198ba05b3"
+        },
+        {
+          "path": "library/2d/bgm-loops/whack3d__bgm-kitchen-swing.mp3",
+          "bytes": 1074348,
+          "sha256": "986bebadb55f93f7ad5371d083741981076641b2f65fcaea23de50ac171d3ce2",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.75s–55.35s，1s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:whack3d:bgm-kitchen-swing（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.75s–55.35s + 1s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1049.2 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/whack3d/public/assets/audio/bgm-kitchen-swing.mp3",
+        "library/2d/bgm-loops/whack3d__bgm-kitchen-swing.mp3"
+      ]
+    },
+    {
+      "id": "2d:merge-orders:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：极简扁平矢量底纹，奶油白、蜜桃粉、薄荷绿与淡蓝的马卡龙配色，规则重复的圆角小方块图案清晰可见，柔和渐变。大小不一的圆角方块以相同间距隐约平铺，半透明柔光，整体均匀无中心焦点。平铺单元大小均匀、重复节奏清晰可见，色彩明快但不过分抢眼、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20299299,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/merge-orders/texture.webp",
+          "bytes": 3688,
+          "sha256": "80d304669b4faeeda7c87e5960a77b4d645d61ad4c2ff27702b45b8679b78c0d"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（3.6 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/merge-orders/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 404 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-merge-orders/test/merge-orders.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "merge-orders-ember-5-orders.html 存在 · 77,833 B · sha256 8e2db9fb498e…",
+      "evidence": "engines/2d/examples/merge-orders-ember-5-orders.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=merge-orders 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/merge-orders/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-merge-orders/test/merge-orders.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/orders.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/merge-orders-ember-5-orders.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

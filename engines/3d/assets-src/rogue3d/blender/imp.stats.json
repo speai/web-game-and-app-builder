@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\imp.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\imp.glb",
+  "bytes": 149504,
+  "elapsedMs": 359.8,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "imp",
+      "vertices": 1461,
+      "triangles": 2814,
+      "materials": [
+        "R_ImpRed",
+        "R_GlowOrange",
+        "R_Bone",
+        "R_GlowGold",
+        "R_Black",
+        "R_WoodDark",
+        "R_Steel"
+      ]
+    }
+  ],
+  "totalVertices": 1461,
+  "totalTriangles": 2814,
+  "materials": [
+    "R_Black",
+    "R_Bone",
+    "R_GlowGold",
+    "R_GlowOrange",
+    "R_ImpRed",
+    "R_Steel",
+    "R_WoodDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

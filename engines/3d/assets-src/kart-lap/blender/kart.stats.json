@@ -1,0 +1,343 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\blender\\kart.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\models\\kart.glb",
+  "bytes": 194236,
+  "elapsedMs": 402.2,
+  "scene": "Scene",
+  "objectCount": 38,
+  "objectsByType": {
+    "MESH": 38
+  },
+  "meshes": [
+    {
+      "name": "Chassis",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Dark"
+      ]
+    },
+    {
+      "name": "Body",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Paint"
+      ]
+    },
+    {
+      "name": "Nose",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Paint"
+      ]
+    },
+    {
+      "name": "NoseStripe",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "White"
+      ]
+    },
+    {
+      "name": "SidePodL",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Paint"
+      ]
+    },
+    {
+      "name": "SidePodR",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Paint"
+      ]
+    },
+    {
+      "name": "Floor",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Dark"
+      ]
+    },
+    {
+      "name": "RearBumper",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "MetalDark"
+      ]
+    },
+    {
+      "name": "FrontWing",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "PaintAlt"
+      ]
+    },
+    {
+      "name": "FrontWingTipL",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Paint"
+      ]
+    },
+    {
+      "name": "FrontWingTipR",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Paint"
+      ]
+    },
+    {
+      "name": "SpoilerWing",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Paint"
+      ]
+    },
+    {
+      "name": "SpoilerPostL",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Dark"
+      ]
+    },
+    {
+      "name": "SpoilerPostR",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Dark"
+      ]
+    },
+    {
+      "name": "SpoilerEndL",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "PaintAlt"
+      ]
+    },
+    {
+      "name": "SpoilerEndR",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "PaintAlt"
+      ]
+    },
+    {
+      "name": "Seat",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Dark"
+      ]
+    },
+    {
+      "name": "Torso",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Paint"
+      ]
+    },
+    {
+      "name": "Helmet",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "White"
+      ]
+    },
+    {
+      "name": "Visor",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Glass"
+      ]
+    },
+    {
+      "name": "HelmetStripe",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Paint"
+      ]
+    },
+    {
+      "name": "SteeringWheel",
+      "vertices": 160,
+      "triangles": 320,
+      "materials": [
+        "Dark"
+      ]
+    },
+    {
+      "name": "SteerColumn",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "MetalDark"
+      ]
+    },
+    {
+      "name": "HeadlightL",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Glow"
+      ]
+    },
+    {
+      "name": "HeadlightR",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Glow"
+      ]
+    },
+    {
+      "name": "TailLightL",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "GlowRed"
+      ]
+    },
+    {
+      "name": "TailLightR",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "GlowRed"
+      ]
+    },
+    {
+      "name": "ExhaustL",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "ExhaustR",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "NumberPlate",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "White"
+      ]
+    },
+    {
+      "name": "Wheel_FL",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "Tire"
+      ]
+    },
+    {
+      "name": "Wheel_FL_Hub",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Wheel_FR",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "Tire"
+      ]
+    },
+    {
+      "name": "Wheel_FR_Hub",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Wheel_RL",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "Tire"
+      ]
+    },
+    {
+      "name": "Wheel_RL_Hub",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Wheel_RR",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "Tire"
+      ]
+    },
+    {
+      "name": "Wheel_RR_Hub",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Metal"
+      ]
+    }
+  ],
+  "totalVertices": 2224,
+  "totalTriangles": 4316,
+  "materials": [
+    "Dark",
+    "Glass",
+    "Glow",
+    "GlowRed",
+    "Metal",
+    "MetalDark",
+    "Paint",
+    "PaintAlt",
+    "Tire",
+    "White"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\blender\\cone.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\models\\cone.glb",
+  "bytes": 13956,
+  "elapsedMs": 358.6,
+  "scene": "Scene",
+  "objectCount": 3,
+  "objectsByType": {
+    "MESH": 3
+  },
+  "meshes": [
+    {
+      "name": "ConeBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Orange"
+      ]
+    },
+    {
+      "name": "ConeBody",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Orange"
+      ]
+    },
+    {
+      "name": "ConeStripe",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "White"
+      ]
+    }
+  ],
+  "totalVertices": 104,
+  "totalTriangles": 196,
+  "materials": [
+    "Orange",
+    "White"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

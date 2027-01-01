@@ -1,0 +1,401 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:grid-laser",
+  "engine": "2d",
+  "slug": "grid-laser",
+  "title": "激光反射",
+  "titleEn": "Laser Mirror",
+  "category": {
+    "id": "puzzle",
+    "label": "网格益智"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.342Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "转动镜子改变光束方向，让光线从光源一路折射命中目标。",
+  "stats": {
+    "nodes": 7,
+    "verified": 7,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 2,
+    "assetsBytes": 1169409
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L1 循环 BGM：跨引擎复用 3d:escape-room:bgm-lab（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:grid-laser:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id grid-laser · 内核 kernel-laser · 1 项可调玩法 · 特性：7×7 / 8×8 / 9×9 三档关卡 · 2–4 面可转镜子 / 随机生成保证有解 · 实时追踪光束路径 / 提示摆正一面镜子（扣分）· 重置 · 最佳分",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:grid-laser:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/grid-laser/game.config.json",
+          "bytes": 520,
+          "sha256": "52cbe64b496db3ab2f1acf65f0a70a7bc78c3944fd7a298217949d9b5814f812"
+        },
+        {
+          "path": "engines/2d/apps/grid-laser/package.json",
+          "bytes": 417,
+          "sha256": "6b7ce84db11dcf2129bb96136c1230d7c0599c0460fa60192dae29059d536278"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 grid-laser · 默认主题 midnight · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/grid-laser/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:grid-laser:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-laser",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-laser/src/index.ts",
+          "bytes": 12221,
+          "sha256": "04cc33d22e63dce1bbe77b43237310200fc9831c3d8d680a5c6f3441318549f5"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 128 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-laser/test/kernel-laser.test.ts"
+      ]
+    },
+    {
+      "id": "2d:grid-laser:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/grid-laser/index.html",
+          "bytes": 975,
+          "sha256": "d6d3fee1691a5ad80a624db7de3a15121d0a09456d3c0393084a5a590fcce08f"
+        },
+        {
+          "path": "engines/2d/apps/grid-laser/src/boot.ts",
+          "bytes": 8779,
+          "sha256": "0b090b887ef9a31fef6c2f00a468f0646e914ac38d35a8b662943956ccda5e79"
+        },
+        {
+          "path": "engines/2d/apps/grid-laser/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/grid-laser/src/main.ts",
+          "bytes": 582,
+          "sha256": "ac8e5365064a6b549ce8774319da66e2de092c709437babc3fed841437637a76"
+        },
+        {
+          "path": "engines/2d/apps/grid-laser/src/runtime.ts",
+          "bytes": 2340,
+          "sha256": "b01337177b35c46d8b9db994c65fc60ff1a1a780189045c6701b050ba5d0ac7f"
+        },
+        {
+          "path": "engines/2d/apps/grid-laser/src/shell.ts",
+          "bytes": 2441,
+          "sha256": "9a45852d13ad0356f4c2570b95163e826edc3502d9fa9ebc5ac4fdf49a5c876f"
+        },
+        {
+          "path": "engines/2d/apps/grid-laser/src/style.css",
+          "bytes": 4499,
+          "sha256": "43751d38f30b9ec45d56eca453f1f0aa893e648f6f2186b919a358838c4603d1"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/grid-laser@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/grid-laser/package.json"
+      ]
+    },
+    {
+      "id": "2d:grid-laser:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/grid-laser.js",
+          "bytes": 66480,
+          "sha256": "c7ceae11d19858564c49d0a3d6c90ea67f760e6d9328475e2cd63ce1af74f180"
+        },
+        {
+          "path": "engines/2d/examples/grid-laser-cream-hard.html",
+          "bytes": 68599,
+          "sha256": "3731b1c1f48ea026d4114834b278846060f40f09cc96763481ff564cd3239fd5"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 64.9 KB · 示例 67.0 KB（grid-laser-cream-hard.html）",
+      "evidence": [
+        "engines/2d/examples/grid-laser-cream-hard.html"
+      ]
+    },
+    {
+      "id": "2d:grid-laser:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20262064,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/grid-laser/keyart.webp",
+          "bytes": 7998,
+          "sha256": "9952651f7e13b664067e7156fdf0a3e367fa4e4498da7ccce386b55e82472312"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（7.8 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/grid-laser/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:grid-laser:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:escape-room:bgm-lab）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Tense minimal electronic thriller for a secret laboratory， pulsing analog bass， ticking hi-hats， eerie evolving synth pad， sparse metallic percussion， muted piano notes， urgent scientific suspense， clean modern mix， seamless loop. BPM 112. Key A minor. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123111,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/bgm-lab.mp3",
+          "bytes": 1161411,
+          "sha256": "f12a88689ea6c4f54372b20da269f128e6336289a76aadb9421b9c9ca8766b3b"
+        },
+        {
+          "path": "library/2d/bgm-loops/escape-room__bgm-lab.mp3",
+          "bytes": 1074284,
+          "sha256": "42742298c19b2008526c01f35112acb9524f227337efdef7fd6594ac4a8b27cf",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.25s–56.85s，3s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:escape-room:bgm-lab（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.25s–56.85s + 3s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1049.1 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/escape-room/public/assets/audio/bgm-lab.mp3",
+        "library/2d/bgm-loops/escape-room__bgm-lab.mp3"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 128 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-laser/test/kernel-laser.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "grid-laser-cream-hard.html 存在 · 68,599 B · sha256 3731b1c1f48e…",
+      "evidence": "engines/2d/examples/grid-laser-cream-hard.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹按计划不加（puzzle 网格拼图品类）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=grid-laser 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/grid-laser/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-laser/test/kernel-laser.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/grid-laser.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/grid-laser-cream-hard.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\bench.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\bench.glb",
+  "bytes": 131764,
+  "elapsedMs": 339.5,
+  "scene": "s3_bench",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "BenchMesh",
+      "vertices": 952,
+      "triangles": 1836,
+      "materials": [
+        "BenchWood",
+        "BenchWoodDark",
+        "BenchIron"
+      ]
+    }
+  ],
+  "totalVertices": 952,
+  "totalTriangles": 1836,
+  "materials": [
+    "BenchIron",
+    "BenchWood",
+    "BenchWoodDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

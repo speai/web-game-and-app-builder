@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "2c3350b7-8b9f-493f-8df3-d18600b0c940",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 8301,
+  "promptText": "正方形四方连续平铺材质贴图：未来星际轨道站观景甲板的深蓝黑色金属地板，细密规则的防滑六边形网格纹路与极细的装甲拼接缝，金属表面点缀细微星尘般的光点颗粒与冷蓝色微反光，哑光细腻高级，无文字无标志，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：未来星际轨道站观景甲板的深蓝黑色金属地板，细密规则的防滑六边形网格纹路与极细的装甲拼接缝，金属表面点缀细微星尘般的光点颗粒与冷蓝色微反光，哑光细腻高级，无文字无标志，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 8301
+    },
+    "10": {
+      "filename_prefix": "games3d/rhythm3d/tex-cosmic-floor"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-cosmic-floor_00001_.png",
+    "subfolder": "games3d\\rhythm3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\textures\\tex-rhythm3d-cosmic-floor.png",
+  "bytes": 1653470,
+  "queueWaitAndRunMs": 4083,
+  "polls": 5,
+  "totalMs": 4131,
+  "wallMs": 4196,
+  "statsFile": null
+}

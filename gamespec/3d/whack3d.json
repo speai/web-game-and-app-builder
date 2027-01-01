@@ -1,0 +1,1221 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:whack3d",
+  "engine": "3d",
+  "slug": "whack3d",
+  "title": "地鼠三洞",
+  "titleEn": "Whack 3D",
+  "category": {
+    "id": "arcade",
+    "label": "街机",
+    "labelEn": "Arcade"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:25.703Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "花园 / 厨房 / 工坊三场景轮换，六只骨骼动画 Q 版角色从九洞冒出；冰冻、双倍、重锤道具与炸弹齐飞。",
+  "stats": {
+    "nodes": 19,
+    "verified": 19,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 55,
+    "assetsBytes": 17654283
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；贴图 / 图标 / 启动屏由本地 ComfyUI 生成",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:whack3d:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/whack3d/art-bible.md",
+          "bytes": 15479,
+          "sha256": "843960dffe0b16aedaf6a57f7d7f815978c85622779212592fb4436bd29c77fb"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/whack3d/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:whack3d:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-whack3d/package.json",
+          "bytes": 282,
+          "sha256": "2187cbaa6ca4c212563702af668b8333bfa18d2dab3e59ccadebab06d2bd0fc2"
+        },
+        {
+          "path": "engines/3d/examples/whack3d/whack3d-1.1.0-single.json",
+          "bytes": 8251,
+          "sha256": "563d6e4749e1437835512430e839a93e07eb9f510938024d7be958fcaf7c4d99"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（经典 60 秒 / 生存 3 命 / 每日挑战）· 内核包 kernel-whack3d",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-whack3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:whack3d:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-whack3d",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-whack3d/src/index.ts",
+          "bytes": 23244,
+          "sha256": "24b686cc5a3e994cc8666685a605cd1b652632445e64a097f03a0b84f9f0bfe1"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 635 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-whack3d/test/kernel-whack3d.test.ts"
+      ]
+    },
+    {
+      "id": "3d:whack3d:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（15 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/char-mole.glb",
+          "bytes": 256608,
+          "sha256": "8b893dfde84fd7c8431af5cfa7ac8f8b86c79fcda0965603d55d2c8d15bf1854",
+          "label": "char-mole"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/char-sprout.glb",
+          "bytes": 216352,
+          "sha256": "8f212caff2349fa87c2b1dd5bfbf56e1b5fab1cbc4aa1e1fe99de1f4bd589083",
+          "label": "char-sprout"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/char-bun.glb",
+          "bytes": 238748,
+          "sha256": "fc1f2185d09d89974568a4233c9826a3f4caa4a8218466deeec426c928de3038",
+          "label": "char-bun"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/char-pepper.glb",
+          "bytes": 217516,
+          "sha256": "07f8f47c87d04d9b110aef29782e3c7aebfb6269fa354528af1f486d0d05fc14",
+          "label": "char-pepper"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/char-bolt.glb",
+          "bytes": 439360,
+          "sha256": "9f08e409a881e9c8b1acb9c2a145bd2d04d172a1a7884d577772f86591b02ed6",
+          "label": "char-bolt"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/char-spark.glb",
+          "bytes": 249828,
+          "sha256": "98d280bc31b89277811f547e183b50ea1436137089394054009be20d46648425",
+          "label": "char-spark"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/hole.glb",
+          "bytes": 69528,
+          "sha256": "bde0f7169d2cb532cd75e93e7c0ba9430c2c3087335c6f92d123386dfa0fb3ef",
+          "label": "hole"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/hammer.glb",
+          "bytes": 53524,
+          "sha256": "afbb5034bafb08f7f579a778dad2e7042cf0575a62819e5cb382d80e57450e81",
+          "label": "hammer"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/bomb.glb",
+          "bytes": 63716,
+          "sha256": "9a9297a71888897bbef1fbaaef75e7e8ce71bd43ec0084d6e106927769d975de",
+          "label": "bomb"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/item-freeze.glb",
+          "bytes": 21328,
+          "sha256": "b78714ba9d2845feb26d8915652987327fd5f6e7126ac789a28d0400ea13f0f6",
+          "label": "item-freeze"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/item-double.glb",
+          "bytes": 7480,
+          "sha256": "7697171a2c7b0bb4ee81a103dde4784006c5481c53fe366c0ddf75f3690a87e6",
+          "label": "item-double"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/item-hammer.glb",
+          "bytes": 34380,
+          "sha256": "17139ef1ad328d3401ffe2d5d8d82c7fcc20f015304cbc9af915b6f0558b7660",
+          "label": "item-hammer"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/env-garden.glb",
+          "bytes": 1139968,
+          "sha256": "b08c05e48941c9158383f1f0dcc3c22f57956bcea1a123b3df9765749c4353a4",
+          "label": "env-garden"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/env-kitchen.glb",
+          "bytes": 498216,
+          "sha256": "e93ef57a1660999b15f1872d53cc8c483a954253fe1dcd346b7577fef39dd643",
+          "label": "env-kitchen"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/models/env-workshop.glb",
+          "bytes": 541780,
+          "sha256": "b39ff875e7a484b4860de8fdb694e275e626773104317979ef1f8e80c821fe24",
+          "label": "env-workshop"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/whack3d/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/whack3d/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:whack3d:comfy:tex-garden-meadow",
+      "stage": "texture",
+      "title": "env-garden 草坪圆盘顶面贴图（同时嵌入 env-garden.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺材质贴图：明亮清新的春季草坪，细密柔软的嫩绿草叶与零星白色小雏菊花瓣，阳光均匀洒落，柔和自然，俯视平面，无阴影方向，无接缝，高清游戏材质贴图质感，色彩明快，无文字。",
+      "seed": 3201,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/textures/tex-garden-meadow.jpg",
+          "bytes": 565698,
+          "sha256": "5ae1a50217948b079a52fe00fd4b30f54c4d0e26d8453baed9428797bc0e5023",
+          "label": "tex-garden-meadow"
+        }
+      ],
+      "durationMs": 4209,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-garden-meadow · 1024×1024 · 服务端 4149 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\comfy\\workflows\\z-image-whack3d.json · 母版出图（apps/whack3d/public/assets/textures/tex-garden-meadow.png）未入库，此处指向由母版派生的发布文件：tex-garden-meadow",
+      "evidence": [
+        "engines/3d/assets-src/whack3d/comfy/jobs/tex-garden-meadow.json",
+        "engines/3d/assets-src/whack3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:whack3d:comfy:tex-kitchen-tile",
+      "stage": "texture",
+      "title": "env-kitchen 厨房台面拼花贴图（同时嵌入 env-kitchen.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺材质贴图：奶油白与暖橙色相间的复古厨房陶砖拼花台面，圆润的陶土釉面，细腻的勾缝线条，轻微高光与温润质感，平面正交俯视，光照均匀，无接缝，精致游戏材质贴图，无文字。",
+      "seed": 3202,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/textures/tex-kitchen-tile.jpg",
+          "bytes": 201759,
+          "sha256": "9f88848c193d59e5d4694ea4041728384442e35c5dd33c57743c74c74f49dd3a",
+          "label": "tex-kitchen-tile"
+        }
+      ],
+      "durationMs": 4213,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-kitchen-tile · 1024×1024 · 服务端 4150 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\comfy\\workflows\\z-image-whack3d.json · 母版出图（apps/whack3d/public/assets/textures/tex-kitchen-tile.png）未入库，此处指向由母版派生的发布文件：tex-kitchen-tile",
+      "evidence": [
+        "engines/3d/assets-src/whack3d/comfy/jobs/tex-kitchen-tile.json",
+        "engines/3d/assets-src/whack3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:whack3d:comfy:tex-workshop-wood",
+      "stage": "texture",
+      "title": "env-workshop 工坊木工台面贴图（同时嵌入 env-workshop.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺材质贴图：暖棕色实木工坊台面木板，清晰自然的木纹纹理与细腻木节，表面有轻微使用痕迹和温润清漆光泽，平面正交俯视，光照均匀，无接缝，高清游戏材质贴图，无文字。",
+      "seed": 3203,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/textures/tex-workshop-wood.jpg",
+          "bytes": 221176,
+          "sha256": "5d198425ddeb0e351728acdabfaa61001424dfa2d02a5302f6210b39a94a8047",
+          "label": "tex-workshop-wood"
+        }
+      ],
+      "durationMs": 4205,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-workshop-wood · 1024×1024 · 服务端 4145 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\comfy\\workflows\\z-image-whack3d.json · 母版出图（apps/whack3d/public/assets/textures/tex-workshop-wood.png）未入库，此处指向由母版派生的发布文件：tex-workshop-wood",
+      "evidence": [
+        "engines/3d/assets-src/whack3d/comfy/jobs/tex-workshop-wood.json",
+        "engines/3d/assets-src/whack3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:whack3d:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版（再由 PIL 派生 512 / 192 / maskable / apple-touch）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标设计：暖橙色圆角方形底，中央是一只圆滚滚的Q版棕色小地鼠从草绿色圆洞里探出头，眼睛又大又亮，头顶一片嫩绿小叶子，旁边一把红白配色的小木锤正要敲下，周围有金色星星和白色速度线，明亮饱和的色彩，柔和的顶光与轮廓光，3D卡通渲染的高级图标质感，中心构图，干净醒目，无文字。",
+      "seed": 3211,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/whack3d/comfy/selected/icon-master.png",
+          "bytes": 957360,
+          "sha256": "530f5b15b02948ec76179a73a0e38025cf25785a1dc465d0b71316d73ab2bd40"
+        }
+      ],
+      "durationMs": 4207,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4149 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\comfy\\workflows\\z-image-whack3d.json",
+      "evidence": [
+        "engines/3d/assets-src/whack3d/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/whack3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:whack3d:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "启动屏主视觉（竖屏，转 WebP 1170×2532）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖屏手机游戏主视觉插画：黄昏金色光线下的梦幻3D卡通花园，画面中下方是一块圆润的草地游乐台，台上整齐排布九个彩虹色圆洞，几只圆滚滚的Q版小地鼠、奶黄包仔、辣椒仔和小机器人从洞里欢快地探出头来，一把红白配色的小木锤高高扬起，金色星星与闪光在空中飞舞；远处是微缩的温馨厨房与摆满齿轮的木工坊剪影，天空从暖橙渐变到淡紫，上方留出大面积干净的天空；电影级游戏主视觉，柔和体积光，高细节，温暖治愈，无文字。",
+      "seed": 3221,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/whack3d/comfy/selected/splash-portrait.png",
+          "bytes": 1439527,
+          "sha256": "3113947afa7632d7ac036c4c081dd4457e1ee8d71cdb4fe59408546ec4eac3c8"
+        }
+      ],
+      "durationMs": 5267,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 768×1664 · 服务端 5210 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\comfy\\workflows\\z-image-whack3d.json",
+      "evidence": [
+        "engines/3d/assets-src/whack3d/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/whack3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:whack3d:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "启动屏主视觉（横屏，转 WebP 2532×1170）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横屏宽幅手机游戏主视觉插画：黄昏金色光线下的梦幻3D卡通花园，画面中央是一块圆润的草地游乐台，台上整齐排布九个彩虹色圆洞，几只圆滚滚的Q版小地鼠、奶黄包仔、辣椒仔和小机器人从洞里欢快地探出头来，一把红白配色的小木锤高高扬起，金色星星与闪光在空中飞舞；两侧是微缩的温馨厨房与摆满齿轮的木工坊，天空从暖橙渐变到淡紫，超宽电影级构图，柔和体积光，高细节，温暖治愈，无文字。",
+      "seed": 3222,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/whack3d/comfy/selected/splash-landscape.png",
+          "bytes": 1777816,
+          "sha256": "8d3ae42e836f1f2d25ab4cc1a18603ae3535b374f572582adb125b9fafa10469"
+        }
+      ],
+      "durationMs": 5261,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1664×768 · 服务端 5201 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\comfy\\workflows\\z-image-whack3d.json",
+      "evidence": [
+        "engines/3d/assets-src/whack3d/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/whack3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:whack3d:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 9 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/textures/tex-garden-meadow.jpg",
+          "bytes": 565698,
+          "sha256": "5ae1a50217948b079a52fe00fd4b30f54c4d0e26d8453baed9428797bc0e5023",
+          "label": "tex-garden-meadow"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/textures/tex-kitchen-tile.jpg",
+          "bytes": 201759,
+          "sha256": "9f88848c193d59e5d4694ea4041728384442e35c5dd33c57743c74c74f49dd3a",
+          "label": "tex-kitchen-tile"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/textures/tex-workshop-wood.jpg",
+          "bytes": 221176,
+          "sha256": "5d198425ddeb0e351728acdabfaa61001424dfa2d02a5302f6210b39a94a8047",
+          "label": "tex-workshop-wood"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 117666,
+          "sha256": "863c09ed5d3275b8215d21a20d6753deb92cbd28e567d6c152ac19aac4f3acaa",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 186972,
+          "sha256": "20b1af42ac83f4065046bfd4fb51e2332049bde7fe5e30555097539837080cd3",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/icons/icon-512.png",
+          "bytes": 330779,
+          "sha256": "ab4f903368542e7d3c1aa2105de604c7ea9b2c4c45a35908842d92d8e5adb98c",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/icons/icon-192.png",
+          "bytes": 60437,
+          "sha256": "85c28fb7c95929e726af635d00e3ac58a5a9673f2d8ed6462bfef21de0e8b4f8",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/icons/icon-maskable-512.png",
+          "bytes": 199085,
+          "sha256": "2389febfcb5a9ca41d823c9beae463bc4f78de0fe3771dd7a7949958eeb40616",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/icons/apple-touch-icon.png",
+          "bytes": 46572,
+          "sha256": "a5b80899a4b7304581ad919181a50131d71124ea20c104388a7881027b41a9f0",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:whack3d:bgm:bgm-garden-bounce",
+      "stage": "audio",
+      "title": "BGM · bgm-garden-bounce",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Playful garden arcade music, bouncy marimba, pizzicato strings, cheerful whistle-like synth, light snare and bass, happy energetic whack-a-mole fun, crisp colorful mix, seamless loop.",
+      "seed": 2026123150,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/bgm-garden-bounce.mp3",
+          "bytes": 1161413,
+          "sha256": "c52e3a56a0faec9cffe98fc36758b58386872f7f31160eb6174fdaa1913d10c6",
+          "label": "bgm-garden-bounce"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "122 BPM · C major · 母带 58s 无缝循环 · -16.44 LUFS · TP -2.76 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:08:15.489Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:whack3d:bgm:bgm-kitchen-swing",
+      "stage": "audio",
+      "title": "BGM · bgm-kitchen-swing",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Playful kitchen swing jazz, walking bass, bright vibraphone melody, brushed snare, cheeky brass stabs, upbeat cooking-show energy, lively warm studio mix, seamless loop.",
+      "seed": 2026123151,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/bgm-kitchen-swing.mp3",
+          "bytes": 1161413,
+          "sha256": "7fc3195e17b6450c2830ad2683094e51fac2703f02d017a99482dca198ba05b3",
+          "label": "bgm-kitchen-swing"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "126 BPM · F major · 母带 58s 无缝循环 · -16.42 LUFS · TP -3.06 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:08:18.463Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:whack3d:bgm:bgm-workshop-groove",
+      "stage": "audio",
+      "title": "BGM · bgm-workshop-groove",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Funky workshop groove, rhythmic metallic clanks and wooden taps, electric bass, clavinet chords, cheerful stomp, busy creative workshop energy, punchy rhythmic mix, seamless loop.",
+      "seed": 2026123152,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/bgm-workshop-groove.mp3",
+          "bytes": 1161415,
+          "sha256": "1966ed54a7b244efbfc9109a833ff217ed3a7aa9a9576a3072088fd788b5a767",
+          "label": "bgm-workshop-groove"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "112 BPM · G major · 母带 58s 无缝循环 · -16.36 LUFS · TP -1.45 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:08:21.430Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:whack3d:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（19 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-ui-tap.mp3",
+          "bytes": 1087,
+          "sha256": "b52247df53a99101d94351b19bc183b890271f2f9d785ee325ae5635b3ab6fca",
+          "label": "sfx-ui.tap"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-ui-confirm.mp3",
+          "bytes": 1923,
+          "sha256": "a92265c4dc5b0aa876f4f2fc7e539f7565a26fbf2a1deca52b722f028abc9810",
+          "label": "sfx-ui.confirm"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-ui-cancel.mp3",
+          "bytes": 1505,
+          "sha256": "c736b3e2b279ea2e482057ec93751c3f50b0ad4b61c8d24fb6c5c38980332576",
+          "label": "sfx-ui.cancel"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-ui-toggle.mp3",
+          "bytes": 878,
+          "sha256": "b2fd92f5a54f93d7ca4165be61d86bb21dcc54186b3ed8b6c3d3519350a6a47d",
+          "label": "sfx-ui.toggle"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-ui-error.mp3",
+          "bytes": 1923,
+          "sha256": "056f02c513227cc68edaf2f5918ce1558d9f39a4207d841b14e71b6da6b3a6d1",
+          "label": "sfx-ui.error"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-ui-countdown.mp3",
+          "bytes": 1923,
+          "sha256": "bc6c43e226ae26b2f9b8170bcf1aca3d81a9e41089e5296c08ec2bc3965a5933",
+          "label": "sfx-ui.countdown"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-ui-go.mp3",
+          "bytes": 3386,
+          "sha256": "59218dbbfb602b85106378e2ba8bc7a27fc2e14c7c70a2bb0c1bbaba71ca0a6d",
+          "label": "sfx-ui.go"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-ui-win.mp3",
+          "bytes": 9447,
+          "sha256": "c34cbac02211c2920f99480fad06f1d74b88d18e87c0314e1a9a708c332de305",
+          "label": "sfx-ui.win"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-ui-lose.mp3",
+          "bytes": 6521,
+          "sha256": "8f07dc141b5073c5104b7b618a204d383212335e7a83f65a9f84957a2b23032e",
+          "label": "sfx-ui.lose"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-game-bonk.mp3",
+          "bytes": 2341,
+          "sha256": "d0a6ecad888dfe2eb9771d6047d39269779bba020a4e18eb202f8e1419bd521c",
+          "label": "sfx-game.bonk"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-game-star.mp3",
+          "bytes": 3386,
+          "sha256": "d68aa5d5bccaf35bd755e2207f423f14ab9cb04ae6ec2ff897e449fd28ba8aea",
+          "label": "sfx-game.star"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-game-golden.mp3",
+          "bytes": 5476,
+          "sha256": "0b3ab5610aee712a74e4b598f7f14c5a63490c26d5e2374bd884a32b87b5bb5f",
+          "label": "sfx-game.golden"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-game-bomb.mp3",
+          "bytes": 4640,
+          "sha256": "480836ebcdfd1122dd30d151f10eee3f9f84c67ed5b3c438f40094f22e45b6bf",
+          "label": "sfx-game.bomb"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-game-escape.mp3",
+          "bytes": 2759,
+          "sha256": "a89881c4721c8c1930ce5647edfc9d1f58ea8785a7d3790f70e8624d42bc6fbd",
+          "label": "sfx-game.escape"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-game-timeup.mp3",
+          "bytes": 7775,
+          "sha256": "101e374d6d2894b73304b9ec46867b0574ccbed6c64a70dd22798847884c6339",
+          "label": "sfx-game.timeup"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-game-level-clear.mp3",
+          "bytes": 9447,
+          "sha256": "d513ede8f9d5d84235c70f5ecb0c4bcbbc4cf3b1b8d3a39175a18806fa3f4073",
+          "label": "sfx-game.level-clear"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-game-freeze.mp3",
+          "bytes": 5058,
+          "sha256": "0e53aac8cf5832be2d500b678f598157f41e415306d326931f63f49682918a4f",
+          "label": "sfx-game.freeze"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-game-frenzy.mp3",
+          "bytes": 4640,
+          "sha256": "9029a560b292c6c8cf79976bb7abe23974dfcb3ce05fb099e1087ced5b118bcb",
+          "label": "sfx-game.frenzy"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/sfx-game-combo.mp3",
+          "bytes": 1714,
+          "sha256": "a1613d6a3e18184f50bf014c5b90ea805f62ecdd06869c8ad128c7af6af75530",
+          "label": "sfx-game.combo"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/whack3d/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/whack3d/audio/sfx-manifest.json"
+      ]
+    },
+    {
+      "id": "3d:whack3d:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/whack3d/package.json",
+          "bytes": 314,
+          "sha256": "ae24367537e4910bb38a4f895e213fa8e7196896067ed6291b010cfc93008020"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/index.html",
+          "bytes": 4740,
+          "sha256": "63d0e874bf1400b5670365c1c70fbf9af515f2f561c618b799a7804133f0ad1e"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "39980ddff058759d050183263eea38a6526e439dc81a4d211962a14f5aaa4482"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/src/audio.ts",
+          "bytes": 4010,
+          "sha256": "822879346342680ad329cab995b2a7ed210847d22adcc980f62cc51d17488bcc"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/src/i18n.ts",
+          "bytes": 8989,
+          "sha256": "0e54b7214922bd90fc74780e79ead037ee3579d104c985a1738e35afc3ae44a4"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/src/main.ts",
+          "bytes": 45189,
+          "sha256": "d59297cb76610f4fdbf3c515042aaf7241d1594ba15afe772ba9a18ac49b67b3"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/src/options.ts",
+          "bytes": 7913,
+          "sha256": "1d80d589cd3ff90f8a506ce0e1835caf891dbb07f9ee0650b3a2f68ff77d85e2"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/src/scene.ts",
+          "bytes": 40724,
+          "sha256": "59973e2c91f6fd876bc414cd0e7af5f52be0635ccaab524404a86e5b32d57001"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/src/style.css",
+          "bytes": 29003,
+          "sha256": "9f54ce80c8be54c3c1264e663b4625dd7873b2a75a2c14b659e5559d8254977a"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/src/ui.ts",
+          "bytes": 29885,
+          "sha256": "a6ee874b9990b05b3bd4f7bb32fa9c07501ca8ceea9bffb78a04d6542502242c"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/whack3d-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/whack3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:whack3d:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/whack3d/manifest.json",
+          "bytes": 5350,
+          "sha256": "fb2277caf113d6459e1cdd11ef062bed4d13ee4c8236e2bb2e0c15e900e6298e"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/whack3d/app.js",
+          "bytes": 1181349,
+          "sha256": "48454448a58e6cb7312eff1c729080a518f9c6c8affd29a647aef5edc6ad630f"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/whack3d/app.css",
+          "bytes": 21264,
+          "sha256": "e47d1376ed843e78dc25f61f212ab0a05dca3dbc6e0a6d5bde8780acb6ef4460"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/dist/index.html",
+          "bytes": 4919,
+          "sha256": "06d83bf2e789d31a86aedc61eb5bec5ece4bc5257976e54ebb638cf22e07f4c8"
+        }
+      ],
+      "durationMs": 791,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:51.528Z · dist 62 文件 / 11.22 MB · app.js 1,181,349 B · app.css 21,264 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/whack3d/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:whack3d:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/whack3d/whack3d-1.1.0-single.html",
+          "bytes": 11076442,
+          "sha256": "b9607d5c26d5fad7d422a0ac317f1f1c431019ad63ecbf5c72944b4195a52736"
+        },
+        {
+          "path": "engines/3d/examples/whack3d/whack3d-1.1.0-web.zip",
+          "bytes": 8497812,
+          "sha256": "0476916bd556efa75e91cfeee02392e1f6149ed302b3e91bddfeec6114b7c2c2"
+        }
+      ],
+      "durationMs": 1343,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 10.56 MB（软 15 / 硬 20 MB）· 内联 45 文件（15 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 1069 ms / 首屏 1102 ms） · Web ZIP 64 条目",
+      "evidence": [
+        "engines/3d/examples/whack3d/whack3d-1.1.0-single.json",
+        "engines/3d/examples/whack3d/whack3d-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:whack3d:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头轻柔向前推进，童话糖果色牧场里的可爱小动物地鼠从洞口探头摇摆，草地野花随风晃动，木屋灯串闪烁，蝴蝶飞舞，暖色阳光流动，皮克斯风格动画，画面稳定连贯，无文字",
+      "seed": 20261234,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 186972,
+          "sha256": "20b1af42ac83f4065046bfd4fb51e2332049bde7fe5e30555097539837080cd3",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/video/intro.mp4",
+          "bytes": 1590862,
+          "sha256": "55501594770ac9d3721adf37c349c19507dcf79dcc9ffd2b07893b716ec85b50",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/video/intro-master.mp4",
+          "bytes": 3106814,
+          "sha256": "1e36d025ade5fc972780c200d680a38ea40aea2dc9272ac84901ed8654cede63",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/video/outro.mp4",
+          "bytes": 1302093,
+          "sha256": "ce226a21a0c11cacef7550ba1f4f294a8687cb42c0600f3a7ccfddb84844f03a",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/video/transition.mp4",
+          "bytes": 1695260,
+          "sha256": "76a9661755c3eff25649da080367164c4a688b396658995bbf8034dcb90c2284",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1698606,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 1.52 MB · SSIM 0.840 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 2.96 MB · SSIM 0.875 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 1.24 MB · SSIM 0.842 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.62 MB · SSIM 0.839 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/whack3d/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/whack3d-intro-fast-20261231T072442.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/whack3d-strip.jpg",
+        "engines/3d/apps/whack3d/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/whack3d-intro-master-20261231T093156.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/whack3d-master-strip.jpg",
+        "engines/3d/apps/whack3d/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/whack3d-outro-fast-20261231T151117.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/whack3d-outro-strip.jpg",
+        "engines/3d/apps/whack3d/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/whack3d-transition-fast-20261231T161713.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/whack3d-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.840（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.875（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.842（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.839（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "31/31 项通过 · app v0.17.1 · 载入 1311 ms",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-whack3d-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "11/11 项通过 · app v0.17.1",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-whack3d-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 23/23 · 矩阵 1/1 · safe-area 3/3 · 3d 4/4 · app-feel 14/14 · 运行时 1/1",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-whack3d-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 1 · 待补 0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-whack3d-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 1069 ms / 首屏 1102 ms · 内联 45 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/whack3d/whack3d-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 635 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-whack3d/test/kernel-whack3d.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/whack3d/assets.manifest.json",
+      "role": "manifest",
+      "note": "55 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/whack3d/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/whack3d/whack3d-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-whack3d/test/kernel-whack3d.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/whack3d/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/whack3d/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "6 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/whack3d/comfy/jobs/tex-garden-meadow.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\comfy\\workflows\\z-image-whack3d.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/whack3d/comfy/jobs/tex-kitchen-tile.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/whack3d/comfy/jobs/tex-workshop-wood.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/whack3d/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/whack3d/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/whack3d/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/assets-src/whack3d/audio/sfx-manifest.json",
+      "role": "manifest"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/whack3d/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 62 文件"
+    },
+    {
+      "path": "engines/3d/examples/whack3d/whack3d-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 64 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-whack3d-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-whack3d-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-whack3d-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-whack3d-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

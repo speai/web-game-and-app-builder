@@ -1,0 +1,126 @@
+{
+  "note": "idle-mine3d 放置小矿 ComfyUI 出图任务清单（3 张洞窟壁画 + 3 张可平铺岩壁 + 3 张主题矿石特写 + 图标母版 + 2 张启动屏 = 12 张）。全部共用 z-image-idlemine.json（z_image_turbo_int8_convrot + qwen_3_4b + ae，均为 docs/data/model-licenses.csv 已批准宽松许可模型，可完全免费商用、输出无使用限制；禁用 FLUX dev / FLUX.2 klein 9B / Qwen-Image-2.1）。",
+  "workflow": "assets-src/idle-mine3d/comfy/workflows/z-image-idlemine.json",
+  "jobs": [
+    {
+      "id": "tex-idlemine-cave-crystal",
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-crystal.png",
+      "seed": 9301,
+      "width": 1024,
+      "height": 512,
+      "prefix": "games3d/idlemine/cave-crystal",
+      "use": "水晶洞窟背景壁画",
+      "prompt": "地下水晶洞窟全景壁画，巨大紫蓝色发光水晶簇从岩壁生长，冰蓝色矿灯点缀，深色潮湿岩壁与洞顶钟乳石，幽蓝与紫罗兰冷光，电影级光影，深邃空间感，游戏场景背景，横幅构图，高细节，无文字，无人物。"
+    },
+    {
+      "id": "tex-idlemine-cave-gold",
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-gold.png",
+      "seed": 9311,
+      "width": 1024,
+      "height": 512,
+      "prefix": "games3d/idlemine/cave-gold",
+      "use": "金矿峡谷背景壁画",
+      "prompt": "落日时分的金矿峡谷矿洞内部全景壁画，暖金色矿脉嵌在棕褐色岩壁中，粗壮木支架支撑矿道，金色夕阳余晖从洞口斜射进来，空气中漂浮金色尘埃，电影级光影，游戏场景背景，横幅构图，高细节，无文字，无人物。"
+    },
+    {
+      "id": "tex-idlemine-cave-lava",
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-lava.png",
+      "seed": 9321,
+      "width": 1024,
+      "height": 512,
+      "prefix": "games3d/idlemine/cave-lava",
+      "use": "熔岩深井背景壁画",
+      "prompt": "地心熔岩深井洞穴全景壁画，黑曜石岩壁裂缝中流动赤红熔岩，远处岩浆瀑布发光，橙色与暗红色炽热辉光，热浪烟尘，电影级光影，压迫感与史诗感，游戏场景背景，横幅构图，高细节，无文字，无人物。"
+    },
+    {
+      "id": "tex-idlemine-wall-crystal",
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-crystal.png",
+      "seed": 9331,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/idlemine/wall-crystal",
+      "use": "水晶洞岩壁 PBR 基色（派生法线）",
+      "prompt": "可平铺无缝洞穴岩壁纹理，深蓝灰色多面岩石，岩石缝隙镶嵌细小发光紫蓝水晶矿脉，冰蓝冷光，粗糙石质表面细节丰富，俯视均匀受光，PBR 基色贴图，正方形，无文字，无边框。"
+    },
+    {
+      "id": "tex-idlemine-wall-gold",
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-gold.png",
+      "seed": 9341,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/idlemine/wall-gold",
+      "use": "金矿岩壁 PBR 基色（派生法线）",
+      "prompt": "可平铺无缝暖棕色矿洞岩壁纹理，粗粝砂岩与岩块，缝隙中嵌有细线状金色矿脉和金色闪点，暖色均匀受光，石质表面细节丰富，俯视无阴影方向，PBR 基色贴图，正方形，无文字，无边框。"
+    },
+    {
+      "id": "tex-idlemine-wall-lava",
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-lava.png",
+      "seed": 9351,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/idlemine/wall-lava",
+      "use": "熔岩黑曜岩壁 PBR 基色（派生法线）",
+      "prompt": "可平铺无缝黑曜石岩壁纹理，深黑色玻璃质火山岩裂纹，裂纹深处透出暗红与橙黄熔岩微光，炽热火星点缀，均匀受光，粗糙与玻璃质感并存，PBR 基色贴图，正方形，无文字，无边框。"
+    },
+    {
+      "id": "tex-idlemine-gem-crystal",
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-crystal.png",
+      "seed": 9361,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/idlemine/gem-crystal",
+      "use": "水晶主题矿石特写（UI / 主题卡）",
+      "prompt": "游戏矿石道具特写：一簇六棱紫蓝色发光水晶生长在深色母岩上，冰蓝高光与紫色折射，深色渐变背景，中心构图，棚拍轮廓光，材质晶莹剔透，高完成度，无文字。"
+    },
+    {
+      "id": "tex-idlemine-gem-gold",
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-gold.png",
+      "seed": 9371,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/idlemine/gem-gold",
+      "use": "金矿主题矿石特写（UI / 主题卡）",
+      "prompt": "游戏矿石道具特写：一块嵌满闪亮金块与白色石英脉的矿石，暖金色金属反光，深棕色渐变背景，中心构图，棚拍轮廓光，材质厚重华丽，高完成度，无文字。"
+    },
+    {
+      "id": "tex-idlemine-gem-lava",
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-lava.png",
+      "seed": 9381,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/idlemine/gem-lava",
+      "use": "熔岩主题矿石特写（UI / 主题卡）",
+      "prompt": "游戏矿石道具特写：一块黑曜石矿石，裂缝中燃烧着赤红橙黄熔岩，火星与热气升腾，深红黑色渐变背景，中心构图，棚拍轮廓光，炽热发光，高完成度，无文字。"
+    },
+    {
+      "id": "icon-master",
+      "out": "apps/idle-mine3d/public/assets/textures/icon-master.png",
+      "seed": 9391,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/idlemine/icon",
+      "use": "应用图标母版",
+      "prompt": "手机游戏应用图标：Q版卡通矿工戴着黄色安全帽和发光矿灯，微笑，手持矿镐，背景是紫蓝色发光水晶矿洞，色彩鲜明饱和，3D渲染质感，主体居中，圆角方形构图，极致精致，无文字。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "apps/idle-mine3d/public/assets/textures/splash-portrait.png",
+      "seed": 9401,
+      "width": 1024,
+      "height": 1536,
+      "prefix": "games3d/idlemine/splash-portrait",
+      "use": "竖屏启动屏",
+      "prompt": "竖屏游戏启动画面：可爱Q版卡通矿工在发光水晶矿洞中举起矿镐，身旁是装满矿石的矿车和矿车轨道，巨大紫蓝水晶簇，暖色矿灯点缀，电影级冷暖对比光影，3D渲染质感，竖构图，高完成度，无文字。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "apps/idle-mine3d/public/assets/textures/splash-landscape.png",
+      "seed": 9411,
+      "width": 1536,
+      "height": 1024,
+      "prefix": "games3d/idlemine/splash-landscape",
+      "use": "横屏启动屏",
+      "prompt": "横屏游戏启动画面：地下矿洞内发光水晶矿脉与矿车轨道向远处延伸，Q版卡通矿工站在矿脉旁举起矿镐，温暖矿灯与紫蓝水晶光线交织，电影级光影，3D渲染质感，宽银幕构图，高完成度，无文字。"
+    }
+  ]
+}

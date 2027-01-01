@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:sim-dressup",
+  "engine": "2d",
+  "slug": "sim-dressup",
+  "title": "衣橱搭配",
+  "titleEn": "Wardrobe Match",
+  "category": {
+    "id": "casual",
+    "label": "休闲创意"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.399Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "看清场合的两个风格标签，为上装、下装和鞋履各挑一件完全匹配的单品，再确认整套搭配。都市、校园、假日三组原创衣橱，三档限时。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1224673
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:room-decor:bgm-dusk-lounge（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:sim-dressup:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id sim-dressup · 内核 kernel-dressup · 2 项可调玩法 · 特性：两件候选里挑出同时满足两个标签的单品 / 三组衣橱（都市 / 校园 / 假日）× 三档限时 / 三槽全中才累积连击加分 · 原创纸娃娃与矢量单品",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:sim-dressup:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/sim-dressup/game.config.json",
+          "bytes": 614,
+          "sha256": "efb20bbb373d7b7452726567da39fd8628fd54a298bb7f6de45fbf750ebe1c21"
+        },
+        {
+          "path": "engines/2d/apps/sim-dressup/package.json",
+          "bytes": 368,
+          "sha256": "83cefedde60f159d803b011f265d5e4f57640344a5a10b0c8e94b68c8a341120"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 sim-dressup · 默认主题 cream · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/sim-dressup/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:sim-dressup:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-dressup",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-dressup/src/index.ts",
+          "bytes": 19342,
+          "sha256": "5938f05f98f7062c13541dbeeef64cff38ad62bcbf32c9b963bb948d80a3365f"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 284 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-dressup/test/kernel-dressup.test.ts"
+      ]
+    },
+    {
+      "id": "2d:sim-dressup:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/sim-dressup/index.html",
+          "bytes": 968,
+          "sha256": "eeb8020081eae1ef0ab9ebdf2cc8e68f570621faf8165c5327b2c246cdf736d9"
+        },
+        {
+          "path": "engines/2d/apps/sim-dressup/src/boot.ts",
+          "bytes": 19851,
+          "sha256": "d276260ce6eaf7fe45920c6564c43c09b91f953f4bc7ad027b896eb31f47896a"
+        },
+        {
+          "path": "engines/2d/apps/sim-dressup/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/sim-dressup/src/main.ts",
+          "bytes": 594,
+          "sha256": "a64bee78a8196f606d1b85bd198a425096d51febd17ae7c09182917e057a6af9"
+        },
+        {
+          "path": "engines/2d/apps/sim-dressup/src/runtime.ts",
+          "bytes": 2734,
+          "sha256": "55dc33d28bd8dc9c034ea027d7b844a2eb59753e4017798c2760b4dd4be71cfb"
+        },
+        {
+          "path": "engines/2d/apps/sim-dressup/src/shell.ts",
+          "bytes": 2749,
+          "sha256": "db9aec36626a1b41f476f2f243856260a9645cd979368f38b7ab0599f1734f8d"
+        },
+        {
+          "path": "engines/2d/apps/sim-dressup/src/style.css",
+          "bytes": 8839,
+          "sha256": "9cec6d8e91e13b85b256bf5ae48fc6a825ef4cf0f5f3ab97f31b2096188276ab"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/sim-dressup@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/sim-dressup/package.json"
+      ]
+    },
+    {
+      "id": "2d:sim-dressup:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/dressup.js",
+          "bytes": 80074,
+          "sha256": "b5a23b64d9bd3a682369f401858f15cea19f7a2ca78d3a052a80807c1b2d9d6d"
+        },
+        {
+          "path": "engines/2d/examples/sim-dressup-midnight-holiday-hard.html",
+          "bytes": 82223,
+          "sha256": "6ad335b7fd3dff2142a368c4240ad638e285565eeecd960a96c76d52a6304899"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 78.2 KB · 示例 80.3 KB（sim-dressup-midnight-holiday-hard.html）",
+      "evidence": [
+        "engines/2d/examples/sim-dressup-midnight-holiday-hard.html"
+      ]
+    },
+    {
+      "id": "2d:sim-dressup:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20262489,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/sim-dressup/keyart.webp",
+          "bytes": 55742,
+          "sha256": "14f6e45101bca8841a93c643fef3a2426981bd086a61f63d79e9f3d1d4595e52"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（54.4 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/sim-dressup/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:sim-dressup:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:room-decor:bgm-dusk-lounge）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Evening dusk lounge interior music， syncopated Rhodes chords， walking upright bass， brushed drums， sparse melodic phrases， warm intimate cocktail lounge mood， lush analog mix， seamless loop. BPM 72. Key F major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123141,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/bgm-dusk-lounge.mp3",
+          "bytes": 1161417,
+          "sha256": "3b99f4fc09567baaa2ba6cf47faaa1148bbac07e9ae844507dbb92b13f49f93e"
+        },
+        {
+          "path": "library/2d/bgm-loops/room-decor__bgm-dusk-lounge.mp3",
+          "bytes": 1009064,
+          "sha256": "64fe357d5545edcd5e3cc328992970f78641acc9293929cbd2d6227eaca1b9ff",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.05s–52.15s，1.75s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:room-decor:bgm-dusk-lounge（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.05s–52.15s + 1.75s 等功率交叠 + 首尾 4ms 抗毛刺微坡，985.4 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/room-decor/public/assets/audio/bgm-dusk-lounge.mp3",
+        "library/2d/bgm-loops/room-decor__bgm-dusk-lounge.mp3"
+      ]
+    },
+    {
+      "id": "2d:sim-dressup:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：温暖治愈系手绘底纹，奶油底色上若隐若现的咖啡渍、花叶与小圆点，粉彩水彩晕染，细腻柔和。小圆点、细枝叶与淡彩水渍重复平铺，四边连续，整体均匀。低对比度、柔和均匀、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20296819,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/sim-dressup/texture.webp",
+          "bytes": 7514,
+          "sha256": "d9e586d9e7b8bd259ae2b7c4dc5449dd0909d097c7dfac1eeca4d95c61d479d8"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（7.3 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/sim-dressup/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 284 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-dressup/test/kernel-dressup.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "sim-dressup-midnight-holiday-hard.html 存在 · 82,223 B · sha256 6ad335b7fd3d…",
+      "evidence": "engines/2d/examples/sim-dressup-midnight-holiday-hard.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=sim-dressup 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/sim-dressup/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-dressup/test/kernel-dressup.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/dressup.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/sim-dressup-midnight-holiday-hard.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

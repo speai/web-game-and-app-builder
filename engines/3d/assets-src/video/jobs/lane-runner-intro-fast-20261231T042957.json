@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0",
+  "brief": "lane-runner-intro",
+  "app": "lane-runner",
+  "slot": "video:intro",
+  "tier": "fast",
+  "createdAt": "2026-12-31T04:29:57.439Z",
+  "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-lane-intro.json",
+  "width": 832,
+  "height": 384,
+  "frames": 49,
+  "fps": 16,
+  "seed": 20261231,
+  "overrides": {
+    "8": {
+      "image": "lane-intro-splash.webp"
+    },
+    "10": {
+      "text": "镜头缓慢向前推进，雨夜霓虹赛博都市的三车道公路笔直伸向远方，湿润路面上的霓虹倒影随水波微微晃动，远处暖橙色落日余晖闪烁，跑者背影的发光能量背包呼吸灯明暗变化，两侧霓虹灯牌轻微闪烁，细雨飘落，电影级运镜，画面稳定连贯，无文字"
+    },
+    "11": {
+      "text": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW"
+    },
+    "13": {
+      "noise_seed": 20261231
+    },
+    "17": {
+      "filename_prefix": "g3d-video-pilot/lane-runner-intro-fast"
+    }
+  },
+  "output": "D:/ComfyUI/output/g3d-video/lane-runner-intro-fast.mp4",
+  "bytes": 1173857,
+  "sha256": "cbdbd9936a45e49cddea57bca6c2fecbf175f87fd1a44ba94c9b6fe89b1813f0",
+  "wallMs": 180515,
+  "promptId": "9e3a7019-0f5a-4fe5-a86e-9ef0b8e6ef89",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "models": [
+    "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+    "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+    "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "wan_2.1_vae.safetensors",
+    "clip_vision_h.safetensors"
+  ],
+  "status": "generated-unreviewed",
+  "note": "未抽帧评审、未入包、未入库、未签发授权；评审通过后按 briefs.json measured 登记。"
+}

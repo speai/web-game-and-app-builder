@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\blender\\key.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\models\\key.glb",
+  "bytes": 47348,
+  "elapsedMs": 359.6,
+  "scene": "Scene",
+  "objectCount": 8,
+  "objectsByType": {
+    "MESH": 8
+  },
+  "meshes": [
+    {
+      "name": "Shaft",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "Brass"
+      ]
+    },
+    {
+      "name": "Bow",
+      "vertices": 192,
+      "triangles": 384,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "BowInner",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "Brass"
+      ]
+    },
+    {
+      "name": "BowGem",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GlowCyan"
+      ]
+    },
+    {
+      "name": "BitA",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Brass"
+      ]
+    },
+    {
+      "name": "BitB",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Collar",
+      "vertices": 84,
+      "triangles": 168,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Tag",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Cream"
+      ]
+    }
+  ],
+  "totalVertices": 544,
+  "totalTriangles": 1068,
+  "materials": [
+    "Brass",
+    "Cream",
+    "GlowCyan",
+    "Gold"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

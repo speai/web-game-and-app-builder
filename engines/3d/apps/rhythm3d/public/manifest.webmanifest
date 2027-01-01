@@ -1,0 +1,45 @@
+{
+  "id": "./",
+  "name": "立体音轨 · Beat Lane",
+  "short_name": "立体音轨",
+  "description": "旗舰级 3D 音乐节奏游戏：霓虹 / 赛博 / 星际三大主题舞台，三首原创曲目，曲目挑战 / 每日曲目 / 无尽冲分三模式，支持全屏与离线安装。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0a0620",
+  "theme_color": "#0a0620",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["games", "music"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    {
+      "name": "曲目挑战",
+      "short_name": "曲目",
+      "description": "直接开始曲目挑战",
+      "url": "./?start=stage",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "每日曲目",
+      "short_name": "每日",
+      "description": "直接开始今日每日曲目",
+      "url": "./?start=daily",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "无尽冲分",
+      "short_name": "无尽",
+      "description": "直接开始 90 秒无尽冲分",
+      "url": "./?start=endless",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

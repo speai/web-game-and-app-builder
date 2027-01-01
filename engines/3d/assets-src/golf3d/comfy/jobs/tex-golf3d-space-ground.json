@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "e91923af-bdf3-4ce1-ae13-3d12de160f60",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 7223,
+  "promptText": "正方形四方连续平铺材质贴图：未来太空站或月球基地的银灰色金属甲板地面，细密的防滑微纹理与极细的装甲拼接缝，缝隙中透出微弱的冷蓝色能量光晕，表面散布细微星尘质感，冷峻高级无文字无标志，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：未来太空站或月球基地的银灰色金属甲板地面，细密的防滑微纹理与极细的装甲拼接缝，缝隙中透出微弱的冷蓝色能量光晕，表面散布细微星尘质感，冷峻高级无文字无标志，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 7223
+    },
+    "10": {
+      "filename_prefix": "games3d/golf3d/tex-space-ground"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-space-ground_00001_.png",
+    "subfolder": "games3d\\golf3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\textures\\tex-golf3d-space-ground.png",
+  "bytes": 1968570,
+  "queueWaitAndRunMs": 4121,
+  "polls": 5,
+  "totalMs": 4182,
+  "wallMs": 4257,
+  "statsFile": null
+}

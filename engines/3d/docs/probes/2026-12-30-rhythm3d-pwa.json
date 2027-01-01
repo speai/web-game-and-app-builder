@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-30T02:25:19.298Z",
+  "suite": "rhythm3d-pwa",
+  "version": "0.23.0",
+  "swVersion": "rhythm3d-v0.23.0",
+  "cache": {
+    "key": "rhythm3d-v0.23.0",
+    "entries": 66,
+    "assets": 59
+  },
+  "offlineLoadMs": 446,
+  "offlinePlay": {
+    "scored": {
+      "judged": 8,
+      "score": 8280,
+      "combo": 8,
+      "accuracy": 1,
+      "counts": {
+        "perfect": 8,
+        "great": 0,
+        "good": 0,
+        "miss": 0,
+        "empty": 0,
+        "goldHit": 0,
+        "goldTotal": 28
+      },
+      "hudScore": "8,280",
+      "hudCombo": "8",
+      "vfit": "ok",
+      "layout": true
+    },
+    "result": {
+      "score": 356250,
+      "grade": "S+",
+      "stars": "★★★",
+      "result": "win"
+    },
+    "calls": 126,
+    "triangles": 20827
+  },
+  "shots": [
+    "docs/probes/2026-12-30-rhythm3d-pwa-offline-menu.png",
+    "docs/probes/2026-12-30-rhythm3d-pwa-offline-countdown.png",
+    "docs/probes/2026-12-30-rhythm3d-pwa-offline-play.png",
+    "docs/probes/2026-12-30-rhythm3d-pwa-offline-pause.png",
+    "docs/probes/2026-12-30-rhythm3d-pwa-offline-result.png"
+  ],
+  "ok": true,
+  "passed": 13,
+  "total": 13,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw.js VERSION 与版本一致（rhythm3d-v<ver>）",
+      "ok": true,
+      "detail": "swVersion=rhythm3d-v0.23.0"
+    },
+    {
+      "id": "dist",
+      "name": "sw-assets.json 非空且含关键资产（13 GLB / 21 张贴图（含主题主视觉）/ 3 BGM + 16 SFX / 启动屏 / 图标）",
+      "ok": true,
+      "detail": "entries=59"
+    },
+    {
+      "id": "sw",
+      "name": "Service Worker 注册成功并接管页面",
+      "ok": true,
+      "detail": "{\"active\":true,\"controller\":true,\"scope\":\"http://127.0.0.1:55702/\"}"
+    },
+    {
+      "id": "sw",
+      "name": "Cache Storage 预缓存完整（缓存名 rhythm3d-v<ver>、条目 ≥ 64，含壳层 + 构建产物 + 59 项原创资产）",
+      "ok": true,
+      "detail": "{\"key\":\"rhythm3d-v0.23.0\",\"count\":66,\"probe\":{\"icons/icon-192.png\":true,\"assets/models/stage.glb\":true,\"assets/models/env-neon.glb\":true,\"assets/textures/tex-rhythm3d-neon-floor.jpg\":true,\"assets/textures/tex-rhythm3d-art-cosmic.jpg\":true,\"assets/audio/bgm-neon-pulse.mp3\":true,\"assets/audio/sfx-hit-perfect.mp3\":true,\"assets/ui/splash-portrait.webp\":true}}"
+    },
+    {
+      "id": "sw",
+      "name": "manifest 自检通过（dataset.manifestOk=1）",
+      "ok": true,
+      "detail": "manifestOk=1"
+    },
+    {
+      "id": "online",
+      "name": "联网首开主菜单正常（21 张贴图绑定 / 8 根均衡器光柱 / 三轨场景 / 取景 menu）、零应用错误",
+      "ok": true,
+      "detail": "tris=13739 calls=122 tex=21 eq=8 vfit=menu errors=0"
+    },
+    {
+      "id": "offline",
+      "name": "断网 reload：Service Worker 接管下仍能启动（主菜单就绪、21 张贴图 / 三轨场景、无 i18n 泄漏）",
+      "ok": true,
+      "detail": "loadMs=446 tris=13727 calls=121 controller=true vfit=menu leak=false"
+    },
+    {
+      "id": "offline",
+      "name": "断网开局：真实点击「开始演奏」进入曲目挑战（霓虹脉冲 / 128 BPM / 232 音符 / 霓虹夜店主题）",
+      "ok": true,
+      "detail": "{\"mode\":\"stage\",\"song\":\"neon-pulse\",\"theme\":\"neon\",\"runPhase\":\"countdown\",\"totalNotes\":232,\"bpm\":128,\"dsSong\":\"neon-pulse\",\"dsMode\":\"stage\",\"calls\":143,\"triangles\":14231,\"chartNotes\":232,\"vfit\":\"ok\",\"errors\":[]}"
+    },
+    {
+      "id": "offline",
+      "name": "断网游玩：托管连击 ≥8 音符全完美、得分 / 连击 / HUD 同步、取景 ok",
+      "ok": true,
+      "detail": "{\"judged\":8,\"score\":8280,\"combo\":8,\"accuracy\":1,\"counts\":{\"perfect\":8,\"great\":0,\"good\":0,\"miss\":0,\"empty\":0,\"goldHit\":0,\"goldTotal\":28},\"hudScore\":\"8,280\",\"hudCombo\":\"8\",\"vfit\":\"ok\",\"layout\":true}"
+    },
+    {
+      "id": "offline",
+      "name": "断网暂停 / 继续：真实点击暂停按钮进入暂停弹层 → 点击继续恢复演奏（弹层清理）",
+      "ok": true,
+      "detail": "{\"pz\":{\"phase\":\"paused\",\"modal\":\"pause\",\"hasResume\":true},\"resumed\":{\"phase\":\"playing\",\"modal\":null}}"
+    },
+    {
+      "id": "offline",
+      "name": "离线完整结算：通过（评级 S 或以上）/ 三星 / 得分 / 再来一次 + 下一首 + 返回菜单三按钮、ultra 档位保持",
+      "ok": true,
+      "detail": "{\"grade\":\"S+\",\"score\":356250,\"stars\":\"★★★\",\"quality\":\"ultra\",\"calls\":126}"
+    },
+    {
+      "id": "offline",
+      "name": "离线全程零应用错误",
+      "ok": true,
+      "detail": "{\"appErrors\":[],\"exceptions\":[]}"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零资源加载失败（离线预期内网络错误除外）",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"loadingFailed\":[],\"logErrors\":[]}"
+    }
+  ]
+}

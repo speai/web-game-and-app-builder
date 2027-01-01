@@ -1,0 +1,483 @@
+{
+  "ok": true,
+  "blender": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+  "models": [
+    {
+      "name": "hero",
+      "glb": "apps/sokoban3d/public/assets/models/hero.glb",
+      "bytes": 172180,
+      "triangles": 4540,
+      "vertices": 2320,
+      "objects": 1,
+      "materials": [
+        "HeroBrass",
+        "HeroCheek",
+        "HeroCream",
+        "HeroCreamDark",
+        "HeroEye",
+        "HeroOrange",
+        "HeroTeal",
+        "HeroTealDark",
+        "HeroVisor"
+      ],
+      "nodes": [
+        "HeroMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "crate",
+      "glb": "apps/sokoban3d/public/assets/models/crate.glb",
+      "bytes": 230904,
+      "triangles": 3584,
+      "vertices": 1848,
+      "objects": 1,
+      "materials": [
+        "CrateBrass",
+        "CrateFace",
+        "CrateFrame",
+        "CrateFrameDark",
+        "CrateRope"
+      ],
+      "nodes": [
+        "CrateMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "crate-gold",
+      "glb": "apps/sokoban3d/public/assets/models/crate-gold.glb",
+      "bytes": 196608,
+      "triangles": 2924,
+      "vertices": 1520,
+      "objects": 1,
+      "materials": [
+        "GoldBoxCore",
+        "GoldBoxFrame",
+        "GoldBoxFrameDeep",
+        "GoldBoxGem",
+        "GoldBoxRune"
+      ],
+      "nodes": [
+        "CrateGoldMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "goal-pad",
+      "glb": "apps/sokoban3d/public/assets/models/goal-pad.glb",
+      "bytes": 50960,
+      "triangles": 1476,
+      "vertices": 752,
+      "objects": 1,
+      "materials": [
+        "PadBrass",
+        "PadGlow",
+        "PadRing",
+        "PadStone",
+        "PadStud"
+      ],
+      "nodes": [
+        "GoalPadMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "arrow-tile",
+      "glb": "apps/sokoban3d/public/assets/models/arrow-tile.glb",
+      "bytes": 41172,
+      "triangles": 560,
+      "vertices": 292,
+      "objects": 1,
+      "materials": [
+        "ArrowGlow",
+        "ArrowGlowSoft"
+      ],
+      "nodes": [
+        "ArrowTileMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "plinth",
+      "glb": "apps/sokoban3d/public/assets/models/plinth.glb",
+      "bytes": 8864,
+      "triangles": 108,
+      "vertices": 56,
+      "objects": 1,
+      "materials": [
+        "PlinthNeutral"
+      ],
+      "nodes": [
+        "PlinthMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "floor-cabin",
+      "glb": "apps/sokoban3d/public/assets/models/floor-cabin.glb",
+      "bytes": 16616,
+      "triangles": 216,
+      "vertices": 112,
+      "objects": 1,
+      "materials": [
+        "FloorCabin",
+        "FloorCabinEdge"
+      ],
+      "nodes": [
+        "FloorCabinMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "wall-cabin",
+      "glb": "apps/sokoban3d/public/assets/models/wall-cabin.glb",
+      "bytes": 32020,
+      "triangles": 432,
+      "vertices": 224,
+      "objects": 1,
+      "materials": [
+        "WallCabin",
+        "WallCabinCap",
+        "WallCabinCapLight",
+        "WallCabinPlinth"
+      ],
+      "nodes": [
+        "WallCabinMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "fireplace",
+      "glb": "apps/sokoban3d/public/assets/models/fireplace.glb",
+      "bytes": 152956,
+      "triangles": 3812,
+      "vertices": 1954,
+      "objects": 1,
+      "materials": [
+        "FireplaceBrass",
+        "FireplaceCandle",
+        "FireplaceFlame",
+        "FireplaceFlameHot",
+        "FireplaceJug",
+        "FireplaceLog",
+        "FireplaceOak",
+        "FireplaceSoot",
+        "FireplaceStone"
+      ],
+      "nodes": [
+        "FireplaceMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "bookshelf",
+      "glb": "apps/sokoban3d/public/assets/models/bookshelf.glb",
+      "bytes": 385528,
+      "triangles": 5600,
+      "vertices": 2904,
+      "objects": 1,
+      "materials": [
+        "Book0",
+        "Book1",
+        "Book2",
+        "Book3",
+        "Book4",
+        "Book5",
+        "Book6",
+        "Book7",
+        "Book8",
+        "GlobeLand",
+        "GlobeSea",
+        "ShelfBack",
+        "ShelfFrame",
+        "ShelfGold",
+        "ShelfWood"
+      ],
+      "nodes": [
+        "BookshelfMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "armchair",
+      "glb": "apps/sokoban3d/public/assets/models/armchair.glb",
+      "bytes": 60416,
+      "triangles": 912,
+      "vertices": 480,
+      "objects": 1,
+      "materials": [
+        "ChairPillow",
+        "ChairVelvet",
+        "ChairVelvetDark",
+        "ChairWood"
+      ],
+      "nodes": [
+        "ArmchairMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "lantern",
+      "glb": "apps/sokoban3d/public/assets/models/lantern.glb",
+      "bytes": 62048,
+      "triangles": 1348,
+      "vertices": 698,
+      "objects": 1,
+      "materials": [
+        "LanternGlow",
+        "LanternHot",
+        "LanternIron"
+      ],
+      "nodes": [
+        "LanternMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "rug",
+      "glb": "apps/sokoban3d/public/assets/models/rug.glb",
+      "bytes": 154368,
+      "triangles": 2160,
+      "vertices": 1120,
+      "objects": 1,
+      "materials": [
+        "RugEdge",
+        "RugFringe",
+        "RugWeave"
+      ],
+      "nodes": [
+        "RugMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "floor-garden",
+      "glb": "apps/sokoban3d/public/assets/models/floor-garden.glb",
+      "bytes": 19184,
+      "triangles": 256,
+      "vertices": 136,
+      "objects": 1,
+      "materials": [
+        "FloorGarden",
+        "FloorGardenEdge",
+        "FloorGardenMoss"
+      ],
+      "nodes": [
+        "FloorGardenMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "wall-garden",
+      "glb": "apps/sokoban3d/public/assets/models/wall-garden.glb",
+      "bytes": 35604,
+      "triangles": 544,
+      "vertices": 300,
+      "objects": 1,
+      "materials": [
+        "PetalPink",
+        "PetalWhite",
+        "PetalYellow",
+        "WallGarden",
+        "WallGardenPlanter",
+        "WallGardenPlanterDark"
+      ],
+      "nodes": [
+        "WallGardenMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "fountain",
+      "glb": "apps/sokoban3d/public/assets/models/fountain.glb",
+      "bytes": 82968,
+      "triangles": 2472,
+      "vertices": 1282,
+      "objects": 1,
+      "materials": [
+        "FountainBrass",
+        "FountainSpray",
+        "FountainStone",
+        "FountainStoneDark",
+        "FountainStoneTex",
+        "FountainWater"
+      ],
+      "nodes": [
+        "FountainMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "bench",
+      "glb": "apps/sokoban3d/public/assets/models/bench.glb",
+      "bytes": 131764,
+      "triangles": 1836,
+      "vertices": 952,
+      "objects": 1,
+      "materials": [
+        "BenchIron",
+        "BenchWood",
+        "BenchWoodDark"
+      ],
+      "nodes": [
+        "BenchMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "lantern-post",
+      "glb": "apps/sokoban3d/public/assets/models/lantern-post.glb",
+      "bytes": 65400,
+      "triangles": 992,
+      "vertices": 518,
+      "objects": 1,
+      "materials": [
+        "PostGlow",
+        "PostHot",
+        "PostStone",
+        "PostStoneDark"
+      ],
+      "nodes": [
+        "LanternPostMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "planter",
+      "glb": "apps/sokoban3d/public/assets/models/planter.glb",
+      "bytes": 105464,
+      "triangles": 2384,
+      "vertices": 1280,
+      "objects": 1,
+      "materials": [
+        "Blossom0",
+        "Blossom1",
+        "Blossom2",
+        "Blossom3",
+        "Blossom4",
+        "Core0",
+        "Core0.001",
+        "Core0.002",
+        "Core1",
+        "Core1.001",
+        "Core1.002",
+        "Core2",
+        "Core2.001",
+        "PlanterLeaf",
+        "PlanterSoil",
+        "PlanterWood",
+        "PlanterWoodDark"
+      ],
+      "nodes": [
+        "PlanterMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "floor-ice",
+      "glb": "apps/sokoban3d/public/assets/models/floor-ice.glb",
+      "bytes": 16792,
+      "triangles": 216,
+      "vertices": 112,
+      "objects": 1,
+      "materials": [
+        "FloorIce",
+        "FloorIceEdge"
+      ],
+      "nodes": [
+        "FloorIceMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "wall-ice",
+      "glb": "apps/sokoban3d/public/assets/models/wall-ice.glb",
+      "bytes": 26888,
+      "triangles": 364,
+      "vertices": 192,
+      "objects": 1,
+      "materials": [
+        "WallIce",
+        "WallIceDeep",
+        "WallIceSnow"
+      ],
+      "nodes": [
+        "WallIceMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "ice-crystal",
+      "glb": "apps/sokoban3d/public/assets/models/ice-crystal.glb",
+      "bytes": 13704,
+      "triangles": 180,
+      "vertices": 108,
+      "objects": 1,
+      "materials": [
+        "CrystalIce",
+        "CrystalIceSoft",
+        "CrystalRock"
+      ],
+      "nodes": [
+        "IceCrystalMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "snow-pile",
+      "glb": "apps/sokoban3d/public/assets/models/snow-pile.glb",
+      "bytes": 28204,
+      "triangles": 896,
+      "vertices": 460,
+      "objects": 1,
+      "materials": [
+        "PileSnow",
+        "PileSnowShade",
+        "PileSpark"
+      ],
+      "nodes": [
+        "SnowPileMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "ice-lantern",
+      "glb": "apps/sokoban3d/public/assets/models/ice-lantern.glb",
+      "bytes": 51676,
+      "triangles": 784,
+      "vertices": 406,
+      "objects": 1,
+      "materials": [
+        "IceLampBase",
+        "IceLampGlow",
+        "IceLampHot",
+        "IceLampSnow"
+      ],
+      "nodes": [
+        "IceLanternMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "igloo-dome",
+      "glb": "apps/sokoban3d/public/assets/models/igloo-dome.glb",
+      "bytes": 74848,
+      "triangles": 2300,
+      "vertices": 1172,
+      "objects": 1,
+      "materials": [
+        "IglooDeep",
+        "IglooIceRing",
+        "IglooSnow",
+        "IglooSnowShade",
+        "IglooWarm"
+      ],
+      "nodes": [
+        "IglooDomeMesh"
+      ],
+      "exportMs": null
+    }
+  ],
+  "builtAt": "2026-12-29T00:48:59.449Z"
+}

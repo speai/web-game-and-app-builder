@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\hero.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\hero.glb",
+  "bytes": 172180,
+  "elapsedMs": 346.2,
+  "scene": "s3_hero",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "HeroMesh",
+      "vertices": 2320,
+      "triangles": 4540,
+      "materials": [
+        "HeroCreamDark",
+        "HeroCream",
+        "HeroBrass",
+        "HeroVisor",
+        "HeroEye",
+        "HeroCheek",
+        "HeroTeal",
+        "HeroTealDark",
+        "HeroOrange"
+      ]
+    }
+  ],
+  "totalVertices": 2320,
+  "totalTriangles": 4540,
+  "materials": [
+    "HeroBrass",
+    "HeroCheek",
+    "HeroCream",
+    "HeroCreamDark",
+    "HeroEye",
+    "HeroOrange",
+    "HeroTeal",
+    "HeroTealDark",
+    "HeroVisor"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

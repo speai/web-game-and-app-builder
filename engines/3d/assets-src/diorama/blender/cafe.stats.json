@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\cafe.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\cafe.glb",
+  "bytes": 242880,
+  "elapsedMs": 354.4,
+  "scene": "dio_cafe",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "CafeMesh",
+      "vertices": 1936,
+      "triangles": 3704,
+      "materials": [
+        "Plaster",
+        "Coral",
+        "StoneDark",
+        "NavyDark",
+        "TrimWhite",
+        "GlassSoft",
+        "StoneBrick",
+        "LeafMid",
+        "CoralDark",
+        "GlassWarm",
+        "WoodDark",
+        "IronDark",
+        "Teal",
+        "Brass"
+      ]
+    }
+  ],
+  "totalVertices": 1936,
+  "totalTriangles": 3704,
+  "materials": [
+    "Brass",
+    "Coral",
+    "CoralDark",
+    "GlassSoft",
+    "GlassWarm",
+    "IronDark",
+    "LeafMid",
+    "NavyDark",
+    "Plaster",
+    "StoneBrick",
+    "StoneDark",
+    "Teal",
+    "TrimWhite",
+    "WoodDark"
+  ],
+  "images": [
+    "tex-diorama-plaster-normal.jpg",
+    "tex-diorama-plaster.jpg",
+    "tex-diorama-roof-normal.jpg",
+    "tex-diorama-roof.jpg",
+    "tex-diorama-stone-normal.jpg",
+    "tex-diorama-stone.jpg",
+    "tex-diorama-wood-normal.jpg",
+    "tex-diorama-wood.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

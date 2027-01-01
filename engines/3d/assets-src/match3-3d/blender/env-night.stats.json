@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\blender\\env-night.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\match3-3d\\public\\assets\\models\\env-night.glb",
+  "bytes": 204268,
+  "elapsedMs": 343.3,
+  "scene": "m3_env-night",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "EnvMesh",
+      "vertices": 3462,
+      "triangles": 6620,
+      "materials": [
+        "EnvCream",
+        "EnvNight",
+        "EnvGlow",
+        "EnvStar",
+        "EnvPurple",
+        "EnvGold"
+      ]
+    }
+  ],
+  "totalVertices": 3462,
+  "totalTriangles": 6620,
+  "materials": [
+    "EnvCream",
+    "EnvGlow",
+    "EnvGold",
+    "EnvNight",
+    "EnvPurple",
+    "EnvStar"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

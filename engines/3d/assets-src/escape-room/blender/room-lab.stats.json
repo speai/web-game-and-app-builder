@@ -1,0 +1,2398 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\blender\\room-lab.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\escape-room\\public\\assets\\models\\room-lab.glb",
+  "bytes": 1279972,
+  "elapsedMs": 609.2,
+  "scene": "esc_room-lab",
+  "objectCount": 294,
+  "objectsByType": {
+    "MESH": 294
+  },
+  "meshes": [
+    {
+      "name": "Shell_Floor",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabFloor"
+      ]
+    },
+    {
+      "name": "Shell_Ceiling",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Wall_Back",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabWallPanel"
+      ]
+    },
+    {
+      "name": "Wall_Left",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabWallPanel"
+      ]
+    },
+    {
+      "name": "Wall_Right",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabWallPanel"
+      ]
+    },
+    {
+      "name": "WallPillar_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "WallPillar_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "WallPillar_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "WallPillar_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "WallPillar_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "WallRail_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "WallRail_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_FloorStrip",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_FloorStripL",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_FloorStripR",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "FloorLineX_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "FloorLineX_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "FloorLineX_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "FloorLineZ_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "FloorLineZ_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "FloorLineZ_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Ceil_Light_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Ceil_LightHousing_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Ceil_Light_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Ceil_LightHousing_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Ceil_Light_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Ceil_LightHousing_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Ceil_Light_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Ceil_LightHousing_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Ceil_CableTray_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Ceil_Cable_0_0",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Ceil_Cable_0_1",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Ceil_Cable_0_2",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Ceil_Cable_0_3",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Ceil_Cable_0_4",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Ceil_CableTray_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Ceil_Cable_1_0",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Ceil_Cable_1_1",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Ceil_Cable_1_2",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Ceil_Cable_1_3",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Ceil_Cable_1_4",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_FloorHazard",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabHazardYellow"
+      ]
+    },
+    {
+      "name": "Env_HazardStripe_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_HazardStripe_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_HazardStripe_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_HazardStripe_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_HazardStripe_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_HazardStripe_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_HazardStripe_6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_HazardStripe_7",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_HazardStripe_8",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_HazardStripe_9",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_HazardStripe_10",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_HazardStripe_11",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_Walkway",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_WalkwayRib_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_WalkwayRib_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_WalkwayRib_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_WalkwayRib_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_WalkwayRib_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_WalkwayRib_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_WalkwayRib_6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_ReactorFrame",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_ReactorRingOuter",
+      "vertices": 400,
+      "triangles": 800,
+      "materials": [
+        "LabMetalLight"
+      ]
+    },
+    {
+      "name": "HS_reactor__ringGlow",
+      "vertices": 400,
+      "triangles": 800,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_reactor__glass",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "LabReactorFluid"
+      ]
+    },
+    {
+      "name": "Anim_ReactorCore",
+      "vertices": 362,
+      "triangles": 720,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Anim_ReactorRingA",
+      "vertices": 360,
+      "triangles": 720,
+      "materials": [
+        "LabGlowMagenta"
+      ]
+    },
+    {
+      "name": "Anim_ReactorRingB",
+      "vertices": 360,
+      "triangles": 720,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_reactor__bubble_0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_reactor__bubble_1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_reactor__bubble_2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_reactor__bubble_3",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_reactor__bubble_4",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_reactor__bubble_5",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_reactor__bubble_6",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_reactor__bubble_7",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_reactor__bubble_8",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_reactor__bubble_9",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_ReactorPipeTop_0",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_ReactorPipeBottom_0",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_ReactorPipeTop_1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_ReactorPipeBottom_1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_ReactorPipeTop_2",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_ReactorPipeBottom_2",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_ReactorPipeTop_3",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_ReactorPipeBottom_3",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_ReactorBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_ReactorBaseGlow",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_ReactorSign",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabHazardYellow"
+      ]
+    },
+    {
+      "name": "Env_ReactorSignDot_0",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_ReactorSignDot_1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_ReactorSignDot_2",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_WhiteboardFrame",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalLight"
+      ]
+    },
+    {
+      "name": "HS_whiteboard__board",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabPanelDark"
+      ]
+    },
+    {
+      "name": "HS_whiteboard__line_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_whiteboard__line_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_whiteboard__line_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_whiteboard__line_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_whiteboard__chart",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "LabGlowMagenta"
+      ]
+    },
+    {
+      "name": "HS_whiteboard__marker",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowAmber"
+      ]
+    },
+    {
+      "name": "HS_whiteboard__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_FuseBoxBody",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "HS_fuse-box__door",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "HS_fuse-box__socket",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "LabGlowAmber"
+      ]
+    },
+    {
+      "name": "HS_fuse-box__socketCore",
+      "vertices": 36,
+      "triangles": 68,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "HS_fuse-box__lever",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabGlowRed"
+      ]
+    },
+    {
+      "name": "HS_fuse-box__warning",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabHazardYellow"
+      ]
+    },
+    {
+      "name": "HS_fuse-box__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "LabGlowAmber"
+      ]
+    },
+    {
+      "name": "DoorFrame_L",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "DoorFrame_R",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "DoorFrame_Top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "HS_door__leaf",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "HS_door__panelTop",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabPanelDark"
+      ]
+    },
+    {
+      "name": "HS_door__panelBottom",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabPanelDark"
+      ]
+    },
+    {
+      "name": "HS_door__barGlow",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_door__hazard",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabHazardYellow"
+      ]
+    },
+    {
+      "name": "HS_door__hazardStripe_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "HS_door__hazardStripe_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "HS_door__hazardStripe_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "HS_door__hazardStripe_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "HS_door__hazardStripe_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "HS_door__wheel",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "HS_door__wheelRing",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "LabMetalLight"
+      ]
+    },
+    {
+      "name": "HS_door__wheelHub",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "LabGlowAmber"
+      ]
+    },
+    {
+      "name": "HS_door__wheelSpoke_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalLight"
+      ]
+    },
+    {
+      "name": "HS_door__wheelSpoke_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalLight"
+      ]
+    },
+    {
+      "name": "HS_door__wheelSpoke_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalLight"
+      ]
+    },
+    {
+      "name": "HS_door__wheelSpoke_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalLight"
+      ]
+    },
+    {
+      "name": "Env_CardReader",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_CardReaderLed",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowRed"
+      ]
+    },
+    {
+      "name": "Env_CardReaderSlot",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_CabinetBody",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_CabinetSideL",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_CabinetSideR",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_CabinetTop",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_CabinetBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_CabinetShelf_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_CabinetShelf_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_CabinetShelf_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_CabinetShelf_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "HS_cabinet__glass",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlass"
+      ]
+    },
+    {
+      "name": "Env_SpecimenJar_0",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "LabGlass"
+      ]
+    },
+    {
+      "name": "Env_SpecimenCore_0",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "LabGlowGreen"
+      ]
+    },
+    {
+      "name": "Env_SpecimenJar_1",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "LabGlass"
+      ]
+    },
+    {
+      "name": "Env_SpecimenCore_1",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_SpecimenJar_2",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "LabGlass"
+      ]
+    },
+    {
+      "name": "Env_SpecimenCore_2",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "LabGlowMagenta"
+      ]
+    },
+    {
+      "name": "Env_SpecimenJar_3",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "LabGlass"
+      ]
+    },
+    {
+      "name": "Env_SpecimenCore_3",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "LabGlowAmber"
+      ]
+    },
+    {
+      "name": "Env_SpecimenJar_4",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "LabGlass"
+      ]
+    },
+    {
+      "name": "Env_SpecimenCore_4",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "LabGlowGreen"
+      ]
+    },
+    {
+      "name": "HS_cabinet__take",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabGlowAmber"
+      ]
+    },
+    {
+      "name": "HS_cabinet__takeStrip",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "HS_cabinet__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "LabGlowAmber"
+      ]
+    },
+    {
+      "name": "Bench_Top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalLight"
+      ]
+    },
+    {
+      "name": "Bench_TopInset",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabPanelDark"
+      ]
+    },
+    {
+      "name": "Bench_Body",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Bench_Leg_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Bench_Leg_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Bench_Leg_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Bench_Leg_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Bench_DrawerGlow",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Bench_Divider_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Bench_Divider_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_MicroscopeBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_MicroscopeArm",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_MicroscopeTube",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "LabMetalLight"
+      ]
+    },
+    {
+      "name": "Env_MicroscopeLens",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_MicroscopeStage",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "LabMetalLight"
+      ]
+    },
+    {
+      "name": "Env_MicroscopeSlide",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_MicroscopeKnob",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "LabMetalLight"
+      ]
+    },
+    {
+      "name": "HS_microscope__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_Flask_0",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "LabGlass"
+      ]
+    },
+    {
+      "name": "Env_FlaskLiquid_0",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "LabGlowGreen"
+      ]
+    },
+    {
+      "name": "Env_FlaskNeck_0",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "LabGlass"
+      ]
+    },
+    {
+      "name": "Env_Flask_1",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "LabGlass"
+      ]
+    },
+    {
+      "name": "Env_FlaskLiquid_1",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "LabGlowMagenta"
+      ]
+    },
+    {
+      "name": "Env_FlaskNeck_1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "LabGlass"
+      ]
+    },
+    {
+      "name": "Env_Flask_2",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "LabGlass"
+      ]
+    },
+    {
+      "name": "Env_FlaskLiquid_2",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_FlaskNeck_2",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "LabGlass"
+      ]
+    },
+    {
+      "name": "Env_TestTubeRack",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_TestTube_0",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_TestTube_1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "LabGlowGreen"
+      ]
+    },
+    {
+      "name": "Env_TestTube_2",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "LabGlowMagenta"
+      ]
+    },
+    {
+      "name": "Env_TestTube_3",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "LabGlowAmber"
+      ]
+    },
+    {
+      "name": "HS_terminal__stand",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "HS_terminal__neck",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "HS_terminal__screen",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "HS_terminal__display",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabScreen"
+      ]
+    },
+    {
+      "name": "HS_terminal__codeLine_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_terminal__codeLine_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_terminal__codeLine_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_terminal__codeLine_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_terminal__key_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "HS_terminal__key_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "HS_terminal__key_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "HS_terminal__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_Keyboard",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_Key_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_Key_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_Key_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_Key_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_Key_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_Key_5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_Key_6",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_Key_7",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_PedestalBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_PedestalFront",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_PedestalTop",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalLight"
+      ]
+    },
+    {
+      "name": "Env_PedestalInset",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabPanelDark"
+      ]
+    },
+    {
+      "name": "HS_breaker-a__plinth",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "HS_breaker-a__slot",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "HS_breaker-a__lever",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabGlowAmber"
+      ]
+    },
+    {
+      "name": "HS_breaker-a__knob",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "LabGlowRed"
+      ]
+    },
+    {
+      "name": "HS_breaker-a__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_breaker-b__plinth",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "HS_breaker-b__slot",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "HS_breaker-b__lever",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabGlowAmber"
+      ]
+    },
+    {
+      "name": "HS_breaker-b__knob",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "LabGlowRed"
+      ]
+    },
+    {
+      "name": "HS_breaker-b__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_breaker-c__plinth",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "HS_breaker-c__slot",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "HS_breaker-c__lever",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabGlowAmber"
+      ]
+    },
+    {
+      "name": "HS_breaker-c__knob",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "LabGlowRed"
+      ]
+    },
+    {
+      "name": "HS_breaker-c__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_console__screen",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "HS_console__display",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabScreen"
+      ]
+    },
+    {
+      "name": "HS_console__digit_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabPanelDark"
+      ]
+    },
+    {
+      "name": "HS_console__digitGlow_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_console__digit_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabPanelDark"
+      ]
+    },
+    {
+      "name": "HS_console__digitGlow_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_console__digit_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabPanelDark"
+      ]
+    },
+    {
+      "name": "HS_console__digitGlow_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_console__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "HS_console__glow2",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_ServerRack_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_ServerPanel_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabPanelDark"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_0_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_0_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_0_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_0_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_0_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_0_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_0_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_0_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_0_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_0_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_0_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_0_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_0_6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowCyan"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_0_6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerRack_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_ServerPanel_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabPanelDark"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_1_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowMagenta"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_1_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_1_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowMagenta"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_1_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_1_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowMagenta"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_1_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_1_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowMagenta"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_1_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_1_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowMagenta"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_1_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_1_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowMagenta"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_1_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_1_6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowMagenta"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_1_6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerRack_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "LabMetalDark"
+      ]
+    },
+    {
+      "name": "Env_ServerPanel_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabPanelDark"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_2_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowGreen"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_2_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_2_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowGreen"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_2_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_2_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowGreen"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_2_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_2_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowGreen"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_2_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_2_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowGreen"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_2_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_2_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowGreen"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_2_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_ServerLed_2_6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowGreen"
+      ]
+    },
+    {
+      "name": "Env_ServerLed2_2_6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LabGlowWhite"
+      ]
+    },
+    {
+      "name": "Env_RightPipe_0",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_RightPipe_1",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_RightValve",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "LabGlowRed"
+      ]
+    },
+    {
+      "name": "Env_HangCable_0",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_HangCable_1",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_HangCable_2",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "LabCableBlack"
+      ]
+    },
+    {
+      "name": "Env_StoolSeat",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "LabMetalMid"
+      ]
+    },
+    {
+      "name": "Env_StoolStem",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "LabMetalLight"
+      ]
+    },
+    {
+      "name": "Env_StoolBase",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "LabMetalDark"
+      ]
+    }
+  ],
+  "totalVertices": 13160,
+  "totalTriangles": 25176,
+  "materials": [
+    "LabCableBlack",
+    "LabFloor",
+    "LabGlass",
+    "LabGlowAmber",
+    "LabGlowCyan",
+    "LabGlowGreen",
+    "LabGlowMagenta",
+    "LabGlowRed",
+    "LabGlowWhite",
+    "LabHazardYellow",
+    "LabMetalDark",
+    "LabMetalLight",
+    "LabMetalMid",
+    "LabPanelDark",
+    "LabReactorFluid",
+    "LabScreen",
+    "LabWallPanel"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

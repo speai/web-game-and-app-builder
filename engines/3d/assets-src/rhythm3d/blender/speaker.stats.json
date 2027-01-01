@@ -1,0 +1,130 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\blender\\speaker.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\models\\speaker.glb",
+  "bytes": 73568,
+  "elapsedMs": 364.3,
+  "scene": "Scene",
+  "objectCount": 12,
+  "objectsByType": {
+    "MESH": 12
+  },
+  "meshes": [
+    {
+      "name": "Cab",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmSpeakerBody"
+      ]
+    },
+    {
+      "name": "CabTrimTop",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "CabTrimBottom",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "WooferRing",
+      "vertices": 156,
+      "triangles": 308,
+      "materials": [
+        "RhythmSpeakerRing"
+      ]
+    },
+    {
+      "name": "WooferCone",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "RhythmSpeakerCone"
+      ]
+    },
+    {
+      "name": "WooferDust",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "RhythmSpeakerBody"
+      ]
+    },
+    {
+      "name": "WooferGlow",
+      "vertices": 156,
+      "triangles": 312,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "TweeterRing",
+      "vertices": 132,
+      "triangles": 260,
+      "materials": [
+        "RhythmSpeakerRing"
+      ]
+    },
+    {
+      "name": "TweeterCone",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "RhythmSpeakerCone"
+      ]
+    },
+    {
+      "name": "TweeterDust",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmSpeakerBody"
+      ]
+    },
+    {
+      "name": "CabLed",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "Port",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmSpeakerRing"
+      ]
+    }
+  ],
+  "totalVertices": 868,
+  "totalTriangles": 1692,
+  "materials": [
+    "RhythmCyan",
+    "RhythmSpeakerBody",
+    "RhythmSpeakerCone",
+    "RhythmSpeakerRing",
+    "RhythmTrim"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

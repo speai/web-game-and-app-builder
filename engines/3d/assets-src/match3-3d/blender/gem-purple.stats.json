@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\blender\\gem-purple.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\match3-3d\\public\\assets\\models\\gem-purple.glb",
+  "bytes": 13400,
+  "elapsedMs": 338.1,
+  "scene": "m3_gem-purple",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "GemMesh",
+      "vertices": 144,
+      "triangles": 280,
+      "materials": [
+        "AmethystPurpleBody",
+        "AmethystPurpleCore",
+        "AmethystPurpleGold"
+      ]
+    }
+  ],
+  "totalVertices": 144,
+  "totalTriangles": 280,
+  "materials": [
+    "AmethystPurpleBody",
+    "AmethystPurpleCore",
+    "AmethystPurpleGold"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

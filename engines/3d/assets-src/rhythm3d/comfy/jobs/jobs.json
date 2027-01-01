@@ -1,0 +1,291 @@
+{
+  "note": "rhythm3d 立体音轨 ComfyUI 出图任务清单（三主题 neon / cyber / cosmic × 地板 floor / 轨道面板 lane / 背墙 wall / 主题主视觉 art = 12 张 1024² + 图标母版 + 2 张启动屏 = 15 张）。所有任务共用 z-image-rhythm3d.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+  "jobs": [
+    {
+      "id": "tex-rhythm3d-neon-floor",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-floor.png",
+      "seed": 8101,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "neon 霓虹夜店主题环境地面基色（EnvFloor）",
+      "bytes": 1863352,
+      "wallMs": 4296,
+      "completedAt": "2026-12-30T01:07:06.894Z",
+      "serverRunMs": 4098
+    },
+    {
+      "id": "tex-rhythm3d-neon-lane",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-lane.png",
+      "seed": 8111,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "neon 主题音符轨道面板基色（RhythmLanePanel）",
+      "bytes": 1005915,
+      "wallMs": 4279,
+      "completedAt": "2026-12-30T01:07:11.176Z",
+      "serverRunMs": 4095
+    },
+    {
+      "id": "tex-rhythm3d-neon-wall",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-wall.png",
+      "seed": 8121,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "neon 主题舞台背墙基色（RhythmStageWall）",
+      "bytes": 1556260,
+      "wallMs": 4268,
+      "completedAt": "2026-12-30T01:07:15.444Z",
+      "serverRunMs": 4105
+    },
+    {
+      "id": "tex-rhythm3d-art-neon",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-neon.png",
+      "seed": 8131,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "neon 主题主视觉（舞台大屏 RhythmScreen / 歌曲封面）",
+      "bytes": 1263239,
+      "wallMs": 4256,
+      "completedAt": "2026-12-30T01:07:19.701Z",
+      "serverRunMs": 4088
+    },
+    {
+      "id": "tex-rhythm3d-cyber-floor",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-floor.png",
+      "seed": 8201,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "cyber 赛博日落主题环境地面基色（EnvFloor）",
+      "bytes": 1992351,
+      "wallMs": 4282,
+      "completedAt": "2026-12-30T01:07:23.984Z",
+      "serverRunMs": 4104
+    },
+    {
+      "id": "tex-rhythm3d-cyber-lane",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-lane.png",
+      "seed": 8211,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "cyber 主题音符轨道面板基色（RhythmLanePanel）",
+      "bytes": 1542493,
+      "wallMs": 4248,
+      "completedAt": "2026-12-30T01:07:28.234Z",
+      "serverRunMs": 4079
+    },
+    {
+      "id": "tex-rhythm3d-cyber-wall",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-wall.png",
+      "seed": 8221,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "cyber 主题舞台背墙基色（RhythmStageWall）",
+      "bytes": 1383624,
+      "wallMs": 4268,
+      "completedAt": "2026-12-30T01:07:32.503Z",
+      "serverRunMs": 4086
+    },
+    {
+      "id": "tex-rhythm3d-art-cyber",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-cyber.png",
+      "seed": 8231,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "cyber 主题主视觉（舞台大屏 RhythmScreen / 歌曲封面）",
+      "bytes": 1072322,
+      "wallMs": 4279,
+      "completedAt": "2026-12-30T01:07:36.783Z",
+      "serverRunMs": 4115
+    },
+    {
+      "id": "tex-rhythm3d-cosmic-floor",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-floor.png",
+      "seed": 8301,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "cosmic 星际轨道主题环境地面基色（EnvFloor）",
+      "bytes": 1653470,
+      "wallMs": 4254,
+      "completedAt": "2026-12-30T01:07:41.037Z",
+      "serverRunMs": 4083
+    },
+    {
+      "id": "tex-rhythm3d-cosmic-lane",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-lane.png",
+      "seed": 8311,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "cosmic 主题音符轨道面板基色（RhythmLanePanel）",
+      "bytes": 1360466,
+      "wallMs": 4281,
+      "completedAt": "2026-12-30T01:07:45.319Z",
+      "serverRunMs": 4107
+    },
+    {
+      "id": "tex-rhythm3d-cosmic-wall",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-wall.png",
+      "seed": 8321,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "cosmic 主题舞台背墙基色（RhythmStageWall）",
+      "bytes": 1799235,
+      "wallMs": 4273,
+      "completedAt": "2026-12-30T01:07:49.593Z",
+      "serverRunMs": 4099
+    },
+    {
+      "id": "tex-rhythm3d-art-cosmic",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-cosmic.png",
+      "seed": 8331,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "cosmic 主题主视觉（舞台大屏 RhythmScreen / 歌曲封面）",
+      "bytes": 1377877,
+      "wallMs": 4263,
+      "completedAt": "2026-12-30T01:07:53.858Z",
+      "serverRunMs": 4084
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/icon-master.png",
+      "seed": 8401,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母版（三轨音符立体图标）",
+      "bytes": 856116,
+      "wallMs": 4247,
+      "completedAt": "2026-12-30T01:07:58.106Z",
+      "serverRunMs": 4083
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/splash-portrait.png",
+      "seed": 8411,
+      "width": 896,
+      "height": 1984,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "竖屏启动屏（1170×2532 WebP）",
+      "bytes": 1976212,
+      "wallMs": 7346,
+      "completedAt": "2026-12-30T01:08:05.452Z",
+      "serverRunMs": 7174
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "apps/rhythm3d/public/assets/textures/splash-landscape.png",
+      "seed": 8421,
+      "width": 1984,
+      "height": 896,
+      "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "横屏启动屏（2532×1170 WebP）",
+      "bytes": 2309436,
+      "wallMs": 7433,
+      "completedAt": "2026-12-30T01:08:12.886Z",
+      "serverRunMs": 7237
+    }
+  ]
+}

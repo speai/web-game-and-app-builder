@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\blender\\mountain.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\models\\mountain.glb",
+  "bytes": 24392,
+  "elapsedMs": 412.4,
+  "scene": "Scene",
+  "objectCount": 2,
+  "objectsByType": {
+    "MESH": 2
+  },
+  "meshes": [
+    {
+      "name": "Peak",
+      "vertices": 235,
+      "triangles": 442,
+      "materials": [
+        "PeakBase",
+        "PeakMid",
+        "PeakSnow"
+      ]
+    },
+    {
+      "name": "Shoulder",
+      "vertices": 235,
+      "triangles": 442,
+      "materials": [
+        "PeakBase",
+        "PeakMid",
+        "PeakSnow"
+      ]
+    }
+  ],
+  "totalVertices": 470,
+  "totalTriangles": 884,
+  "materials": [
+    "PeakBase",
+    "PeakMid",
+    "PeakSnow"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

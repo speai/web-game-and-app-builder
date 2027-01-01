@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\comfy\\workflows\\z-image-hoops.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "da2c89c1-2b90-4b67-b6e8-783cf11b73f6",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3322,
+  "promptText": "横屏宽幅手机游戏主视觉插画：黄昏时分的三个梦幻篮球场左右铺开——左侧霓虹暖光的街头球场、中间彩灯闪烁的游乐园嘉年华、右侧金色落日下的海滩栈道；画面中央一座发光的篮筐，一颗橙色篮球拖着金色光尾飞向篮筐，篮网飘扬，周围有金色星星、彩带与光斑；超宽电影级构图，柔和体积光，高细节，温暖热血，无文字。",
+  "overrides": {
+    "5": {
+      "text": "横屏宽幅手机游戏主视觉插画：黄昏时分的三个梦幻篮球场左右铺开——左侧霓虹暖光的街头球场、中间彩灯闪烁的游乐园嘉年华、右侧金色落日下的海滩栈道；画面中央一座发光的篮筐，一颗橙色篮球拖着金色光尾飞向篮筐，篮网飘扬，周围有金色星星、彩带与光斑；超宽电影级构图，柔和体积光，高细节，温暖热血，无文字。"
+    },
+    "7": {
+      "width": 1664,
+      "height": 768
+    },
+    "8": {
+      "seed": 3322
+    },
+    "10": {
+      "filename_prefix": "games3d/hoops/splash-landscape"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-landscape_00001_.png",
+    "subfolder": "games3d\\hoops",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\comfy\\selected\\splash-landscape.png",
+  "bytes": 1471625,
+  "queueWaitAndRunMs": 5146,
+  "polls": 6,
+  "totalMs": 5398,
+  "wallMs": 5460,
+  "statsFile": null
+}

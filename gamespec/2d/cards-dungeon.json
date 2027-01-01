@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:cards-dungeon",
+  "engine": "2d",
+  "slug": "cards-dungeon",
+  "title": "卡牌闯关",
+  "titleEn": "Card Dungeon",
+  "category": {
+    "id": "casual",
+    "label": "休闲创意"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.485Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "回合制卡牌地牢：剑侍、符师、游侠三套十张起始牌，能量出牌、护盾格挡、抽牌与治疗，击败敌人后三选一加牌。三层、五层、七层三档难度，敌人有攻击、防御、蓄力、吸取四类意图，每层开局重新洗牌。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1228055
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:rogue3d:bgm-dungeon-march（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:cards-dungeon:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id cards-dungeon · 内核 kernel-cards-dungeon · 2 项可调玩法 · 特性：三套初始牌组（剑侍 / 符师 / 游侠）× 三层 / 五层 / 七层难度 / 能量出牌 + 护盾格挡 + 抽牌治疗 + 敌人意图与状态 / 击败后三选一加牌 + 金币结算 · 最佳得分保存",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:cards-dungeon:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/cards-dungeon/game.config.json",
+          "bytes": 707,
+          "sha256": "2f9520d1a1f813b5adf392fa821465a336048c4b239b6b18844166f2564acecc"
+        },
+        {
+          "path": "engines/2d/apps/cards-dungeon/package.json",
+          "bytes": 376,
+          "sha256": "9949f0ae96e8b5b3ad34589a4a41574b72d6af6c244f782b108b76e72ea39a30"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 cards-dungeon · 默认主题 midnight · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/cards-dungeon/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:cards-dungeon:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-cards-dungeon",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-cards-dungeon/src/index.ts",
+          "bytes": 19887,
+          "sha256": "1a1fd0cb8e4004765ae6e64f5c201b29824b1f197f97c716705810ee5db3f518"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 324 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-cards-dungeon/test/cards-dungeon.test.ts"
+      ]
+    },
+    {
+      "id": "2d:cards-dungeon:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/cards-dungeon/index.html",
+          "bytes": 973,
+          "sha256": "7e24d88cbe0d54d320aeb4882d162fb7b49442a3386c4e6370824cd291f807a8"
+        },
+        {
+          "path": "engines/2d/apps/cards-dungeon/src/boot.ts",
+          "bytes": 19394,
+          "sha256": "4c1cb2d4041ad9cf0b8c46c707d4f96ad48b7dc9b50da42140f4e810a1e8b31b"
+        },
+        {
+          "path": "engines/2d/apps/cards-dungeon/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/cards-dungeon/src/main.ts",
+          "bytes": 627,
+          "sha256": "5a8284af35c8fd8addf0fb8ca0e3ff313a8239d28823eb701ebb7ca13b29154b"
+        },
+        {
+          "path": "engines/2d/apps/cards-dungeon/src/runtime.ts",
+          "bytes": 2613,
+          "sha256": "0119fb11a976430a7518c0835ddf0211dfe950b05afc7c0cee1e9ec5625eb5d3"
+        },
+        {
+          "path": "engines/2d/apps/cards-dungeon/src/shell.ts",
+          "bytes": 3758,
+          "sha256": "3c6f07d3a04c4b060bf831606bd91dfe4fbf34577c6cde15a44a9823608a8cbc"
+        },
+        {
+          "path": "engines/2d/apps/cards-dungeon/src/style.css",
+          "bytes": 12926,
+          "sha256": "ff309024980516b9a92611108b0d35b9344aa1f43b09759346897289bd247612"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/cards-dungeon@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/cards-dungeon/package.json"
+      ]
+    },
+    {
+      "id": "2d:cards-dungeon:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/cards-dungeon.js",
+          "bytes": 89106,
+          "sha256": "eec67f4c61aff5c7b6f1d38c3d8dc3eac25feca110a7ae814b142e30d8ea01c5"
+        },
+        {
+          "path": "engines/2d/examples/cards-dungeon-midnight-ranger-five.html",
+          "bytes": 91169,
+          "sha256": "4712681462153475fc3dafd55710c5e62e9babe434cc11b36c3c577052c40e04"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 87.0 KB · 示例 89.0 KB（cards-dungeon-midnight-ranger-five.html）",
+      "evidence": [
+        "engines/2d/examples/cards-dungeon-midnight-ranger-five.html"
+      ]
+    },
+    {
+      "id": "2d:cards-dungeon:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20263203,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/cards-dungeon/keyart.webp",
+          "bytes": 61136,
+          "sha256": "de56fec383f3331eb068b46494ec62f8d83ead4958fbd6103732fab5ea1997fe"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（59.7 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/cards-dungeon/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:cards-dungeon:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:rogue3d:bgm-dungeon-march）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Dark fantasy dungeon adventure march， bold low brass melody， war drums， low string ostinato， ominous choir-free pads， heroic rogue quest momentum， cinematic powerful mix， seamless loop. BPM 104. Key D minor. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123153,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/bgm-dungeon-march.mp3",
+          "bytes": 1161413,
+          "sha256": "3093e3c557d31882cbff1a3d508570b7826cdaabf990b5af33504695a5f91d39"
+        },
+        {
+          "path": "library/2d/bgm-loops/rogue3d__bgm-dungeon-march.mp3",
+          "bytes": 1031148,
+          "sha256": "312a6888f11548edec8d199c3b4991948a1f871adde2d8a2d4ba7fa0be121020",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.45s–55.15s，3.25s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:rogue3d:bgm-dungeon-march（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.45s–55.15s + 3.25s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1007.0 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/rogue3d/public/assets/audio/bgm-dungeon-march.mp3",
+        "library/2d/bgm-loops/rogue3d__bgm-dungeon-march.mp3"
+      ]
+    },
+    {
+      "id": "2d:cards-dungeon:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：温暖治愈系手绘底纹，奶油底色上若隐若现的咖啡渍、花叶与小圆点，粉彩水彩晕染，细腻柔和。小圆点、细枝叶与淡彩水渍重复平铺，四边连续，整体均匀。低对比度、柔和均匀、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20302213,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/cards-dungeon/texture.webp",
+          "bytes": 5506,
+          "sha256": "6f1b186e403ba38722fdd1270702dd721443542d3d479560effd49876b10998b"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（5.4 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/cards-dungeon/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 324 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-cards-dungeon/test/cards-dungeon.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "cards-dungeon-midnight-ranger-five.html 存在 · 91,169 B · sha256 471268146215…",
+      "evidence": "engines/2d/examples/cards-dungeon-midnight-ranger-five.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=cards-dungeon 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/cards-dungeon/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-cards-dungeon/test/cards-dungeon.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/cards-dungeon.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/cards-dungeon-midnight-ranger-five.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

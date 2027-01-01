@@ -1,0 +1,131 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\blender\\env-kitchen.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\whack3d\\public\\assets\\models\\env-kitchen.glb",
+  "bytes": 498216,
+  "elapsedMs": 364.8,
+  "scene": "WK_env-kitchen",
+  "objectCount": 11,
+  "objectsByType": {
+    "MESH": 11
+  },
+  "meshes": [
+    {
+      "name": "KitchenTop",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "KitchenTileTex"
+      ]
+    },
+    {
+      "name": "KitchenWood_grp",
+      "vertices": 280,
+      "triangles": 540,
+      "materials": [
+        "KitchenWood"
+      ]
+    },
+    {
+      "name": "KitchenDark_grp",
+      "vertices": 376,
+      "triangles": 732,
+      "materials": [
+        "KitchenDark"
+      ]
+    },
+    {
+      "name": "KitchenSteel_grp",
+      "vertices": 256,
+      "triangles": 500,
+      "materials": [
+        "KitchenSteel"
+      ]
+    },
+    {
+      "name": "ShopGlow_grp",
+      "vertices": 264,
+      "triangles": 528,
+      "materials": [
+        "ShopGlow"
+      ]
+    },
+    {
+      "name": "KitchenCream_grp",
+      "vertices": 284,
+      "triangles": 528,
+      "materials": [
+        "KitchenCream"
+      ]
+    },
+    {
+      "name": "KitchenRed_grp",
+      "vertices": 324,
+      "triangles": 632,
+      "materials": [
+        "KitchenRed"
+      ]
+    },
+    {
+      "name": "KitchenBlue_grp",
+      "vertices": 242,
+      "triangles": 476,
+      "materials": [
+        "KitchenBlue"
+      ]
+    },
+    {
+      "name": "CarrotBody",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "VeggieOrange"
+      ]
+    },
+    {
+      "name": "VeggieGreen_grp",
+      "vertices": 896,
+      "triangles": 1744,
+      "materials": [
+        "VeggieGreen"
+      ]
+    },
+    {
+      "name": "HerbPot",
+      "vertices": 36,
+      "triangles": 68,
+      "materials": [
+        "Terracotta"
+      ]
+    }
+  ],
+  "totalVertices": 3074,
+  "totalTriangles": 5972,
+  "materials": [
+    "KitchenBlue",
+    "KitchenCream",
+    "KitchenDark",
+    "KitchenRed",
+    "KitchenSteel",
+    "KitchenTileTex",
+    "KitchenWood",
+    "ShopGlow",
+    "Terracotta",
+    "VeggieGreen",
+    "VeggieOrange"
+  ],
+  "images": [
+    "tex-kitchen-tile-normal.jpg",
+    "tex-kitchen-tile.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

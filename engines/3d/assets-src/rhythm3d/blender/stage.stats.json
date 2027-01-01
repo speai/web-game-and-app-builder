@@ -1,0 +1,301 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\blender\\stage.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\models\\stage.glb",
+  "bytes": 164892,
+  "elapsedMs": 395.0,
+  "scene": "Scene",
+  "objectCount": 33,
+  "objectsByType": {
+    "MESH": 33
+  },
+  "meshes": [
+    {
+      "name": "StageDeck",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmStageFloor"
+      ]
+    },
+    {
+      "name": "StageBody",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmStageBody"
+      ]
+    },
+    {
+      "name": "StageSkirtGlow",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "StageEdgeL",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "StageEdgeR",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "StageStep",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmStageBody"
+      ]
+    },
+    {
+      "name": "StageStepGlow",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "StageStepTrim",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "StageBackWall",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmStageWall"
+      ]
+    },
+    {
+      "name": "WallTrimTop",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "WallTrimBottom",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "ScreenFrame",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmStageBody"
+      ]
+    },
+    {
+      "name": "ScreenGlass",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmScreen"
+      ]
+    },
+    {
+      "name": "ScreenNeonTop",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "ScreenNeonBottom",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "Tower-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmStageBody"
+      ]
+    },
+    {
+      "name": "TowerGlow-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "TowerCap-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "Tower1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmStageBody"
+      ]
+    },
+    {
+      "name": "TowerGlow1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "TowerCap1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "SpotCan-10",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "RhythmStageBody"
+      ]
+    },
+    {
+      "name": "SpotLens-10",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "RhythmLampA"
+      ]
+    },
+    {
+      "name": "SpotCan-11",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "RhythmStageBody"
+      ]
+    },
+    {
+      "name": "SpotLens-11",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "RhythmLampA"
+      ]
+    },
+    {
+      "name": "SpotCan10",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "RhythmStageBody"
+      ]
+    },
+    {
+      "name": "SpotLens10",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "RhythmLampA"
+      ]
+    },
+    {
+      "name": "SpotCan11",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "RhythmStageBody"
+      ]
+    },
+    {
+      "name": "SpotLens11",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "RhythmLampA"
+      ]
+    },
+    {
+      "name": "Monitor-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmStageBody"
+      ]
+    },
+    {
+      "name": "MonitorGrille-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "Monitor1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmStageBody"
+      ]
+    },
+    {
+      "name": "MonitorGrille1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmTrim"
+      ]
+    }
+  ],
+  "totalVertices": 1552,
+  "totalTriangles": 2972,
+  "materials": [
+    "RhythmLampA",
+    "RhythmNeon",
+    "RhythmNeon2",
+    "RhythmScreen",
+    "RhythmStageBody",
+    "RhythmStageFloor",
+    "RhythmStageWall",
+    "RhythmTrim"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,104 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\blender\\boost.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\models\\boost.glb",
+  "bytes": 71148,
+  "elapsedMs": 511.3,
+  "scene": "Scene",
+  "objectCount": 9,
+  "objectsByType": {
+    "MESH": 9
+  },
+  "meshes": [
+    {
+      "name": "BoostPlate",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfBoostPlate"
+      ]
+    },
+    {
+      "name": "BoostEdge-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRailCap"
+      ]
+    },
+    {
+      "name": "BoostEdge1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRailCap"
+      ]
+    },
+    {
+      "name": "BoostChevron0-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "BoostChevron01",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "BoostChevron1-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "BoostChevron11",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "BoostChevron2-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "BoostChevron21",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    }
+  ],
+  "totalVertices": 504,
+  "totalTriangles": 972,
+  "materials": [
+    "GolfBoostPlate",
+    "GolfGlow",
+    "GolfRailCap"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

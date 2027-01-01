@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "f74a0d96-afbf-4bdd-8405-5f4796ea92a5",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 8421,
+  "promptText": "横构图旗舰音乐节奏手游启动屏主视觉：宽幅未来霓虹音浪舞台全景，舞台中央的巨型 LED 大屏与霓虹拱门，两侧对称的巨型音箱塔与高耸灯光桁架，五束舞台射灯穿过薄雾，三条发光音轨从前景向舞台汇聚，漂浮的几何音浪光环与音符水晶，品红与青蓝色强霓虹辉光，对称透视构图，左右两侧留有深色空间，电影级灯光与体积雾，无人物无文字无标志，超精细 3D 渲染。",
+  "overrides": {
+    "5": {
+      "text": "横构图旗舰音乐节奏手游启动屏主视觉：宽幅未来霓虹音浪舞台全景，舞台中央的巨型 LED 大屏与霓虹拱门，两侧对称的巨型音箱塔与高耸灯光桁架，五束舞台射灯穿过薄雾，三条发光音轨从前景向舞台汇聚，漂浮的几何音浪光环与音符水晶，品红与青蓝色强霓虹辉光，对称透视构图，左右两侧留有深色空间，电影级灯光与体积雾，无人物无文字无标志，超精细 3D 渲染。"
+    },
+    "7": {
+      "width": 1984,
+      "height": 896
+    },
+    "8": {
+      "seed": 8421
+    },
+    "10": {
+      "filename_prefix": "games3d/rhythm3d/splash-landscape"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-landscape_00001_.png",
+    "subfolder": "games3d\\rhythm3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\textures\\splash-landscape.png",
+  "bytes": 2309436,
+  "queueWaitAndRunMs": 7237,
+  "polls": 8,
+  "totalMs": 7303,
+  "wallMs": 7365,
+  "statsFile": null
+}

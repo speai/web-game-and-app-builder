@@ -1,0 +1,126 @@
+{
+  "note": "rogue3d 迷你肉鸽（Rogue Cubes）ComfyUI 出图任务清单（3 张主题壁画 + 3 张可平铺墙纸 + 3 张可平铺地板 + 图标母版 + 2 张启动屏 = 12 张）。全部共用 z-image-rogue3d.json（z_image_turbo_int8_convrot + qwen_3_4b + ae，均为 docs/data/model-licenses.csv 已批准宽松许可模型，可完全免费商用、输出无使用限制；禁用 FLUX dev / FLUX.2 klein 9B / Qwen-Image-2.1）。",
+  "workflow": "assets-src/rogue3d/comfy/workflows/z-image-rogue3d.json",
+  "jobs": [
+    {
+      "id": "tex-rogue-dungeon-mural",
+      "width": 1024,
+      "height": 512,
+      "seed": 20301,
+      "prefix": "rogue3d/dungeon-mural",
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-dungeon-mural.png",
+      "prompt": "微缩立体桌游地牢房间全景壁画：俯视等距视角，四方石砖地牢密室，四周是带倒角的灰色石墙、燃烧的火把与铁质火盆、石柱与符文旗幡，地面摆着骨堆、木桶与宝箱，中央一扇散发紫蓝旋涡光芒的传送门，暖橙火光与冷蓝传送门光芒交织，精致可爱的方块风格，电影级光影，3D渲染质感，横幅构图，高细节，无文字，无人物。",
+      "use": "dungeon 菜单 / 结算背景壁画"
+    },
+    {
+      "id": "tex-rogue-ice-mural",
+      "width": 1024,
+      "height": 512,
+      "seed": 20311,
+      "prefix": "rogue3d/ice-mural",
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-ice-mural.png",
+      "prompt": "微缩立体桌游冰窖房间全景壁画：俯视等距视角，幽蓝冰晶砌成的霜冻地窖密室，墙壁与地面嵌着半透明冰砖与冰锥，发光冰晶灯与霜雾弥漫，冰封的木桶与宝箱散落角落，中央一扇紫蓝旋涡传送门映在冰面上，冷青色与紫色辉光，精致可爱的方块风格，电影级光影，3D渲染质感，横幅构图，高细节，无文字，无人物。",
+      "use": "ice 菜单 / 结算背景壁画"
+    },
+    {
+      "id": "tex-rogue-library-mural",
+      "width": 1024,
+      "height": 512,
+      "seed": 20321,
+      "prefix": "rogue3d/library-mural",
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-library-mural.png",
+      "prompt": "微缩立体桌游秘典图书馆全景壁画：俯视等距视角，高耸深色木书架围成的魔法阅览密室，书架上塞满红蓝紫绿封皮古籍，黄铜符文镶边与悬浮烛火，中央石质祝福祭坛悬浮发光紫水晶魔方，散落书堆与冒绿泡的炼金坩埚，暖金烛光与神秘紫光交织，精致可爱的方块风格，电影级光影，3D渲染质感，横幅构图，高细节，无文字，无人物。",
+      "use": "library 菜单 / 结算背景壁画"
+    },
+    {
+      "id": "tex-rogue-dungeon-wall",
+      "width": 1024,
+      "height": 1024,
+      "seed": 20331,
+      "prefix": "rogue3d/dungeon-wall",
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-dungeon-wall.png",
+      "prompt": "可无缝平铺游戏纹理：地牢灰蓝色石砖墙面，大小错落的倒角方形石块与深色灰缝，砖面有细微裂纹与斑驳苔藓，暖色火把余光从上方斜照，手绘质感与写实材质结合，正视平面构图，光照均匀，四方连续无缝，高细节，无文字。",
+      "use": "dungeon 墙面 PBR 基色贴图（派生法线）"
+    },
+    {
+      "id": "tex-rogue-ice-wall",
+      "width": 1024,
+      "height": 1024,
+      "seed": 20341,
+      "prefix": "rogue3d/ice-wall",
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-ice-wall.png",
+      "prompt": "可无缝平铺游戏纹理：霜冻冰窖的冰晶砖墙，深蓝与青白色半透明冰砖交错砌成，砖面内封着细碎冰裂纹与发光霜花，冷青色内透微光，正视平面构图，四方连续无缝，高细节，无文字。",
+      "use": "ice 墙面 PBR 基色贴图（派生法线）"
+    },
+    {
+      "id": "tex-rogue-library-wall",
+      "width": 1024,
+      "height": 1024,
+      "seed": 20351,
+      "prefix": "rogue3d/library-wall",
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-library-wall.png",
+      "prompt": "可无缝平铺游戏纹理：魔法图书馆的深色胡桃木雕花护墙板，规则矩形木镶板与黄铜符文嵌条，木纹清晰带轻微做旧，暖金色柔光，正视平面构图，四方连续无缝，高细节，无文字。",
+      "use": "library 墙面 PBR 基色贴图（派生法线）"
+    },
+    {
+      "id": "tex-rogue-dungeon-floor",
+      "width": 1024,
+      "height": 1024,
+      "seed": 20361,
+      "prefix": "rogue3d/dungeon-floor",
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-dungeon-floor.png",
+      "prompt": "可无缝平铺游戏纹理：地牢方形石质铺地，灰蓝色大块石板拼接，边缘倒角与深色接缝，石面磨损、细裂纹与零星暗绿苔藓，俯视正投影构图，光照均匀，四方连续无缝，高细节，无文字。",
+      "use": "dungeon 地面 PBR 贴图"
+    },
+    {
+      "id": "tex-rogue-ice-floor",
+      "width": 1024,
+      "height": 1024,
+      "seed": 20371,
+      "prefix": "rogue3d/ice-floor",
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-ice-floor.png",
+      "prompt": "可无缝平铺游戏纹理：霜冻冰窖的冰砖地面，浅蓝与青白半透明方形冰砖拼接，砖内冰裂纹与细腻霜花，冷色内透微光，俯视正投影构图，光照均匀，四方连续无缝，高细节，无文字。",
+      "use": "ice 地面 PBR 贴图"
+    },
+    {
+      "id": "tex-rogue-library-floor",
+      "width": 1024,
+      "height": 1024,
+      "seed": 20381,
+      "prefix": "rogue3d/library-floor",
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-library-floor.png",
+      "prompt": "可无缝平铺游戏纹理：魔法图书馆的深棕实木拼花地板，长方形木板交错铺设，木纹细腻带光泽，黄铜细条嵌边，暖色柔光，俯视正投影构图，四方连续无缝，高细节，无文字。",
+      "use": "library 地面 PBR 贴图"
+    },
+    {
+      "id": "icon-master",
+      "width": 1024,
+      "height": 1024,
+      "seed": 20391,
+      "prefix": "rogue3d/icon",
+      "out": "apps/rogue3d/public/assets/textures/icon-master.png",
+      "prompt": "手机游戏应用图标：一个精致可爱的方块骑士主角，蓝金铠甲与红色羽饰，手持发光长剑和鸢盾，站在紫蓝色旋涡传送门前，周围环绕小史莱姆、骷髅与冰晶，背景是暗色地牢与金色星芒，饱和鲜明，3D渲染质感，主体居中，圆角方形构图，极致精致，无文字。",
+      "use": "PWA 图标母版（派生 icon-512/192/maskable/apple-touch）"
+    },
+    {
+      "id": "splash-portrait",
+      "width": 1024,
+      "height": 1536,
+      "seed": 20401,
+      "prefix": "rogue3d/splash-portrait",
+      "out": "apps/rogue3d/public/assets/textures/splash-portrait.png",
+      "prompt": "竖屏游戏启动画面：俯视等距视角的立体微缩桌游地牢房间，蓝色铠甲方块骑士举剑站在房间下方，前方是紫蓝旋涡传送门，周围有史莱姆、骷髅、符文石像与冰晶，远处隐约可见冰窖与图书馆的拱门，火把暖光与传送门冷光交织，电影级光影，3D渲染质感，竖构图，高细节，高完成度，无文字，无人物。",
+      "use": "竖屏启动屏（1170×2532 WebP）"
+    },
+    {
+      "id": "splash-landscape",
+      "width": 1536,
+      "height": 1024,
+      "seed": 20411,
+      "prefix": "rogue3d/splash-landscape",
+      "out": "apps/rogue3d/public/assets/textures/splash-landscape.png",
+      "prompt": "横屏游戏启动画面：三座精致的立体微缩桌游地牢房间并排陈列在深色展台上——左侧火把石砖地牢、中间幽蓝冰晶冰窖、右侧魔法图书馆，蓝色铠甲方块骑士与怪物在房间中对峙，中央悬浮紫蓝旋涡传送门，金色星尘飞舞，电影级光影，3D渲染质感，宽银幕构图，高细节，高完成度，无文字，无人物。",
+      "use": "横屏启动屏（2532×1170 WebP）"
+    }
+  ]
+}

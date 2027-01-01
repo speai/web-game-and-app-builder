@@ -1,0 +1,96 @@
+{
+  "suite": "rogue3d-smoke",
+  "generatedAt": "2026-12-30T16:00:21.139Z",
+  "appVersion": "1.0.0",
+  "loadMs": 1055,
+  "stage": {
+    "calls": 585,
+    "triangles": 162307,
+    "textures": 26,
+    "geometries": 82,
+    "quality": "ultra"
+  },
+  "passed": 13,
+  "total": 13,
+  "ok": true,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw-assets.json 含 32 GLB / 16+ 音频 / 三主题贴图与图标（≥64 条）",
+      "ok": true,
+      "detail": "entries=69 glb=32 mp3=19"
+    },
+    {
+      "id": "boot",
+      "name": "启动就绪：主菜单 / ultra + SSAO·Bloom·SMAA / DPR 2 / 单 canvas / 3 模式卡 · 3 主题卡 · 开始 CTA / 沉眠地牢房间就绪 / 零报错",
+      "ok": true,
+      "detail": "{\"q\":\"ultra\",\"dpr\":2,\"calls\":585,\"tris\":162307,\"props\":61,\"enemies\":3}"
+    },
+    {
+      "id": "menu",
+      "name": "点击霜晶冰窖主题卡：场景切到冰窖 3D 房间（就绪 / 布景 / 3 小怪）且卡 aria-pressed=true",
+      "ok": true,
+      "detail": "{\"theme\":\"ice\",\"appTheme\":\"ice\",\"pressed\":\"true\",\"roomReady\":true,\"props\":61,\"enemies\":3}"
+    },
+    {
+      "id": "menu",
+      "name": "点击无尽模式卡：menuMode=endless 且 aria-pressed=true",
+      "ok": true,
+      "detail": "{\"mode\":\"endless\",\"pressed\":\"true\"}"
+    },
+    {
+      "id": "settings",
+      "name": "设置弹层：打开 → 切英文（CTA/标题实时切换）→ 切回中文 → 关闭",
+      "ok": true,
+      "detail": "{\"modal1\":true,\"en\":{\"lang\":\"en\",\"htmlLang\":\"en\",\"cta\":\"Enter Dungeon\",\"title\":\"Rogue Cubes\"},\"zh\":{\"lang\":\"zh\",\"cta\":\"进入地牢\"},\"modalClosed\":true}"
+    },
+    {
+      "id": "play",
+      "name": "真实点击「进入地牢」：进入冒险模式沉眠地牢第 1 层，HUD 方向键 5 钮 / 三技能 / 暂停 / 自动齐全，场景就绪零报错",
+      "ok": true,
+      "detail": "{\"phase\":\"playing\",\"appPhase\":\"playing\",\"screen\":\"playing\",\"mode\":\"adventure\",\"theme\":\"dungeon\",\"floor\":1,\"hp\":150,\"maxHp\":150,\"turn\":0,\"enemies\":3,\"roomReady\":true,\"dpad\":5,\"skills\":3,\"pauseBtn\":true,\"autoBtn\":true,\"errors\":0}"
+    },
+    {
+      "id": "move",
+      "name": "真实点击方向键右键（Pointer 触摸事件）：回合数推进、主角坐标为有效格、仍处游玩态",
+      "ok": true,
+      "detail": "before=0 {\"turn\":1,\"heroPos\":{\"x\":2,\"z\":5},\"phase\":\"playing\"}"
+    },
+    {
+      "id": "skill",
+      "name": "点击圣盾技能钮：触发技能（护盾 > 0 或进入冷却）且零报错",
+      "ok": true,
+      "detail": "{\"turn\":2,\"shield\":18,\"cd\":4,\"errors\":0}"
+    },
+    {
+      "id": "pause",
+      "name": "点击 HUD 暂停钮：暂停弹层（继续 / 重开 / 设置 / 退出）→ 点继续回到游玩态且弹层关闭",
+      "ok": true,
+      "detail": "{\"paused\":{\"phase\":\"paused\",\"modal\":\"pause\",\"card\":true,\"acts\":[\"resume\",\"restart\",\"open-settings\",\"quit\"]},\"resumed\":{\"phase\":\"playing\",\"modal\":null}}"
+    },
+    {
+      "id": "result",
+      "name": "自动战斗通关：冒险模式十层胜利结算（分 > 0 / 3 星 / 击杀 ≥ 30 / 祝福与 Build 记录），结算 DOM 与再次挑战 / 返回菜单按钮可见，零报错",
+      "ok": true,
+      "detail": "{\"phase\":\"result\",\"screen\":\"result\",\"appPhase\":\"result\",\"resShown\":true,\"mode\":\"adventure\",\"theme\":\"dungeon\",\"won\":true,\"reason\":\"victory\",\"floor\":10,\"floorsCleared\":10,\"score\":9135,\"kills\":48,\"stars\":3,\"blessings\":4,\"builds\":2,\"resultDom\":true,\"buttons\":[\"again\",\"next\",\"menu\"],\"errors\":0}"
+    },
+    {
+      "id": "daily",
+      "name": "每日挑战：菜单选每日模式（今日固定主题）→ 开始 → 自动通关结算 → 存档记录每日成绩",
+      "ok": true,
+      "detail": "{\"dailyMenu\":{\"mode\":\"daily\",\"theme\":\"dungeon\",\"daily\":\"dungeon\",\"saved\":387},\"dailyPlay\":{\"mode\":\"daily\",\"theme\":\"dungeon\",\"floor\":1,\"enemies\":3},\"dailyRes\":{\"mode\":\"daily\",\"theme\":\"dungeon\",\"won\":true,\"score\":10843,\"saveDaily\":10843,\"dailyDate\":\"2026-12-31\"}}"
+    },
+    {
+      "id": "persist",
+      "name": "刷新页面：回到主菜单，本地存档（最佳成绩 / 每日记录）与刷新前一致且零报错",
+      "ok": true,
+      "detail": "beforeLen=428 afterLen=428"
+    },
+    {
+      "id": "runtime",
+      "name": "全程零未捕获异常 / 零 console error / 零 HTTP 错误",
+      "ok": true,
+      "detail": "{\"ex\":[],\"ce\":[],\"logs\":[],\"http\":[],\"app\":0}"
+    }
+  ]
+}

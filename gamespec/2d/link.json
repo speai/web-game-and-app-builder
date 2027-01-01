@@ -1,0 +1,411 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:link",
+  "engine": "2d",
+  "slug": "link",
+  "title": "连连看",
+  "titleEn": "Link Match",
+  "category": {
+    "id": "puzzle",
+    "label": "网格益智"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.242Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "选两个相同图案连起来：路径不超过两个拐点、可绕棋盘外圈，无解自动重排，支持每日挑战。",
+  "stats": {
+    "nodes": 7,
+    "verified": 7,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 2,
+    "assetsBytes": 1169111
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L1 循环 BGM：跨引擎复用 3d:match3-3d:bgm-candy（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:link:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id link · 内核 kernel-link · 2 项可调玩法 · 特性：三档棋盘 6×8 / 8×10 / 8×12 / ≤2 拐点寻路 · 自动重排必胜局 / 提示 / 重排 / 限时 · 每日挑战打卡",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:link:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/grid-link/game.config.json",
+          "bytes": 555,
+          "sha256": "369592944003c24e0eb0eb0164bbcdb62b5487e9dba98d160fa92df0d363a194"
+        },
+        {
+          "path": "engines/2d/apps/grid-link/package.json",
+          "bytes": 388,
+          "sha256": "d8e9fe82ad417585b658739daf0c27485cc544fc0c7d81575aaeb8bbea9f3b08"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 grid-link · 默认主题 cream · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/grid-link/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:link:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-link",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-link/src/index.ts",
+          "bytes": 356,
+          "sha256": "2aeafc4920951646115787619f0db81e3f5ddacb510e60335293142ca97c11a7"
+        },
+        {
+          "path": "engines/2d/packages/kernel-link/src/kernel.ts",
+          "bytes": 13162,
+          "sha256": "c35d4a0f5f2873bb1a9a2546fd17df5449f187d27810a2acd66737eb5721ab72"
+        },
+        {
+          "path": "engines/2d/packages/kernel-link/src/types.ts",
+          "bytes": 1833,
+          "sha256": "5ebe3f09c6b060ff5a9cbf3fb9a9cb85503eb6c6d83b424ea6a7a942f3cc8b5f"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "3 个源文件 · 单测 1 个文件 / 284 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-link/test/kernel-link.test.ts"
+      ]
+    },
+    {
+      "id": "2d:link:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/grid-link/index.html",
+          "bytes": 901,
+          "sha256": "f44edf6307c3e5abdd3e5057d27c972cae1efdd6ce7352055e948aa5ce841ae5"
+        },
+        {
+          "path": "engines/2d/apps/grid-link/src/boot.ts",
+          "bytes": 14038,
+          "sha256": "b974da335541be85a851f7b14f274627b2eb03627b25ee3127d2552b4cd03d8a"
+        },
+        {
+          "path": "engines/2d/apps/grid-link/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/grid-link/src/main.ts",
+          "bytes": 576,
+          "sha256": "dbf00264705d0a13d29881c28333d98aaecb985505e685374c08148492e535e1"
+        },
+        {
+          "path": "engines/2d/apps/grid-link/src/runtime.ts",
+          "bytes": 2581,
+          "sha256": "ace35c330457c43d3a0a1cdcb65f3d18c268d68e7a5978dfc66755ab91dc5010"
+        },
+        {
+          "path": "engines/2d/apps/grid-link/src/shell.ts",
+          "bytes": 2251,
+          "sha256": "0a1b5db0cf563992f889ea2720c3868de10ba78b68bb6aed479c19f95c37df1e"
+        },
+        {
+          "path": "engines/2d/apps/grid-link/src/style.css",
+          "bytes": 4076,
+          "sha256": "4901101912ac605be24886e62e93efe30d324e643b30433bf78604f841ebd89b"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/grid-link@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/grid-link/package.json"
+      ]
+    },
+    {
+      "id": "2d:link:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/link.js",
+          "bytes": 72290,
+          "sha256": "25ca621499381104b35340d731775d0fdb5e61f701ff04682e2ca5ed12a37692"
+        },
+        {
+          "path": "engines/2d/examples/link-mint-easy-120s.html",
+          "bytes": 74298,
+          "sha256": "48a16827b21d23ac1410518e4f4aed0d21edf1ce960034abc746d6d85b26c8ff"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 70.6 KB · 示例 72.6 KB（link-mint-easy-120s.html）",
+      "evidence": [
+        "engines/2d/examples/link-mint-easy-120s.html"
+      ]
+    },
+    {
+      "id": "2d:link:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20261469,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/link/keyart.webp",
+          "bytes": 7702,
+          "sha256": "4c0fd620f9dae6c1d4928d22d397a83164e974fc172f6d7d185b7a2f10634612"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（7.5 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/link/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:link:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:match3-3d:bgm-candy）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Playful candy pop puzzle music， bubbly marimba， bright plucks， bouncy bass， light claps and shaker， sweet cheerful melody， colorful glossy production， seamless loop. BPM 116. Key C major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123133,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/bgm/bgm-candy.mp3",
+          "bytes": 1161409,
+          "sha256": "b95ebdd907faf09c8fcdac10fc0cef60ed50846d59e47956f660713e11b14d4a"
+        },
+        {
+          "path": "library/2d/bgm-loops/match3-3d__bgm-candy.mp3",
+          "bytes": 1103092,
+          "sha256": "5c9ecc8886daaeb27e3429fcee63c77c4efc1c8a10320580e9698d2e8ad93bc9",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.35s–56.65s，1.25s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:match3-3d:bgm-candy（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.35s–56.65s + 1.25s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1077.2 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/match3-3d/public/assets/audio/bgm/bgm-candy.mp3",
+        "library/2d/bgm-loops/match3-3d__bgm-candy.mp3"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 284 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-link/test/kernel-link.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "link-mint-easy-120s.html 存在 · 74,298 B · sha256 48a16827b21d…",
+      "evidence": "engines/2d/examples/link-mint-easy-120s.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹按计划不加（puzzle 网格拼图品类）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=link 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/grid-link/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-link/test/kernel-link.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/link.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/link-mint-easy-120s.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    }
+  ]
+}

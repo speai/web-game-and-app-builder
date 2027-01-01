@@ -1,0 +1,1587 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:pool3d",
+  "engine": "3d",
+  "slug": "pool3d",
+  "title": "台球清台",
+  "titleEn": "Pool Clear 3D",
+  "category": {
+    "id": "sports",
+    "label": "体育",
+    "labelEn": "Sports"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:26.294Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "一间精雕细琢的三维球房：清漆胡桃木台球桌、拉绒台呢、黄铜袋口与 16 颗带号码的清漆台球。拖动台面瞄准、调节力度击球，把 1–15 号球全部打进袋口；带虚线辅助线、幽灵球、目标球去向预览、提示托管与连击计分。三主题（英伦球房 / 赛博霓虹 / 皇室酒红）× 三模式（清台 / 限时 / 每日球局）；Blender 5.3 程序化建模 8 个 GLB（约 16.6 万三角面）、本地 ComfyUI（Z-Image Turbo）15 张 1024² 主题贴图与 12 张派生法线、16 张等距柱状球贴图、3 首原创 BGM 与 15 个原创音效。",
+  "stats": {
+    "nodes": 31,
+    "verified": 31,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 79,
+    "assetsBytes": 22282656
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；本模板三主题球房 / 台球桌 / 球杆 / 三角框 / 巧粉 / 奖杯 GLB、16 张球贴图、法线与音频为原创 / 程序化生成（CC0-1.0），15 张主题贴图、图标与启动屏由本地 ComfyUI（Z-Image Turbo）生成",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:pool3d:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/pool3d/art-bible.md",
+          "bytes": 11983,
+          "sha256": "87b627b4a5147395b8b27c1f56738a00a3b07d2d1b2443303f93fc979b6abcec"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:pool3d:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-pool3d/package.json",
+          "bytes": 280,
+          "sha256": "8024235142997811b8d0d076ca87e7d4155f2e9e20558b92d08c5d5d32e00f63"
+        },
+        {
+          "path": "engines/3d/examples/pool3d/pool3d-1.1.0-single.json",
+          "bytes": 10577,
+          "sha256": "8b3b26e3f809763b907c3cf8940238ee39f3d3c88fba08d372bd2a40374e03ad"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（清台模式 / 限时挑战 / 每日球局）· 内核包 kernel-pool3d",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-pool3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-pool3d",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-pool3d/src/index.ts",
+          "bytes": 27477,
+          "sha256": "f88c12bc087d126d876495df5822e4c6400172e364da62a4495ff69841fec674"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 273 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-pool3d/test/kernel-pool3d.test.ts"
+      ]
+    },
+    {
+      "id": "3d:pool3d:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（8 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/models/table.glb",
+          "bytes": 796004,
+          "sha256": "fdfeb744989ea2377dd10df19ca5c6dbf591177b70b3da067257d41fc255f936",
+          "label": "table"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/models/env-classic.glb",
+          "bytes": 2634212,
+          "sha256": "541e254ee9ed13cfe0c848e216465626ff2d9168aa8a4ed54fe634360bd26df0",
+          "label": "env-classic"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/models/env-neon.glb",
+          "bytes": 1426704,
+          "sha256": "c69c5f25db7f4f245be11f71530d1db782cb28178d90120d6f345105d6d1eb2f",
+          "label": "env-neon"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/models/env-royal.glb",
+          "bytes": 1860336,
+          "sha256": "e154a171a04b6391fb8329f96ea3ae1b2d8281b98609db7f93f7b8e47ea5b300",
+          "label": "env-royal"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/models/cue.glb",
+          "bytes": 103492,
+          "sha256": "7f2ee10890fe4a056414f5e721dbf37b029b545d24b91aba019801c649a182d9",
+          "label": "cue"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/models/rack.glb",
+          "bytes": 64672,
+          "sha256": "b3bfbafd7f19bc08c0cc7886ba40080e48dba9db78c04e64c02781c897511cce",
+          "label": "rack"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/models/chalk.glb",
+          "bytes": 24336,
+          "sha256": "36a7239652a5827680f616e65a1dd1cc61e15ed923073aeac5d8486ec4fff32b",
+          "label": "chalk"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/models/trophy.glb",
+          "bytes": 59040,
+          "sha256": "2f04e31525604e583a9094e177c23deab81abf9da834ebd2a48a6c1e54ca8401",
+          "label": "trophy"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/pool3d/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/pool3d/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-classic-cloth",
+      "stage": "texture",
+      "title": "classic 英伦球房台呢基色（球桌台面）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：顶级斯诺克球房锦标赛级深祖母绿台呢羊毛布，细密均匀的短绒纤维织纹，极其克制的天鹅绒光泽过渡，干爽细腻，无图案无花纹无文字，平面正交微距俯拍，光照均匀柔和，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 6201,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-classic-cloth.jpg",
+          "bytes": 309095,
+          "sha256": "5d9338017b542ed8549ef380b55a3a5aaae144c9ed317afe40d3269b2d3543a7",
+          "label": "tex-pool3d-classic-cloth"
+        }
+      ],
+      "durationMs": 14596,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-classic-cloth · 1024×1024 · 服务端 14497 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-classic-cloth.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-classic-cloth",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-classic-cloth.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-neon-cloth",
+      "stage": "texture",
+      "title": "neon 赛博球房台呢基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：赛博朋克霓虹台球俱乐部的电光宝蓝色台呢羊毛布，细密绒面纤维织纹，深蓝底色中透出微妙的青紫冷调光泽，完全素色无图案无文字，平面正交微距俯拍，光照均匀柔和，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 6202,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-neon-cloth.jpg",
+          "bytes": 342579,
+          "sha256": "1ab8112394dde2f8b668c23d1ec469549e9464f50efb29e856a065d801cf4edb",
+          "label": "tex-pool3d-neon-cloth"
+        }
+      ],
+      "durationMs": 4219,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-neon-cloth · 1024×1024 · 服务端 4156 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-neon-cloth.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-neon-cloth",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-neon-cloth.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-royal-cloth",
+      "stage": "texture",
+      "title": "royal 皇室酒红球房台呢基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：皇室私人台球沙龙的高级勃艮第酒红色台呢羊毛布，细密平整的短绒织纹，深红底色带一丝丝天鹅绒般的柔和明暗，完全素色无图案无文字，平面正交微距俯拍，光照均匀柔和，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 6203,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-royal-cloth.jpg",
+          "bytes": 206112,
+          "sha256": "7fe9de651fca2fed0e93da4f2790e9a3142912d05487c95107723a53b3e4a63a",
+          "label": "tex-pool3d-royal-cloth"
+        }
+      ],
+      "durationMs": 4222,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-royal-cloth · 1024×1024 · 服务端 4157 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-royal-cloth.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-royal-cloth",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-royal-cloth.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-classic-wood",
+      "stage": "texture",
+      "title": "classic 台球桌与护墙板桃花心木基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：英伦绅士俱乐部台球桌的抛光深红棕色桃花心木与胡桃木实木饰面，细腻优雅的天然木纹纹理，温润通透的漆面质感，无划痕无污渍无文字，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 木纹材质贴图，无边框。",
+      "seed": 6211,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-classic-wood.jpg",
+          "bytes": 162936,
+          "sha256": "73ef3d40cbe96730a64c7585d61436c2ed82b197ca9cba558c5b92a756504356",
+          "label": "tex-pool3d-classic-wood"
+        }
+      ],
+      "durationMs": 4213,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-classic-wood · 1024×1024 · 服务端 4147 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-classic-wood.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-classic-wood",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-classic-wood.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-neon-wood",
+      "stage": "texture",
+      "title": "neon 碳纤维球桌饰面基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：赛博朋克风格的哑光黑碳纤维编织面板与深枪灰色拉丝金属镶边，细密规则的碳纤维斜纹，极细的冷蓝色微光纹理在接缝若隐若现，无文字无标志，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 6212,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-neon-wood.jpg",
+          "bytes": 245986,
+          "sha256": "0a123d4f5839ec2f94ea61569d0d32d54bd4f9d5d85cb39aef2df914264b898a",
+          "label": "tex-pool3d-neon-wood"
+        }
+      ],
+      "durationMs": 4219,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-neon-wood · 1024×1024 · 服务端 4156 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-neon-wood.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-neon-wood",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-neon-wood.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-royal-wood",
+      "stage": "texture",
+      "title": "royal 黑漆描金石纹球桌饰面基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：皇室奢华风格的钢琴黑大漆木饰面，表面流动着极细的天然金色纹理与香槟金丝线，深邃高贵的光泽，无文字无图案，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 6213,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-royal-wood.jpg",
+          "bytes": 213808,
+          "sha256": "2d1c3acb69b18eca8ce327852c8c73bfadccde4d1d1966c985b025b16832e754",
+          "label": "tex-pool3d-royal-wood"
+        }
+      ],
+      "durationMs": 4195,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-royal-wood · 1024×1024 · 服务端 4132 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-royal-wood.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-royal-wood",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-royal-wood.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-classic-floor",
+      "stage": "texture",
+      "title": "classic 球房人字拼橡木地板基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：英式绅士俱乐部的暖棕色橡木人字拼花地板，每一块木板纹理清晰自然，拼接缝隙整齐，温润打蜡的柔和反光，无污渍无文字，平面正交俯视，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 6221,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-classic-floor.jpg",
+          "bytes": 236823,
+          "sha256": "401b495745a716a3c0fbbdef5d0cda33c31d072417673bb4f112ec1b8f3b3bed",
+          "label": "tex-pool3d-classic-floor"
+        }
+      ],
+      "durationMs": 4206,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-classic-floor · 1024×1024 · 服务端 4139 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-classic-floor.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-classic-floor",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-classic-floor.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-neon-floor",
+      "stage": "texture",
+      "title": "neon 赛博球房发光网格地板基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：赛博朋克夜店风格的深黑色抛光环氧树脂地板，地面嵌着细窄的青蓝色与品红色霓虹发光直线分割成大方格，深色镜面反射着柔和光晕，无文字，平面正交俯视，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 6222,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-neon-floor.jpg",
+          "bytes": 168639,
+          "sha256": "d3579c4244a2f06d20d333e56cbaf6349de7dc9d7386ec1eb8c2f7e4dd2726fb",
+          "label": "tex-pool3d-neon-floor"
+        }
+      ],
+      "durationMs": 4210,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-neon-floor · 1024×1024 · 服务端 4144 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-neon-floor.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-neon-floor",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-neon-floor.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-royal-floor",
+      "stage": "texture",
+      "title": "royal 黑白大理石拼花地板基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：奢华宫廷风格的黑白大理石棋盘格拼花地板，黑色大理石带细微金色纹脉，白色大理石温润通透，石材抛光如镜，无文字，平面正交俯视，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 6223,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-royal-floor.jpg",
+          "bytes": 207102,
+          "sha256": "e1ebb2099e238c4360475607e8d965c2bbcbcf9f2b05ef0db93a30565ccc9458",
+          "label": "tex-pool3d-royal-floor"
+        }
+      ],
+      "durationMs": 4220,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-royal-floor · 1024×1024 · 服务端 4155 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-royal-floor.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-royal-floor",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-royal-floor.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-classic-wall",
+      "stage": "texture",
+      "title": "classic 深绿暗纹墙纸基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：英伦复古绅士俱乐部的墨绿色天鹅绒暗纹墙纸，隐约的大马士革卷草纹样，织物般细腻哑光质感，低调典雅，无文字，平面正交拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 6231,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-classic-wall.jpg",
+          "bytes": 246985,
+          "sha256": "85804683e66d461ab1a73faba337fdecb1432716973e88db32bd4d3014ea80e7",
+          "label": "tex-pool3d-classic-wall"
+        }
+      ],
+      "durationMs": 4224,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-classic-wall · 1024×1024 · 服务端 4160 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-classic-wall.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-classic-wall",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-classic-wall.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-neon-wall",
+      "stage": "texture",
+      "title": "neon 暗色金属墙板基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：赛博朋克地下俱乐部的深蓝黑色拉丝金属墙板，纵向细窄拼缝，板面有极淡的电路板蚀刻纹理与冷蓝色微光边缘，硬朗未来感，无文字，平面正交拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 6232,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-neon-wall.jpg",
+          "bytes": 121170,
+          "sha256": "a092374699e013d9b65fa7469cc7a7a820df31b7d1b10a3b6aa868944b0a6dc2",
+          "label": "tex-pool3d-neon-wall"
+        }
+      ],
+      "durationMs": 4218,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-neon-wall · 1024×1024 · 服务端 4156 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-neon-wall.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-neon-wall",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-neon-wall.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-royal-wall",
+      "stage": "texture",
+      "title": "royal 皇室酒红丝绒墙布基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：欧洲宫廷私人沙龙的深酒红色丝绒墙布，柔和的竖向褶皱与细腻绒面光泽，奢华厚重，无文字无图案，平面正交拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 6233,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-royal-wall.jpg",
+          "bytes": 198575,
+          "sha256": "b981a16e71b1d2eb2eaf902ee1891837a4fde05c24de24e55a57570b0e980c06",
+          "label": "tex-pool3d-royal-wall"
+        }
+      ],
+      "durationMs": 4221,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-royal-wall · 1024×1024 · 服务端 4158 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-royal-wall.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-royal-wall",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-royal-wall.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-art-classic",
+      "stage": "texture",
+      "title": "classic 墙面油画（装框挂画）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形古典油画：十九世纪英式绅士台球俱乐部的温暖室内场景，绿色台呢台球桌上方悬挂黄铜吊灯，几位穿礼服的绅士正在打台球，旁边有木质球杆架与书架，伦勃朗式暖金明暗光影，厚涂油画笔触，画布纹理细腻，高贵典雅，无文字，无画框。",
+      "seed": 6241,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-art-classic.jpg",
+          "bytes": 208399,
+          "sha256": "bc657e1c64a8892fe0b19bc915a8b483f78d584ffa62dc4da911f5a39682c776",
+          "label": "tex-pool3d-art-classic"
+        }
+      ],
+      "durationMs": 4225,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-art-classic · 1024×1024 · 服务端 4159 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-art-classic.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-art-classic",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-art-classic.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-art-neon",
+      "stage": "texture",
+      "title": "neon 墙面霓虹装饰画（装框挂画）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形复古未来主义合成波海报艺术画：霓虹紫色与青蓝色光线下的赛博台球厅，发光台球桌轮廓与悬浮的彩色台球，几何网格背景与光束，强烈霓虹发光与高对比，八九十年代街机插画风格，干净醒目，无文字，无画框。",
+      "seed": 6242,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-art-neon.jpg",
+          "bytes": 149930,
+          "sha256": "8b1150804dd3a11660da9e930db36584043456ed28639d1773713ff5011dff10",
+          "label": "tex-pool3d-art-neon"
+        }
+      ],
+      "durationMs": 4243,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-art-neon · 1024×1024 · 服务端 4179 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-art-neon.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-art-neon",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-art-neon.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:tex-pool3d-art-royal",
+      "stage": "texture",
+      "title": "royal 墙面宫廷装饰画（装框挂画）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形欧洲宫廷风格装饰油画：深红丝绒帷幕与金色巴洛克花纹环绕的贵族台球沙龙，水晶吊灯洒下暖光，酒红台呢台球桌上摆放象牙色台球，画面中央一枚精致的金色台球徽章，古典宫廷奢华氛围，细腻油画质感，无文字，无画框。",
+      "seed": 6243,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-art-royal.jpg",
+          "bytes": 251824,
+          "sha256": "e3ab2bf1f31a5cf16f4cf68e76072021d78909697ab0c4f457e06f2cb98d4ee4",
+          "label": "tex-pool3d-art-royal"
+        }
+      ],
+      "durationMs": 4213,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-pool3d-art-royal · 1024×1024 · 服务端 4145 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json · 母版出图（apps/pool3d/public/assets/textures/tex-pool3d-art-royal.png）未入库，此处指向由母版派生的发布文件：tex-pool3d-art-royal",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-art-royal.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版（再由 Pillow 派生 512 / 192 / maskable / apple-touch）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标设计：近距离特写一张精致奢华的绿色台呢台球桌，三角框里整齐摆满色彩鲜艳光亮的号码台球，前方一颗洁白母球与一根抛光木质球杆指向球堆，桌面有清漆高光与柔和倒影，上方暖金色吊灯光晕，背景是深色英式台球俱乐部虚化光影，3D 写实渲染旗舰手游图标质感，中心构图，色彩饱满，立体光影，干净醒目，无文字。",
+      "seed": 6251,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/pool3d/comfy/selected/icon-master.png",
+          "bytes": 1159093,
+          "sha256": "0774df8d9c62d09747aeb3f40bcde37b1c29e3737628bea3e26f7ed06090d127"
+        }
+      ],
+      "durationMs": 4204,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4142 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "竖屏启动屏主视觉（转 WebP 1170×2532）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖屏手机游戏主视觉插画：奢华典雅的英式台球俱乐部大厅，画面中下方一张精雕细琢的深色桃花心木台球桌，鲜绿台呢上摆着三角框排列的彩色光面台球与母球，球杆斜靠在桌边，三盏黄铜绿罩吊灯在桌面上方投下温暖的光锥，背景是深绿暗纹墙纸、木质护墙板与装框油画，画面顶部留出大面积深绿色暗调柔和渐变用于标题，电影级写实 3D 渲染，体积光，浅景深，高细节，高端旗舰手游质感，无文字。",
+      "seed": 6261,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/pool3d/comfy/selected/splash-portrait.png",
+          "bytes": 1474449,
+          "sha256": "c8709c4cbfcfa0f54e73429773dff70192d020a9171bfa7c57352081c0b4de11"
+        }
+      ],
+      "durationMs": 5234,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 768×1664 · 服务端 5170 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "横屏启动屏主视觉（转 WebP 2532×1170）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横屏宽幅手机游戏主视觉插画：奢华英式台球俱乐部大厅全景，中央一张精雕细琢的深色桃花心木台球桌，鲜绿台呢上整齐排列着三角框彩色光面台球与母球，三盏黄铜绿罩吊灯投下温暖光锥，左侧木质球杆架与真皮沙发，右侧书架与深绿暗纹墙纸，背景装框油画，光洁人字拼木地板倒映暖光，广角电影级构图，写实 3D 渲染，体积光，高细节，高端旗舰手游质感，无文字。",
+      "seed": 6262,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/pool3d/comfy/selected/splash-landscape.png",
+          "bytes": 1628346,
+          "sha256": "f2152a896d3f75bc7ffdf708aa0ff1eb31fe8e3e49ffc5f735d9284782482a07"
+        }
+      ],
+      "durationMs": 5215,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1664×768 · 服务端 5153 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json",
+      "evidence": [
+        "engines/3d/assets-src/pool3d/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 21 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-classic-cloth.jpg",
+          "bytes": 309095,
+          "sha256": "5d9338017b542ed8549ef380b55a3a5aaae144c9ed317afe40d3269b2d3543a7",
+          "label": "tex-pool3d-classic-cloth"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-classic-wood.jpg",
+          "bytes": 162936,
+          "sha256": "73ef3d40cbe96730a64c7585d61436c2ed82b197ca9cba558c5b92a756504356",
+          "label": "tex-pool3d-classic-wood"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-classic-floor.jpg",
+          "bytes": 236823,
+          "sha256": "401b495745a716a3c0fbbdef5d0cda33c31d072417673bb4f112ec1b8f3b3bed",
+          "label": "tex-pool3d-classic-floor"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-classic-wall.jpg",
+          "bytes": 246985,
+          "sha256": "85804683e66d461ab1a73faba337fdecb1432716973e88db32bd4d3014ea80e7",
+          "label": "tex-pool3d-classic-wall"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-art-classic.jpg",
+          "bytes": 208399,
+          "sha256": "bc657e1c64a8892fe0b19bc915a8b483f78d584ffa62dc4da911f5a39682c776",
+          "label": "tex-pool3d-art-classic"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-neon-cloth.jpg",
+          "bytes": 342579,
+          "sha256": "1ab8112394dde2f8b668c23d1ec469549e9464f50efb29e856a065d801cf4edb",
+          "label": "tex-pool3d-neon-cloth"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-neon-wood.jpg",
+          "bytes": 245986,
+          "sha256": "0a123d4f5839ec2f94ea61569d0d32d54bd4f9d5d85cb39aef2df914264b898a",
+          "label": "tex-pool3d-neon-wood"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-neon-floor.jpg",
+          "bytes": 168639,
+          "sha256": "d3579c4244a2f06d20d333e56cbaf6349de7dc9d7386ec1eb8c2f7e4dd2726fb",
+          "label": "tex-pool3d-neon-floor"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-neon-wall.jpg",
+          "bytes": 121170,
+          "sha256": "a092374699e013d9b65fa7469cc7a7a820df31b7d1b10a3b6aa868944b0a6dc2",
+          "label": "tex-pool3d-neon-wall"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-art-neon.jpg",
+          "bytes": 149930,
+          "sha256": "8b1150804dd3a11660da9e930db36584043456ed28639d1773713ff5011dff10",
+          "label": "tex-pool3d-art-neon"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-royal-cloth.jpg",
+          "bytes": 206112,
+          "sha256": "7fe9de651fca2fed0e93da4f2790e9a3142912d05487c95107723a53b3e4a63a",
+          "label": "tex-pool3d-royal-cloth"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-royal-wood.jpg",
+          "bytes": 213808,
+          "sha256": "2d1c3acb69b18eca8ce327852c8c73bfadccde4d1d1966c985b025b16832e754",
+          "label": "tex-pool3d-royal-wood"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-royal-floor.jpg",
+          "bytes": 207102,
+          "sha256": "e1ebb2099e238c4360475607e8d965c2bbcbcf9f2b05ef0db93a30565ccc9458",
+          "label": "tex-pool3d-royal-floor"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-royal-wall.jpg",
+          "bytes": 198575,
+          "sha256": "b981a16e71b1d2eb2eaf902ee1891837a4fde05c24de24e55a57570b0e980c06",
+          "label": "tex-pool3d-royal-wall"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/textures/tex-pool3d-art-royal.jpg",
+          "bytes": 251824,
+          "sha256": "e3ab2bf1f31a5cf16f4cf68e76072021d78909697ab0c4f457e06f2cb98d4ee4",
+          "label": "tex-pool3d-art-royal"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 114248,
+          "sha256": "420fbe5d514576bfc97db96a045d440b5316120ef3c13068d161a8e192171164",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 139670,
+          "sha256": "1ae72acae542eb1554af34d8e6e63003fa204981e0d7959462973b3652351946",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/icons/icon-512.png",
+          "bytes": 373100,
+          "sha256": "aa1c7c1f820be3c3204073aa0d707bd2db2c38038cf3a3c03a6470893cb44ecc",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/icons/icon-192.png",
+          "bytes": 68881,
+          "sha256": "ad632ef79c54e1bfbc3540731880840f132086fa6d7e7df44a730a9aa0c1ee1b",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/icons/icon-maskable-512.png",
+          "bytes": 223596,
+          "sha256": "dcc08117dc3d36b0b8b7fd25fa32d757787e43f58cd356d91f3b9a2f53c5dcab",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/icons/apple-touch-icon.png",
+          "bytes": 53178,
+          "sha256": "a33b3cb19515c39081d0414046dc60492103306a025220d3d54cd5b6e2e53298",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:pool3d:bgm:bgm-classic",
+      "stage": "audio",
+      "title": "BGM · bgm-classic",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "British billiard club lounge jazz, walking upright bass, relaxed jazz piano comping, brushed drums, warm tenor sax phrases, elegant intimate billiards hall mood, rich analog studio mix, seamless loop.",
+      "seed": 2026123136,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/bgm-classic.mp3",
+          "bytes": 1161405,
+          "sha256": "b077cede4f08c74783760a56dd9a78a76e0e38e0fa1a460b4531cf5a8a775fb1",
+          "label": "bgm-classic"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "100 BPM · Bb major · 母带 58s 无缝循环 · -16.44 LUFS · TP -5.64 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:29.525Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:pool3d:bgm:bgm-neon",
+      "stage": "audio",
+      "title": "BGM · bgm-neon",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Sleek cyber neon nightclub pool, pulsing synth arpeggios, retro drum machine groove, deep analog bass, glassy electric piano stabs, cool stylish nightlife mood, polished wide stereo mix, seamless loop.",
+      "seed": 2026123137,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/bgm-neon.mp3",
+          "bytes": 1161402,
+          "sha256": "f604d054fb332e847754603a9613b63ec471472a976e463f76e3008f4b505848",
+          "label": "bgm-neon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "118 BPM · A minor · 母带 58s 无缝循环 · -16.43 LUFS · TP -2.96 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:32.592Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:pool3d:bgm:bgm-royal",
+      "stage": "audio",
+      "title": "BGM · bgm-royal",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Regal royal wine-cellar soirée music, lush strings, flowing harp arpeggios, timpani accents, warm French horn, elegant stately chamber groove, luxurious cinematic mix, seamless loop.",
+      "seed": 2026123138,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/bgm-royal.mp3",
+          "bytes": 1161403,
+          "sha256": "373eb0d11e3d256fb037f127f0aca6873f047775bccd620b1db5a12ca900d718",
+          "label": "bgm-royal"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "96 BPM · D major · 母带 58s 无缝循环 · -16.45 LUFS · TP -1.91 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:36.444Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:pool3d:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（15 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-ui-tap.mp3",
+          "bytes": 2132,
+          "sha256": "6ef0863b0666926b050f5cb336916a197021d33a9568756ab68a1486a15c130c",
+          "label": "sfx-ui.tap"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-ui-confirm.mp3",
+          "bytes": 5058,
+          "sha256": "9a32a4e52e86b9767f777612253420b05a39f6b66b78c070e6867fc8c65af2d0",
+          "label": "sfx-ui.confirm"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-ui-cancel.mp3",
+          "bytes": 4640,
+          "sha256": "6666bcae6ef41ac5bcef47eee16d878ae78157f3fae9c72716cf41b5434a1dd6",
+          "label": "sfx-ui.cancel"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-ui-toggle.mp3",
+          "bytes": 2132,
+          "sha256": "df1d33ed9e0325904dbb60e7d8e6b7e2cf24967084b384bde5d68c294433da1a",
+          "label": "sfx-ui.toggle"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-ui-error.mp3",
+          "bytes": 5058,
+          "sha256": "dd38b787d85e5220c82ea347bc8e77b3dc5178d39dfef99e401e6c655101fe71",
+          "label": "sfx-ui.error"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-break.mp3",
+          "bytes": 12582,
+          "sha256": "5ee3375e3814c84bb342483ade664aea59e55502ff7f0cdc389754306519cdb6",
+          "label": "sfx-break"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-cue.mp3",
+          "bytes": 4640,
+          "sha256": "30118ad627b11a987ab23be6d71431290baa19ace5ae66c52e4da052a3ec04bb",
+          "label": "sfx-cue"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-ball.mp3",
+          "bytes": 3804,
+          "sha256": "e39f79ac629ce2082edae194d7dcda54b854ce311233ca0212d51b8c366e7097",
+          "label": "sfx-ball"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-cushion.mp3",
+          "bytes": 4222,
+          "sha256": "6e599e21ba3c7a953936c8ee23df2768c5d6ccd5d35fdae94258b35d5511c7d9",
+          "label": "sfx-cushion"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-pocket.mp3",
+          "bytes": 7984,
+          "sha256": "4b9386b1b1746bdd8810667a590b418dbf94828a9cc51e57e46ca9d96accda0c",
+          "label": "sfx-pocket"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-scratch.mp3",
+          "bytes": 9238,
+          "sha256": "f57a38eaeccc05f4b1bc39184cc0f26217f790e55e23e9d87f7612129ec6e3c0",
+          "label": "sfx-scratch"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-combo.mp3",
+          "bytes": 13105,
+          "sha256": "e034d6469b1b01d802eb87fb6cc003f55766d42894d523a8c43900e0ba7256d4",
+          "label": "sfx-combo"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-tick.mp3",
+          "bytes": 2968,
+          "sha256": "ef82bb7d8c9445b858b10049a737088daaf5e0ff79ad07f550ebcaac045871f1",
+          "label": "sfx-tick"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-win.mp3",
+          "bytes": 45497,
+          "sha256": "2ac2458ec30a5c7217156d67171708c460a656d91540715830d83576004b2941",
+          "label": "sfx-win"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/sfx-lose.mp3",
+          "bytes": 35570,
+          "sha256": "430f4d34e1d9020dcb3ea8fd73ac2340a97fa6c4ca5b312c384ee7cc5f66bcdd",
+          "label": "sfx-lose"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/pool3d/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/pool3d/audio/sfx-manifest.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/package.json",
+          "bytes": 329,
+          "sha256": "fec836dce5274d295d4e116d50065576a7d3d2859abadd7f49d70e868989c6dc"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/index.html",
+          "bytes": 4627,
+          "sha256": "8315fb93427d361db77a521dfb1ad7ecd1fcfcb46a6983b07b8adad3b73cb244"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/vite.config.ts",
+          "bytes": 1515,
+          "sha256": "22e1913509255264101fbeb9d6649359af233c4e458fb7581fcf9d120fedb98c"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/src/audio.ts",
+          "bytes": 2159,
+          "sha256": "414b3912de89cd88a8c4aefaf7bcd711e4b670f1211ba634799fe950ba10318b"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/src/i18n.ts",
+          "bytes": 10712,
+          "sha256": "0afc6f85cc46d1700bd5cfec1005c4ce0f260cd633ab6bb13d2301bd408969fe"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/src/main.ts",
+          "bytes": 47333,
+          "sha256": "ba51015084035c485e03bc1853a25957390cec5d66523cdb7fd0ed5910b5c050"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/src/options.ts",
+          "bytes": 8383,
+          "sha256": "66f6a30e36e474173d396696d16a2a863e94430fb06fcf131eb149fb8579d7d8"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/src/scene.ts",
+          "bytes": 36755,
+          "sha256": "878a3c4490dcfc6db9e3389aae9b39630092910ff832f07cd79d35c750cd0ec0"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/src/style.css",
+          "bytes": 32468,
+          "sha256": "f0f5f2a53622daad2fc2c36c4ecbd2f250067409cf7827806bc85255bc055eb4"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/src/ui.ts",
+          "bytes": 22177,
+          "sha256": "e56fe599442bdd6907ff331743046647f879f3680fa5b2e8b0125d9f7cfec7f4"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/pool3d-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/pool3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/pool3d/manifest.json",
+          "bytes": 7610,
+          "sha256": "b6142f8c2a771de5b67d83ae07d5cad1df8957089607453bc53cc375ec3a2ead"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/pool3d/app.js",
+          "bytes": 1162713,
+          "sha256": "4da40b53ea74aa509568d632b82797ce8167d5d41d06725494cf5057593f4801"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/pool3d/app.css",
+          "bytes": 24369,
+          "sha256": "a14516c271c2d90316044ac85adfbdc5202ae5509b1bff706233893b8635c2b7"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/dist/index.html",
+          "bytes": 4806,
+          "sha256": "6d03385445f64fdfca7184d275c026b556f3eec9c693e8dcbc75d0f80c86f521"
+        }
+      ],
+      "durationMs": 737,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:59.219Z · dist 87 文件 / 18.71 MB · app.js 1,162,713 B · app.css 24,369 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/pool3d/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/pool3d/pool3d-1.1.0-single.html",
+          "bytes": 15909467,
+          "sha256": "f46ec486c30a729a142763cb379bab4a4f03e8c13a4db67ed6f8e5596182b780"
+        },
+        {
+          "path": "engines/3d/examples/pool3d/pool3d-1.1.0-web.zip",
+          "bytes": 12170590,
+          "sha256": "87e7fc247fddafd1e5680989168c5c657c69aba5162f86440475c288f3149565"
+        }
+      ],
+      "durationMs": 1362,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 15.17 MB（软 15 / 硬 20 MB）· 内联 70 文件（9 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 1000 ms / 首屏 1003 ms） · Web ZIP 89 条目",
+      "evidence": [
+        "engines/3d/examples/pool3d/pool3d-1.1.0-single.json",
+        "engines/3d/examples/pool3d/pool3d-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:pool3d:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头低空缓慢滑过绿色台球桌，彩球表面高光流动，球杆静止待发，绿色吊灯暖光轻晃，烟雾般光束穿过窗户，尘埃漂浮，画面稳定连贯，无文字",
+      "seed": 20261244,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 139670,
+          "sha256": "1ae72acae542eb1554af34d8e6e63003fa204981e0d7959462973b3652351946",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/video/intro.mp4",
+          "bytes": 868748,
+          "sha256": "7bf3f818e0b94f844024fbb6b19add28e295c35b01e088cb0bceec5495250245",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/video/intro-master.mp4",
+          "bytes": 1820998,
+          "sha256": "3f997cad75b743267694a38207ad145757eb8e469a3a73b9619010bb856778f8",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/video/outro.mp4",
+          "bytes": 646885,
+          "sha256": "2fc9dd085492751f1e1e31b9521bd1771c3f9f1cef48496c3c2c49b6038c58e6",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/video/transition.mp4",
+          "bytes": 1133141,
+          "sha256": "220fa85d60ff2727b19234f73a93639b169979ad6053947752cd180b240ceeff",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1679453,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 0.83 MB · SSIM 0.861 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 1.74 MB · SSIM 0.897 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 0.62 MB · SSIM 0.864 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.08 MB · SSIM 0.861 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/pool3d/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/pool3d-intro-fast-20261231T080617.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/pool3d-strip.jpg",
+        "engines/3d/apps/pool3d/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/pool3d-intro-master-20261231T124450.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/pool3d-master-strip.jpg",
+        "engines/3d/apps/pool3d/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/pool3d-outro-fast-20261231T154617.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/pool3d-outro-strip.jpg",
+        "engines/3d/apps/pool3d/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/pool3d-transition-fast-20261231T164659.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/pool3d-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.861（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.897（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.864（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.861（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "20/20 项通过 · app v0.21.0 · 载入 775 ms",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-pool3d-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "12/12 项通过 · app v0.21.0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-pool3d-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 62/62 · AppFeel 8/8 · 矩阵 46/46 · 探针 4/4 · 安全区 3/3 · 运行时 1/1",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-pool3d-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 4 · 待补 0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-pool3d-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 1000 ms / 首屏 1003 ms · 内联 70 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/pool3d/pool3d-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 273 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-pool3d/test/kernel-pool3d.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/pool3d/assets.manifest.json",
+      "role": "manifest",
+      "note": "79 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/pool3d/pool3d-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-pool3d/test/kernel-pool3d.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "18 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-classic-cloth.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-neon-cloth.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-royal-cloth.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-classic-wood.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-neon-wood.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-royal-wood.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-classic-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-neon-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-royal-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-classic-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-neon-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-royal-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-art-classic.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-art-neon.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/tex-pool3d-art-royal.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/assets-src/pool3d/audio/sfx-manifest.json",
+      "role": "manifest"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/pool3d/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 87 文件"
+    },
+    {
+      "path": "engines/3d/examples/pool3d/pool3d-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 89 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-pool3d-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-pool3d-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-pool3d-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-pool3d-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

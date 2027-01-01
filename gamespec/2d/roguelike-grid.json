@@ -1,0 +1,401 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:roguelike-grid",
+  "engine": "2d",
+  "slug": "roguelike-grid",
+  "title": "回合地牢",
+  "titleEn": "Dungeon Turns",
+  "category": {
+    "id": "puzzle",
+    "label": "网格益智"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.305Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "在随机生成的地牢中回合制移动，攻击怪物、拾取药水与遗物并找到出口。",
+  "stats": {
+    "nodes": 7,
+    "verified": 7,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 2,
+    "assetsBytes": 1169651
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L1 循环 BGM：跨引擎复用 3d:rogue3d:bgm-dungeon-march（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:roguelike-grid:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id roguelike-grid · 内核 kernel-roguelike-grid · 2 项可调玩法 · 特性：6×6 / 8×8 随机地牢与柱子布局 / @games/roguelike 伤害加成与生命成长 / 回合制怪物追击 · 药水 / 遗物 · 方向键与触控",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:roguelike-grid:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/roguelike-grid/game.config.json",
+          "bytes": 513,
+          "sha256": "dfbb870a478a118137d83a0a0c69316cbb19b94147bfb2618cad8d6e447fde10"
+        },
+        {
+          "path": "engines/2d/apps/roguelike-grid/package.json",
+          "bytes": 408,
+          "sha256": "f82cf40b35ef12bc7d331928e5b269d472a07d40a7963744b38a83564ab50d5d"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 roguelike-grid · 默认主题 midnight · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/roguelike-grid/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:roguelike-grid:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-roguelike-grid",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-roguelike-grid/src/index.ts",
+          "bytes": 8236,
+          "sha256": "2f441c459cd375d5e31f1c655de4d2b3fafe91c67ac4b29ce7dc436cfe80b862"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 60 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-roguelike-grid/test/kernel-roguelike-grid.test.ts"
+      ]
+    },
+    {
+      "id": "2d:roguelike-grid:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/roguelike-grid/index.html",
+          "bytes": 930,
+          "sha256": "85ec1186f5d97eebd0f2852e7f5dbf65e68ce744b31ad1d93ce8a0a2846fb85f"
+        },
+        {
+          "path": "engines/2d/apps/roguelike-grid/src/boot.ts",
+          "bytes": 7512,
+          "sha256": "336602d563f4a91767d9f8fabf961ac00c8dba9e21ad7215382b570ee576e1bc"
+        },
+        {
+          "path": "engines/2d/apps/roguelike-grid/src/css.d.ts",
+          "bytes": 77,
+          "sha256": "5b3c0a1e150d5841aa573333ac232247747479b471f12ed7f626b06ed1f415d8"
+        },
+        {
+          "path": "engines/2d/apps/roguelike-grid/src/main.ts",
+          "bytes": 595,
+          "sha256": "957e49cce15dfac5c311d056ab111717ddd5ec439a696fcb4e615e95c7c89f2a"
+        },
+        {
+          "path": "engines/2d/apps/roguelike-grid/src/runtime.ts",
+          "bytes": 2679,
+          "sha256": "1bca507d64847db86227c4794fa0ed7019f2317dc8c6d8ae3f9e53d7c8fff130"
+        },
+        {
+          "path": "engines/2d/apps/roguelike-grid/src/shell.ts",
+          "bytes": 2337,
+          "sha256": "f63cd2c7678c3474181ab05609406788920f99d891f6bd30f5593337b5796792"
+        },
+        {
+          "path": "engines/2d/apps/roguelike-grid/src/style.css",
+          "bytes": 4023,
+          "sha256": "a3d413f290d707577733665482a1e27984d7638030ef176f78986ac18a450bef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/roguelike-grid@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/roguelike-grid/package.json"
+      ]
+    },
+    {
+      "id": "2d:roguelike-grid:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/roguelike-grid.js",
+          "bytes": 64656,
+          "sha256": "60bf4be9cf92e36b198949441c22ed87cab94b9bad94dd2f90101873336f97cc"
+        },
+        {
+          "path": "engines/2d/examples/roguelike-grid-midnight-large-many.html",
+          "bytes": 66679,
+          "sha256": "69f0ce219628f334b2c586199243bc3ccd42bc99cedfffb3b6a399ed0da1e286"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 63.1 KB · 示例 65.1 KB（roguelike-grid-midnight-large-many.html）",
+      "evidence": [
+        "engines/2d/examples/roguelike-grid-midnight-large-many.html"
+      ]
+    },
+    {
+      "id": "2d:roguelike-grid:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20261809,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/roguelike-grid/keyart.webp",
+          "bytes": 8238,
+          "sha256": "6a4812006c3ae38009e3f159e068fd5adcdb48eff8dd9b543996c0b169b796d5"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（8.0 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/roguelike-grid/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:roguelike-grid:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:rogue3d:bgm-dungeon-march）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Dark fantasy dungeon adventure march， bold low brass melody， war drums， low string ostinato， ominous choir-free pads， heroic rogue quest momentum， cinematic powerful mix， seamless loop. BPM 104. Key D minor. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123153,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/bgm-dungeon-march.mp3",
+          "bytes": 1161413,
+          "sha256": "3093e3c557d31882cbff1a3d508570b7826cdaabf990b5af33504695a5f91d39"
+        },
+        {
+          "path": "library/2d/bgm-loops/rogue3d__bgm-dungeon-march.mp3",
+          "bytes": 1031148,
+          "sha256": "312a6888f11548edec8d199c3b4991948a1f871adde2d8a2d4ba7fa0be121020",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.45s–55.15s，3.25s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:rogue3d:bgm-dungeon-march（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.45s–55.15s + 3.25s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1007.0 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/rogue3d/public/assets/audio/bgm-dungeon-march.mp3",
+        "library/2d/bgm-loops/rogue3d__bgm-dungeon-march.mp3"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 60 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-roguelike-grid/test/kernel-roguelike-grid.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "roguelike-grid-midnight-large-many.html 存在 · 66,679 B · sha256 69f0ce219628…",
+      "evidence": "engines/2d/examples/roguelike-grid-midnight-large-many.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹按计划不加（puzzle 网格拼图品类）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=roguelike-grid 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/roguelike-grid/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-roguelike-grid/test/kernel-roguelike-grid.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/roguelike-grid.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/roguelike-grid-midnight-large-many.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "6555cb5d-1e49-4e7a-9e63-e6e0faceed1c",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 20321,
+  "promptText": "微缩立体桌游秘典图书馆全景壁画：俯视等距视角，高耸深色木书架围成的魔法阅览密室，书架上塞满红蓝紫绿封皮古籍，黄铜符文镶边与悬浮烛火，中央石质祝福祭坛悬浮发光紫水晶魔方，散落书堆与冒绿泡的炼金坩埚，暖金烛光与神秘紫光交织，精致可爱的方块风格，电影级光影，3D渲染质感，横幅构图，高细节，无文字，无人物。",
+  "overrides": {
+    "5": {
+      "text": "微缩立体桌游秘典图书馆全景壁画：俯视等距视角，高耸深色木书架围成的魔法阅览密室，书架上塞满红蓝紫绿封皮古籍，黄铜符文镶边与悬浮烛火，中央石质祝福祭坛悬浮发光紫水晶魔方，散落书堆与冒绿泡的炼金坩埚，暖金烛光与神秘紫光交织，精致可爱的方块风格，电影级光影，3D渲染质感，横幅构图，高细节，无文字，无人物。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 512
+    },
+    "8": {
+      "seed": 20321
+    },
+    "10": {
+      "filename_prefix": "rogue3d/library-mural"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "library-mural_00001_.png",
+    "subfolder": "rogue3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\textures\\tex-rogue-library-mural.png",
+  "bytes": 917876,
+  "queueWaitAndRunMs": 2066,
+  "polls": 3,
+  "totalMs": 2144,
+  "wallMs": 2209,
+  "statsFile": null
+}

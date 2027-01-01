@@ -1,0 +1,89 @@
+{
+  "generatedAt": "2026-12-27T12:56:18.103Z",
+  "suite": "tilt-maze-pwa",
+  "version": "0.5.0",
+  "swVersion": "tilt-maze-v0.5.0",
+  "cache": {
+    "key": "tilt-maze-v0.5.0",
+    "entries": 46,
+    "assets": 40
+  },
+  "offlineLoadMs": 266,
+  "offlinePlay": {
+    "phase": "clear",
+    "score": 1580,
+    "starsGot": 1
+  },
+  "shot": "docs/probes/2026-12-27-tilt-maze-pwa-offline.png",
+  "ok": true,
+  "passed": 11,
+  "total": 11,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw.js VERSION 与版本一致（tilt-maze-v<ver>）",
+      "ok": true,
+      "detail": "swVersion=tilt-maze-v0.5.0"
+    },
+    {
+      "id": "dist",
+      "name": "sw-assets.json 非空且含关键资产（GLB / 音频 / 图标）",
+      "ok": true,
+      "detail": "entries=40"
+    },
+    {
+      "id": "sw",
+      "name": "Service Worker 注册成功并接管页面",
+      "ok": true,
+      "detail": "{\"active\":true,\"controller\":true,\"scope\":\"http://127.0.0.1:61398/\"}"
+    },
+    {
+      "id": "sw",
+      "name": "Cache Storage 预缓存完整（缓存名 tilt-maze-v<ver>、条目 ≥ 40、关键资产在缓存内）",
+      "ok": true,
+      "detail": "{\"key\":\"tilt-maze-v0.5.0\",\"count\":46,\"probe\":{\"icons/icon-192.png\":true,\"assets/models/tile-floor.glb\":true,\"assets/audio/bgm-garden-waltz.mp3\":true,\"assets/textures/tex-garden-stone.jpg\":true}}"
+    },
+    {
+      "id": "sw",
+      "name": "manifest 自检通过（dataset.manifestOk=1）",
+      "ok": true,
+      "detail": "manifestOk=1"
+    },
+    {
+      "id": "online",
+      "name": "联网首开主菜单正常、零应用错误",
+      "ok": true,
+      "detail": "phase=menu errors=0"
+    },
+    {
+      "id": "offline",
+      "name": "断网 reload：Service Worker 接管下仍能启动（phase=menu、3D 场景已渲染）",
+      "ok": true,
+      "detail": "loadMs=266 tris=47234 calls=52 controller=true"
+    },
+    {
+      "id": "offline",
+      "name": "断网游玩：吃星并抵达终点得分（离线缓存 GLB/音频可用）",
+      "ok": true,
+      "detail": "phase=clear score=1580 stars=1"
+    },
+    {
+      "id": "offline",
+      "name": "离线游玩 ultra 后处理生效且取景 vfit 通过",
+      "ok": true,
+      "detail": "quality=ultra calls=51 tris=47198 frameOk=true"
+    },
+    {
+      "id": "offline",
+      "name": "离线全程零应用错误",
+      "ok": true,
+      "detail": "{\"appErrors\":[],\"exceptions\":[]}"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零资源加载失败",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"loadingFailed\":[],\"logErrors\":[]}"
+    }
+  ]
+}

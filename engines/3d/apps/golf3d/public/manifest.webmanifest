@@ -1,0 +1,45 @@
+{
+  "id": "./",
+  "name": "迷你高尔夫 · Mini Golf 3D",
+  "short_name": "迷你高尔夫",
+  "description": "旗舰级 3D 迷你高尔夫：花园 / 海岛 / 太空三世界 18 洞，18 洞巡回 / 每日一洞 / 一杆挑战三模式，风车、移动光墙、弹力柱、沙坑水池与加速带，支持全屏与离线安装。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#07140c",
+  "theme_color": "#07140c",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["games", "sports"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    {
+      "name": "18 洞巡回",
+      "short_name": "巡回",
+      "description": "直接开始 18 洞巡回挑战",
+      "url": "./?start=tour",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "每日一洞",
+      "short_name": "每日",
+      "description": "直接开始今日每日一洞",
+      "url": "./?start=daily",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "一杆挑战",
+      "short_name": "一杆",
+      "description": "直接开始 9 洞一杆进洞挑战",
+      "url": "./?start=ace",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

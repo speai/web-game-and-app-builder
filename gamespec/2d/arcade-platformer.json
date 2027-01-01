@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:arcade-platformer",
+  "engine": "2d",
+  "slug": "arcade-platformer",
+  "title": "云阶跳跃",
+  "titleEn": "Sky Steps",
+  "category": {
+    "id": "arcade",
+    "label": "街机反应"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.469Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "奔跑、起跳、踩扁巡逻怪，跳过断桥与尖刺，收集金币并抵达终点风车旗。三个世界各三关的手工路线：风铃旅人轻盈跑跳，弹簧机甲能在空中再跳一次。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1229074
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:hop-platform:bgm-garden（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:arcade-platformer:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id arcade-platformer · 内核 kernel-arcade-platformer · 2 项可调玩法 · 特性：三套世界 × 三关手工关卡（晨露草原 / 回声矿洞 / 云端浮岛） / 风铃旅人与弹簧机甲 · 二段跳 + 土狼时间 + 跳跃缓冲 / 踩敌 / 金币 / 过关评星 + 进度条与最佳得分保存 · Canvas 程序化绘制",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:arcade-platformer:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/arcade-platformer/game.config.json",
+          "bytes": 695,
+          "sha256": "9442f24d20d4afe472a5f9d2189f1cdbb23c33b334184709abfaa563991bed5d"
+        },
+        {
+          "path": "engines/2d/apps/arcade-platformer/package.json",
+          "bytes": 461,
+          "sha256": "f4df68a2ea64a84f15d906da3f7e1ad9a95155754416b4b27abb5316688068e5"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 arcade-platformer · 默认主题 mint · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/arcade-platformer/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:arcade-platformer:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-arcade-platformer",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-arcade-platformer/src/index.ts",
+          "bytes": 22739,
+          "sha256": "4d130d040037e7c088d48e9f713d856c69b2aa6e5e83679efe07c5041b4d6c2e"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 200 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-arcade-platformer/test/platformer.test.ts"
+      ]
+    },
+    {
+      "id": "2d:arcade-platformer:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/arcade-platformer/index.html",
+          "bytes": 951,
+          "sha256": "bb5c41a2a3553bd77e592cc446cf442c978a058f85fcf8bba6a064f091417328"
+        },
+        {
+          "path": "engines/2d/apps/arcade-platformer/src/boot.ts",
+          "bytes": 48314,
+          "sha256": "8cabf5540679603e90ede3ff1cfb4977c47c7e96988eec99bf355d33f76d1638"
+        },
+        {
+          "path": "engines/2d/apps/arcade-platformer/src/css.d.ts",
+          "bytes": 78,
+          "sha256": "f7455d5b3585cfe6157b4325d5e9364794b5e893fc7cc60d64b4ba5eb5389d13"
+        },
+        {
+          "path": "engines/2d/apps/arcade-platformer/src/main.ts",
+          "bytes": 652,
+          "sha256": "02cc4400e760beb2c8b9dfcbcdb94fa58f62cc20269086397a74b69efff6dc30"
+        },
+        {
+          "path": "engines/2d/apps/arcade-platformer/src/runtime.ts",
+          "bytes": 2839,
+          "sha256": "796b27ed51b61f1751ce30640a5a403526bc518aa9d9c937000c11df321a5d7a"
+        },
+        {
+          "path": "engines/2d/apps/arcade-platformer/src/shell.ts",
+          "bytes": 3362,
+          "sha256": "604917d49d7b73f502e6b1f7f7af73c0bef2944b6b1845fac45d7a068e6dbcab"
+        },
+        {
+          "path": "engines/2d/apps/arcade-platformer/src/style.css",
+          "bytes": 3938,
+          "sha256": "721e4e60bb340fc77e70a8f1d666ea44752302ea2b51f8c1779ca0b248ecf1de"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/arcade-platformer@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/arcade-platformer/package.json"
+      ]
+    },
+    {
+      "id": "2d:arcade-platformer:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/arcade-platformer.js",
+          "bytes": 96947,
+          "sha256": "17e59688221d4d8d68499e725c99d244d8c840b9fc84a933dea842bd96e02627"
+        },
+        {
+          "path": "engines/2d/examples/arcade-platformer-mint-sky-robot.html",
+          "bytes": 99046,
+          "sha256": "a73e9b76795bcecee35b21d50271d70c00da28b2fe57c49c38cc1bdd65fac1a5"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 94.7 KB · 示例 96.7 KB（arcade-platformer-mint-sky-robot.html）",
+      "evidence": [
+        "engines/2d/examples/arcade-platformer-mint-sky-robot.html"
+      ]
+    },
+    {
+      "id": "2d:arcade-platformer:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20263084,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/arcade-platformer/keyart.webp",
+          "bytes": 58370,
+          "sha256": "ee3f0a9672afb17c4244c27d5db1a0485538b5c3c9e3a1abc477eb248257847c"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（57.0 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/arcade-platformer/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:arcade-platformer:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:hop-platform:bgm-garden）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Bright cheerful platformer garden tune， bouncy marimba lead， pizzicato strings， playful whistle melody， light snare and bass， happy energetic jump-and-run mood， colorful polished mix， seamless loop. BPM 124. Key C major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123122,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/bgm/bgm-garden.mp3",
+          "bytes": 1161416,
+          "sha256": "52a1ff91d023ac13aabc75cad0c28b291dd8fca75a85ac75ca0eb9cb14ae1ea4"
+        },
+        {
+          "path": "library/2d/bgm-loops/hop-platform__bgm-garden.mp3",
+          "bytes": 1033032,
+          "sha256": "5b865bfb3aae14ce61baa82ddb3ca54aa727133f3c7dd2fc1d3af8326877a1b2",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.45s–53.75s，1.75s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:hop-platform:bgm-garden（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.45s–53.75s + 1.75s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1008.8 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/hop-platform/public/assets/audio/bgm/bgm-garden.mp3",
+        "library/2d/bgm-loops/hop-platform__bgm-garden.mp3"
+      ]
+    },
+    {
+      "id": "2d:arcade-platformer:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：深色赛博霓虹底纹，暗蓝紫底色上青色与粉红光轨、细网格与速度线重复排布，色彩鲜明不抢主体。细密等距网格上叠淡淡霓虹光斑与斜向光束，四边图案连续可无缝衔接，整体均匀。低对比度、柔和均匀、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20315078,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/arcade-platformer/texture.webp",
+          "bytes": 9288,
+          "sha256": "e75c84f8012b346d7fd0dd6c06bc7ffb7b5bc64c7e143f4876f5aa66bf5740c7"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（9.1 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/arcade-platformer/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 200 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-arcade-platformer/test/platformer.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "arcade-platformer-mint-sky-robot.html 存在 · 99,046 B · sha256 a73e9b76795b…",
+      "evidence": "engines/2d/examples/arcade-platformer-mint-sky-robot.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=arcade-platformer 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/arcade-platformer/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-arcade-platformer/test/platformer.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/arcade-platformer.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/arcade-platformer-mint-sky-robot.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

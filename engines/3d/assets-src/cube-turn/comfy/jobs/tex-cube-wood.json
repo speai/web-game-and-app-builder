@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\comfy\\workflows\\z-image-cube-turn.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "b41325b4-afab-44eb-b320-06e76f9c277d",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 4902,
+  "promptText": "正方形无缝平铺游戏材质贴图：深胡桃木与暖栗色相间的细腻木纹，年轮与细长木纹温润清晰，带细小木节与柔和的蜂蜡清漆光泽，正交俯视平铺，光照均匀，无方向性阴影，四边可无缝拼接，旗舰 3D 游戏木质材质，无文字。",
+  "overrides": {
+    "5": {
+      "text": "正方形无缝平铺游戏材质贴图：深胡桃木与暖栗色相间的细腻木纹，年轮与细长木纹温润清晰，带细小木节与柔和的蜂蜡清漆光泽，正交俯视平铺，光照均匀，无方向性阴影，四边可无缝拼接，旗舰 3D 游戏木质材质，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 4902
+    },
+    "10": {
+      "filename_prefix": "games3d/cube-turn/tex-wood"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-wood_00002_.png",
+    "subfolder": "games3d\\cube-turn",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\cube-turn\\public\\assets\\textures\\tex-cube-wood.png",
+  "bytes": 1295486,
+  "queueWaitAndRunMs": 14373,
+  "polls": 15,
+  "totalMs": 14484,
+  "wallMs": 14562,
+  "statsFile": null
+}

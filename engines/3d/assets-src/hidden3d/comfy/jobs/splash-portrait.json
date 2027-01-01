@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "91ac89bd-f25b-435b-a784-7b10689da963",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 10401,
+  "promptText": "竖屏游戏启动画面：精致的立体微缩魔法阁楼剖面房间，圆窗透入冷蓝月光，木梁与壁炉架上摆满魔法书、水晶球、猫头鹰摆件、烛台与发光蘑菇，漂浮金色星尘，下方是玩具店与海底舱的小小一角，电影级光影，3D渲染质感，竖构图，高细节，高完成度，无文字，无人物。",
+  "overrides": {
+    "5": {
+      "text": "竖屏游戏启动画面：精致的立体微缩魔法阁楼剖面房间，圆窗透入冷蓝月光，木梁与壁炉架上摆满魔法书、水晶球、猫头鹰摆件、烛台与发光蘑菇，漂浮金色星尘，下方是玩具店与海底舱的小小一角，电影级光影，3D渲染质感，竖构图，高细节，高完成度，无文字，无人物。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1536
+    },
+    "8": {
+      "seed": 10401
+    },
+    "10": {
+      "filename_prefix": "hidden3d/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "hidden3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\textures\\splash-portrait.png",
+  "bytes": 1985190,
+  "queueWaitAndRunMs": 6181,
+  "polls": 7,
+  "totalMs": 6241,
+  "wallMs": 6309,
+  "statsFile": null
+}

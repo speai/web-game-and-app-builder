@@ -1,0 +1,95 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\blender\\ring.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\models\\ring.glb",
+  "bytes": 51416,
+  "elapsedMs": 346.9,
+  "scene": "Scene",
+  "objectCount": 8,
+  "objectsByType": {
+    "MESH": 8
+  },
+  "meshes": [
+    {
+      "name": "RingOuter",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "RhythmRingGlow"
+      ]
+    },
+    {
+      "name": "RingInner",
+      "vertices": 216,
+      "triangles": 432,
+      "materials": [
+        "RhythmRingCore"
+      ]
+    },
+    {
+      "name": "RingSpark0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmRingCore"
+      ]
+    },
+    {
+      "name": "RingSpark1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmRingCore"
+      ]
+    },
+    {
+      "name": "RingSpark2",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmRingCore"
+      ]
+    },
+    {
+      "name": "RingSpark3",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmRingCore"
+      ]
+    },
+    {
+      "name": "RingSpark4",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmRingCore"
+      ]
+    },
+    {
+      "name": "RingSpark5",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmRingCore"
+      ]
+    }
+  ],
+  "totalVertices": 848,
+  "totalTriangles": 1672,
+  "materials": [
+    "RhythmRingCore",
+    "RhythmRingGlow"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

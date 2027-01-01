@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "828e580a-6e1b-4b68-93fb-ef717a5e8c42",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3511,
+  "promptText": "手机游戏应用图标，居中构图：三颗圆润闪亮的 3D 糖果宝石——红色八边形红宝石、绿色六边形祖母绿、蓝色五边形蓝宝石，呈品字形悬浮叠放，宝石带精致的切面、金色细边和果冻般的高光，背景是柔和的粉紫到天蓝渐变与细小星光，干净无文字，高级 3D 休闲消除游戏图标，纯白外底尽量少。",
+  "overrides": {
+    "5": {
+      "text": "手机游戏应用图标，居中构图：三颗圆润闪亮的 3D 糖果宝石——红色八边形红宝石、绿色六边形祖母绿、蓝色五边形蓝宝石，呈品字形悬浮叠放，宝石带精致的切面、金色细边和果冻般的高光，背景是柔和的粉紫到天蓝渐变与细小星光，干净无文字，高级 3D 休闲消除游戏图标，纯白外底尽量少。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3511
+    },
+    "10": {
+      "filename_prefix": "games3d/match3-3d/icon-master"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "icon-master_00001_.png",
+    "subfolder": "games3d\\match3-3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\selected\\icon-master.png",
+  "bytes": 799900,
+  "queueWaitAndRunMs": 88155,
+  "polls": 87,
+  "totalMs": 88218,
+  "wallMs": 88297,
+  "statsFile": null
+}

@@ -1,0 +1,1249 @@
+{
+  "schemaVersion": "1.0",
+  "name": "SpecForge 2D L1 BGM reuse map",
+  "generatedBy": "scripts/build-2d-bgm-map.mjs",
+  "policy": {
+    "strategy": "reuse-3d-bgm",
+    "upstream": "仅复用 3D 素材库已入库的零附加条件 BGM（ACE-Step 1.5 XL Turbo，MIT，55 首 + 程序化原创 CC0 3 首）；文件只保留一份，不复制、不重复生成。",
+    "outbound": "CC BY 4.0（AI 生成，署名 SpecForge Contributors）/ CC0-1.0（程序化原创）",
+    "runtime": "standard 档位内联为 data:audio/mpeg;base64；随包写署名；首手势解锁、循环淡入、静音偏好持久化、切后台暂停；light / none 不含 BGM"
+  },
+  "counts": {
+    "templates": 123,
+    "uniqueTracks": 51,
+    "aiTracks": 48,
+    "proceduralTracks": 3
+  },
+  "mappings": [
+    {
+      "slug": "2048",
+      "title": "数字合并",
+      "category": "merge",
+      "bgmId": "3d:match3-3d:bgm-candy",
+      "sourceId": "bgm-candy",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "whack",
+      "title": "打地鼠",
+      "category": "arcade",
+      "bgmId": "3d:whack3d:bgm-garden-bounce",
+      "sourceId": "bgm-garden-bounce",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "2248",
+      "title": "数字连并",
+      "category": "merge",
+      "bgmId": "3d:hop-platform:bgm-cloud",
+      "sourceId": "bgm-cloud",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161415
+    },
+    {
+      "slug": "water",
+      "title": "倒水排序",
+      "category": "puzzle",
+      "bgmId": "3d:sokoban3d:bgm-garden",
+      "sourceId": "bgm-garden",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161410
+    },
+    {
+      "slug": "sudoku",
+      "title": "数独",
+      "category": "puzzle",
+      "bgmId": "3d:match3-3d:bgm-night",
+      "sourceId": "bgm-night",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "mines",
+      "title": "扫雷",
+      "category": "puzzle",
+      "bgmId": "3d:escape-room:bgm-study",
+      "sourceId": "bgm-study",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "memory",
+      "title": "记忆翻牌",
+      "category": "puzzle",
+      "bgmId": "3d:cube-turn:bgm-gold",
+      "sourceId": "bgm-gold",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161408
+    },
+    {
+      "slug": "snake",
+      "title": "贪吃蛇",
+      "category": "arcade",
+      "bgmId": "3d:rhythm3d:bgm-neon-pulse",
+      "sourceId": "bgm-neon-pulse",
+      "origin": "procedural",
+      "license": "CC0-1.0",
+      "bytes": 859106
+    },
+    {
+      "slug": "dodge",
+      "title": "穿越缝隙",
+      "category": "arcade",
+      "bgmId": "3d:lane-runner:bgm-neon-drive",
+      "sourceId": "bgm-neon-drive",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161418
+    },
+    {
+      "slug": "box-push",
+      "title": "推箱入位",
+      "category": "puzzle",
+      "bgmId": "3d:sokoban3d:bgm-cabin",
+      "sourceId": "bgm-cabin",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "pipe",
+      "title": "接水管",
+      "category": "puzzle",
+      "bgmId": "3d:sokoban3d:bgm-garden",
+      "sourceId": "bgm-garden",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161410
+    },
+    {
+      "slug": "block",
+      "title": "方块拼盘",
+      "category": "puzzle",
+      "bgmId": "3d:cube-turn:bgm-wood",
+      "sourceId": "bgm-wood",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161408
+    },
+    {
+      "slug": "gomoku",
+      "title": "五子棋",
+      "category": "board",
+      "bgmId": "3d:cube-turn:bgm-wood",
+      "sourceId": "bgm-wood",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161408
+    },
+    {
+      "slug": "idiom",
+      "title": "猜成语",
+      "category": "quiz",
+      "bgmId": "3d:rogue3d:bgm-library-secrets",
+      "sourceId": "bgm-library-secrets",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161415
+    },
+    {
+      "slug": "link",
+      "title": "连连看",
+      "category": "puzzle",
+      "bgmId": "3d:match3-3d:bgm-candy",
+      "sourceId": "bgm-candy",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "trivia",
+      "title": "知识答题",
+      "category": "quiz",
+      "bgmId": "3d:escape-room:bgm-study",
+      "sourceId": "bgm-study",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "solitaire",
+      "title": "纸牌接龙",
+      "category": "board",
+      "bgmId": "3d:room-decor:bgm-cream-morning",
+      "sourceId": "bgm-cream-morning",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161419
+    },
+    {
+      "slug": "idle",
+      "title": "点击放置",
+      "category": "casual",
+      "bgmId": "3d:diorama:bgm-daily",
+      "sourceId": "bgm-daily",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161405
+    },
+    {
+      "slug": "word-guess",
+      "title": "猜词",
+      "category": "quiz",
+      "bgmId": "3d:sokoban3d:bgm-igloo",
+      "sourceId": "bgm-igloo",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "breakout",
+      "title": "打砖块",
+      "category": "arcade",
+      "bgmId": "3d:bowling:bgm-neon-strike",
+      "sourceId": "bgm-neon-strike",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161411
+    },
+    {
+      "slug": "shooter",
+      "title": "飞机射击",
+      "category": "arcade",
+      "bgmId": "3d:bowling:bgm-space-orbit",
+      "sourceId": "bgm-space-orbit",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161411
+    },
+    {
+      "slug": "bubble",
+      "title": "彩球连消",
+      "category": "arcade",
+      "bgmId": "3d:match3-3d:bgm-candy",
+      "sourceId": "bgm-candy",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "match3",
+      "title": "三消",
+      "category": "puzzle",
+      "bgmId": "3d:match3-3d:bgm-ice",
+      "sourceId": "bgm-ice",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161407
+    },
+    {
+      "slug": "fruit-merge",
+      "title": "水果罐罐",
+      "category": "casual",
+      "bgmId": "3d:match3-3d:bgm-candy",
+      "sourceId": "bgm-candy",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "runner",
+      "title": "2D 跑酷",
+      "category": "arcade",
+      "bgmId": "3d:kart-lap:bgm-neon-pulse",
+      "sourceId": "bgm-neon-pulse",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161412
+    },
+    {
+      "slug": "grid-nonogram",
+      "title": "数织",
+      "category": "puzzle",
+      "bgmId": "3d:sokoban3d:bgm-igloo",
+      "sourceId": "bgm-igloo",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "grid-slide",
+      "title": "华容道",
+      "category": "puzzle",
+      "bgmId": "3d:cube-turn:bgm-wood",
+      "sourceId": "bgm-wood",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161408
+    },
+    {
+      "slug": "physics-slingshot",
+      "title": "弹弓抛射",
+      "category": "arcade",
+      "bgmId": "3d:td3d:bgm-grass",
+      "sourceId": "bgm-grass",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161399
+    },
+    {
+      "slug": "arcade-slice",
+      "title": "切水果",
+      "category": "arcade",
+      "bgmId": "3d:whack3d:bgm-kitchen-swing",
+      "sourceId": "bgm-kitchen-swing",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "tower-defense",
+      "title": "塔防",
+      "category": "casual",
+      "bgmId": "3d:td3d:bgm-grass",
+      "sourceId": "bgm-grass",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161399
+    },
+    {
+      "slug": "cards-roguelike",
+      "title": "肉鸽牌组",
+      "category": "casual",
+      "bgmId": "3d:rogue3d:bgm-dungeon-march",
+      "sourceId": "bgm-dungeon-march",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "idle-miner",
+      "title": "挖矿放置",
+      "category": "casual",
+      "bgmId": "3d:idle-mine3d:bgm-gold-gulch",
+      "sourceId": "bgm-gold-gulch",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161418
+    },
+    {
+      "slug": "sim-farm",
+      "title": "农场种植",
+      "category": "casual",
+      "bgmId": "3d:hop-platform:bgm-garden",
+      "sourceId": "bgm-garden",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161416
+    },
+    {
+      "slug": "gadget-hidden",
+      "title": "寻找隐藏物",
+      "category": "puzzle",
+      "bgmId": "3d:hidden3d:bgm-attic-musicbox",
+      "sourceId": "bgm-attic-musicbox",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161416
+    },
+    {
+      "slug": "roguelike-grid",
+      "title": "回合地牢",
+      "category": "puzzle",
+      "bgmId": "3d:rogue3d:bgm-dungeon-march",
+      "sourceId": "bgm-dungeon-march",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "arcade-jump",
+      "title": "屋檐连跳",
+      "category": "arcade",
+      "bgmId": "3d:hop-platform:bgm-cloud",
+      "sourceId": "bgm-cloud",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161415
+    },
+    {
+      "slug": "arcade-pong",
+      "title": "乒乓球对打",
+      "category": "arcade",
+      "bgmId": "3d:bowling:bgm-neon-strike",
+      "sourceId": "bgm-neon-strike",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161411
+    },
+    {
+      "slug": "physics-hoop",
+      "title": "投篮",
+      "category": "arcade",
+      "bgmId": "3d:hoops:bgm-street-neon",
+      "sourceId": "bgm-street-neon",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161407
+    },
+    {
+      "slug": "rhythm-memory",
+      "title": "节奏记忆",
+      "category": "casual",
+      "bgmId": "3d:rhythm3d:bgm-starlight-rush",
+      "sourceId": "bgm-starlight-rush",
+      "origin": "procedural",
+      "license": "CC0-1.0",
+      "bytes": 903357
+    },
+    {
+      "slug": "story-choices",
+      "title": "分支故事",
+      "category": "casual",
+      "bgmId": "3d:diorama:bgm-dusk",
+      "sourceId": "bgm-dusk",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161404
+    },
+    {
+      "slug": "story-chat",
+      "title": "聊天谜案",
+      "category": "puzzle",
+      "bgmId": "3d:escape-room:bgm-study",
+      "sourceId": "bgm-study",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "gadget-spot",
+      "title": "找不同",
+      "category": "puzzle",
+      "bgmId": "3d:match3-3d:bgm-ice",
+      "sourceId": "bgm-ice",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161407
+    },
+    {
+      "slug": "sim-cafe",
+      "title": "云朵咖啡",
+      "category": "casual",
+      "bgmId": "3d:room-decor:bgm-cream-morning",
+      "sourceId": "bgm-cream-morning",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161419
+    },
+    {
+      "slug": "board-reversi",
+      "title": "黑白棋",
+      "category": "board",
+      "bgmId": "3d:cube-turn:bgm-gold",
+      "sourceId": "bgm-gold",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161408
+    },
+    {
+      "slug": "board-battleship",
+      "title": "海战棋",
+      "category": "board",
+      "bgmId": "3d:pool3d:bgm-classic",
+      "sourceId": "bgm-classic",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161405
+    },
+    {
+      "slug": "grid-maze",
+      "title": "迷宫穿行",
+      "category": "puzzle",
+      "bgmId": "3d:tilt-maze:bgm-garden-waltz",
+      "sourceId": "bgm-garden-waltz",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161416
+    },
+    {
+      "slug": "grid-peg",
+      "title": "孔明棋",
+      "category": "puzzle",
+      "bgmId": "3d:cube-turn:bgm-gold",
+      "sourceId": "bgm-gold",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161408
+    },
+    {
+      "slug": "board-checkers",
+      "title": "方格跳棋",
+      "category": "board",
+      "bgmId": "3d:cube-turn:bgm-wood",
+      "sourceId": "bgm-wood",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161408
+    },
+    {
+      "slug": "grid-path",
+      "title": "一笔画",
+      "category": "puzzle",
+      "bgmId": "3d:golf3d:bgm-island",
+      "sourceId": "bgm-island",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161404
+    },
+    {
+      "slug": "grid-laser",
+      "title": "激光反射",
+      "category": "puzzle",
+      "bgmId": "3d:escape-room:bgm-lab",
+      "sourceId": "bgm-lab",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161411
+    },
+    {
+      "slug": "board-dice",
+      "title": "快艇骰子",
+      "category": "board",
+      "bgmId": "3d:pool3d:bgm-royal",
+      "sourceId": "bgm-royal",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161403
+    },
+    {
+      "slug": "grid-fall",
+      "title": "方块消行",
+      "category": "puzzle",
+      "bgmId": "3d:match3-3d:bgm-ice",
+      "sourceId": "bgm-ice",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161407
+    },
+    {
+      "slug": "grid-arrow",
+      "title": "箭头消消",
+      "category": "puzzle",
+      "bgmId": "3d:cube-turn:bgm-crystal",
+      "sourceId": "bgm-crystal",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161411
+    },
+    {
+      "slug": "grid-pop",
+      "title": "同色点消",
+      "category": "puzzle",
+      "bgmId": "3d:match3-3d:bgm-candy",
+      "sourceId": "bgm-candy",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "arcade-stack",
+      "title": "堆叠大师",
+      "category": "arcade",
+      "bgmId": "3d:cube-turn:bgm-crystal",
+      "sourceId": "bgm-crystal",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161411
+    },
+    {
+      "slug": "physics-pool",
+      "title": "台球",
+      "category": "arcade",
+      "bgmId": "3d:pool3d:bgm-classic",
+      "sourceId": "bgm-classic",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161405
+    },
+    {
+      "slug": "physics-golf",
+      "title": "迷你高尔夫",
+      "category": "arcade",
+      "bgmId": "3d:golf3d:bgm-garden",
+      "sourceId": "bgm-garden",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161404
+    },
+    {
+      "slug": "physics-soccer",
+      "title": "点球射门",
+      "category": "arcade",
+      "bgmId": "3d:hoops:bgm-park-carnival",
+      "sourceId": "bgm-park-carnival",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "physics-darts",
+      "title": "飞镖挑战",
+      "category": "arcade",
+      "bgmId": "3d:bowling:bgm-wood-lounge",
+      "sourceId": "bgm-wood-lounge",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161411
+    },
+    {
+      "slug": "casual-flip",
+      "title": "翻转瓶",
+      "category": "casual",
+      "bgmId": "3d:whack3d:bgm-garden-bounce",
+      "sourceId": "bgm-garden-bounce",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "casual-skip",
+      "title": "打水漂",
+      "category": "arcade",
+      "bgmId": "3d:golf3d:bgm-island",
+      "sourceId": "bgm-island",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161404
+    },
+    {
+      "slug": "sim-fishing",
+      "title": "静水垂钓",
+      "category": "casual",
+      "bgmId": "3d:room-decor:bgm-sage-garden",
+      "sourceId": "bgm-sage-garden",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161417
+    },
+    {
+      "slug": "rhythm-piano",
+      "title": "节拍琴键",
+      "category": "arcade",
+      "bgmId": "3d:rhythm3d:bgm-starlight-rush",
+      "sourceId": "bgm-starlight-rush",
+      "origin": "procedural",
+      "license": "CC0-1.0",
+      "bytes": 903357
+    },
+    {
+      "slug": "grid-color",
+      "title": "数字填色",
+      "category": "casual",
+      "bgmId": "3d:room-decor:bgm-dusk-lounge",
+      "sourceId": "bgm-dusk-lounge",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161417
+    },
+    {
+      "slug": "gadget-scratch",
+      "title": "涂抹修复",
+      "category": "casual",
+      "bgmId": "3d:cube-turn:bgm-wood",
+      "sourceId": "bgm-wood",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161408
+    },
+    {
+      "slug": "gadget-fidget",
+      "title": "捏泡泡",
+      "category": "casual",
+      "bgmId": "3d:idle-mine3d:bgm-crystal-cavern",
+      "sourceId": "bgm-crystal-cavern",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161422
+    },
+    {
+      "slug": "sim-organize",
+      "title": "收纳整理",
+      "category": "casual",
+      "bgmId": "3d:sokoban3d:bgm-cabin",
+      "sourceId": "bgm-cabin",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "arcade-jet",
+      "title": "喷气飞行",
+      "category": "arcade",
+      "bgmId": "3d:golf3d:bgm-space",
+      "sourceId": "bgm-space",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161403
+    },
+    {
+      "slug": "arcade-gravity",
+      "title": "重力翻转",
+      "category": "arcade",
+      "bgmId": "3d:tilt-maze:bgm-cosmic-drift",
+      "sourceId": "bgm-cosmic-drift",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161416
+    },
+    {
+      "slug": "arcade-glider",
+      "title": "纸飞机滑翔",
+      "category": "arcade",
+      "bgmId": "3d:hop-platform:bgm-cloud",
+      "sourceId": "bgm-cloud",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161415
+    },
+    {
+      "slug": "arcade-tower",
+      "title": "平衡塔",
+      "category": "arcade",
+      "bgmId": "3d:cube-turn:bgm-wood",
+      "sourceId": "bgm-wood",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161408
+    },
+    {
+      "slug": "sim-cook",
+      "title": "下厨时刻",
+      "category": "casual",
+      "bgmId": "3d:whack3d:bgm-kitchen-swing",
+      "sourceId": "bgm-kitchen-swing",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "sim-fix",
+      "title": "修补小屋",
+      "category": "casual",
+      "bgmId": "3d:whack3d:bgm-workshop-groove",
+      "sourceId": "bgm-workshop-groove",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161415
+    },
+    {
+      "slug": "sim-flower",
+      "title": "花束工坊",
+      "category": "casual",
+      "bgmId": "3d:room-decor:bgm-sage-garden",
+      "sourceId": "bgm-sage-garden",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161417
+    },
+    {
+      "slug": "sim-dressup",
+      "title": "衣橱搭配",
+      "category": "casual",
+      "bgmId": "3d:room-decor:bgm-dusk-lounge",
+      "sourceId": "bgm-dusk-lounge",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161417
+    },
+    {
+      "slug": "grid-columns",
+      "title": "宝石方阵",
+      "category": "puzzle",
+      "bgmId": "3d:cube-turn:bgm-crystal",
+      "sourceId": "bgm-crystal",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161411
+    },
+    {
+      "slug": "grid-triple",
+      "title": "三合一消除",
+      "category": "puzzle",
+      "bgmId": "3d:match3-3d:bgm-candy",
+      "sourceId": "bgm-candy",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "grid-lines",
+      "title": "连线方块",
+      "category": "puzzle",
+      "bgmId": "3d:sokoban3d:bgm-garden",
+      "sourceId": "bgm-garden",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161410
+    },
+    {
+      "slug": "merge-orders",
+      "title": "合成订单",
+      "category": "merge",
+      "bgmId": "3d:whack3d:bgm-kitchen-swing",
+      "sourceId": "bgm-kitchen-swing",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "grid-hex-block",
+      "title": "六边形拼盘",
+      "category": "puzzle",
+      "bgmId": "3d:cube-turn:bgm-crystal",
+      "sourceId": "bgm-crystal",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161411
+    },
+    {
+      "slug": "grid-tangram",
+      "title": "七巧板拼图",
+      "category": "puzzle",
+      "bgmId": "3d:cube-turn:bgm-wood",
+      "sourceId": "bgm-wood",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161408
+    },
+    {
+      "slug": "grid-dots",
+      "title": "划线消除",
+      "category": "puzzle",
+      "bgmId": "3d:sokoban3d:bgm-garden",
+      "sourceId": "bgm-garden",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161410
+    },
+    {
+      "slug": "grid-loop",
+      "title": "数字搭桥",
+      "category": "puzzle",
+      "bgmId": "3d:cube-turn:bgm-gold",
+      "sourceId": "bgm-gold",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161408
+    },
+    {
+      "slug": "quiz-math",
+      "title": "速算闯关",
+      "category": "quiz",
+      "bgmId": "3d:cube-turn:bgm-crystal",
+      "sourceId": "bgm-crystal",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161411
+    },
+    {
+      "slug": "cards-24",
+      "title": "24 点",
+      "category": "puzzle",
+      "bgmId": "3d:escape-room:bgm-study",
+      "sourceId": "bgm-study",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "quiz-cards",
+      "title": "知识卡片",
+      "category": "quiz",
+      "bgmId": "3d:hidden3d:bgm-attic-musicbox",
+      "sourceId": "bgm-attic-musicbox",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161416
+    },
+    {
+      "slug": "quiz-typing",
+      "title": "打字练习",
+      "category": "quiz",
+      "bgmId": "3d:rhythm3d:bgm-neon-pulse",
+      "sourceId": "bgm-neon-pulse",
+      "origin": "procedural",
+      "license": "CC0-1.0",
+      "bytes": 859106
+    },
+    {
+      "slug": "quiz-chain",
+      "title": "成语接龙",
+      "category": "quiz",
+      "bgmId": "3d:rogue3d:bgm-library-secrets",
+      "sourceId": "bgm-library-secrets",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161415
+    },
+    {
+      "slug": "word-search",
+      "title": "找词拼图",
+      "category": "quiz",
+      "bgmId": "3d:hidden3d:bgm-attic-musicbox",
+      "sourceId": "bgm-attic-musicbox",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161416
+    },
+    {
+      "slug": "word-cross",
+      "title": "填字游戏",
+      "category": "quiz",
+      "bgmId": "3d:escape-room:bgm-study",
+      "sourceId": "bgm-study",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "quiz-hanzi",
+      "title": "汉字找茬",
+      "category": "quiz",
+      "bgmId": "3d:hidden3d:bgm-toys-march",
+      "sourceId": "bgm-toys-march",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161412
+    },
+    {
+      "slug": "board-bingo",
+      "title": "宾果",
+      "category": "board",
+      "bgmId": "3d:hoops:bgm-park-carnival",
+      "sourceId": "bgm-park-carnival",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "grid-sort",
+      "title": "分类大师",
+      "category": "casual",
+      "bgmId": "3d:sokoban3d:bgm-garden",
+      "sourceId": "bgm-garden",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161410
+    },
+    {
+      "slug": "idle-pet",
+      "title": "电子宠物",
+      "category": "casual",
+      "bgmId": "3d:diorama:bgm-daily",
+      "sourceId": "bgm-daily",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161405
+    },
+    {
+      "slug": "quiz-duo",
+      "title": "同屏对战答题",
+      "category": "quiz",
+      "bgmId": "3d:hoops:bgm-park-carnival",
+      "sourceId": "bgm-park-carnival",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "arcade-grow",
+      "title": "大鱼吃小鱼",
+      "category": "arcade",
+      "bgmId": "3d:hidden3d:bgm-sub-dive",
+      "sourceId": "bgm-sub-dive",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161410
+    },
+    {
+      "slug": "arcade-gates",
+      "title": "数字门跑酷",
+      "category": "arcade",
+      "bgmId": "3d:kart-lap:bgm-frost-drift",
+      "sourceId": "bgm-frost-drift",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "idle-hatch",
+      "title": "开蛋收集",
+      "category": "casual",
+      "bgmId": "3d:diorama:bgm-isle",
+      "sourceId": "bgm-isle",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161404
+    },
+    {
+      "slug": "kids-math",
+      "title": "儿童数学",
+      "category": "quiz",
+      "bgmId": "3d:whack3d:bgm-garden-bounce",
+      "sourceId": "bgm-garden-bounce",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "rhythm-tap",
+      "title": "节奏点击",
+      "category": "arcade",
+      "bgmId": "3d:rhythm3d:bgm-cyber-drift",
+      "sourceId": "bgm-cyber-drift",
+      "origin": "procedural",
+      "license": "CC0-1.0",
+      "bytes": 883243
+    },
+    {
+      "slug": "arcade-boxer",
+      "title": "反应拳击",
+      "category": "arcade",
+      "bgmId": "3d:hoops:bgm-street-neon",
+      "sourceId": "bgm-street-neon",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161407
+    },
+    {
+      "slug": "arcade-claw",
+      "title": "抓娃娃机",
+      "category": "casual",
+      "bgmId": "3d:hoops:bgm-park-carnival",
+      "sourceId": "bgm-park-carnival",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "quiz-daily",
+      "title": "每日一题",
+      "category": "quiz",
+      "bgmId": "3d:diorama:bgm-daily",
+      "sourceId": "bgm-daily",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161405
+    },
+    {
+      "slug": "merge-board",
+      "title": "合成小铺",
+      "category": "merge",
+      "bgmId": "3d:sokoban3d:bgm-cabin",
+      "sourceId": "bgm-cabin",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "merge-rush",
+      "title": "合成冲刺",
+      "category": "merge",
+      "bgmId": "3d:hop-platform:bgm-garden",
+      "sourceId": "bgm-garden",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161416
+    },
+    {
+      "slug": "physics-balance",
+      "title": "平衡滚球",
+      "category": "arcade",
+      "bgmId": "3d:golf3d:bgm-space",
+      "sourceId": "bgm-space",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161403
+    },
+    {
+      "slug": "arcade-pinball",
+      "title": "弹珠台",
+      "category": "arcade",
+      "bgmId": "3d:bowling:bgm-neon-strike",
+      "sourceId": "bgm-neon-strike",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161411
+    },
+    {
+      "slug": "quiz-language",
+      "title": "外语闯关",
+      "category": "quiz",
+      "bgmId": "3d:room-decor:bgm-sage-garden",
+      "sourceId": "bgm-sage-garden",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161417
+    },
+    {
+      "slug": "arcade-racer",
+      "title": "极速车道",
+      "category": "arcade",
+      "bgmId": "3d:kart-lap:bgm-neon-pulse",
+      "sourceId": "bgm-neon-pulse",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161412
+    },
+    {
+      "slug": "arcade-platformer",
+      "title": "云阶跳跃",
+      "category": "arcade",
+      "bgmId": "3d:hop-platform:bgm-garden",
+      "sourceId": "bgm-garden",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161416
+    },
+    {
+      "slug": "physics-pin",
+      "title": "拔针解谜",
+      "category": "puzzle",
+      "bgmId": "3d:sokoban3d:bgm-cabin",
+      "sourceId": "bgm-cabin",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161409
+    },
+    {
+      "slug": "physics-draw",
+      "title": "画线引路",
+      "category": "puzzle",
+      "bgmId": "3d:golf3d:bgm-garden",
+      "sourceId": "bgm-garden",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161404
+    },
+    {
+      "slug": "physics-screw",
+      "title": "螺丝拆板",
+      "category": "puzzle",
+      "bgmId": "3d:cube-turn:bgm-wood",
+      "sourceId": "bgm-wood",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161408
+    },
+    {
+      "slug": "rhythm-tiles",
+      "title": "下落音游",
+      "category": "arcade",
+      "bgmId": "3d:rhythm3d:bgm-starlight-rush",
+      "sourceId": "bgm-starlight-rush",
+      "origin": "procedural",
+      "license": "CC0-1.0",
+      "bytes": 903357
+    },
+    {
+      "slug": "arcade-bike",
+      "title": "坡道单车",
+      "category": "arcade",
+      "bgmId": "3d:kart-lap:bgm-coast-breeze",
+      "sourceId": "bgm-coast-breeze",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161414
+    },
+    {
+      "slug": "tower-maze",
+      "title": "迷宫塔防",
+      "category": "arcade",
+      "bgmId": "3d:td3d:bgm-snow",
+      "sourceId": "bgm-snow",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161398
+    },
+    {
+      "slug": "cards-dungeon",
+      "title": "卡牌闯关",
+      "category": "casual",
+      "bgmId": "3d:rogue3d:bgm-dungeon-march",
+      "sourceId": "bgm-dungeon-march",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "gadget-room",
+      "title": "密室逃脱",
+      "category": "puzzle",
+      "bgmId": "3d:escape-room:bgm-cabin",
+      "sourceId": "bgm-cabin",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "roguelike-archer",
+      "title": "弓箭手肉鸽",
+      "category": "arcade",
+      "bgmId": "3d:td3d:bgm-grass",
+      "sourceId": "bgm-grass",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161399
+    },
+    {
+      "slug": "quiz-media",
+      "title": "声画猜谜",
+      "category": "quiz",
+      "bgmId": "3d:hidden3d:bgm-sub-dive",
+      "sourceId": "bgm-sub-dive",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161410
+    },
+    {
+      "slug": "gadget-brain",
+      "title": "脑洞解谜",
+      "category": "quiz",
+      "bgmId": "3d:escape-room:bgm-lab",
+      "sourceId": "bgm-lab",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161411
+    },
+    {
+      "slug": "kids-literacy",
+      "title": "儿童识字",
+      "category": "quiz",
+      "bgmId": "3d:whack3d:bgm-kitchen-swing",
+      "sourceId": "bgm-kitchen-swing",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    },
+    {
+      "slug": "kids-puzzle",
+      "title": "儿童形状配对",
+      "category": "casual",
+      "bgmId": "3d:whack3d:bgm-garden-bounce",
+      "sourceId": "bgm-garden-bounce",
+      "origin": "ai",
+      "license": "CC-BY-4.0",
+      "bytes": 1161413
+    }
+  ]
+}

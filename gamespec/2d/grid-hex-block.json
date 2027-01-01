@@ -1,0 +1,401 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:grid-hex-block",
+  "engine": "2d",
+  "slug": "grid-hex-block",
+  "title": "六边形拼盘",
+  "titleEn": "Hex Block",
+  "category": {
+    "id": "puzzle",
+    "label": "网格益智"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.407Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "在尖顶六边形棋盘上放置多连六边形拼块：每轮三块，选中后点按高亮锚点放入。填满任意一条完整轴向直线即可消除，连续消除叠加倍率，直到没有拼块可放。",
+  "stats": {
+    "nodes": 7,
+    "verified": 7,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 2,
+    "assetsBytes": 1170827
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L1 循环 BGM：跨引擎复用 3d:cube-turn:bgm-crystal（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:grid-hex-block:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id grid-hex-block · 内核 kernel-hex-block · 2 项可调玩法 · 特性：尖顶六边形棋盘 · 三个方向完整轴向直线消除 / 半径 3（37 格）/ 半径 4（61 格）两种棋盘 × 基础 / 完整两套形状包 / 三块队列 · 合法锚点高亮 · 连续消除连击倍率 · 无处可放结束",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:grid-hex-block:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/grid-hex-block/game.config.json",
+          "bytes": 769,
+          "sha256": "341eaef925c7947c7f761524d6d283a7119423a3166dbe0c00181200703e23af"
+        },
+        {
+          "path": "engines/2d/apps/grid-hex-block/package.json",
+          "bytes": 398,
+          "sha256": "9c5037d41528752c8cd9903a537137fa8720e1257da1cee3bf0513c902d9476d"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 grid-hex-block · 默认主题 ember · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/grid-hex-block/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:grid-hex-block:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-hex-block",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-hex-block/src/index.ts",
+          "bytes": 12388,
+          "sha256": "67d444f69a0c8792924dd7152c2fdd61552c6638d5839a5667c8c8934fb7b034"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 220 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-hex-block/test/hex-block.test.ts"
+      ]
+    },
+    {
+      "id": "2d:grid-hex-block:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/grid-hex-block/index.html",
+          "bytes": 924,
+          "sha256": "ae629893b1eb6d60086344f73c26eddd7c5ff358364a27771d9b472a13dbab51"
+        },
+        {
+          "path": "engines/2d/apps/grid-hex-block/src/boot.ts",
+          "bytes": 14931,
+          "sha256": "56a331e4bb2d002697235da23505794d97eadf9d6211bf69c3761f5718fd5443"
+        },
+        {
+          "path": "engines/2d/apps/grid-hex-block/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/grid-hex-block/src/main.ts",
+          "bytes": 600,
+          "sha256": "07c529baeeb8e911bf54d08344a0a250043c11cd58a1c457267e75bf0d2ae2ef"
+        },
+        {
+          "path": "engines/2d/apps/grid-hex-block/src/runtime.ts",
+          "bytes": 2580,
+          "sha256": "b36d1ed3e67b6ab79497ca94587b7cc0106af41ad07241b18d7aedf2c399f4d2"
+        },
+        {
+          "path": "engines/2d/apps/grid-hex-block/src/shell.ts",
+          "bytes": 2603,
+          "sha256": "dc685d32e43736c25fd4c5fff392a46bbf1a5e3d7b08d899b4a03d96b2530779"
+        },
+        {
+          "path": "engines/2d/apps/grid-hex-block/src/style.css",
+          "bytes": 5184,
+          "sha256": "a28745ed9d045ba703e453786efa52a5a0f3349f21669dd15f756c44118264bb"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/grid-hex-block@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/grid-hex-block/package.json"
+      ]
+    },
+    {
+      "id": "2d:grid-hex-block:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/hexblock.js",
+          "bytes": 69828,
+          "sha256": "e54f3207a98edfa0d735c25ad6a874b6acfa10fc7df7e4bbd91eea9e9ff458b3"
+        },
+        {
+          "path": "engines/2d/examples/grid-hex-block-ember-full-4.html",
+          "bytes": 71979,
+          "sha256": "c3025a1bff24e1ffa01ebbe4e5f44dd1004c5cca9448b116e8f65fa272693d5c"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 68.2 KB · 示例 70.3 KB（grid-hex-block-ember-full-4.html）",
+      "evidence": [
+        "engines/2d/examples/grid-hex-block-ember-full-4.html"
+      ]
+    },
+    {
+      "id": "2d:grid-hex-block:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20262574,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/grid-hex-block/keyart.webp",
+          "bytes": 9416,
+          "sha256": "bdb555d89c3bae9b5bc65539f463401082f563a496bff60832c3098b1eba71ff"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（9.2 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/grid-hex-block/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:grid-hex-block:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:cube-turn:bgm-crystal）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Crystalline ambient electronic puzzle music， glass chimes， bell arpeggios， airy shimmering pads， soft sub pulse， light ticking percussion， magical ice palace atmosphere， clean wide stereo reverb， seamless loop. BPM 88. Key E minor. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123106,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/bgm/bgm-crystal.mp3",
+          "bytes": 1161411,
+          "sha256": "07e02d83933f197e2ba6bc80ac2b756c18bd51f72b74711a74233ef1848e025d"
+        },
+        {
+          "path": "library/2d/bgm-loops/cube-turn__bgm-crystal.mp3",
+          "bytes": 1073348,
+          "sha256": "2cdaa31bde715f6b0af1d60ad0de1890e3b1d8ae3654665a3380bfcbfc026494",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.65s–55.45s，1.25s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:cube-turn:bgm-crystal（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.65s–55.45s + 1.25s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1048.2 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/cube-turn/public/assets/audio/bgm/bgm-crystal.mp3",
+        "library/2d/bgm-loops/cube-turn__bgm-crystal.mp3"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 220 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-hex-block/test/hex-block.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "grid-hex-block-ember-full-4.html 存在 · 71,979 B · sha256 c3025a1bff24…",
+      "evidence": "engines/2d/examples/grid-hex-block-ember-full-4.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹按计划不加（puzzle 网格拼图品类）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=grid-hex-block 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/grid-hex-block/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-hex-block/test/hex-block.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/hexblock.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/grid-hex-block-ember-full-4.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    }
+  ]
+}

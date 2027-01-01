@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\comfy\\workflows\\z-image-hoops.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "034506df-cdf7-43d0-995d-d8e38dd77e3b",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3303,
+  "promptText": "正方形无缝平铺材质贴图：海边黄昏的旧木质栈道地板，风化灰褐色木板并排铺陈，木纹与木节清晰，板缝间有细沙，被夕阳染成暖金色，平面正交俯视，光照均匀，无接缝，高清写实游戏材质贴图，无文字。",
+  "overrides": {
+    "5": {
+      "text": "正方形无缝平铺材质贴图：海边黄昏的旧木质栈道地板，风化灰褐色木板并排铺陈，木纹与木节清晰，板缝间有细沙，被夕阳染成暖金色，平面正交俯视，光照均匀，无接缝，高清写实游戏材质贴图，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3303
+    },
+    "10": {
+      "filename_prefix": "games3d/hoops/tex-hoops-beach-boardwalk"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-hoops-beach-boardwalk_00002_.png",
+    "subfolder": "games3d\\hoops",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hoops\\public\\assets\\textures\\tex-hoops-beach-boardwalk.png",
+  "bytes": 1595583,
+  "queueWaitAndRunMs": 4095,
+  "polls": 5,
+  "totalMs": 4142,
+  "wallMs": 4203,
+  "statsFile": null
+}

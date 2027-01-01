@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\planter.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\planter.glb",
+  "bytes": 105464,
+  "elapsedMs": 357.2,
+  "scene": "s3_planter",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "PlanterMesh",
+      "vertices": 1280,
+      "triangles": 2384,
+      "materials": [
+        "PlanterWood",
+        "PlanterWoodDark",
+        "PlanterSoil",
+        "PlanterLeaf",
+        "Blossom0",
+        "Core0",
+        "Blossom1",
+        "Core1",
+        "Blossom2",
+        "Core2",
+        "Blossom3",
+        "Core0.001",
+        "Blossom4",
+        "Core1.001",
+        "Core2.001",
+        "Core0.002",
+        "Core1.002"
+      ]
+    }
+  ],
+  "totalVertices": 1280,
+  "totalTriangles": 2384,
+  "materials": [
+    "Blossom0",
+    "Blossom1",
+    "Blossom2",
+    "Blossom3",
+    "Blossom4",
+    "Core0",
+    "Core0.001",
+    "Core0.002",
+    "Core1",
+    "Core1.001",
+    "Core1.002",
+    "Core2",
+    "Core2.001",
+    "PlanterLeaf",
+    "PlanterSoil",
+    "PlanterWood",
+    "PlanterWoodDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

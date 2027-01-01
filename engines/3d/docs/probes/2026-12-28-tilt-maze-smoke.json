@@ -1,0 +1,253 @@
+{
+  "generatedAt": "2026-12-28T02:48:17.162Z",
+  "suite": "tilt-maze-smoke",
+  "version": "0.9.0",
+  "browser": "Edg/159.0.4402.78",
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "dpr": 2
+  },
+  "loadMs": 413,
+  "ok": true,
+  "passed": 24,
+  "total": 24,
+  "stage": {
+    "quality": "ultra",
+    "calls": 52,
+    "triangles": 47234,
+    "geometries": 22,
+    "textures": 26,
+    "postfx": true,
+    "flags": {
+      "ssao": true,
+      "bloom": true,
+      "smaa": true
+    },
+    "dpr": 2
+  },
+  "frame": {
+    "ok": true,
+    "safe": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 844
+    },
+    "box": {
+      "minX": 37.97661063091355,
+      "minY": 301.5845648901436,
+      "maxX": 370.14906684496225,
+      "maxY": 568.1132999445331
+    },
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "distance": 52.800000000000004
+  },
+  "quality": {
+    "ultra": {
+      "dataset": "ultra",
+      "quality": "ultra",
+      "dpr": 2,
+      "postfx": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "passes": 5,
+      "calls": 52,
+      "triangles": 47234
+    },
+    "high": {
+      "dataset": "high",
+      "quality": "high",
+      "dpr": 1.5,
+      "postfx": true,
+      "flags": {
+        "ssao": false,
+        "bloom": true,
+        "smaa": true
+      },
+      "passes": 5,
+      "calls": 51,
+      "triangles": 47233
+    },
+    "smooth": {
+      "dataset": "smooth",
+      "quality": "smooth",
+      "dpr": 1,
+      "postfx": false,
+      "flags": {
+        "ssao": false,
+        "bloom": false,
+        "smaa": false
+      },
+      "passes": 0,
+      "calls": 25,
+      "triangles": 29568
+    }
+  },
+  "shots": [
+    "docs/probes/2026-12-28-tilt-maze-smoke-menu.png",
+    "docs/probes/2026-12-28-tilt-maze-smoke-play.png",
+    "docs/probes/2026-12-28-tilt-maze-smoke-clear.png",
+    "docs/probes/2026-12-28-tilt-maze-smoke-time-attack.png"
+  ],
+  "checks": [
+    {
+      "id": "boot",
+      "name": "启动就绪：__tiltMaze.ready && phase=menu && 版本一致",
+      "ok": true,
+      "detail": "version=0.9.0 loadMs=413 models=12 manifestOk=1 quality=ultra"
+    },
+    {
+      "id": "boot",
+      "name": "启动屏移除 / 12 个 GLB 模型就绪",
+      "ok": true,
+      "detail": "bootGone=true models=12 errors=0"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单 UI：标题 + 主 CTA + 三个模式卡 + 底部工具入口 + 无 i18n 键名泄漏",
+      "ok": true,
+      "detail": "title=\"倾斜迷宫\" modes=3 chips=3 leak=false"
+    },
+    {
+      "id": "menu",
+      "name": "菜单取景：vfit 通过（首帧棋盘完整落在安全区）",
+      "ok": true,
+      "detail": "vfit=ok box={\"minX\":38.10200166001828,\"minY\":301.671375266924,\"maxX\":370.29646068603824,\"maxY\":568.2288576520787}"
+    },
+    {
+      "id": "sheet",
+      "name": "设置抽屉：可打开、标题非空、面板高度 > 200px",
+      "ok": true,
+      "detail": "{\"open\":true,\"title\":\"设置\",\"h\":659,\"state\":true}"
+    },
+    {
+      "id": "sheet",
+      "name": "设置抽屉：可关闭且记录刚关闭（防穿透点击）",
+      "ok": true,
+      "detail": "{\"sheet\":false,\"recent\":false}"
+    },
+    {
+      "id": "i18n",
+      "name": "中英文切换：菜单标题与 HTML lang 同步切换",
+      "ok": true,
+      "detail": "{\"en\":{\"lang\":\"en\",\"title\":\"Tilt Maze\",\"cta\":\"Start CampaignLevel 1 / 12 · Mossy Arcade▶\"},\"zh\":{\"lang\":\"zh-CN\",\"title\":\"倾斜迷宫\"}}"
+    },
+    {
+      "id": "campaign",
+      "name": "开局进入第 1 关（青苔回廊）：playing + HUD 显示 + 关卡元数据正确",
+      "ok": true,
+      "detail": "level=garden-mossy-arcade stars=3 quality=ultra"
+    },
+    {
+      "id": "render",
+      "name": "画质 ultra：SSAO + Bloom + SMAA 后处理链生效，draw calls ≤140 / 三角面 ≤320k",
+      "ok": true,
+      "detail": "{\"quality\":\"ultra\",\"calls\":52,\"triangles\":47234,\"geometries\":22,\"textures\":26,\"postfx\":true,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"dpr\":2}"
+    },
+    {
+      "id": "frame",
+      "name": "游玩取景 vfit=ok：8 角包围盒在安全区内，摄像机距离随竖屏自适应",
+      "ok": true,
+      "detail": "distance=52.8 box={\"minX\":37.97661063091355,\"minY\":301.5845648901436,\"maxX\":370.14906684496225,\"maxY\":568.1132999445331}"
+    },
+    {
+      "id": "input",
+      "name": "倾斜输入（指针注入）：球随倾斜方向真实滚动",
+      "ok": true,
+      "detail": "moved=3.99 tilt=(0.94,0.34) ball=(1.00,1.00)→(4.99,1.18)"
+    },
+    {
+      "id": "campaign",
+      "name": "自动托管吃到星星并抵达终点 → 过关结算（分数 > 0、星星 ≥1、dataset.score 同步）",
+      "ok": true,
+      "detail": "score=1565 best=1565 stars=1 attr=1565 end=goal"
+    },
+    {
+      "id": "campaign",
+      "name": "过关面板：标题 + 下一关主按钮 + aria-live 播报更新",
+      "ok": true,
+      "detail": "title=\"过关！\" next=\"下一关\" announce=\"过关！获得 1 星，得分 1,565\""
+    },
+    {
+      "id": "audio",
+      "name": "音频解锁：音频上下文 running、音频解码数量 ≥10、BGM 播放中",
+      "ok": true,
+      "detail": "{\"unlocked\":true,\"muted\":false,\"music\":\"bgm-garden-waltz\",\"decoded\":19,\"stats\":{\"decodeOk\":19,\"decodeFail\":0,\"cuesPlayed\":5,\"cuesSynth\":0,\"musicStarts\":2}}"
+    },
+    {
+      "id": "campaign",
+      "name": "下一关：进入第 2 关（levelIndex=1，同主题花园）且取景 vfit=ok",
+      "ok": true,
+      "detail": "level=garden-watercourse idx=1 theme=0"
+    },
+    {
+      "id": "flow",
+      "name": "暂停/继续：暂停面板显示 → 继续回到游玩",
+      "ok": true,
+      "detail": "paused=paused/true resumed=playing"
+    },
+    {
+      "id": "flow",
+      "name": "重开本关：分数清零、重新进入倒计时/游玩",
+      "ok": true,
+      "detail": "{\"phase\":\"starting\",\"score\":0,\"levelIndex\":1}"
+    },
+    {
+      "id": "daily",
+      "name": "每日挑战：按日期固定种子出题、模式=daily、取景通过",
+      "ok": true,
+      "detail": "{\"levelId\":\"daily-2026-12-28\",\"stars\":3}"
+    },
+    {
+      "id": "daily",
+      "name": "每日挑战 → 结算面板（result 打开 + summary 已生成）",
+      "ok": true,
+      "detail": "{\"phase\":\"result\",\"score\":500,\"resultOpen\":true,\"forced\":true}"
+    },
+    {
+      "id": "time",
+      "name": "限时挑战：45s 倒计时启动、计时条显示、模式=time-attack",
+      "ok": true,
+      "detail": "{\"mode\":\"time-attack\",\"phase\":\"playing\",\"timeLeftMs\":44583.333333333394,\"levelIndex\":0,\"levelId\":\"garden-mossy-arcade\",\"timerOn\":true}"
+    },
+    {
+      "id": "time",
+      "name": "限时挑战过关：自动切到下一关并加时（不中断续关）",
+      "ok": true,
+      "detail": "{\"phase\":\"playing\",\"levelsCleared\":1,\"levelIndex\":1,\"timeLeftMs\":46533.33333333398,\"score\":1565}"
+    },
+    {
+      "id": "quality",
+      "name": "画质三档切换：ultra(SSAO+Bloom+SMAA) / high / smooth(无后处理) + DPR 上限",
+      "ok": true,
+      "detail": "{\"ultra\":{\"dataset\":\"ultra\",\"quality\":\"ultra\",\"dpr\":2,\"postfx\":true,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"passes\":5,\"calls\":52,\"triangles\":47234},\"high\":{\"dataset\":\"high\",\"quality\":\"high\",\"dpr\":1.5,\"postfx\":true,\"flags\":{\"ssao\":false,\"bloom\":true,\"smaa\":true},\"passes\":5,\"calls\":51,\"triangles\":47233},\"smooth\":{\"dataset\":\"smooth\",\"quality\":\"smooth\",\"dpr\":1,\"postfx\":false,\"flags\":{\"ssao\":false,\"bloom\":false,\"smaa\":false},\"passes\":0,\"calls\":25,\"triangles\":29568}}"
+    },
+    {
+      "id": "runtime",
+      "name": "应用 errors 全程为空",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零网络失败",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"logErrors\":[],\"loadingFailed\":[],\"httpErrors\":[],\"allowed\":[]}"
+    }
+  ],
+  "page": {
+    "exceptions": [],
+    "consoleErrors": [],
+    "logErrors": [],
+    "loadingFailed": [],
+    "httpErrors": [],
+    "allowedConsole": []
+  }
+}

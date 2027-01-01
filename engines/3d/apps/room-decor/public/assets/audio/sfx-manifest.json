@@ -1,0 +1,120 @@
+{
+  "bgm": {
+    "bgm-cream-morning": {
+      "file": "bgm-cream-morning.mp3",
+      "bytes": 686281,
+      "seconds": 68.571,
+      "bpm": 84,
+      "bars": 24,
+      "notes": 172,
+      "rms": 0.1117,
+      "peak": 0.86
+    },
+    "bgm-sage-garden": {
+      "file": "bgm-sage-garden.mp3",
+      "bytes": 677660,
+      "seconds": 67.692,
+      "bpm": 78,
+      "bars": 22,
+      "notes": 264,
+      "rms": 0.1849,
+      "peak": 0.86
+    },
+    "bgm-dusk-lounge": {
+      "file": "bgm-dusk-lounge.mp3",
+      "bytes": 667473,
+      "seconds": 66.667,
+      "bpm": 72,
+      "bars": 20,
+      "notes": 240,
+      "rms": 0.117,
+      "peak": 0.86
+    }
+  },
+  "sfx": {
+    "place": {
+      "file": "sfx-place.mp3",
+      "bytes": 5058,
+      "seconds": 0.26
+    },
+    "pick": {
+      "file": "sfx-pick.mp3",
+      "bytes": 3804,
+      "seconds": 0.16
+    },
+    "rotate": {
+      "file": "sfx-rotate.mp3",
+      "bytes": 3386,
+      "seconds": 0.14
+    },
+    "delete": {
+      "file": "sfx-delete.mp3",
+      "bytes": 4222,
+      "seconds": 0.2
+    },
+    "color": {
+      "file": "sfx-color.mp3",
+      "bytes": 5476,
+      "seconds": 0.28
+    },
+    "wallpaper": {
+      "file": "sfx-wallpaper.mp3",
+      "bytes": 6730,
+      "seconds": 0.36
+    },
+    "floor": {
+      "file": "sfx-floor.mp3",
+      "bytes": 7984,
+      "seconds": 0.42
+    },
+    "daynight": {
+      "file": "sfx-daynight.mp3",
+      "bytes": 9238,
+      "seconds": 0.5
+    },
+    "ui-tap": {
+      "file": "sfx-ui-tap.mp3",
+      "bytes": 2132,
+      "seconds": 0.06
+    },
+    "ui-toggle": {
+      "file": "sfx-ui-toggle.mp3",
+      "bytes": 2550,
+      "seconds": 0.1
+    },
+    "ui-confirm": {
+      "file": "sfx-ui-confirm.mp3",
+      "bytes": 5476,
+      "seconds": 0.28
+    },
+    "ui-cancel": {
+      "file": "sfx-ui-cancel.mp3",
+      "bytes": 5058,
+      "seconds": 0.24
+    },
+    "task-complete": {
+      "file": "sfx-task-complete.mp3",
+      "bytes": 25120,
+      "seconds": 1.5
+    },
+    "star": {
+      "file": "sfx-star.mp3",
+      "bytes": 8402,
+      "seconds": 0.46
+    },
+    "photo": {
+      "file": "sfx-photo.mp3",
+      "bytes": 4222,
+      "seconds": 0.2
+    },
+    "error": {
+      "file": "sfx-error.mp3",
+      "bytes": 5058,
+      "seconds": 0.26
+    }
+  },
+  "source": "procedural synthesis (numpy additive / FM / filtered noise), self-authored original music & sfx, no ML model used",
+  "license": "CC0-1.0",
+  "sampleRate": 44100,
+  "totalBytes": 2135330
+}

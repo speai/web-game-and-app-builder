@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\mage.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\mage.glb",
+  "bytes": 86856,
+  "elapsedMs": 356.7,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "mage",
+      "vertices": 1126,
+      "triangles": 2188,
+      "materials": [
+        "R_MageRobe",
+        "R_Gold",
+        "R_Skin",
+        "R_GlowViolet",
+        "R_Bone",
+        "R_WoodDark",
+        "R_ClothPurple"
+      ]
+    }
+  ],
+  "totalVertices": 1126,
+  "totalTriangles": 2188,
+  "materials": [
+    "R_Bone",
+    "R_ClothPurple",
+    "R_GlowViolet",
+    "R_Gold",
+    "R_MageRobe",
+    "R_Skin",
+    "R_WoodDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

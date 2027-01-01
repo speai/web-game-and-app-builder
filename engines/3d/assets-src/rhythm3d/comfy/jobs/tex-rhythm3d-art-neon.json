@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "81f1d03c-2064-4f74-a0c5-9e62473c7d63",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 8131,
+  "promptText": "横构图未来感电子音乐节舞台主视觉：深邃的紫黑色夜店空间，巨大的霓虹拱门与竖直光管墙，品红与青蓝色激光束穿过薄雾，顶部悬挂镜面迪斯科球，舞台前沿发光灯带，空中漂浮少量几何音浪光环，强烈霓虹辉光与光晕，左右对称构图，高对比高饱和，电影级灯光与体积雾，画面干净无人物无文字无标志，高端游戏主视觉渲染，超精细。",
+  "overrides": {
+    "5": {
+      "text": "横构图未来感电子音乐节舞台主视觉：深邃的紫黑色夜店空间，巨大的霓虹拱门与竖直光管墙，品红与青蓝色激光束穿过薄雾，顶部悬挂镜面迪斯科球，舞台前沿发光灯带，空中漂浮少量几何音浪光环，强烈霓虹辉光与光晕，左右对称构图，高对比高饱和，电影级灯光与体积雾，画面干净无人物无文字无标志，高端游戏主视觉渲染，超精细。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 8131
+    },
+    "10": {
+      "filename_prefix": "games3d/rhythm3d/art-neon"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "art-neon_00001_.png",
+    "subfolder": "games3d\\rhythm3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\textures\\tex-rhythm3d-art-neon.png",
+  "bytes": 1263239,
+  "queueWaitAndRunMs": 4088,
+  "polls": 5,
+  "totalMs": 4134,
+  "wallMs": 4196,
+  "statsFile": null
+}

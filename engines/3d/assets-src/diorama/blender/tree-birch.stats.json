@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\tree-birch.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\tree-birch.glb",
+  "bytes": 37532,
+  "elapsedMs": 341.4,
+  "scene": "dio_tree-birch",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "TreeBirchMesh",
+      "vertices": 512,
+      "triangles": 952,
+      "materials": [
+        "BirchBark",
+        "BirchMark",
+        "BirchLeaf",
+        "BirchLeafDark",
+        "BirchLeafLight"
+      ]
+    }
+  ],
+  "totalVertices": 512,
+  "totalTriangles": 952,
+  "materials": [
+    "BirchBark",
+    "BirchLeaf",
+    "BirchLeafDark",
+    "BirchLeafLight",
+    "BirchMark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,234 @@
+{
+  "note": "kart-lap 迷你卡丁 ComfyUI 出图任务清单（3 张天空全景 + 3 张可平铺路面 + 3 张赛事横幅 + 图标母版 + 2 张启动屏 = 12 张）。全部共用 z-image-kartlap.json（z_image_turbo_int8_convrot + qwen_3_4b + ae，均为 docs/data/model-licenses.csv 已批准宽松许可模型，可完全免费商用、输出无使用限制；禁用 FLUX dev / FLUX.2 klein 9B / Qwen-Image-2.1）。",
+  "workflow": "assets-src/kart-lap/comfy/workflows/z-image-kartlap.json",
+  "jobs": [
+    {
+      "id": "tex-kartlap-sky-coast",
+      "ok": true,
+      "out": "apps/kart-lap/public/assets/textures/tex-kartlap-sky-coast.png",
+      "seed": 9201,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/kart-lap/comfy/workflows/z-image-kartlap.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "金湾海岸落日天空全景",
+      "bytes": 461133,
+      "wallMs": 3286,
+      "completedAt": "2026-12-30T05:00:59.398Z",
+      "serverRunMs": 3070
+    },
+    {
+      "id": "tex-kartlap-sky-neon",
+      "ok": true,
+      "out": "apps/kart-lap/public/assets/textures/tex-kartlap-sky-neon.png",
+      "seed": 9211,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/kart-lap/comfy/workflows/z-image-kartlap.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "霓虹都市夜空全景",
+      "bytes": 540651,
+      "wallMs": 2238,
+      "completedAt": "2026-12-30T05:01:01.639Z",
+      "serverRunMs": 2053
+    },
+    {
+      "id": "tex-kartlap-sky-snow",
+      "ok": true,
+      "out": "apps/kart-lap/public/assets/textures/tex-kartlap-sky-snow.png",
+      "seed": 9221,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/kart-lap/comfy/workflows/z-image-kartlap.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "雪山回环清晨天空全景",
+      "bytes": 508936,
+      "wallMs": 2231,
+      "completedAt": "2026-12-30T05:01:03.871Z",
+      "serverRunMs": 2046
+    },
+    {
+      "id": "tex-kartlap-road-coast",
+      "ok": true,
+      "out": "apps/kart-lap/public/assets/textures/tex-kartlap-road-coast.png",
+      "seed": 9231,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/kart-lap/comfy/workflows/z-image-kartlap.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "金湾海岸路面基色（可平铺）",
+      "bytes": 1799148,
+      "wallMs": 4274,
+      "completedAt": "2026-12-30T05:01:08.145Z",
+      "serverRunMs": 4088
+    },
+    {
+      "id": "tex-kartlap-road-neon",
+      "ok": true,
+      "out": "apps/kart-lap/public/assets/textures/tex-kartlap-road-neon.png",
+      "seed": 9241,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/kart-lap/comfy/workflows/z-image-kartlap.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "霓虹都市湿沥青路面基色（可平铺）",
+      "bytes": 2117162,
+      "wallMs": 4262,
+      "completedAt": "2026-12-30T05:01:12.408Z",
+      "serverRunMs": 4084
+    },
+    {
+      "id": "tex-kartlap-road-snow",
+      "ok": true,
+      "out": "apps/kart-lap/public/assets/textures/tex-kartlap-road-snow.png",
+      "seed": 9251,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/kart-lap/comfy/workflows/z-image-kartlap.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "雪山回环压实雪面路面基色（可平铺）",
+      "bytes": 1825902,
+      "wallMs": 4283,
+      "completedAt": "2026-12-30T05:01:16.692Z",
+      "serverRunMs": 4103
+    },
+    {
+      "id": "tex-kartlap-banner-coast",
+      "ok": true,
+      "out": "apps/kart-lap/public/assets/textures/tex-kartlap-banner-coast.png",
+      "seed": 9261,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/kart-lap/comfy/workflows/z-image-kartlap.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "金湾海岸起点拱门 / 广告牌横幅",
+      "bytes": 346808,
+      "wallMs": 2248,
+      "completedAt": "2026-12-30T05:01:18.940Z",
+      "serverRunMs": 2052
+    },
+    {
+      "id": "tex-kartlap-banner-neon",
+      "ok": true,
+      "out": "apps/kart-lap/public/assets/textures/tex-kartlap-banner-neon.png",
+      "seed": 9271,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/kart-lap/comfy/workflows/z-image-kartlap.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "霓虹都市起点拱门 / 全息招牌横幅",
+      "bytes": 393332,
+      "wallMs": 2245,
+      "completedAt": "2026-12-30T05:01:21.187Z",
+      "serverRunMs": 2050
+    },
+    {
+      "id": "tex-kartlap-banner-snow",
+      "ok": true,
+      "out": "apps/kart-lap/public/assets/textures/tex-kartlap-banner-snow.png",
+      "seed": 9281,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/kart-lap/comfy/workflows/z-image-kartlap.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "雪山回环起点拱门 / 广告牌横幅",
+      "bytes": 304486,
+      "wallMs": 2393,
+      "completedAt": "2026-12-30T05:01:23.580Z",
+      "serverRunMs": 2189
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "apps/kart-lap/public/icons/icon-master.png",
+      "seed": 9291,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/kart-lap/comfy/workflows/z-image-kartlap.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母版（派生 icon-512/192、maskable、apple-touch）",
+      "bytes": 1032455,
+      "wallMs": 4547,
+      "completedAt": "2026-12-30T05:01:28.128Z",
+      "serverRunMs": 4120
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "apps/kart-lap/public/assets/ui/splash-portrait.png",
+      "seed": 9301,
+      "width": 896,
+      "height": 1984,
+      "workflow": "assets-src/kart-lap/comfy/workflows/z-image-kartlap.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "竖屏启动屏",
+      "bytes": 1692576,
+      "wallMs": 7382,
+      "completedAt": "2026-12-30T05:01:35.510Z",
+      "serverRunMs": 7186
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "apps/kart-lap/public/assets/ui/splash-landscape.png",
+      "seed": 9311,
+      "width": 1984,
+      "height": 896,
+      "workflow": "assets-src/kart-lap/comfy/workflows/z-image-kartlap.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "横屏启动屏",
+      "bytes": 1847235,
+      "wallMs": 7372,
+      "completedAt": "2026-12-30T05:01:42.884Z",
+      "serverRunMs": 7185
+    }
+  ]
+}

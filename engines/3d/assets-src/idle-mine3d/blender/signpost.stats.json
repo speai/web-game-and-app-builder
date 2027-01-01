@@ -1,0 +1,107 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\blender\\signpost.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\models\\signpost.glb",
+  "bytes": 53880,
+  "elapsedMs": 365.5,
+  "scene": "Scene",
+  "objectCount": 9,
+  "objectsByType": {
+    "MESH": 9
+  },
+  "meshes": [
+    {
+      "name": "Post",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "WoodDark"
+      ]
+    },
+    {
+      "name": "Arrow",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "WoodLight"
+      ]
+    },
+    {
+      "name": "ArrowTip",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "WoodLight"
+      ]
+    },
+    {
+      "name": "Board",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Nail1.42",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Steel"
+      ]
+    },
+    {
+      "name": "Nail1.92",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Steel"
+      ]
+    },
+    {
+      "name": "LampBox",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "LampGlow",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowWarm"
+      ]
+    },
+    {
+      "name": "LampCap",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "IronDark"
+      ]
+    }
+  ],
+  "totalVertices": 450,
+  "totalTriangles": 864,
+  "materials": [
+    "GlowWarm",
+    "IronDark",
+    "Steel",
+    "Wood",
+    "WoodDark",
+    "WoodLight"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

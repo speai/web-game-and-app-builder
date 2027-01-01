@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "f5bdee1d-f8b4-46e9-bead-9173dd81768e",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9211,
+  "promptText": "竖版温馨插画：一间奶油原木风格的精致小客厅，圆润沙发、落地灯发出暖黄光、大叶绿植、圆形羊毛地毯与几幅油画挂在鼠尾草绿墙上，窗外是柔和午后阳光，画面上方三分之一留出干净柔和的奶油色渐变天空区域，整体低饱和暖色调，高级 3D 渲染插画质感，无文字无水印。",
+  "overrides": {
+    "5": {
+      "text": "竖版温馨插画：一间奶油原木风格的精致小客厅，圆润沙发、落地灯发出暖黄光、大叶绿植、圆形羊毛地毯与几幅油画挂在鼠尾草绿墙上，窗外是柔和午后阳光，画面上方三分之一留出干净柔和的奶油色渐变天空区域，整体低饱和暖色调，高级 3D 渲染插画质感，无文字无水印。"
+    },
+    "7": {
+      "width": 896,
+      "height": 1984
+    },
+    "8": {
+      "seed": 9211
+    },
+    "10": {
+      "filename_prefix": "games3d/roomdecor/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "games3d\\roomdecor",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\textures\\splash-portrait.png",
+  "bytes": 2016428,
+  "queueWaitAndRunMs": 7166,
+  "polls": 8,
+  "totalMs": 7227,
+  "wallMs": 7295,
+  "statsFile": null
+}

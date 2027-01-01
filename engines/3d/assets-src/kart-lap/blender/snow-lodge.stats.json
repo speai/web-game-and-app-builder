@@ -1,0 +1,180 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\blender\\snow-lodge.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\models\\snow-lodge.glb",
+  "bytes": 60632,
+  "elapsedMs": 397.0,
+  "scene": "Scene",
+  "objectCount": 18,
+  "objectsByType": {
+    "MESH": 18
+  },
+  "meshes": [
+    {
+      "name": "Base",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Stone"
+      ]
+    },
+    {
+      "name": "Walls",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "RoofL",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "PaintAlt"
+      ]
+    },
+    {
+      "name": "RoofR",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "PaintAlt"
+      ]
+    },
+    {
+      "name": "SnowRoofL",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Snow"
+      ]
+    },
+    {
+      "name": "SnowRoofR",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Snow"
+      ]
+    },
+    {
+      "name": "Window-1.4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Window"
+      ]
+    },
+    {
+      "name": "WindowFrame-1.4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Snow"
+      ]
+    },
+    {
+      "name": "WindowFrameV-1.4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Snow"
+      ]
+    },
+    {
+      "name": "Window1.4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Window"
+      ]
+    },
+    {
+      "name": "WindowFrame1.4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Snow"
+      ]
+    },
+    {
+      "name": "WindowFrameV1.4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Snow"
+      ]
+    },
+    {
+      "name": "Door",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Dark"
+      ]
+    },
+    {
+      "name": "DoorGlow",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "GlowWarm"
+      ]
+    },
+    {
+      "name": "Chimney",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Stone"
+      ]
+    },
+    {
+      "name": "ChimneySnow",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Snow"
+      ]
+    },
+    {
+      "name": "Porch",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "PorchLamp",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "GlowWarm"
+      ]
+    }
+  ],
+  "totalVertices": 384,
+  "totalTriangles": 696,
+  "materials": [
+    "Dark",
+    "GlowWarm",
+    "PaintAlt",
+    "Snow",
+    "Stone",
+    "Window",
+    "Wood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

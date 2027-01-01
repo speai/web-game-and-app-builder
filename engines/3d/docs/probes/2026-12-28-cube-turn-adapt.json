@@ -1,0 +1,233 @@
+{
+  "app": "cube-turn",
+  "version": "0.14.0",
+  "date": "2026-12-28",
+  "ok": true,
+  "passed": 37,
+  "total": 37,
+  "viewports": 23,
+  "checks": [
+    {
+      "id": "vp",
+      "name": "iphone-se-320x568（320×568）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.98 safe={\"x\":101,\"y\":107,\"width\":119,\"height\":128} band={\"x0\":10,\"x1\":310,\"y0\":106,\"y1\":236} dist=41.7 az=46 el=28 iw=320 ih=568 menuOk=true cards=[[16,218,288,54],[16,280,288,54],[16,342,288,54]] themes=[[84,53],[84,53],[84,53]] play vfit=ok frame=true fill=1 safe={\"x\":28,\"y\":121,\"width\":264,\"height\":306} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[42,46],[42,46],[42,46],[42,46],[42,46],[42,46]]"
+    },
+    {
+      "id": "vp",
+      "name": "android-360x640（360×640）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.98 safe={\"x\":89,\"y\":108,\"width\":184,\"height\":199} band={\"x0\":10,\"x1\":350,\"y0\":106,\"y1\":308} dist=30.4 az=52 el=29 iw=360 ih=640 menuOk=true cards=[[16,290,328,54],[16,352,328,54],[16,414,328,54]] themes=[[97,53],[97,53],[97,53]] play vfit=ok frame=true fill=1 safe={\"x\":17,\"y\":121,\"width\":326,\"height\":378} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[42,46],[42,46],[42,46],[42,46],[42,46],[42,46]]"
+    },
+    {
+      "id": "vp",
+      "name": "iphone-15-390x844（390×844）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.98 safe={\"x\":29,\"y\":113,\"width\":338,\"height\":367} band={\"x0\":10,\"x1\":380,\"y0\":110,\"y1\":483} dist=21.7 az=56 el=30 iw=390 ih=844 menuOk=true cards=[[16,465,358,58],[16,531,358,58],[16,597,358,58]] themes=[[107,70],[107,70],[107,70]] play vfit=ok frame=true fill=1 safe={\"x\":9,\"y\":196,\"width\":371,\"height\":428} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[46,50],[46,50],[46,50],[46,50],[46,50],[46,50]]"
+    },
+    {
+      "id": "vp",
+      "name": "promax-430x932（430×932）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.97 safe={\"x\":22,\"y\":125,\"width\":396,\"height\":433} band={\"x0\":10,\"x1\":420,\"y0\":113,\"y1\":571} dist=20.3 az=59 el=30 iw=430 ih=932 menuOk=true cards=[[16,553,398,58],[16,619,398,58],[16,685,398,58]] themes=[[121,70],[121,70],[121,70]] play vfit=ok frame=true fill=1 safe={\"x\":9,\"y\":217,\"width\":411,\"height\":474} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[46,50],[46,50],[46,50],[46,50],[46,50],[46,50]]"
+    },
+    {
+      "id": "vp",
+      "name": "fold-cover-344x882（344×882）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.96 safe={\"x\":20,\"y\":143,\"width\":312,\"height\":345} band={\"x0\":10,\"x1\":334,\"y0\":110,\"y1\":521} dist=24.1 az=61 el=31 iw=344 ih=882 menuOk=true cards=[[16,503,312,58],[16,569,312,58],[16,635,312,58]] themes=[[92,70],[92,70],[92,70]] play vfit=ok frame=true fill=1 safe={\"x\":9,\"y\":245,\"width\":325,\"height\":371} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[42,46],[42,46],[42,46],[42,46],[42,46],[42,46]]"
+    },
+    {
+      "id": "vp",
+      "name": "fold-inner-673x841（673×841）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.99 safe={\"x\":186,\"y\":137,\"width\":308,\"height\":340} band={\"x0\":10,\"x1\":663,\"y0\":135,\"y1\":480} dist=21.9 az=60 el=31 iw=673 ih=841 menuOk=true cards=[[16,462,641,58],[16,528,641,58],[16,594,641,58]] themes=[[169,70],[169,70],[169,70]] play vfit=ok frame=true fill=1 safe={\"x\":91,\"y\":121,\"width\":491,\"height\":575} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[46,50],[46,50],[46,50],[46,50],[46,50],[46,50]]"
+    },
+    {
+      "id": "vp",
+      "name": "fold-inner-841x673-land（841×673）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.97 safe={\"x\":18,\"y\":180,\"width\":285,\"height\":311} band={\"x0\":10,\"x1\":302.76,\"y0\":8,\"y1\":665} dist=19.2 az=58 el=31 iw=841 ih=673 menuOk=true cards=[[332,423,277,54],[332,485,277,54],[332,547,277,54]] themes=[[59,57],[59,57],[59,57]] play vfit=ok frame=true fill=1 safe={\"x\":192,\"y\":62,\"width\":458,\"height\":540} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[42,44],[42,44],[42,44],[42,44],[42,44],[42,44]]"
+    },
+    {
+      "id": "vp",
+      "name": "phone-land-844x390（844×390）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.97 safe={\"x\":18,\"y\":43,\"width\":286,\"height\":303} band={\"x0\":10,\"x1\":303.84,\"y0\":8,\"y1\":382} dist=11.6 az=55 el=32 iw=844 ih=390 menuOk=true cards=[[321,140,277,54],[321,202,277,54],[321,264,277,54]] themes=[[65,50],[65,50],[65,50]] play vfit=ok frame=true fill=1 safe={\"x\":310,\"y\":62,\"width\":225,\"height\":262} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[38,38],[38,38],[38,38],[38,38],[38,38],[38,38]]"
+    },
+    {
+      "id": "vp",
+      "name": "legacy-land-480x320（480×320）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=1 safe={\"x\":11,\"y\":83,\"width\":142,\"height\":153} band={\"x0\":10,\"x1\":152,\"y0\":8,\"y1\":312} dist=18.8 az=50 el=31 iw=480 ih=320 menuOk=true cards=[[178,145,94,46],[277,145,94,46],[376,145,94,46]] themes=[[93,44],[93,44],[93,44]] play vfit=ok frame=true fill=1 safe={\"x\":158,\"y\":62,\"width\":164,\"height\":191} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[38,42],[38,42],[38,42],[38,42],[38,42],[38,42]]"
+    },
+    {
+      "id": "vp",
+      "name": "iphone-se-land-568x320（568×320）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=1 safe={\"x\":10,\"y\":57,\"width\":194,\"height\":206} band={\"x0\":10,\"x1\":204.48,\"y0\":8,\"y1\":312} dist=14 az=44 el=31 iw=568 ih=320 menuOk=true cards=[[266,145,94,46],[365,145,94,46],[464,145,94,46]] themes=[[93,44],[93,44],[93,44]] play vfit=ok frame=true fill=1 safe={\"x\":201,\"y\":62,\"width\":166,\"height\":193} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[38,38],[38,38],[38,38],[38,38],[38,38],[38,38]]"
+    },
+    {
+      "id": "vp",
+      "name": "iphone-8-land-667x375（667×375）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.99 safe={\"x\":9,\"y\":67,\"width\":227,\"height\":242} band={\"x0\":10,\"x1\":240.12,\"y0\":8,\"y1\":367} dist=13.9 az=38 el=31 iw=667 ih=375 menuOk=true cards=[[365,200,94,46],[464,200,94,46],[563,200,94,46]] themes=[[93,44],[93,44],[93,44]] play vfit=ok frame=true fill=1 safe={\"x\":228,\"y\":62,\"width\":212,\"height\":247} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[38,38],[38,38],[38,38],[38,38],[38,38],[38,38]]"
+    },
+    {
+      "id": "vp",
+      "name": "iphone-x-land-812x375（812×375）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.96 safe={\"x\":10,\"y\":50,\"width\":258,\"height\":274} band={\"x0\":10,\"x1\":277,\"y0\":8,\"y1\":367} dist=12.2 az=32 el=31 iw=812 ih=375 menuOk=true cards=[[289,125,277,54],[289,187,277,54],[289,249,277,54]] themes=[[65,50],[65,50],[65,50]] play vfit=ok frame=true fill=1 safe={\"x\":300,\"y\":62,\"width\":212,\"height\":247} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[38,38],[38,38],[38,38],[38,38],[38,38],[38,38]]"
+    },
+    {
+      "id": "vp",
+      "name": "promax-land-932x430（932×430）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.94 safe={\"x\":11,\"y\":51,\"width\":305,\"height\":327} band={\"x0\":10,\"x1\":335.52,\"y0\":8,\"y1\":422} dist=11.5 az=27 el=30 iw=932 ih=430 menuOk=true cards=[[409,180,277,54],[409,242,277,54],[409,304,277,54]] themes=[[65,50],[65,50],[65,50]] play vfit=ok frame=true fill=1 safe={\"x\":337,\"y\":62,\"width\":259,\"height\":303} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[38,38],[38,38],[38,38],[38,38],[38,38],[38,38]]"
+    },
+    {
+      "id": "vp",
+      "name": "fold-cover-land-882x344（882×344）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.91 safe={\"x\":13,\"y\":21,\"width\":279,\"height\":298} band={\"x0\":10,\"x1\":317.52,\"y0\":8,\"y1\":336} dist=10 az=22 el=29 iw=882 ih=344 menuOk=true cards=[[359,94,277,54],[359,156,277,54],[359,218,277,54]] themes=[[65,50],[65,50],[65,50]] play vfit=ok frame=true fill=1 safe={\"x\":348,\"y\":62,\"width\":186,\"height\":217} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[38,38],[38,38],[38,38],[38,38],[38,38],[38,38]]"
+    },
+    {
+      "id": "vp",
+      "name": "ipad-mini-744x1133（744×1133）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.94 safe={\"x\":89,\"y\":152,\"width\":536,\"height\":597} band={\"x0\":10,\"x1\":734,\"y0\":135,\"y1\":772} dist=16 az=19 el=29 iw=744 ih=1133 menuOk=true cards=[[16,754,712,58],[16,820,712,58],[16,886,712,58]] themes=[[169,70],[169,70],[169,70]] play vfit=ok frame=true fill=1 safe={\"x\":9,\"y\":128,\"width\":725,\"height\":852} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[46,50],[46,50],[46,50],[46,50],[46,50],[46,50]]"
+    },
+    {
+      "id": "vp",
+      "name": "ipad-mini-land-1133x744（1133×744）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.88 safe={\"x\":23,\"y\":174,\"width\":350,\"height\":392} band={\"x0\":10,\"x1\":407.88,\"y0\":8,\"y1\":736} dist=15.9 az=17 el=28 iw=1133 ih=744 menuOk=true cards=[[620,482,281,58],[620,548,281,58],[620,614,281,58]] themes=[[59,57],[59,57],[59,57]] play vfit=ok frame=true fill=1 safe={\"x\":308,\"y\":62,\"width\":517,\"height\":611} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[42,44],[42,44],[42,44],[42,44],[42,44],[42,44]]"
+    },
+    {
+      "id": "vp",
+      "name": "ipad-768x1024（768×1024）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.92 safe={\"x\":99,\"y\":161,\"width\":533,\"height\":591} band={\"x0\":10,\"x1\":758,\"y0\":139,\"y1\":780} dist=14.4 az=17 el=27 iw=768 ih=1024 menuOk=true cards=[[66,762,360,58],[66,828,360,58],[66,894,360,58]] themes=[[77,70],[77,70],[77,70]] play vfit=ok frame=true fill=1 safe={\"x\":61,\"y\":121,\"width\":645,\"height\":758} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[46,50],[46,50],[46,50],[46,50],[46,50],[46,50]]"
+    },
+    {
+      "id": "vp",
+      "name": "ipad-1024x768-land（1024×768）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.89 safe={\"x\":21,\"y\":206,\"width\":320,\"height\":354} band={\"x0\":10,\"x1\":368.64,\"y0\":8,\"y1\":760} dist=18 az=19 el=27 iw=1024 ih=768 menuOk=true cards=[[511,506,281,58],[511,572,281,58],[511,638,281,58]] themes=[[59,57],[59,57],[59,57]] play vfit=ok frame=true fill=1 safe={\"x\":243,\"y\":62,\"width\":537,\"height\":635} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[42,44],[42,44],[42,44],[42,44],[42,44],[42,44]]"
+    },
+    {
+      "id": "vp",
+      "name": "ipad-820x1180（820×1180）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.93 safe={\"x\":44,\"y\":168,\"width\":690,\"height\":739} band={\"x0\":10,\"x1\":810,\"y0\":139,\"y1\":936} dist=13.4 az=22 el=26 iw=820 ih=1180 menuOk=true cards=[[92,918,360,58],[92,984,360,58],[92,1050,360,58]] themes=[[77,70],[77,70],[77,70]] play vfit=ok frame=true fill=1 safe={\"x\":22,\"y\":121,\"width\":777,\"height\":914} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[46,50],[46,50],[46,50],[46,50],[46,50],[46,50]]"
+    },
+    {
+      "id": "vp",
+      "name": "ipad-1180x820-land（1180×820）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.94 safe={\"x\":15,\"y\":205,\"width\":389,\"height\":412} band={\"x0\":10,\"x1\":424.8,\"y0\":8,\"y1\":812} dist=16.7 az=27 el=25 iw=1180 ih=820 menuOk=true cards=[[667,558,281,58],[667,624,281,58],[667,690,281,58]] themes=[[59,57],[59,57],[59,57]] play vfit=ok frame=true fill=1 safe={\"x\":300,\"y\":62,\"width\":581,\"height\":686} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[42,44],[42,44],[42,44],[42,44],[42,44],[42,44]]"
+    },
+    {
+      "id": "vp",
+      "name": "ipad-pro11-834x1194（834×1194）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.94 safe={\"x\":35,\"y\":169,\"width\":738,\"height\":762} band={\"x0\":10,\"x1\":824,\"y0\":139,\"y1\":950} dist=13.3 az=32 el=25 iw=834 ih=1194 menuOk=true cards=[[99,932,360,58],[99,998,360,58],[99,1064,360,58]] themes=[[77,70],[77,70],[77,70]] play vfit=ok frame=true fill=1 safe={\"x\":23,\"y\":121,\"width\":788,\"height\":928} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[46,50],[46,50],[46,50],[46,50],[46,50],[46,50]]"
+    },
+    {
+      "id": "vp",
+      "name": "ipad-pro129-1024x1366（1024×1366）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.94 safe={\"x\":47,\"y\":176,\"width\":910,\"height\":926} band={\"x0\":10,\"x1\":1014,\"y0\":139,\"y1\":1122} dist=12.6 az=38 el=24 iw=1024 ih=1366 menuOk=true cards=[[194,1104,360,58],[194,1170,360,58],[194,1236,360,58]] themes=[[77,70],[77,70],[77,70]] play vfit=ok frame=true fill=1 safe={\"x\":46,\"y\":121,\"width\":933,\"height\":1100} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[46,50],[46,50],[46,50],[46,50],[46,50],[46,50]]"
+    },
+    {
+      "id": "vp",
+      "name": "ipad-pro129-land-1366x1024（1366×1024）菜单 + 游玩双态：取景 ok / 菜单与 HUD / Dock 不越界 / 无滚动溢出 / 触控尺寸达标",
+      "ok": true,
+      "detail": "menu vfit=ok frame=true fill=0.98 safe={\"x\":13,\"y\":273,\"width\":474,\"height\":484} band={\"x0\":10,\"x1\":491.76,\"y0\":8,\"y1\":1016} dist=17.9 az=43 el=24 iw=1366 ih=1024 menuOk=true cards=[[853,762,281,58],[853,828,281,58],[853,894,281,58]] themes=[[59,57],[59,57],[59,57]] play vfit=ok frame=true fill=1 safe={\"x\":307,\"y\":62,\"width\":752,\"height\":891} calls=106 inVp={\"dock\":true,\"hud\":true,\"pills\":true,\"faces\":true,\"tools\":true} faces=[[42,44],[42,44],[42,44],[42,44],[42,44],[42,44]]"
+    },
+    {
+      "id": "vp",
+      "name": "23 个视口矩阵：全部取景 ok 且无滚动溢出（含横屏 320 高、折叠屏、大平板 1366×1024）",
+      "ok": true,
+      "detail": "viewports=23"
+    },
+    {
+      "id": "safe",
+      "name": "safe-notch-390x844：HUD 与取景让开安全区（top=47 bottom=34），frame.ok 且 HUD / Dock 都在安全区内",
+      "ok": true,
+      "detail": "insets={\"top\":47,\"right\":0,\"bottom\":34,\"left\":0} safe={\"x\":9,\"y\":202,\"width\":371,\"height\":428} hud={\"l\":10,\"t\":57,\"r\":380,\"b\":160,\"w\":370,\"h\":103} dock={\"l\":35,\"t\":670,\"r\":355,\"b\":798,\"w\":320,\"h\":128}"
+    },
+    {
+      "id": "safe",
+      "name": "safe-notch-844x390-land：HUD 与取景让开安全区（top=0 bottom=21），frame.ok 且 HUD / Dock 都在安全区内",
+      "ok": true,
+      "detail": "insets={\"top\":0,\"right\":47,\"bottom\":21,\"left\":47} safe={\"x\":318,\"y\":62,\"width\":207,\"height\":242} hud={\"l\":57,\"t\":10,\"r\":787,\"b\":54,\"w\":730,\"h\":44} dock={\"l\":178,\"t\":309,\"r\":666,\"b\":361,\"w\":488,\"h\":52}"
+    },
+    {
+      "id": "safe",
+      "name": "safe-ipad-820x1180：HUD 与取景让开安全区（top=24 bottom=20），frame.ok 且 HUD / Dock 都在安全区内",
+      "ok": true,
+      "detail": "insets={\"top\":24,\"right\":0,\"bottom\":20,\"left\":0} safe={\"x\":40,\"y\":145,\"width\":741,\"height\":869} hud={\"l\":10,\"t\":34,\"r\":810,\"b\":137,\"w\":800,\"h\":103} dock={\"l\":250,\"t\":1020,\"r\":570,\"b\":1148,\"w\":320,\"h\":128}"
+    },
+    {
+      "id": "3d",
+      "name": "菜单 / 游玩双态取景：vfit=ok、frame.ok、魔方包围盒完整在画布内",
+      "ok": true,
+      "detail": "menu={\"x\":34,\"y\":125,\"width\":331,\"height\":345} play={\"x\":9,\"y\":196,\"width\":371,\"height\":428}"
+    },
+    {
+      "id": "3d",
+      "name": "三展台主题（胡桃木 / 冰水晶 / 鎏金）：切主题后场景与 dataset 同步、取景 ok、draw calls ≤ 140",
+      "ok": true,
+      "detail": "{\"wood\":{\"calls\":109,\"tris\":19782,\"vfit\":\"ok\"},\"crystal\":{\"calls\":109,\"tris\":18054,\"vfit\":\"ok\"},\"gold\":{\"calls\":106,\"tris\":21646,\"vfit\":\"ok\"}}"
+    },
+    {
+      "id": "3d",
+      "name": "提示亮环 + 沿提示走一步 + 射线拾取：hint 返回走法且 hintFace 亮环、走一步后提示清除；projectFace→pickAt 命中 F 与 R 面",
+      "ok": true,
+      "detail": "{\"mv\":\"F'\",\"face\":\"F\",\"pickF\":\"F\",\"pickR\":\"R\",\"beforeTurn\":0,\"afterMoves\":1,\"hintAfter\":null}"
+    },
+    {
+      "id": "3d",
+      "name": "画质档位：ultra → smooth → ultra，dataset / info 档位同步、ultra 下 draw calls ≤ 140 且取景 ok",
+      "ok": true,
+      "detail": "ultra=106 smooth=88 backUltra=106"
+    },
+    {
+      "id": "feel",
+      "name": "视口 meta（viewport-fit=cover + user-scalable=no + maximum-scale=1）/ user-select none / 禁用右键与双指缩放",
+      "ok": true,
+      "detail": "{\"meta\":\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover\",\"userSelect\":\"none\",\"ctx\":true,\"gesture\":true}"
+    },
+    {
+      "id": "feel",
+      "name": "触感反馈：真实转层写入 vibration 触感日志",
+      "ok": true,
+      "detail": "{\"before\":29,\"after\":30}"
+    },
+    {
+      "id": "feel",
+      "name": "音频状态可读、全屏 / 上下文丢失 / 进入全屏 API 齐备",
+      "ok": true,
+      "detail": "{\"audio\":{\"unlocked\":true,\"muted\":false,\"music\":\"bgm-gold\"},\"fns\":{\"contextLost\":true,\"fullscreen\":true,\"enterFullscreen\":true,\"audioState\":true}}"
+    },
+    {
+      "id": "feel",
+      "name": "通关结算写入本地最佳（forceFinish(solved) → lastResult.cleared 且 bests.timed.score 同步）",
+      "ok": true,
+      "detail": "{\"res\":{\"cleared\":true,\"score\":1234,\"rating\":3},\"best\":{\"score\":1234,\"stars\":3,\"rating\":3,\"plays\":1}}"
+    },
+    {
+      "id": "feel",
+      "name": "prefers-reduced-motion: reduce：应用识别并进入低动效模式，仍能正常就绪（主菜单 + 取景 ok）",
+      "ok": true,
+      "detail": "{\"reduced\":true,\"phase\":\"menu\",\"vfit\":\"ok\",\"errors\":[]}"
+    },
+    {
+      "id": "errors",
+      "name": "全程零应用错误 / 零控制台错误 / 零网络失败",
+      "ok": true,
+      "detail": "H.errors=0 pageErrors=0"
+    }
+  ]
+}

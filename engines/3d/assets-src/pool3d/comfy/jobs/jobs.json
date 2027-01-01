@@ -1,0 +1,348 @@
+{
+  "note": "pool3d 台球清台 ComfyUI 出图任务清单（12 张 1024² 三主题台呢 / 木作 / 地板 / 墙纸 + 3 张墙面装饰画 + 图标母版 + 2 张启动屏 = 18 张）。所有任务共用 z-image-pool3d.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+  "jobs": [
+    {
+      "id": "tex-pool3d-classic-cloth",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-classic-cloth.png",
+      "seed": 6201,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "classic 英伦球房台呢基色（球桌台面）",
+      "bytes": 2013099,
+      "wallMs": 14656,
+      "completedAt": "2026-12-29T14:33:03.509Z",
+      "serverRunMs": 14377
+    },
+    {
+      "id": "tex-pool3d-neon-cloth",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-neon-cloth.png",
+      "seed": 6202,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "neon 赛博球房台呢基色",
+      "bytes": 2088393,
+      "wallMs": 4278,
+      "completedAt": "2026-12-29T14:33:07.789Z",
+      "serverRunMs": 4098
+    },
+    {
+      "id": "tex-pool3d-royal-cloth",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-royal-cloth.png",
+      "seed": 6203,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "royal 皇室酒红球房台呢基色",
+      "bytes": 1668873,
+      "wallMs": 4281,
+      "completedAt": "2026-12-29T14:33:12.071Z",
+      "serverRunMs": 4100
+    },
+    {
+      "id": "tex-pool3d-classic-wood",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-classic-wood.png",
+      "seed": 6211,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "classic 台球桌与护墙板桃花心木基色",
+      "bytes": 1308979,
+      "wallMs": 4271,
+      "completedAt": "2026-12-29T14:33:16.342Z",
+      "serverRunMs": 4086
+    },
+    {
+      "id": "tex-pool3d-neon-wood",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-neon-wood.png",
+      "seed": 6212,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "neon 碳纤维球桌饰面基色",
+      "bytes": 1414440,
+      "wallMs": 4286,
+      "completedAt": "2026-12-29T14:33:20.629Z",
+      "serverRunMs": 4109
+    },
+    {
+      "id": "tex-pool3d-royal-wood",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-royal-wood.png",
+      "seed": 6213,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "royal 黑漆描金石纹球桌饰面基色",
+      "bytes": 1398646,
+      "wallMs": 4256,
+      "completedAt": "2026-12-29T14:33:24.886Z",
+      "serverRunMs": 4094
+    },
+    {
+      "id": "tex-pool3d-classic-floor",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-classic-floor.png",
+      "seed": 6221,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "classic 球房人字拼橡木地板基色",
+      "bytes": 1638199,
+      "wallMs": 4266,
+      "completedAt": "2026-12-29T14:33:29.153Z",
+      "serverRunMs": 4088
+    },
+    {
+      "id": "tex-pool3d-neon-floor",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-neon-floor.png",
+      "seed": 6222,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "neon 赛博球房发光网格地板基色",
+      "bytes": 1352782,
+      "wallMs": 4268,
+      "completedAt": "2026-12-29T14:33:33.423Z",
+      "serverRunMs": 4097
+    },
+    {
+      "id": "tex-pool3d-royal-floor",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-royal-floor.png",
+      "seed": 6223,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "royal 黑白大理石拼花地板基色",
+      "bytes": 1491162,
+      "wallMs": 4282,
+      "completedAt": "2026-12-29T14:33:37.705Z",
+      "serverRunMs": 4097
+    },
+    {
+      "id": "tex-pool3d-classic-wall",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-classic-wall.png",
+      "seed": 6231,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "classic 深绿暗纹墙纸基色",
+      "bytes": 1743454,
+      "wallMs": 4281,
+      "completedAt": "2026-12-29T14:33:41.988Z",
+      "serverRunMs": 4100
+    },
+    {
+      "id": "tex-pool3d-neon-wall",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-neon-wall.png",
+      "seed": 6232,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "neon 暗色金属墙板基色",
+      "bytes": 968277,
+      "wallMs": 4287,
+      "completedAt": "2026-12-29T14:33:46.276Z",
+      "serverRunMs": 4109
+    },
+    {
+      "id": "tex-pool3d-royal-wall",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-royal-wall.png",
+      "seed": 6233,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "royal 皇室酒红丝绒墙布基色",
+      "bytes": 1560936,
+      "wallMs": 4282,
+      "completedAt": "2026-12-29T14:33:50.558Z",
+      "serverRunMs": 4087
+    },
+    {
+      "id": "tex-pool3d-art-classic",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-art-classic.png",
+      "seed": 6241,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "classic 墙面油画（装框挂画）",
+      "bytes": 1492723,
+      "wallMs": 4291,
+      "completedAt": "2026-12-29T14:33:54.850Z",
+      "serverRunMs": 4109
+    },
+    {
+      "id": "tex-pool3d-art-neon",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-art-neon.png",
+      "seed": 6242,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "neon 墙面霓虹装饰画（装框挂画）",
+      "bytes": 1078103,
+      "wallMs": 4304,
+      "completedAt": "2026-12-29T14:33:59.155Z",
+      "serverRunMs": 4109
+    },
+    {
+      "id": "tex-pool3d-art-royal",
+      "ok": true,
+      "out": "apps/pool3d/public/assets/textures/tex-pool3d-art-royal.png",
+      "seed": 6243,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "royal 墙面宫廷装饰画（装框挂画）",
+      "bytes": 1558115,
+      "wallMs": 4281,
+      "completedAt": "2026-12-29T14:34:03.437Z",
+      "serverRunMs": 4085
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "assets-src/pool3d/comfy/selected/icon-master.png",
+      "seed": 6251,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母版（再由 Pillow 派生 512 / 192 / maskable / apple-touch）",
+      "bytes": 1159093,
+      "wallMs": 4263,
+      "completedAt": "2026-12-29T14:34:07.701Z",
+      "serverRunMs": 4093
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "assets-src/pool3d/comfy/selected/splash-portrait.png",
+      "seed": 6261,
+      "width": 768,
+      "height": 1664,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "竖屏启动屏主视觉（转 WebP 1170×2532）",
+      "bytes": 1474449,
+      "wallMs": 5305,
+      "completedAt": "2026-12-29T14:34:13.006Z",
+      "serverRunMs": 5121
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "assets-src/pool3d/comfy/selected/splash-landscape.png",
+      "seed": 6262,
+      "width": 1664,
+      "height": 768,
+      "workflow": "assets-src/pool3d/comfy/workflows/z-image-pool3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "横屏启动屏主视觉（转 WebP 2532×1170）",
+      "bytes": 1628346,
+      "wallMs": 5277,
+      "completedAt": "2026-12-29T14:34:18.284Z",
+      "serverRunMs": 5110
+    }
+  ]
+}

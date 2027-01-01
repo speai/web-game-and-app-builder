@@ -1,0 +1,234 @@
+{
+  "note": "idle-mine3d 放置小矿 ComfyUI 出图任务清单（3 张洞窟壁画 + 3 张可平铺岩壁 + 3 张主题矿石特写 + 图标母版 + 2 张启动屏 = 12 张）。全部共用 z-image-idlemine.json（z_image_turbo_int8_convrot + qwen_3_4b + ae，均为 docs/data/model-licenses.csv 已批准宽松许可模型，可完全免费商用、输出无使用限制；禁用 FLUX dev / FLUX.2 klein 9B / Qwen-Image-2.1）。",
+  "workflow": "assets-src/idle-mine3d/comfy/workflows/z-image-idlemine.json",
+  "jobs": [
+    {
+      "id": "tex-idlemine-cave-crystal",
+      "ok": true,
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-crystal.png",
+      "seed": 9301,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/idle-mine3d/comfy/workflows/z-image-idlemine.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "水晶洞窟背景壁画",
+      "bytes": 917093,
+      "wallMs": 2670,
+      "completedAt": "2026-12-30T07:13:29.240Z",
+      "serverRunMs": 2421
+    },
+    {
+      "id": "tex-idlemine-cave-gold",
+      "ok": true,
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-gold.png",
+      "seed": 9311,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/idle-mine3d/comfy/workflows/z-image-idlemine.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "金矿峡谷背景壁画",
+      "bytes": 807401,
+      "wallMs": 2271,
+      "completedAt": "2026-12-30T07:13:31.521Z",
+      "serverRunMs": 2069
+    },
+    {
+      "id": "tex-idlemine-cave-lava",
+      "ok": true,
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-lava.png",
+      "seed": 9321,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/idle-mine3d/comfy/workflows/z-image-idlemine.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "熔岩深井背景壁画",
+      "bytes": 846053,
+      "wallMs": 2232,
+      "completedAt": "2026-12-30T07:13:33.753Z",
+      "serverRunMs": 2045
+    },
+    {
+      "id": "tex-idlemine-wall-crystal",
+      "ok": true,
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-crystal.png",
+      "seed": 9331,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/idle-mine3d/comfy/workflows/z-image-idlemine.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "水晶洞岩壁 PBR 基色（派生法线）",
+      "bytes": 2021359,
+      "wallMs": 4278,
+      "completedAt": "2026-12-30T07:13:38.032Z",
+      "serverRunMs": 4100
+    },
+    {
+      "id": "tex-idlemine-wall-gold",
+      "ok": true,
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-gold.png",
+      "seed": 9341,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/idle-mine3d/comfy/workflows/z-image-idlemine.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "金矿岩壁 PBR 基色（派生法线）",
+      "bytes": 2082298,
+      "wallMs": 4301,
+      "completedAt": "2026-12-30T07:13:42.334Z",
+      "serverRunMs": 4115
+    },
+    {
+      "id": "tex-idlemine-wall-lava",
+      "ok": true,
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-lava.png",
+      "seed": 9351,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/idle-mine3d/comfy/workflows/z-image-idlemine.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "熔岩黑曜岩壁 PBR 基色（派生法线）",
+      "bytes": 1932469,
+      "wallMs": 4285,
+      "completedAt": "2026-12-30T07:13:46.620Z",
+      "serverRunMs": 4109
+    },
+    {
+      "id": "tex-idlemine-gem-crystal",
+      "ok": true,
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-crystal.png",
+      "seed": 9361,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/idle-mine3d/comfy/workflows/z-image-idlemine.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "水晶主题矿石特写（UI / 主题卡）",
+      "bytes": 1125347,
+      "wallMs": 4269,
+      "completedAt": "2026-12-30T07:13:50.891Z",
+      "serverRunMs": 4098
+    },
+    {
+      "id": "tex-idlemine-gem-gold",
+      "ok": true,
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-gold.png",
+      "seed": 9371,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/idle-mine3d/comfy/workflows/z-image-idlemine.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "金矿主题矿石特写（UI / 主题卡）",
+      "bytes": 1389145,
+      "wallMs": 4299,
+      "completedAt": "2026-12-30T07:13:55.190Z",
+      "serverRunMs": 4100
+    },
+    {
+      "id": "tex-idlemine-gem-lava",
+      "ok": true,
+      "out": "apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-lava.png",
+      "seed": 9381,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/idle-mine3d/comfy/workflows/z-image-idlemine.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "熔岩主题矿石特写（UI / 主题卡）",
+      "bytes": 1204541,
+      "wallMs": 4297,
+      "completedAt": "2026-12-30T07:13:59.487Z",
+      "serverRunMs": 4122
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "apps/idle-mine3d/public/assets/textures/icon-master.png",
+      "seed": 9391,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/idle-mine3d/comfy/workflows/z-image-idlemine.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母版",
+      "bytes": 1098687,
+      "wallMs": 4287,
+      "completedAt": "2026-12-30T07:14:03.776Z",
+      "serverRunMs": 4114
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "apps/idle-mine3d/public/assets/textures/splash-portrait.png",
+      "seed": 9401,
+      "width": 1024,
+      "height": 1536,
+      "workflow": "assets-src/idle-mine3d/comfy/workflows/z-image-idlemine.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "竖屏启动屏",
+      "bytes": 2034744,
+      "wallMs": 6317,
+      "completedAt": "2026-12-30T07:14:10.093Z",
+      "serverRunMs": 6150
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "apps/idle-mine3d/public/assets/textures/splash-landscape.png",
+      "seed": 9411,
+      "width": 1536,
+      "height": 1024,
+      "workflow": "assets-src/idle-mine3d/comfy/workflows/z-image-idlemine.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "横屏启动屏",
+      "bytes": 2157640,
+      "wallMs": 6306,
+      "completedAt": "2026-12-30T07:14:16.400Z",
+      "serverRunMs": 6123
+    }
+  ]
+}

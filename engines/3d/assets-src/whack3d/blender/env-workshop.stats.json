@@ -1,0 +1,104 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\blender\\env-workshop.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\whack3d\\public\\assets\\models\\env-workshop.glb",
+  "bytes": 541780,
+  "elapsedMs": 363.8,
+  "scene": "WK_env-workshop",
+  "objectCount": 8,
+  "objectsByType": {
+    "MESH": 8
+  },
+  "meshes": [
+    {
+      "name": "WorkshopTop",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "WorkshopWoodTex"
+      ]
+    },
+    {
+      "name": "ShopSteel_grp",
+      "vertices": 892,
+      "triangles": 1740,
+      "materials": [
+        "ShopSteel"
+      ]
+    },
+    {
+      "name": "ShopDark_grp",
+      "vertices": 208,
+      "triangles": 400,
+      "materials": [
+        "ShopDark"
+      ]
+    },
+    {
+      "name": "ShopBrass_grp",
+      "vertices": 554,
+      "triangles": 1008,
+      "materials": [
+        "ShopBrass"
+      ]
+    },
+    {
+      "name": "PegBoard",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShopPeg"
+      ]
+    },
+    {
+      "name": "ShopWood_grp",
+      "vertices": 336,
+      "triangles": 648,
+      "materials": [
+        "ShopWood"
+      ]
+    },
+    {
+      "name": "ShopRed_grp",
+      "vertices": 228,
+      "triangles": 436,
+      "materials": [
+        "ShopRed"
+      ]
+    },
+    {
+      "name": "TowerLamp",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "ShopGlow"
+      ]
+    }
+  ],
+  "totalVertices": 2412,
+  "totalTriangles": 4608,
+  "materials": [
+    "ShopBrass",
+    "ShopDark",
+    "ShopGlow",
+    "ShopPeg",
+    "ShopRed",
+    "ShopSteel",
+    "ShopWood",
+    "WorkshopWoodTex"
+  ],
+  "images": [
+    "tex-workshop-wood-normal.jpg",
+    "tex-workshop-wood.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

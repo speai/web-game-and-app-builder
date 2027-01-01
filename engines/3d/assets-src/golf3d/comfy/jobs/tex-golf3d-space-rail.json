@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "1aefd1a3-a271-44e5-9404-1805f5851221",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 7213,
+  "promptText": "正方形四方连续平铺材质贴图：未来太空站护栏的哑光黑碳纤维编织面板与深枪灰阳极氧化铝金属饰面，规则细密的碳纤维斜纹，接缝处有极细的冷青色发光线条若隐若现，无文字无标志，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：未来太空站护栏的哑光黑碳纤维编织面板与深枪灰阳极氧化铝金属饰面，规则细密的碳纤维斜纹，接缝处有极细的冷青色发光线条若隐若现，无文字无标志，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 7213
+    },
+    "10": {
+      "filename_prefix": "games3d/golf3d/tex-space-rail"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-space-rail_00001_.png",
+    "subfolder": "games3d\\golf3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\textures\\tex-golf3d-space-rail.png",
+  "bytes": 1473388,
+  "queueWaitAndRunMs": 4114,
+  "polls": 5,
+  "totalMs": 4194,
+  "wallMs": 4267,
+  "statsFile": null
+}

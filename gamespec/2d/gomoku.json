@@ -1,0 +1,434 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:gomoku",
+  "engine": "2d",
+  "slug": "gomoku",
+  "title": "五子棋",
+  "titleEn": "Gomoku",
+  "category": {
+    "id": "board",
+    "label": "棋类对弈"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.237Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "经典五子棋人机对战：三档 AI 从轻松到大师，可选先手后手，支持悔棋。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1203300
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:cube-turn:bgm-wood（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:gomoku:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id gomoku · 内核 kernel-gomoku · 3 项可调玩法 · 特性：13×13 / 15×15 棋盘 / 轻松 / 标准 / 大师三档 AI / 先手后手可选 · 悔棋",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:gomoku:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/grid-gomoku/game.config.json",
+          "bytes": 527,
+          "sha256": "bc67cbbea7cf0f28e53e979a314210df8f5e629ec05cc29eb47b7db8bb43a841"
+        },
+        {
+          "path": "engines/2d/apps/grid-gomoku/package.json",
+          "bytes": 367,
+          "sha256": "0805751ecfa3956a5c7e6aec1466075c775eee2003e993e9f11f2a3098da5989"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 grid-gomoku · 默认主题 cream · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/grid-gomoku/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:gomoku:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-gomoku",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-gomoku/src/index.ts",
+          "bytes": 390,
+          "sha256": "7cef7f485b72e29e562954e25c7b13dd57d0d507a52520b76d53c4ec50064bb3"
+        },
+        {
+          "path": "engines/2d/packages/kernel-gomoku/src/kernel.ts",
+          "bytes": 11672,
+          "sha256": "93481cb0209b5aa9cc788360b4f87c876df8292f1f84fc3c9e2d21bf094cdfa5"
+        },
+        {
+          "path": "engines/2d/packages/kernel-gomoku/src/types.ts",
+          "bytes": 1440,
+          "sha256": "2618977f4308b3744e6cc2bfa96f2089b30ac6e7fe23b74b440a352c353c1342"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "3 个源文件 · 单测 1 个文件 / 218 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-gomoku/test/kernel-gomoku.test.ts"
+      ]
+    },
+    {
+      "id": "2d:gomoku:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/grid-gomoku/index.html",
+          "bytes": 911,
+          "sha256": "a858d747356f5c4084e16ba7773f1f6ca592e9d38cdd42d6ec8d7830d4f75d6c"
+        },
+        {
+          "path": "engines/2d/apps/grid-gomoku/src/boot.ts",
+          "bytes": 6760,
+          "sha256": "099472886c430abbd3a581f16b626b0e339beb26046a5321bd7f4f8feb736a66"
+        },
+        {
+          "path": "engines/2d/apps/grid-gomoku/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/grid-gomoku/src/main.ts",
+          "bytes": 588,
+          "sha256": "031e441dc45e6408f0bf84d71de08e2a747a31a753d171d8fec0998d84061fd9"
+        },
+        {
+          "path": "engines/2d/apps/grid-gomoku/src/runtime.ts",
+          "bytes": 2721,
+          "sha256": "42d6184de0b96c86b78d1f3e2fb482a19a95068593843fb38b60799d959bd63a"
+        },
+        {
+          "path": "engines/2d/apps/grid-gomoku/src/shell.ts",
+          "bytes": 1895,
+          "sha256": "ff68ef7e8e94faf098a1ec86e6d23874e177f73d516f9a46f5a8c11ba535ad73"
+        },
+        {
+          "path": "engines/2d/apps/grid-gomoku/src/style.css",
+          "bytes": 3298,
+          "sha256": "03396adcaf589f22bd62fbafbb743195c3646cc4ba54c3905d5debc079d89d49"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/grid-gomoku@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/grid-gomoku/package.json"
+      ]
+    },
+    {
+      "id": "2d:gomoku:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/gomoku.js",
+          "bytes": 63222,
+          "sha256": "54683660b423d1a4cfcb65f2403b217628afd850bffb6652e45e9e99e95a0ee4"
+        },
+        {
+          "path": "engines/2d/examples/gomoku-cream-13-easy.html",
+          "bytes": 65216,
+          "sha256": "46a10db4549d3590e76694c35574e1cb3c407ccdecf2c4a81953034afcfe17ee"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 61.7 KB · 示例 63.7 KB（gomoku-cream-13-easy.html）",
+      "evidence": [
+        "engines/2d/examples/gomoku-cream-13-easy.html"
+      ]
+    },
+    {
+      "id": "2d:gomoku:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静。画面元素：木纹、玉石棋子与细腻织物纹理的抽象静物，暖光斜照，典雅安静，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20261435,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/gomoku/keyart.webp",
+          "bytes": 35072,
+          "sha256": "174d49a5ee103479945f06db06818f798deeb3188380ba8a7b7e2e9dcd2b6180"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（34.3 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/gomoku/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:gomoku:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:cube-turn:bgm-wood）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Cozy acoustic folk-jazz for a wooden puzzle workshop， warm marimba melody， plucked nylon guitar， soft upright bass， light shaker and cajon， friendly handcrafted atmosphere， natural warm mix， gentle steady groove， seamless loop. BPM 96. Key C major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123105,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/bgm/bgm-wood.mp3",
+          "bytes": 1161408,
+          "sha256": "0bb4a6cfcef989da24748409d114c44de178569426427e77a78eebcf3f686787"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:cube-turn:bgm-wood（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；源曲循环首尾能量差 ≤6 dB 且码率达标，2D 运行时直接内联源文件；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/cube-turn/public/assets/audio/bgm/bgm-wood.mp3"
+      ]
+    },
+    {
+      "id": "2d:gomoku:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：温润木质纹理与玉石细纹叠加的典雅底纹，胡桃木与暖米色，细腻织物感，低对比度。细木纹与规则菱形暗纹平铺，玉石微光点缀，四边连续，整体均匀。低对比度、柔和均匀、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20281629,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/gomoku/texture.webp",
+          "bytes": 6820,
+          "sha256": "c2189d5d17aa210ff93a8b28b8fbb79b46b9fee8c388a0d1ba0a38b70f7ebc5c"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（6.7 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/gomoku/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 218 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-gomoku/test/kernel-gomoku.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "gomoku-cream-13-easy.html 存在 · 65,216 B · sha256 46a10db4549d…",
+      "evidence": "engines/2d/examples/gomoku-cream-13-easy.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=gomoku 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/grid-gomoku/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-gomoku/test/kernel-gomoku.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/gomoku.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/gomoku-cream-13-easy.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

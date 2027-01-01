@@ -1,0 +1,427 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:quiz-chain",
+  "engine": "2d",
+  "slug": "quiz-chain",
+  "title": "成语接龙",
+  "titleEn": "Idiom Chain",
+  "category": {
+    "id": "quiz",
+    "label": "问答知识"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.420Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "三套自拟常见成语串，每套 10 条首尾相接。看当前成语，从四个候选中选出能接上末字的下一句；8 步，60/90 秒，连击加分。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1222609
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:rogue3d:bgm-library-secrets（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:quiz-chain:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id quiz-chain · 内核 kernel-quiz-chain · 2 项可调玩法 · 特性：三套原创词串 × 每套 10 条首尾相接 / 四选一作答 · 答错排除选项 · 8 步一局 / 60 / 90 秒限时 · 连击倍率加分 · 最高分保存",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:quiz-chain:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/quiz-chain/game.config.json",
+          "bytes": 593,
+          "sha256": "886f32c5faef8caf39029f56cc0feae25412e3f169ba07cfcf478c210e129076"
+        },
+        {
+          "path": "engines/2d/apps/quiz-chain/package.json",
+          "bytes": 423,
+          "sha256": "a353ed403fa3c5eff57d35b502c3060b7ac1f651dc6ecc63ea15c255b29bdb48"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 quiz-chain · 默认主题 cream · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/quiz-chain/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:quiz-chain:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-quiz-chain",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-quiz-chain/src/index.ts",
+          "bytes": 7726,
+          "sha256": "500d4b01e1e6af7d608fdce4f4207c3ec71fa0fafe9f5afbcc9696667aa993ca"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 152 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-quiz-chain/test/quiz-chain.test.ts"
+      ]
+    },
+    {
+      "id": "2d:quiz-chain:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/quiz-chain/index.html",
+          "bytes": 901,
+          "sha256": "1bee8178dd91265c1d4f66e322b0ef836853fb156a64022df81fdd0cb9727e21"
+        },
+        {
+          "path": "engines/2d/apps/quiz-chain/src/boot.ts",
+          "bytes": 11689,
+          "sha256": "f3a2f10b21ea9a33992c519670cc8fe2226ad476d0bce24f8c7773424fb30620"
+        },
+        {
+          "path": "engines/2d/apps/quiz-chain/src/main.ts",
+          "bytes": 609,
+          "sha256": "2676c78721f0273ca54895ab22142c498c0cb9d4018415978dc27f1e143684a2"
+        },
+        {
+          "path": "engines/2d/apps/quiz-chain/src/runtime.ts",
+          "bytes": 2696,
+          "sha256": "1b6ce1c3ecece433e00a361d54fb4994a25cd24744150bc31fb044d4ea8dc3c6"
+        },
+        {
+          "path": "engines/2d/apps/quiz-chain/src/shell.ts",
+          "bytes": 2939,
+          "sha256": "63deb85d376117022b301dcd591eba41f69e36ba94a3ccf65e1041194202e473"
+        },
+        {
+          "path": "engines/2d/apps/quiz-chain/src/style.css",
+          "bytes": 5962,
+          "sha256": "a87c3169e03d10f1711e1a657d8714e0d3f3fcd1e24888ce10bcb27d2a6131f7"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "5 个源文件（@games/quiz-chain@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/quiz-chain/package.json"
+      ]
+    },
+    {
+      "id": "2d:quiz-chain:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/quiz-chain.js",
+          "bytes": 67983,
+          "sha256": "6d6a49ec05fd9ecf24efe21afbffd7f751b7041c5958aaceae95e6b316a36ef7"
+        },
+        {
+          "path": "engines/2d/examples/quiz-chain-cream-seasons-90.html",
+          "bytes": 70154,
+          "sha256": "5993451a676d45985e19cae387d51e64f8453b7885ed3152d2e2eba57189ce81"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 66.4 KB · 示例 68.5 KB（quiz-chain-cream-seasons-90.html）",
+      "evidence": [
+        "engines/2d/examples/quiz-chain-cream-seasons-90.html"
+      ]
+    },
+    {
+      "id": "2d:quiz-chain:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20262710,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/quiz-chain/keyart.webp",
+          "bytes": 52368,
+          "sha256": "6d35401102755dd148c5cc84df789b8dbdf1b4f87f3a4af2ae16180dd1c570d1"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（51.1 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/quiz-chain/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:quiz-chain:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:rogue3d:bgm-library-secrets）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Arcane library mystery， plucked harpsichord， pizzicato upright bass， mysterious celesta and glockenspiel， soft ticking percussion， curious stealthy dungeon exploration， detailed intimate mix， seamless loop. BPM 96. Key E minor. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123155,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/bgm-library-secrets.mp3",
+          "bytes": 1161415,
+          "sha256": "e0f3090bf196c46988915b2ecc911cd6e3d3db43fffbdd6c1027bec8250c54dc"
+        },
+        {
+          "path": "library/2d/bgm-loops/rogue3d__bgm-library-secrets.mp3",
+          "bytes": 1062364,
+          "sha256": "fdef6b4e767e726cb5d0e48e42b523fd0832d5c47a5ec4bcb625cbfbf7be7eb4",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.35s–55.35s，2s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:rogue3d:bgm-library-secrets（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.35s–55.35s + 2s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1037.5 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/rogue3d/public/assets/audio/bgm-library-secrets.mp3",
+        "library/2d/bgm-loops/rogue3d__bgm-library-secrets.mp3"
+      ]
+    },
+    {
+      "id": "2d:quiz-chain:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：明亮纸感底纹，浅米色纸面上清晰的淡蓝横线、小星芒与彩色铅笔短线组成规则重复图案，色彩柔和清晰可辨。淡淡的横线纸纹、细小星芒与铅笔短线平铺，四边连续，整体均匀。平铺单元大小均匀、重复节奏清晰可见，色彩明快但不过分抢眼、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20292758,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/quiz-chain/texture.webp",
+          "bytes": 8826,
+          "sha256": "ad2fc631176723d5ad47f92a30248e306ec719fc6e37e91a34ae83121e20fc0d"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（8.6 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/quiz-chain/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 152 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-quiz-chain/test/quiz-chain.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "quiz-chain-cream-seasons-90.html 存在 · 70,154 B · sha256 5993451a676d…",
+      "evidence": "engines/2d/examples/quiz-chain-cream-seasons-90.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=quiz-chain 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/quiz-chain/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-quiz-chain/test/quiz-chain.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/quiz-chain.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/quiz-chain-cream-seasons-90.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

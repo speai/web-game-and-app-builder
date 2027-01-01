@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "dbe7fff2-7c00-438a-91db-737500b599a8",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 8231,
+  "promptText": "横构图赛博朋克合成波日落城市主视觉：巨大的橙粉色条纹落日悬在城市天际线后方，深紫色高楼剪影与点点霓虹窗灯，高架光轨横跨天空，两侧棕榈树剪影，湿润地面映出霓虹倒影，橙粉与紫蓝色强烈对比，构图对称震撼，复古未来主义电影级渲染，画面干净无人物无文字无标志，高端游戏主视觉，超精细。",
+  "overrides": {
+    "5": {
+      "text": "横构图赛博朋克合成波日落城市主视觉：巨大的橙粉色条纹落日悬在城市天际线后方，深紫色高楼剪影与点点霓虹窗灯，高架光轨横跨天空，两侧棕榈树剪影，湿润地面映出霓虹倒影，橙粉与紫蓝色强烈对比，构图对称震撼，复古未来主义电影级渲染，画面干净无人物无文字无标志，高端游戏主视觉，超精细。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 8231
+    },
+    "10": {
+      "filename_prefix": "games3d/rhythm3d/art-cyber"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "art-cyber_00001_.png",
+    "subfolder": "games3d\\rhythm3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\textures\\tex-rhythm3d-art-cyber.png",
+  "bytes": 1072322,
+  "queueWaitAndRunMs": 4115,
+  "polls": 5,
+  "totalMs": 4160,
+  "wallMs": 4220,
+  "statsFile": null
+}

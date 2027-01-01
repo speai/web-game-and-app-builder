@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\blender\\bomb.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\whack3d\\public\\assets\\models\\bomb.glb",
+  "bytes": 63716,
+  "elapsedMs": 341.0,
+  "scene": "WK_bomb",
+  "objectCount": 4,
+  "objectsByType": {
+    "MESH": 4
+  },
+  "meshes": [
+    {
+      "name": "BombBody_grp",
+      "vertices": 346,
+      "triangles": 684,
+      "materials": [
+        "BombBody"
+      ]
+    },
+    {
+      "name": "BombBand_grp",
+      "vertices": 240,
+      "triangles": 476,
+      "materials": [
+        "BombBand"
+      ]
+    },
+    {
+      "name": "BombGlow_grp",
+      "vertices": 154,
+      "triangles": 296,
+      "materials": [
+        "BombGlow"
+      ]
+    },
+    {
+      "name": "HoleRim_grp",
+      "vertices": 124,
+      "triangles": 240,
+      "materials": [
+        "HoleRim"
+      ]
+    }
+  ],
+  "totalVertices": 864,
+  "totalTriangles": 1696,
+  "materials": [
+    "BombBand",
+    "BombBody",
+    "BombGlow",
+    "HoleRim"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

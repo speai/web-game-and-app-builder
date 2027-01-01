@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\fireplace.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\fireplace.glb",
+  "bytes": 152956,
+  "elapsedMs": 346.9,
+  "scene": "s3_fireplace",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "FireplaceMesh",
+      "vertices": 1954,
+      "triangles": 3812,
+      "materials": [
+        "FireplaceStone",
+        "FireplaceOak",
+        "FireplaceSoot",
+        "FireplaceLog",
+        "FireplaceFlame",
+        "FireplaceFlameHot",
+        "FireplaceCandle",
+        "FireplaceBrass",
+        "FireplaceJug"
+      ]
+    }
+  ],
+  "totalVertices": 1954,
+  "totalTriangles": 3812,
+  "materials": [
+    "FireplaceBrass",
+    "FireplaceCandle",
+    "FireplaceFlame",
+    "FireplaceFlameHot",
+    "FireplaceJug",
+    "FireplaceLog",
+    "FireplaceOak",
+    "FireplaceSoot",
+    "FireplaceStone"
+  ],
+  "images": [
+    "tex-sokoban3d-stone-hearth-normal.jpg",
+    "tex-sokoban3d-stone-hearth.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

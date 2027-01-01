@@ -1,0 +1,69 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\bookshelf.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\bookshelf.glb",
+  "bytes": 385528,
+  "elapsedMs": 354.5,
+  "scene": "s3_bookshelf",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "BookshelfMesh",
+      "vertices": 2904,
+      "triangles": 5600,
+      "materials": [
+        "ShelfFrame",
+        "ShelfBack",
+        "ShelfWood",
+        "Book1",
+        "Book0",
+        "Book5",
+        "Book2",
+        "Book3",
+        "Book7",
+        "Book8",
+        "Book4",
+        "Book6",
+        "GlobeSea",
+        "GlobeLand",
+        "ShelfGold"
+      ]
+    }
+  ],
+  "totalVertices": 2904,
+  "totalTriangles": 5600,
+  "materials": [
+    "Book0",
+    "Book1",
+    "Book2",
+    "Book3",
+    "Book4",
+    "Book5",
+    "Book6",
+    "Book7",
+    "Book8",
+    "GlobeLand",
+    "GlobeSea",
+    "ShelfBack",
+    "ShelfFrame",
+    "ShelfGold",
+    "ShelfWood"
+  ],
+  "images": [
+    "tex-sokoban3d-wood-planks-normal.jpg",
+    "tex-sokoban3d-wood-planks.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

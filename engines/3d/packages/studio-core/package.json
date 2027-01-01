@@ -1,0 +1,21 @@
+{
+  "name": "@games3d/studio-core",
+  "version": "0.12.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "license": "MIT",
+  "description": "Studio 模板契约 / 配置编解码 / 白标主题 / 导出内核（零依赖纯 TS，浏览器与 Node 共用）",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./export": {
+      "types": "./dist/export-entry.d.ts",
+      "import": "./dist/export-entry.js"
+    }
+  }
+}

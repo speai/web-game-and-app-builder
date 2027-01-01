@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "8b1cd463-bc9e-47b1-9578-90661911d82d",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6202,
+  "promptText": "正方形四方连续平铺材质贴图：赛博朋克霓虹台球俱乐部的电光宝蓝色台呢羊毛布，细密绒面纤维织纹，深蓝底色中透出微妙的青紫冷调光泽，完全素色无图案无文字，平面正交微距俯拍，光照均匀柔和，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：赛博朋克霓虹台球俱乐部的电光宝蓝色台呢羊毛布，细密绒面纤维织纹，深蓝底色中透出微妙的青紫冷调光泽，完全素色无图案无文字，平面正交微距俯拍，光照均匀柔和，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 6202
+    },
+    "10": {
+      "filename_prefix": "games3d/pool3d/tex-neon-cloth"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-neon-cloth_00001_.png",
+    "subfolder": "games3d\\pool3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\pool3d\\public\\assets\\textures\\tex-pool3d-neon-cloth.png",
+  "bytes": 2088393,
+  "queueWaitAndRunMs": 4098,
+  "polls": 5,
+  "totalMs": 4156,
+  "wallMs": 4219,
+  "statsFile": null
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "02005a49-f77b-4651-9819-976fd064c2fb",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9401,
+  "promptText": "竖屏游戏启动画面：可爱Q版卡通矿工在发光水晶矿洞中举起矿镐，身旁是装满矿石的矿车和矿车轨道，巨大紫蓝水晶簇，暖色矿灯点缀，电影级冷暖对比光影，3D渲染质感，竖构图，高完成度，无文字。",
+  "overrides": {
+    "5": {
+      "text": "竖屏游戏启动画面：可爱Q版卡通矿工在发光水晶矿洞中举起矿镐，身旁是装满矿石的矿车和矿车轨道，巨大紫蓝水晶簇，暖色矿灯点缀，电影级冷暖对比光影，3D渲染质感，竖构图，高完成度，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1536
+    },
+    "8": {
+      "seed": 9401
+    },
+    "10": {
+      "filename_prefix": "games3d/idlemine/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "games3d\\idlemine",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\textures\\splash-portrait.png",
+  "bytes": 2034744,
+  "queueWaitAndRunMs": 6150,
+  "polls": 7,
+  "totalMs": 6191,
+  "wallMs": 6256,
+  "statsFile": null
+}

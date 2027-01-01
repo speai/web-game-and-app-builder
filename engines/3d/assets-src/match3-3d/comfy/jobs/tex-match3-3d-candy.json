@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "acf5db68-ea1d-4f7f-81c8-4ba070b4f96f",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3501,
+  "promptText": "正方形无缝平铺游戏材质贴图：糖果庭院的奶油粉色软糖大理石底纹，柔和的草莓粉与奶油白斜向条纹，撒着细小的彩色糖针与淡金色糖霜斑点，光泽柔和，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高级手绘质感 3D 消除游戏贴图，无文字。",
+  "overrides": {
+    "5": {
+      "text": "正方形无缝平铺游戏材质贴图：糖果庭院的奶油粉色软糖大理石底纹，柔和的草莓粉与奶油白斜向条纹，撒着细小的彩色糖针与淡金色糖霜斑点，光泽柔和，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高级手绘质感 3D 消除游戏贴图，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3501
+    },
+    "10": {
+      "filename_prefix": "games3d/match3-3d/gem-candy-tray"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "gem-candy-tray_00002_.png",
+    "subfolder": "games3d\\match3-3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\match3-3d\\public\\assets\\textures\\tex-match3-3d-candy.png",
+  "bytes": 1066512,
+  "queueWaitAndRunMs": 4089,
+  "polls": 5,
+  "totalMs": 4146,
+  "wallMs": 4207,
+  "statsFile": null
+}

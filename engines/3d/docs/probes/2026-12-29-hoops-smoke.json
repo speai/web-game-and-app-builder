@@ -1,0 +1,397 @@
+{
+  "generatedAt": "2026-12-29T04:06:01.656Z",
+  "suite": "hoops-smoke",
+  "version": "0.17.1",
+  "browser": "Edg/159.0.4402.78",
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "dpr": 2
+  },
+  "loadMs": 527,
+  "ok": true,
+  "passed": 33,
+  "total": 33,
+  "stage": {
+    "quality": "ultra",
+    "calls": 48,
+    "triangles": 20731,
+    "geometries": 30,
+    "textures": 28,
+    "postfx": true,
+    "flags": {
+      "ssao": true,
+      "bloom": true,
+      "smaa": true
+    },
+    "dpr": 2
+  },
+  "frame": {
+    "ok": true,
+    "safe": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 844
+    },
+    "box": {
+      "minX": 35.51691959573099,
+      "minY": 172.1964075738411,
+      "maxX": 354.483080404269,
+      "maxY": 667.3444327428566
+    },
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "distance": 16.78233206207269
+  },
+  "scene": {
+    "court": 0,
+    "courtTarget": 0,
+    "courtMix": 1,
+    "hoopX": 0,
+    "ballPhase": "ready",
+    "guideDots": 0,
+    "netKick": 0,
+    "wheelSpin": 1.057576666666667,
+    "pulse": 0,
+    "golden": false,
+    "envsVisible": 1,
+    "distance": 16.78233206207269,
+    "aiming": false,
+    "qualityKey": "ultra"
+  },
+  "quality": {
+    "ultra": {
+      "dataset": "ultra",
+      "quality": "ultra",
+      "dpr": 2,
+      "postfx": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "passes": 7,
+      "calls": 48,
+      "triangles": 20731
+    },
+    "high": {
+      "dataset": "high",
+      "quality": "high",
+      "dpr": 1.5,
+      "postfx": true,
+      "flags": {
+        "ssao": false,
+        "bloom": true,
+        "smaa": true
+      },
+      "passes": 7,
+      "calls": 47,
+      "triangles": 20730
+    },
+    "smooth": {
+      "dataset": "smooth",
+      "quality": "smooth",
+      "dpr": 1,
+      "postfx": false,
+      "flags": {
+        "ssao": false,
+        "bloom": false,
+        "smaa": false
+      },
+      "passes": 0,
+      "calls": 29,
+      "triangles": 20712
+    }
+  },
+  "courts": [
+    {
+      "c": 0,
+      "court": 0,
+      "courtTarget": 0,
+      "courtMix": 1,
+      "wheelSpin": 6.059533333333258,
+      "envsVisible": 1,
+      "calls": 48,
+      "triangles": 20731,
+      "ok": true,
+      "dbg": {
+        "mode": "classic",
+        "phase": "playing",
+        "score": 0,
+        "shots": 0,
+        "combo": 0,
+        "lives": 0,
+        "golden": false,
+        "appPhase": "playing",
+        "appMode": "classic"
+      },
+      "wheelSpinLater": 6.118207333333256
+    },
+    {
+      "c": 1,
+      "court": 1,
+      "courtTarget": 1,
+      "courtMix": 1,
+      "wheelSpin": 6.264859333333251,
+      "envsVisible": 1,
+      "calls": 61,
+      "triangles": 28115,
+      "ok": true,
+      "dbg": {
+        "mode": "classic",
+        "phase": "playing",
+        "score": 0,
+        "shots": 0,
+        "combo": 0,
+        "lives": 0,
+        "golden": false,
+        "appPhase": "playing",
+        "appMode": "classic"
+      },
+      "wheelSpinLater": 6.323511333333248
+    },
+    {
+      "c": 2,
+      "court": 2,
+      "courtTarget": 2,
+      "courtMix": 1,
+      "wheelSpin": 6.473837333333254,
+      "envsVisible": 1,
+      "calls": 56,
+      "triangles": 20975,
+      "ok": true,
+      "dbg": {
+        "mode": "classic",
+        "phase": "playing",
+        "score": 0,
+        "shots": 0,
+        "combo": 0,
+        "lives": 0,
+        "golden": false,
+        "appPhase": "playing",
+        "appMode": "classic"
+      },
+      "wheelSpinLater": 6.532489333333259
+    }
+  ],
+  "shots": [
+    "docs/probes/2026-12-29-hoops-smoke-menu.png",
+    "docs/probes/2026-12-29-hoops-smoke-play.png",
+    "docs/probes/2026-12-29-hoops-smoke-aim.png",
+    "docs/probes/2026-12-29-hoops-smoke-result.png",
+    "docs/probes/2026-12-29-hoops-smoke-court-0.png",
+    "docs/probes/2026-12-29-hoops-smoke-court-1.png",
+    "docs/probes/2026-12-29-hoops-smoke-court-2.png"
+  ],
+  "checks": [
+    {
+      "id": "boot",
+      "name": "启动就绪：__hoops.ready && phase=menu && 版本一致 && errors 为空",
+      "ok": true,
+      "detail": "version=0.17.1 loadMs=527 manifestOk=1 quality=ultra"
+    },
+    {
+      "id": "boot",
+      "name": "启动屏移除 / 7 个 GLB 与 3 场景加载完成（envsVisible=1、篮筐 / 篮球 / 光环就位）",
+      "ok": true,
+      "detail": "bootGone=true envsVisible=1 dist=16.78 calls=48"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单 UI：标题 + 标语 + 三张模式卡 + 玩法/设置入口 + 无 i18n 键名泄漏",
+      "ok": true,
+      "detail": "title=\"投篮机\" kicker=\"HOOP SHOT · 三连场 · 真实弹道\" modes=3 tools=2 leak=false"
+    },
+    {
+      "id": "menu",
+      "name": "菜单取景：vfit=ok（篮筐 + 抛物线顶点 + 近远出手点全部落在安全区）",
+      "ok": true,
+      "detail": "vfit=ok box={\"minX\":26.446370661139216,\"minY\":173.18003457628063,\"maxX\":345.3450156273104,\"maxY\":668.59648771474} dist=16.78"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单背景自动演示：真实内核状态在跑（playing、计时推进）",
+      "ok": true,
+      "detail": "{\"phase\":\"playing\",\"court\":0,\"score\":0,\"elapsedMs\":1350.0000000000005}"
+    },
+    {
+      "id": "sheet",
+      "name": "设置面板：可打开、标题非空、面板高度 > 200px、画质 4 档 + 语言 2 档按钮",
+      "ok": true,
+      "detail": "{\"open\":true,\"title\":\"设置\",\"h\":645,\"qualityBtns\":4,\"langBtns\":2}"
+    },
+    {
+      "id": "sheet",
+      "name": "设置面板：可关闭（sheet 与卡片均隐藏）",
+      "ok": true,
+      "detail": "closed=true"
+    },
+    {
+      "id": "sheet",
+      "name": "玩法面板：可打开、要点列表 ≥ 5 条",
+      "ok": true,
+      "detail": "{\"open\":true,\"title\":\"怎么玩\",\"items\":5}"
+    },
+    {
+      "id": "i18n",
+      "name": "中英文切换：菜单标题 / 模式卡与 HTML lang 同步切换",
+      "ok": true,
+      "detail": "{\"en\":{\"lang\":\"en\",\"title\":\"HOOP SHOT\",\"card\":\"Classic 60s\"},\"zh\":{\"lang\":\"zh-CN\",\"title\":\"投篮机\"}}"
+    },
+    {
+      "id": "classic",
+      "name": "经典 60 秒开局：真实按钮触发倒计时 → 进入游玩（60s、动态篮筐模式开启、HUD 显示、GO 字样按时收起）",
+      "ok": true,
+      "detail": "from=countdown timeLeft=59233ms moving=true hud=true cdHidden=true"
+    },
+    {
+      "id": "render",
+      "name": "画质 ultra：SSAO + Bloom + SMAA 后处理链生效，draw calls ≤140 / 三角面 ≤320k",
+      "ok": true,
+      "detail": "{\"quality\":\"ultra\",\"calls\":48,\"triangles\":20731,\"geometries\":30,\"textures\":28,\"postfx\":true,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"dpr\":2}"
+    },
+    {
+      "id": "frame",
+      "name": "游玩取景 vfit=ok：篮筐全宽 + 抛物线顶点 + 近远出手点投影包围盒在安全区内",
+      "ok": true,
+      "detail": "box={\"minX\":35.51691959573099,\"minY\":172.1964075738411,\"maxX\":354.483080404269,\"maxY\":667.3444327428566} dist=16.78"
+    },
+    {
+      "id": "aim",
+      "name": "瞄准引导：aimTo 显示 12 枚抛物线光点（场景 guideCount 与 shotInfo 一致），出手点光环与篮筐均在屏内",
+      "ok": true,
+      "detail": "{\"dots\":12,\"guideDots\":12,\"spot\":{\"x\":195,\"y\":596.5028098419925,\"visible\":true},\"hoop\":{\"x\":195,\"y\":332.5860516851594,\"visible\":true}}"
+    },
+    {
+      "id": "shoot",
+      "name": "松手出手：进入飞行（真实抛体位置 y > 出手高度、屏幕投影可见、引导点收起）",
+      "ok": true,
+      "detail": "{\"fired\":true,\"phase\":\"flying\",\"y\":2.3664908053027336,\"x\":0,\"z\":0.041184728316905256,\"visible\":true,\"dots\":0}"
+    },
+    {
+      "id": "classic",
+      "name": "自动托管：逐球全空心得分、连中 ≥ 3、倍率 ×2/×3 与 HUD / dataset 同步",
+      "ok": true,
+      "detail": "score=27 hits=4 swishes=4 combo=4 mult=2/2 hud=27 comboUi=\"×2\" "
+    },
+    {
+      "id": "classic",
+      "name": "动态篮筐（第 3 球起）：内核 hoopX 偏离中线且 3D 篮筐组同步跟随",
+      "ok": true,
+      "detail": "hoopX=-0.034 sceneHoopX=-0.034"
+    },
+    {
+      "id": "audio",
+      "name": "音频解锁：上下文 running、BGM 已播放（bgm-street-neon）、未静音",
+      "ok": true,
+      "detail": "{\"unlocked\":true,\"muted\":false,\"musicVolume\":0.7,\"sfxVolume\":0.8,\"effectiveMusicVolume\":0.7,\"effectiveSfxVolume\":0.8,\"duck\":0,\"currentMusic\":\"bgm-street-neon\",\"backgroundPaused\":false}"
+    },
+    {
+      "id": "result",
+      "name": "时间到结算：result 面板打开、分数与得分一致、新纪录写入 bests.classic、星级 / 下一星差距口径一致、aria-live 播报",
+      "ok": true,
+      "detail": "{\"score\":27,\"best\":27,\"stars\":0,\"nextStar\":33,\"title\":\"时间到！\",\"live\":\"本局结束，得分 27 分，最高连中 4\"}"
+    },
+    {
+      "id": "streak",
+      "name": "连中挑战开局：mode=streak、3 条命、90 秒、HUD 生命心形显示",
+      "ok": true,
+      "detail": "{\"mode\":\"streak\",\"phase\":\"playing\",\"lives\":3,\"maxLives\":3,\"timeLimitMs\":90000,\"dsLives\":\"3\",\"livesHidden\":false}"
+    },
+    {
+      "id": "streak",
+      "name": "连中挑战可得分且不掉命；命尽结算（result=lives、面板打开、bests.streak 已写入）",
+      "ok": true,
+      "detail": "{\"play\":{\"phase\":\"playing\",\"score\":3,\"lives\":3},\"end\":{\"phase\":\"result\",\"resultAttr\":\"lives\",\"reason\":\"lives\",\"mode\":\"streak\",\"sheetOpen\":true,\"bests\":{\"classic\":{\"score\":27,\"stars\":0,\"combo\":4,\"plays\":1},\"streak\":{\"score\":3,\"stars\":0,\"combo\":1,\"plays\":1},\"daily\":{\"score\":0,\"stars\":0,\"combo\":0,\"plays\":0,\"dateKey\":\"\"}}}}"
+    },
+    {
+      "id": "daily",
+      "name": "每日挑战：mode=daily、45s、dateKey=今日且 dataset.date 同步、取景通过",
+      "ok": true,
+      "detail": "{\"dateKey\":\"2026-12-29\",\"seed\":1092888201,\"timeLimitMs\":45000}"
+    },
+    {
+      "id": "daily",
+      "name": "每日挑战结算：得分 > 0、bests.daily.dateKey=今日且最高分已写入",
+      "ok": true,
+      "detail": "{\"score\":3,\"daily\":{\"score\":3,\"stars\":0,\"combo\":1,\"plays\":1,\"dateKey\":\"2026-12-29\"}}"
+    },
+    {
+      "id": "flow",
+      "name": "结算 → 主菜单：面板关闭、菜单可见、自动演示重新开始、取景 vfit=ok",
+      "ok": true,
+      "detail": "{\"phase\":\"menu\",\"menuVisible\":true,\"attract\":true,\"vfit\":\"ok\"}"
+    },
+    {
+      "id": "flow",
+      "name": "暂停：HUD 暂停键 → phase=paused、暂停面板打开、计时冻结",
+      "ok": true,
+      "detail": "timeLeft 59700.0→59700.0 frozen=true phase=paused"
+    },
+    {
+      "id": "flow",
+      "name": "暂停 → 设置 → 关闭设置返回暂停面板（不丢失暂停态）",
+      "ok": true,
+      "detail": "settings=true backPause=true"
+    },
+    {
+      "id": "flow",
+      "name": "继续按钮：回到游玩态",
+      "ok": true,
+      "detail": "resumed=true"
+    },
+    {
+      "id": "flow",
+      "name": "再来一局：结算面板重试按钮 → 新一局（分数清零、同模式、结算面板关闭）；暂停 → 返回主菜单",
+      "ok": true,
+      "detail": "{\"retriedPhase\":\"countdown\",\"score\":0,\"mode\":\"classic\",\"hits\":0,\"shots\":0,\"sheetHidden\":true}"
+    },
+    {
+      "id": "quality",
+      "name": "画质三档切换：ultra(SSAO+Bloom+SMAA) / high(Bloom) / smooth(无后处理) + DPR 上限",
+      "ok": true,
+      "detail": "{\"ultra\":{\"dataset\":\"ultra\",\"quality\":\"ultra\",\"dpr\":2,\"postfx\":true,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"passes\":7,\"calls\":48,\"triangles\":20731},\"high\":{\"dataset\":\"high\",\"quality\":\"high\",\"dpr\":1.5,\"postfx\":true,\"flags\":{\"ssao\":false,\"bloom\":true,\"smaa\":true},\"passes\":7,\"calls\":47,\"triangles\":20730},\"smooth\":{\"dataset\":\"smooth\",\"quality\":\"smooth\",\"dpr\":1,\"postfx\":false,\"flags\":{\"ssao\":false,\"bloom\":false,\"smaa\":false},\"passes\":0,\"calls\":29,\"triangles\":20712}}"
+    },
+    {
+      "id": "court",
+      "name": "三场地切换（街头 → 游乐园 → 海滩）：立即生效、envsVisible=1、取景保持 ok、三角面各不相同",
+      "ok": true,
+      "detail": "[{\"c\":0,\"tri\":20731,\"calls\":48,\"ok\":true,\"dbg\":{\"mode\":\"classic\",\"phase\":\"playing\",\"score\":0,\"shots\":0,\"combo\":0,\"lives\":0,\"golden\":false,\"appPhase\":\"playing\",\"appMode\":\"classic\"}},{\"c\":1,\"tri\":28115,\"calls\":61,\"ok\":true,\"dbg\":{\"mode\":\"classic\",\"phase\":\"playing\",\"score\":0,\"shots\":0,\"combo\":0,\"lives\":0,\"golden\":false,\"appPhase\":\"playing\",\"appMode\":\"classic\"}},{\"c\":2,\"tri\":20975,\"calls\":56,\"ok\":true,\"dbg\":{\"mode\":\"classic\",\"phase\":\"playing\",\"score\":0,\"shots\":0,\"combo\":0,\"lives\":0,\"golden\":false,\"appPhase\":\"playing\",\"appMode\":\"classic\"}}]"
+    },
+    {
+      "id": "court",
+      "name": "游乐园摩天轮动态部件：Wheel 节点持续自转（wheelSpin 递增）",
+      "ok": true,
+      "detail": "spin 6.265 → 6.324"
+    },
+    {
+      "id": "runtime",
+      "name": "应用 errors 全程为空",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime",
+      "name": "触感调用已记录（hapticLog，受 WebView 支持度影响仅记录不报错）",
+      "ok": true,
+      "detail": "hapticCalls=34"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零网络失败",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"logErrors\":[],\"loadingFailed\":[],\"httpErrors\":[],\"allowed\":[]}"
+    }
+  ],
+  "page": {
+    "exceptions": [],
+    "consoleErrors": [],
+    "logErrors": [],
+    "loadingFailed": [],
+    "httpErrors": [],
+    "allowedConsole": []
+  }
+}

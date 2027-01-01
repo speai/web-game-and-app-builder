@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\blender\\bumper.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\models\\bumper.glb",
+  "bytes": 54468,
+  "elapsedMs": 573.6,
+  "scene": "Scene",
+  "objectCount": 5,
+  "objectsByType": {
+    "MESH": 5
+  },
+  "meshes": [
+    {
+      "name": "BumperBase",
+      "vertices": 168,
+      "triangles": 332,
+      "materials": [
+        "GolfAccent"
+      ]
+    },
+    {
+      "name": "BumperBody",
+      "vertices": 168,
+      "triangles": 332,
+      "materials": [
+        "GolfBumper"
+      ]
+    },
+    {
+      "name": "BumperBandLo",
+      "vertices": 224,
+      "triangles": 448,
+      "materials": [
+        "GolfRailTrim"
+      ]
+    },
+    {
+      "name": "BumperBandHi",
+      "vertices": 224,
+      "triangles": 448,
+      "materials": [
+        "GolfRailTrim"
+      ]
+    },
+    {
+      "name": "BumperCap",
+      "vertices": 266,
+      "triangles": 528,
+      "materials": [
+        "GolfAccent"
+      ]
+    }
+  ],
+  "totalVertices": 1050,
+  "totalTriangles": 2088,
+  "materials": [
+    "GolfAccent",
+    "GolfBumper",
+    "GolfRailTrim"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

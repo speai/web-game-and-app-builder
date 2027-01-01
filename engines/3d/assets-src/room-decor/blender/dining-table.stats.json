@@ -1,0 +1,115 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\dining-table.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\dining-table.glb",
+  "bytes": 43712,
+  "elapsedMs": 362.9,
+  "scene": "Scene",
+  "objectCount": 10,
+  "objectsByType": {
+    "MESH": 10
+  },
+  "meshes": [
+    {
+      "name": "Top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "Apron",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Runner",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Fabric"
+      ]
+    },
+    {
+      "name": "Leg-1-1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Leg-11",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Leg1-1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Leg11",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Bowl",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "BreadA",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "BookCream"
+      ]
+    },
+    {
+      "name": "BreadB",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "BookGold"
+      ]
+    }
+  ],
+  "totalVertices": 500,
+  "totalTriangles": 960,
+  "materials": [
+    "BookCream",
+    "BookGold",
+    "Fabric",
+    "Metal",
+    "Palette",
+    "Wood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

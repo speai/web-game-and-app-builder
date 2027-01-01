@@ -1,0 +1,88 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\blender\\snow-pine.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\models\\snow-pine.glb",
+  "bytes": 17288,
+  "elapsedMs": 381.9,
+  "scene": "Scene",
+  "objectCount": 7,
+  "objectsByType": {
+    "MESH": 7
+  },
+  "meshes": [
+    {
+      "name": "Trunk",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Bark"
+      ]
+    },
+    {
+      "name": "Tier0",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Pine"
+      ]
+    },
+    {
+      "name": "SnowCap0",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Snow"
+      ]
+    },
+    {
+      "name": "Tier1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Pine"
+      ]
+    },
+    {
+      "name": "SnowCap1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Snow"
+      ]
+    },
+    {
+      "name": "Tier2",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Pine"
+      ]
+    },
+    {
+      "name": "SnowCap2",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Snow"
+      ]
+    }
+  ],
+  "totalVertices": 164,
+  "totalTriangles": 300,
+  "materials": [
+    "Bark",
+    "Pine",
+    "Snow"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,1548 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\blender\\env-snow.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\models\\env-snow.glb",
+  "bytes": 487804,
+  "elapsedMs": 524.9,
+  "scene": "Scene",
+  "objectCount": 192,
+  "objectsByType": {
+    "MESH": 188,
+    "EMPTY": 4
+  },
+  "meshes": [
+    {
+      "name": "Snow_Top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvSnowTop"
+      ]
+    },
+    {
+      "name": "Snow_Rim",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvSnowRim"
+      ]
+    },
+    {
+      "name": "Snow_RockA",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvSnowRockA"
+      ]
+    },
+    {
+      "name": "Snow_RockB",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_RockC",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvSnowRockC"
+      ]
+    },
+    {
+      "name": "Snow_Drop0",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_Drop1",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "EnvSnowRockC"
+      ]
+    },
+    {
+      "name": "Snow_Drop2",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_Drop3",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "EnvSnowRockC"
+      ]
+    },
+    {
+      "name": "Snow_Drop4",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_Drop5",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "EnvSnowRockC"
+      ]
+    },
+    {
+      "name": "Snow_Drop6",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_Islet0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_IsletCap0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowTop"
+      ]
+    },
+    {
+      "name": "Snow_Islet1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_IsletCap1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowTop"
+      ]
+    },
+    {
+      "name": "Snow_Islet2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_IsletCap2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowTop"
+      ]
+    },
+    {
+      "name": "Snow_Islet3",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_IsletCap3",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowTop"
+      ]
+    },
+    {
+      "name": "Snow_Pine0_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowTrunk"
+      ]
+    },
+    {
+      "name": "Snow_Pine0_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine0_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine0_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine0_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine0_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine0_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine0_leaf3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine0_leafS3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine1_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowTrunk"
+      ]
+    },
+    {
+      "name": "Snow_Pine1_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine1_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine1_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine1_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine1_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine1_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine1_leaf3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine1_leafS3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine2_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowTrunk"
+      ]
+    },
+    {
+      "name": "Snow_Pine2_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine2_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine2_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine2_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine2_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine2_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine2_leaf3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine2_leafS3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine3_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowTrunk"
+      ]
+    },
+    {
+      "name": "Snow_Pine3_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine3_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine3_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine3_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine3_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine3_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine3_leaf3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine3_leafS3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine4_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowTrunk"
+      ]
+    },
+    {
+      "name": "Snow_Pine4_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine4_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine4_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine4_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine4_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine4_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine4_leaf3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine4_leafS3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine5_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowTrunk"
+      ]
+    },
+    {
+      "name": "Snow_Pine5_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine5_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine5_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine5_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine5_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine5_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine5_leaf3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine5_leafS3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine6_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowTrunk"
+      ]
+    },
+    {
+      "name": "Snow_Pine6_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine6_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine6_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine6_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine6_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine6_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine6_leaf3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine6_leafS3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine7_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowTrunk"
+      ]
+    },
+    {
+      "name": "Snow_Pine7_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine7_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine7_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine7_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine7_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine7_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine7_leaf3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine7_leafS3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine8_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowTrunk"
+      ]
+    },
+    {
+      "name": "Snow_Pine8_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine8_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine8_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine8_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine8_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine8_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine8_leaf3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine8_leafS3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine9_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowTrunk"
+      ]
+    },
+    {
+      "name": "Snow_Pine9_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine9_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine9_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine9_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine9_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine9_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine9_leaf3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine9_leafS3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine10_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowTrunk"
+      ]
+    },
+    {
+      "name": "Snow_Pine10_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine10_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine10_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine10_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine10_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine10_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine10_leaf3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine10_leafS3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine11_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowTrunk"
+      ]
+    },
+    {
+      "name": "Snow_Pine11_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine11_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine11_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine11_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine11_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine11_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine11_leaf3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine11_leafS3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine12_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowTrunk"
+      ]
+    },
+    {
+      "name": "Snow_Pine12_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine12_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine12_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine12_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine12_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowPineA"
+      ]
+    },
+    {
+      "name": "Snow_Pine12_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine12_leaf3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_Pine12_leafS3",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock0_0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockA"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock0_1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_SnowCap0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock1_0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockA"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock1_1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_SnowCap1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock2_0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockA"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock2_1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_SnowCap2",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock3_0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockA"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock3_1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_SnowCap3",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock4_0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockA"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock4_1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_SnowCap4",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock5_0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockA"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock5_1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_SnowCap5",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock6_0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockA"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock6_1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_SnowCap6",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock7_0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockA"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock7_1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_SnowCap7",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock8_0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockA"
+      ]
+    },
+    {
+      "name": "Snow_SnowRock8_1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowRockB"
+      ]
+    },
+    {
+      "name": "Snow_SnowCap8",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvSnowCap"
+      ]
+    },
+    {
+      "name": "Snow_IcePond",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "EnvSnowHidden"
+      ]
+    },
+    {
+      "name": "Snow_IcePondRim",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "EnvSnowIceB"
+      ]
+    },
+    {
+      "name": "Snow_Portal_pillar0",
+      "vertices": 60,
+      "triangles": 116,
+      "materials": [
+        "EnvSnowArchStone"
+      ]
+    },
+    {
+      "name": "Snow_Portal_pillarCap0",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvSnowTrim"
+      ]
+    },
+    {
+      "name": "Snow_Portal_pillarBase0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvSnowArchStone"
+      ]
+    },
+    {
+      "name": "Snow_Portal_pillar1",
+      "vertices": 60,
+      "triangles": 116,
+      "materials": [
+        "EnvSnowArchStone"
+      ]
+    },
+    {
+      "name": "Snow_Portal_pillarCap1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvSnowTrim"
+      ]
+    },
+    {
+      "name": "Snow_Portal_pillarBase1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvSnowArchStone"
+      ]
+    },
+    {
+      "name": "Snow_Portal_arch",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "EnvSnowArchStone"
+      ]
+    },
+    {
+      "name": "Snow_Portal_archGlow",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "EnvSnowGlow"
+      ]
+    },
+    {
+      "name": "Snow_Portal_gem_top",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowCrystal"
+      ]
+    },
+    {
+      "name": "Snow_Portal_gem_bot",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowCrystal"
+      ]
+    },
+    {
+      "name": "Snow_Portal_orb",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "EnvSnowGlow"
+      ]
+    },
+    {
+      "name": "Snow_Goal_p0",
+      "vertices": 84,
+      "triangles": 164,
+      "materials": [
+        "EnvSnowArchStone"
+      ]
+    },
+    {
+      "name": "Snow_Goal_p1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "EnvSnowTrim"
+      ]
+    },
+    {
+      "name": "Snow_Goal_ringOuter",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "EnvSnowGlow"
+      ]
+    },
+    {
+      "name": "Snow_Goal_ringInner",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "EnvSnowTrim"
+      ]
+    },
+    {
+      "name": "Snow_Goal_core_top",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowCrystal"
+      ]
+    },
+    {
+      "name": "Snow_Goal_core_bot",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvSnowCrystal"
+      ]
+    },
+    {
+      "name": "Snow_Goal_sideA_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvSnowCrystal"
+      ]
+    },
+    {
+      "name": "Snow_Goal_sideA_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvSnowCrystal"
+      ]
+    },
+    {
+      "name": "Snow_Goal_sideB_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvSnowCrystal"
+      ]
+    },
+    {
+      "name": "Snow_Goal_sideB_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvSnowCrystal"
+      ]
+    },
+    {
+      "name": "Snow_Goal_glow",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "EnvSnowGlow"
+      ]
+    }
+  ],
+  "totalVertices": 4508,
+  "totalTriangles": 8284,
+  "materials": [
+    "EnvSnowArchStone",
+    "EnvSnowCap",
+    "EnvSnowCrystal",
+    "EnvSnowGlow",
+    "EnvSnowHidden",
+    "EnvSnowIceB",
+    "EnvSnowPineA",
+    "EnvSnowRim",
+    "EnvSnowRockA",
+    "EnvSnowRockB",
+    "EnvSnowRockC",
+    "EnvSnowTop",
+    "EnvSnowTrim",
+    "EnvSnowTrunk"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

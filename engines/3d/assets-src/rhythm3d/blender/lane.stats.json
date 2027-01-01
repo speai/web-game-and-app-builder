@@ -1,0 +1,161 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\blender\\lane.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\models\\lane.glb",
+  "bytes": 51532,
+  "elapsedMs": 362.9,
+  "scene": "Scene",
+  "objectCount": 16,
+  "objectsByType": {
+    "MESH": 16
+  },
+  "meshes": [
+    {
+      "name": "LanePanel",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmLanePanel"
+      ]
+    },
+    {
+      "name": "LaneBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmLaneBase"
+      ]
+    },
+    {
+      "name": "LaneRail-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmLaneRail"
+      ]
+    },
+    {
+      "name": "LaneGlow-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmLaneGlow"
+      ]
+    },
+    {
+      "name": "LaneRail1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmLaneRail"
+      ]
+    },
+    {
+      "name": "LaneGlow1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmLaneGlow"
+      ]
+    },
+    {
+      "name": "LaneHead",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmLaneGlow"
+      ]
+    },
+    {
+      "name": "LaneTail",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmLaneRail"
+      ]
+    },
+    {
+      "name": "LaneTick0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmLaneRail"
+      ]
+    },
+    {
+      "name": "LaneTick1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmLaneRail"
+      ]
+    },
+    {
+      "name": "LaneTick2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmLaneRail"
+      ]
+    },
+    {
+      "name": "LaneTick3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmLaneRail"
+      ]
+    },
+    {
+      "name": "LaneTick4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmLaneRail"
+      ]
+    },
+    {
+      "name": "LaneTick5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmLaneRail"
+      ]
+    },
+    {
+      "name": "LaneTick6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmLaneRail"
+      ]
+    },
+    {
+      "name": "LaneTick7",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmLaneRail"
+      ]
+    }
+  ],
+  "totalVertices": 320,
+  "totalTriangles": 576,
+  "materials": [
+    "RhythmLaneBase",
+    "RhythmLaneGlow",
+    "RhythmLanePanel",
+    "RhythmLaneRail"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

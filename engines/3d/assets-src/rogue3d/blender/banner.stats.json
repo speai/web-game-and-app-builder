@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\banner.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\banner.glb",
+  "bytes": 58884,
+  "elapsedMs": 355.4,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "banner",
+      "vertices": 686,
+      "triangles": 1336,
+      "materials": [
+        "R_WoodDark",
+        "R_Gold",
+        "R_ClothRed",
+        "R_GlowCyan"
+      ]
+    }
+  ],
+  "totalVertices": 686,
+  "totalTriangles": 1336,
+  "materials": [
+    "R_ClothRed",
+    "R_GlowCyan",
+    "R_Gold",
+    "R_WoodDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

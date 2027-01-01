@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\blender\\ball.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\tilt-maze\\public\\assets\\models\\ball.glb",
+  "bytes": 72536,
+  "elapsedMs": 352.9,
+  "scene": "TM_ball",
+  "objectCount": 3,
+  "objectsByType": {
+    "MESH": 3
+  },
+  "meshes": [
+    {
+      "name": "BallCore",
+      "vertices": 610,
+      "triangles": 1216,
+      "materials": [
+        "BallGlass"
+      ]
+    },
+    {
+      "name": "BallBand_grp",
+      "vertices": 640,
+      "triangles": 1280,
+      "materials": [
+        "BallBand"
+      ]
+    },
+    {
+      "name": "BallGem",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "AccentGold"
+      ]
+    }
+  ],
+  "totalVertices": 1292,
+  "totalTriangles": 2576,
+  "materials": [
+    "AccentGold",
+    "BallBand",
+    "BallGlass"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

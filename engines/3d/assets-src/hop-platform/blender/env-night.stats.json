@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\blender\\env-night.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hop-platform\\public\\assets\\models\\env-night.glb",
+  "bytes": 336496,
+  "elapsedMs": 348.1,
+  "scene": "hop_env-night",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "EnvMesh",
+      "vertices": 3570,
+      "triangles": 6812,
+      "materials": [
+        "EnvMoon",
+        "EnvNightGold",
+        "EnvAuroraCyan",
+        "EnvAuroraPink",
+        "EnvNightStone",
+        "EnvNightEdge",
+        "EnvStarWhite"
+      ]
+    }
+  ],
+  "totalVertices": 3570,
+  "totalTriangles": 6812,
+  "materials": [
+    "EnvAuroraCyan",
+    "EnvAuroraPink",
+    "EnvMoon",
+    "EnvNightEdge",
+    "EnvNightGold",
+    "EnvNightStone",
+    "EnvStarWhite"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

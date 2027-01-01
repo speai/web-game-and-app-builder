@@ -1,0 +1,45 @@
+{
+  "id": "./",
+  "name": "迷你卡丁 · Kart Lap",
+  "short_name": "迷你卡丁",
+  "description": "旗舰级 3D 街机卡丁车：金湾海岸 / 霓虹都市 / 雪山回环三主题赛道，漂移蓄力小喷、加速带与 3 名 AI 对手，计时赛 / 三大杯赛 / 每日赛道三模式，支持全屏与离线安装。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0a1024",
+  "theme_color": "#0a1024",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["games", "sports"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    {
+      "name": "计时赛",
+      "short_name": "计时赛",
+      "description": "直接开始 3 圈计时赛",
+      "url": "./?start=time",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "杯赛",
+      "short_name": "杯赛",
+      "description": "直接开始三站杯赛",
+      "url": "./?start=cup",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "每日赛道",
+      "short_name": "每日",
+      "description": "直接开始今日每日赛道",
+      "url": "./?start=daily",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

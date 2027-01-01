@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "ea50089e-867a-46a3-9129-7da628b65e88",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 8331,
+  "promptText": "横构图科幻星际舞台主视觉：深空背景中三重同心发光星门环矗立在舞台后方，巨大的蓝紫色行星与星环悬于一侧，粉紫色小卫星相伴，悬浮的蓝白水晶与陨石带，环形空间站与星尘光雾，冷蓝与紫粉色霓虹辉光交织，构图对称宏大，电影级太空渲染，画面干净无人物无文字无标志，高端游戏主视觉，超精细。",
+  "overrides": {
+    "5": {
+      "text": "横构图科幻星际舞台主视觉：深空背景中三重同心发光星门环矗立在舞台后方，巨大的蓝紫色行星与星环悬于一侧，粉紫色小卫星相伴，悬浮的蓝白水晶与陨石带，环形空间站与星尘光雾，冷蓝与紫粉色霓虹辉光交织，构图对称宏大，电影级太空渲染，画面干净无人物无文字无标志，高端游戏主视觉，超精细。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 8331
+    },
+    "10": {
+      "filename_prefix": "games3d/rhythm3d/art-cosmic"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "art-cosmic_00001_.png",
+    "subfolder": "games3d\\rhythm3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\textures\\tex-rhythm3d-art-cosmic.png",
+  "bytes": 1377877,
+  "queueWaitAndRunMs": 4084,
+  "polls": 5,
+  "totalMs": 4141,
+  "wallMs": 4204,
+  "statsFile": null
+}

@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\blender\\env-canyon.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\lane-runner\\public\\assets\\models\\env-canyon.glb",
+  "bytes": 184372,
+  "elapsedMs": 553.6,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "EnvCanyon",
+      "vertices": 1396,
+      "triangles": 2448,
+      "materials": [
+        "CanyonRoad",
+        "CanyonGround",
+        "CanyonCurb",
+        "CanyonStrip",
+        "CanyonDash",
+        "CanyonRockA",
+        "CanyonRockB",
+        "CanyonRockC",
+        "CanyonCrystal",
+        "CanyonCrystalWarm"
+      ]
+    }
+  ],
+  "totalVertices": 1396,
+  "totalTriangles": 2448,
+  "materials": [
+    "CanyonCrystal",
+    "CanyonCrystalWarm",
+    "CanyonCurb",
+    "CanyonDash",
+    "CanyonGround",
+    "CanyonRoad",
+    "CanyonRockA",
+    "CanyonRockB",
+    "CanyonRockC",
+    "CanyonStrip"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

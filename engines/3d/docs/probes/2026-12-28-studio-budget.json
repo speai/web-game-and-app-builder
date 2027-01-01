@@ -1,0 +1,349 @@
+{
+  "generatedAt": "2026-12-28T02:46:25.481Z",
+  "limits": {
+    "studioHtmlBytes": 12288,
+    "studioJsGzipBytes": 51200,
+    "studioCssGzipBytes": 16384,
+    "gameDistBytes": 8388608,
+    "bundleJsBytes": 1258291.2,
+    "bundleCssBytes": 65536,
+    "shotBytes": 2621440,
+    "singleSoftBytes": 15728640,
+    "singleHardBytes": 20971520,
+    "zipSoftBytes": 13631488,
+    "zipHardBytes": 16777216
+  },
+  "checks": [
+    {
+      "name": "Studio dist 完整（壳 + 4 游戏 + 4 截图 + 4 bundle + legal + build manifest）",
+      "ok": true,
+      "detail": "36 项"
+    },
+    {
+      "name": "Studio 首屏 HTML ≤ 12KB",
+      "ok": true,
+      "detail": "4.8KB / 12KB"
+    },
+    {
+      "name": "Studio 入口 JS gzip ≤ 50KB",
+      "ok": true,
+      "detail": "31.1KB gzip（原 89.2KB）"
+    },
+    {
+      "name": "Studio 样式 gzip ≤ 16KB",
+      "ok": true,
+      "detail": "6.9KB gzip（原 30.9KB）"
+    },
+    {
+      "name": "[lane-runner] 完整 dist ≤ 8MB（54 文件）",
+      "ok": true,
+      "detail": "5.22MB / 8MB"
+    },
+    {
+      "name": "[lane-runner] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1019.8KB sha=963930e417fef611"
+    },
+    {
+      "name": "[lane-runner] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "33.3KB"
+    },
+    {
+      "name": "[lane-runner] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.21MB"
+    },
+    {
+      "name": "[tilt-maze] 完整 dist ≤ 8MB（50 文件）",
+      "ok": true,
+      "detail": "4.47MB / 8MB"
+    },
+    {
+      "name": "[tilt-maze] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1024.1KB sha=5ee759b3ef823284"
+    },
+    {
+      "name": "[tilt-maze] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "29.0KB"
+    },
+    {
+      "name": "[tilt-maze] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "0.40MB"
+    },
+    {
+      "name": "[whack3d] 完整 dist ≤ 8MB（56 文件）",
+      "ok": true,
+      "detail": "6.25MB / 8MB"
+    },
+    {
+      "name": "[whack3d] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1014.5KB sha=67a16a17169b5249"
+    },
+    {
+      "name": "[whack3d] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "20.8KB"
+    },
+    {
+      "name": "[whack3d] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "0.58MB"
+    },
+    {
+      "name": "[hoops] 完整 dist ≤ 8MB（48 文件）",
+      "ok": true,
+      "detail": "5.46MB / 8MB"
+    },
+    {
+      "name": "[hoops] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "997.0KB sha=fbf345d84f36c46c"
+    },
+    {
+      "name": "[hoops] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "22.2KB"
+    },
+    {
+      "name": "[hoops] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "0.94MB"
+    },
+    {
+      "name": "e2e 报告全绿",
+      "ok": true,
+      "detail": "91/91 ok=true"
+    },
+    {
+      "name": "[lane-runner] PWA 套件 zip ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "3.02MB / 软限 13.00MB · tier=ok"
+    },
+    {
+      "name": "[lane-runner] 单文件 HTML ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "6.74MB / 软限 15.00MB · tier=ok"
+    },
+    {
+      "name": "[tilt-maze] PWA 套件 zip ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "2.83MB / 软限 13.00MB · tier=ok"
+    },
+    {
+      "name": "[tilt-maze] 单文件 HTML ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "6.17MB / 软限 15.00MB · tier=ok"
+    },
+    {
+      "name": "[whack3d] PWA 套件 zip ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "2.67MB / 软限 13.00MB · tier=ok"
+    },
+    {
+      "name": "[whack3d] 单文件 HTML ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "7.59MB / 软限 15.00MB · tier=ok"
+    },
+    {
+      "name": "[hoops] PWA 套件 zip ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "2.90MB / 软限 13.00MB · tier=ok"
+    },
+    {
+      "name": "[hoops] 单文件 HTML ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "7.36MB / 软限 15.00MB · tier=ok"
+    },
+    {
+      "name": "[whack3d] 静态站点包 zip ≤ 软限且关闭 SW",
+      "ok": true,
+      "detail": "2.67MB / 软限 13.00MB · tier=ok"
+    },
+    {
+      "name": "配置 JSON 导出已产出且非空",
+      "ok": true,
+      "detail": "441B"
+    }
+  ],
+  "dist": {
+    "htmlBytes": 4945,
+    "js": "assets/index-pYnF3Pp-.js",
+    "jsBytes": 91340,
+    "jsGzipBytes": 31847,
+    "css": "assets/style-CvcxLLRx.css",
+    "cssBytes": 31655,
+    "cssGzipBytes": 7074
+  },
+  "games": {
+    "lane-runner": {
+      "distFiles": 54,
+      "distBytes": 5474181,
+      "appJsBytes": 1044255,
+      "appCssBytes": 34050,
+      "shotBytes": 1273031
+    },
+    "tilt-maze": {
+      "distFiles": 50,
+      "distBytes": 4686916,
+      "appJsBytes": 1048646,
+      "appCssBytes": 29740,
+      "shotBytes": 421117
+    },
+    "whack3d": {
+      "distFiles": 56,
+      "distBytes": 6555472,
+      "appJsBytes": 1038804,
+      "appCssBytes": 21264,
+      "shotBytes": 612414
+    },
+    "hoops": {
+      "distFiles": 48,
+      "distBytes": 5724788,
+      "appJsBytes": 1020910,
+      "appCssBytes": 22761,
+      "shotBytes": 986334
+    }
+  },
+  "exports": {
+    "source": "2026-12-28-studio-e2e.json",
+    "e2eSummary": {
+      "ok": true,
+      "total": 91,
+      "passed": 91,
+      "failed": []
+    },
+    "entries": {
+      "json": {
+        "filename": "whack3d-b25beed1.game.config.json",
+        "bytes": 441
+      },
+      "pwa:whack3d": {
+        "filename": "whack3d-b25beed1-pwa.zip",
+        "bytes": 2800394,
+        "tier": "ok",
+        "entries": 61
+      },
+      "single:whack3d": {
+        "filename": "whack3d-b25beed1-whack3d-single.html",
+        "bytes": 7961233,
+        "tier": "ok"
+      },
+      "static:whack3d": {
+        "filename": "whack3d-b25beed1-static.zip",
+        "bytes": 2798281,
+        "tier": "ok",
+        "entries": 59
+      },
+      "pwa:lane-runner": {
+        "filename": "lane-runner-b40d6f1a-pwa.zip",
+        "bytes": 3167730,
+        "tier": "ok",
+        "entries": 59
+      },
+      "single:lane-runner": {
+        "filename": "lane-runner-b40d6f1a-lane-runner-single.html",
+        "bytes": 7065649,
+        "tier": "ok"
+      },
+      "pwa:tilt-maze": {
+        "filename": "tilt-maze-0976ea52-pwa.zip",
+        "bytes": 2964364,
+        "tier": "ok",
+        "entries": 55
+      },
+      "single:tilt-maze": {
+        "filename": "tilt-maze-0976ea52-tilt-maze-single.html",
+        "bytes": 6466821,
+        "tier": "ok"
+      },
+      "pwa:hoops": {
+        "filename": "hoops-7f8027c2-pwa.zip",
+        "bytes": 3038100,
+        "tier": "ok",
+        "entries": 53
+      },
+      "single:hoops": {
+        "filename": "hoops-7f8027c2-hoops-single.html",
+        "bytes": 7717015,
+        "tier": "ok"
+      }
+    },
+    "checked": [
+      {
+        "name": "lane-runner pwa",
+        "ok": true,
+        "bytes": 3167730,
+        "tier": "ok",
+        "soft": 13631488,
+        "hard": 16777216
+      },
+      {
+        "name": "lane-runner single",
+        "ok": true,
+        "bytes": 7065649,
+        "tier": "ok",
+        "soft": 15728640,
+        "hard": 20971520
+      },
+      {
+        "name": "tilt-maze pwa",
+        "ok": true,
+        "bytes": 2964364,
+        "tier": "ok",
+        "soft": 13631488,
+        "hard": 16777216
+      },
+      {
+        "name": "tilt-maze single",
+        "ok": true,
+        "bytes": 6466821,
+        "tier": "ok",
+        "soft": 15728640,
+        "hard": 20971520
+      },
+      {
+        "name": "whack3d pwa",
+        "ok": true,
+        "bytes": 2800394,
+        "tier": "ok",
+        "soft": 13631488,
+        "hard": 16777216
+      },
+      {
+        "name": "whack3d single",
+        "ok": true,
+        "bytes": 7961233,
+        "tier": "ok",
+        "soft": 15728640,
+        "hard": 20971520
+      },
+      {
+        "name": "hoops pwa",
+        "ok": true,
+        "bytes": 3038100,
+        "tier": "ok",
+        "soft": 13631488,
+        "hard": 16777216
+      },
+      {
+        "name": "hoops single",
+        "ok": true,
+        "bytes": 7717015,
+        "tier": "ok",
+        "soft": 15728640,
+        "hard": 20971520
+      }
+    ]
+  },
+  "summary": {
+    "ok": true,
+    "total": 31,
+    "passed": 31,
+    "failed": []
+  }
+}

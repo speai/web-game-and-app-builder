@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\floor-library.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\floor-library.glb",
+  "bytes": 85968,
+  "elapsedMs": 355.5,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "floor-library",
+      "vertices": 792,
+      "triangles": 1532,
+      "materials": [
+        "R_LibTile",
+        "R_StoneDark",
+        "R_Wood",
+        "R_LibBrass",
+        "R_LibGreen",
+        "R_GlowGold",
+        "R_Steel"
+      ]
+    }
+  ],
+  "totalVertices": 792,
+  "totalTriangles": 1532,
+  "materials": [
+    "R_GlowGold",
+    "R_LibBrass",
+    "R_LibGreen",
+    "R_LibTile",
+    "R_Steel",
+    "R_StoneDark",
+    "R_Wood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

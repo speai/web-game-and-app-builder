@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "preset": "studio-2",
+  "tool": "tools/blender/render_hdri.py",
+  "blender": "5.3.1",
+  "device": "OPTIX: NVIDIA GeForce RTX 5090 Laptop GPU",
+  "renderWidth": 1024,
+  "renderHeight": 512,
+  "outWidth": 256,
+  "outHeight": 128,
+  "samples": 64,
+  "renderMs": 2261,
+  "wallMs": 3449,
+  "bytes": 52378,
+  "sha256": "7a4774bcd9907120f581df5a280bb9ba7c8b1e14828eb9425034623ffbaa7798",
+  "stats": {
+    "lumMean": 0.1991,
+    "lumP50": 0.0269,
+    "lumP90": 0.0705,
+    "lumP99": 5.2965,
+    "lumMax": 9.4598
+  },
+  "lights": [
+    "KeyWarm(-38,40) 11.0",
+    "FillCool(112,26) 4.0",
+    "RimAmber(168,16) 8.0",
+    "TopStrip(18,72) 4.5",
+    "AccentCyan(58,8) 2.6",
+    "AccentAmber(-128,12) 2.6",
+    "BounceBack(-170,38) 1.8"
+  ],
+  "license": "CC0-1.0 (procedural original)"
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\comfy\\workflows\\z-image-whack3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "fd253f0c-ff92-4a90-baf7-9d8a979664f1",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3211,
+  "promptText": "手机游戏应用图标设计：暖橙色圆角方形底，中央是一只圆滚滚的Q版棕色小地鼠从草绿色圆洞里探出头，眼睛又大又亮，头顶一片嫩绿小叶子，旁边一把红白配色的小木锤正要敲下，周围有金色星星和白色速度线，明亮饱和的色彩，柔和的顶光与轮廓光，3D卡通渲染的高级图标质感，中心构图，干净醒目，无文字。",
+  "overrides": {
+    "5": {
+      "text": "手机游戏应用图标设计：暖橙色圆角方形底，中央是一只圆滚滚的Q版棕色小地鼠从草绿色圆洞里探出头，眼睛又大又亮，头顶一片嫩绿小叶子，旁边一把红白配色的小木锤正要敲下，周围有金色星星和白色速度线，明亮饱和的色彩，柔和的顶光与轮廓光，3D卡通渲染的高级图标质感，中心构图，干净醒目，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3211
+    },
+    "10": {
+      "filename_prefix": "games3d/whack3d/icon-master"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "icon-master_00001_.png",
+    "subfolder": "games3d\\whack3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\comfy\\selected\\icon-master.png",
+  "bytes": 957360,
+  "queueWaitAndRunMs": 4101,
+  "polls": 5,
+  "totalMs": 4149,
+  "wallMs": 4207,
+  "statsFile": null
+}

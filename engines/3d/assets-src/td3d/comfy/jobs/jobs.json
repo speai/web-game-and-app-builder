@@ -1,0 +1,177 @@
+{
+  "note": "td3d 立体塔防 ComfyUI 出图任务清单（6 张 1024² 三主题地面/路径基色 + 图标母版 + 2 张启动屏）。所有任务共用 z-image-td3d.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/td3d/comfy/workflows/z-image-td3d.json",
+  "jobs": [
+    {
+      "id": "tex-td3d-grass-ground",
+      "ok": true,
+      "out": "apps/td3d/public/assets/textures/tex-td3d-grass-ground.png",
+      "seed": 6101,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/td3d/comfy/workflows/z-image-td3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "翠风草原地面基色（运行时贴到 TdGround 材质）",
+      "bytes": 2575972,
+      "wallMs": 12517,
+      "completedAt": "2026-12-29T12:21:32.211Z",
+      "serverRunMs": 12310
+    },
+    {
+      "id": "tex-td3d-grass-path",
+      "ok": true,
+      "out": "apps/td3d/public/assets/textures/tex-td3d-grass-path.png",
+      "seed": 6102,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/td3d/comfy/workflows/z-image-td3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "翠风草原路径基色（流场路径地砖贴图）",
+      "bytes": 1392580,
+      "wallMs": 14683,
+      "completedAt": "2026-12-29T12:21:46.905Z",
+      "serverRunMs": 14411
+    },
+    {
+      "id": "tex-td3d-snow-ground",
+      "ok": true,
+      "out": "apps/td3d/public/assets/textures/tex-td3d-snow-ground.png",
+      "seed": 6103,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/td3d/comfy/workflows/z-image-td3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "霜峰雪原地面基色",
+      "bytes": 1533212,
+      "wallMs": 14492,
+      "completedAt": "2026-12-29T12:22:01.397Z",
+      "serverRunMs": 14300
+    },
+    {
+      "id": "tex-td3d-snow-path",
+      "ok": true,
+      "out": "apps/td3d/public/assets/textures/tex-td3d-snow-path.png",
+      "seed": 6104,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/td3d/comfy/workflows/z-image-td3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "霜峰雪原路径基色（冰封石板路）",
+      "bytes": 1764178,
+      "wallMs": 4289,
+      "completedAt": "2026-12-29T12:22:05.687Z",
+      "serverRunMs": 4118
+    },
+    {
+      "id": "tex-td3d-lava-ground",
+      "ok": true,
+      "out": "apps/td3d/public/assets/textures/tex-td3d-lava-ground.png",
+      "seed": 6105,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/td3d/comfy/workflows/z-image-td3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "熔心火山地面基色",
+      "bytes": 1471191,
+      "wallMs": 4273,
+      "completedAt": "2026-12-29T12:22:09.961Z",
+      "serverRunMs": 4103
+    },
+    {
+      "id": "tex-td3d-lava-path",
+      "ok": true,
+      "out": "apps/td3d/public/assets/textures/tex-td3d-lava-path.png",
+      "seed": 6106,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/td3d/comfy/workflows/z-image-td3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "熔心火山路径基色（黑曜石熔岩地砖）",
+      "bytes": 1391950,
+      "wallMs": 4287,
+      "completedAt": "2026-12-29T12:22:14.249Z",
+      "serverRunMs": 4108
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "assets-src/td3d/comfy/selected/icon-master.png",
+      "seed": 6111,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/td3d/comfy/workflows/z-image-td3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母版（再由 Pillow 派生 512 / 192 / maskable / apple-touch）",
+      "bytes": 1182992,
+      "wallMs": 4293,
+      "completedAt": "2026-12-29T12:22:18.542Z",
+      "serverRunMs": 4100
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "assets-src/td3d/comfy/selected/splash-portrait.png",
+      "seed": 6121,
+      "width": 768,
+      "height": 1664,
+      "workflow": "assets-src/td3d/comfy/workflows/z-image-td3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "竖屏启动屏主视觉（转 WebP 1170×2532）",
+      "bytes": 1814229,
+      "wallMs": 5580,
+      "completedAt": "2026-12-29T12:22:24.123Z",
+      "serverRunMs": 5372
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "assets-src/td3d/comfy/selected/splash-landscape.png",
+      "seed": 6122,
+      "width": 1664,
+      "height": 768,
+      "workflow": "assets-src/td3d/comfy/workflows/z-image-td3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "横屏启动屏主视觉（转 WebP 2532×1170）",
+      "bytes": 1813787,
+      "wallMs": 5278,
+      "completedAt": "2026-12-29T12:22:29.403Z",
+      "serverRunMs": 5099
+    }
+  ]
+}

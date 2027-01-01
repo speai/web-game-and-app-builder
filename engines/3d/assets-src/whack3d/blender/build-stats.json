@@ -1,0 +1,349 @@
+{
+  "ok": true,
+  "blender": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+  "models": [
+    {
+      "name": "char-mole",
+      "glb": "apps/whack3d/public/assets/models/char-mole.glb",
+      "bytes": 256608,
+      "triangles": 5092,
+      "vertices": 2596,
+      "objects": 2,
+      "materials": [
+        "AccentGold",
+        "CheekPink",
+        "CreamWhite",
+        "EarPink",
+        "EyeBlack",
+        "EyeShine",
+        "FaceDark",
+        "LeafGreen",
+        "moleBelly",
+        "moleBody",
+        "NosePink"
+      ],
+      "animations": [
+        "hit",
+        "idle",
+        "pop"
+      ],
+      "joints": [
+        7
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "char-sprout",
+      "glb": "apps/whack3d/public/assets/models/char-sprout.glb",
+      "bytes": 216352,
+      "triangles": 4452,
+      "vertices": 2274,
+      "objects": 2,
+      "materials": [
+        "AccentGold",
+        "CheekPink",
+        "EyeBlack",
+        "EyeShine",
+        "FaceDark",
+        "LeafDark",
+        "LeafGreen",
+        "NosePink",
+        "sproutBelly",
+        "sproutBody"
+      ],
+      "animations": [
+        "hit",
+        "idle",
+        "pop"
+      ],
+      "joints": [
+        7
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "char-bun",
+      "glb": "apps/whack3d/public/assets/models/char-bun.glb",
+      "bytes": 238748,
+      "triangles": 5024,
+      "vertices": 2560,
+      "objects": 2,
+      "materials": [
+        "bunBelly",
+        "bunBody",
+        "CheekPink",
+        "CreamWhite",
+        "EyeBlack",
+        "EyeShine",
+        "FaceDark",
+        "NosePink",
+        "ScarfRed"
+      ],
+      "animations": [
+        "hit",
+        "idle",
+        "pop"
+      ],
+      "joints": [
+        7
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "char-pepper",
+      "glb": "apps/whack3d/public/assets/models/char-pepper.glb",
+      "bytes": 217516,
+      "triangles": 4476,
+      "vertices": 2284,
+      "objects": 2,
+      "materials": [
+        "CheekPink",
+        "EyeBlack",
+        "EyeShine",
+        "FaceDark",
+        "GlowAmber",
+        "LeafDark",
+        "LeafGreen",
+        "NosePink",
+        "pepperBelly",
+        "pepperBody"
+      ],
+      "animations": [
+        "hit",
+        "idle",
+        "pop"
+      ],
+      "joints": [
+        7
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "char-bolt",
+      "glb": "apps/whack3d/public/assets/models/char-bolt.glb",
+      "bytes": 439360,
+      "triangles": 7700,
+      "vertices": 3922,
+      "objects": 2,
+      "materials": [
+        "boltBelly",
+        "boltBody",
+        "CheekPink",
+        "EyeBlack",
+        "EyeShine",
+        "FaceDark",
+        "GearBrass",
+        "GlowAmber",
+        "GlowBlue",
+        "NosePink",
+        "SteelBlue"
+      ],
+      "animations": [
+        "hit",
+        "idle",
+        "pop"
+      ],
+      "joints": [
+        7
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "char-spark",
+      "glb": "apps/whack3d/public/assets/models/char-spark.glb",
+      "bytes": 249828,
+      "triangles": 5144,
+      "vertices": 2616,
+      "objects": 2,
+      "materials": [
+        "CheekPink",
+        "EyeBlack",
+        "EyeShine",
+        "FaceDark",
+        "GearBrass",
+        "GlowAmber",
+        "HelmetOrange",
+        "NosePink",
+        "sparkBelly",
+        "sparkBody",
+        "SteelBlue",
+        "VisorGlass"
+      ],
+      "animations": [
+        "hit",
+        "idle",
+        "pop"
+      ],
+      "joints": [
+        7
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "hole",
+      "glb": "apps/whack3d/public/assets/models/hole.glb",
+      "bytes": 69528,
+      "triangles": 2048,
+      "vertices": 1048,
+      "objects": 4,
+      "materials": [
+        "GardenLeaf",
+        "HoleGold",
+        "HolePit",
+        "HoleRim"
+      ],
+      "animations": [],
+      "joints": [],
+      "exportMs": null
+    },
+    {
+      "name": "hammer",
+      "glb": "apps/whack3d/public/assets/models/hammer.glb",
+      "bytes": 53524,
+      "triangles": 1756,
+      "vertices": 890,
+      "objects": 4,
+      "materials": [
+        "HammerBand",
+        "HammerGold",
+        "HammerHead",
+        "HammerWood"
+      ],
+      "animations": [],
+      "joints": [],
+      "exportMs": null
+    },
+    {
+      "name": "bomb",
+      "glb": "apps/whack3d/public/assets/models/bomb.glb",
+      "bytes": 63716,
+      "triangles": 1696,
+      "vertices": 864,
+      "objects": 4,
+      "materials": [
+        "BombBand",
+        "BombBody",
+        "BombGlow",
+        "HoleRim"
+      ],
+      "animations": [],
+      "joints": [],
+      "exportMs": null
+    },
+    {
+      "name": "item-freeze",
+      "glb": "apps/whack3d/public/assets/models/item-freeze.glb",
+      "bytes": 21328,
+      "triangles": 600,
+      "vertices": 314,
+      "objects": 2,
+      "materials": [
+        "IceCore",
+        "IceRing"
+      ],
+      "animations": [],
+      "joints": [],
+      "exportMs": null
+    },
+    {
+      "name": "item-double",
+      "glb": "apps/whack3d/public/assets/models/item-double.glb",
+      "bytes": 7480,
+      "triangles": 108,
+      "vertices": 60,
+      "objects": 2,
+      "materials": [
+        "ItemGold",
+        "PickupGold"
+      ],
+      "animations": [],
+      "joints": [],
+      "exportMs": null
+    },
+    {
+      "name": "item-hammer",
+      "glb": "apps/whack3d/public/assets/models/item-hammer.glb",
+      "bytes": 34380,
+      "triangles": 1144,
+      "vertices": 576,
+      "objects": 3,
+      "materials": [
+        "HammerGold",
+        "HammerWood",
+        "PickupGold"
+      ],
+      "animations": [],
+      "joints": [],
+      "exportMs": null
+    },
+    {
+      "name": "env-garden",
+      "glb": "apps/whack3d/public/assets/models/env-garden.glb",
+      "bytes": 1139968,
+      "triangles": 10484,
+      "vertices": 5536,
+      "objects": 10,
+      "materials": [
+        "FlowerPink",
+        "FlowerWhite",
+        "FlowerYellow",
+        "GardenLeaf",
+        "GardenLeaf2",
+        "GardenMeadowTex",
+        "GardenSoil",
+        "GardenStone",
+        "GardenWood",
+        "MushroomRed"
+      ],
+      "animations": [],
+      "joints": [],
+      "exportMs": null
+    },
+    {
+      "name": "env-kitchen",
+      "glb": "apps/whack3d/public/assets/models/env-kitchen.glb",
+      "bytes": 498216,
+      "triangles": 5972,
+      "vertices": 3074,
+      "objects": 11,
+      "materials": [
+        "KitchenBlue",
+        "KitchenCream",
+        "KitchenDark",
+        "KitchenRed",
+        "KitchenSteel",
+        "KitchenTileTex",
+        "KitchenWood",
+        "ShopGlow",
+        "Terracotta",
+        "VeggieGreen",
+        "VeggieOrange"
+      ],
+      "animations": [],
+      "joints": [],
+      "exportMs": null
+    },
+    {
+      "name": "env-workshop",
+      "glb": "apps/whack3d/public/assets/models/env-workshop.glb",
+      "bytes": 541780,
+      "triangles": 4608,
+      "vertices": 2412,
+      "objects": 8,
+      "materials": [
+        "ShopBrass",
+        "ShopDark",
+        "ShopGlow",
+        "ShopPeg",
+        "ShopRed",
+        "ShopSteel",
+        "ShopWood",
+        "WorkshopWoodTex"
+      ],
+      "animations": [],
+      "joints": [],
+      "exportMs": null
+    }
+  ],
+  "builtAt": "2026-12-29T00:41:54.437Z"
+}

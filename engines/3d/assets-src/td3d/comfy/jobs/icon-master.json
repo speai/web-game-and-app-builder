@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "e19b4ed1-2f72-4a70-8739-f525e1077852",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6111,
+  "promptText": "手机游戏应用图标设计：一座闪闪发光的蓝水晶魔法防御塔矗立在翠绿浮空小岛中央，塔顶悬浮金色能量球，前方蜿蜒石板路上有几只圆滚滚的卡通史莱姆与举盾小怪正在进攻，背景是碧蓝天空与淡淡云朵，3D 卡通渲染旗舰手游图标质感，Q 版微缩沙盘，中心构图，色彩鲜明，光影立体，干净醒目，无文字。",
+  "overrides": {
+    "5": {
+      "text": "手机游戏应用图标设计：一座闪闪发光的蓝水晶魔法防御塔矗立在翠绿浮空小岛中央，塔顶悬浮金色能量球，前方蜿蜒石板路上有几只圆滚滚的卡通史莱姆与举盾小怪正在进攻，背景是碧蓝天空与淡淡云朵，3D 卡通渲染旗舰手游图标质感，Q 版微缩沙盘，中心构图，色彩鲜明，光影立体，干净醒目，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 6111
+    },
+    "10": {
+      "filename_prefix": "games3d/td3d/icon-master"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "icon-master_00001_.png",
+    "subfolder": "games3d\\td3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\selected\\icon-master.png",
+  "bytes": 1182992,
+  "queueWaitAndRunMs": 4100,
+  "polls": 5,
+  "totalMs": 4173,
+  "wallMs": 4234,
+  "statsFile": null
+}

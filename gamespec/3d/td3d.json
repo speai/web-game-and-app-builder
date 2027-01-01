@@ -1,0 +1,1363 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:td3d",
+  "engine": "3d",
+  "slug": "td3d",
+  "title": "立体塔防",
+  "titleEn": "Tower Defense 3D",
+  "category": {
+    "id": "strategy",
+    "label": "策略",
+    "labelEn": "Strategy"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:26.230Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "一座漂浮在云海之上的微缩浮岛沙盘：13×9 格子战场，5 种原创防御塔（穿云箭塔 / 震地炮台 / 霜华冰塔 / 雷霆线圈 / 烈焰熔炉）对抗 8 种 Q 版敌人（史莱姆 / 幼狼 / 巨像 / 卫士 / 幽光精灵 / 裂变凝胶 / 萨满 / 远古泰坦），三主题（翠风草原 / 霜峰雪原 / 熔心火山）各 4 章共 12 关战役 + 无尽挑战 + 每日挑战（确定性 12 波）。流场寻路、射线拾取建塔、升级出售、1×/2×/3× 速度；Blender 16 个原创 GLB（约 4.6 万三角面）+ 本地 ComfyUI（Z-Image Turbo）6 张 1024² 地面 / 路径基色、6 张派生法线、图标与启动屏 + 3 首原创 BGM 与 22 个原创音效。",
+  "stats": {
+    "nodes": 22,
+    "verified": 22,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 63,
+    "assetsBytes": 16495960
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；本模板三主题浮岛 / 5 塔 / 8 怪 GLB、法线与音频为原创 / 程序化生成（CC0-1.0），6 张主题贴图、图标与启动屏由本地 ComfyUI（Z-Image Turbo）生成",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:td3d:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/td3d/art-bible.md",
+          "bytes": 10190,
+          "sha256": "0c2e00fecb43abfebfd4b2ca8190ebbc58bfa9a11569d4662e923385a4812e5d"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/td3d/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:td3d:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-td3d/package.json",
+          "bytes": 279,
+          "sha256": "ada153af1796c6eeeae19bb4b90e8591784476fa114447ca7d08d9fa29760dc6"
+        },
+        {
+          "path": "engines/3d/examples/td3d/td3d-1.1.0-single.json",
+          "bytes": 9024,
+          "sha256": "71db50bcb9bd5a9f02d3b9dc473a16f2e0958d7c067cee573e9576123d1cccb2"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（战役模式 / 无尽挑战 / 每日挑战）· 内核包 kernel-td3d",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-td3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-td3d",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-td3d/src/index.ts",
+          "bytes": 37654,
+          "sha256": "95ba1595f78ed34d53406f01ba45eddf91f5ade10f7acfc9481c269580cd70ab"
+        },
+        {
+          "path": "engines/3d/packages/kernel-td3d/src/levels.ts",
+          "bytes": 19453,
+          "sha256": "0588cb62221a8e74de806dd465bb01ac5324943cedb4744f5e3d04e183774f14"
+        },
+        {
+          "path": "engines/3d/packages/kernel-td3d/src/types.ts",
+          "bytes": 7298,
+          "sha256": "46f1b879542162ad95c666264f2e1bbef1e3e9a3b6641cdb7370a22e8c6bba07"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "3 个源文件 · 单测 1 个文件 / 566 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-td3d/test/kernel-td3d.test.ts"
+      ]
+    },
+    {
+      "id": "3d:td3d:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（16 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/env-grass.glb",
+          "bytes": 632424,
+          "sha256": "821e8c502cc47278c66cb9f54a2ee7882e2d019d06d133cf8b88a7b019b195a5",
+          "label": "env-grass"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/env-snow.glb",
+          "bytes": 487804,
+          "sha256": "810218314110162807e8e5d5f46e979116a71086d4525f14f813889eba765801",
+          "label": "env-snow"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/env-lava.glb",
+          "bytes": 411220,
+          "sha256": "28f9ff9588f5d8e416dd8568ae9bba35993bbf8a4431878cccfc28a16ddacefc",
+          "label": "env-lava"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/tower-arrow.glb",
+          "bytes": 89636,
+          "sha256": "56cb13c5d73ade1fa1448938f7c48da0ae7a89bb3f6ecb76db2d0dedc452d292",
+          "label": "tower-arrow"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/tower-cannon.glb",
+          "bytes": 127988,
+          "sha256": "865c5f61d8ab3c5ed58e247a44c6c4c620ba8aff69d031282e212ea29a378aa2",
+          "label": "tower-cannon"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/tower-frost.glb",
+          "bytes": 79740,
+          "sha256": "fdd20ea8a5b79fec93e54170ce0612492f43bd29d790317b66e3617766cf8682",
+          "label": "tower-frost"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/tower-tesla.glb",
+          "bytes": 89908,
+          "sha256": "261853eeb22cc11b7d14c11a0e554fb4e94d2d934057dca8ea26acd12fa68c50",
+          "label": "tower-tesla"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/tower-flame.glb",
+          "bytes": 92328,
+          "sha256": "3fcbf34bbbff27ccd281f02236d2b4188eadce798036b528e5041925fec596ad",
+          "label": "tower-flame"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/enemy-slime.glb",
+          "bytes": 70444,
+          "sha256": "3929178f2589e14265527bf9267a97b06eca9f2f6935b838d08807575078ed82",
+          "label": "enemy-slime"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/enemy-runner.glb",
+          "bytes": 103480,
+          "sha256": "d30f1e028b98443b9836890c31fb53f0f9548b425a91804b192bbb249d059830",
+          "label": "enemy-runner"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/enemy-brute.glb",
+          "bytes": 99488,
+          "sha256": "86ee96d6d28b247b9c769b862f6a7bfc2d1f3eb0e8b98feac07340e3ce7c7fea",
+          "label": "enemy-brute"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/enemy-shield.glb",
+          "bytes": 161248,
+          "sha256": "de5015d9ed35e5beffddc9f7ef9b641f9c5adecd71763c3c708ef25fcbaca82f",
+          "label": "enemy-shield"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/enemy-wisp.glb",
+          "bytes": 67860,
+          "sha256": "3f12072dea705b0be0498ba87bdd8dcea284406b677d12a2b15e9639ef1711b3",
+          "label": "enemy-wisp"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/enemy-splitter.glb",
+          "bytes": 93776,
+          "sha256": "d0be4306b711d9553dbf5bf5c5706fa7779f633a595af96ba9f38a15feea0dbc",
+          "label": "enemy-splitter"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/enemy-shaman.glb",
+          "bytes": 91948,
+          "sha256": "723bcbda9fb8587857bec14e0b057f6b287f5d54d563ec14e38d202a02af4869",
+          "label": "enemy-shaman"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/models/enemy-titan.glb",
+          "bytes": 165228,
+          "sha256": "2900c420ff6d4d811015d997b1da5794b86044d315d381179cab8815544af546",
+          "label": "enemy-titan"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/td3d/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/td3d/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:comfy:tex-td3d-grass-ground",
+      "stage": "texture",
+      "title": "翠风草原地面基色（运行时贴到 TdGround 材质）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：明亮清新的卡通风格翠绿草地，短绒草叶细密均匀，点缀少量三叶草与极小的白色和黄色野花，色调鲜润通透，微缩沙盘质感，平面正交俯视，光照均匀柔和，无高光无阴影，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。",
+      "seed": 6101,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/td3d/public/assets/textures/tex-td3d-grass-ground.jpg",
+          "bytes": 560450,
+          "sha256": "3ce22c7cb40ad54144c1100184e37ad1bc22b8a78a9042014e0ed1db9d33ccff",
+          "label": "tex-td3d-grass-ground"
+        }
+      ],
+      "durationMs": 12449,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-td3d-grass-ground · 1024×1024 · 服务端 12376 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json · 母版出图（apps/td3d/public/assets/textures/tex-td3d-grass-ground.png）未入库，此处指向由母版派生的发布文件：tex-td3d-grass-ground",
+      "evidence": [
+        "engines/3d/assets-src/td3d/comfy/jobs/tex-td3d-grass-ground.json",
+        "engines/3d/assets-src/td3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:comfy:tex-td3d-grass-path",
+      "stage": "texture",
+      "title": "翠风草原路径基色（流场路径地砖贴图）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：卡通奇幻风格的古老暖米色石板小路，大小不一的圆角鹅卵石与青石板整齐镶嵌，石缝间夹着少量青苔，表面细腻温润，微缩沙盘质感，平面正交俯视，光照均匀柔和，无高光无阴影，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。",
+      "seed": 6102,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/td3d/public/assets/textures/tex-td3d-grass-path.jpg",
+          "bytes": 198233,
+          "sha256": "2fbdc696faddf1265b38006b37784d19f0318df94c200a23a184c30efe2ed31a",
+          "label": "tex-td3d-grass-path"
+        }
+      ],
+      "durationMs": 14604,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-td3d-grass-path · 1024×1024 · 服务端 14528 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json · 母版出图（apps/td3d/public/assets/textures/tex-td3d-grass-path.png）未入库，此处指向由母版派生的发布文件：tex-td3d-grass-path",
+      "evidence": [
+        "engines/3d/assets-src/td3d/comfy/jobs/tex-td3d-grass-path.json",
+        "engines/3d/assets-src/td3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:comfy:tex-td3d-snow-ground",
+      "stage": "texture",
+      "title": "霜峰雪原地面基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：纯净的卡通风格雪原雪地，细腻白雪表面带有柔和的风纹起伏与细小闪烁的冰晶颗粒，淡蓝白冷色调，局部透出浅冰蓝色阴影层次，微缩沙盘质感，平面正交俯视，光照均匀柔和，无高光无硬阴影，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。",
+      "seed": 6103,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/td3d/public/assets/textures/tex-td3d-snow-ground.jpg",
+          "bytes": 196459,
+          "sha256": "b13c6d3965f5dc6396a6ee6394ee072441608e576bc86b19a74f825cdb26b2fd",
+          "label": "tex-td3d-snow-ground"
+        }
+      ],
+      "durationMs": 14423,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-td3d-snow-ground · 1024×1024 · 服务端 14352 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json · 母版出图（apps/td3d/public/assets/textures/tex-td3d-snow-ground.png）未入库，此处指向由母版派生的发布文件：tex-td3d-snow-ground",
+      "evidence": [
+        "engines/3d/assets-src/td3d/comfy/jobs/tex-td3d-snow-ground.json",
+        "engines/3d/assets-src/td3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:comfy:tex-td3d-snow-path",
+      "stage": "texture",
+      "title": "霜峰雪原路径基色（冰封石板路）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：卡通奇幻风格的冰封蓝灰色石板路，圆角冰蚀石块整齐镶嵌，石缝间填着细碎白雪与淡青色冰晶，表面带柔和的霜花纹理，冷冽清澈，微缩沙盘质感，平面正交俯视，光照均匀柔和，无高光无硬阴影，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。",
+      "seed": 6104,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/td3d/public/assets/textures/tex-td3d-snow-path.jpg",
+          "bytes": 280946,
+          "sha256": "cd58cc6f23cc5bf9015f9ae458c3ae639934eef44b9daf8b19b0cc2b69f172b0",
+          "label": "tex-td3d-snow-path"
+        }
+      ],
+      "durationMs": 4229,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-td3d-snow-path · 1024×1024 · 服务端 4165 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json · 母版出图（apps/td3d/public/assets/textures/tex-td3d-snow-path.png）未入库，此处指向由母版派生的发布文件：tex-td3d-snow-path",
+      "evidence": [
+        "engines/3d/assets-src/td3d/comfy/jobs/tex-td3d-snow-path.json",
+        "engines/3d/assets-src/td3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:comfy:tex-td3d-lava-ground",
+      "stage": "texture",
+      "title": "熔心火山地面基色",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：卡通奇幻风格的深褐黑色火山玄武岩地面，不规则的暗色冷却岩壳板块，板块裂缝间透出细窄的橙红色熔岩微光，火山灰与焦黑颗粒质感，整体偏暗以衬托路径，微缩沙盘质感，平面正交俯视，光照均匀，无高光，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。",
+      "seed": 6105,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/td3d/public/assets/textures/tex-td3d-lava-ground.jpg",
+          "bytes": 198158,
+          "sha256": "0ac0dd9ffd1dd84b6eb59966eedf46897144ffc67be2cca46b23bc6ca1d19d46",
+          "label": "tex-td3d-lava-ground"
+        }
+      ],
+      "durationMs": 4214,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-td3d-lava-ground · 1024×1024 · 服务端 4151 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json · 母版出图（apps/td3d/public/assets/textures/tex-td3d-lava-ground.png）未入库，此处指向由母版派生的发布文件：tex-td3d-lava-ground",
+      "evidence": [
+        "engines/3d/assets-src/td3d/comfy/jobs/tex-td3d-lava-ground.json",
+        "engines/3d/assets-src/td3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:comfy:tex-td3d-lava-path",
+      "stage": "texture",
+      "title": "熔心火山路径基色（黑曜石熔岩地砖）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：卡通奇幻风格的暗紫灰色黑曜石地砖道路，规整圆角方形与六边形石砖镶嵌，砖缝间流淌细窄明亮的橙黄熔岩发光线条，砖面有轻微火山玻璃反光与余烬斑点，炽热神秘，微缩沙盘质感，平面正交俯视，光照均匀，无高光，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。",
+      "seed": 6106,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/td3d/public/assets/textures/tex-td3d-lava-path.jpg",
+          "bytes": 193213,
+          "sha256": "11c93c92e16bb2d00bf924de30a785499515a013c1f9761cbf67da3d61385227",
+          "label": "tex-td3d-lava-path"
+        }
+      ],
+      "durationMs": 4219,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-td3d-lava-path · 1024×1024 · 服务端 4154 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json · 母版出图（apps/td3d/public/assets/textures/tex-td3d-lava-path.png）未入库，此处指向由母版派生的发布文件：tex-td3d-lava-path",
+      "evidence": [
+        "engines/3d/assets-src/td3d/comfy/jobs/tex-td3d-lava-path.json",
+        "engines/3d/assets-src/td3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版（再由 Pillow 派生 512 / 192 / maskable / apple-touch）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标设计：一座闪闪发光的蓝水晶魔法防御塔矗立在翠绿浮空小岛中央，塔顶悬浮金色能量球，前方蜿蜒石板路上有几只圆滚滚的卡通史莱姆与举盾小怪正在进攻，背景是碧蓝天空与淡淡云朵，3D 卡通渲染旗舰手游图标质感，Q 版微缩沙盘，中心构图，色彩鲜明，光影立体，干净醒目，无文字。",
+      "seed": 6111,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/td3d/comfy/selected/icon-master.png",
+          "bytes": 1182992,
+          "sha256": "477ba9335c0336c21cb9eb2bef06d54726db5a428ae7c978ab51460cf1920f2f"
+        }
+      ],
+      "durationMs": 4234,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4173 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json",
+      "evidence": [
+        "engines/3d/assets-src/td3d/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/td3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "竖屏启动屏主视觉（转 WebP 1170×2532）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖屏手机游戏主视觉插画：三座漂浮在云海之上的奇幻微缩沙盘岛屿纵向层叠——上方是阳光明媚的翠绿草原浮岛，岛上有蓝水晶箭塔与蜿蜒石板路；中间是飘雪的冰峰浮岛与冰晶魔法塔；下方是熔岩流淌的火山浮岛与烈焰炮台；圆滚滚的卡通史莱姆、举盾卫士与幼狼沿路进攻，魔法光芒与飞弹划出弧线；顶部留出大面积干净蓝天渐变用于标题，电影级 3D 卡通渲染，体积光，高细节，史诗塔防氛围，无文字。",
+      "seed": 6121,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/td3d/comfy/selected/splash-portrait.png",
+          "bytes": 1814229,
+          "sha256": "e033d48797059398b6f94ef1897e39fec44b83c690d661913c2b003c0ef95672"
+        }
+      ],
+      "durationMs": 5513,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 768×1664 · 服务端 5450 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json",
+      "evidence": [
+        "engines/3d/assets-src/td3d/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/td3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "横屏启动屏主视觉（转 WebP 2532×1170）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横屏宽幅手机游戏主视觉插画：云海之上三座奇幻微缩沙盘浮岛横向铺开——左侧阳光翠绿草原浮岛配蓝水晶箭塔与石板路，中央冰封雪原浮岛配冰晶塔，右侧熔岩火山浮岛配烈焰炮台与黑曜石路；圆滚滚的卡通史莱姆、举盾卫士、飞行小精灵与远古石泰坦沿路进攻，魔法飞弹与闪电划出弧线；广角电影级构图，3D 卡通渲染，体积光，高细节，史诗塔防氛围，无文字。",
+      "seed": 6122,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/td3d/comfy/selected/splash-landscape.png",
+          "bytes": 1813787,
+          "sha256": "f00855a6727f188fa50e7bb742e9025c40ebba52312fa347e34094c3b3f1f793"
+        }
+      ],
+      "durationMs": 5217,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1664×768 · 服务端 5156 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json",
+      "evidence": [
+        "engines/3d/assets-src/td3d/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/td3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 12 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/td3d/public/assets/textures/tex-td3d-grass-ground.jpg",
+          "bytes": 560450,
+          "sha256": "3ce22c7cb40ad54144c1100184e37ad1bc22b8a78a9042014e0ed1db9d33ccff",
+          "label": "tex-td3d-grass-ground"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/textures/tex-td3d-grass-path.jpg",
+          "bytes": 198233,
+          "sha256": "2fbdc696faddf1265b38006b37784d19f0318df94c200a23a184c30efe2ed31a",
+          "label": "tex-td3d-grass-path"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/textures/tex-td3d-snow-ground.jpg",
+          "bytes": 196459,
+          "sha256": "b13c6d3965f5dc6396a6ee6394ee072441608e576bc86b19a74f825cdb26b2fd",
+          "label": "tex-td3d-snow-ground"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/textures/tex-td3d-snow-path.jpg",
+          "bytes": 280946,
+          "sha256": "cd58cc6f23cc5bf9015f9ae458c3ae639934eef44b9daf8b19b0cc2b69f172b0",
+          "label": "tex-td3d-snow-path"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/textures/tex-td3d-lava-ground.jpg",
+          "bytes": 198158,
+          "sha256": "0ac0dd9ffd1dd84b6eb59966eedf46897144ffc67be2cca46b23bc6ca1d19d46",
+          "label": "tex-td3d-lava-ground"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/textures/tex-td3d-lava-path.jpg",
+          "bytes": 193213,
+          "sha256": "11c93c92e16bb2d00bf924de30a785499515a013c1f9761cbf67da3d61385227",
+          "label": "tex-td3d-lava-path"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 189504,
+          "sha256": "4d73b68e3728b941666f1051433d45c13d508ab6dffe79e0c884cb21cbe31bea",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 190858,
+          "sha256": "1e286fb4fdbbfed1c00ab9188332ff7c2297ef480ecbacbd182fc826b3b7ce08",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/icons/icon-512.png",
+          "bytes": 380617,
+          "sha256": "8db98162a1973d5a1710d4a8c3ccf323061f9db9d1f057d7eca95ad3a40ecfc5",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/icons/icon-192.png",
+          "bytes": 67953,
+          "sha256": "4032821579310c166b18cbb79339c9108e1f6cb4e007aa5593150caed90a66ac",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/icons/icon-maskable-512.png",
+          "bytes": 227188,
+          "sha256": "c4f223842cc5e46468e61c8532230c21cf39f18785d947ffcea9d4bf336096c3",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/icons/apple-touch-icon.png",
+          "bytes": 52688,
+          "sha256": "3d6037dab9dd90bc24e8fd43fda153b758cfdaee08571321d8cb32fbcabc1ce6",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:td3d:bgm:bgm-grass",
+      "stage": "audio",
+      "title": "BGM · bgm-grass",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Bright strategic tower defense music, heroic woodwinds, pulsing string ostinato, marching snare, bright brass accents, focused adventurous meadow battle mood, vivid orchestral-electronic mix, seamless loop.",
+      "seed": 2026123145,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/bgm-grass.mp3",
+          "bytes": 1161399,
+          "sha256": "31bc4a75643db0b6f8d0f650c9319514f3bf3ad0d07b117820411f4490f878da",
+          "label": "bgm-grass"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "120 BPM · C major · 母带 58s 无缝循环 · -16.46 LUFS · TP -5.19 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:08:00.230Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:td3d:bgm:bgm-snow",
+      "stage": "audio",
+      "title": "BGM · bgm-snow",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Frosty tactical tower defense music, shimmering bells, tense string ostinato, deep drums, cold ambient pads, determined winter battle mood, wide cinematic mix, seamless loop.",
+      "seed": 2026123146,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/bgm-snow.mp3",
+          "bytes": 1161398,
+          "sha256": "cbd968609aa864bef0d606e6b540f727fcb0388e9a141b30beb1e7aae22eb455",
+          "label": "bgm-snow"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "108 BPM · A minor · 母带 58s 无缝循环 · -16.44 LUFS · TP -4.63 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:08:03.349Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:td3d:bgm:bgm-lava",
+      "stage": "audio",
+      "title": "BGM · bgm-lava",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Intense volcanic tower defense music, driving percussion, aggressive brass stabs, distorted synth bass, urgent string ostinato, fiery epic battle mood, powerful punchy mix, seamless loop.",
+      "seed": 2026123147,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/bgm-lava.mp3",
+          "bytes": 1161398,
+          "sha256": "f671ecf68d747503fdf5d25ad9aff2bbbff340c4c4fb8937fcb9b7ef26f661c9",
+          "label": "bgm-lava"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "132 BPM · D minor · 母带 58s 无缝循环 · -16.39 LUFS · TP -1.31 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:08:06.368Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:td3d:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（22 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-ui-tap.mp3",
+          "bytes": 1505,
+          "sha256": "bd896aaf56a9ea2ea85e261b8ea8b3b6b825dbc425e175ee737c3d8e8457b069",
+          "label": "sfx-ui.tap"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-ui-confirm.mp3",
+          "bytes": 3386,
+          "sha256": "5c2597971b3bdb41f3174ac335d46873494a48177e3ae230c36b941cdd3ef369",
+          "label": "sfx-ui.confirm"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-ui-cancel.mp3",
+          "bytes": 2968,
+          "sha256": "6f61ff53121c8470e0d20d9cb35963e800fb59895986cfdfe654a4894380fa2a",
+          "label": "sfx-ui.cancel"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-ui-toggle.mp3",
+          "bytes": 1296,
+          "sha256": "f871a600da41df3c705c0c75349406a745715cbe54cc4962d2af67047789778a",
+          "label": "sfx-ui.toggle"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-ui-error.mp3",
+          "bytes": 3386,
+          "sha256": "8fd0534cb7897c76af84eb95ff07d9b79379189e178fcf21702e677120b880f8",
+          "label": "sfx-ui.error"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-wave-start.mp3",
+          "bytes": 6521,
+          "sha256": "d301df3b35295c5171536646b49a8d4858f952a22212d095b9f2d51e5c432f95",
+          "label": "sfx-wave.start"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-wave-clear.mp3",
+          "bytes": 7357,
+          "sha256": "43b4dab25fe298c4a8cda118ba614780a10d4f61a03710365fae4a6b1d22a81f",
+          "label": "sfx-wave.clear"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-wave-boss.mp3",
+          "bytes": 9029,
+          "sha256": "0a5e21f615c0f5ca32e0376d9612e03cafd997a382f42a074aadd056127a61ad",
+          "label": "sfx-wave.boss"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-build.mp3",
+          "bytes": 4013,
+          "sha256": "30efb4b789b21fc204ef003e12c004e394c58ae4c492420ce5611753830471a8",
+          "label": "sfx-build"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-upgrade.mp3",
+          "bytes": 5476,
+          "sha256": "6e0c17e30be2b1869d9145ab86c0ae5e6b4da562aaeb514f34a5a130b959da96",
+          "label": "sfx-upgrade"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-sell.mp3",
+          "bytes": 3386,
+          "sha256": "7746dc0f649c5f941bd8f0c2ebac1ef87bdffce65fb440c9891cb9c30deba9d6",
+          "label": "sfx-sell"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-gold.mp3",
+          "bytes": 3386,
+          "sha256": "722f61b8fbe8af66130f944f820b82280a1a27ee1be7dad32dc81b21e142cf62",
+          "label": "sfx-gold"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-arrow.mp3",
+          "bytes": 2132,
+          "sha256": "70e941e7927c4550d8da99aace1c5fe8026d096ab53d1dae49df966e4019c63e",
+          "label": "sfx-arrow"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-cannon.mp3",
+          "bytes": 5267,
+          "sha256": "9c4ed5896a1fc8ed3fa559946fc57a10633b86740e46e6be4d70632daa760278",
+          "label": "sfx-cannon"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-frost.mp3",
+          "bytes": 4013,
+          "sha256": "9046e620c77ab99ed783271c807321b47ae9476d3376753b755f907c9cc6bed2",
+          "label": "sfx-frost"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-tesla.mp3",
+          "bytes": 3386,
+          "sha256": "4b627cd16ddd28d9ce7241d93b1726fe1d5181c1fc41c5fa66483c071b9f4413",
+          "label": "sfx-tesla"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-flame.mp3",
+          "bytes": 5058,
+          "sha256": "b02541c74516b143576af9b4bab6209b5fb8ccd82fc91913e0fa63ab2f7b7946",
+          "label": "sfx-flame"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-hit.mp3",
+          "bytes": 1505,
+          "sha256": "6bbf8a3662a20558561afa8ae0d9793edcb75978bdcb5ba51e5ab0fb04298508",
+          "label": "sfx-hit"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-enemy-die.mp3",
+          "bytes": 3386,
+          "sha256": "48cf339788d2a4f625bca5c697316359d07b54e3af663d5044e22a016bc4142a",
+          "label": "sfx-enemy.die"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-leak.mp3",
+          "bytes": 5476,
+          "sha256": "f7ee73bd3a4937de33d9421017d6cfc1734e52f4096ec36961b60bfa7d880883",
+          "label": "sfx-leak"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-victory.mp3",
+          "bytes": 14880,
+          "sha256": "e84523f308731325eb0792d3d9c716b91555a92bfb93cb768ab8f4ddf1f679ae",
+          "label": "sfx-victory"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/audio/sfx-defeat.mp3",
+          "bytes": 12999,
+          "sha256": "d66d8ea3e1a87dfc1722d34cf027a896567eaea1cf0b3f20cbafc87520c2dd73",
+          "label": "sfx-defeat"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/td3d/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/td3d/audio/sfx-manifest.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/td3d/package.json",
+          "bytes": 328,
+          "sha256": "e7f3015256e4fa60cdf4973f81d9a94aac880a2a01570877b2aff99bd38134ec"
+        },
+        {
+          "path": "engines/3d/apps/td3d/index.html",
+          "bytes": 4665,
+          "sha256": "c9830b14db41d0deab78c063b75057c651889677892409c1c9bbdf4b33041480"
+        },
+        {
+          "path": "engines/3d/apps/td3d/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "05d2c1b7ea4daabeebec7bc2d0b5c088342298d4b0c91c99cf8b00d6f8c71b1e"
+        },
+        {
+          "path": "engines/3d/apps/td3d/src/audio.ts",
+          "bytes": 2465,
+          "sha256": "698ea0c3223bd96f0d64e5e6afec40ef00e0400c8d48546732c8d62bf0bdc3c3"
+        },
+        {
+          "path": "engines/3d/apps/td3d/src/i18n.ts",
+          "bytes": 13407,
+          "sha256": "eb5223308c0d8b9e1617c342582e64c880e013d4715f38fb658923649c25905e"
+        },
+        {
+          "path": "engines/3d/apps/td3d/src/main.ts",
+          "bytes": 52184,
+          "sha256": "b299138bb53fd5cc5931521d36ddd95a9603cb825db3338b9552d22100712efa"
+        },
+        {
+          "path": "engines/3d/apps/td3d/src/options.ts",
+          "bytes": 9207,
+          "sha256": "53f89c79f208b7e9514416b73125441eb196cd9963bc2c8aab2c88d242c8c597"
+        },
+        {
+          "path": "engines/3d/apps/td3d/src/scene.ts",
+          "bytes": 46694,
+          "sha256": "d26b40ec5c08ffc1ab310f26972f7646be9ee06d0a1a90be2f923f214b820788"
+        },
+        {
+          "path": "engines/3d/apps/td3d/src/style.css",
+          "bytes": 32933,
+          "sha256": "db9267327cb6e3154033cfe20978a32c0c49747839be740eb683d39ef2790586"
+        },
+        {
+          "path": "engines/3d/apps/td3d/src/ui.ts",
+          "bytes": 28353,
+          "sha256": "1f90d056e3a4c218f0d4aaa27bc98c09b151e89fa1ea4cb1b56a05fd0581876a"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/td3d-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/td3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/td3d/manifest.json",
+          "bytes": 6017,
+          "sha256": "b72096f153cac5941b22c90cbe4f84dc08ea455fd0db99376dd8473915aa91c8"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/td3d/app.js",
+          "bytes": 1200060,
+          "sha256": "67fb31c16759f7d602cc460c101fe855a4a3f1735fb768383f24054f1a0cb987"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/td3d/app.css",
+          "bytes": 24209,
+          "sha256": "1e976351b823e892c4adf66a5ef5cbf2b8194735cd0f4bebd56b7a47d3da252f"
+        },
+        {
+          "path": "engines/3d/apps/td3d/dist/index.html",
+          "bytes": 4844,
+          "sha256": "466d6d3ae64e256d8b3456b260524d41650e5a1f60ce3ab67a3d72ab688ed593"
+        }
+      ],
+      "durationMs": 784,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:58.479Z · dist 70 文件 / 11.16 MB · app.js 1,200,060 B · app.css 24,209 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/td3d/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/td3d/td3d-1.1.0-single.html",
+          "bytes": 10550563,
+          "sha256": "ce358c9df2eac311d83a3b442029674523bfd5a5267f8f24944659b3dc65f60d"
+        },
+        {
+          "path": "engines/3d/examples/td3d/td3d-1.1.0-web.zip",
+          "bytes": 8166425,
+          "sha256": "de437d1f39a3552f1c4c5a18aef8f5cc6f7978a1d5908b22a8a8d27e05fec29b"
+        }
+      ],
+      "durationMs": 1312,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 10.06 MB（软 15 / 硬 20 MB）· 内联 53 文件（16 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 873 ms / 首屏 854 ms） · Web ZIP 72 条目",
+      "evidence": [
+        "engines/3d/examples/td3d/td3d-1.1.0-single.json",
+        "engines/3d/examples/td3d/td3d-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:td3d:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头史诗般缓慢环绕三座浮空战场岛屿，翠绿森林岛、冰晶城堡与熔岩火山，蓝色水晶塔与熔岩火光呼吸闪烁，飞龙在空中盘旋，云海翻涌，电影级运镜，画面稳定连贯，无文字",
+      "seed": 20261243,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/td3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 190858,
+          "sha256": "1e286fb4fdbbfed1c00ab9188332ff7c2297ef480ecbacbd182fc826b3b7ce08",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/td3d/public/assets/video/intro.mp4",
+          "bytes": 1386962,
+          "sha256": "1a18d1f77cf90922af9224b925f90e40a00673a318094dd4542c9c70267c33df",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/video/intro-master.mp4",
+          "bytes": 2691759,
+          "sha256": "94b3e8c0087cd01a1b60f609df2ca83c8a928b4848f96e2f27b8921d8061c829",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/video/outro.mp4",
+          "bytes": 955073,
+          "sha256": "72e3131e7b0d74bdf3cf9b3223e7ddbc53148b93d7de9c8f8d5e8f8a4fff32b1",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/td3d/public/assets/video/transition.mp4",
+          "bytes": 1595244,
+          "sha256": "2805581035ccda9d074fe5425a62b8886c1e741f9bffcc37cbf1c43eb62131ed",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1729503,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 1.32 MB · SSIM 0.839 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 2.57 MB · SSIM 0.883 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 0.91 MB · SSIM 0.841 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.52 MB · SSIM 0.841 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/td3d/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/td3d-intro-fast-20261231T080322.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/td3d-strip.jpg",
+        "engines/3d/apps/td3d/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/td3d-intro-master-20261231T122533.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/td3d-master-strip.jpg",
+        "engines/3d/apps/td3d/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/td3d-outro-fast-20261231T154322.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/td3d-outro-strip.jpg",
+        "engines/3d/apps/td3d/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/td3d-transition-fast-20261231T164408.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/td3d-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.839（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.883（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.841（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.841（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "18/18 项通过 · app v0.20.0 · 载入 517 ms",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-td3d-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "12/12 项通过 · app v0.20.0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-td3d-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 62/62 · AppFeel 8/8 · 矩阵 46/46 · 探针 4/4 · 安全区 3/3 · 运行时 1/1",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-td3d-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 2 · 待补 0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-td3d-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 873 ms / 首屏 854 ms · 内联 53 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/td3d/td3d-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 566 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-td3d/test/kernel-td3d.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/td3d/assets.manifest.json",
+      "role": "manifest",
+      "note": "63 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/td3d/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/td3d/td3d-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-td3d/test/kernel-td3d.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/td3d/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/td3d/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "9 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/td3d/comfy/jobs/tex-td3d-grass-ground.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/td3d/comfy/jobs/tex-td3d-grass-path.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/td3d/comfy/jobs/tex-td3d-snow-ground.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/td3d/comfy/jobs/tex-td3d-snow-path.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/td3d/comfy/jobs/tex-td3d-lava-ground.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/td3d/comfy/jobs/tex-td3d-lava-path.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/td3d/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/td3d/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/td3d/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/assets-src/td3d/audio/sfx-manifest.json",
+      "role": "manifest"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/td3d/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 70 文件"
+    },
+    {
+      "path": "engines/3d/examples/td3d/td3d-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 72 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-td3d-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-td3d-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-td3d-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-td3d-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

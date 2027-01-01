@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\books.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\books.glb",
+  "bytes": 67160,
+  "elapsedMs": 349.8,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "books",
+      "vertices": 612,
+      "triangles": 1192,
+      "materials": [
+        "R_ClothRed",
+        "R_Bone",
+        "R_ClothBlue",
+        "R_ClothPurple",
+        "R_Gold",
+        "R_GlowGold",
+        "R_GlowOrange"
+      ]
+    }
+  ],
+  "totalVertices": 612,
+  "totalTriangles": 1192,
+  "materials": [
+    "R_Bone",
+    "R_ClothBlue",
+    "R_ClothPurple",
+    "R_ClothRed",
+    "R_GlowGold",
+    "R_GlowOrange",
+    "R_Gold"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\blender\\spring.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hop-platform\\public\\assets\\models\\spring.glb",
+  "bytes": 57808,
+  "elapsedMs": 343.5,
+  "scene": "hop_spring",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "SpringMesh",
+      "vertices": 1020,
+      "triangles": 2032,
+      "materials": [
+        "SpringBase",
+        "SpringRim",
+        "SpringCoil",
+        "SpringPad"
+      ]
+    }
+  ],
+  "totalVertices": 1020,
+  "totalTriangles": 2032,
+  "materials": [
+    "SpringBase",
+    "SpringCoil",
+    "SpringPad",
+    "SpringRim"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

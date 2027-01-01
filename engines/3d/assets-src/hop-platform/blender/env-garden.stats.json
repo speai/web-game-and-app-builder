@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\blender\\env-garden.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hop-platform\\public\\assets\\models\\env-garden.glb",
+  "bytes": 244756,
+  "elapsedMs": 352.5,
+  "scene": "hop_env-garden",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "EnvMesh",
+      "vertices": 4144,
+      "triangles": 8052,
+      "materials": [
+        "EnvSun",
+        "EnvTreeTrunk",
+        "EnvIslandRock",
+        "EnvIslandGrass",
+        "EnvTreeLeaf",
+        "EnvTreeLeafLight",
+        "EnvBloom",
+        "EnvWater"
+      ]
+    }
+  ],
+  "totalVertices": 4144,
+  "totalTriangles": 8052,
+  "materials": [
+    "EnvBloom",
+    "EnvIslandGrass",
+    "EnvIslandRock",
+    "EnvSun",
+    "EnvTreeLeaf",
+    "EnvTreeLeafLight",
+    "EnvTreeTrunk",
+    "EnvWater"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

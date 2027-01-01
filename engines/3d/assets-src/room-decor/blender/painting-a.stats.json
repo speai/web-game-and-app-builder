@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\painting-a.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\painting-a.glb",
+  "bytes": 15672,
+  "elapsedMs": 350.5,
+  "scene": "Scene",
+  "objectCount": 4,
+  "objectsByType": {
+    "MESH": 4
+  },
+  "meshes": [
+    {
+      "name": "Frame",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "Mat",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Art"
+      ]
+    },
+    {
+      "name": "Canvas",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Art"
+      ]
+    },
+    {
+      "name": "Nail",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Metal"
+      ]
+    }
+  ],
+  "totalVertices": 114,
+  "totalTriangles": 212,
+  "materials": [
+    "Art",
+    "Metal",
+    "Palette"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

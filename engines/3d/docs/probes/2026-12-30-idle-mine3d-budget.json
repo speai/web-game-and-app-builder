@@ -1,0 +1,274 @@
+{
+  "generatedAt": "2026-12-30T08:11:22.066Z",
+  "ok": true,
+  "softWarnings": 3,
+  "pending": 0,
+  "checks": [
+    {
+      "name": "JS gzip（入口 chunk 合计）",
+      "actual": 368363,
+      "soft": 1258291.2,
+      "hard": 1677721.6,
+      "status": "pass",
+      "detail": "index+three gzip=0.35 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）",
+      "unit": "bytes",
+      "display": {
+        "name": "JS gzip（入口 chunk 合计）",
+        "status": "PASS",
+        "actual": "0.35 MB",
+        "soft": "1.20 MB",
+        "hard": "1.60 MB",
+        "detail": "index+three gzip=0.35 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）"
+      }
+    },
+    {
+      "name": "首包（html+css+入口 js，gzip）",
+      "actual": 377399,
+      "soft": 2621440,
+      "hard": 3145728,
+      "status": "pass",
+      "detail": "html 2012B + css 7024B + js 368363B",
+      "unit": "bytes",
+      "display": {
+        "name": "首包（html+css+入口 js，gzip）",
+        "status": "PASS",
+        "actual": "0.36 MB",
+        "soft": "2.50 MB",
+        "hard": "3.00 MB",
+        "detail": "html 2012B + css 7024B + js 368363B"
+      }
+    },
+    {
+      "name": "GLB 模型合计",
+      "actual": 1679392,
+      "soft": 3670016,
+      "hard": 7340032,
+      "status": "pass",
+      "detail": "22 个 GLB",
+      "unit": "bytes",
+      "display": {
+        "name": "GLB 模型合计",
+        "status": "PASS",
+        "actual": "1.60 MB",
+        "soft": "3.50 MB",
+        "hard": "7.00 MB",
+        "detail": "22 个 GLB"
+      }
+    },
+    {
+      "name": "贴图合计",
+      "actual": 2155166,
+      "soft": 1572864,
+      "hard": 6291456,
+      "status": "warn",
+      "detail": "12 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）",
+      "unit": "bytes",
+      "display": {
+        "name": "贴图合计",
+        "status": "WARN",
+        "actual": "2.06 MB",
+        "soft": "1.50 MB",
+        "hard": "6.00 MB",
+        "detail": "12 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）"
+      }
+    },
+    {
+      "name": "音频合计",
+      "actual": 2144160,
+      "soft": 2097152,
+      "hard": 3145728,
+      "status": "warn",
+      "detail": "3 首 BGM + 16 个 SFX（程序化合成 mp3）",
+      "unit": "bytes",
+      "display": {
+        "name": "音频合计",
+        "status": "WARN",
+        "actual": "2.04 MB",
+        "soft": "2.00 MB",
+        "hard": "3.00 MB",
+        "detail": "3 首 BGM + 16 个 SFX（程序化合成 mp3）"
+      }
+    },
+    {
+      "name": "UI 图合计（启动屏 + 图标）",
+      "actual": 1006760,
+      "soft": 1048576,
+      "hard": 1572864,
+      "status": "pass",
+      "detail": "splash ×2 + icons ×4",
+      "unit": "bytes",
+      "display": {
+        "name": "UI 图合计（启动屏 + 图标）",
+        "status": "PASS",
+        "actual": "0.96 MB",
+        "soft": "1.00 MB",
+        "hard": "1.50 MB",
+        "detail": "splash ×2 + icons ×4"
+      }
+    },
+    {
+      "name": "资产总计",
+      "actual": 6985478,
+      "soft": 10485760,
+      "hard": 15728640,
+      "status": "pass",
+      "detail": "manifest 59 项",
+      "unit": "bytes",
+      "display": {
+        "name": "资产总计",
+        "status": "PASS",
+        "actual": "6.66 MB",
+        "soft": "10.00 MB",
+        "hard": "15.00 MB",
+        "detail": "manifest 59 项"
+      }
+    },
+    {
+      "name": "PWA 套件 zip",
+      "actual": 6166529,
+      "soft": 13631488,
+      "hard": 16777216,
+      "status": "pass",
+      "detail": "examples/idle-mine3d/idle-mine3d-0.26.0-web.zip",
+      "unit": "bytes",
+      "display": {
+        "name": "PWA 套件 zip",
+        "status": "PASS",
+        "actual": "5.88 MB",
+        "soft": "13.00 MB",
+        "hard": "16.00 MB",
+        "detail": "examples/idle-mine3d/idle-mine3d-0.26.0-web.zip"
+      }
+    },
+    {
+      "name": "单文件 HTML",
+      "actual": 9821876,
+      "soft": 15728640,
+      "hard": 20971520,
+      "status": "pass",
+      "detail": "examples/idle-mine3d/idle-mine3d-0.26.0-single.html",
+      "unit": "bytes",
+      "display": {
+        "name": "单文件 HTML",
+        "status": "PASS",
+        "actual": "9.37 MB",
+        "soft": "15.00 MB",
+        "hard": "20.00 MB",
+        "detail": "examples/idle-mine3d/idle-mine3d-0.26.0-single.html"
+      }
+    },
+    {
+      "name": "draw calls 峰值",
+      "actual": 575,
+      "soft": 140,
+      "hard": null,
+      "status": "warn",
+      "detail": "探针：docs/probes/2026-12-30-idle-mine3d-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "draw calls 峰值",
+        "status": "WARN",
+        "actual": "575",
+        "soft": "140",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-30-idle-mine3d-smoke.json"
+      }
+    },
+    {
+      "name": "三角面峰值",
+      "actual": 49767,
+      "soft": 320000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-30-idle-mine3d-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "三角面峰值",
+        "status": "PASS",
+        "actual": "49,767",
+        "soft": "320,000",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-30-idle-mine3d-smoke.json"
+      }
+    },
+    {
+      "name": "显存占用（估算）",
+      "actual": 73,
+      "soft": 256,
+      "hard": null,
+      "status": "pass",
+      "detail": "textures=29 geometries=undefined（粗估 2.5MB/贴图 + 0.35MB/几何）",
+      "unit": "MB-est",
+      "display": {
+        "name": "显存占用（估算）",
+        "status": "PASS",
+        "actual": "73 MB(est)",
+        "soft": "256",
+        "hard": "n/a",
+        "detail": "textures=29 geometries=undefined（粗估 2.5MB/贴图 + 0.35MB/几何）"
+      }
+    },
+    {
+      "name": "加载耗时（navigate → ready）",
+      "actual": 664,
+      "soft": 5000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-30-idle-mine3d-smoke.json",
+      "unit": "ms",
+      "display": {
+        "name": "加载耗时（navigate → ready）",
+        "status": "PASS",
+        "actual": "664 ms",
+        "soft": "5000 ms",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-30-idle-mine3d-smoke.json"
+      }
+    }
+  ],
+  "build": {
+    "entryJs": [
+      {
+        "file": "assets/index-Bq71JhDG.js",
+        "bytes": 548410,
+        "gzip": 217762
+      },
+      {
+        "file": "assets/three-Bgy736qa.js",
+        "bytes": 597095,
+        "gzip": 148928
+      },
+      {
+        "file": "game-config.js",
+        "bytes": 225,
+        "gzip": 241
+      },
+      {
+        "file": "sw.js",
+        "bytes": 3286,
+        "gzip": 1432
+      }
+    ],
+    "lazyJs": [
+      {
+        "file": "assets/basis_transcoder-o4Hde_L7.js",
+        "bytes": 57529,
+        "gzip": 15169
+      }
+    ],
+    "cssBytes": 31759,
+    "cssGzip": 7024,
+    "htmlBytes": 4863,
+    "htmlGzip": 2012,
+    "distTotalBytes": 8763314,
+    "pwaZip": {
+      "file": "examples/idle-mine3d/idle-mine3d-0.26.0-web.zip",
+      "bytes": 6166529
+    },
+    "singleHtml": {
+      "file": "examples/idle-mine3d/idle-mine3d-0.26.0-single.html",
+      "bytes": 9821876
+    }
+  },
+  "probe": "docs/probes/2026-12-30-idle-mine3d-smoke.json"
+}

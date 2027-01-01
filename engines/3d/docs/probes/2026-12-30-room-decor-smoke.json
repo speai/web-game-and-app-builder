@@ -1,0 +1,144 @@
+{
+  "suite": "room-decor-smoke",
+  "generatedAt": "2026-12-30T04:28:14.789Z",
+  "appVersion": "0.24.0",
+  "browser": "Edg/159.0.4402.78",
+  "loadMs": 1274,
+  "stage": {
+    "calls": 295,
+    "triangles": 27930,
+    "textures": 30,
+    "quality": "ultra",
+    "dpr": 2,
+    "postfx": true,
+    "theme": "cream"
+  },
+  "checks": [
+    {
+      "id": "boot",
+      "name": "启动就绪进入主菜单（版本一致 / 原生品牌「房间装扮」/ 无白标覆盖 / 奶油主题 / 零错误 / manifest 校验通过）",
+      "ok": true,
+      "detail": "loadMs=1274 tris=27930 calls=295 tex=30 manifestOk=1"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单：三模式卡（自由装修 / 主题任务 / 每日挑战）+ 开始 CTA + 工具钮（玩法 / 设置 / 全屏），触控高度 ≥44px",
+      "ok": true,
+      "detail": "{\"modes\":[{\"mode\":\"free\",\"on\":true,\"w\":328,\"h\":62,\"x\":31,\"y\":419},{\"mode\":\"task\",\"on\":false,\"w\":328,\"h\":62,\"x\":31,\"y\":489},{\"mode\":\"daily\",\"on\":false,\"w\":328,\"h\":62,\"x\":31,\"y\":559}],\"cta\":{\"w\":328,\"h\":56,\"x\":31,\"y\":631},\"tools\":[{\"act\":\"howto\",\"w\":77,\"h\":44,\"x\":73,\"y\":697},{\"act\":\"settings\",\"w\":77,\"h\":44,\"x\":157,\"y\":697},{\"act\":\"fullscreen\",\"w\":77,\"h\":44,\"x\":241,\"y\":697}]}"
+    },
+    {
+      "id": "ultra",
+      "name": "主菜单默认画质 ultra：SSAO + Bloom + SMAA 后处理链生效，DPR=2",
+      "ok": true,
+      "detail": "{\"q\":\"ultra\",\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true,\"dof\":true},\"dpr\":2}"
+    },
+    {
+      "id": "modes",
+      "name": "真实点击主菜单三模式卡：任务 / 每日 / 自由依次高亮并同步内核菜单模式",
+      "ok": true,
+      "detail": "{\"mTask\":{\"mode\":\"task\",\"on\":\"task\",\"cta\":\"挑选主题任务\"},\"mDaily\":{\"mode\":\"daily\",\"on\":\"daily\",\"cta\":\"开始今日挑战\"},\"mFree\":{\"mode\":\"free\",\"on\":\"free\"}}"
+    },
+    {
+      "id": "modals",
+      "name": "玩法与设置弹层真实打开 / 关闭：6 条玩法无 i18n 泄漏；English ↔ 中文品牌标题切换；关闭触控震动后重开仍为关（已落盘）→ 二次确认重置恢复默认",
+      "ok": true,
+      "detail": "{\"howtoItems\":6,\"enTitle\":\"Cozy Room\",\"zhTitle\":\"房间装扮\",\"toggled\":false,\"reopened\":{\"haptics\":\"false\"},\"confirmOpen\":true,\"reset\":{\"haptics\":true,\"lang\":\"zh\"}}"
+    },
+    {
+      "id": "start",
+      "name": "真实点击「进入我的小屋」：进入自由装修样板间（10 件家具 / 初始舒适度 748 / 取景 fits / ultra 档）",
+      "ok": true,
+      "detail": "{\"phase\":\"playing\",\"mode\":\"free\",\"items\":10,\"score\":748,\"vfit\":\"ok\",\"tris\":27929,\"calls\":294}"
+    },
+    {
+      "id": "place",
+      "name": "真实拾取与落位：点击家具卡「单人扶手椅」进入摆放（提示条 + 卡片高亮）→ Pointer 按下 / 移动 / 抬起画布落位（10→11 件）→ 点「完成」结束连续摆放",
+      "ok": true,
+      "detail": "{\"picking\":\"armchair\",\"afterDrop\":{\"items\":11,\"placing\":\"armchair\",\"score\":774},\"afterDone\":{\"items\":11,\"placing\":null}}"
+    },
+    {
+      "id": "edit",
+      "name": "选中快捷条：旋转（rot 变化）/ 换色（color 变化）/ 删除（件数 -1）→ 顶栏撤销恢复该家具（含旋转与配色）→ 重做再次删除 → 再撤销还原",
+      "ok": true,
+      "detail": "{\"sel\":11,\"rot\":[0,1],\"color\":[0,1],\"counts\":[11,10,11,10]}"
+    },
+    {
+      "id": "decor",
+      "name": "装修面板：真实点击鼠尾草壁纸（1）/ 深胡桃木地板（2）/ 夜晚 → 状态与 3D 同步（场景 dayMix 降低）",
+      "ok": true,
+      "detail": "{\"wp\":1,\"fl\":2,\"time\":\"night\",\"dayMix\":0.09}"
+    },
+    {
+      "id": "share",
+      "name": "分享码生成与清空房间：装修面板 → 分享码（非空且 ≤ 320 字符）→ 清空二次确认 → 房间 0 件家具（壁纸 / 地板 / 夜晚保留）",
+      "ok": true,
+      "detail": "{\"modal\":\"share\",\"codeLen\":87,\"cleared\":0,\"wp\":1,\"fl\":2}"
+    },
+    {
+      "id": "import",
+      "name": "分享码导入还原：清空后把同一分享码粘回输入框 → 点导入：家具件数与清空前一致、壁纸 / 地板 / 时段与原房间一致、弹层关闭",
+      "ok": true,
+      "detail": "{\"savedCount\":11,\"imported\":{\"items\":11,\"wp\":1,\"fl\":2,\"time\":\"night\",\"modal\":null}}"
+    },
+    {
+      "id": "photo",
+      "name": "一键拍 3D 照片：真实点击「拍 3D 照片」→ 弹层生成 PNG dataURL（> 100KB）+ 下载链接（cozy-room.png）+ 重新拍摄",
+      "ok": true,
+      "detail": "{\"src\":\"data:image/png;base64,iVBORw0K\",\"len\":1462898,\"download\":\"cozy-room.png\"}"
+    },
+    {
+      "id": "task",
+      "name": "主题任务「奶油清晨」：8 张主题卡 → 真实点击开局（子目标实时显示）→ 参考解达成：三星 / 得分与内核一致 / 六维评分条 / 新纪录徽标 / 进度落盘 + 三按钮（继续装修·换个主题·返回菜单）",
+      "ok": true,
+      "detail": "{\"cards\":8,\"start\":{\"mode\":\"task\",\"taskId\":\"cream-morning\",\"items\":0,\"goals\":6,\"modal\":null},\"result\":{\"modal\":\"result\",\"score\":898,\"modalScore\":898,\"stars\":3,\"litStars\":3,\"passed\":true,\"newBest\":true,\"bars\":6,\"actions\":\"close-modal,result-tasks,menu\",\"best\":898,\"plays\":2}}"
+    },
+    {
+      "id": "result-actions",
+      "name": "结算弹层真实交互：点击「换个主题」→ 回到任务列表弹层（8 张卡仍在）→ 关闭弹层 → 返回主菜单",
+      "ok": true,
+      "detail": "modal=tasks cards=8"
+    },
+    {
+      "id": "daily",
+      "name": "每日挑战：今日主题卡（日期 / 子目标 / 开始按钮）→ 开始 → 确定性今日主题 → 参考解达成 → 每日结算（按钮为继续装修·自由装修·返回菜单，无换主题）→ 返回菜单；进度落盘日期与分数",
+      "ok": true,
+      "detail": "{\"day\":\"2026-12-30\",\"start\":{\"mode\":\"daily\",\"dayKey\":\"2026-12-30\",\"today\":\"2026-12-30\",\"taskId\":\"daily-2026-12-30\",\"items\":0,\"phase\":\"playing\",\"modal\":null},\"res\":{\"modal\":\"result\",\"score\":832,\"stars\":3,\"title\":\"每日挑战完成！\",\"actions\":\"close-modal,result-free,menu\",\"dailyKey\":\"2026-12-30\",\"dailyBest\":832,\"plays\":4}}"
+    },
+    {
+      "id": "quality",
+      "name": "画质三档真实切换：smooth（关后处理）→ high（开后处理）→ auto（governor=0 锁定 ultra），data-quality / data-postfx 即时同步",
+      "ok": true,
+      "detail": "{\"qSmooth\":{\"setting\":\"smooth\",\"quality\":\"smooth\",\"postfx\":false,\"ds\":\"smooth\"},\"qHigh\":{\"setting\":\"high\",\"quality\":\"high\",\"postfx\":true,\"ds\":\"high\"},\"qAuto\":{\"setting\":\"auto\",\"quality\":\"ultra\",\"postfx\":true,\"ds\":\"ultra\"}}"
+    },
+    {
+      "id": "lang",
+      "name": "语言切换（结算后再次验证）：中文 → English 品牌标题「Cozy Room」→ 中文「房间装扮」，弹层关闭干净",
+      "ok": true,
+      "detail": "{\"enTitle2\":\"Cozy Room\",\"zhTitle2\":\"房间装扮\"}"
+    },
+    {
+      "id": "errors",
+      "name": "全流程零报错：运行时 errors 0 / 控制台错误 0 / 未捕获异常 0 / 资源加载失败 0 / HTTP ≥400 为 0",
+      "ok": true,
+      "detail": "{\"runtime\":\"[]\",\"console\":0,\"exceptions\":0,\"loadingFailed\":0,\"http\":0}"
+    }
+  ],
+  "shots": [
+    "docs/probes/2026-12-30-room-decor-smoke-01-menu.png",
+    "docs/probes/2026-12-30-room-decor-smoke-02-howto.png",
+    "docs/probes/2026-12-30-room-decor-smoke-03-settings.png",
+    "docs/probes/2026-12-30-room-decor-smoke-04-free-starter.png",
+    "docs/probes/2026-12-30-room-decor-smoke-05-pick-armchair.png",
+    "docs/probes/2026-12-30-room-decor-smoke-06-dropped.png",
+    "docs/probes/2026-12-30-room-decor-smoke-07-selected.png",
+    "docs/probes/2026-12-30-room-decor-smoke-08-recolor.png",
+    "docs/probes/2026-12-30-room-decor-smoke-09-decor-night.png",
+    "docs/probes/2026-12-30-room-decor-smoke-10-cleared.png",
+    "docs/probes/2026-12-30-room-decor-smoke-11-imported.png",
+    "docs/probes/2026-12-30-room-decor-smoke-12-photo.png",
+    "docs/probes/2026-12-30-room-decor-smoke-13-tasks.png",
+    "docs/probes/2026-12-30-room-decor-smoke-14-result-task.png",
+    "docs/probes/2026-12-30-room-decor-smoke-15-daily.png",
+    "docs/probes/2026-12-30-room-decor-smoke-16-result-daily.png"
+  ]
+}

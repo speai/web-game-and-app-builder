@@ -1,0 +1,941 @@
+{
+  "generatedAt": "2026-12-30T15:50:13.708Z",
+  "limits": {
+    "studioHtmlBytes": 12288,
+    "studioJsGzipBytes": 51200,
+    "studioCssGzipBytes": 16384,
+    "gameDistBytes": 17825792,
+    "bundleJsBytes": 1258291.2,
+    "bundleCssBytes": 65536,
+    "shotBytes": 2621440,
+    "singleSoftBytes": 15728640,
+    "singleHardBytes": 20971520,
+    "zipSoftBytes": 13631488,
+    "zipHardBytes": 16777216
+  },
+  "checks": [
+    {
+      "name": "Studio dist 完整（壳 + 4 游戏 + 4 截图 + 4 bundle + legal + build manifest）",
+      "ok": true,
+      "detail": "164 项"
+    },
+    {
+      "name": "Studio 首屏 HTML ≤ 12KB",
+      "ok": true,
+      "detail": "4.8KB / 12KB"
+    },
+    {
+      "name": "Studio 入口 JS gzip ≤ 50KB",
+      "ok": true,
+      "detail": "48.1KB gzip（原 153.7KB）"
+    },
+    {
+      "name": "Studio 样式 gzip ≤ 16KB",
+      "ok": true,
+      "detail": "6.9KB gzip（原 30.9KB）"
+    },
+    {
+      "name": "[lane-runner] 完整 dist ≤ 17MB（54 文件）",
+      "ok": true,
+      "detail": "5.53MB / 17MB"
+    },
+    {
+      "name": "[lane-runner] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1155.9KB sha=c8f6a5560e8b919f"
+    },
+    {
+      "name": "[lane-runner] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "33.3KB"
+    },
+    {
+      "name": "[lane-runner] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.11MB"
+    },
+    {
+      "name": "[tilt-maze] 完整 dist ≤ 17MB（55 文件）",
+      "ok": true,
+      "detail": "6.19MB / 17MB"
+    },
+    {
+      "name": "[tilt-maze] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1168.6KB sha=2ef76a541848cbab"
+    },
+    {
+      "name": "[tilt-maze] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "29.0KB"
+    },
+    {
+      "name": "[tilt-maze] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.49MB"
+    },
+    {
+      "name": "[whack3d] 完整 dist ≤ 17MB（61 文件）",
+      "ok": true,
+      "detail": "8.38MB / 17MB"
+    },
+    {
+      "name": "[whack3d] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1152.9KB sha=8b35106d70403789"
+    },
+    {
+      "name": "[whack3d] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "20.8KB"
+    },
+    {
+      "name": "[whack3d] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "2.08MB"
+    },
+    {
+      "name": "[hoops] 完整 dist ≤ 17MB（52 文件）",
+      "ok": true,
+      "detail": "7.26MB / 17MB"
+    },
+    {
+      "name": "[hoops] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1135.5KB sha=15ac7673b8a4c2c4"
+    },
+    {
+      "name": "[hoops] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "22.2KB"
+    },
+    {
+      "name": "[hoops] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.24MB"
+    },
+    {
+      "name": "[hop-platform] 完整 dist ≤ 17MB（57 文件）",
+      "ok": true,
+      "detail": "8.60MB / 17MB"
+    },
+    {
+      "name": "[hop-platform] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1149.6KB sha=7b62fa9723d51a70"
+    },
+    {
+      "name": "[hop-platform] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "19.7KB"
+    },
+    {
+      "name": "[hop-platform] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "0.90MB"
+    },
+    {
+      "name": "[match3-3d] 完整 dist ≤ 17MB（62 文件）",
+      "ok": true,
+      "detail": "7.29MB / 17MB"
+    },
+    {
+      "name": "[match3-3d] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1136.0KB sha=2a462c14aed00157"
+    },
+    {
+      "name": "[match3-3d] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "27.6KB"
+    },
+    {
+      "name": "[match3-3d] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.53MB"
+    },
+    {
+      "name": "[sokoban3d] 完整 dist ≤ 17MB（83 文件）",
+      "ok": true,
+      "detail": "9.59MB / 17MB"
+    },
+    {
+      "name": "[sokoban3d] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1158.6KB sha=c24e4981703b2023"
+    },
+    {
+      "name": "[sokoban3d] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "42.8KB"
+    },
+    {
+      "name": "[sokoban3d] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.54MB"
+    },
+    {
+      "name": "[diorama] 完整 dist ≤ 17MB（85 文件）",
+      "ok": true,
+      "detail": "10.55MB / 17MB"
+    },
+    {
+      "name": "[diorama] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1195.1KB sha=d497f92f793d697b"
+    },
+    {
+      "name": "[diorama] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "30.8KB"
+    },
+    {
+      "name": "[diorama] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "0.95MB"
+    },
+    {
+      "name": "[cube-turn] 完整 dist ≤ 17MB（59 文件）",
+      "ok": true,
+      "detail": "6.75MB / 17MB"
+    },
+    {
+      "name": "[cube-turn] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1131.6KB sha=dcca1321b8117919"
+    },
+    {
+      "name": "[cube-turn] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "37.7KB"
+    },
+    {
+      "name": "[cube-turn] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.30MB"
+    },
+    {
+      "name": "[bowling] 完整 dist ≤ 17MB（50 文件）",
+      "ok": true,
+      "detail": "5.98MB / 17MB"
+    },
+    {
+      "name": "[bowling] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1142.0KB sha=b568e652095c6643"
+    },
+    {
+      "name": "[bowling] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "24.9KB"
+    },
+    {
+      "name": "[bowling] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.08MB"
+    },
+    {
+      "name": "[escape-room] 完整 dist ≤ 17MB（59 文件）",
+      "ok": true,
+      "detail": "11.38MB / 17MB"
+    },
+    {
+      "name": "[escape-room] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1188.6KB sha=b66c12679055cdf6"
+    },
+    {
+      "name": "[escape-room] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "32.7KB"
+    },
+    {
+      "name": "[escape-room] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.06MB"
+    },
+    {
+      "name": "[td3d] 完整 dist ≤ 17MB（69 文件）",
+      "ok": true,
+      "detail": "8.37MB / 17MB"
+    },
+    {
+      "name": "[td3d] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1171.5KB sha=5199b68ed2599309"
+    },
+    {
+      "name": "[td3d] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "23.6KB"
+    },
+    {
+      "name": "[td3d] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "0.73MB"
+    },
+    {
+      "name": "[pool3d] 完整 dist ≤ 17MB（86 文件）",
+      "ok": true,
+      "detail": "16.31MB / 17MB"
+    },
+    {
+      "name": "[pool3d] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1134.8KB sha=da74728e9612cef3"
+    },
+    {
+      "name": "[pool3d] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "23.8KB"
+    },
+    {
+      "name": "[pool3d] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.38MB"
+    },
+    {
+      "name": "[golf3d] 完整 dist ≤ 17MB（78 文件）",
+      "ok": true,
+      "detail": "13.49MB / 17MB"
+    },
+    {
+      "name": "[golf3d] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1154.7KB sha=a365eaee5154a5dc"
+    },
+    {
+      "name": "[golf3d] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "22.4KB"
+    },
+    {
+      "name": "[golf3d] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.89MB"
+    },
+    {
+      "name": "[rhythm3d] 完整 dist ≤ 17MB（70 文件）",
+      "ok": true,
+      "detail": "9.84MB / 17MB"
+    },
+    {
+      "name": "[rhythm3d] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1137.8KB sha=2f570bf07a8ff0ce"
+    },
+    {
+      "name": "[rhythm3d] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "22.3KB"
+    },
+    {
+      "name": "[rhythm3d] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.25MB"
+    },
+    {
+      "name": "[room-decor] 完整 dist ≤ 17MB（90 文件）",
+      "ok": true,
+      "detail": "9.10MB / 17MB"
+    },
+    {
+      "name": "[room-decor] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1169.9KB sha=ad40dfe2968e9b94"
+    },
+    {
+      "name": "[room-decor] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "32.2KB"
+    },
+    {
+      "name": "[room-decor] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "0.78MB"
+    },
+    {
+      "name": "[kart-lap] 完整 dist ≤ 17MB（70 文件）",
+      "ok": true,
+      "detail": "6.31MB / 17MB"
+    },
+    {
+      "name": "[kart-lap] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1148.2KB sha=e6a79d2a47f4de76"
+    },
+    {
+      "name": "[kart-lap] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "23.6KB"
+    },
+    {
+      "name": "[kart-lap] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.40MB"
+    },
+    {
+      "name": "[idle-mine3d] 完整 dist ≤ 17MB（70 文件）",
+      "ok": true,
+      "detail": "8.36MB / 17MB"
+    },
+    {
+      "name": "[idle-mine3d] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1116.5KB sha=da91fd58fa097ce5"
+    },
+    {
+      "name": "[idle-mine3d] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "31.0KB"
+    },
+    {
+      "name": "[idle-mine3d] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.30MB"
+    },
+    {
+      "name": "[hidden3d] 完整 dist ≤ 17MB（87 文件）",
+      "ok": true,
+      "detail": "10.73MB / 17MB"
+    },
+    {
+      "name": "[hidden3d] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1127.2KB sha=859e882aa4ed0b90"
+    },
+    {
+      "name": "[hidden3d] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "30.8KB"
+    },
+    {
+      "name": "[hidden3d] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "0.66MB"
+    },
+    {
+      "name": "[rogue3d] 完整 dist ≤ 17MB（80 文件）",
+      "ok": true,
+      "detail": "9.77MB / 17MB"
+    },
+    {
+      "name": "[rogue3d] 单入口 bundle app.js ≤ 1.2MB 且与 manifest 的字节/哈希一致",
+      "ok": true,
+      "detail": "1149.9KB sha=03010ccfdf5306c5"
+    },
+    {
+      "name": "[rogue3d] bundle app.css ≤ 64KB 且与 manifest 一致",
+      "ok": true,
+      "detail": "34.7KB"
+    },
+    {
+      "name": "[rogue3d] 实机截图存在且 ≤ 2.5MB",
+      "ok": true,
+      "detail": "1.16MB"
+    },
+    {
+      "name": "e2e 报告全绿",
+      "ok": true,
+      "detail": "91/91 ok=true"
+    },
+    {
+      "name": "[lane-runner] PWA 套件 zip ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "3.25MB / 软限 13.00MB · tier=ok"
+    },
+    {
+      "name": "[lane-runner] 单文件 HTML ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "7.10MB / 软限 15.00MB · tier=ok"
+    },
+    {
+      "name": "[tilt-maze] PWA 套件 zip ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "4.47MB / 软限 13.00MB · tier=ok"
+    },
+    {
+      "name": "[tilt-maze] 单文件 HTML ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "8.42MB / 软限 15.00MB · tier=ok"
+    },
+    {
+      "name": "[whack3d] PWA 套件 zip ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "4.72MB / 软限 13.00MB · tier=ok"
+    },
+    {
+      "name": "[whack3d] 单文件 HTML ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "10.38MB / 软限 15.00MB · tier=ok"
+    },
+    {
+      "name": "[hoops] PWA 套件 zip ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "4.62MB / 软限 13.00MB · tier=ok"
+    },
+    {
+      "name": "[hoops] 单文件 HTML ≤ 软限（tier ≠ fail）",
+      "ok": true,
+      "detail": "9.72MB / 软限 15.00MB · tier=ok"
+    },
+    {
+      "name": "[whack3d] 静态站点包 zip ≤ 软限且关闭 SW",
+      "ok": true,
+      "detail": "4.71MB / 软限 13.00MB · tier=ok"
+    },
+    {
+      "name": "配置 JSON 导出已产出且非空",
+      "ok": true,
+      "detail": "442B"
+    }
+  ],
+  "dist": {
+    "htmlBytes": 4946,
+    "js": "assets/index-D1GS5d68.js",
+    "jsBytes": 157411,
+    "jsGzipBytes": 49302,
+    "css": "assets/style-CvcxLLRx.css",
+    "cssBytes": 31655,
+    "cssGzipBytes": 7074
+  },
+  "games": {
+    "lane-runner": {
+      "distFiles": 54,
+      "distBytes": 5796654,
+      "appJsBytes": 1183626,
+      "appCssBytes": 34050,
+      "shotBytes": 1164377
+    },
+    "tilt-maze": {
+      "distFiles": 55,
+      "distBytes": 6493979,
+      "appJsBytes": 1196692,
+      "appCssBytes": 29740,
+      "shotBytes": 1566464
+    },
+    "whack3d": {
+      "distFiles": 61,
+      "distBytes": 8784630,
+      "appJsBytes": 1180544,
+      "appCssBytes": 21264,
+      "shotBytes": 2185162
+    },
+    "hoops": {
+      "distFiles": 52,
+      "distBytes": 7613693,
+      "appJsBytes": 1162762,
+      "appCssBytes": 22761,
+      "shotBytes": 1296053
+    },
+    "hop-platform": {
+      "distFiles": 57,
+      "distBytes": 9015431,
+      "appJsBytes": 1177141,
+      "appCssBytes": 20137,
+      "shotBytes": 940199
+    },
+    "match3-3d": {
+      "distFiles": 62,
+      "distBytes": 7648564,
+      "appJsBytes": 1163240,
+      "appCssBytes": 28233,
+      "shotBytes": 1602359
+    },
+    "sokoban3d": {
+      "distFiles": 83,
+      "distBytes": 10050656,
+      "appJsBytes": 1186388,
+      "appCssBytes": 43814,
+      "shotBytes": 1615181
+    },
+    "diorama": {
+      "distFiles": 85,
+      "distBytes": 11060600,
+      "appJsBytes": 1223825,
+      "appCssBytes": 31575,
+      "shotBytes": 998256
+    },
+    "cube-turn": {
+      "distFiles": 59,
+      "distBytes": 7076412,
+      "appJsBytes": 1158797,
+      "appCssBytes": 38650,
+      "shotBytes": 1361031
+    },
+    "bowling": {
+      "distFiles": 50,
+      "distBytes": 6274446,
+      "appJsBytes": 1169366,
+      "appCssBytes": 25540,
+      "shotBytes": 1137160
+    },
+    "escape-room": {
+      "distFiles": 59,
+      "distBytes": 11928863,
+      "appJsBytes": 1217164,
+      "appCssBytes": 33468,
+      "shotBytes": 1109090
+    },
+    "td3d": {
+      "distFiles": 69,
+      "distBytes": 8771987,
+      "appJsBytes": 1199633,
+      "appCssBytes": 24209,
+      "shotBytes": 765865
+    },
+    "pool3d": {
+      "distFiles": 86,
+      "distBytes": 17104342,
+      "appJsBytes": 1161994,
+      "appCssBytes": 24369,
+      "shotBytes": 1443594
+    },
+    "golf3d": {
+      "distFiles": 78,
+      "distBytes": 14142267,
+      "appJsBytes": 1182442,
+      "appCssBytes": 22894,
+      "shotBytes": 1979441
+    },
+    "rhythm3d": {
+      "distFiles": 70,
+      "distBytes": 10321853,
+      "appJsBytes": 1165111,
+      "appCssBytes": 22834,
+      "shotBytes": 1309859
+    },
+    "room-decor": {
+      "distFiles": 90,
+      "distBytes": 9542998,
+      "appJsBytes": 1198002,
+      "appCssBytes": 32997,
+      "shotBytes": 818002
+    },
+    "kart-lap": {
+      "distFiles": 70,
+      "distBytes": 6615124,
+      "appJsBytes": 1175761,
+      "appCssBytes": 24134,
+      "shotBytes": 1470922
+    },
+    "idle-mine3d": {
+      "distFiles": 70,
+      "distBytes": 8763515,
+      "appJsBytes": 1143310,
+      "appCssBytes": 31759,
+      "shotBytes": 1367209
+    },
+    "hidden3d": {
+      "distFiles": 87,
+      "distBytes": 11249650,
+      "appJsBytes": 1154250,
+      "appCssBytes": 31514,
+      "shotBytes": 690156
+    },
+    "rogue3d": {
+      "distFiles": 80,
+      "distBytes": 10243738,
+      "appJsBytes": 1177447,
+      "appCssBytes": 35518,
+      "shotBytes": 1217341
+    }
+  },
+  "exports": {
+    "source": "2026-12-29-studio-e2e.json",
+    "e2eSummary": {
+      "ok": true,
+      "total": 91,
+      "passed": 91,
+      "failed": []
+    },
+    "entries": {
+      "json": {
+        "filename": "whack3d-b25beed1.game.config.json",
+        "bytes": 442
+      },
+      "pwa:whack3d": {
+        "filename": "whack3d-b25beed1-pwa.zip",
+        "bytes": 4944718,
+        "tier": "ok",
+        "entries": 66
+      },
+      "single:whack3d": {
+        "filename": "whack3d-b25beed1-whack3d-single.html",
+        "bytes": 10886454,
+        "tier": "ok"
+      },
+      "static:whack3d": {
+        "filename": "whack3d-b25beed1-static.zip",
+        "bytes": 4942570,
+        "tier": "ok",
+        "entries": 64
+      },
+      "pwa:lane-runner": {
+        "filename": "lane-runner-b40d6f1a-pwa.zip",
+        "bytes": 3412020,
+        "tier": "ok",
+        "entries": 59
+      },
+      "single:lane-runner": {
+        "filename": "lane-runner-b40d6f1a-lane-runner-single.html",
+        "bytes": 7449146,
+        "tier": "ok"
+      },
+      "pwa:tilt-maze": {
+        "filename": "tilt-maze-0976ea52-pwa.zip",
+        "bytes": 4687825,
+        "tier": "ok",
+        "entries": 60
+      },
+      "single:tilt-maze": {
+        "filename": "tilt-maze-0976ea52-tilt-maze-single.html",
+        "bytes": 8827258,
+        "tier": "ok"
+      },
+      "pwa:hoops": {
+        "filename": "hoops-7f8027c2-pwa.zip",
+        "bytes": 4842702,
+        "tier": "ok",
+        "entries": 57
+      },
+      "single:hoops": {
+        "filename": "hoops-7f8027c2-hoops-single.html",
+        "bytes": 10188421,
+        "tier": "ok"
+      }
+    },
+    "checked": [
+      {
+        "name": "lane-runner pwa",
+        "ok": true,
+        "bytes": 3412020,
+        "tier": "ok",
+        "soft": 13631488,
+        "hard": 16777216
+      },
+      {
+        "name": "lane-runner single",
+        "ok": true,
+        "bytes": 7449146,
+        "tier": "ok",
+        "soft": 15728640,
+        "hard": 20971520
+      },
+      {
+        "name": "tilt-maze pwa",
+        "ok": true,
+        "bytes": 4687825,
+        "tier": "ok",
+        "soft": 13631488,
+        "hard": 16777216
+      },
+      {
+        "name": "tilt-maze single",
+        "ok": true,
+        "bytes": 8827258,
+        "tier": "ok",
+        "soft": 15728640,
+        "hard": 20971520
+      },
+      {
+        "name": "whack3d pwa",
+        "ok": true,
+        "bytes": 4944718,
+        "tier": "ok",
+        "soft": 13631488,
+        "hard": 16777216
+      },
+      {
+        "name": "whack3d single",
+        "ok": true,
+        "bytes": 10886454,
+        "tier": "ok",
+        "soft": 15728640,
+        "hard": 20971520
+      },
+      {
+        "name": "hoops pwa",
+        "ok": true,
+        "bytes": 4842702,
+        "tier": "ok",
+        "soft": 13631488,
+        "hard": 16777216
+      },
+      {
+        "name": "hoops single",
+        "ok": true,
+        "bytes": 10188421,
+        "tier": "ok",
+        "soft": 15728640,
+        "hard": 20971520
+      },
+      {
+        "name": "hop-platform pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "hop-platform single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "match3-3d pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "match3-3d single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "sokoban3d pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "sokoban3d single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "diorama pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "diorama single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "cube-turn pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "cube-turn single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "bowling pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "bowling single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "escape-room pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "escape-room single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "td3d pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "td3d single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "pool3d pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "pool3d single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "golf3d pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "golf3d single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "rhythm3d pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "rhythm3d single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "room-decor pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "room-decor single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "kart-lap pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "kart-lap single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "idle-mine3d pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "idle-mine3d single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "hidden3d pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "hidden3d single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "rogue3d pwa 缺失",
+        "ok": false,
+        "detail": "未记录"
+      },
+      {
+        "name": "rogue3d single 缺失",
+        "ok": false,
+        "detail": "未记录"
+      }
+    ]
+  },
+  "summary": {
+    "ok": true,
+    "total": 95,
+    "passed": 95,
+    "failed": []
+  }
+}

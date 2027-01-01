@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\blender\\gem-green.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\match3-3d\\public\\assets\\models\\gem-green.glb",
+  "bytes": 12312,
+  "elapsedMs": 337.9,
+  "scene": "m3_gem-green",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "GemMesh",
+      "vertices": 156,
+      "triangles": 300,
+      "materials": [
+        "EmeraldGreenBody",
+        "EmeraldGreenCore",
+        "EmeraldGreenGold"
+      ]
+    }
+  ],
+  "totalVertices": 156,
+  "totalTriangles": 300,
+  "materials": [
+    "EmeraldGreenBody",
+    "EmeraldGreenCore",
+    "EmeraldGreenGold"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

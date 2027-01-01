@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#1a1020" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="地鼠三洞（Whack 3D）— 旗舰级 3D 敲地鼠：花园 / 厨房 / 工坊三场景、6 个骨骼动画 Q 版角色、经典 60 秒 / 生存 / 每日挑战，支持全屏与离线安装。" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="地鼠三洞" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>地鼠三洞 · Whack 3D</title>
+    <!-- Studio 白标运行时配置（默认 null；导出包由 Studio 重写此文件，缺失时自动回退默认品牌） -->
+    <script src="/game-config.js"></script>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #1a1020;
+        color: #fff6e8;
+        overflow: hidden;
+        overscroll-behavior: none;
+        -webkit-tap-highlight-color: transparent;
+        -webkit-user-select: none;
+        user-select: none;
+        font-family: 'PingFang SC', 'HarmonyOS Sans SC', 'Noto Sans SC', 'Microsoft YaHei UI', system-ui, -apple-system, sans-serif;
+      }
+      #boot {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: grid;
+        place-items: center;
+        background: #1a1020 center / cover no-repeat;
+        background-image: url('./assets/ui/splash-landscape.webp');
+        transition: opacity 0.45s ease, visibility 0.45s ease;
+      }
+      @media (orientation: portrait) {
+        #boot {
+          background-image: url('./assets/ui/splash-portrait.webp');
+        }
+      }
+      #boot::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(90% 60% at 50% 50%, rgba(20, 10, 26, 0.18) 0%, rgba(20, 10, 26, 0.7) 100%);
+      }
+      #boot.is-done {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      #boot .boot-card {
+        position: relative;
+        display: grid;
+        justify-items: center;
+        gap: 14px;
+        width: min(78vw, 340px);
+        text-align: center;
+      }
+      #boot .boot-icon {
+        width: 92px;
+        height: 92px;
+        border-radius: 24px;
+        box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.08);
+      }
+      #boot .boot-brand {
+        font-size: 30px;
+        font-weight: 900;
+        letter-spacing: 0.14em;
+        color: #fff6dd;
+        text-shadow: 0 0 24px rgba(255, 186, 90, 0.6);
+      }
+      #boot .boot-sub {
+        font-size: 14px;
+        letter-spacing: 0.28em;
+        color: rgba(255, 246, 232, 0.76);
+      }
+      #boot .boot-bar {
+        width: 100%;
+        height: 6px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.14);
+        overflow: hidden;
+      }
+      #boot .boot-bar > span {
+        display: block;
+        width: 0%;
+        height: 100%;
+        border-radius: inherit;
+        background: linear-gradient(90deg, #6fe3a8, #ffd166 55%, #ff7a59);
+        transition: width 0.18s ease;
+      }
+      #boot .boot-status {
+        font-size: 13px;
+        color: rgba(255, 246, 232, 0.82);
+        min-height: 1.4em;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app" class="game-root" data-theme="garden" data-phase="boot">
+      <canvas id="gl" class="game-canvas" aria-label="地鼠三洞 3D 画面"></canvas>
+      <div id="stage" class="wh-stage" data-scheme="both"></div>
+      <div id="ui" class="wh-ui"></div>
+    </div>
+
+    <div id="boot" role="status" aria-live="polite">
+      <div class="boot-card">
+        <img class="boot-icon" src="./icons/icon-192.png" alt="" width="92" height="92" />
+        <div class="boot-brand">WHACK 3D</div>
+        <div class="boot-sub">地鼠三洞 · v1.1.0</div>
+        <div class="boot-bar"><span id="boot-bar"></span></div>
+        <div class="boot-status" id="boot-status">正在唤醒花园…</div>
+      </div>
+    </div>
+
+    <noscript>需要启用 JavaScript 才能运行「地鼠三洞」。</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "5f78e456-b4d6-4e8f-af9a-39bc0b87fde9",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6261,
+  "promptText": "竖屏手机游戏主视觉插画：奢华典雅的英式台球俱乐部大厅，画面中下方一张精雕细琢的深色桃花心木台球桌，鲜绿台呢上摆着三角框排列的彩色光面台球与母球，球杆斜靠在桌边，三盏黄铜绿罩吊灯在桌面上方投下温暖的光锥，背景是深绿暗纹墙纸、木质护墙板与装框油画，画面顶部留出大面积深绿色暗调柔和渐变用于标题，电影级写实 3D 渲染，体积光，浅景深，高细节，高端旗舰手游质感，无文字。",
+  "overrides": {
+    "5": {
+      "text": "竖屏手机游戏主视觉插画：奢华典雅的英式台球俱乐部大厅，画面中下方一张精雕细琢的深色桃花心木台球桌，鲜绿台呢上摆着三角框排列的彩色光面台球与母球，球杆斜靠在桌边，三盏黄铜绿罩吊灯在桌面上方投下温暖的光锥，背景是深绿暗纹墙纸、木质护墙板与装框油画，画面顶部留出大面积深绿色暗调柔和渐变用于标题，电影级写实 3D 渲染，体积光，浅景深，高细节，高端旗舰手游质感，无文字。"
+    },
+    "7": {
+      "width": 768,
+      "height": 1664
+    },
+    "8": {
+      "seed": 6261
+    },
+    "10": {
+      "filename_prefix": "games3d/pool3d/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "games3d\\pool3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\selected\\splash-portrait.png",
+  "bytes": 1474449,
+  "queueWaitAndRunMs": 5121,
+  "polls": 6,
+  "totalMs": 5170,
+  "wallMs": 5234,
+  "statsFile": null
+}

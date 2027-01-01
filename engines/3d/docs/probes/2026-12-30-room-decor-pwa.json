@@ -1,0 +1,129 @@
+{
+  "generatedAt": "2026-12-30T04:28:32.527Z",
+  "suite": "room-decor-pwa",
+  "version": "0.24.0",
+  "swVersion": "room-decor-v0.24.0",
+  "cache": {
+    "key": "room-decor-v0.24.0",
+    "entries": 86,
+    "assets": 79
+  },
+  "offlineLoadMs": 684,
+  "offlinePlay": {
+    "drop": {
+      "items": 11,
+      "lastUid": 11,
+      "lastId": "armchair",
+      "placing": "armchair",
+      "score": 774
+    },
+    "edited": {
+      "rot": 1,
+      "color": 1,
+      "bar": true,
+      "btns": 3
+    },
+    "night": {
+      "time": "night",
+      "dayMix": 0.09,
+      "modal": "decor"
+    },
+    "result": {
+      "score": 940,
+      "stars": 3,
+      "newBest": true,
+      "actions": "close-modal,result-tasks,menu"
+    },
+    "calls": 281,
+    "triangles": 29874
+  },
+  "shots": [
+    "docs/probes/2026-12-30-room-decor-pwa-offline-menu.png",
+    "docs/probes/2026-12-30-room-decor-pwa-offline-place.png",
+    "docs/probes/2026-12-30-room-decor-pwa-offline-night.png",
+    "docs/probes/2026-12-30-room-decor-pwa-offline-result.png"
+  ],
+  "ok": true,
+  "passed": 13,
+  "total": 13,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw.js VERSION 与版本一致（room-decor-v<ver>）",
+      "ok": true,
+      "detail": "swVersion=room-decor-v0.24.0"
+    },
+    {
+      "id": "dist",
+      "name": "sw-assets.json 非空且含关键资产（38 GLB（房间壳 + 37 件家具）/ 16 张贴图（3 壁纸 + 3 地板 + 6 法线 + 4 油画）/ 3 BGM + 16 SFX / 启动屏 / 图标）",
+      "ok": true,
+      "detail": "entries=79 glb=38 tex=16"
+    },
+    {
+      "id": "sw",
+      "name": "Service Worker 注册成功并接管页面",
+      "ok": true,
+      "detail": "{\"active\":true,\"controller\":true,\"scope\":\"http://127.0.0.1:62262/\"}"
+    },
+    {
+      "id": "sw",
+      "name": "Cache Storage 预缓存完整（缓存名 room-decor-v<ver>、条目 ≥ 79，含壳层 + 构建产物 + 全部 38 GLB / 16 贴图 / 19 音频 / 启动屏图标）",
+      "ok": true,
+      "detail": "{\"key\":\"room-decor-v0.24.0\",\"count\":86,\"probe\":{\"icons/icon-192.png\":true,\"assets/models/room-shell.glb\":true,\"assets/models/sofa-cozy.glb\":true,\"assets/textures/tex-roomdecor-wall-cream.jpg\":true,\"assets/textures/tex-roomdecor-floor-oak-normal.jpg\":true,\"assets/textures/tex-roomdecor-art-a.jpg\":true,\"assets/audio/bgm-cream-morning.mp3\":true,\"assets/audio/sfx-place.mp3\":true,\"assets/ui/splash-portrait.webp\":true}}"
+    },
+    {
+      "id": "sw",
+      "name": "manifest 自检通过（dataset.manifestOk=1）",
+      "ok": true,
+      "detail": "manifestOk=1"
+    },
+    {
+      "id": "online",
+      "name": "联网首开主菜单正常（ultra 后处理 / 30 张贴图绑定 / 11 件观赏家具场景 / 取景 menu）、零应用错误",
+      "ok": true,
+      "detail": "tris=27930 calls=295 tex=30 q=ultra vfit=ok errors=0"
+    },
+    {
+      "id": "offline",
+      "name": "断网 reload：Service Worker 接管下仍能启动（主菜单就绪、30 张贴图 / 房间场景、无 i18n 泄漏）",
+      "ok": true,
+      "detail": "loadMs=684 phase=menu title=\"房间装扮\" q=ultra tris=27930 calls=295 tex=30 controller=true vfit=ok leak=false"
+    },
+    {
+      "id": "offline",
+      "name": "断网开局：真实点击「进入我的小屋」→ 自由装修样板间就绪（10 件家具 / 舒适度 748 / 奶油原木白天 / ultra / 取景 fits）",
+      "ok": true,
+      "detail": "{\"mode\":\"free\",\"items\":10,\"score\":748,\"time\":\"day\",\"wallpaper\":0,\"flooring\":0,\"vfit\":\"ok\",\"layout\":true,\"calls\":295,\"triangles\":27930,\"quality\":\"ultra\",\"errors\":[]}"
+    },
+    {
+      "id": "offline",
+      "name": "断网摆放：点家具卡「单人扶手椅」→ 画布真实 Pointer 落位（10→11 件、评分上涨、落位为新单人扶手椅）→ 点「完成」退出摆放",
+      "ok": true,
+      "detail": "{\"items\":11,\"lastUid\":11,\"lastId\":\"armchair\",\"placing\":\"armchair\",\"score\":774}"
+    },
+    {
+      "id": "offline",
+      "name": "断网编辑：选中家具快捷条旋转 + 换色生效；装修面板真实点击「夜晚」→ 时段切换且 dayMix 降至夜景",
+      "ok": true,
+      "detail": "{\"edited\":{\"rot\":1,\"color\":1,\"bar\":true,\"btns\":3},\"night\":{\"time\":\"night\",\"dayMix\":0.09,\"modal\":\"decor\"},\"decorOpen\":true}"
+    },
+    {
+      "id": "offline",
+      "name": "离线完整结算：任务页 8 主题 → 真实点击「暖灯夜话」→ 参考解 10 件 → 三星 / 940 分 / 新纪录 / 得分动画一致 / 三按钮、ultra 与取景保持",
+      "ok": true,
+      "detail": "{\"modal\":\"result\",\"score\":940,\"modalScore\":940,\"stars\":3,\"newBest\":true,\"actions\":\"close-modal,result-tasks,menu\",\"best\":940,\"quality\":\"ultra\",\"calls\":281,\"tris\":29874}"
+    },
+    {
+      "id": "offline",
+      "name": "离线全程零应用错误",
+      "ok": true,
+      "detail": "{\"appErrors\":[],\"exceptions\":[]}"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零资源加载失败（离线预期内网络错误除外）",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"loadingFailed\":[],\"logErrors\":[]}"
+    }
+  ]
+}

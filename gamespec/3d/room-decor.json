@@ -1,0 +1,1651 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:room-decor",
+  "engine": "3d",
+  "slug": "room-decor",
+  "title": "房间装扮",
+  "titleEn": "Cozy Room",
+  "category": {
+    "id": "arcade",
+    "label": "休闲装扮",
+    "labelEn": "Cozy Decor"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:26.478Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "一间 6×5 米的三维暖调小屋：从 38 件原创家具里挑选沙发、边桌、绿植、灯具、挂画与地毯，拖拽摆放、捏合旋转、切换配色，再搭配 3 款壁纸、3 款地板与昼夜光影，把房间装点成理想模样。三大模式（自由装修 / 8 大主题任务 / 每日挑战）、实时 6 维评分与三星目标、撤销重做、分享码互传房间、一键生成可分享的装修照片；Blender 5.3 程序化建模 38 个 GLB、本地 ComfyUI（Z-Image Turbo）壁纸 / 地板 / 油画贴图与图标启动屏、程序化合成 3 首循环 BGM 与 16 个音效。",
+  "stats": {
+    "nodes": 26,
+    "verified": 26,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 83,
+    "assetsBytes": 12423298
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；本模板房间壳与 37 件家具 + 装饰 GLB（38 个）、壁纸 / 地板 / 油画贴图与图标启动屏由本地 Blender 5.3 与 ComfyUI（Z-Image Turbo）生成，3 首循环 BGM 与 16 个音效为程序化合成（CC0-1.0）",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:room-decor:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/room-decor/art-bible.md",
+          "bytes": 11800,
+          "sha256": "f3f2253e2a88c1ccff91e8e2212c1807afc8c422eb088c574052348fe296fe0c"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/room-decor/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:room-decor:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-room-decor/package.json",
+          "bytes": 329,
+          "sha256": "22b4f91d7689158d5012328934c082f91863c6b45a6c754c62545a907e8cc827"
+        },
+        {
+          "path": "engines/3d/examples/room-decor/room-decor-1.1.0-single.json",
+          "bytes": 11662,
+          "sha256": "f27ca280593c2720eaa2716c0d65a4c15e0ea0eff3029186ccc44015645656ab"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（自由装修 / 主题任务 / 每日挑战）· 内核包 kernel-room-decor",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-room-decor/package.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-room-decor",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-room-decor/src/catalog.ts",
+          "bytes": 12552,
+          "sha256": "ade974e33a0fa06915570c512b52f9a379532b80fd7e38233970bb32bdcaca7f"
+        },
+        {
+          "path": "engines/3d/packages/kernel-room-decor/src/codec.ts",
+          "bytes": 6039,
+          "sha256": "24b2354d17f2d6e5b664ad5e54f0849890d05df6ff0ba75217adf90cff0ac112"
+        },
+        {
+          "path": "engines/3d/packages/kernel-room-decor/src/index.ts",
+          "bytes": 800,
+          "sha256": "27c6cfa27e6684c344df0d2565f30698a9a8f7d5aa33387120bcd289965ac10a"
+        },
+        {
+          "path": "engines/3d/packages/kernel-room-decor/src/score.ts",
+          "bytes": 7733,
+          "sha256": "5e9ddcad86133b350e78ab1cd75da9040b98727eaed1b011de0f3a1fd6e16958"
+        },
+        {
+          "path": "engines/3d/packages/kernel-room-decor/src/state.ts",
+          "bytes": 15288,
+          "sha256": "9afe085235c502342057f61967f7b1d20c451a67645f2df4e0ae72c2c64f1720"
+        },
+        {
+          "path": "engines/3d/packages/kernel-room-decor/src/tasks.ts",
+          "bytes": 12642,
+          "sha256": "c6c79365d45102f4df5e53f2afbb1a528192253973275ee40a8fb5a9ab919daf"
+        },
+        {
+          "path": "engines/3d/packages/kernel-room-decor/src/types.ts",
+          "bytes": 6482,
+          "sha256": "b07d5b9e5c1f1377bb8eb5c43a67935f4c5dcd8fe61e529d9a47b6f534e2a4c9"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "7 个源文件 · 单测 1 个文件 / 747 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-room-decor/test/kernel-room-decor.test.ts"
+      ]
+    },
+    {
+      "id": "3d:room-decor:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（38 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/room-shell.glb",
+          "bytes": 179272,
+          "sha256": "2a2d9c2e74c751129b38e21a10cf62bc4f4c32b560c4d419b7004876cabcfe2b",
+          "label": "room-shell"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/sofa-cozy.glb",
+          "bytes": 95912,
+          "sha256": "1f4461248876f07282744ff82550db0cc665efa38b021cefe3fd9610e11efa8d",
+          "label": "sofa-cozy"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/armchair.glb",
+          "bytes": 57008,
+          "sha256": "e10946296f94d36825af1d6d879ef83375728ee9c341e60f33fbfea21194be5d",
+          "label": "armchair"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/beanbag.glb",
+          "bytes": 43164,
+          "sha256": "cdf7f68e13af0f6e348b1a82df82222f11d284deb33cf0732e6e14c1644f0acd",
+          "label": "beanbag"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/dining-chair.glb",
+          "bytes": 35352,
+          "sha256": "c317e595241bbd3e913483b6cff8b027a76707410617c2b50a81699203228477",
+          "label": "dining-chair"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/stool.glb",
+          "bytes": 24724,
+          "sha256": "bf5127e1a7392b78972c75cd859688cbaa5fd5c8458429ab82d40b09cc32a1ed",
+          "label": "stool"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/bench-window.glb",
+          "bytes": 79472,
+          "sha256": "e37763f73d17eeb344650ff0b840407ee69480b87c6e48f96a96c38fbf853995",
+          "label": "bench-window"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/coffee-table.glb",
+          "bytes": 53056,
+          "sha256": "bf98e834e199d8993f28b1377a573018cb35e089d0ea57df36f6ba6ba5a68ca7",
+          "label": "coffee-table"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/dining-table.glb",
+          "bytes": 43712,
+          "sha256": "29b38bca27f1dfcb4edfbb09166c90381aa2ba5c0668782af2eb74d62e58fa30",
+          "label": "dining-table"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/desk-study.glb",
+          "bytes": 120344,
+          "sha256": "a0e0cc3c7aed7bba478179ce305c9173c3de7ccd6283215e7026ac6e3de658ac",
+          "label": "desk-study"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/side-table.glb",
+          "bytes": 38900,
+          "sha256": "265f4f5c08521add2d02182b5fd9167f2a716ca0c0c416d37f9bb4173a09a803",
+          "label": "side-table"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/bookshelf.glb",
+          "bytes": 378276,
+          "sha256": "811bc26f3b092329634d1c49cb86a1d0c726cc009e142a7a49ae00110ed6632a",
+          "label": "bookshelf"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/tv-stand.glb",
+          "bytes": 75300,
+          "sha256": "61fc0c61cd6df29f4e276b35781d9744fef58ef18583c6cfdde76e03b3879029",
+          "label": "tv-stand"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/cabinet-low.glb",
+          "bytes": 88732,
+          "sha256": "01e773ea1ad23751d5a90fc27957e3e5c35ecd557704c1e0a22b9fa3e8039a99",
+          "label": "cabinet-low"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/cabinet-round.glb",
+          "bytes": 50784,
+          "sha256": "17afef7cc53dbce20e55fc79e186cda355f439a255a717d6eb2e4ab8cccb0604",
+          "label": "cabinet-round"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/wardrobe.glb",
+          "bytes": 77132,
+          "sha256": "986c6946f4345327eef173ad0085232eaafc18ad2a04c4db6430cab746fb2442",
+          "label": "wardrobe"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/bed-cozy.glb",
+          "bytes": 81332,
+          "sha256": "ad3103f138b52d432dde3abe3d10422696916231b38006bf54d3952e40d9857f",
+          "label": "bed-cozy"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/rug-round.glb",
+          "bytes": 47748,
+          "sha256": "df955c3212f250ae827cd1d55865198afea47b72f36be472c22f31e1367b15da",
+          "label": "rug-round"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/rug-rect.glb",
+          "bytes": 24492,
+          "sha256": "dba133131d4f33a8e8e3613f9287d41d1f3da5fea60b146f04962177cf1ea614",
+          "label": "rug-rect"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/rug-checker.glb",
+          "bytes": 38000,
+          "sha256": "dfeb027231985344cbb217a86c8c0bdc838e8d90e0650739e7f9a1cfe1509968",
+          "label": "rug-checker"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/monstera.glb",
+          "bytes": 78000,
+          "sha256": "09711e0f4f377e1f71875ea217f538992685c102ab7cfa71b0bafa99e79c8f99",
+          "label": "monstera"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/fiddle-leaf.glb",
+          "bytes": 87248,
+          "sha256": "cf2e0ad8f1b5b0aba0ef606f8ae697befa1900f1442c968505f130a096673156",
+          "label": "fiddle-leaf"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/cactus.glb",
+          "bytes": 60780,
+          "sha256": "28af30127d1030d570a4db9880a0b30abd9aa816a664d5a443ad64c33e4b2a41",
+          "label": "cactus"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/flower-vase.glb",
+          "bytes": 96208,
+          "sha256": "c21ef9a28de5909df95f0eed199ce1f9ad8f7b3d0c594470dffa1e496f74b42f",
+          "label": "flower-vase"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/floor-lamp.glb",
+          "bytes": 37568,
+          "sha256": "132b42fcb99364a35c846b61195f6876ef4f32c2d164d2d0fbff9c0d159233d5",
+          "label": "floor-lamp"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/table-lamp.glb",
+          "bytes": 44432,
+          "sha256": "4ed2de27dee314de1ae2f23b8f187e155148eb22835eec90e2c426ddf5cfa796",
+          "label": "table-lamp"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/pendant-lamp.glb",
+          "bytes": 49616,
+          "sha256": "9922c6a08cbbd122762fc25bc5d7b9d0849578253524812a22a9eb19b2fa619e",
+          "label": "pendant-lamp"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/candle-set.glb",
+          "bytes": 62464,
+          "sha256": "3361f929a4a5bcc90583d4a6ed69d5442d23bf84307c7edd561fe2618ff586cb",
+          "label": "candle-set"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/painting-a.glb",
+          "bytes": 15672,
+          "sha256": "b2b934dba411f53563f0c1f7c7eaef864d45dcad1802b03933bcd37ca6366212",
+          "label": "painting-a"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/painting-b.glb",
+          "bytes": 15672,
+          "sha256": "9efedc5f6aaec11c503d211bed4d82d5be2e8a4242ae42d3ccba11bfdee91fae",
+          "label": "painting-b"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/painting-c.glb",
+          "bytes": 15672,
+          "sha256": "dc836fd3272eb7a6aaa9a666c388de644ff8e431209eda8af7dfbec90163b00c",
+          "label": "painting-c"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/painting-d.glb",
+          "bytes": 15672,
+          "sha256": "55f23e1a4bf9c57cae2fee63a73b88f63111cbebb008d04fdd942531f9a7af35",
+          "label": "painting-d"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/wall-shelf.glb",
+          "bytes": 109016,
+          "sha256": "8febc3a861439c787043b2178fcfc62c3ad10554e4c4d3d81d9cc97831c57fe6",
+          "label": "wall-shelf"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/wall-clock.glb",
+          "bytes": 127304,
+          "sha256": "3591dba9b6ad26914e16579bdac04978f02e161c4f0c8f53044f884a86d47c18",
+          "label": "wall-clock"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/mirror-round.glb",
+          "bytes": 49408,
+          "sha256": "ec89ad50949523c4d48f830026ab821c8f18541f95b87618d5208627c30e4e71",
+          "label": "mirror-round"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/string-lights.glb",
+          "bytes": 58356,
+          "sha256": "068ea32eb2b8ff2780f6b028a18b4b2a055af1e20c740720cc56aa2306278bac",
+          "label": "string-lights"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/wall-sconce.glb",
+          "bytes": 30620,
+          "sha256": "08e1dcc1a043bf3e5a71d010ccac68fed6634e643b62d548d8c54a45d15ba0a7",
+          "label": "wall-sconce"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/models/hanging-plant.glb",
+          "bytes": 127108,
+          "sha256": "5c4cd97bfc9bd14c1f5fe1f67edd8bd22b289fb86503f06fdd858e4f478256c1",
+          "label": "hanging-plant"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/room-decor/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/room-decor/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:comfy:tex-roomdecor-wall-cream",
+      "stage": "texture",
+      "title": "奶油原木壁纸基色（RoomBackWall / RoomLeftWall）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：温暖的奶油米白色亚麻布纹壁纸，细密均匀的纵向织物纤维与极淡的麦穗暗纹，哑光高级质感，颜色均匀干净，无文字无图案无边框，平面正交正面拍摄，光照均匀，四边可无缝拼接，高端室内设计 PBR 材质贴图。",
+      "seed": 9101,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-wall-cream.jpg",
+          "bytes": 184967,
+          "sha256": "773c70a9ef40e5e8fea353a131a00813985b22a0983f0f282cab3292b5493ebe",
+          "label": "tex-roomdecor-wall-cream"
+        }
+      ],
+      "durationMs": 10336,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-roomdecor-wall-cream · 1024×1024 · 服务端 10266 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json · 母版出图（apps/room-decor/public/assets/textures/tex-roomdecor-wall-cream.png）未入库，此处指向由母版派生的发布文件：tex-roomdecor-wall-cream",
+      "evidence": [
+        "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-wall-cream.json",
+        "engines/3d/assets-src/room-decor/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:comfy:tex-roomdecor-wall-sage",
+      "stage": "texture",
+      "title": "鼠尾草花园壁纸基色（RoomBackWall / RoomLeftWall）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：鼠尾草灰绿色的哑光手绘壁纸，均匀散布极淡的白色细线小枝叶纹样，图案稀疏克制、间距均匀，低对比度高级北欧质感，无文字无大字图案，平面正交正面拍摄，光照均匀，四边可无缝拼接，高端室内设计 PBR 材质贴图。",
+      "seed": 9111,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-wall-sage.jpg",
+          "bytes": 86244,
+          "sha256": "ee5668a3f35b685dfa681ff7b13ac768806b03c89a45a23ac98bd9de5ce699e7",
+          "label": "tex-roomdecor-wall-sage"
+        }
+      ],
+      "durationMs": 4201,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-roomdecor-wall-sage · 1024×1024 · 服务端 4133 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json · 母版出图（apps/room-decor/public/assets/textures/tex-roomdecor-wall-sage.png）未入库，此处指向由母版派生的发布文件：tex-roomdecor-wall-sage",
+      "evidence": [
+        "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-wall-sage.json",
+        "engines/3d/assets-src/room-decor/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:comfy:tex-roomdecor-wall-dusk",
+      "stage": "texture",
+      "title": "暮色蓝调壁纸基色（RoomBackWall / RoomLeftWall）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：傍晚暮色蓝灰色的哑光天鹅绒质感壁纸，极淡的云霞渐变与细微金色星点，颜色均匀克制，无文字无边框，平面正交正面拍摄，光照均匀，四边可无缝拼接，高端室内设计 PBR 材质贴图。",
+      "seed": 9121,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-wall-dusk.jpg",
+          "bytes": 97475,
+          "sha256": "a1344bcb4a06b183be1f3dd53bd3e3cd0fd148c696329d4da1611d436ef2f1ea",
+          "label": "tex-roomdecor-wall-dusk"
+        }
+      ],
+      "durationMs": 4214,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-roomdecor-wall-dusk · 1024×1024 · 服务端 4149 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json · 母版出图（apps/room-decor/public/assets/textures/tex-roomdecor-wall-dusk.png）未入库，此处指向由母版派生的发布文件：tex-roomdecor-wall-dusk",
+      "evidence": [
+        "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-wall-dusk.json",
+        "engines/3d/assets-src/room-decor/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:comfy:tex-roomdecor-floor-oak",
+      "stage": "texture",
+      "title": "暖橡木地板基色（RoomFloor）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：温暖浅橡木人字拼木地板，细腻木纹与柔和的哑光清漆反光，木色温暖均匀，接缝细窄规整，无文字无杂物，平面正交正俯拍，光照均匀，四边可无缝拼接，高端室内设计 PBR 材质贴图。",
+      "seed": 9131,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-floor-oak.jpg",
+          "bytes": 226774,
+          "sha256": "ff09604e9770a2bc91df1bd30059cecafc720602bdec3b25788cb7c4722f1046",
+          "label": "tex-roomdecor-floor-oak"
+        }
+      ],
+      "durationMs": 4229,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-roomdecor-floor-oak · 1024×1024 · 服务端 4162 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json · 母版出图（apps/room-decor/public/assets/textures/tex-roomdecor-floor-oak.png）未入库，此处指向由母版派生的发布文件：tex-roomdecor-floor-oak",
+      "evidence": [
+        "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-floor-oak.json",
+        "engines/3d/assets-src/room-decor/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:comfy:tex-roomdecor-floor-terrazzo",
+      "stage": "texture",
+      "title": "奶油水磨石地板基色（RoomFloor）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：奶油米白色水磨石地板，均匀散布细小的浅沙色、淡陶土色与灰绿色碎石颗粒，细腻磨砂哑光表面，颗粒大小自然均匀，无文字无大图案，平面正交正俯拍，光照均匀，四边可无缝拼接，高端室内设计 PBR 材质贴图。",
+      "seed": 9141,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-floor-terrazzo.jpg",
+          "bytes": 173525,
+          "sha256": "4bac79956eeb26eba720ae2b1a214ab566a11de5c033b5aa21d9bad9a6980092",
+          "label": "tex-roomdecor-floor-terrazzo"
+        }
+      ],
+      "durationMs": 4204,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-roomdecor-floor-terrazzo · 1024×1024 · 服务端 4136 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json · 母版出图（apps/room-decor/public/assets/textures/tex-roomdecor-floor-terrazzo.png）未入库，此处指向由母版派生的发布文件：tex-roomdecor-floor-terrazzo",
+      "evidence": [
+        "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-floor-terrazzo.json",
+        "engines/3d/assets-src/room-decor/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:comfy:tex-roomdecor-floor-walnut",
+      "stage": "texture",
+      "title": "深胡桃木地板基色（RoomFloor）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：深胡桃木直拼长条木地板，细腻深邃的木纹与柔和的缎面反光，木色沉稳均匀，接缝细窄规整，无文字无杂物，平面正交正俯拍，光照均匀，四边可无缝拼接，高端室内设计 PBR 材质贴图。",
+      "seed": 9151,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-floor-walnut.jpg",
+          "bytes": 160493,
+          "sha256": "dfbf987c87a4679cdb495291c7ad748048aacaf6d72165e668d4755ba5c4d514",
+          "label": "tex-roomdecor-floor-walnut"
+        }
+      ],
+      "durationMs": 4204,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-roomdecor-floor-walnut · 1024×1024 · 服务端 4137 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json · 母版出图（apps/room-decor/public/assets/textures/tex-roomdecor-floor-walnut.png）未入库，此处指向由母版派生的发布文件：tex-roomdecor-floor-walnut",
+      "evidence": [
+        "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-floor-walnut.json",
+        "engines/3d/assets-src/room-decor/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:comfy:tex-roomdecor-art-a",
+      "stage": "texture",
+      "title": "油画·麦田暖阳（painting-a 的 Art 材质画面）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形印象派油画画面：金色麦田在温暖夕阳下起伏，远处一间红顶小农舍与柔和远山，厚涂笔触与温暖的橙金色光线，画布铺满整个画面不留白边，无画框无文字无签名，高级画廊油画质感。",
+      "seed": 9161,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-art-a.jpg",
+          "bytes": 263485,
+          "sha256": "8f7f703b05dff74cf529701bc00e390cbd521ca69a7d28c0c01fb22fe6aa56e6",
+          "label": "tex-roomdecor-art-a"
+        }
+      ],
+      "durationMs": 4191,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-roomdecor-art-a · 1024×1024 · 服务端 4123 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json · 母版出图（apps/room-decor/public/assets/textures/tex-roomdecor-art-a.png）未入库，此处指向由母版派生的发布文件：tex-roomdecor-art-a",
+      "evidence": [
+        "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-art-a.json",
+        "engines/3d/assets-src/room-decor/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:comfy:tex-roomdecor-art-b",
+      "stage": "texture",
+      "title": "油画·海岸清晨（painting-b 的 Art 材质画面）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形印象派油画画面：清晨薄雾中的海岸，柔和的粉蓝色天空与平静海面，远处一艘小白帆船与礁石，轻盈笔触与明亮清新的光线，画布铺满整个画面不留白边，无画框无文字无签名，高级画廊油画质感。",
+      "seed": 9171,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-art-b.jpg",
+          "bytes": 109638,
+          "sha256": "88ca73e1cc71ff6964646e6c4384ac5ccbd64183d6cd31541b812e705c3eea6e",
+          "label": "tex-roomdecor-art-b"
+        }
+      ],
+      "durationMs": 4210,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-roomdecor-art-b · 1024×1024 · 服务端 4147 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json · 母版出图（apps/room-decor/public/assets/textures/tex-roomdecor-art-b.png）未入库，此处指向由母版派生的发布文件：tex-roomdecor-art-b",
+      "evidence": [
+        "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-art-b.json",
+        "engines/3d/assets-src/room-decor/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:comfy:tex-roomdecor-art-c",
+      "stage": "texture",
+      "title": "油画·静物花束（painting-c 的 Art 材质画面）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形古典静物油画画面：陶罐里插着一束暖粉与奶白色野花，摆在木桌上，背景是柔和的暖棕色暗调，细腻的油画笔触与窗边侧光，画布铺满整个画面不留白边，无画框无文字无签名，高级画廊油画质感。",
+      "seed": 9181,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-art-c.jpg",
+          "bytes": 208655,
+          "sha256": "3ace7d297632f12913386d2ffaf8166059377484a9f970ca8f2559eb7512ed9b",
+          "label": "tex-roomdecor-art-c"
+        }
+      ],
+      "durationMs": 4207,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-roomdecor-art-c · 1024×1024 · 服务端 4146 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json · 母版出图（apps/room-decor/public/assets/textures/tex-roomdecor-art-c.png）未入库，此处指向由母版派生的发布文件：tex-roomdecor-art-c",
+      "evidence": [
+        "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-art-c.json",
+        "engines/3d/assets-src/room-decor/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:comfy:tex-roomdecor-art-d",
+      "stage": "texture",
+      "title": "油画·森林小径（painting-d 的 Art 材质画面）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形印象派油画画面：阳光穿过高大树林洒在林间小径上，斑驳光影与层次丰富的翠绿苔藓，清新宁静的氛围，画布铺满整个画面不留白边，无画框无文字无签名，高级画廊油画质感。",
+      "seed": 9191,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-art-d.jpg",
+          "bytes": 281017,
+          "sha256": "65af1f6c79a34a6bceebb3dddc4e221ef55d4f20200daad8ec043224375271b7",
+          "label": "tex-roomdecor-art-d"
+        }
+      ],
+      "durationMs": 4202,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-roomdecor-art-d · 1024×1024 · 服务端 4139 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json · 母版出图（apps/room-decor/public/assets/textures/tex-roomdecor-art-d.png）未入库，此处指向由母版派生的发布文件：tex-roomdecor-art-d",
+      "evidence": [
+        "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-art-d.json",
+        "engines/3d/assets-src/room-decor/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:comfy:icon-master",
+      "stage": "texture",
+      "title": "PWA 图标母版（派生 icon-512 / 192 / maskable / apple-touch-icon）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "精致的 3D 卡通风格 APP 图标：一间温馨迷你小客厅的等距剖面小景，奶油色墙面与暖木地板，一张焦糖色圆润布艺沙发、一盏发着暖光的钓鱼落地灯、一盆龟背竹与一块圆形地毯，柔和暖光，低饱和奶油色调，圆润造型，居中构图，纯色奶油背景填满画面，无文字无边框，高级 3D 插画质感。",
+      "seed": 9201,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/icons/icon-512.png",
+          "bytes": 278182,
+          "sha256": "e8a48a92836406bed20f4ae1903d412f22a3ec8e59167905780ab548025704fe",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/icons/icon-192.png",
+          "bytes": 49657,
+          "sha256": "0a503c24988bc60ee59f45d721c8f05dc182c42577cc09f4420dd811f790076b",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/icons/icon-maskable-512.png",
+          "bytes": 166183,
+          "sha256": "0bda7ef62c125f15dc7e4f6cb7282505a55b686f9fc47b0a3dcfe0c1238e990c",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/icons/apple-touch-icon.png",
+          "bytes": 38120,
+          "sha256": "c3f6582ce76e513f21d225da65b618d2930ea23df57fad5caac8ee4b13fbc553",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": 4206,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4140 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json · 母版出图（apps/room-decor/public/assets/textures/icon-master.png）未入库，此处指向由母版派生的发布文件：icon-512、icon-192、icon-maskable-512、apple-touch-icon",
+      "evidence": [
+        "engines/3d/assets-src/room-decor/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/room-decor/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "竖屏启动屏（WebP 1170×2532）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖版温馨插画：一间奶油原木风格的精致小客厅，圆润沙发、落地灯发出暖黄光、大叶绿植、圆形羊毛地毯与几幅油画挂在鼠尾草绿墙上，窗外是柔和午后阳光，画面上方三分之一留出干净柔和的奶油色渐变天空区域，整体低饱和暖色调，高级 3D 渲染插画质感，无文字无水印。",
+      "seed": 9211,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/ui/splash-portrait.webp",
+          "bytes": 102406,
+          "sha256": "74a7edc109a8b93d44c07bf39f06afd4e7e2fc7de8cb724161d4966c28772ac1",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/ui/splash-landscape.webp",
+          "bytes": 100122,
+          "sha256": "0b6b5f847fa1a911dced91b679ddfbf0a9309887692a2df23250a3e81610acea",
+          "label": "splash-landscape"
+        }
+      ],
+      "durationMs": 7295,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 896×1984 · 服务端 7227 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json · 母版出图（apps/room-decor/public/assets/textures/splash-portrait.png）未入库，此处指向由母版派生的发布文件：splash-portrait、splash-landscape",
+      "evidence": [
+        "engines/3d/assets-src/room-decor/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/room-decor/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "横屏启动屏（WebP 2532×1170）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横版温馨插画：一间奶油原木风格的精致小客厅剖面，圆润布艺沙发、钓鱼落地灯发出暖黄光、龟背竹、圆形羊毛地毯、原木茶几与几幅油画挂在奶油色墙上，左侧大窗透进柔和午后阳光，画面中央留出干净柔和的浅色区域，整体低饱和暖色调，高级 3D 渲染插画质感，无文字无水印。",
+      "seed": 9221,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/ui/splash-portrait.webp",
+          "bytes": 102406,
+          "sha256": "74a7edc109a8b93d44c07bf39f06afd4e7e2fc7de8cb724161d4966c28772ac1",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/ui/splash-landscape.webp",
+          "bytes": 100122,
+          "sha256": "0b6b5f847fa1a911dced91b679ddfbf0a9309887692a2df23250a3e81610acea",
+          "label": "splash-landscape"
+        }
+      ],
+      "durationMs": 7258,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1984×896 · 服务端 7193 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json · 母版出图（apps/room-decor/public/assets/textures/splash-landscape.png）未入库，此处指向由母版派生的发布文件：splash-portrait、splash-landscape",
+      "evidence": [
+        "engines/3d/assets-src/room-decor/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/room-decor/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 16 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-wall-cream.jpg",
+          "bytes": 184967,
+          "sha256": "773c70a9ef40e5e8fea353a131a00813985b22a0983f0f282cab3292b5493ebe",
+          "label": "tex-roomdecor-wall-cream"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-wall-sage.jpg",
+          "bytes": 86244,
+          "sha256": "ee5668a3f35b685dfa681ff7b13ac768806b03c89a45a23ac98bd9de5ce699e7",
+          "label": "tex-roomdecor-wall-sage"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-wall-dusk.jpg",
+          "bytes": 97475,
+          "sha256": "a1344bcb4a06b183be1f3dd53bd3e3cd0fd148c696329d4da1611d436ef2f1ea",
+          "label": "tex-roomdecor-wall-dusk"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-floor-oak.jpg",
+          "bytes": 226774,
+          "sha256": "ff09604e9770a2bc91df1bd30059cecafc720602bdec3b25788cb7c4722f1046",
+          "label": "tex-roomdecor-floor-oak"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-floor-terrazzo.jpg",
+          "bytes": 173525,
+          "sha256": "4bac79956eeb26eba720ae2b1a214ab566a11de5c033b5aa21d9bad9a6980092",
+          "label": "tex-roomdecor-floor-terrazzo"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-floor-walnut.jpg",
+          "bytes": 160493,
+          "sha256": "dfbf987c87a4679cdb495291c7ad748048aacaf6d72165e668d4755ba5c4d514",
+          "label": "tex-roomdecor-floor-walnut"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-art-a.jpg",
+          "bytes": 263485,
+          "sha256": "8f7f703b05dff74cf529701bc00e390cbd521ca69a7d28c0c01fb22fe6aa56e6",
+          "label": "tex-roomdecor-art-a"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-art-b.jpg",
+          "bytes": 109638,
+          "sha256": "88ca73e1cc71ff6964646e6c4384ac5ccbd64183d6cd31541b812e705c3eea6e",
+          "label": "tex-roomdecor-art-b"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-art-c.jpg",
+          "bytes": 208655,
+          "sha256": "3ace7d297632f12913386d2ffaf8166059377484a9f970ca8f2559eb7512ed9b",
+          "label": "tex-roomdecor-art-c"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/textures/tex-roomdecor-art-d.jpg",
+          "bytes": 281017,
+          "sha256": "65af1f6c79a34a6bceebb3dddc4e221ef55d4f20200daad8ec043224375271b7",
+          "label": "tex-roomdecor-art-d"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/ui/splash-portrait.webp",
+          "bytes": 102406,
+          "sha256": "74a7edc109a8b93d44c07bf39f06afd4e7e2fc7de8cb724161d4966c28772ac1",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/ui/splash-landscape.webp",
+          "bytes": 100122,
+          "sha256": "0b6b5f847fa1a911dced91b679ddfbf0a9309887692a2df23250a3e81610acea",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/icons/icon-512.png",
+          "bytes": 278182,
+          "sha256": "e8a48a92836406bed20f4ae1903d412f22a3ec8e59167905780ab548025704fe",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/icons/icon-192.png",
+          "bytes": 49657,
+          "sha256": "0a503c24988bc60ee59f45d721c8f05dc182c42577cc09f4420dd811f790076b",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/icons/icon-maskable-512.png",
+          "bytes": 166183,
+          "sha256": "0bda7ef62c125f15dc7e4f6cb7282505a55b686f9fc47b0a3dcfe0c1238e990c",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/icons/apple-touch-icon.png",
+          "bytes": 38120,
+          "sha256": "c3f6582ce76e513f21d225da65b618d2930ea23df57fad5caac8ee4b13fbc553",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:room-decor:bgm:bgm-cream-morning",
+      "stage": "audio",
+      "title": "BGM · bgm-cream-morning",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Warm cream-morning interior decorating music, mellow electric piano seventh chords, kalimba pentatonic melody, soft shaker, airy pad, gentle hopeful sunlight mood, cozy clean mix, seamless loop.",
+      "seed": 2026123139,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/bgm-cream-morning.mp3",
+          "bytes": 1161419,
+          "sha256": "d5a107c79f1b4b93ab22ac542c94b1f988e35ace69918abcd848a4fc818d573f",
+          "label": "bgm-cream-morning"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "84 BPM · C major · 母带 58s 无缝循环 · -16.48 LUFS · TP -1.57 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:40.315Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:room-decor:bgm:bgm-sage-garden",
+      "stage": "audio",
+      "title": "BGM · bgm-sage-garden",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Calm sage-garden interior decorating folk, fingerpicked acoustic guitar, flute-like melody, light percussion, soft warm pad, peaceful botanical air, gentle delicate mix, seamless loop.",
+      "seed": 2026123140,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/bgm-sage-garden.mp3",
+          "bytes": 1161417,
+          "sha256": "85b806c00da54f7243368e70c4d293a9f34d3d230fcbfa6e47258f48afad2d00",
+          "label": "bgm-sage-garden"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "78 BPM · G major · 母带 58s 无缝循环 · -16.44 LUFS · TP -4 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:43.448Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:room-decor:bgm:bgm-dusk-lounge",
+      "stage": "audio",
+      "title": "BGM · bgm-dusk-lounge",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Evening dusk lounge interior music, syncopated Rhodes chords, walking upright bass, brushed drums, sparse melodic phrases, warm intimate cocktail lounge mood, lush analog mix, seamless loop.",
+      "seed": 2026123141,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/bgm-dusk-lounge.mp3",
+          "bytes": 1161417,
+          "sha256": "3b99f4fc09567baaa2ba6cf47faaa1148bbac07e9ae844507dbb92b13f49f93e",
+          "label": "bgm-dusk-lounge"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "72 BPM · F major · 母带 58s 无缝循环 · -16.43 LUFS · TP -1.57 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:47.197Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:room-decor:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（16 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-place.mp3",
+          "bytes": 5058,
+          "sha256": "a221894045307d324498f7222a7bf18fec261b8bfe157dc946c32aadf0922d13",
+          "label": "sfx-place"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-pick.mp3",
+          "bytes": 3804,
+          "sha256": "8f337ac0ae11b18dd4b3df8a613fc39c603d406f85a17a072408d5930320a0ff",
+          "label": "sfx-pick"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-rotate.mp3",
+          "bytes": 3386,
+          "sha256": "d643e88e51b1588d499e4c7b95b529a7195bcdaeb68707e8e0dcc8843c44a87c",
+          "label": "sfx-rotate"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-delete.mp3",
+          "bytes": 4222,
+          "sha256": "a782de00c81780d1b937df6997228050942f02e27a9f4ed7d106fada4da3ce78",
+          "label": "sfx-delete"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-color.mp3",
+          "bytes": 5476,
+          "sha256": "5725a91d5a9a39a3207cec2ef0cf8204f099f10ade06182035663d756cc36070",
+          "label": "sfx-color"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-wallpaper.mp3",
+          "bytes": 6730,
+          "sha256": "a1de0d4fef003f3ca691999d63139169147350b80671d745e9312110a5be766f",
+          "label": "sfx-wallpaper"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-floor.mp3",
+          "bytes": 7984,
+          "sha256": "997489c66482f4ddbf9d0e4494feaf1c5315c22a777ab37d7c99e687432e3593",
+          "label": "sfx-floor"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-daynight.mp3",
+          "bytes": 9238,
+          "sha256": "df80e1f4c3e8a3b258010c8a45337b0ae2143cce107c179fad28011356a66b85",
+          "label": "sfx-daynight"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-ui-tap.mp3",
+          "bytes": 2132,
+          "sha256": "958dedb3eaa52daa61361ea936522f1e1940f1aef3b6b18dd3706eaa5cfef130",
+          "label": "sfx-ui-tap"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-ui-toggle.mp3",
+          "bytes": 2550,
+          "sha256": "4aea581ca5e793f82aceec3f58c49dfa2e3eb84a415201443ab384d21129b199",
+          "label": "sfx-ui-toggle"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-ui-confirm.mp3",
+          "bytes": 5476,
+          "sha256": "dc783368deb5b978c52e8a7525a22fd0f35e30c1db4c674e80968772b7782d59",
+          "label": "sfx-ui-confirm"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-ui-cancel.mp3",
+          "bytes": 5058,
+          "sha256": "3499c936badea22adbaafed204fd1316a73a2346e23ab3441c71c635f7f1c499",
+          "label": "sfx-ui-cancel"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-task-complete.mp3",
+          "bytes": 25120,
+          "sha256": "ae2e6b235626deb3ec17cda26b7990a180b80e4630368f19794058571ac36927",
+          "label": "sfx-task-complete"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-star.mp3",
+          "bytes": 8402,
+          "sha256": "a508412710c6b7204d570d8631d9a00c248e18c1d3346dc5a71728d48172762c",
+          "label": "sfx-star"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-photo.mp3",
+          "bytes": 4222,
+          "sha256": "469a0b373e109043192a92599785131ce6ea491dc15a2ec1f516cbcba94b2872",
+          "label": "sfx-photo"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/sfx-error.mp3",
+          "bytes": 5058,
+          "sha256": "ec599c8fe95df2f95a256963b2b048392e84755b2bc52422f5ac6ef649249a0b",
+          "label": "sfx-error"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/room-decor/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:room-decor:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/package.json",
+          "bytes": 344,
+          "sha256": "b69dd9de8bf7f39f325363e5e896bc8657dfd6b3f75cce9844bb79bfbdcb52d3"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/index.html",
+          "bytes": 4706,
+          "sha256": "6c883d13a7b022f46a5a0624e42540103a0cdf4394fdb4533f864e37061d9713"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "afa00eaf0c483e82ff00d8fde0a3f1cdfc644024107588fcf53a714d7d868c1a"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/src/audio.ts",
+          "bytes": 7333,
+          "sha256": "8c6c976e7a58439ff2738688179059df0247e15a55419b29389ba6adbb7800a9"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/src/i18n.ts",
+          "bytes": 16505,
+          "sha256": "0bab7496a454dc4bda60da54c272d64b54adc10d9ae7e331bd020e7a34e13782"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/src/main.ts",
+          "bytes": 67881,
+          "sha256": "1b283276001e31213af5a1dcc753dace85ada258f9ccf61c70a074062cdb59dd"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/src/options.ts",
+          "bytes": 9418,
+          "sha256": "69fbe3a7e4d63e82e4c93db1aae54db7ac68ca60d286dd8d10a4e4ac5002a1bf"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/src/scene.ts",
+          "bytes": 47889,
+          "sha256": "a08ffb9388e1caee93c95b3a1413f2368af24f9d360aea5812264bce5054fec5"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/src/style.css",
+          "bytes": 45405,
+          "sha256": "e36a63b8504d6f479d83e5f9c9b4dec19cbc2fefb7f149a913bab8292c89174c"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/src/ui.ts",
+          "bytes": 38650,
+          "sha256": "f726e025c252281fdfc00e23baa3e00ed678edb59eccf3bc2e4756bd8da58da3"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/room-decor-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/room-decor/package.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/room-decor/manifest.json",
+          "bytes": 7820,
+          "sha256": "028c5d6a3f47d8fa9ea42eff3c4e79f7ec0d052cec256d7bd8546f2b78c1d15d"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/room-decor/app.js",
+          "bytes": 1199070,
+          "sha256": "3f30b09600e4c082b7a13edbd917baeefc432ff4ad5e62d27580aa7c3f820f9f"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/room-decor/app.css",
+          "bytes": 32997,
+          "sha256": "235acc4de6aed5480300608c9abc51532c74b1f232a5091dc7048765cd40b1ae"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/dist/index.html",
+          "bytes": 4885,
+          "sha256": "24795dd3203721477e50624609b9091aa67ac633044d04d5ac089af9b2e6c05e"
+        }
+      ],
+      "durationMs": 762,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:50:01.487Z · dist 91 文件 / 10.49 MB · app.js 1,199,070 B · app.css 32,997 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/room-decor/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/room-decor/room-decor-1.1.0-single.html",
+          "bytes": 9977839,
+          "sha256": "90f4ea774fd79b0525cc853084b7e64611a7e25eab852dcb2685b51772aea6cb"
+        },
+        {
+          "path": "engines/3d/examples/room-decor/room-decor-1.1.0-web.zip",
+          "bytes": 7587720,
+          "sha256": "09166b1772b4d74c43f495b37dc0a1ae93304cd1a6550d4b8a2765daf2079388"
+        }
+      ],
+      "durationMs": 1339,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 9.52 MB（软 15 / 硬 20 MB）· 内联 74 文件（39 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 973 ms / 首屏 974 ms） · Web ZIP 93 条目",
+      "evidence": [
+        "engines/3d/examples/room-decor/room-decor-1.1.0-single.json",
+        "engines/3d/examples/room-decor/room-decor-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:room-decor:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头沿温馨客厅缓慢横移，白色窗帘随微风轻摆，绿植叶片晃动，暖阳透过窗户缓缓移动，尘埃光粒漂浮，台灯与装饰画泛着柔和光泽，画面稳定连贯，无文字",
+      "seed": 20261247,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/ui/splash-landscape.webp",
+          "bytes": 100122,
+          "sha256": "0b6b5f847fa1a911dced91b679ddfbf0a9309887692a2df23250a3e81610acea",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/video/intro.mp4",
+          "bytes": 590921,
+          "sha256": "580c4312e8ce3b3095ef425f22d1e1012035784c1370e64ddb50c54b826ed7a8",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/video/intro-master.mp4",
+          "bytes": 1416217,
+          "sha256": "45d65717e9b99b87ba64fdb398cf99bb6be6a71945ffedefbfb03561399b81ad",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/video/outro.mp4",
+          "bytes": 572423,
+          "sha256": "4bfa0580b28e2173eed375e595a9690bced52fd3779df4b6c0e6ee835dd154fd",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/video/transition.mp4",
+          "bytes": 681763,
+          "sha256": "6b4c0f205e567dfbfb36fa4a0f827f4edee2fe92dc860b5ce0ffb5e58dae73e9",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1809066,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 0.56 MB · SSIM 0.908 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.062s · 1.35 MB · SSIM 0.929 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.062s · 0.55 MB · SSIM 0.907 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 0.65 MB · SSIM 0.908 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/room-decor/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/room-decor-intro-fast-20261231T081941.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/room-decor-strip.jpg",
+        "engines/3d/apps/room-decor/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/room-decor-intro-master-20261231T134358.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/room-decor-master-strip.jpg",
+        "engines/3d/apps/room-decor/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/room-decor-outro-fast-20261231T155614.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/room-decor-outro-strip.jpg",
+        "engines/3d/apps/room-decor/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/room-decor-transition-fast-20261231T165556.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/room-decor-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.908（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.062s · 首帧 SSIM 0.929（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.062s · 首帧 SSIM 0.907（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.908（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "18/18 项通过 · app v0.24.0 · 载入 1274 ms",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-room-decor-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "13/13 项通过 · app v0.24.0",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-room-decor-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 63/63 · AppFeel 8/8 · 矩阵 46/46 · 探针 5/5 · 安全区 3/3 · 运行时 1/1",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-room-decor-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 3 · 待补 0",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-room-decor-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 973 ms / 首屏 974 ms · 内联 74 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/room-decor/room-decor-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 747 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-room-decor/test/kernel-room-decor.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/room-decor/assets.manifest.json",
+      "role": "manifest",
+      "note": "83 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/room-decor/room-decor-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-room-decor/test/kernel-room-decor.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "13 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-wall-cream.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-wall-sage.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-wall-dusk.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-floor-oak.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-floor-terrazzo.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-floor-walnut.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-art-a.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-art-b.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-art-c.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/comfy/jobs/tex-roomdecor-art-d.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/room-decor/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/room-decor/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 91 文件"
+    },
+    {
+      "path": "engines/3d/examples/room-decor/room-decor-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 93 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-room-decor-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-room-decor-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-room-decor-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-room-decor-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

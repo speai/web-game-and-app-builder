@@ -1,0 +1,871 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:bowling",
+  "engine": "3d",
+  "slug": "bowling",
+  "title": "保龄球道",
+  "titleEn": "Strike Lane 3D",
+  "category": {
+    "id": "sports",
+    "label": "体育",
+    "labelEn": "Sports"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:26.111Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "整条 60 英尺 3D 球道：横拖瞄准、下拉蓄力、左曲 / 直球 / 右曲旋转，10 瓶连锁碰撞与真实倒瓶。经典 10 局标准计分、限时冲分与每日挑战三种模式；复古霓虹 / 经典木纹 / 太空三球馆三套灯光与专属 BGM；Blender 8 件原创模型 + 程序化 1024² PBR 木纹 / 法线贴图 + 3 首原创 BGM 与 16 个原创音效。",
+  "stats": {
+    "nodes": 12,
+    "verified": 12,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 43,
+    "assetsBytes": 10933772
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；本模板球道贴图、图标、启动屏与音频全部由程序化脚本生成（CC0-1.0），未使用生成式模型",
+    "models": [
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:bowling:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/bowling/art-bible.md",
+          "bytes": 4244,
+          "sha256": "a43012c269a733fd1097522dff8b4d81d3974252322855a4ee0d48add3df3b15"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/bowling/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:bowling:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-bowling/package.json",
+          "bytes": 270,
+          "sha256": "7556d7faaa6424907ad899f8c617a275f3bb36dd1a1236b5da8d9215781586e6"
+        },
+        {
+          "path": "engines/3d/examples/bowling/bowling-1.1.0-single.json",
+          "bytes": 7050,
+          "sha256": "382aa240f0383059e24738a491e86211f2695622a8f2c91a75f409c42679f1b3"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（经典 10 局 / 限时冲分 / 每日挑战）· 内核包 kernel-bowling",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-bowling/package.json"
+      ]
+    },
+    {
+      "id": "3d:bowling:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-bowling",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-bowling/src/index.ts",
+          "bytes": 30260,
+          "sha256": "1c7db0c53f6476f5091611ffc446835f536d3b87713d6bbf86a93381f3a88022"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 191 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-bowling/test/kernel-bowling.test.ts"
+      ]
+    },
+    {
+      "id": "3d:bowling:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（8 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/bowling/public/assets/models/ball.glb",
+          "bytes": 89560,
+          "sha256": "bcc8b5688f489df9d5b53d1d83a246022a7df05a390bae1305b6c6d89f12f2e0",
+          "label": "ball"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/models/pin.glb",
+          "bytes": 31640,
+          "sha256": "640c3dc8f76ab594aa52fec2611f5ab4c47b6d3e07b30732898e697cabf9ac35",
+          "label": "pin"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/models/guide-dot.glb",
+          "bytes": 6852,
+          "sha256": "c0ef78f9418d900b62426480afb74b1c61f50a89c94eafcf1972eb9fda10c2e0",
+          "label": "guide-dot"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/models/aim-arrow.glb",
+          "bytes": 11440,
+          "sha256": "be84884961d2ec123c8cb5f25837b4050809af58cee2e8206ab4ce1235724f21",
+          "label": "aim-arrow"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/models/lane.glb",
+          "bytes": 518056,
+          "sha256": "b8ee2d05abf6b97159174a5c67ad731176d06d5d4f211bc159624e2ae3bc2ac1",
+          "label": "lane"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/models/env-neon.glb",
+          "bytes": 275992,
+          "sha256": "e0aa91412095105b1d754a111ce0973af76bb451a4304c7cdf7c712ea18eb2c1",
+          "label": "env-neon"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/models/env-wood.glb",
+          "bytes": 762828,
+          "sha256": "93396b344f67dbcdfbd6c96765b99f74beb9b12fd36bc14c406b7d16db3098e9",
+          "label": "env-wood"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/models/env-space.glb",
+          "bytes": 399152,
+          "sha256": "7070d07888968e09f1422facd80fefd48452e0324457ec8ee52e02bb2c2f5dc9",
+          "label": "env-space"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/bowling/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/bowling/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:bowling:bgm:bgm-neon-strike",
+      "stage": "audio",
+      "title": "BGM · bgm-neon-strike",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Upbeat retro-futuristic disco funk for a neon bowling alley, four-on-the-floor kick, funky slap bass, bright synth brass stabs, sparkling arcade arpeggios, claps and hi-hat groove, energetic party atmosphere, wide stereo mix, punchy modern master, seamless loop.",
+      "seed": 2026123101,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/bgm-neon-strike.mp3",
+          "bytes": 1161411,
+          "sha256": "6944d2b8e7aaa31573724006fb851bf99b748727419f57d3163975835632b65e",
+          "label": "bgm-neon-strike"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "118 BPM · A minor · 母带 58s 无缝循环 · -16.41 LUFS · TP -3.34 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:05:41.040Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:bowling:bgm:bgm-wood-lounge",
+      "stage": "audio",
+      "title": "BGM · bgm-wood-lounge",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Warm retro bowling lounge jazz, brushed drums, walking upright bass, vintage electric piano comping, soft organ pad, mellow tenor sax phrasing, relaxed mid-century club ambience, clean analog warmth, steady groove, seamless loop.",
+      "seed": 2026123102,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/bgm-wood-lounge.mp3",
+          "bytes": 1161411,
+          "sha256": "f484c57d6a283b88abde9bd977efa8710b22544d598e1b9e5bcc1a84e63dea1c",
+          "label": "bgm-wood-lounge"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "92 BPM · F major · 母带 58s 无缝循环 · -16.44 LUFS · TP -4.28 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:05:44.142Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:bowling:bgm:bgm-space-orbit",
+      "stage": "audio",
+      "title": "BGM · bgm-space-orbit",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Playful cosmic synthwave for an orbital bowling alley, pulsing analog arpeggios, floaty wide pads, gentle electro drums, twinkling star bells, warm sub bass, light futuristic adventure mood, glossy stereo production, seamless loop.",
+      "seed": 2026123103,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/bgm-space-orbit.mp3",
+          "bytes": 1161411,
+          "sha256": "abcae130f8777cf99eefc179bfb8d02f7d542ddb5aa8f3e46c7e2037ec455ce5",
+          "label": "bgm-space-orbit"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "108 BPM · D minor · 母带 58s 无缝循环 · -16.43 LUFS · TP -3.52 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:05:47.229Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:bowling:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（16 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-ui-tap.mp3",
+          "bytes": 2132,
+          "sha256": "cc7a90ceb27c2bae59ac9de1da08d3d355b5e53de396e1e2d3af984eaf25c3ad",
+          "label": "sfx-ui-tap"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-ui-confirm.mp3",
+          "bytes": 5058,
+          "sha256": "8c2131172e163f5ec1e5320ac7a33513038d998e77b1ab1a9213acd01ad6ef16",
+          "label": "sfx-ui-confirm"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-ui-cancel.mp3",
+          "bytes": 4222,
+          "sha256": "e919f18f4d3512eb943141a09acc5e4f869334560a378a64d137b510bcbc5d5a",
+          "label": "sfx-ui-cancel"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-ui-toggle.mp3",
+          "bytes": 2968,
+          "sha256": "7da4492ddb8b235fad5549ef9db457d4eaa4e76ef554dd4db0585ffe6c3163d1",
+          "label": "sfx-ui-toggle"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-ui-error.mp3",
+          "bytes": 4222,
+          "sha256": "95bf5c47f707b9cfe6634e81ce69c0cba3ed2b9c931e2fb84e1619f49244055f",
+          "label": "sfx-ui-error"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-ui-countdown.mp3",
+          "bytes": 2550,
+          "sha256": "58a7bce63f9033f7f160aeaaa00661d3bdbbebf933994972e7ccf608b9c9d3aa",
+          "label": "sfx-ui-countdown"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-ui-go.mp3",
+          "bytes": 4640,
+          "sha256": "484998dfd46454ed44f17830c8cceef0dcd08c5f79d5eac704105bc43aa2ac01",
+          "label": "sfx-ui-go"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-ui-win.mp3",
+          "bytes": 9238,
+          "sha256": "546b819ec23f4c9a4800ab41af8e6b90333174249af6a58963718eac73906014",
+          "label": "sfx-ui-win"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-ui-lose.mp3",
+          "bytes": 5894,
+          "sha256": "151a6af3847115bfd3981488a61b2785abab5d7dcd034bdca14dda80639c0ff1",
+          "label": "sfx-ui-lose"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-game-roll.mp3",
+          "bytes": 31390,
+          "sha256": "ddd6ed3b4ba4ae350af7322b4c9ed7347055349a3a3d2b163fd193ab25137f4e",
+          "label": "sfx-game-roll"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-game-pin.mp3",
+          "bytes": 6730,
+          "sha256": "9bba042aeecbdc04eb6d3acb9329f0e393350b90f532c8eaf9062cb295b9e6f7",
+          "label": "sfx-game-pin"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-game-strike.mp3",
+          "bytes": 9238,
+          "sha256": "33b15fc235e6ac35c5064bc6d03dfdbbab0daf666bbe85c4bd549e1de1c30964",
+          "label": "sfx-game-strike"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-game-spare.mp3",
+          "bytes": 6730,
+          "sha256": "9d9f9e377c8758f491dc3e3525f77b2ad4026f495d865079ef3c05f9d3c3b3da",
+          "label": "sfx-game-spare"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-game-gutter.mp3",
+          "bytes": 8402,
+          "sha256": "370c066502e9ddcfeddb546b4bdeaffa3241e20775a49eaac6ad23974acba272",
+          "label": "sfx-game-gutter"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-game-combo.mp3",
+          "bytes": 10074,
+          "sha256": "664f564cb70293d00c67e109acfccb71e00d499fcea1cde2486e6accb47a7d5d",
+          "label": "sfx-game-combo"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/audio/sfx-game-finish.mp3",
+          "bytes": 18851,
+          "sha256": "e31c4d727228d120d11b6f2b323f93d6740180d2226a06e9cdb5b09cbc1829f9",
+          "label": "sfx-game-finish"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/bowling/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:bowling:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/bowling/package.json",
+          "bytes": 332,
+          "sha256": "b99bfc03d519b4b39e51075eb87edfb950b3ff174833893c3b0bf5d84fb1799c"
+        },
+        {
+          "path": "engines/3d/apps/bowling/index.html",
+          "bytes": 4651,
+          "sha256": "786a3bd557df8b7bf816421388339ec205ea9de921ed585e87f8460793b9974f"
+        },
+        {
+          "path": "engines/3d/apps/bowling/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "39980ddff058759d050183263eea38a6526e439dc81a4d211962a14f5aaa4482"
+        },
+        {
+          "path": "engines/3d/apps/bowling/src/audio.ts",
+          "bytes": 3793,
+          "sha256": "a921f041c60b601c0a9ad9b40669ac75deb73667c22b71223ecae49989282ee2"
+        },
+        {
+          "path": "engines/3d/apps/bowling/src/i18n.ts",
+          "bytes": 8862,
+          "sha256": "de7c0f3d3688e4338250f6fd97146ebdc9563a697fd6b9572581ebdc3dda280c"
+        },
+        {
+          "path": "engines/3d/apps/bowling/src/main.ts",
+          "bytes": 52065,
+          "sha256": "f066a94f1f53b85bbaa163d2c7595c62b605d1b990952d9ced358acfb3159355"
+        },
+        {
+          "path": "engines/3d/apps/bowling/src/options.ts",
+          "bytes": 7623,
+          "sha256": "369d472916a317e9fddb7797738d6f81ae479e25ee45ce28c621a7f885df9a3d"
+        },
+        {
+          "path": "engines/3d/apps/bowling/src/scene.ts",
+          "bytes": 38879,
+          "sha256": "92cbb31250e96b7d5e6f13934acf85a826fd467417063248b95fe1c7d6faeab9"
+        },
+        {
+          "path": "engines/3d/apps/bowling/src/style.css",
+          "bytes": 35066,
+          "sha256": "16e6e5b9d205566e59552b4d7253feee1fa784c52b3194786bd1552f52c300d1"
+        },
+        {
+          "path": "engines/3d/apps/bowling/src/ui.ts",
+          "bytes": 30065,
+          "sha256": "b1df344311bed0a849e5ad8eb060cc413f7a2afa4faf46619a007ad2b9ee8181"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/bowling-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/bowling/package.json"
+      ]
+    },
+    {
+      "id": "3d:bowling:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/bowling/manifest.json",
+          "bytes": 4424,
+          "sha256": "f6dead6df55d77699a5d923d898fd882e85b3223f9ee44008a3a57866eab7dd2"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/bowling/app.js",
+          "bytes": 1170026,
+          "sha256": "35dd4ee3a2e62d41ce88db98583f6645f0073eae2085a5e99edd79da69ed9649"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/bowling/app.css",
+          "bytes": 25540,
+          "sha256": "fbbc9089f4ebad2c7f3c7aacc438430cf3225b66926d4a6f658e4acc54663a4f"
+        },
+        {
+          "path": "engines/3d/apps/bowling/dist/index.html",
+          "bytes": 4830,
+          "sha256": "5b9687d8694ace9c33d0da319e2cfd51e192944f5d2036390a7c9a3adbf25851"
+        }
+      ],
+      "durationMs": 743,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:56.920Z · dist 51 文件 / 8.28 MB · app.js 1,170,026 B · app.css 25,540 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/bowling/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:bowling:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/bowling/bowling-1.1.0-single.html",
+          "bytes": 7926714,
+          "sha256": "a1b3c019827421dfe1ee1885fc984c4b4b24251b43376627a9e731e7d091dce7"
+        },
+        {
+          "path": "engines/3d/examples/bowling/bowling-1.1.0-web.zip",
+          "bytes": 5764089,
+          "sha256": "1f95591d3870d623526a054b1de0aef789921134af2a25196640ea71544e7d52"
+        }
+      ],
+      "durationMs": 1262,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 7.56 MB（软 15 / 硬 20 MB）· 内联 34 文件（9 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 845 ms / 首屏 824 ms） · Web ZIP 53 条目",
+      "evidence": [
+        "engines/3d/examples/bowling/bowling-1.1.0-single.json",
+        "engines/3d/examples/bowling/bowling-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:bowling:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头跟随保龄球沿霓虹球道平稳向前推进，球体旋转反光，前方发光保龄球瓶轻微闪烁，紫蓝霓虹灯带呼吸变化，球道倒影流动，电影级运镜，画面稳定连贯，无文字",
+      "seed": 20261241,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/bowling/public/assets/ui/splash-landscape.webp",
+          "bytes": 46058,
+          "sha256": "e7dfbd9cbd6ae7ec1fd2f7b0e4e62a330dec659c62a05bab3f9afa81cccb2de3",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/bowling/public/assets/video/intro.mp4",
+          "bytes": 466163,
+          "sha256": "54ffd1c76491f3df01447a9fa58bc4a6b4efddfdcf3abf05386442bd92d29f66",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/video/intro-master.mp4",
+          "bytes": 1545151,
+          "sha256": "deec4760dfbfa55ae37da755d6c50db4a47ce9fb72a5f8c95a03616e3cd80384",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/video/outro.mp4",
+          "bytes": 620043,
+          "sha256": "fe4cb2abc43d5ce1eec4a2872f121e0e4e56b90a79b368056b47983fde680e4e",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/bowling/public/assets/video/transition.mp4",
+          "bytes": 1427439,
+          "sha256": "fda855b5744f0f4350ea6a52d866abddf7a990f5621f79a7dc044f931cac13b3",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1719343,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.062s · 0.44 MB · SSIM 0.960 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 1.47 MB · SSIM 0.969 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 0.59 MB · SSIM 0.960 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.36 MB · SSIM 0.961 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/bowling/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/bowling-intro-fast-20261231T075715.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/bowling-strip.jpg",
+        "engines/3d/apps/bowling/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/bowling-intro-master-20261231T114658.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/bowling-master-strip.jpg",
+        "engines/3d/apps/bowling/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/bowling-outro-fast-20261231T153240.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/bowling-outro-strip.jpg",
+        "engines/3d/apps/bowling/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/bowling-transition-fast-20261231T163812.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/bowling-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.062s · 首帧 SSIM 0.960（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.969（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.960（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.961（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "21/21 项通过 · app v0.18.0 · 载入 371 ms",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-bowling-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "12/12 项通过 · app v0.18.0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-bowling-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 23/23 · 矩阵 1/1 · safe-area 3/3 · 3d 4/4 · app-feel 14/14 · 运行时 1/1",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-bowling-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 0 · 待补 0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-bowling-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 845 ms / 首屏 824 ms · 内联 34 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/bowling/bowling-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 191 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-bowling/test/kernel-bowling.test.ts"
+    }
+  ],
+  "unverified": [
+    "bowling：未找到 ComfyUI 出图任务日志（engines/3d/assets-src/bowling/comfy/jobs/jobs.json 缺失），出图提示词 / seed / 耗时缺失",
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/bowling/assets.manifest.json",
+      "role": "manifest",
+      "note": "43 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/bowling/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/bowling/bowling-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-bowling/test/kernel-bowling.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/bowling/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/bowling/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 51 文件"
+    },
+    {
+      "path": "engines/3d/examples/bowling/bowling-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 53 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-bowling-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-bowling-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-bowling-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-bowling-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

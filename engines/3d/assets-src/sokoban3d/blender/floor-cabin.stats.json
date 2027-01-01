@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\floor-cabin.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\floor-cabin.glb",
+  "bytes": 16616,
+  "elapsedMs": 335.5,
+  "scene": "s3_floor-cabin",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "FloorCabinMesh",
+      "vertices": 112,
+      "triangles": 216,
+      "materials": [
+        "FloorCabin",
+        "FloorCabinEdge"
+      ]
+    }
+  ],
+  "totalVertices": 112,
+  "totalTriangles": 216,
+  "materials": [
+    "FloorCabin",
+    "FloorCabinEdge"
+  ],
+  "images": [
+    "tex-sokoban3d-wood-planks-normal.jpg",
+    "tex-sokoban3d-wood-planks.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,230 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\blender\\enemy-shaman.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\models\\enemy-shaman.glb",
+  "bytes": 91948,
+  "elapsedMs": 391.6,
+  "scene": "Scene",
+  "objectCount": 24,
+  "objectsByType": {
+    "MESH": 24
+  },
+  "meshes": [
+    {
+      "name": "Shaman_Robe",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "ShamanRobe"
+      ]
+    },
+    {
+      "name": "Shaman_RobeTrim",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "ShamanRobeDark"
+      ]
+    },
+    {
+      "name": "Shaman_RobeBand",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "ShamanRobeDark"
+      ]
+    },
+    {
+      "name": "Shaman_Hood",
+      "vertices": 98,
+      "triangles": 192,
+      "materials": [
+        "ShamanRobeDark"
+      ]
+    },
+    {
+      "name": "Shaman_HoodPeak",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "ShamanRobeDark"
+      ]
+    },
+    {
+      "name": "Shaman_Mask",
+      "vertices": 114,
+      "triangles": 224,
+      "materials": [
+        "ShamanMask"
+      ]
+    },
+    {
+      "name": "Shaman_EyeHole0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "ShamanGlow"
+      ]
+    },
+    {
+      "name": "Shaman_EyePupil0",
+      "vertices": 30,
+      "triangles": 56,
+      "materials": [
+        "ShamanEyePupil"
+      ]
+    },
+    {
+      "name": "Shaman_AntlerA0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "ShamanHorn"
+      ]
+    },
+    {
+      "name": "Shaman_AntlerB0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "ShamanHorn"
+      ]
+    },
+    {
+      "name": "Shaman_EyeHole1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "ShamanGlow"
+      ]
+    },
+    {
+      "name": "Shaman_EyePupil1",
+      "vertices": 30,
+      "triangles": 56,
+      "materials": [
+        "ShamanEyePupil"
+      ]
+    },
+    {
+      "name": "Shaman_AntlerA1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "ShamanHorn"
+      ]
+    },
+    {
+      "name": "Shaman_AntlerB1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "ShamanHorn"
+      ]
+    },
+    {
+      "name": "Shaman_MaskMouth",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShamanEyePupil"
+      ]
+    },
+    {
+      "name": "Shaman_MaskStripe",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShamanRobeDark"
+      ]
+    },
+    {
+      "name": "Shaman_Staff",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "ShamanWood"
+      ]
+    },
+    {
+      "name": "Shaman_StaffHook",
+      "vertices": 84,
+      "triangles": 168,
+      "materials": [
+        "ShamanWood"
+      ]
+    },
+    {
+      "name": "Shaman_StaffOrb",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "ShamanOrb"
+      ]
+    },
+    {
+      "name": "Shaman_StaffOrbGlow",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "ShamanGlow"
+      ]
+    },
+    {
+      "name": "Shaman_Leaf0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "ShamanLeaf"
+      ]
+    },
+    {
+      "name": "Shaman_Leaf1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "ShamanLeaf"
+      ]
+    },
+    {
+      "name": "Shaman_HandL",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "ShamanMask"
+      ]
+    },
+    {
+      "name": "Shaman_HandR",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "ShamanMask"
+      ]
+    }
+  ],
+  "totalVertices": 1048,
+  "totalTriangles": 2008,
+  "materials": [
+    "ShamanEyePupil",
+    "ShamanGlow",
+    "ShamanHorn",
+    "ShamanLeaf",
+    "ShamanMask",
+    "ShamanOrb",
+    "ShamanRobe",
+    "ShamanRobeDark",
+    "ShamanWood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,59 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\blender\\char-mole.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\whack3d\\public\\assets\\models\\char-mole.glb",
+  "bytes": 256608,
+  "elapsedMs": 405.4,
+  "scene": "WK_char-mole",
+  "objectCount": 2,
+  "objectsByType": {
+    "ARMATURE": 1,
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "BodyMesh",
+      "vertices": 2596,
+      "triangles": 5092,
+      "materials": [
+        "moleBody",
+        "moleBelly",
+        "EyeBlack",
+        "EyeShine",
+        "CheekPink",
+        "NosePink",
+        "FaceDark",
+        "EarPink",
+        "CreamWhite",
+        "LeafGreen",
+        "AccentGold"
+      ]
+    }
+  ],
+  "totalVertices": 2596,
+  "totalTriangles": 5092,
+  "materials": [
+    "AccentGold",
+    "CheekPink",
+    "CreamWhite",
+    "EarPink",
+    "EyeBlack",
+    "EyeShine",
+    "FaceDark",
+    "LeafGreen",
+    "moleBelly",
+    "moleBody",
+    "NosePink"
+  ],
+  "images": [],
+  "actions": 3,
+  "keepCameras": false,
+  "keepLights": false
+}

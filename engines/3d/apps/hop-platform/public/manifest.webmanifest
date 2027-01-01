@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "高空跳台 · Sky Hopper 3D",
+  "short_name": "高空跳台",
+  "description": "旗舰级 3D 平台跳跃游戏：花园 / 云海 / 星夜三世界 12 关、弹簧与移动平台、骨骼动画角色与终点星门，关卡冒险 / 无尽爬塔 / 每日挑战。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#101a3a",
+  "theme_color": "#101a3a",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "关卡冒险", "short_name": "关卡", "description": "直接开始第 1 关", "url": "./?start=level", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "无尽爬塔", "short_name": "无尽", "description": "直接开始无尽爬塔", "url": "./?start=endless", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "每日挑战", "short_name": "每日", "description": "直接开始今日 60 秒挑战", "url": "./?start=daily", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "source": "procedural synthesis (numpy), self-authored original audio, no ML model used",
+  "license": "CC0-1.0",
+  "sampleRate": 44100,
+  "bgm": {
+    "bgm-garden-bounce": {
+      "file": "bgm-garden-bounce.mp3",
+      "bytes": 172191,
+      "seconds": 17.14,
+      "rms": 0.1403,
+      "peak": 0.8
+    },
+    "bgm-kitchen-swing": {
+      "file": "bgm-kitchen-swing.mp3",
+      "bytes": 160697,
+      "seconds": 16.0,
+      "rms": 0.1165,
+      "peak": 0.8
+    },
+    "bgm-workshop-groove": {
+      "file": "bgm-workshop-groove.mp3",
+      "bytes": 175326,
+      "seconds": 17.45,
+      "rms": 0.1007,
+      "peak": 0.8
+    }
+  },
+  "sfx": {
+    "ui.tap": {
+      "file": "sfx-ui-tap.mp3",
+      "bytes": 1087,
+      "seconds": 0.07
+    },
+    "ui.confirm": {
+      "file": "sfx-ui-confirm.mp3",
+      "bytes": 1923,
+      "seconds": 0.17
+    },
+    "ui.cancel": {
+      "file": "sfx-ui-cancel.mp3",
+      "bytes": 1505,
+      "seconds": 0.11
+    },
+    "ui.toggle": {
+      "file": "sfx-ui-toggle.mp3",
+      "bytes": 878,
+      "seconds": 0.05
+    },
+    "ui.error": {
+      "file": "sfx-ui-error.mp3",
+      "bytes": 1923,
+      "seconds": 0.16
+    },
+    "ui.countdown": {
+      "file": "sfx-ui-countdown.mp3",
+      "bytes": 1923,
+      "seconds": 0.16
+    },
+    "ui.go": {
+      "file": "sfx-ui-go.mp3",
+      "bytes": 3386,
+      "seconds": 0.34
+    },
+    "ui.win": {
+      "file": "sfx-ui-win.mp3",
+      "bytes": 9447,
+      "seconds": 1.1
+    },
+    "ui.lose": {
+      "file": "sfx-ui-lose.mp3",
+      "bytes": 6521,
+      "seconds": 0.75
+    },
+    "game.bonk": {
+      "file": "sfx-game-bonk.mp3",
+      "bytes": 2341,
+      "seconds": 0.22
+    },
+    "game.star": {
+      "file": "sfx-game-star.mp3",
+      "bytes": 3386,
+      "seconds": 0.34
+    },
+    "game.golden": {
+      "file": "sfx-game-golden.mp3",
+      "bytes": 5476,
+      "seconds": 0.62
+    },
+    "game.bomb": {
+      "file": "sfx-game-bomb.mp3",
+      "bytes": 4640,
+      "seconds": 0.52
+    },
+    "game.escape": {
+      "file": "sfx-game-escape.mp3",
+      "bytes": 2759,
+      "seconds": 0.28
+    },
+    "game.timeup": {
+      "file": "sfx-game-timeup.mp3",
+      "bytes": 7775,
+      "seconds": 0.9
+    },
+    "game.level-clear": {
+      "file": "sfx-game-level-clear.mp3",
+      "bytes": 9447,
+      "seconds": 1.1
+    },
+    "game.freeze": {
+      "file": "sfx-game-freeze.mp3",
+      "bytes": 5058,
+      "seconds": 0.55
+    },
+    "game.frenzy": {
+      "file": "sfx-game-frenzy.mp3",
+      "bytes": 4640,
+      "seconds": 0.5
+    },
+    "game.combo": {
+      "file": "sfx-game-combo.mp3",
+      "bytes": 1714,
+      "seconds": 0.14
+    }
+  },
+  "totalBytes": 584043
+}

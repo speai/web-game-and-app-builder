@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\tree-sakura.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\tree-sakura.glb",
+  "bytes": 35504,
+  "elapsedMs": 338.2,
+  "scene": "dio_tree-sakura",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "TreeSakuraMesh",
+      "vertices": 496,
+      "triangles": 912,
+      "materials": [
+        "SakuraTrunk",
+        "SakuraPink",
+        "SakuraDeep",
+        "SakuraLight"
+      ]
+    }
+  ],
+  "totalVertices": 496,
+  "totalTriangles": 912,
+  "materials": [
+    "SakuraDeep",
+    "SakuraLight",
+    "SakuraPink",
+    "SakuraTrunk"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

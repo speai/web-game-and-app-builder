@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\comfy\\workflows\\z-image-hoops.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "4ee5f167-1808-409b-878e-da235c90a97c",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3302,
+  "promptText": "正方形无缝平铺材质贴图：游乐园嘉年华摊位的彩绘木板地面，奶油白、珊瑚红与青绿色相间的竖条木板，板面上散落彩色纸屑圆点与金色小星星，漆面温润有光泽，平面正交俯视，光照均匀，无接缝，高清游戏材质贴图，无文字。",
+  "overrides": {
+    "5": {
+      "text": "正方形无缝平铺材质贴图：游乐园嘉年华摊位的彩绘木板地面，奶油白、珊瑚红与青绿色相间的竖条木板，板面上散落彩色纸屑圆点与金色小星星，漆面温润有光泽，平面正交俯视，光照均匀，无接缝，高清游戏材质贴图，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3302
+    },
+    "10": {
+      "filename_prefix": "games3d/hoops/tex-hoops-park-confetti"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-hoops-park-confetti_00002_.png",
+    "subfolder": "games3d\\hoops",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hoops\\public\\assets\\textures\\tex-hoops-park-confetti.png",
+  "bytes": 1396205,
+  "queueWaitAndRunMs": 4103,
+  "polls": 5,
+  "totalMs": 4150,
+  "wallMs": 4212,
+  "statsFile": null
+}

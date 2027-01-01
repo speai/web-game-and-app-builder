@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\armchair.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\armchair.glb",
+  "bytes": 60416,
+  "elapsedMs": 338.9,
+  "scene": "s3_armchair",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "ArmchairMesh",
+      "vertices": 480,
+      "triangles": 912,
+      "materials": [
+        "ChairWood",
+        "ChairVelvet",
+        "ChairVelvetDark",
+        "ChairPillow"
+      ]
+    }
+  ],
+  "totalVertices": 480,
+  "totalTriangles": 912,
+  "materials": [
+    "ChairPillow",
+    "ChairVelvet",
+    "ChairVelvetDark",
+    "ChairWood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

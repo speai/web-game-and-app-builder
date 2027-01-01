@@ -1,0 +1,136 @@
+{
+  "source": "assets-src/cube-turn/audio/synth_audio.py (numpy 合成 + ffmpeg libmp3lame 128k)",
+  "license": "CC0-1.0",
+  "sampleRate": 44100,
+  "bgm": {
+    "bgm-gold": {
+      "file": "assets/audio/bgm/bgm-gold.mp3",
+      "bytes": 384983,
+      "seconds": 24.0,
+      "rms": 0.1454,
+      "peak": 0.694
+    },
+    "bgm-wood": {
+      "file": "assets/audio/bgm/bgm-wood.mp3",
+      "bytes": 417166,
+      "seconds": 26.0,
+      "rms": 0.1144,
+      "peak": 0.642
+    },
+    "bgm-crystal": {
+      "file": "assets/audio/bgm/bgm-crystal.mp3",
+      "bytes": 384983,
+      "seconds": 24.0,
+      "rms": 0.149,
+      "peak": 0.626
+    }
+  },
+  "sfx": {
+    "click": {
+      "file": "assets/audio/sfx/click.mp3",
+      "bytes": 2132,
+      "seconds": 0.07
+    },
+    "confirm": {
+      "file": "assets/audio/sfx/confirm.mp3",
+      "bytes": 15925,
+      "seconds": 0.94
+    },
+    "back": {
+      "file": "assets/audio/sfx/back.mp3",
+      "bytes": 16343,
+      "seconds": 0.95
+    },
+    "pause": {
+      "file": "assets/audio/sfx/pause.mp3",
+      "bytes": 16761,
+      "seconds": 0.98
+    },
+    "invalid": {
+      "file": "assets/audio/sfx/invalid.mp3",
+      "bytes": 3804,
+      "seconds": 0.17
+    },
+    "countdown": {
+      "file": "assets/audio/sfx/countdown.mp3",
+      "bytes": 14671,
+      "seconds": 0.85
+    },
+    "go": {
+      "file": "assets/audio/sfx/go.mp3",
+      "bytes": 16343,
+      "seconds": 0.96
+    },
+    "levelClear": {
+      "file": "assets/audio/sfx/levelClear.mp3",
+      "bytes": 23448,
+      "seconds": 1.39
+    },
+    "levelFail": {
+      "file": "assets/audio/sfx/levelFail.mp3",
+      "bytes": 20941,
+      "seconds": 1.24
+    },
+    "newRecord": {
+      "file": "assets/audio/sfx/newRecord.mp3",
+      "bytes": 19687,
+      "seconds": 1.15
+    },
+    "match": {
+      "file": "assets/audio/sfx/match.mp3",
+      "bytes": 14671,
+      "seconds": 0.84
+    },
+    "matchBig": {
+      "file": "assets/audio/sfx/matchBig.mp3",
+      "bytes": 17179,
+      "seconds": 0.99
+    },
+    "swap": {
+      "file": "assets/audio/sfx/swap.mp3",
+      "bytes": 3804,
+      "seconds": 0.16
+    },
+    "select": {
+      "file": "assets/audio/sfx/select.mp3",
+      "bytes": 2550,
+      "seconds": 0.09
+    },
+    "shuffle": {
+      "file": "assets/audio/sfx/shuffle.mp3",
+      "bytes": 18015,
+      "seconds": 1.07
+    },
+    "hint": {
+      "file": "assets/audio/sfx/hint.mp3",
+      "bytes": 16343,
+      "seconds": 0.96
+    },
+    "specialLine": {
+      "file": "assets/audio/sfx/specialLine.mp3",
+      "bytes": 15925,
+      "seconds": 0.92
+    },
+    "specialRainbow": {
+      "file": "assets/audio/sfx/specialRainbow.mp3",
+      "bytes": 19269,
+      "seconds": 1.13
+    },
+    "specialBomb": {
+      "file": "assets/audio/sfx/specialBomb.mp3",
+      "bytes": 7566,
+      "seconds": 0.4
+    },
+    "worldShift": {
+      "file": "assets/audio/sfx/worldShift.mp3",
+      "bytes": 8402,
+      "seconds": 0.46
+    },
+    "timeout": {
+      "file": "assets/audio/sfx/timeout.mp3",
+      "bytes": 19269,
+      "seconds": 1.14
+    }
+  },
+  "totalBytes": 1480180
+}

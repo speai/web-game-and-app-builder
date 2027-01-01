@@ -1,0 +1,71 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\beanbag.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\beanbag.glb",
+  "bytes": 43164,
+  "elapsedMs": 383.7,
+  "scene": "Scene",
+  "objectCount": 5,
+  "objectsByType": {
+    "MESH": 5
+  },
+  "meshes": [
+    {
+      "name": "BagBase",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "BagMain",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "BagBack",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "BagSeat",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Fabric"
+      ]
+    },
+    {
+      "name": "BagButton",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Fabric"
+      ]
+    }
+  ],
+  "totalVertices": 730,
+  "totalTriangles": 1440,
+  "materials": [
+    "Fabric",
+    "Palette"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

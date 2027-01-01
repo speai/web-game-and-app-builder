@@ -1,0 +1,1499 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:idle-mine3d",
+  "engine": "3d",
+  "slug": "idle-mine3d",
+  "title": "放置小矿",
+  "titleEn": "Idle Mine 3D",
+  "category": {
+    "id": "arcade",
+    "label": "放置经营",
+    "labelEn": "Idle"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:26.590Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "三主题 3D 地下矿洞旗舰放置挖矿：水晶洞窟（紫蓝晶柱 · 冰蓝矿灯）、金矿峡谷（金色余晖 · 木支架矿道）、熔岩深井（黑曜岩壁 · 熔岩瀑布）。22 个 Blender 5.3 原创 GLB（矿脉 / 巨型水晶簇 / 金堆 / 石笋 / 矿车与矿轨 / Q 版矿工 / 升降笼 / 矿灯 / 火把等）与 12 张 ComfyUI（Z-Image Turbo）洞窟壁画 / 岩壁 PBR 基色与法线 / 宝石 / 图标启动屏，3 首原创 BGM 与 16 个音效。点一下矿脉敲矿，暴击 ×3，矿工与矿车自动开采；矿镐 / 矿工 / 矿车 / 矿灯四条升级线，层进度贯通奖励，经典放置（自动存档 + 最长 8 小时离线收益）/ 60 秒矿潮冲刺 / 75 秒每日矿脉三模式，全屏移动端触控与键盘双操作。",
+  "stats": {
+    "nodes": 25,
+    "verified": 25,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 63,
+    "assetsBytes": 15897342
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；本模板 22 件矿洞 / 矿脉 / 矿车 / 矿工 / 布景 GLB、三主题洞窟壁画 / 岩壁 PBR 基色与法线 / 宝石贴图与图标启动屏由本地 Blender 5.3 与 ComfyUI（Z-Image Turbo）生成，3 首循环 BGM 与 16 个音效为程序化合成（CC0-1.0）",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:idle-mine3d:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/idle-mine3d/art-bible.md",
+          "bytes": 7761,
+          "sha256": "1b2f8ad631c4995ef8508d61f7036154243c944f0c998cb74c99f9e8ca65a0fc"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/idle-mine3d/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-idle-mine3d/package.json",
+          "bytes": 330,
+          "sha256": "753c4a732a3c9e376ad86456bf612a0690c74a3d3b14ebc97d45e078c891318f"
+        },
+        {
+          "path": "engines/3d/examples/idle-mine3d/idle-mine3d-1.1.0-single.json",
+          "bytes": 9705,
+          "sha256": "e1bdb34a9e1109f2aab5c07fbd067edce803e5b759d00da6572e4abc1c5e3ef6"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（深层矿洞 / 矿潮冲刺 / 每日矿脉）· 内核包 kernel-idle-mine3d",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-idle-mine3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-idle-mine3d",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-idle-mine3d/src/index.ts",
+          "bytes": 518,
+          "sha256": "3381539d52b4176a1fe1ae23d2e4917afbbc6d95d9a9e90f7e00ffa72e414d63"
+        },
+        {
+          "path": "engines/3d/packages/kernel-idle-mine3d/src/mine.ts",
+          "bytes": 16850,
+          "sha256": "ef503bbbfb78178bfcb5cf4842a5ac7b98bdaea76f14f1ab5a2276b2155cfbaa"
+        },
+        {
+          "path": "engines/3d/packages/kernel-idle-mine3d/src/upgrades.ts",
+          "bytes": 2355,
+          "sha256": "6fd320a7dc4f49cee86dd3a72d7ff192942275d691880eb6b9f988ff08c267d3"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "3 个源文件 · 单测 1 个文件 / 320 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-idle-mine3d/test/kernel-idle-mine3d.test.ts"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（22 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/mine-cart.glb",
+          "bytes": 174724,
+          "sha256": "a22a3bfc23c525c3ffc367aabd8b68ad6337d00aa3574c3fc1337fd5a6be50c6",
+          "label": "mine-cart"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/rail-segment.glb",
+          "bytes": 111436,
+          "sha256": "c90fc658f32562e14afbf811556d5b5fdf6d9e2e5ab3655d31d3145403f8eb9e",
+          "label": "rail-segment"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/pickaxe.glb",
+          "bytes": 39556,
+          "sha256": "0ede866ce44ffd3b46237169368de2ed133aa25eb240b3f0e7dd17fc1619b755",
+          "label": "pickaxe"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/miner.glb",
+          "bytes": 296388,
+          "sha256": "a3aff9c4f3dd9118aee8a57b1115e5f227647e662082b06ecd9b9c86e4785b2b",
+          "label": "miner"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/crystal-cluster.glb",
+          "bytes": 46000,
+          "sha256": "c5a5af5b434c18438a24fb6e553d36427433923dfe5780bc77530330410b3c2f",
+          "label": "crystal-cluster"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/ore-vein-crystal.glb",
+          "bytes": 45928,
+          "sha256": "3f723b133899ebce5e15784f4bb94818e4cf090a318b1df324104f4d45490af3",
+          "label": "ore-vein-crystal"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/ore-vein-gold.glb",
+          "bytes": 79972,
+          "sha256": "5772865fcbf305fa9ddd0ec2b484883782963351fa2326cc29e958657139cf92",
+          "label": "ore-vein-gold"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/ore-vein-lava.glb",
+          "bytes": 124608,
+          "sha256": "70f969177363cd656d7b291f9fc96f43ee2683eee012abaf69913c9921a7a57b",
+          "label": "ore-vein-lava"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/support-frame.glb",
+          "bytes": 100464,
+          "sha256": "886bb7947cd4caacd0302e80b9b34eb5b81aeb26290cabc30f1d4f2e3ff96a3f",
+          "label": "support-frame"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/lantern.glb",
+          "bytes": 37144,
+          "sha256": "e2531d58759cbd8fdbca085280de9e54e8d8e5bcce53dbdea55f869c8f13b1dc",
+          "label": "lantern"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/crate.glb",
+          "bytes": 92288,
+          "sha256": "c7dcbbc5a784bc7a38606d75045e26e3385614a6c3002af3a6fec3064f2b0270",
+          "label": "crate"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/barrel.glb",
+          "bytes": 43956,
+          "sha256": "ea094c7b5039e77a9e06a0c54f396a1f83ecd0e117d8c2bff744e66f404bcba2",
+          "label": "barrel"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/stalagmite.glb",
+          "bytes": 20908,
+          "sha256": "34a51c143532edddb7369da4bc1dac76cab08281db003069521b6685b2e9b071",
+          "label": "stalagmite"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/rock-a.glb",
+          "bytes": 15644,
+          "sha256": "a7bc0c788a8abd0a285840bd785fde69b1d9aec788a0b360787465ebe0bc25eb",
+          "label": "rock-a"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/rock-b.glb",
+          "bytes": 19012,
+          "sha256": "0358acfd3b1675928129e07f6ab570080c6a4bf6fce8492e44621b7ded81a589",
+          "label": "rock-b"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/ladder.glb",
+          "bytes": 41932,
+          "sha256": "58f20836ae49d7a591a9e7439179b29638052a1011e0c3abf30a79a82ab1a493",
+          "label": "ladder"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/signpost.glb",
+          "bytes": 53880,
+          "sha256": "b1615c5971adb86e038d93706d3fcfa30b9d11ddfa68c5c743f33b540d67327e",
+          "label": "signpost"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/track-stop.glb",
+          "bytes": 69756,
+          "sha256": "a545a17ccfb95b6d4fe8779c8ef14c1e7a40190675776b7b22be9d792e97ca22",
+          "label": "track-stop"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/lift.glb",
+          "bytes": 110536,
+          "sha256": "98d1f480d8aa6b60508d970a2764d6ab9ce50dcb0dfd8d9af137fc2a77aa40cf",
+          "label": "lift"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/gold-pile.glb",
+          "bytes": 74344,
+          "sha256": "cb48409bc1154fa11ff6aac3e997e1af948d41255ca0ac112346643aaf8213ce",
+          "label": "gold-pile"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/torch.glb",
+          "bytes": 43940,
+          "sha256": "58bd00f745ef150ac0e772ff6e29fc300fd6ee9d48609fe39d7749cf95856f5c",
+          "label": "torch"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/models/cave-post.glb",
+          "bytes": 36976,
+          "sha256": "8df29b7ed03de9b34ddcc5dcd5f68b0ace1624131aa6252047e5a2dee7468d07",
+          "label": "cave-post"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/idle-mine3d/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/idle-mine3d/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:comfy:tex-idlemine-cave-crystal",
+      "stage": "texture",
+      "title": "水晶洞窟背景壁画",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "地下水晶洞窟全景壁画，巨大紫蓝色发光水晶簇从岩壁生长，冰蓝色矿灯点缀，深色潮湿岩壁与洞顶钟乳石，幽蓝与紫罗兰冷光，电影级光影，深邃空间感，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+      "seed": 9301,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-crystal.jpg",
+          "bytes": 143739,
+          "sha256": "df138fd53dddf7ae9328e327df5f8d4aac6b9ae7badd981fea62b39b5f64f0d9",
+          "label": "tex-idlemine-cave-crystal"
+        }
+      ],
+      "durationMs": 2580,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-idlemine-cave-crystal · 1024×512 · 服务端 2487 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json · 母版出图（apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-crystal.png）未入库，此处指向由母版派生的发布文件：tex-idlemine-cave-crystal",
+      "evidence": [
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-cave-crystal.json",
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:comfy:tex-idlemine-cave-gold",
+      "stage": "texture",
+      "title": "金矿峡谷背景壁画",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "落日时分的金矿峡谷矿洞内部全景壁画，暖金色矿脉嵌在棕褐色岩壁中，粗壮木支架支撑矿道，金色夕阳余晖从洞口斜射进来，空气中漂浮金色尘埃，电影级光影，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+      "seed": 9311,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-gold.jpg",
+          "bytes": 123403,
+          "sha256": "b5d055580ad62ec09b20d99cc83ced648f8ef8df73f2ff3b40ed174420241d2e",
+          "label": "tex-idlemine-cave-gold"
+        }
+      ],
+      "durationMs": 2212,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-idlemine-cave-gold · 1024×512 · 服务端 2145 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json · 母版出图（apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-gold.png）未入库，此处指向由母版派生的发布文件：tex-idlemine-cave-gold",
+      "evidence": [
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-cave-gold.json",
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:comfy:tex-idlemine-cave-lava",
+      "stage": "texture",
+      "title": "熔岩深井背景壁画",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "地心熔岩深井洞穴全景壁画，黑曜石岩壁裂缝中流动赤红熔岩，远处岩浆瀑布发光，橙色与暗红色炽热辉光，热浪烟尘，电影级光影，压迫感与史诗感，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+      "seed": 9321,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-lava.jpg",
+          "bytes": 123429,
+          "sha256": "9a74df512acec8f653a02ac2c6dd5b7b168364312edb30f3ebc07d3c62dc59e4",
+          "label": "tex-idlemine-cave-lava"
+        }
+      ],
+      "durationMs": 2171,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-idlemine-cave-lava · 1024×512 · 服务端 2106 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json · 母版出图（apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-lava.png）未入库，此处指向由母版派生的发布文件：tex-idlemine-cave-lava",
+      "evidence": [
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-cave-lava.json",
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:comfy:tex-idlemine-wall-crystal",
+      "stage": "texture",
+      "title": "水晶洞岩壁 PBR 基色（派生法线）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可平铺无缝洞穴岩壁纹理，深蓝灰色多面岩石，岩石缝隙镶嵌细小发光紫蓝水晶矿脉，冰蓝冷光，粗糙石质表面细节丰富，俯视均匀受光，PBR 基色贴图，正方形，无文字，无边框。",
+      "seed": 9331,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-crystal.jpg",
+          "bytes": 325607,
+          "sha256": "397997d9dbfc824ab056aa7ab73cc0150bcd1611d95f0788fbe65d51c09c0169",
+          "label": "tex-idlemine-wall-crystal"
+        }
+      ],
+      "durationMs": 4217,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-idlemine-wall-crystal · 1024×1024 · 服务端 4151 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json · 母版出图（apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-crystal.png）未入库，此处指向由母版派生的发布文件：tex-idlemine-wall-crystal",
+      "evidence": [
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-wall-crystal.json",
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:comfy:tex-idlemine-wall-gold",
+      "stage": "texture",
+      "title": "金矿岩壁 PBR 基色（派生法线）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可平铺无缝暖棕色矿洞岩壁纹理，粗粝砂岩与岩块，缝隙中嵌有细线状金色矿脉和金色闪点，暖色均匀受光，石质表面细节丰富，俯视无阴影方向，PBR 基色贴图，正方形，无文字，无边框。",
+      "seed": 9341,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-gold.jpg",
+          "bytes": 333986,
+          "sha256": "4d9c5ef0693772d655bc1ae5734b4754fbdac15142377fc5e1a1b06b68b9fd7a",
+          "label": "tex-idlemine-wall-gold"
+        }
+      ],
+      "durationMs": 4240,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-idlemine-wall-gold · 1024×1024 · 服务端 4176 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json · 母版出图（apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-gold.png）未入库，此处指向由母版派生的发布文件：tex-idlemine-wall-gold",
+      "evidence": [
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-wall-gold.json",
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:comfy:tex-idlemine-wall-lava",
+      "stage": "texture",
+      "title": "熔岩黑曜岩壁 PBR 基色（派生法线）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可平铺无缝黑曜石岩壁纹理，深黑色玻璃质火山岩裂纹，裂纹深处透出暗红与橙黄熔岩微光，炽热火星点缀，均匀受光，粗糙与玻璃质感并存，PBR 基色贴图，正方形，无文字，无边框。",
+      "seed": 9351,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-lava.jpg",
+          "bytes": 309622,
+          "sha256": "edbfa461990e0a75585fd6b0c462ed54363bac7f92250e7053f32c0fa6c7a309",
+          "label": "tex-idlemine-wall-lava"
+        }
+      ],
+      "durationMs": 4223,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-idlemine-wall-lava · 1024×1024 · 服务端 4158 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json · 母版出图（apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-lava.png）未入库，此处指向由母版派生的发布文件：tex-idlemine-wall-lava",
+      "evidence": [
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-wall-lava.json",
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:comfy:tex-idlemine-gem-crystal",
+      "stage": "texture",
+      "title": "水晶主题矿石特写（UI / 主题卡）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "游戏矿石道具特写：一簇六棱紫蓝色发光水晶生长在深色母岩上，冰蓝高光与紫色折射，深色渐变背景，中心构图，棚拍轮廓光，材质晶莹剔透，高完成度，无文字。",
+      "seed": 9361,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-crystal.jpg",
+          "bytes": 121881,
+          "sha256": "3289c42529acfdf49bbd7808941d8d47140cf53c6a510026451705b0244dbc9d",
+          "label": "tex-idlemine-gem-crystal"
+        }
+      ],
+      "durationMs": 4207,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-idlemine-gem-crystal · 1024×1024 · 服务端 4143 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json · 母版出图（apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-crystal.png）未入库，此处指向由母版派生的发布文件：tex-idlemine-gem-crystal",
+      "evidence": [
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-gem-crystal.json",
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:comfy:tex-idlemine-gem-gold",
+      "stage": "texture",
+      "title": "金矿主题矿石特写（UI / 主题卡）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "游戏矿石道具特写：一块嵌满闪亮金块与白色石英脉的矿石，暖金色金属反光，深棕色渐变背景，中心构图，棚拍轮廓光，材质厚重华丽，高完成度，无文字。",
+      "seed": 9371,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-gold.jpg",
+          "bytes": 178783,
+          "sha256": "238a2c6216414037a4e35a080cfe3ed664fab326b0e22e023d83e4dd58e36645",
+          "label": "tex-idlemine-gem-gold"
+        }
+      ],
+      "durationMs": 4239,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-idlemine-gem-gold · 1024×1024 · 服务端 4174 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json · 母版出图（apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-gold.png）未入库，此处指向由母版派生的发布文件：tex-idlemine-gem-gold",
+      "evidence": [
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-gem-gold.json",
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:comfy:tex-idlemine-gem-lava",
+      "stage": "texture",
+      "title": "熔岩主题矿石特写（UI / 主题卡）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "游戏矿石道具特写：一块黑曜石矿石，裂缝中燃烧着赤红橙黄熔岩，火星与热气升腾，深红黑色渐变背景，中心构图，棚拍轮廓光，炽热发光，高完成度，无文字。",
+      "seed": 9381,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-lava.jpg",
+          "bytes": 134429,
+          "sha256": "405839187d6532179b021d9b867c62d690a07cfe86c5f63a884e3fdf4ada67a8",
+          "label": "tex-idlemine-gem-lava"
+        }
+      ],
+      "durationMs": 4236,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-idlemine-gem-lava · 1024×1024 · 服务端 4170 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json · 母版出图（apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-lava.png）未入库，此处指向由母版派生的发布文件：tex-idlemine-gem-lava",
+      "evidence": [
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-gem-lava.json",
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标：Q版卡通矿工戴着黄色安全帽和发光矿灯，微笑，手持矿镐，背景是紫蓝色发光水晶矿洞，色彩鲜明饱和，3D渲染质感，主体居中，圆角方形构图，极致精致，无文字。",
+      "seed": 9391,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/icons/icon-512.png",
+          "bytes": 364444,
+          "sha256": "51fceb5dc89891502072dadb3c690d75ebde9ba2aa2e5d3698ee5a68a57c529d",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/icons/icon-192.png",
+          "bytes": 68889,
+          "sha256": "3a12f0cf9b32eaa66fe71e2f26e784a013e960ede63d87770ecf38f046de057b",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/icons/icon-maskable-512.png",
+          "bytes": 220099,
+          "sha256": "a0345db99dfc09b0c2301218f5dbc1c1616968dc765a4a24f569c76a47ab4ecf",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/icons/apple-touch-icon.png",
+          "bytes": 53336,
+          "sha256": "c66a9faabc52c264febb6ae44b12728f3534cacf03d846f328b83c90a2657c20",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": 4228,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4162 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json · 母版出图（apps/idle-mine3d/public/assets/textures/icon-master.png）未入库，此处指向由母版派生的发布文件：icon-512、icon-192、icon-maskable-512、apple-touch-icon",
+      "evidence": [
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "竖屏启动屏",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖屏游戏启动画面：可爱Q版卡通矿工在发光水晶矿洞中举起矿镐，身旁是装满矿石的矿车和矿车轨道，巨大紫蓝水晶簇，暖色矿灯点缀，电影级冷暖对比光影，3D渲染质感，竖构图，高完成度，无文字。",
+      "seed": 9401,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 142408,
+          "sha256": "a25fdd1267b75b0e6d125755ff37fccbee7dd9a8c3e0c525f2416abeb425ac4d",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 157584,
+          "sha256": "964f999dfd7fbe8ac2f7effe5dbcf73171f2642d3fb3c3ad2d1d4de12141cc79",
+          "label": "splash-landscape"
+        }
+      ],
+      "durationMs": 6256,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 1024×1536 · 服务端 6191 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json · 母版出图（apps/idle-mine3d/public/assets/textures/splash-portrait.png）未入库，此处指向由母版派生的发布文件：splash-portrait、splash-landscape",
+      "evidence": [
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "横屏启动屏",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横屏游戏启动画面：地下矿洞内发光水晶矿脉与矿车轨道向远处延伸，Q版卡通矿工站在矿脉旁举起矿镐，温暖矿灯与紫蓝水晶光线交织，电影级光影，3D渲染质感，宽银幕构图，高完成度，无文字。",
+      "seed": 9411,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 142408,
+          "sha256": "a25fdd1267b75b0e6d125755ff37fccbee7dd9a8c3e0c525f2416abeb425ac4d",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 157584,
+          "sha256": "964f999dfd7fbe8ac2f7effe5dbcf73171f2642d3fb3c3ad2d1d4de12141cc79",
+          "label": "splash-landscape"
+        }
+      ],
+      "durationMs": 6246,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1536×1024 · 服务端 6182 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json · 母版出图（apps/idle-mine3d/public/assets/textures/splash-landscape.png）未入库，此处指向由母版派生的发布文件：splash-portrait、splash-landscape",
+      "evidence": [
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/idle-mine3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 15 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-crystal.jpg",
+          "bytes": 143739,
+          "sha256": "df138fd53dddf7ae9328e327df5f8d4aac6b9ae7badd981fea62b39b5f64f0d9",
+          "label": "tex-idlemine-cave-crystal"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-gold.jpg",
+          "bytes": 123403,
+          "sha256": "b5d055580ad62ec09b20d99cc83ced648f8ef8df73f2ff3b40ed174420241d2e",
+          "label": "tex-idlemine-cave-gold"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-cave-lava.jpg",
+          "bytes": 123429,
+          "sha256": "9a74df512acec8f653a02ac2c6dd5b7b168364312edb30f3ebc07d3c62dc59e4",
+          "label": "tex-idlemine-cave-lava"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-crystal.jpg",
+          "bytes": 121881,
+          "sha256": "3289c42529acfdf49bbd7808941d8d47140cf53c6a510026451705b0244dbc9d",
+          "label": "tex-idlemine-gem-crystal"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-gold.jpg",
+          "bytes": 178783,
+          "sha256": "238a2c6216414037a4e35a080cfe3ed664fab326b0e22e023d83e4dd58e36645",
+          "label": "tex-idlemine-gem-gold"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-gem-lava.jpg",
+          "bytes": 134429,
+          "sha256": "405839187d6532179b021d9b867c62d690a07cfe86c5f63a884e3fdf4ada67a8",
+          "label": "tex-idlemine-gem-lava"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-crystal.jpg",
+          "bytes": 325607,
+          "sha256": "397997d9dbfc824ab056aa7ab73cc0150bcd1611d95f0788fbe65d51c09c0169",
+          "label": "tex-idlemine-wall-crystal"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-gold.jpg",
+          "bytes": 333986,
+          "sha256": "4d9c5ef0693772d655bc1ae5734b4754fbdac15142377fc5e1a1b06b68b9fd7a",
+          "label": "tex-idlemine-wall-gold"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/textures/tex-idlemine-wall-lava.jpg",
+          "bytes": 309622,
+          "sha256": "edbfa461990e0a75585fd6b0c462ed54363bac7f92250e7053f32c0fa6c7a309",
+          "label": "tex-idlemine-wall-lava"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 142408,
+          "sha256": "a25fdd1267b75b0e6d125755ff37fccbee7dd9a8c3e0c525f2416abeb425ac4d",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 157584,
+          "sha256": "964f999dfd7fbe8ac2f7effe5dbcf73171f2642d3fb3c3ad2d1d4de12141cc79",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/icons/icon-512.png",
+          "bytes": 364444,
+          "sha256": "51fceb5dc89891502072dadb3c690d75ebde9ba2aa2e5d3698ee5a68a57c529d",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/icons/icon-192.png",
+          "bytes": 68889,
+          "sha256": "3a12f0cf9b32eaa66fe71e2f26e784a013e960ede63d87770ecf38f046de057b",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/icons/icon-maskable-512.png",
+          "bytes": 220099,
+          "sha256": "a0345db99dfc09b0c2301218f5dbc1c1616968dc765a4a24f569c76a47ab4ecf",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/icons/apple-touch-icon.png",
+          "bytes": 53336,
+          "sha256": "c66a9faabc52c264febb6ae44b12728f3534cacf03d846f328b83c90a2657c20",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:bgm:bgm-crystal-cavern",
+      "stage": "audio",
+      "title": "BGM · bgm-crystal-cavern",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Crystalline cavern ambient electronic, airy FM bells, cool shimmering pads, light soft percussion, sparkling arpeggios, calm wonder and discovery, clean wide mix, seamless loop.",
+      "seed": 2026123125,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/bgm-crystal-cavern.mp3",
+          "bytes": 1161422,
+          "sha256": "a814ff87d7d22e2f00905525768a2c9556ca26409acd250313936cf3bfedcbec",
+          "label": "bgm-crystal-cavern"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "92 BPM · D minor · 母带 58s 无缝循环 · -16.44 LUFS · TP -6.73 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:58.338Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:bgm:bgm-gold-gulch",
+      "stage": "audio",
+      "title": "BGM · bgm-gold-gulch",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Upbeat mining adventure groove, bright plucked synth lead, bouncy eighth-note bass, handclaps and stomping drums, cheerful gold-rush energy, polished playful mix, seamless loop.",
+      "seed": 2026123126,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/bgm-gold-gulch.mp3",
+          "bytes": 1161418,
+          "sha256": "503d4c73cee81f39c46fc11a1f19799db4ae9468358dac315320ffde3eedb38f",
+          "label": "bgm-gold-gulch"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "108 BPM · G major · 母带 58s 无缝循环 · -16.38 LUFS · TP -2.55 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:01.387Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:bgm:bgm-magma-deep",
+      "stage": "audio",
+      "title": "BGM · bgm-magma-deep",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Heavy dark synth groove for deep magma mines, deep punchy kick, growling analog bass, ominous metallic bells, slow industrial pulse, smoldering cinematic tension, powerful mix, seamless loop.",
+      "seed": 2026123127,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/bgm-magma-deep.mp3",
+          "bytes": 1161418,
+          "sha256": "9f4feeeb0b05db90cc9cc5c5893108e7ee3222f93a2de226e6f9de06aa46b5bd",
+          "label": "bgm-magma-deep"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "84 BPM · C minor · 母带 58s 无缝循环 · -16.45 LUFS · TP -3.23 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:04.446Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（16 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-tap.mp3",
+          "bytes": 3334,
+          "sha256": "dc315f9c8a25bceb368d09e16511b6890e848377e5533f5f0005c602381c2cb3",
+          "label": "sfx-tap"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-crit.mp3",
+          "bytes": 6992,
+          "sha256": "3faa79f940cdc0675c218a56cdfab8c30ca98ee81be5143f45a498fd7fab99bb",
+          "label": "sfx-crit"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-break.mp3",
+          "bytes": 8820,
+          "sha256": "ab6b8cd93fa4ea08f901c6877812c3a2260885c020e4b68b49b50eaf38e58d1a",
+          "label": "sfx-break"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-layer.mp3",
+          "bytes": 16500,
+          "sha256": "c1d33a1526a79c728ffa5fe1cd342f4596a78c57a600b98a83513e557ba46680",
+          "label": "sfx-layer"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-buy.mp3",
+          "bytes": 8820,
+          "sha256": "1102483dddce75c6f68d0cf2108cca744b75e7ec051396c129ec050433d46bd1",
+          "label": "sfx-buy"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-deny.mp3",
+          "bytes": 5894,
+          "sha256": "7c4e104464c63602e277ca8dfef0b3ea81f6ed7a0c524df6b39f09761223dc1a",
+          "label": "sfx-deny"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-cart.mp3",
+          "bytes": 11014,
+          "sha256": "22510456871eff450b065ebd46184395ba1326a18a6da46ecfb4ee7c354b798d",
+          "label": "sfx-cart"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-gem.mp3",
+          "bytes": 9186,
+          "sha256": "4052c6c3c3803347e649016a646c1fed0cb1eec4c84444f2399418dac93ca463",
+          "label": "sfx-gem"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-offline.mp3",
+          "bytes": 15037,
+          "sha256": "eefc1e21eb2b13b84e1a6ae21f37cf659645458ab29fa2bdeec4e124f0ed8523",
+          "label": "sfx-offline"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-timeup.mp3",
+          "bytes": 13574,
+          "sha256": "0a4363dbd9bdbc7dc1b714e19fea49a02202de644c583f1555af281bb4931303",
+          "label": "sfx-timeup"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-win.mp3",
+          "bytes": 31860,
+          "sha256": "6de0d63b572838e82254f088c54fd2af5ad36d7c009d17f47cf0964b1791ec4e",
+          "label": "sfx-win"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-lose.mp3",
+          "bytes": 24912,
+          "sha256": "7b1948f75c935f62f1c85c4263443f328baf0078c0196b006e1823d688c54dcb",
+          "label": "sfx-lose"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-ui-tap.mp3",
+          "bytes": 2237,
+          "sha256": "b2a231c3c2ed93a41616b76c5534227ef643b360fc33a5e2b0edfa67c1ce430b",
+          "label": "sfx-ui-tap"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-ui-confirm.mp3",
+          "bytes": 3334,
+          "sha256": "d169ec98f1d245e1a0c625c79deb0f3ffe36452fd826ccc7a1d13bb772182899",
+          "label": "sfx-ui-confirm"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-ui-cancel.mp3",
+          "bytes": 3334,
+          "sha256": "1f46173b580b759b16f50f4f9ffa41bb6610c24c0e2a56c3fc8a8cdc97a83100",
+          "label": "sfx-ui-cancel"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/audio/sfx-star.mp3",
+          "bytes": 8089,
+          "sha256": "cd319a0e4fe3456b60d9632f305318aaeba0993b56001f399d8debf57e3eba60",
+          "label": "sfx-star"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/idle-mine3d/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/package.json",
+          "bytes": 379,
+          "sha256": "8501be34058a53b35329428dfd0c80d63c6fe4b75378f44e093c9a3eab918a58"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/index.html",
+          "bytes": 4683,
+          "sha256": "5144386bdaf7ee5f59267e6068326ac1180b6918a2750cc71587c7fb73b79589"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "6dbc6abcc7dc9bf8b4e657321f45e1aac21dc4251c31db424e9bac98c2385543"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/src/audio.ts",
+          "bytes": 5492,
+          "sha256": "dafcd21c5f8e17a055e1496cf46d8ff912914c1cc3fb0708530de45d9c6c5ceb"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/src/i18n.ts",
+          "bytes": 11555,
+          "sha256": "49d6e096ff96bcbefb44a95a0556dfd61f888ec9c235d24571631e7294de27a5"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/src/main.ts",
+          "bytes": 46912,
+          "sha256": "df6a4d91742626b8418cc0a08515ab390ddfa4fa1104b50ef944fa1bb97a1d48"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/src/options.ts",
+          "bytes": 10461,
+          "sha256": "2c74d17268a3eef4656d818bd154e545fe496d86006eb79823fd76f929085028"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/src/scene.ts",
+          "bytes": 26801,
+          "sha256": "c275ed89414df7ac0a31bd60582f24c2c562684d38005abde24c0581123c3e56"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/src/style.css",
+          "bytes": 41305,
+          "sha256": "89fb12c1fc661203958f9e78b5c14d957d8f6cc105ea04d5690d27782826efee"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/src/ui.ts",
+          "bytes": 23666,
+          "sha256": "84c6d4b28175d75be178b9a89764094e4916b83c360f770f9690858cb4bb8d90"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 idle-mine3d@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/idle-mine3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/idle-mine3d/manifest.json",
+          "bytes": 6087,
+          "sha256": "bb3a0a0d1ea5e5271f384174ee441f12ea3f30632b511113af691f80e9410f0e"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/idle-mine3d/app.js",
+          "bytes": 1270762,
+          "sha256": "9b7d3d55db918b0ff19c41835f86890525a02b92f1afd4744ab4ace66fc83d7f"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/idle-mine3d/app.css",
+          "bytes": 31759,
+          "sha256": "03f00ec2f953818fc9382e58548e063ceefce31e5688846f29b00f3cf4463e3c"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/dist/index.html",
+          "bytes": 4862,
+          "sha256": "652c779601271c64cacbd90762328e366b30f1fd7b7e4528a0d9b1197f6a2db3"
+        }
+      ],
+      "durationMs": 950,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:50:03.217Z · dist 71 文件 / 9.93 MB · app.js 1,270,762 B · app.css 31,759 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/idle-mine3d/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/idle-mine3d/idle-mine3d-1.1.0-single.html",
+          "bytes": 9990707,
+          "sha256": "d65de41bc6eccbf3e13593389923d4482483c8a97449233aae04525b5366a667"
+        },
+        {
+          "path": "engines/3d/examples/idle-mine3d/idle-mine3d-1.1.0-web.zip",
+          "bytes": 7697067,
+          "sha256": "fbb9d2f6bf1b0d235db094dcb4bd774222c1faec2baf7d2cbce8ef13f10f9932"
+        }
+      ],
+      "durationMs": 1235,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 9.53 MB（软 15 / 硬 20 MB）· 内联 54 文件（23 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 977 ms / 首屏 965 ms） · Web ZIP 73 条目",
+      "evidence": [
+        "engines/3d/examples/idle-mine3d/idle-mine3d-1.1.0-single.json",
+        "engines/3d/examples/idle-mine3d/idle-mine3d-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:idle-mine3d:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头沿矿洞铁轨缓慢向前推进，水晶簇闪烁紫蓝光芒，矿车停在轨道上，小矿工头灯轻轻晃动，提灯暖光摇曳，尘埃与光粒漂浮，画面稳定连贯，无文字",
+      "seed": 20261249,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 157584,
+          "sha256": "964f999dfd7fbe8ac2f7effe5dbcf73171f2642d3fb3c3ad2d1d4de12141cc79",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/video/intro.mp4",
+          "bytes": 1300426,
+          "sha256": "1404deb133ba606090b45c4a97d91c749e8d960795b550d1ca9c75442683fa72",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/video/intro-master.mp4",
+          "bytes": 2725550,
+          "sha256": "3ce236ab078c276b3b6372e26da770fa7f0e0739d7cabfa774a443e37952d9fd",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/video/outro.mp4",
+          "bytes": 1479762,
+          "sha256": "a222cb461aefdb73dae7d000c8ded0ae756baf3a27d5e1ee6063b6c23021d7f4",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/idle-mine3d/public/assets/video/transition.mp4",
+          "bytes": 1893091,
+          "sha256": "79d94c01a1bc5179003e3eb9b1223132ef18504525b34670d310c832546b5955",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1734026,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 1.24 MB · SSIM 0.834 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 2.60 MB · SSIM 0.887 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 1.41 MB · SSIM 0.830 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.81 MB · SSIM 0.832 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/idle-mine3d/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/idle-mine3d-intro-fast-20261231T082538.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/idle-mine3d-strip.jpg",
+        "engines/3d/apps/idle-mine3d/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/idle-mine3d-intro-master-20261231T142252.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/idle-mine3d-master-strip.jpg",
+        "engines/3d/apps/idle-mine3d/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/idle-mine3d-outro-fast-20261231T160235.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/idle-mine3d-outro-strip.jpg",
+        "engines/3d/apps/idle-mine3d/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/idle-mine3d-transition-fast-20261231T170147.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/idle-mine3d-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.834（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.887（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.830（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.832（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "12/12 项通过 · app v0.26.0 · 载入 664 ms",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-idle-mine3d-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "12/12 项通过 · app v0.26.0",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-idle-mine3d-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 67/67 · AppFeel 8/8 · 矩阵 46/46 · 探针 6/6 · 安全区 6/6 · 运行时 1/1",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-idle-mine3d-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 3 · 待补 0",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-idle-mine3d-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 977 ms / 首屏 965 ms · 内联 54 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/idle-mine3d/idle-mine3d-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 320 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-idle-mine3d/test/kernel-idle-mine3d.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/idle-mine3d/assets.manifest.json",
+      "role": "manifest",
+      "note": "63 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/idle-mine3d/idle-mine3d-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-idle-mine3d/test/kernel-idle-mine3d.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "12 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-cave-crystal.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-cave-gold.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-cave-lava.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-wall-crystal.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-wall-gold.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-wall-lava.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-gem-crystal.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-gem-gold.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/comfy/jobs/tex-idlemine-gem-lava.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/idle-mine3d/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/idle-mine3d/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 71 文件"
+    },
+    {
+      "path": "engines/3d/examples/idle-mine3d/idle-mine3d-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 73 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-idle-mine3d-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-idle-mine3d-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-idle-mine3d-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-idle-mine3d-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

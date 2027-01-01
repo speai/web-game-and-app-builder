@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "0cbfa7ba-7753-4718-b45a-caac059bdd20",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 1201,
+  "promptText": "游戏概念美术：暮色蓝调时刻的霓虹赛博都市，一条被雨水打湿、反光的宽阔马路笔直伸向远方，三车道；画面下方中央是一个背着发光能量背包、戴青色全息护目镜的未来感跑者背影，正向前奔跑；两侧是深紫与午夜蓝的高楼剪影，楼体挂着青色与粉红色的霓虹灯带与抽象灯牌，路缘嵌着青色发光灯带，远景是雾中发光的城市轮廓与巨大的暖橙色落日余晖；电影级游戏概念设计，高对比霓虹配色，干净利落的构图，画面通透，无文字。",
+  "overrides": {
+    "5": {
+      "text": "游戏概念美术：暮色蓝调时刻的霓虹赛博都市，一条被雨水打湿、反光的宽阔马路笔直伸向远方，三车道；画面下方中央是一个背着发光能量背包、戴青色全息护目镜的未来感跑者背影，正向前奔跑；两侧是深紫与午夜蓝的高楼剪影，楼体挂着青色与粉红色的霓虹灯带与抽象灯牌，路缘嵌着青色发光灯带，远景是雾中发光的城市轮廓与巨大的暖橙色落日余晖；电影级游戏概念设计，高对比霓虹配色，干净利落的构图，画面通透，无文字。"
+    },
+    "7": {
+      "width": 768,
+      "height": 1344
+    },
+    "8": {
+      "seed": 1201
+    },
+    "10": {
+      "filename_prefix": "games3d/lane-runner/concept-city"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "concept-city_00002_.png",
+    "subfolder": "games3d\\lane-runner",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\selected\\concept-city.png",
+  "bytes": 1265992,
+  "queueWaitAndRunMs": 87270,
+  "polls": 86,
+  "totalMs": 87769,
+  "wallMs": 87832,
+  "statsFile": null
+}

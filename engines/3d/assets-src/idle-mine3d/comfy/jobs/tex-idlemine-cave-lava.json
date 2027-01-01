@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "8a6085f1-208b-4347-9659-a371c069c3ef",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9321,
+  "promptText": "地心熔岩深井洞穴全景壁画，黑曜石岩壁裂缝中流动赤红熔岩，远处岩浆瀑布发光，橙色与暗红色炽热辉光，热浪烟尘，电影级光影，压迫感与史诗感，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+  "overrides": {
+    "5": {
+      "text": "地心熔岩深井洞穴全景壁画，黑曜石岩壁裂缝中流动赤红熔岩，远处岩浆瀑布发光，橙色与暗红色炽热辉光，热浪烟尘，电影级光影，压迫感与史诗感，游戏场景背景，横幅构图，高细节，无文字，无人物。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 512
+    },
+    "8": {
+      "seed": 9321
+    },
+    "10": {
+      "filename_prefix": "games3d/idlemine/cave-lava"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "cave-lava_00001_.png",
+    "subfolder": "games3d\\idlemine",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\textures\\tex-idlemine-cave-lava.png",
+  "bytes": 846053,
+  "queueWaitAndRunMs": 2045,
+  "polls": 3,
+  "totalMs": 2106,
+  "wallMs": 2171,
+  "statsFile": null
+}

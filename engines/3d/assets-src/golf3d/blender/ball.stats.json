@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\blender\\ball.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\models\\ball.glb",
+  "bytes": 53808,
+  "elapsedMs": 524.7,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "Ball",
+      "vertices": 1106,
+      "triangles": 2208,
+      "materials": [
+        "GolfBall"
+      ]
+    }
+  ],
+  "totalVertices": 1106,
+  "totalTriangles": 2208,
+  "materials": [
+    "GolfBall"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

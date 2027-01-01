@@ -1,0 +1,182 @@
+{
+  "ok": true,
+  "blender": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+  "models": [
+    {
+      "name": "char-runner",
+      "glb": "apps/lane-runner/public/assets/models/char-runner.glb",
+      "bytes": 341896,
+      "triangles": 5012,
+      "vertices": 2604,
+      "objects": 8,
+      "materials": [
+        "RunnerAccent",
+        "RunnerArmor",
+        "RunnerCyan",
+        "RunnerGlove",
+        "RunnerHelmet",
+        "RunnerJacket",
+        "RunnerPants",
+        "RunnerPink",
+        "RunnerShoe",
+        "RunnerVisor"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "obstacle-block",
+      "glb": "apps/lane-runner/public/assets/models/obstacle-block.glb",
+      "bytes": 103888,
+      "triangles": 1512,
+      "vertices": 784,
+      "objects": 1,
+      "materials": [
+        "BlockDark",
+        "BlockMetal",
+        "BlockOrange",
+        "BlockPink"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "obstacle-hurdle",
+      "glb": "apps/lane-runner/public/assets/models/obstacle-hurdle.glb",
+      "bytes": 91680,
+      "triangles": 1296,
+      "vertices": 672,
+      "objects": 1,
+      "materials": [
+        "HurdleCream",
+        "HurdleCyan",
+        "HurdleDark",
+        "HurdleMetal"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "obstacle-beam",
+      "glb": "apps/lane-runner/public/assets/models/obstacle-beam.glb",
+      "bytes": 121112,
+      "triangles": 1728,
+      "vertices": 896,
+      "objects": 1,
+      "materials": [
+        "BeamDark",
+        "BeamMetal",
+        "BeamPink"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "pickup-coin",
+      "glb": "apps/lane-runner/public/assets/models/pickup-coin.glb",
+      "bytes": 22192,
+      "triangles": 272,
+      "vertices": 140,
+      "objects": 1,
+      "materials": [
+        "CoinGold",
+        "CoinRim"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "pickup-shield",
+      "glb": "apps/lane-runner/public/assets/models/pickup-shield.glb",
+      "bytes": 25208,
+      "triangles": 324,
+      "vertices": 172,
+      "objects": 1,
+      "materials": [
+        "ShieldDark",
+        "ShieldGreen",
+        "ShieldMint"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "pickup-magnet",
+      "glb": "apps/lane-runner/public/assets/models/pickup-magnet.glb",
+      "bytes": 61328,
+      "triangles": 996,
+      "vertices": 512,
+      "objects": 1,
+      "materials": [
+        "MagnetDark",
+        "MagnetPink",
+        "MagnetTip"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "env-city",
+      "glb": "apps/lane-runner/public/assets/models/env-city.glb",
+      "bytes": 371984,
+      "triangles": 3704,
+      "vertices": 2112,
+      "objects": 1,
+      "materials": [
+        "CityBuilding",
+        "CityBuildingDark",
+        "CityCurb",
+        "CityDash",
+        "CityGround",
+        "CityNeonCyan",
+        "CityNeonOrange",
+        "CityNeonPink",
+        "CityRoad",
+        "CitySignA",
+        "CitySignB",
+        "CityStrip",
+        "CityWindow"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "env-canyon",
+      "glb": "apps/lane-runner/public/assets/models/env-canyon.glb",
+      "bytes": 184372,
+      "triangles": 2448,
+      "vertices": 1396,
+      "objects": 1,
+      "materials": [
+        "CanyonCrystal",
+        "CanyonCrystalWarm",
+        "CanyonCurb",
+        "CanyonDash",
+        "CanyonGround",
+        "CanyonRoad",
+        "CanyonRockA",
+        "CanyonRockB",
+        "CanyonRockC",
+        "CanyonStrip"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "env-snow",
+      "glb": "apps/lane-runner/public/assets/models/env-snow.glb",
+      "bytes": 249704,
+      "triangles": 3388,
+      "vertices": 1974,
+      "objects": 1,
+      "materials": [
+        "SnowAurora",
+        "SnowBark",
+        "SnowCap",
+        "SnowCurb",
+        "SnowDash",
+        "SnowFlagOrange",
+        "SnowFlagPurple",
+        "SnowGround",
+        "SnowIce",
+        "SnowIceDark",
+        "SnowPine",
+        "SnowRoad",
+        "SnowStrip"
+      ],
+      "exportMs": null
+    }
+  ],
+  "builtAt": "2026-12-27T08:54:30.156Z"
+}

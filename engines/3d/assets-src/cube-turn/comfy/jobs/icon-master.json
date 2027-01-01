@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\comfy\\workflows\\z-image-cube-turn.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "1f678b14-7875-42b8-8836-922ba0339878",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 4911,
+  "promptText": "手机游戏应用图标，居中构图：一颗圆润精致的 3×3 立体魔方，方块带倒角与高级质感，九宫格贴纸为白黄绿蓝红橙色，金属边与水晶高光交错，悬浮在深蓝紫渐变背景中央，周围有柔和金色光晕与细小星点，3D 渲染质感，圆润可爱，高完成度，无文字。",
+  "overrides": {
+    "5": {
+      "text": "手机游戏应用图标，居中构图：一颗圆润精致的 3×3 立体魔方，方块带倒角与高级质感，九宫格贴纸为白黄绿蓝红橙色，金属边与水晶高光交错，悬浮在深蓝紫渐变背景中央，周围有柔和金色光晕与细小星点，3D 渲染质感，圆润可爱，高完成度，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 4911
+    },
+    "10": {
+      "filename_prefix": "games3d/cube-turn/icon-master"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "icon-master_00001_.png",
+    "subfolder": "games3d\\cube-turn",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\comfy\\selected\\icon-master.png",
+  "bytes": 973935,
+  "queueWaitAndRunMs": 4096,
+  "polls": 5,
+  "totalMs": 4145,
+  "wallMs": 4208,
+  "statsFile": null
+}

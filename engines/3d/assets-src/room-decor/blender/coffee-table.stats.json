@@ -1,0 +1,115 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\coffee-table.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\coffee-table.glb",
+  "bytes": 53056,
+  "elapsedMs": 362.6,
+  "scene": "Scene",
+  "objectCount": 10,
+  "objectsByType": {
+    "MESH": 10
+  },
+  "meshes": [
+    {
+      "name": "Top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "LowerShelf",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "Leg-1-1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Leg-11",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Leg1-1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Leg11",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "BookA",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "BookClay"
+      ]
+    },
+    {
+      "name": "BookB",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "BookCream"
+      ]
+    },
+    {
+      "name": "Cup",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "Fabric"
+      ]
+    },
+    {
+      "name": "CupTop",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "WoodDark"
+      ]
+    }
+  ],
+  "totalVertices": 448,
+  "totalTriangles": 856,
+  "materials": [
+    "BookClay",
+    "BookCream",
+    "Fabric",
+    "Palette",
+    "Wood",
+    "WoodDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

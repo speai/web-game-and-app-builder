@@ -1,0 +1,172 @@
+{
+  "app": "match3-3d",
+  "version": "0.11.0",
+  "date": "2026-12-28",
+  "loadMs": 460,
+  "ok": true,
+  "passed": 19,
+  "total": 19,
+  "checks": [
+    {
+      "id": "boot",
+      "name": "启动就绪：ready / phase=menu / 版本 0.11.0 / errors 为空",
+      "ok": true,
+      "detail": "version=0.11.0 loadMs=460 manifestOk=1 quality=ultra"
+    },
+    {
+      "id": "boot",
+      "name": "启动屏移除 / 7×7 立体棋盘 49 颗宝石全部入场 / 甜品托盘与装饰环境可见（主题 0 糖果庭院）",
+      "ok": true,
+      "detail": "gems=49 theme=0 calls=54 tris=36626"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单 UI：标题 + 标语 + 3 张模式卡 + 3 章 24 关按钮 + 无 i18n 键泄漏",
+      "ok": true,
+      "detail": "title=\"宝石三消\" modes=3 levels=24 leak=false"
+    },
+    {
+      "id": "menu",
+      "name": "窄屏取景：vfit=ok + 竖屏 FOV 30 + 自动演示内核在跑",
+      "ok": true,
+      "detail": "vfit=ok fov=30 attract={\"phase\":\"playing\",\"levelIndex\":0,\"chapter\":0,\"score\":0}"
+    },
+    {
+      "id": "sheet",
+      "name": "设置面板：从主菜单按钮打开、有 4 档画质与 2 条音量滑杆、高度合理",
+      "ok": true,
+      "detail": "{\"open\":true,\"h\":737,\"segs\":4,\"sliders\":2}"
+    },
+    {
+      "id": "sheet",
+      "name": "玩法面板：8 条说明可读",
+      "ok": true,
+      "detail": "{\"open\":true,\"items\":8}"
+    },
+    {
+      "id": "level",
+      "name": "真实点击「关卡模式」：进入倒计时（phase=countdown + 倒计时数字可见）",
+      "ok": true,
+      "detail": "{\"phase\":\"countdown\",\"countdown\":true,\"num\":\"3\"}"
+    },
+    {
+      "id": "level",
+      "name": "第 1 关进行中：按提示交换两颗相邻宝石 → 三连消除得分 / 步数 -1 / 棋盘自动补满 / 棋盘中心投影在视口内",
+      "ok": true,
+      "detail": "{\"hint\":{\"a\":{\"row\":0,\"col\":1},\"b\":{\"row\":0,\"col\":2}},\"ok\":true,\"score\":240,\"movesLeft\":19,\"calls\":50,\"vfit\":\"ok\",\"proj\":{\"x\":194.47657184982162,\"y\":390.38302417208473,\"visible\":true},\"trash\":0}"
+    },
+    {
+      "id": "level",
+      "name": "第 1 关自动托管通关：result=clear、结算面板打开、评价 / 星星 / 得分入账",
+      "ok": true,
+      "detail": "score=1560 rating=3 movesLeft=15 chain=2 title=\"过关成功！\""
+    },
+    {
+      "id": "flow",
+      "name": "「下一关」进入第 2 关倒计时；HUD 暂停键打开暂停面板",
+      "ok": true,
+      "detail": "next=countdown level=1 paused={\"phase\":\"paused\",\"sheet\":\"pause\",\"open\":true}"
+    },
+    {
+      "id": "flow",
+      "name": "继续 → 再暂停 → 重开（回到倒计时）→ 返回主菜单",
+      "ok": true,
+      "detail": "resume=playing restart=countdown menu=menu"
+    },
+    {
+      "id": "timed",
+      "name": "限时挑战：90 秒倒计时、HUD 显示时间条并隐藏步数",
+      "ok": true,
+      "detail": "{\"mode\":\"timed\",\"limit\":90000,\"moves\":-1,\"movesTotal\":-1,\"timePill\":true,\"movesPill\":true}"
+    },
+    {
+      "id": "timed",
+      "name": "限时挑战进行中：自动托管得分 & 倒计时推进",
+      "ok": true,
+      "detail": "{\"score\":6240,\"timeLeft\":87392.3000000001,\"phase\":\"playing\"}"
+    },
+    {
+      "id": "timed",
+      "name": "限时挑战强制结算：phase=result / mode=timed",
+      "ok": true,
+      "detail": "{\"result\":\"timeout\",\"mode\":\"timed\",\"score\":6480,\"phase\":\"result\"}"
+    },
+    {
+      "id": "endless",
+      "name": "无尽升阶：起始 25 步、自动托管得分、阶数随达标递增并加步、HUD 阶数与步数可见",
+      "ok": true,
+      "detail": "{\"mode\":\"endless\",\"movesLeft\":19,\"movesTotal\":25,\"stage\":3,\"score\":6720,\"target\":8400,\"stagePill\":true,\"movesPill\":true}"
+    },
+    {
+      "id": "endless",
+      "name": "无尽升阶强制结算：phase=result / mode=endless / 阶数写入结算",
+      "ok": true,
+      "detail": "{\"result\":\"moves\",\"mode\":\"endless\",\"score\":6960,\"stage\":3,\"phase\":\"result\"}"
+    },
+    {
+      "id": "quality",
+      "name": "三档画质切换：ultra / high / smooth 依次生效，ultra 开后处理、smooth 关后处理，菜单 draw calls 在预算内（≤140）",
+      "ok": true,
+      "detail": "ultra=53/36590 high=52 smooth=36 postfx=true/false"
+    },
+    {
+      "id": "themes",
+      "name": "三章主题场景：1-8 糖果庭院 0 / 9-16 冰霜工坊 1 / 17-24 星夜甜品台 2，第 24 关仍为星夜章",
+      "ok": true,
+      "detail": "{\"menu\":0,\"candy\":0,\"ice\":1,\"night\":2,\"last\":{\"level\":23,\"theme\":2,\"chapter\":\"2\"}}"
+    },
+    {
+      "id": "errors",
+      "name": "零运行时报错 / 零控制台错误 / 零网络失败",
+      "ok": true,
+      "detail": "H.errors=0 pageErrors=0"
+    }
+  ],
+  "shots": [
+    "docs/probes/2026-12-28-match3-3d-smoke-menu.png",
+    "docs/probes/2026-12-28-match3-3d-smoke-play-level1.png",
+    "docs/probes/2026-12-28-match3-3d-smoke-result-level1.png",
+    "docs/probes/2026-12-28-match3-3d-smoke-play-timed.png",
+    "docs/probes/2026-12-28-match3-3d-smoke-play-endless.png"
+  ],
+  "quality": {
+    "ultra": {
+      "key": "ultra",
+      "calls": 53,
+      "tris": 36590,
+      "geos": 37,
+      "texs": 25,
+      "postfx": true,
+      "vfit": "ok",
+      "q": "ultra"
+    },
+    "high": {
+      "key": "high",
+      "calls": 52,
+      "tris": 36589,
+      "geos": 37,
+      "texs": 25,
+      "postfx": true,
+      "vfit": "ok",
+      "q": "high"
+    },
+    "smooth": {
+      "key": "smooth",
+      "calls": 36,
+      "tris": 36248,
+      "geos": 36,
+      "texs": 4,
+      "postfx": false,
+      "vfit": "ok",
+      "q": "smooth"
+    }
+  },
+  "stage": {
+    "calls": 53,
+    "triangles": 36590,
+    "postfx": true,
+    "preset": "ultra",
+    "textures": 25,
+    "geometries": 37
+  }
+}

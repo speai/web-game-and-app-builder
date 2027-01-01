@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\blender\\gem-red.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\match3-3d\\public\\assets\\models\\gem-red.glb",
+  "bytes": 12888,
+  "elapsedMs": 340.6,
+  "scene": "m3_gem-red",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "GemMesh",
+      "vertices": 164,
+      "triangles": 316,
+      "materials": [
+        "RubyRedBody",
+        "RubyRedCore",
+        "RubyRedGold"
+      ]
+    }
+  ],
+  "totalVertices": 164,
+  "totalTriangles": 316,
+  "materials": [
+    "RubyRedBody",
+    "RubyRedCore",
+    "RubyRedGold"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

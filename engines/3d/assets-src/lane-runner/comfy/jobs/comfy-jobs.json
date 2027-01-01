@@ -1,0 +1,86 @@
+{
+  "note": "lane-runner ComfyUI 出图任务清单。所有任务共用 z-image-lane-runner.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved）。",
+  "workflow": "assets-src/lane-runner/comfy/workflows/z-image-lane-runner.json",
+  "jobs": [
+    {
+      "id": "concept-city",
+      "out": "assets-src/lane-runner/comfy/selected/concept-city.png",
+      "seed": 1201,
+      "width": 768,
+      "height": 1344,
+      "prefix": "games3d/lane-runner/concept-city",
+      "use": "Art Bible 情绪板 · 霓虹城主题",
+      "prompt": "游戏概念美术：暮色蓝调时刻的霓虹赛博都市，一条被雨水打湿、反光的宽阔马路笔直伸向远方，三车道；画面下方中央是一个背着发光能量背包、戴青色全息护目镜的未来感跑者背影，正向前奔跑；两侧是深紫与午夜蓝的高楼剪影，楼体挂着青色与粉红色的霓虹灯带与抽象灯牌，路缘嵌着青色发光灯带，远景是雾中发光的城市轮廓与巨大的暖橙色落日余晖；电影级游戏概念设计，高对比霓虹配色，干净利落的构图，画面通透，无文字。"
+    },
+    {
+      "id": "concept-canyon",
+      "out": "assets-src/lane-runner/comfy/selected/concept-canyon.png",
+      "seed": 1202,
+      "width": 768,
+      "height": 1344,
+      "prefix": "games3d/lane-runner/concept-canyon",
+      "use": "Art Bible 情绪板 · 赤岩峡谷主题",
+      "prompt": "游戏概念美术：赤岩峡谷的日落追逐，一条三车道公路在巨大的红色砂岩台地与石柱之间笔直延伸，路面略带暖色反光，路缘嵌着暖橙色发光灯带；画面下方中央是一个背着发光蓝色能量背包的跑者背影正向前奔跑；两侧是高耸的层叠红岩、天然石拱门与发光的青色水晶簇，空气中有温暖的金色尘雾，远景是燃烧般的橙红色晚霞与紫色云层；电影级游戏概念设计，强烈冷暖对比，干净利落的构图，画面通透，无文字。"
+    },
+    {
+      "id": "concept-snow",
+      "out": "assets-src/lane-runner/comfy/selected/concept-snow.png",
+      "seed": 1203,
+      "width": 768,
+      "height": 1344,
+      "prefix": "games3d/lane-runner/concept-snow",
+      "use": "Art Bible 情绪板 · 极光雪原主题",
+      "prompt": "游戏概念美术：极光雪原之夜，一条三车道冰封公路笔直伸向远方，路面泛着冷蓝色反光，路缘嵌着青绿色发光灯带；画面下方中央是一个背着发光能量背包的跑者背影正向前奔跑；两侧是覆雪的松树、蓝白色冰晶岩柱与半透明的冰拱门，路旁飘着极光色的旗幡，天空中绿色与紫色的极光带舞动，远处是雪山轮廓，细雪飘落；电影级游戏概念设计，冷峻通透的蓝绿配色，干净利落的构图，无文字。"
+    },
+    {
+      "id": "tex-neon-sign-a",
+      "out": "apps/lane-runner/public/assets/textures/tex-neon-sign-a.png",
+      "seed": 1211,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/lane-runner/tex-neon-sign-a",
+      "use": "env-city 霓虹招牌贴图 A（同时嵌入 env-city.glb）",
+      "prompt": "一块正方形霓虹灯牌特写：深蓝黑色金属底板上，由青色与洋红色的发光霓虹灯管组成的抽象几何图案——向前的双箭头、三道速度线与六边形环，灯管边缘有柔和光晕，玻璃灯管质感，对称居中构图，平面正视设计图，极简，无文字无字母。"
+    },
+    {
+      "id": "tex-neon-sign-b",
+      "out": "apps/lane-runner/public/assets/textures/tex-neon-sign-b.png",
+      "seed": 1212,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/lane-runner/tex-neon-sign-b",
+      "use": "env-city 霓虹招牌贴图 B（同时嵌入 env-city.glb）",
+      "prompt": "一块正方形霓虹灯牌特写：深紫黑色金属格栅底板上，由暖橙色与粉红色的发光霓虹灯管组成的抽象图案——一轮半圆落日、向远方延伸的透视车道线、星芒点缀，灯管边缘有柔和光晕，玻璃灯管质感，对称居中构图，平面正视设计图，极简，无文字无字母。"
+    },
+    {
+      "id": "icon-master",
+      "out": "assets-src/lane-runner/comfy/selected/icon-master.png",
+      "seed": 1221,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/lane-runner/icon-master",
+      "use": "应用图标母版（再由 PIL 派生 512 / 192 / maskable / apple-touch）",
+      "prompt": "手机游戏应用图标设计：深靛蓝色圆角方形底，中央是一个向前冲刺的未来感跑者剪影（戴发光护目镜、背发光能量背包），脚下是三条向远处汇聚的青色发光车道线，背景有一轮暖橙色落日和洋红色速度光线，霓虹渐变，强烈的中心构图，扁平与微立体结合的高级图标质感，干净、醒目、高对比，无文字。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "assets-src/lane-runner/comfy/selected/splash-portrait.png",
+      "seed": 1231,
+      "width": 768,
+      "height": 1664,
+      "prefix": "games3d/lane-runner/splash-portrait",
+      "use": "启动屏主视觉（竖屏，转 WebP 1170×2532）",
+      "prompt": "竖屏手机游戏启动画面主视觉：暮色霓虹都市的雨夜街道，一条湿润反光的三车道公路从画面底部中央笔直延伸向远方，路面倒映着青色与粉红色的霓虹灯牌；画面下方中央是一位戴青色全息护目镜、背发光能量背包的跑者背影正向前冲刺，身后拉出青色与粉色的光带粒子；两侧是深紫色高楼、暖橙色落日、霓虹灯带与光晕，天空由上方的午夜蓝渐变到地平线的紫红与橙粉；电影级游戏主视觉插画，高细节，高对比，上方留出大面积干净天空，无文字。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "assets-src/lane-runner/comfy/selected/splash-landscape.png",
+      "seed": 1232,
+      "width": 1664,
+      "height": 768,
+      "prefix": "games3d/lane-runner/splash-landscape",
+      "use": "启动屏主视觉（横屏，转 WebP 2532×1170）",
+      "prompt": "横屏宽幅手机游戏主视觉插画：暮色蓝调时刻的霓虹赛博都市，一条被雨水打湿、倒映着霓虹灯光的三车道公路从画面底部中央笔直伸向远方地平线的暖橙色落日；画面中央偏下是一位戴青色全息护目镜、背发光能量背包的跑者背影正向前奔跑；两侧是深紫与午夜蓝的高楼剪影、青色与粉红色的霓虹灯牌与光带、路缘青色灯带，远处是雾中的城市轮廓；超宽电影级构图，高对比霓虹配色，画面通透，无文字。"
+    }
+  ]
+}

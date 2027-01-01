@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "3cb22f8a-8666-4597-b6f9-62e2e68c33d6",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6101,
+  "promptText": "正方形四方连续平铺材质贴图：明亮清新的卡通风格翠绿草地，短绒草叶细密均匀，点缀少量三叶草与极小的白色和黄色野花，色调鲜润通透，微缩沙盘质感，平面正交俯视，光照均匀柔和，无高光无阴影，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：明亮清新的卡通风格翠绿草地，短绒草叶细密均匀，点缀少量三叶草与极小的白色和黄色野花，色调鲜润通透，微缩沙盘质感，平面正交俯视，光照均匀柔和，无高光无阴影，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 6101
+    },
+    "10": {
+      "filename_prefix": "games3d/td3d/tex-grass-ground"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-grass-ground_00001_.png",
+    "subfolder": "games3d\\td3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\textures\\tex-td3d-grass-ground.png",
+  "bytes": 2575972,
+  "queueWaitAndRunMs": 12310,
+  "polls": 13,
+  "totalMs": 12376,
+  "wallMs": 12449,
+  "statsFile": null
+}

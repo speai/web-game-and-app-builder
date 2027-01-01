@@ -1,0 +1,401 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:gadget-hidden",
+  "engine": "2d",
+  "slug": "gadget-hidden",
+  "title": "寻找隐藏物",
+  "titleEn": "Hidden Objects",
+  "category": {
+    "id": "puzzle",
+    "label": "网格益智"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.304Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "在书桌或车库场景中按清单找出隐藏的小物件，误点计入失误并影响评分。",
+  "stats": {
+    "nodes": 7,
+    "verified": 7,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 2,
+    "assetsBytes": 1169376
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L1 循环 BGM：跨引擎复用 3d:hidden3d:bgm-attic-musicbox（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:gadget-hidden:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id gadget-hidden · 内核 kernel-hidden · 2 项可调玩法 · 特性：书桌 / 车库双场景 · 随机物品位置 / 3 / 5 / 8 件三档清单长度 / 提示高亮一件 · 失误扣分 · 计时",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:gadget-hidden:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/gadget-hidden/game.config.json",
+          "bytes": 504,
+          "sha256": "6cab35e58b04e7a8cb734fcbecd4a95a151e21c2c75695780ce26913fe14db1d"
+        },
+        {
+          "path": "engines/2d/apps/gadget-hidden/package.json",
+          "bytes": 370,
+          "sha256": "6826968a25226a28be5309fb9d7ea87de816337d946e8f186bc12f0ffa4e1a01"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 gadget-hidden · 默认主题 sakura · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/gadget-hidden/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:gadget-hidden:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-hidden",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-hidden/src/index.ts",
+          "bytes": 4188,
+          "sha256": "54347b1d5b95a40698820a9195e6b69da7a79027eb5fae7f1b35f5941f5b8bf0"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 42 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-hidden/test/kernel-hidden.test.ts"
+      ]
+    },
+    {
+      "id": "2d:gadget-hidden:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/gadget-hidden/index.html",
+          "bytes": 937,
+          "sha256": "e081bc2d90869e8bcfe8d648b627eafc29df73945980618dedd1e88d60c6d974"
+        },
+        {
+          "path": "engines/2d/apps/gadget-hidden/src/boot.ts",
+          "bytes": 8881,
+          "sha256": "d41f3b8b9a80aa7b0ca98a29b427dabead151112a53f568f0d002ea62019431d"
+        },
+        {
+          "path": "engines/2d/apps/gadget-hidden/src/css.d.ts",
+          "bytes": 77,
+          "sha256": "5b3c0a1e150d5841aa573333ac232247747479b471f12ed7f626b06ed1f415d8"
+        },
+        {
+          "path": "engines/2d/apps/gadget-hidden/src/main.ts",
+          "bytes": 589,
+          "sha256": "b49b011ab475c740613cb181dfdae2170e776ad7f65a1f166d143f60169d13d4"
+        },
+        {
+          "path": "engines/2d/apps/gadget-hidden/src/runtime.ts",
+          "bytes": 2647,
+          "sha256": "7c901ecb6cdd69f163aadc4c9ef0421d8e4de6a37a9aa1780cffdd985489e604"
+        },
+        {
+          "path": "engines/2d/apps/gadget-hidden/src/shell.ts",
+          "bytes": 2031,
+          "sha256": "34d1165890ca07dd1783d86309007ec0a1208d0fae2f683440c2b7330077d51f"
+        },
+        {
+          "path": "engines/2d/apps/gadget-hidden/src/style.css",
+          "bytes": 4996,
+          "sha256": "93525d1e3a36494bba9f018394e7b8b45f939113d12bf85ea5e0dd5700e98346"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/gadget-hidden@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/gadget-hidden/package.json"
+      ]
+    },
+    {
+      "id": "2d:gadget-hidden:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/gadget-hidden.js",
+          "bytes": 63402,
+          "sha256": "6a5ec82d707891443087c8029164846abca2f4a8cd5450d092adb04c65ce4f73"
+        },
+        {
+          "path": "engines/2d/examples/gadget-hidden-sakura-garage-8.html",
+          "bytes": 65402,
+          "sha256": "65f48366121a53ff3598706372c76150410bd1096b84cade57d724ec2cfae11e"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 61.9 KB · 示例 63.9 KB（gadget-hidden-sakura-garage-8.html）",
+      "evidence": [
+        "engines/2d/examples/gadget-hidden-sakura-garage-8.html"
+      ]
+    },
+    {
+      "id": "2d:gadget-hidden:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20261792,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/gadget-hidden/keyart.webp",
+          "bytes": 7960,
+          "sha256": "d57318aedec4869aa0d159cd166a4b4c1608ebc54294a68c0af94c86f58a4b90"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（7.8 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/gadget-hidden/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:gadget-hidden:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:hidden3d:bgm-attic-musicbox）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Whimsical mysterious attic music box tune， celesta melody， pizzicato strings， soft shaker， airy pad， sneaking curious quest mood， crisp detailed mix， gentle groove， seamless loop. BPM 96. Key D minor. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123116,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hidden3d/public/assets/audio/bgm-attic-musicbox.mp3",
+          "bytes": 1161416,
+          "sha256": "25b87ccdbb9569623647e0a318203f430f82b684042e8b7f1992356b529e1f96"
+        },
+        {
+          "path": "library/2d/bgm-loops/hidden3d__bgm-attic-musicbox.mp3",
+          "bytes": 1140120,
+          "sha256": "0ec08b8af0af2b0b569c6403dd53eec38bb76d4d06444870a776d5ea1804182a",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.05s–57.95s，1s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:hidden3d:bgm-attic-musicbox（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.05s–57.95s + 1s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1113.4 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/hidden3d/public/assets/audio/bgm-attic-musicbox.mp3",
+        "library/2d/bgm-loops/hidden3d__bgm-attic-musicbox.mp3"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 42 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-hidden/test/kernel-hidden.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "gadget-hidden-sakura-garage-8.html 存在 · 65,402 B · sha256 65f48366121a…",
+      "evidence": "engines/2d/examples/gadget-hidden-sakura-garage-8.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹按计划不加（puzzle 网格拼图品类）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=gadget-hidden 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/gadget-hidden/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-hidden/test/kernel-hidden.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/gadget-hidden.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/gadget-hidden-sakura-garage-8.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    }
+  ]
+}

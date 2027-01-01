@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\blender\\rail.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\models\\rail.glb",
+  "bytes": 32056,
+  "elapsedMs": 521.6,
+  "scene": "Scene",
+  "objectCount": 4,
+  "objectsByType": {
+    "MESH": 4
+  },
+  "meshes": [
+    {
+      "name": "RailBody",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRail"
+      ]
+    },
+    {
+      "name": "RailCap",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRailCap"
+      ]
+    },
+    {
+      "name": "RailEnd-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRailCap"
+      ]
+    },
+    {
+      "name": "RailEnd1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRailCap"
+      ]
+    }
+  ],
+  "totalVertices": 224,
+  "totalTriangles": 432,
+  "materials": [
+    "GolfRail",
+    "GolfRailCap"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

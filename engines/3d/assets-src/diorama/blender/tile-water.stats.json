@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\tile-water.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\tile-water.glb",
+  "bytes": 47900,
+  "elapsedMs": 339.6,
+  "scene": "dio_tile-water",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "TileWaterMesh",
+      "vertices": 336,
+      "triangles": 648,
+      "materials": [
+        "WaterDeep",
+        "WaterTop",
+        "WaterFoam"
+      ]
+    }
+  ],
+  "totalVertices": 336,
+  "totalTriangles": 648,
+  "materials": [
+    "WaterDeep",
+    "WaterFoam",
+    "WaterTop"
+  ],
+  "images": [
+    "tex-diorama-water-normal.jpg",
+    "tex-diorama-water.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

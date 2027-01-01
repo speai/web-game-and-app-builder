@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "方块转面 · Cube Turn 3D",
+  "short_name": "方块转面",
+  "description": "旗舰级 3D 魔方复原：一颗立体魔方摆在金 / 木 / 水晶三座展台上，限时复原、步数挑战与每日打乱三种模式，转动每一层让六面同色。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#14122e",
+  "theme_color": "#14122e",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["games", "entertainment", "puzzle"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "限时复原", "short_name": "限时", "description": "直接开始限时复原挑战", "url": "./?start=timed", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "步数挑战", "short_name": "步数", "description": "直接开始步数挑战", "url": "./?start=moves", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "每日打乱", "short_name": "每日", "description": "直接开始今日打乱挑战", "url": "./?start=daily", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}

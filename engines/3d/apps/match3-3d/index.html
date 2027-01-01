@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#2a1338" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="宝石三消（Gem Match 3D）— 旗舰级 3D 立体三消游戏：7×7 立体棋盘交换相邻宝石、三连消除连锁，直线火箭 / 炸弹 / 彩虹特殊块，糖果庭院 / 冰霜工坊 / 星夜甜品台三章 24 关，外加 90 秒限时挑战与无尽升阶，支持全屏与离线安装。" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="宝石三消" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>宝石三消 · Gem Match 3D</title>
+    <script src="/game-config.js"></script>
+    <style>
+      html, body { margin: 0; height: 100%; background: #2a1338; color: #fff6fb; overflow: hidden; overscroll-behavior: none; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; font-family: 'PingFang SC', 'HarmonyOS Sans SC', 'Noto Sans SC', 'Microsoft YaHei UI', system-ui, -apple-system, sans-serif; }
+      #boot { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: #2a1338 center / cover no-repeat; background-image: url('./assets/ui/splash-landscape.webp'); transition: opacity 0.45s ease, visibility 0.45s ease; }
+      @media (orientation: portrait) { #boot { background-image: url('./assets/ui/splash-portrait.webp'); } }
+      #boot::before { content: ''; position: absolute; inset: 0; background: radial-gradient(90% 60% at 50% 55%, rgba(42, 19, 56, 0.06) 0%, rgba(26, 10, 38, 0.74) 100%); }
+      #boot.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
+      #boot .boot-card { position: relative; display: grid; justify-items: center; gap: 14px; width: min(78vw, 340px); text-align: center; }
+      #boot .boot-icon { width: 92px; height: 92px; border-radius: 24px; box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.14); }
+      #boot .boot-brand { font-size: 30px; font-weight: 900; letter-spacing: 0.12em; color: #fff8e6; text-shadow: 0 0 24px rgba(255, 130, 190, 0.75); }
+      #boot .boot-sub { font-size: 14px; letter-spacing: 0.2em; color: rgba(255, 244, 250, 0.88); }
+      #boot .boot-bar { width: 100%; height: 6px; border-radius: 999px; background: rgba(255, 255, 255, 0.18); overflow: hidden; }
+      #boot .boot-bar > span { display: block; width: 0%; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #ff7fb0, #ffd45c 55%, #7fe7d4); transition: width 0.18s ease; }
+      #boot .boot-status { font-size: 13px; color: rgba(255, 244, 250, 0.9); min-height: 1.4em; }
+    </style>
+  </head>
+  <body>
+    <div id="app" class="game-root" data-phase="boot">
+      <canvas id="gl" class="game-canvas" aria-label="宝石三消 3D 画面"></canvas>
+      <div id="stage" class="hp-stage" data-scheme="both"></div>
+      <div id="ui" class="hp-ui"></div>
+    </div>
+
+    <div id="boot" role="status" aria-live="polite">
+      <div class="boot-card">
+        <img class="boot-icon" src="./icons/icon-192.png" alt="" width="92" height="92" />
+        <div class="boot-brand">GEM MATCH 3D</div>
+        <div class="boot-sub">宝石三消 · v1.1.0</div>
+        <div class="boot-bar"><span id="boot-bar"></span></div>
+        <div class="boot-status" id="boot-status">正在摆好三座甜品棋盘…</div>
+      </div>
+    </div>
+
+    <noscript>需要启用 JavaScript 才能运行「宝石三消」。</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

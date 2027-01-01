@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\chest.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\chest.glb",
+  "bytes": 90188,
+  "elapsedMs": 348.2,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "chest",
+      "vertices": 830,
+      "triangles": 1608,
+      "materials": [
+        "R_Wood",
+        "R_WoodDark",
+        "R_Gold",
+        "R_Brass",
+        "R_GlowCyan"
+      ]
+    }
+  ],
+  "totalVertices": 830,
+  "totalTriangles": 1608,
+  "materials": [
+    "R_Brass",
+    "R_GlowCyan",
+    "R_Gold",
+    "R_Wood",
+    "R_WoodDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

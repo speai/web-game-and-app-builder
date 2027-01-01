@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "fec8daf1-c3e4-485b-9b93-50b08fc70925",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9341,
+  "promptText": "可平铺无缝暖棕色矿洞岩壁纹理，粗粝砂岩与岩块，缝隙中嵌有细线状金色矿脉和金色闪点，暖色均匀受光，石质表面细节丰富，俯视无阴影方向，PBR 基色贴图，正方形，无文字，无边框。",
+  "overrides": {
+    "5": {
+      "text": "可平铺无缝暖棕色矿洞岩壁纹理，粗粝砂岩与岩块，缝隙中嵌有细线状金色矿脉和金色闪点，暖色均匀受光，石质表面细节丰富，俯视无阴影方向，PBR 基色贴图，正方形，无文字，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 9341
+    },
+    "10": {
+      "filename_prefix": "games3d/idlemine/wall-gold"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "wall-gold_00001_.png",
+    "subfolder": "games3d\\idlemine",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\textures\\tex-idlemine-wall-gold.png",
+  "bytes": 2082298,
+  "queueWaitAndRunMs": 4115,
+  "polls": 5,
+  "totalMs": 4176,
+  "wallMs": 4240,
+  "statsFile": null
+}

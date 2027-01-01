@@ -1,0 +1,66 @@
+{
+  "note": "hop-platform（高空跳台）ComfyUI 出图任务清单。所有任务共用 z-image-hop-platform.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/hop-platform/comfy/workflows/z-image-hop-platform.json",
+  "jobs": [
+    {
+      "id": "tex-hop-platform-garden",
+      "out": "apps/hop-platform/public/assets/textures/tex-hop-platform-garden.png",
+      "seed": 3401,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/hop-platform/tex-garden",
+      "use": "世界 0 花园平台顶面贴图（同时嵌入 platform-garden.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：阳光花园里的苔藓石板小径，温润的浅灰米色石板间嵌着翠绿苔藓与三叶草，点缀几朵很小的粉色与奶白色野花，清爽明亮的春季配色，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高清手绘风格 3D 游戏贴图，无文字。"
+    },
+    {
+      "id": "tex-hop-platform-cloud",
+      "out": "apps/hop-platform/public/assets/textures/tex-hop-platform-cloud.png",
+      "seed": 3402,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/hop-platform/tex-cloud",
+      "use": "世界 1 云海平台顶面贴图（同时嵌入 platform-cloud.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：云端天宫的珠光白玉石砖，柔和的天蓝与珍珠白大理石纹路间镶着细细的香槟金线条与淡蓝水晶嵌片，明亮通透，梦幻云海配色，平面正交俯视，光照均匀，无接缝，高清 3D 游戏材质贴图，无文字。"
+    },
+    {
+      "id": "tex-hop-platform-night",
+      "out": "apps/hop-platform/public/assets/textures/tex-hop-platform-night.png",
+      "seed": 3403,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/hop-platform/tex-night",
+      "use": "世界 2 星夜平台顶面贴图（同时嵌入 platform-night.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：星夜神殿的深靛蓝抛光玄石地砖，砖面有细腻的银河星尘纹路、淡紫色星云微光与金色星座细线，点缀细小的发光星点，高质感黑曜石与金箔镶嵌，平面正交俯视，光照均匀，无接缝，高清 3D 游戏材质贴图，无文字。"
+    },
+    {
+      "id": "icon-master",
+      "out": "assets-src/hop-platform/comfy/selected/icon-master.png",
+      "seed": 3411,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/hop-platform/icon-master",
+      "use": "应用图标母版（再由 PIL 派生 512 / 192 / maskable / apple-touch）",
+      "prompt": "手机游戏应用图标设计：湛蓝天空与柔软云海背景，一个戴着蓝色兜帽围巾、大眼睛的可爱 Q 版星跃旅人小男孩正从一座飘浮的花园浮空岛跃向更高的云朵平台，伸手去够一颗闪亮的金色星星，上方还有发光的星门，金色星星与白色速度光点环绕，色彩明亮饱和，电影级 3D 卡通渲染，中心构图，干净醒目，无文字。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "assets-src/hop-platform/comfy/selected/splash-portrait.png",
+      "seed": 3421,
+      "width": 768,
+      "height": 1664,
+      "prefix": "games3d/hop-platform/splash-portrait",
+      "use": "启动屏主视觉（竖屏，转 WebP 1170×2532）",
+      "prompt": "竖屏手机游戏主视觉插画：三座浮空世界由下向上层叠——底部是鲜花盛开的苔藓浮岛花园，中部是云海中的白玉天宫与水晶，高处方尖是深蓝星夜与弯月极光；一条由发光浮空平台与金色星星构成的阶梯蜿蜒通向顶端星门，戴蓝色兜帽红围巾的可爱 Q 版小男孩正腾空跃起，围巾飘扬；上方留出大面积干净渐变天空，电影级 3D 卡通渲染，柔和体积光，梦幻明亮，高细节，无文字。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "assets-src/hop-platform/comfy/selected/splash-landscape.png",
+      "seed": 3422,
+      "width": 1664,
+      "height": 768,
+      "prefix": "games3d/hop-platform/splash-landscape",
+      "use": "启动屏主视觉（横屏，转 WebP 2532×1170）",
+      "prompt": "横屏手机游戏主视觉插画：从左到右三座浮空世界并排——左侧阳光花园浮岛与大树瀑布，中间云海白玉天宫与彩虹，右侧星夜浮岛、弯月与极光；戴蓝色兜帽红围巾的可爱 Q 版小男孩从花园平台跃向云朵平台上的金色星星，远处有发光的星门，画面中央留出干净天空，电影级 3D 卡通渲染，柔和体积光，梦幻明亮，高细节，无文字。"
+    }
+  ]
+}

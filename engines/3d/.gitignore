@@ -1,0 +1,31 @@
+# dependencies / build output
+node_modules/
+dist/
+dist-pages/
+dist-runtime/
+.studio-bundles/
+coverage/
+*.tsbuildinfo
+.vite/
+
+# local-only generated / raw assets (rebuildable from assets-src)
+assets-src/**/raw/
+assets-src/**/.cache/
+out/
+tmp/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# smoke build output
+.smoke-dist/
+
+# create-game CLI default output
+generated/

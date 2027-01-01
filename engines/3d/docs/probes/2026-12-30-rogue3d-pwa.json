@@ -1,0 +1,82 @@
+{
+  "suite": "rogue3d-pwa",
+  "generatedAt": "2026-12-30T14:06:28.838Z",
+  "appVersion": "0.28.0",
+  "passed": 12,
+  "total": 12,
+  "ok": true,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw.js VERSION 与版本一致（rogue3d-v0.28.0）",
+      "ok": true,
+      "detail": "swVersion=rogue3d-v0.28.0"
+    },
+    {
+      "id": "dist",
+      "name": "sw-assets.json 含 32 GLB / 12 三主题贴图 / 19 音频（3 BGM + 16 SFX）/ 4 图标 / 2 启动屏（69 条）",
+      "ok": true,
+      "detail": "entries=69"
+    },
+    {
+      "id": "sw",
+      "name": "Service Worker 注册成功并接管页面",
+      "ok": true,
+      "detail": "{\"active\":true,\"controller\":true,\"scope\":\"http://127.0.0.1:55682/\"}"
+    },
+    {
+      "id": "sw",
+      "name": "Cache Storage 预缓存完整（缓存名 rogue3d-v0.28.0，条目 ≥ 70：壳层 + 构建产物 + 32 GLB / 12 贴图 / 19 音频 / 图标 / 启动屏）",
+      "ok": true,
+      "detail": "{\"key\":\"rogue3d-v0.28.0\",\"count\":76,\"probe\":{\"icons/icon-192.png\":true,\"assets/models/hero.glb\":true,\"assets/models/slime.glb\":true,\"assets/models/skeleton.glb\":true,\"assets/models/portal.glb\":true,\"assets/textures/tex-rogue-dungeon-mural.jpg\":true,\"assets/textures/tex-rogue-ice-floor.jpg\":true,\"assets/textures/tex-rogue-library-wall-normal.jpg\":true,\"assets/audio/sfx-hit.mp3\":true,\"assets/ui/splash-portrait.webp\":true}}"
+    },
+    {
+      "id": "sw",
+      "name": "manifest 自检通过（dataset.manifestOk=1）",
+      "ok": true,
+      "detail": "manifestOk=1"
+    },
+    {
+      "id": "online",
+      "name": "联网首开主菜单正常（ultra 后处理 / 3D 地牢房间就绪 / 零应用错误）",
+      "ok": true,
+      "detail": "tris=162307 calls=585 tex=26 q=ultra errors=0"
+    },
+    {
+      "id": "offline",
+      "name": "断网 reload：SW 接管下仍能启动（主菜单 / ultra / ≥20 贴图 / 沉眠地牢房间就绪 / 3 主题卡 / 标题「迷你肉鸽」/ 零错误）",
+      "ok": true,
+      "detail": "{\"screen\":\"menu\",\"controller\":true,\"errors\":0,\"quality\":\"ultra\",\"postfx\":true,\"triangles\":162167,\"textures\":26,\"roomReady\":true,\"props\":61,\"enemies\":3,\"title\":\"迷你肉鸽\",\"themes\":3}"
+    },
+    {
+      "id": "offline",
+      "name": "断网开局：真实点「霜晶冰窖」+「进入地牢」→ 冰窖主题 GLB 与贴图来自 SW 缓存（ultra + SSAO·Bloom·SMAA · 房间就绪 · 方向键真实走一步回合推进 · 零错误）",
+      "ok": true,
+      "detail": "{\"screen\":\"playing\",\"phase\":\"playing\",\"mode\":\"adventure\",\"theme\":\"ice\",\"floor\":1,\"turn\":1,\"hp\":150,\"enemies\":3,\"roomReady\":true,\"props\":61,\"quality\":\"ultra\",\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"triangles\":126327,\"textures\":27,\"errors\":0}"
+    },
+    {
+      "id": "offline",
+      "name": "断网自动通关结算：冒险 · 霜晶冰窖十层胜利（分 > 0 / 3 星 / 最佳纪录写入存档 / 结算卡片与再次挑战·下一主题·返回菜单齐全 / 零错误）",
+      "ok": true,
+      "detail": "{\"screen\":\"result\",\"phase\":\"result\",\"mode\":\"adventure\",\"theme\":\"ice\",\"won\":true,\"score\":9135,\"stars\":3,\"floors\":10,\"best\":9135,\"card\":true,\"acts\":[\"again\",\"next\",\"menu\"],\"errors\":0}"
+    },
+    {
+      "id": "offline",
+      "name": "断网每日挑战：菜单点每日挑战（今日固定主题）→ 开始 → 自动通关结算 → 每日最佳成绩写入存档，零错误",
+      "ok": true,
+      "detail": "{\"daily\":{\"mode\":\"daily\",\"theme\":\"ice\",\"floor\":1,\"enemies\":3,\"errors\":0},\"dailyFin\":{\"screen\":\"result\",\"mode\":\"daily\",\"theme\":\"ice\",\"won\":true,\"score\":11053,\"dailyBest\":11053,\"dailyDate\":\"2026-12-30\",\"errors\":0}}"
+    },
+    {
+      "id": "offline",
+      "name": "离线全程零应用错误",
+      "ok": true,
+      "detail": "{\"appErrors\":0,\"exceptions\":[]}"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零资源加载失败（离线预期内网络错误除外）",
+      "ok": true,
+      "detail": "{\"ce\":[],\"lf\":[],\"http\":[],\"logs\":[]}"
+    }
+  ]
+}

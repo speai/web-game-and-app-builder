@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\side-table.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\side-table.glb",
+  "bytes": 38900,
+  "elapsedMs": 353.2,
+  "scene": "Scene",
+  "objectCount": 6,
+  "objectsByType": {
+    "MESH": 6
+  },
+  "meshes": [
+    {
+      "name": "Top",
+      "vertices": 144,
+      "triangles": 284,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "Stem",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Base",
+      "vertices": 144,
+      "triangles": 284,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Vase",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Fabric"
+      ]
+    },
+    {
+      "name": "VaseNeck",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Fabric"
+      ]
+    },
+    {
+      "name": "Book",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "BookClay"
+      ]
+    }
+  ],
+  "totalVertices": 538,
+  "totalTriangles": 1052,
+  "materials": [
+    "BookClay",
+    "Fabric",
+    "Metal",
+    "Palette"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

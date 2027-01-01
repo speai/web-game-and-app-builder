@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\arrow-tile.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\arrow-tile.glb",
+  "bytes": 41172,
+  "elapsedMs": 336.7,
+  "scene": "s3_arrow-tile",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "ArrowTileMesh",
+      "vertices": 292,
+      "triangles": 560,
+      "materials": [
+        "ArrowGlow",
+        "ArrowGlowSoft"
+      ]
+    }
+  ],
+  "totalVertices": 292,
+  "totalTriangles": 560,
+  "materials": [
+    "ArrowGlow",
+    "ArrowGlowSoft"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

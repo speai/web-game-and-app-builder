@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "f96e1ea4-fa47-4099-93f8-89539f7ac614",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 10391,
+  "promptText": "手机游戏应用图标：一把精致金色放大镜悬在微缩立体魔法阁楼小房间上方，房间里藏着猫头鹰摆件、发光水晶球、泰迪熊、魔药瓶与黄铜钥匙，暖色烛光与冷色月光交织，饱和鲜明，3D渲染质感，主体居中，圆角方形构图，极致精致，无文字。",
+  "overrides": {
+    "5": {
+      "text": "手机游戏应用图标：一把精致金色放大镜悬在微缩立体魔法阁楼小房间上方，房间里藏着猫头鹰摆件、发光水晶球、泰迪熊、魔药瓶与黄铜钥匙，暖色烛光与冷色月光交织，饱和鲜明，3D渲染质感，主体居中，圆角方形构图，极致精致，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 10391
+    },
+    "10": {
+      "filename_prefix": "hidden3d/icon"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "icon_00001_.png",
+    "subfolder": "hidden3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\textures\\icon-master.png",
+  "bytes": 1085930,
+  "queueWaitAndRunMs": 4094,
+  "polls": 5,
+  "totalMs": 4142,
+  "wallMs": 4207,
+  "statsFile": null
+}

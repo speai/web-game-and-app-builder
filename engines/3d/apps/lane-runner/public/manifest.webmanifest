@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "车道疾跑 · Lane Dash",
+  "short_name": "车道疾跑",
+  "description": "旗舰级 3D 追尾跑酷：三车道、三段世界（霓虹城 / 赤岩峡谷 / 极光雪原）、疾风冲刺。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#070b18",
+  "theme_color": "#070b18",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    {
+      "name": "开始游戏",
+      "short_name": "开始",
+      "description": "直接开始无尽模式",
+      "url": "./?start=endless",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "每日挑战",
+      "short_name": "每日",
+      "description": "直接开始今日挑战",
+      "url": "./?start=daily",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

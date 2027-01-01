@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "cd67b03c-9f0c-4952-8abe-c97918ed2fb3",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9171,
+  "promptText": "正方形印象派油画画面：清晨薄雾中的海岸，柔和的粉蓝色天空与平静海面，远处一艘小白帆船与礁石，轻盈笔触与明亮清新的光线，画布铺满整个画面不留白边，无画框无文字无签名，高级画廊油画质感。",
+  "overrides": {
+    "5": {
+      "text": "正方形印象派油画画面：清晨薄雾中的海岸，柔和的粉蓝色天空与平静海面，远处一艘小白帆船与礁石，轻盈笔触与明亮清新的光线，画布铺满整个画面不留白边，无画框无文字无签名，高级画廊油画质感。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 9171
+    },
+    "10": {
+      "filename_prefix": "games3d/roomdecor/art-b"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "art-b_00001_.png",
+    "subfolder": "games3d\\roomdecor",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\textures\\tex-roomdecor-art-b.png",
+  "bytes": 1276828,
+  "queueWaitAndRunMs": 4105,
+  "polls": 5,
+  "totalMs": 4147,
+  "wallMs": 4210,
+  "statsFile": null
+}

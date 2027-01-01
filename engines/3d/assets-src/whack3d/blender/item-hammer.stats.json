@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\blender\\item-hammer.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\whack3d\\public\\assets\\models\\item-hammer.glb",
+  "bytes": 34380,
+  "elapsedMs": 340.8,
+  "scene": "WK_item-hammer",
+  "objectCount": 3,
+  "objectsByType": {
+    "MESH": 3
+  },
+  "meshes": [
+    {
+      "name": "HammerGold_grp",
+      "vertices": 64,
+      "triangles": 120,
+      "materials": [
+        "HammerGold"
+      ]
+    },
+    {
+      "name": "HammerWood_grp",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "HammerWood"
+      ]
+    },
+    {
+      "name": "GoldHammerHalo",
+      "vertices": 192,
+      "triangles": 384,
+      "materials": [
+        "PickupGold"
+      ]
+    }
+  ],
+  "totalVertices": 576,
+  "totalTriangles": 1144,
+  "materials": [
+    "HammerGold",
+    "HammerWood",
+    "PickupGold"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

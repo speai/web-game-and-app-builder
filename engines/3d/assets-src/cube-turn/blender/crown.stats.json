@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\blender\\crown.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\cube-turn\\public\\assets\\models\\crown.glb",
+  "bytes": 35512,
+  "elapsedMs": 349.9,
+  "scene": "ct_crown",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "CrownMesh",
+      "vertices": 510,
+      "triangles": 968,
+      "materials": [
+        "CrownGold",
+        "CrownRuby",
+        "CrownSapphire"
+      ]
+    }
+  ],
+  "totalVertices": 510,
+  "totalTriangles": 968,
+  "materials": [
+    "CrownGold",
+    "CrownRuby",
+    "CrownSapphire"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

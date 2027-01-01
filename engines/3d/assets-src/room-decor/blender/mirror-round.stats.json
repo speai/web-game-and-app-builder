@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\mirror-round.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\mirror-round.glb",
+  "bytes": 49408,
+  "elapsedMs": 354.8,
+  "scene": "Scene",
+  "objectCount": 4,
+  "objectsByType": {
+    "MESH": 4
+  },
+  "meshes": [
+    {
+      "name": "Frame",
+      "vertices": 400,
+      "triangles": 800,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "Glass",
+      "vertices": 80,
+      "triangles": 156,
+      "materials": [
+        "MirrorGlass"
+      ]
+    },
+    {
+      "name": "InnerRim",
+      "vertices": 240,
+      "triangles": 480,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Hook",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Metal"
+      ]
+    }
+  ],
+  "totalVertices": 776,
+  "totalTriangles": 1544,
+  "materials": [
+    "Metal",
+    "MirrorGlass",
+    "Palette"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

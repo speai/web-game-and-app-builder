@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "bf4f2d7d-a6df-4c9b-b2c7-dbb2b9c97671",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 10361,
+  "promptText": "可平铺无缝做旧深色橡木地板纹理，平行铺设的长条木地板，清晰的木纹与板缝，深暖棕色带柔和琥珀光泽，俯视正交均匀受光，PBR 基色贴图，正方形，无文字，无边框。",
+  "overrides": {
+    "5": {
+      "text": "可平铺无缝做旧深色橡木地板纹理，平行铺设的长条木地板，清晰的木纹与板缝，深暖棕色带柔和琥珀光泽，俯视正交均匀受光，PBR 基色贴图，正方形，无文字，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 10361
+    },
+    "10": {
+      "filename_prefix": "hidden3d/attic-floor"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "attic-floor_00001_.png",
+    "subfolder": "hidden3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\textures\\tex-hidden-attic-floor.png",
+  "bytes": 1369413,
+  "queueWaitAndRunMs": 4124,
+  "polls": 5,
+  "totalMs": 4172,
+  "wallMs": 4237,
+  "statsFile": null
+}

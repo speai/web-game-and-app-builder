@@ -1,0 +1,76 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\flowers.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\flowers.glb",
+  "bytes": 84940,
+  "elapsedMs": 352.0,
+  "scene": "dio_flowers",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "FlowersMesh",
+      "vertices": 1108,
+      "triangles": 1972,
+      "materials": [
+        "FlowerSoil",
+        "FlowerLeaf",
+        "FlowerLeafLight",
+        "FlowerStem",
+        "Bloom0",
+        "BloomC0",
+        "Bloom1",
+        "BloomC1",
+        "Bloom2",
+        "BloomC2",
+        "Bloom3",
+        "BloomC3",
+        "Bloom4",
+        "BloomC4",
+        "Bloom5",
+        "BloomC5",
+        "Bloom6",
+        "BloomC6",
+        "BudCol0",
+        "BudCol1"
+      ]
+    }
+  ],
+  "totalVertices": 1108,
+  "totalTriangles": 1972,
+  "materials": [
+    "Bloom0",
+    "Bloom1",
+    "Bloom2",
+    "Bloom3",
+    "Bloom4",
+    "Bloom5",
+    "Bloom6",
+    "BloomC0",
+    "BloomC1",
+    "BloomC2",
+    "BloomC3",
+    "BloomC4",
+    "BloomC5",
+    "BloomC6",
+    "BudCol0",
+    "BudCol1",
+    "FlowerLeaf",
+    "FlowerLeafLight",
+    "FlowerSoil",
+    "FlowerStem"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,177 @@
+{
+  "ok": true,
+  "blender": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+  "models": [
+    {
+      "name": "tile-floor",
+      "glb": "apps/tilt-maze/public/assets/models/tile-floor.glb",
+      "bytes": 20584,
+      "triangles": 216,
+      "vertices": 112,
+      "objects": 2,
+      "materials": [
+        "FloorInlay",
+        "FloorStone"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tile-wall",
+      "glb": "apps/tilt-maze/public/assets/models/tile-wall.glb",
+      "bytes": 29800,
+      "triangles": 296,
+      "vertices": 160,
+      "objects": 3,
+      "materials": [
+        "AccentGold",
+        "WallBody",
+        "WallCap"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tile-pit",
+      "glb": "apps/tilt-maze/public/assets/models/tile-pit.glb",
+      "bytes": 38148,
+      "triangles": 492,
+      "vertices": 264,
+      "objects": 3,
+      "materials": [
+        "PitFrame",
+        "PitHazard",
+        "PitVoid"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tile-flipper",
+      "glb": "apps/tilt-maze/public/assets/models/tile-flipper.glb",
+      "bytes": 42960,
+      "triangles": 516,
+      "vertices": 272,
+      "objects": 4,
+      "materials": [
+        "AccentGold",
+        "FlipperBrass",
+        "FlipperGlow",
+        "PitFrame"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tile-conveyor",
+      "glb": "apps/tilt-maze/public/assets/models/tile-conveyor.glb",
+      "bytes": 57480,
+      "triangles": 756,
+      "vertices": 392,
+      "objects": 2,
+      "materials": [
+        "ConvArrow",
+        "ConvBelt"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tile-goal",
+      "glb": "apps/tilt-maze/public/assets/models/tile-goal.glb",
+      "bytes": 41144,
+      "triangles": 1160,
+      "vertices": 592,
+      "objects": 3,
+      "materials": [
+        "AccentGold",
+        "GoalGlow",
+        "GoalStone"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "star",
+      "glb": "apps/tilt-maze/public/assets/models/star.glb",
+      "bytes": 2936,
+      "triangles": 36,
+      "vertices": 20,
+      "objects": 1,
+      "materials": [
+        "StarGold"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "ball",
+      "glb": "apps/tilt-maze/public/assets/models/ball.glb",
+      "bytes": 72536,
+      "triangles": 2576,
+      "vertices": 1292,
+      "objects": 3,
+      "materials": [
+        "AccentGold",
+        "BallBand",
+        "BallGlass"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "mover",
+      "glb": "apps/tilt-maze/public/assets/models/mover.glb",
+      "bytes": 44040,
+      "triangles": 512,
+      "vertices": 272,
+      "objects": 3,
+      "materials": [
+        "AccentGold",
+        "MoverGlow",
+        "MoverMetal"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "env-garden",
+      "glb": "apps/tilt-maze/public/assets/models/env-garden.glb",
+      "bytes": 428232,
+      "triangles": 3244,
+      "vertices": 1672,
+      "objects": 5,
+      "materials": [
+        "GardenGlow",
+        "GardenGold",
+        "GardenLeaf",
+        "GardenPedestalTex",
+        "GardenStone"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "env-machine",
+      "glb": "apps/tilt-maze/public/assets/models/env-machine.glb",
+      "bytes": 458472,
+      "triangles": 5324,
+      "vertices": 2832,
+      "objects": 4,
+      "materials": [
+        "MachineBrass",
+        "MachineDark",
+        "MachineGlow",
+        "MachinePedestalTex"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "env-celestial",
+      "glb": "apps/tilt-maze/public/assets/models/env-celestial.glb",
+      "bytes": 508692,
+      "triangles": 5292,
+      "vertices": 2672,
+      "objects": 5,
+      "materials": [
+        "CelestialGold",
+        "CelestialPedestalTex",
+        "CelestialRing",
+        "CelestialSpark",
+        "CrystalBlue"
+      ],
+      "exportMs": null
+    }
+  ],
+  "builtAt": "2026-12-29T00:41:29.158Z"
+}

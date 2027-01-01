@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "226935fd-4b6b-4609-975a-d31bf0bbc36f",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9261,
+  "promptText": "宽幅赛车赛事横幅平面设计：橙红与奶油白几何色块，左右两侧黑白方格旗图案，中间金色放射状条纹与圆形太阳徽章，热带海滨日落配色，扁平矢量插画风格，干净大方，无任何文字无字母无数字，正面平视。",
+  "overrides": {
+    "5": {
+      "text": "宽幅赛车赛事横幅平面设计：橙红与奶油白几何色块，左右两侧黑白方格旗图案，中间金色放射状条纹与圆形太阳徽章，热带海滨日落配色，扁平矢量插画风格，干净大方，无任何文字无字母无数字，正面平视。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 512
+    },
+    "8": {
+      "seed": 9261
+    },
+    "10": {
+      "filename_prefix": "games3d/kartlap/banner-coast"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "banner-coast_00001_.png",
+    "subfolder": "games3d\\kartlap",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\textures\\tex-kartlap-banner-coast.png",
+  "bytes": 346808,
+  "queueWaitAndRunMs": 2052,
+  "polls": 3,
+  "totalMs": 2113,
+  "wallMs": 2182,
+  "statsFile": null
+}

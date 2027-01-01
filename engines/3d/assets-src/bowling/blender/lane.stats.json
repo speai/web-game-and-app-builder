@@ -1,0 +1,472 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\bowling\\blender\\lane.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\bowling\\public\\assets\\models\\lane.glb",
+  "bytes": 518056,
+  "elapsedMs": 411.8,
+  "scene": "bl_lane",
+  "objectCount": 53,
+  "objectsByType": {
+    "MESH": 53
+  },
+  "meshes": [
+    {
+      "name": "Approach",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Approach"
+      ]
+    },
+    {
+      "name": "LaneSurface",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "LaneSurface"
+      ]
+    },
+    {
+      "name": "Gutter-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Gutter"
+      ]
+    },
+    {
+      "name": "Cap-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CapBoard"
+      ]
+    },
+    {
+      "name": "Gutter1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Gutter"
+      ]
+    },
+    {
+      "name": "Cap1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CapBoard"
+      ]
+    },
+    {
+      "name": "FoulLine",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "FoulLine"
+      ]
+    },
+    {
+      "name": "LaneMark-3",
+      "vertices": 5,
+      "triangles": 6,
+      "materials": [
+        "LaneMark"
+      ]
+    },
+    {
+      "name": "LaneMark-2",
+      "vertices": 5,
+      "triangles": 6,
+      "materials": [
+        "LaneMark"
+      ]
+    },
+    {
+      "name": "LaneMark-1",
+      "vertices": 5,
+      "triangles": 6,
+      "materials": [
+        "LaneMark"
+      ]
+    },
+    {
+      "name": "LaneMark0",
+      "vertices": 5,
+      "triangles": 6,
+      "materials": [
+        "LaneMark"
+      ]
+    },
+    {
+      "name": "LaneMark1",
+      "vertices": 5,
+      "triangles": 6,
+      "materials": [
+        "LaneMark"
+      ]
+    },
+    {
+      "name": "LaneMark2",
+      "vertices": 5,
+      "triangles": 6,
+      "materials": [
+        "LaneMark"
+      ]
+    },
+    {
+      "name": "LaneMark3",
+      "vertices": 5,
+      "triangles": 6,
+      "materials": [
+        "LaneMark"
+      ]
+    },
+    {
+      "name": "BackStop",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "BackStop"
+      ]
+    },
+    {
+      "name": "MaskUnit",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "BackStop"
+      ]
+    },
+    {
+      "name": "SignPanel",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SignPanel"
+      ]
+    },
+    {
+      "name": "PinDeckLight",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SignPanel"
+      ]
+    },
+    {
+      "name": "SideWall-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "HallWall"
+      ]
+    },
+    {
+      "name": "SideWall1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "HallWall"
+      ]
+    },
+    {
+      "name": "Truss1.4",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Truss"
+      ]
+    },
+    {
+      "name": "Truss6.2",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Truss"
+      ]
+    },
+    {
+      "name": "Truss11.0",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Truss"
+      ]
+    },
+    {
+      "name": "Truss15.8",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Truss"
+      ]
+    },
+    {
+      "name": "Truss19.2",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Truss"
+      ]
+    },
+    {
+      "name": "BallReturnHood",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ReturnHood"
+      ]
+    },
+    {
+      "name": "BallReturnTray",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CapBoard"
+      ]
+    },
+    {
+      "name": "RackBall0",
+      "vertices": 164,
+      "triangles": 324,
+      "materials": [
+        "RackBallA"
+      ]
+    },
+    {
+      "name": "RackBall1",
+      "vertices": 164,
+      "triangles": 324,
+      "materials": [
+        "RackBallB"
+      ]
+    },
+    {
+      "name": "RackBall2",
+      "vertices": 164,
+      "triangles": 324,
+      "materials": [
+        "RackBallC"
+      ]
+    },
+    {
+      "name": "BallReturnBack",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ReturnHood"
+      ]
+    },
+    {
+      "name": "Console",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ReturnHood"
+      ]
+    },
+    {
+      "name": "ConsoleScreen",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "ConsoleScreen"
+      ]
+    },
+    {
+      "name": "Bench-1_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "BenchBack-1_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "Bench-1_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "BenchBack-1_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "Bench-1_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "BenchBack-1_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "Bench-1_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "BenchBack-1_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "SideShelf-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CapBoard"
+      ]
+    },
+    {
+      "name": "Bench1_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "BenchBack1_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "Bench1_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "BenchBack1_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "Bench1_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "BenchBack1_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "Bench1_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "BenchBack1_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Seat"
+      ]
+    },
+    {
+      "name": "SideShelf1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CapBoard"
+      ]
+    },
+    {
+      "name": "FloorStrip-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "FloorStrip"
+      ]
+    },
+    {
+      "name": "FloorStrip1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "FloorStrip"
+      ]
+    }
+  ],
+  "totalVertices": 1959,
+  "totalTriangles": 3706,
+  "materials": [
+    "Approach",
+    "BackStop",
+    "CapBoard",
+    "ConsoleScreen",
+    "FloorStrip",
+    "FoulLine",
+    "Gutter",
+    "HallWall",
+    "LaneMark",
+    "LaneSurface",
+    "RackBallA",
+    "RackBallB",
+    "RackBallC",
+    "ReturnHood",
+    "Seat",
+    "SignPanel",
+    "Truss"
+  ],
+  "images": [
+    "tex-bowling-lane-wood.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

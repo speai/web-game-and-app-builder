@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "fe568441-eaef-4e17-9799-75b3a60bfb35",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9381,
+  "promptText": "游戏矿石道具特写：一块黑曜石矿石，裂缝中燃烧着赤红橙黄熔岩，火星与热气升腾，深红黑色渐变背景，中心构图，棚拍轮廓光，炽热发光，高完成度，无文字。",
+  "overrides": {
+    "5": {
+      "text": "游戏矿石道具特写：一块黑曜石矿石，裂缝中燃烧着赤红橙黄熔岩，火星与热气升腾，深红黑色渐变背景，中心构图，棚拍轮廓光，炽热发光，高完成度，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 9381
+    },
+    "10": {
+      "filename_prefix": "games3d/idlemine/gem-lava"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "gem-lava_00001_.png",
+    "subfolder": "games3d\\idlemine",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\textures\\tex-idlemine-gem-lava.png",
+  "bytes": 1204541,
+  "queueWaitAndRunMs": 4122,
+  "polls": 5,
+  "totalMs": 4170,
+  "wallMs": 4236,
+  "statsFile": null
+}

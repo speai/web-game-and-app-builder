@@ -1,0 +1,274 @@
+{
+  "generatedAt": "2026-12-28T14:40:23.631Z",
+  "ok": true,
+  "softWarnings": 0,
+  "pending": 0,
+  "checks": [
+    {
+      "name": "JS gzip（入口 chunk 合计）",
+      "actual": 318776,
+      "soft": 1258291.2,
+      "hard": 1677721.6,
+      "status": "pass",
+      "detail": "index+three gzip=0.30 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）",
+      "unit": "bytes",
+      "display": {
+        "name": "JS gzip（入口 chunk 合计）",
+        "status": "PASS",
+        "actual": "0.30 MB",
+        "soft": "1.20 MB",
+        "hard": "1.60 MB",
+        "detail": "index+three gzip=0.30 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）"
+      }
+    },
+    {
+      "name": "首包（html+css+入口 js，gzip）",
+      "actual": 329124,
+      "soft": 2621440,
+      "hard": 3145728,
+      "status": "pass",
+      "detail": "html 2008B + css 8340B + js 318776B",
+      "unit": "bytes",
+      "display": {
+        "name": "首包（html+css+入口 js，gzip）",
+        "status": "PASS",
+        "actual": "0.31 MB",
+        "soft": "2.50 MB",
+        "hard": "3.00 MB",
+        "detail": "html 2008B + css 8340B + js 318776B"
+      }
+    },
+    {
+      "name": "GLB 模型合计",
+      "actual": 874032,
+      "soft": 3670016,
+      "hard": 5242880,
+      "status": "pass",
+      "detail": "10 个 GLB",
+      "unit": "bytes",
+      "display": {
+        "name": "GLB 模型合计",
+        "status": "PASS",
+        "actual": "0.83 MB",
+        "soft": "3.50 MB",
+        "hard": "5.00 MB",
+        "detail": "10 个 GLB"
+      }
+    },
+    {
+      "name": "贴图合计",
+      "actual": 234947,
+      "soft": 1572864,
+      "hard": 4718592,
+      "status": "pass",
+      "detail": "4 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）",
+      "unit": "bytes",
+      "display": {
+        "name": "贴图合计",
+        "status": "PASS",
+        "actual": "0.22 MB",
+        "soft": "1.50 MB",
+        "hard": "4.50 MB",
+        "detail": "4 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）"
+      }
+    },
+    {
+      "name": "音频合计",
+      "actual": 1480180,
+      "soft": 2097152,
+      "hard": 3145728,
+      "status": "pass",
+      "detail": "3 首 BGM + 21 个 SFX（程序化合成 mp3）",
+      "unit": "bytes",
+      "display": {
+        "name": "音频合计",
+        "status": "PASS",
+        "actual": "1.41 MB",
+        "soft": "2.00 MB",
+        "hard": "3.00 MB",
+        "detail": "3 首 BGM + 21 个 SFX（程序化合成 mp3）"
+      }
+    },
+    {
+      "name": "UI 图合计（启动屏 + 图标）",
+      "actual": 759040,
+      "soft": 1048576,
+      "hard": 1572864,
+      "status": "pass",
+      "detail": "splash ×2 + icons ×4",
+      "unit": "bytes",
+      "display": {
+        "name": "UI 图合计（启动屏 + 图标）",
+        "status": "PASS",
+        "actual": "0.72 MB",
+        "soft": "1.00 MB",
+        "hard": "1.50 MB",
+        "detail": "splash ×2 + icons ×4"
+      }
+    },
+    {
+      "name": "资产总计",
+      "actual": 3348199,
+      "soft": 10485760,
+      "hard": 12582912,
+      "status": "pass",
+      "detail": "manifest 44 项",
+      "unit": "bytes",
+      "display": {
+        "name": "资产总计",
+        "status": "PASS",
+        "actual": "3.19 MB",
+        "soft": "10.00 MB",
+        "hard": "12.00 MB",
+        "detail": "manifest 44 项"
+      }
+    },
+    {
+      "name": "PWA 套件 zip",
+      "actual": 3430389,
+      "soft": 13631488,
+      "hard": 16777216,
+      "status": "pass",
+      "detail": "examples/cube-turn/cube-turn-0.14.0-web.zip",
+      "unit": "bytes",
+      "display": {
+        "name": "PWA 套件 zip",
+        "status": "PASS",
+        "actual": "3.27 MB",
+        "soft": "13.00 MB",
+        "hard": "16.00 MB",
+        "detail": "examples/cube-turn/cube-turn-0.14.0-web.zip"
+      }
+    },
+    {
+      "name": "单文件 HTML",
+      "actual": 5981303,
+      "soft": 15728640,
+      "hard": 20971520,
+      "status": "pass",
+      "detail": "examples/cube-turn/cube-turn-0.14.0-single.html",
+      "unit": "bytes",
+      "display": {
+        "name": "单文件 HTML",
+        "status": "PASS",
+        "actual": "5.70 MB",
+        "soft": "15.00 MB",
+        "hard": "20.00 MB",
+        "detail": "examples/cube-turn/cube-turn-0.14.0-single.html"
+      }
+    },
+    {
+      "name": "draw calls 峰值",
+      "actual": 106,
+      "soft": 140,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-28-cube-turn-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "draw calls 峰值",
+        "status": "PASS",
+        "actual": "106",
+        "soft": "140",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-28-cube-turn-smoke.json"
+      }
+    },
+    {
+      "name": "三角面峰值",
+      "actual": 21646,
+      "soft": 320000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-28-cube-turn-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "三角面峰值",
+        "status": "PASS",
+        "actual": "21,646",
+        "soft": "320,000",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-28-cube-turn-smoke.json"
+      }
+    },
+    {
+      "name": "显存占用（估算）",
+      "actual": 86,
+      "soft": 256,
+      "hard": null,
+      "status": "pass",
+      "detail": "textures=30 geometries=30（粗估 2.5MB/贴图 + 0.35MB/几何）",
+      "unit": "MB-est",
+      "display": {
+        "name": "显存占用（估算）",
+        "status": "PASS",
+        "actual": "86 MB(est)",
+        "soft": "256",
+        "hard": "n/a",
+        "detail": "textures=30 geometries=30（粗估 2.5MB/贴图 + 0.35MB/几何）"
+      }
+    },
+    {
+      "name": "加载耗时（navigate → ready）",
+      "actual": 335,
+      "soft": 5000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-28-cube-turn-smoke.json",
+      "unit": "ms",
+      "display": {
+        "name": "加载耗时（navigate → ready）",
+        "status": "PASS",
+        "actual": "335 ms",
+        "soft": "5000 ms",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-28-cube-turn-smoke.json"
+      }
+    }
+  ],
+  "build": {
+    "entryJs": [
+      {
+        "file": "assets/index-CfC6divp.js",
+        "bytes": 447945,
+        "gzip": 168812
+      },
+      {
+        "file": "assets/three-D19s2j5X.js",
+        "bytes": 595121,
+        "gzip": 148130
+      },
+      {
+        "file": "game-config.js",
+        "bytes": 225,
+        "gzip": 241
+      },
+      {
+        "file": "sw.js",
+        "bytes": 3515,
+        "gzip": 1593
+      }
+    ],
+    "lazyJs": [
+      {
+        "file": "assets/basis_transcoder-o4Hde_L7.js",
+        "bytes": 57529,
+        "gzip": 15169
+      }
+    ],
+    "cssBytes": 38650,
+    "cssGzip": 8340,
+    "htmlBytes": 4327,
+    "htmlGzip": 2008,
+    "distTotalBytes": 5029329,
+    "pwaZip": {
+      "file": "examples/cube-turn/cube-turn-0.14.0-web.zip",
+      "bytes": 3430389
+    },
+    "singleHtml": {
+      "file": "examples/cube-turn/cube-turn-0.14.0-single.html",
+      "bytes": 5981303
+    }
+  },
+  "probe": "docs/probes/2026-12-28-cube-turn-smoke.json"
+}

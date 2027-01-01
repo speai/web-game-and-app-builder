@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\rock-s.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\rock-s.glb",
+  "bytes": 16844,
+  "elapsedMs": 338.6,
+  "scene": "dio_rock-s",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "RockSmallMesh",
+      "vertices": 240,
+      "triangles": 460,
+      "materials": [
+        "ReefFoam",
+        "ReefRock",
+        "ReefRockLight"
+      ]
+    }
+  ],
+  "totalVertices": 240,
+  "totalTriangles": 460,
+  "materials": [
+    "ReefFoam",
+    "ReefRock",
+    "ReefRockLight"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

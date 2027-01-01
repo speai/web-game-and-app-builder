@@ -1,0 +1,136 @@
+{
+  "note": "room-decor 房间装扮 ComfyUI 出图任务清单（3 张 1024² 壁纸 + 3 张 1024² 地板 + 4 张 1024² 油画挂画 + 图标母版 + 2 张启动屏 = 13 张）。所有任务共用 z-image-roomdecor.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，可完全免费商用且输出无使用限制；禁用 FLUX dev / FLUX.2 klein 9B / Qwen-Image-2.1）。",
+  "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+  "jobs": [
+    {
+      "id": "tex-roomdecor-wall-cream",
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-wall-cream.png",
+      "seed": 9101,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/roomdecor/wall-cream",
+      "use": "奶油原木壁纸基色（RoomBackWall / RoomLeftWall）",
+      "prompt": "正方形四方连续平铺材质贴图：温暖的奶油米白色亚麻布纹壁纸，细密均匀的纵向织物纤维与极淡的麦穗暗纹，哑光高级质感，颜色均匀干净，无文字无图案无边框，平面正交正面拍摄，光照均匀，四边可无缝拼接，高端室内设计 PBR 材质贴图。"
+    },
+    {
+      "id": "tex-roomdecor-wall-sage",
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-wall-sage.png",
+      "seed": 9111,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/roomdecor/wall-sage",
+      "use": "鼠尾草花园壁纸基色（RoomBackWall / RoomLeftWall）",
+      "prompt": "正方形四方连续平铺材质贴图：鼠尾草灰绿色的哑光手绘壁纸，均匀散布极淡的白色细线小枝叶纹样，图案稀疏克制、间距均匀，低对比度高级北欧质感，无文字无大字图案，平面正交正面拍摄，光照均匀，四边可无缝拼接，高端室内设计 PBR 材质贴图。"
+    },
+    {
+      "id": "tex-roomdecor-wall-dusk",
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-wall-dusk.png",
+      "seed": 9121,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/roomdecor/wall-dusk",
+      "use": "暮色蓝调壁纸基色（RoomBackWall / RoomLeftWall）",
+      "prompt": "正方形四方连续平铺材质贴图：傍晚暮色蓝灰色的哑光天鹅绒质感壁纸，极淡的云霞渐变与细微金色星点，颜色均匀克制，无文字无边框，平面正交正面拍摄，光照均匀，四边可无缝拼接，高端室内设计 PBR 材质贴图。"
+    },
+    {
+      "id": "tex-roomdecor-floor-oak",
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-floor-oak.png",
+      "seed": 9131,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/roomdecor/floor-oak",
+      "use": "暖橡木地板基色（RoomFloor）",
+      "prompt": "正方形四方连续平铺材质贴图：温暖浅橡木人字拼木地板，细腻木纹与柔和的哑光清漆反光，木色温暖均匀，接缝细窄规整，无文字无杂物，平面正交正俯拍，光照均匀，四边可无缝拼接，高端室内设计 PBR 材质贴图。"
+    },
+    {
+      "id": "tex-roomdecor-floor-terrazzo",
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-floor-terrazzo.png",
+      "seed": 9141,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/roomdecor/floor-terrazzo",
+      "use": "奶油水磨石地板基色（RoomFloor）",
+      "prompt": "正方形四方连续平铺材质贴图：奶油米白色水磨石地板，均匀散布细小的浅沙色、淡陶土色与灰绿色碎石颗粒，细腻磨砂哑光表面，颗粒大小自然均匀，无文字无大图案，平面正交正俯拍，光照均匀，四边可无缝拼接，高端室内设计 PBR 材质贴图。"
+    },
+    {
+      "id": "tex-roomdecor-floor-walnut",
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-floor-walnut.png",
+      "seed": 9151,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/roomdecor/floor-walnut",
+      "use": "深胡桃木地板基色（RoomFloor）",
+      "prompt": "正方形四方连续平铺材质贴图：深胡桃木直拼长条木地板，细腻深邃的木纹与柔和的缎面反光，木色沉稳均匀，接缝细窄规整，无文字无杂物，平面正交正俯拍，光照均匀，四边可无缝拼接，高端室内设计 PBR 材质贴图。"
+    },
+    {
+      "id": "tex-roomdecor-art-a",
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-art-a.png",
+      "seed": 9161,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/roomdecor/art-a",
+      "use": "油画·麦田暖阳（painting-a 的 Art 材质画面）",
+      "prompt": "正方形印象派油画画面：金色麦田在温暖夕阳下起伏，远处一间红顶小农舍与柔和远山，厚涂笔触与温暖的橙金色光线，画布铺满整个画面不留白边，无画框无文字无签名，高级画廊油画质感。"
+    },
+    {
+      "id": "tex-roomdecor-art-b",
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-art-b.png",
+      "seed": 9171,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/roomdecor/art-b",
+      "use": "油画·海岸清晨（painting-b 的 Art 材质画面）",
+      "prompt": "正方形印象派油画画面：清晨薄雾中的海岸，柔和的粉蓝色天空与平静海面，远处一艘小白帆船与礁石，轻盈笔触与明亮清新的光线，画布铺满整个画面不留白边，无画框无文字无签名，高级画廊油画质感。"
+    },
+    {
+      "id": "tex-roomdecor-art-c",
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-art-c.png",
+      "seed": 9181,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/roomdecor/art-c",
+      "use": "油画·静物花束（painting-c 的 Art 材质画面）",
+      "prompt": "正方形古典静物油画画面：陶罐里插着一束暖粉与奶白色野花，摆在木桌上，背景是柔和的暖棕色暗调，细腻的油画笔触与窗边侧光，画布铺满整个画面不留白边，无画框无文字无签名，高级画廊油画质感。"
+    },
+    {
+      "id": "tex-roomdecor-art-d",
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-art-d.png",
+      "seed": 9191,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/roomdecor/art-d",
+      "use": "油画·森林小径（painting-d 的 Art 材质画面）",
+      "prompt": "正方形印象派油画画面：阳光穿过高大树林洒在林间小径上，斑驳光影与层次丰富的翠绿苔藓，清新宁静的氛围，画布铺满整个画面不留白边，无画框无文字无签名，高级画廊油画质感。"
+    },
+    {
+      "id": "icon-master",
+      "out": "apps/room-decor/public/assets/textures/icon-master.png",
+      "seed": 9201,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/roomdecor/icon",
+      "use": "PWA 图标母版（派生 icon-512 / 192 / maskable / apple-touch-icon）",
+      "prompt": "精致的 3D 卡通风格 APP 图标：一间温馨迷你小客厅的等距剖面小景，奶油色墙面与暖木地板，一张焦糖色圆润布艺沙发、一盏发着暖光的钓鱼落地灯、一盆龟背竹与一块圆形地毯，柔和暖光，低饱和奶油色调，圆润造型，居中构图，纯色奶油背景填满画面，无文字无边框，高级 3D 插画质感。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "apps/room-decor/public/assets/textures/splash-portrait.png",
+      "seed": 9211,
+      "width": 896,
+      "height": 1984,
+      "prefix": "games3d/roomdecor/splash-portrait",
+      "use": "竖屏启动屏（WebP 1170×2532）",
+      "prompt": "竖版温馨插画：一间奶油原木风格的精致小客厅，圆润沙发、落地灯发出暖黄光、大叶绿植、圆形羊毛地毯与几幅油画挂在鼠尾草绿墙上，窗外是柔和午后阳光，画面上方三分之一留出干净柔和的奶油色渐变天空区域，整体低饱和暖色调，高级 3D 渲染插画质感，无文字无水印。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "apps/room-decor/public/assets/textures/splash-landscape.png",
+      "seed": 9221,
+      "width": 1984,
+      "height": 896,
+      "prefix": "games3d/roomdecor/splash-landscape",
+      "use": "横屏启动屏（WebP 2532×1170）",
+      "prompt": "横版温馨插画：一间奶油原木风格的精致小客厅剖面，圆润布艺沙发、钓鱼落地灯发出暖黄光、龟背竹、圆形羊毛地毯、原木茶几与几幅油画挂在奶油色墙上，左侧大窗透进柔和午后阳光，画面中央留出干净柔和的浅色区域，整体低饱和暖色调，高级 3D 渲染插画质感，无文字无水印。"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\tower-stone.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\tower-stone.glb",
+  "bytes": 144456,
+  "elapsedMs": 344.9,
+  "scene": "dio_tower-stone",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "TowerStoneMesh",
+      "vertices": 1316,
+      "triangles": 2552,
+      "materials": [
+        "StoneDark",
+        "TowerStone",
+        "NavyDark",
+        "StoneBrick",
+        "IronDark",
+        "Brass",
+        "Coral",
+        "WoodDark",
+        "GlassWarm"
+      ]
+    }
+  ],
+  "totalVertices": 1316,
+  "totalTriangles": 2552,
+  "materials": [
+    "Brass",
+    "Coral",
+    "GlassWarm",
+    "IronDark",
+    "NavyDark",
+    "StoneBrick",
+    "StoneDark",
+    "TowerStone",
+    "WoodDark"
+  ],
+  "images": [
+    "tex-diorama-plaster-normal.jpg",
+    "tex-diorama-plaster.jpg",
+    "tex-diorama-roof-normal.jpg",
+    "tex-diorama-roof.jpg",
+    "tex-diorama-stone-normal.jpg",
+    "tex-diorama-stone.jpg",
+    "tex-diorama-wood-normal.jpg",
+    "tex-diorama-wood.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

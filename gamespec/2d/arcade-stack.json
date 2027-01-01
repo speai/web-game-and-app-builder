@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:arcade-stack",
+  "engine": "2d",
+  "slug": "arcade-stack",
+  "title": "堆叠大师",
+  "titleEn": "Stack Master",
+  "category": {
+    "id": "arcade",
+    "label": "街机反应"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.355Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "方块左右滑动，看准时机落下：越靠中心保留越宽，正中靶心还能保持原宽连续加分。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1220005
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:cube-turn:bgm-crystal（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:arcade-stack:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id arcade-stack · 内核 kernel-stack · 2 项可调玩法 · 特性：移动方块左右往返 · 点按舞台或按钮落下 / 重叠切片保留 · 完美对齐保持宽度并累计连击 / 轻松 / 标准 / 硬核三档难度 · 实心 / 棱镜两种方块样式 · 最高分",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:arcade-stack:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/arcade-stack/game.config.json",
+          "bytes": 641,
+          "sha256": "8ff77894b43c1da49e81499b2ff4cd0fb79885acb53b3b686b0fb5d7b0e59749"
+        },
+        {
+          "path": "engines/2d/apps/arcade-stack/package.json",
+          "bytes": 367,
+          "sha256": "0e1697c23e12099a8838c5c83b2d53d23b9d1850666df1f03ecbe3ff67d7b9f7"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 arcade-stack · 默认主题 ember · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/arcade-stack/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:arcade-stack:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-stack",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-stack/src/index.ts",
+          "bytes": 7729,
+          "sha256": "a62aa3b4d57198107ac8c3d0070290d473d535d17a06522587e6348add10ced9"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 139 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-stack/test/kernel-stack.test.ts"
+      ]
+    },
+    {
+      "id": "2d:arcade-stack:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/arcade-stack/index.html",
+          "bytes": 1062,
+          "sha256": "57255782461d9a123b931880f71b1eb69a834df3ece43a5dda824f5696b3c102"
+        },
+        {
+          "path": "engines/2d/apps/arcade-stack/src/boot.ts",
+          "bytes": 11504,
+          "sha256": "972fdc50db34030c4e9fdb651fc8dd704a12930ea068cddaa38dacb5e79f41d0"
+        },
+        {
+          "path": "engines/2d/apps/arcade-stack/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/arcade-stack/src/main.ts",
+          "bytes": 582,
+          "sha256": "9960c436c9897e97c01f1a8488a5c4809f98310ab2d689d90e84477063c88d72"
+        },
+        {
+          "path": "engines/2d/apps/arcade-stack/src/runtime.ts",
+          "bytes": 2339,
+          "sha256": "ccfdeed0b1f2207a19d0020562209724e210cf960ecf69f29ac95df8559094c2"
+        },
+        {
+          "path": "engines/2d/apps/arcade-stack/src/shell.ts",
+          "bytes": 2452,
+          "sha256": "c0c248e3b61ae99c9d31000e174a4e129cccfe2eac5db1ca1f1fb7feb8ab3a23"
+        },
+        {
+          "path": "engines/2d/apps/arcade-stack/src/style.css",
+          "bytes": 5330,
+          "sha256": "45e585a7a03761f9c1e77510431b8444a6193fd67c37b518846176a017790bea"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/arcade-stack@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/arcade-stack/package.json"
+      ]
+    },
+    {
+      "id": "2d:arcade-stack:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/arcade-stack.js",
+          "bytes": 66626,
+          "sha256": "9ac982e04d97d12d5be8c1cdbbc8f1b3d1c1f7c47bd290eddb5e794b0cecaae2"
+        },
+        {
+          "path": "engines/2d/examples/arcade-stack-ember-easy-prism.html",
+          "bytes": 68897,
+          "sha256": "81bd2122ce74c15ea553a523b3ef2f4ce71410b2fd378a4a3f922c91d0feea67"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 65.1 KB · 示例 67.3 KB（arcade-stack-ember-easy-prism.html）",
+      "evidence": [
+        "engines/2d/examples/arcade-stack-ember-easy-prism.html"
+      ]
+    },
+    {
+      "id": "2d:arcade-stack:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20262149,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/arcade-stack/keyart.webp",
+          "bytes": 49590,
+          "sha256": "bdaf5a58f58ff9ed0ae2e48f27ae0abeab524c09b574958e15ec581a1601562e"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（48.4 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/arcade-stack/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:arcade-stack:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:cube-turn:bgm-crystal）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Crystalline ambient electronic puzzle music， glass chimes， bell arpeggios， airy shimmering pads， soft sub pulse， light ticking percussion， magical ice palace atmosphere， clean wide stereo reverb， seamless loop. BPM 88. Key E minor. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123106,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/bgm/bgm-crystal.mp3",
+          "bytes": 1161411,
+          "sha256": "07e02d83933f197e2ba6bc80ac2b756c18bd51f72b74711a74233ef1848e025d"
+        },
+        {
+          "path": "library/2d/bgm-loops/cube-turn__bgm-crystal.mp3",
+          "bytes": 1073348,
+          "sha256": "2cdaa31bde715f6b0af1d60ad0de1890e3b1d8ae3654665a3380bfcbfc026494",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.65s–55.45s，1.25s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:cube-turn:bgm-crystal（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.65s–55.45s + 1.25s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1048.2 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/cube-turn/public/assets/audio/bgm/bgm-crystal.mp3",
+        "library/2d/bgm-loops/cube-turn__bgm-crystal.mp3"
+      ]
+    },
+    {
+      "id": "2d:arcade-stack:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：深色赛博霓虹底纹，暗蓝紫底色上青色与粉红光轨、细网格与速度线重复排布，色彩鲜明不抢主体。细密等距网格上叠淡淡霓虹光斑与斜向光束，四边图案连续可无缝衔接，整体均匀。低对比度、柔和均匀、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20298028,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/arcade-stack/texture.webp",
+          "bytes": 9004,
+          "sha256": "07f9c00ec6a0ee387918acf99e99bd4a6fdd36ecc582178de810618a66100559"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（8.8 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/arcade-stack/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 139 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-stack/test/kernel-stack.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "arcade-stack-ember-easy-prism.html 存在 · 68,897 B · sha256 81bd2122ce74…",
+      "evidence": "engines/2d/examples/arcade-stack-ember-easy-prism.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=arcade-stack 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/arcade-stack/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-stack/test/kernel-stack.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/arcade-stack.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/arcade-stack-ember-easy-prism.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

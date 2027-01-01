@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\blender\\sticker.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\cube-turn\\public\\assets\\models\\sticker.glb",
+  "bytes": 14788,
+  "elapsedMs": 347.8,
+  "scene": "ct_sticker",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "StickerMesh",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "StickerFace"
+      ]
+    }
+  ],
+  "totalVertices": 96,
+  "totalTriangles": 188,
+  "materials": [
+    "StickerFace"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

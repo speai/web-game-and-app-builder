@@ -1,0 +1,3182 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\blender\\room-study.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\escape-room\\public\\assets\\models\\room-study.glb",
+  "bytes": 2087064,
+  "elapsedMs": 1092.3,
+  "scene": "esc_room-study",
+  "objectCount": 391,
+  "objectsByType": {
+    "MESH": 391
+  },
+  "meshes": [
+    {
+      "name": "Shell_Floor",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyFloor"
+      ]
+    },
+    {
+      "name": "Shell_Ceiling",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Ceil_Beam_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Ceil_Beam_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Ceil_Beam_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Ceil_Beam_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Ceil_Beam_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Ceil_BeamLong_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Ceil_BeamLong_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Ceil_BeamLong_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Wall_Back_L",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWallPaper"
+      ]
+    },
+    {
+      "name": "Wall_Back_WinBottom",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWallPaper"
+      ]
+    },
+    {
+      "name": "Wall_Back_WinTop",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWallPaper"
+      ]
+    },
+    {
+      "name": "Wall_Back_Mid",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWallPaper"
+      ]
+    },
+    {
+      "name": "Wall_Back_DoorTop",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWallPaper"
+      ]
+    },
+    {
+      "name": "Wall_Back_R",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWallPaper"
+      ]
+    },
+    {
+      "name": "Wall_Left",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWallPaper"
+      ]
+    },
+    {
+      "name": "Wall_Right",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWallPaper"
+      ]
+    },
+    {
+      "name": "Wainscot_Back_L",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "WainscotPanel_Back_L",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Rail_Back_L",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Base_Back_L",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Wainscot_Back_M",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "WainscotPanel_Back_M",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Rail_Back_M",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Base_Back_M",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Wainscot_Back_R",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "WainscotPanel_Back_R",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Rail_Back_R",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Base_Back_R",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Wainscot_Side_L",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Rail_Side_L",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Base_Side_L",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Wainscot_Side_R",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Rail_Side_R",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Base_Side_R",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Cornice_Back",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Cornice_Left",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Cornice_Right",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Win_Top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Win_Bottom",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Win_Left",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Win_Right",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Win_Sill",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Win_Glass",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGlassNight"
+      ]
+    },
+    {
+      "name": "Win_MullionV",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Win_BarH_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Win_BarH_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Win_BarH_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Win_ArchL",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Win_ArchR",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Curtain_Side_L",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyCurtain"
+      ]
+    },
+    {
+      "name": "Curtain_Fold_L_0",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "StudyCurtain"
+      ]
+    },
+    {
+      "name": "Curtain_Fold_L_1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "StudyCurtain"
+      ]
+    },
+    {
+      "name": "Curtain_Fold_L_2",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "StudyCurtain"
+      ]
+    },
+    {
+      "name": "Curtain_Tie_L",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Curtain_Side_R",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyCurtain"
+      ]
+    },
+    {
+      "name": "Curtain_Fold_R_0",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "StudyCurtain"
+      ]
+    },
+    {
+      "name": "Curtain_Fold_R_1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "StudyCurtain"
+      ]
+    },
+    {
+      "name": "Curtain_Fold_R_2",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "StudyCurtain"
+      ]
+    },
+    {
+      "name": "Curtain_Tie_R",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Curtain_Top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyCurtain"
+      ]
+    },
+    {
+      "name": "Curtain_Rod",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Curtain_Finial_-1",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Curtain_Finial_1",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Bookshelf_Back",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Bookshelf_SideL",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Bookshelf_SideR",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Bookshelf_Top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Bookshelf_Crown",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Bookshelf_Plinth",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Bookshelf_Shelf_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Bookshelf_Shelf_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Bookshelf_Shelf_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Bookshelf_Shelf_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Book_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_Book_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_BookBand_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_BookBand_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_Book_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherCream"
+      ]
+    },
+    {
+      "name": "Env_Book_5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_Book_6",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherCream"
+      ]
+    },
+    {
+      "name": "Env_Book_7",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_Book_8",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Book_9",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_Book_10",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_Book_11",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_Book_12",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_Book_13",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherCream"
+      ]
+    },
+    {
+      "name": "Env_BookBand_13",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_14",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_BookBand_14",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_15",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Book_16",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_BookBand_16",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_17",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_Book_18",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_BookBand_18",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_19",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Book_20",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_Book_21",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_Book_22",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_BookBand_22",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_23",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_BookBand_23",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_24",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_BookBand_24",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_25",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_Book_26",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_BookBand_26",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_27",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_BookBand_27",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_28",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherCream"
+      ]
+    },
+    {
+      "name": "Env_Book_29",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_BookBand_29",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_30",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherCream"
+      ]
+    },
+    {
+      "name": "Env_BookBand_30",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_31",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Book_32",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_Book_33",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_Book_34",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Book_35",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_Book_36",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_BookBand_36",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_37",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherCream"
+      ]
+    },
+    {
+      "name": "Env_BookBand_37",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_38",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_BookBand_38",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_39",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_BookBand_39",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_40",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_Book_41",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherCream"
+      ]
+    },
+    {
+      "name": "Env_BookBand_41",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_42",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_Book_43",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_Book_44",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherCream"
+      ]
+    },
+    {
+      "name": "Env_Book_45",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_Book_46",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_BookBand_46",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_47",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Book_48",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_BookBand_48",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_49",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_BookBand_49",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_50",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Book_51",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_BookBand_51",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_52",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Book_53",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_Book_54",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_Book_55",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Book_56",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_Book_57",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_Book_58",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_Book_59",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_Book_60",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_Book_61",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_BookBand_61",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_62",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_Book_63",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_BookBand_63",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_64",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_Book_65",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_Book_66",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_Book_67",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_Book_68",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_BookBand_68",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_69",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_Book_70",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_Book_71",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_BookBand_71",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_72",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherCream"
+      ]
+    },
+    {
+      "name": "Env_Book_73",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_BookBand_73",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_74",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_BookBand_74",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_Book_75",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Book_76",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_Book_77",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_Book_78",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "HS_bookshelf__take",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "HS_bookshelf__band",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "HS_bookshelf__glow",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "Env_ShelfGlobe",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_ShelfGlobeRing",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_LadderRail_-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_LadderRail_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_LadderRung_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodLight"
+      ]
+    },
+    {
+      "name": "Env_LadderRung_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodLight"
+      ]
+    },
+    {
+      "name": "Env_LadderRung_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodLight"
+      ]
+    },
+    {
+      "name": "Env_LadderRung_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodLight"
+      ]
+    },
+    {
+      "name": "Env_LadderRung_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodLight"
+      ]
+    },
+    {
+      "name": "Env_LadderRung_5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodLight"
+      ]
+    },
+    {
+      "name": "Env_LadderRung_6",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodLight"
+      ]
+    },
+    {
+      "name": "HS_clock__ring",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_clock__face",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "StudyPaper"
+      ]
+    },
+    {
+      "name": "HS_clock__handH",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyInk"
+      ]
+    },
+    {
+      "name": "HS_clock__handM",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyInk"
+      ]
+    },
+    {
+      "name": "HS_clock__pin",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_ClockTick_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ClockTick_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ClockTick_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ClockTick_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ClockTick_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ClockTick_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ClockTick_6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ClockTick_7",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ClockTick_8",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ClockTick_9",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ClockTick_10",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ClockTick_11",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_clock__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_PaintingFrameTop",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_PaintingFrameBot",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_PaintingFrameL",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_PaintingFrameR",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_painting__canvas",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyCanvasSky"
+      ]
+    },
+    {
+      "name": "HS_painting__moon",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "StudyCanvasMoon"
+      ]
+    },
+    {
+      "name": "HS_painting__hill0",
+      "vertices": 6,
+      "triangles": 8,
+      "materials": [
+        "StudyCanvasHill"
+      ]
+    },
+    {
+      "name": "HS_painting__hill1",
+      "vertices": 6,
+      "triangles": 8,
+      "materials": [
+        "StudyCanvasHill"
+      ]
+    },
+    {
+      "name": "HS_painting__hill2",
+      "vertices": 6,
+      "triangles": 8,
+      "materials": [
+        "StudyCanvasHill"
+      ]
+    },
+    {
+      "name": "HS_painting__sea",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_PaintingStar_0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "StudyCanvasMoon"
+      ]
+    },
+    {
+      "name": "Env_PaintingStar_1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "StudyCanvasMoon"
+      ]
+    },
+    {
+      "name": "Env_PaintingStar_2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "StudyCanvasMoon"
+      ]
+    },
+    {
+      "name": "Env_PaintingStar_3",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "StudyCanvasMoon"
+      ]
+    },
+    {
+      "name": "Env_PaintingStar_4",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "StudyCanvasMoon"
+      ]
+    },
+    {
+      "name": "Env_PaintingStar_5",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "StudyCanvasMoon"
+      ]
+    },
+    {
+      "name": "Env_PaintingStar_6",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "StudyCanvasMoon"
+      ]
+    },
+    {
+      "name": "HS_painting__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_PaintingPlaque",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "DoorFrame_L",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "DoorFrame_R",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "DoorFrame_Top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "DoorFrame_Stones",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodLight"
+      ]
+    },
+    {
+      "name": "HS_door__leaf",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "HS_door__panel_0_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "HS_door__panel_0_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "HS_door__panel_1_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "HS_door__panel_1_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "HS_door__cross",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodLight"
+      ]
+    },
+    {
+      "name": "HS_door__handlePlate",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_door__handle",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_door__keyholeRing",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "HS_door__keyhole",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyInk"
+      ]
+    },
+    {
+      "name": "HS_door__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "Env_DoorMat",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Desk_Top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Desk_TopInlay",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Desk_ApronF",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Desk_Leg_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Desk_Leg_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Desk_Leg_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Desk_Leg_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "HS_drawer__front",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "HS_drawer__panel",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "HS_drawer__handle",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_drawer__post_-1",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_drawer__post_1",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_drawer__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "HS_note__paper",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyPaper"
+      ]
+    },
+    {
+      "name": "HS_note__paper2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyPaperAged"
+      ]
+    },
+    {
+      "name": "HS_note__line_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyInk"
+      ]
+    },
+    {
+      "name": "HS_note__line_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyInk"
+      ]
+    },
+    {
+      "name": "HS_note__line_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyInk"
+      ]
+    },
+    {
+      "name": "HS_note__line_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyInk"
+      ]
+    },
+    {
+      "name": "HS_note__seal",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "HS_note__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "HS_candle-a__base",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_candle-a__stem",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_candle-a__cup",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_candle-a__wax",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "StudyCandleWax"
+      ]
+    },
+    {
+      "name": "HS_candle-a__flame",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "HS_candle-a__halo",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "StudyHalo"
+      ]
+    },
+    {
+      "name": "HS_candle-b__base",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_candle-b__stem",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_candle-b__cup",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_candle-b__wax",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "StudyCandleWax"
+      ]
+    },
+    {
+      "name": "HS_candle-b__flame",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "HS_candle-b__halo",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "StudyHalo"
+      ]
+    },
+    {
+      "name": "HS_candle-c__base",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_candle-c__stem",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_candle-c__cup",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_candle-c__wax",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "StudyCandleWax"
+      ]
+    },
+    {
+      "name": "HS_candle-c__flame",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "HS_candle-c__halo",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "StudyHalo"
+      ]
+    },
+    {
+      "name": "HS_safe__body",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyIron"
+      ]
+    },
+    {
+      "name": "HS_safe__trimTop",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_safe__trimBottom",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_safe__dialBg",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_safe__dialFace",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "StudyInk"
+      ]
+    },
+    {
+      "name": "HS_safe__dialKnob",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "HS_safe__handle",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_safe__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "Env_InkBottle",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "StudyInk"
+      ]
+    },
+    {
+      "name": "Env_InkBottleCap",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_Quill",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyPaper"
+      ]
+    },
+    {
+      "name": "Env_DeskBook_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_DeskBook_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_DeskBook_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherCream"
+      ]
+    },
+    {
+      "name": "Env_GlobeStandBase",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Env_GlobeStandStem",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_GlobeStandTop",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_GlobeStandRim",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_globe__take",
+      "vertices": 478,
+      "triangles": 952,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "HS_globe__land_0",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "HS_globe__land_1",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "HS_globe__land_2",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "HS_globe__land_3",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "HS_globe__meridian",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_GlobeAxis",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "HS_globe__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "Env_Rug",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyRug"
+      ]
+    },
+    {
+      "name": "Env_RugBorder",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_RugInner",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyRug"
+      ]
+    },
+    {
+      "name": "Env_ChandelierChain",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierRing",
+      "vertices": 360,
+      "triangles": 720,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierRing2",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierHub",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierCup_0",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierCandle_0",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "StudyCandleWax"
+      ]
+    },
+    {
+      "name": "Env_ChandelierFlame_0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "Env_ChandelierCup_1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierCandle_1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "StudyCandleWax"
+      ]
+    },
+    {
+      "name": "Env_ChandelierFlame_1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "Env_ChandelierCup_2",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierCandle_2",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "StudyCandleWax"
+      ]
+    },
+    {
+      "name": "Env_ChandelierFlame_2",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "Env_ChandelierCup_3",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierCandle_3",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "StudyCandleWax"
+      ]
+    },
+    {
+      "name": "Env_ChandelierFlame_3",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "Env_ChandelierCup_4",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierCandle_4",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "StudyCandleWax"
+      ]
+    },
+    {
+      "name": "Env_ChandelierFlame_4",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "Env_ChandelierCup_5",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierCandle_5",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "StudyCandleWax"
+      ]
+    },
+    {
+      "name": "Env_ChandelierFlame_5",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "StudyFlame"
+      ]
+    },
+    {
+      "name": "Env_ChandelierArm_0",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierArm_1",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierArm_2",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierArm_3",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierArm_4",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_ChandelierArm_5",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_LeftBookcase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Env_LeftShelf_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_0_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_0_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_0_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_0_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherCream"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_0_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_0_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_LeftShelf_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_1_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_1_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_1_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_1_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherCream"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_1_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_1_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_LeftShelf_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_2_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_2_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_2_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_2_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherCream"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_2_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_2_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_LeftShelf_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_3_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherRed"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_3_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_3_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherBlue"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_3_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherCream"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_3_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyLeatherPlum"
+      ]
+    },
+    {
+      "name": "Env_LeftBook_3_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_LeftPainting",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_LeftPaintingCanvas",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyCanvasHill"
+      ]
+    },
+    {
+      "name": "Env_RightBanner",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyCurtain"
+      ]
+    },
+    {
+      "name": "Env_RightBannerTrim",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StudyGold"
+      ]
+    },
+    {
+      "name": "Env_RightBannerRod",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "StudyBrass"
+      ]
+    },
+    {
+      "name": "Env_SideChairSeat",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_SideChairBack",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodMid"
+      ]
+    },
+    {
+      "name": "Env_SideChairLeg_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Env_SideChairLeg_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Env_SideChairLeg_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Env_SideChairLeg_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyWoodDark"
+      ]
+    },
+    {
+      "name": "Env_PlantPot",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "StudyWoodLight"
+      ]
+    },
+    {
+      "name": "Env_PlantLeaf_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_PlantLeaf_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_PlantLeaf_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_PlantLeaf_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    },
+    {
+      "name": "Env_PlantLeaf_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "StudyLeatherGreen"
+      ]
+    }
+  ],
+  "totalVertices": 19272,
+  "totalTriangles": 37008,
+  "materials": [
+    "StudyBrass",
+    "StudyCandleWax",
+    "StudyCanvasHill",
+    "StudyCanvasMoon",
+    "StudyCanvasSky",
+    "StudyCurtain",
+    "StudyFlame",
+    "StudyFloor",
+    "StudyGlassNight",
+    "StudyGold",
+    "StudyHalo",
+    "StudyInk",
+    "StudyIron",
+    "StudyLeatherBlue",
+    "StudyLeatherCream",
+    "StudyLeatherGreen",
+    "StudyLeatherPlum",
+    "StudyLeatherRed",
+    "StudyPaper",
+    "StudyPaperAged",
+    "StudyRug",
+    "StudyWallPaper",
+    "StudyWoodDark",
+    "StudyWoodLight",
+    "StudyWoodMid"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

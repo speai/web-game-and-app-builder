@@ -1,0 +1,125 @@
+{
+  "generatedAt": "2026-12-29T15:34:05.338Z",
+  "suite": "pool3d-pwa",
+  "version": "0.21.0",
+  "swVersion": "pool3d-v0.21.0",
+  "cache": {
+    "key": "pool3d-v0.21.0",
+    "entries": 82,
+    "assets": 75
+  },
+  "offlineLoadMs": 369,
+  "offlinePlay": {
+    "play": {
+      "mode": "clear",
+      "theme": "classic",
+      "shotsLeft": 24,
+      "activeBalls": 16,
+      "merged": 82,
+      "ballsVisible": 16,
+      "calls": 173,
+      "triangles": 189787,
+      "texturesBound": 43,
+      "vfit": "ok",
+      "errors": []
+    },
+    "shotSettled": {
+      "shotCount": 1,
+      "shotsLeft": 23,
+      "score": 0,
+      "pocketed": 0,
+      "phase": "playing",
+      "errors": 0
+    },
+    "result": {
+      "score": 2070,
+      "stars": 2,
+      "ballsPocketed": 15
+    },
+    "calls": 89,
+    "triangles": 118251
+  },
+  "shots": [
+    "docs/probes/2026-12-29-pool3d-pwa-offline-menu.png",
+    "docs/probes/2026-12-29-pool3d-pwa-offline-play.png",
+    "docs/probes/2026-12-29-pool3d-pwa-offline-after-shot.png",
+    "docs/probes/2026-12-29-pool3d-pwa-offline-result.png"
+  ],
+  "ok": true,
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw.js VERSION 与版本一致（pool3d-v<ver>）",
+      "ok": true,
+      "detail": "swVersion=pool3d-v0.21.0"
+    },
+    {
+      "id": "dist",
+      "name": "sw-assets.json 非空且含关键资产（8 GLB / 43 贴图 / 3 BGM + 15 SFX / 2 启动屏 / 4 图标）",
+      "ok": true,
+      "detail": "entries=75"
+    },
+    {
+      "id": "sw",
+      "name": "Service Worker 注册成功并接管页面",
+      "ok": true,
+      "detail": "{\"active\":true,\"controller\":true,\"scope\":\"http://127.0.0.1:55883/\"}"
+    },
+    {
+      "id": "sw",
+      "name": "Cache Storage 预缓存完整（缓存名 pool3d-v<ver>、条目 ≥ 80，含壳层 + 构建产物 + 75 项原创资产）",
+      "ok": true,
+      "detail": "{\"key\":\"pool3d-v0.21.0\",\"count\":82,\"probe\":{\"icons/icon-192.png\":true,\"assets/models/table.glb\":true,\"assets/models/env-neon.glb\":true,\"assets/textures/tex-pool3d-royal-floor.jpg\":true,\"assets/textures/ball-9.png\":true,\"assets/audio/bgm-royal.mp3\":true,\"assets/audio/sfx-pocket.mp3\":true,\"assets/ui/splash-landscape.webp\":true}}"
+    },
+    {
+      "id": "sw",
+      "name": "manifest 自检通过（dataset.manifestOk=1）",
+      "ok": true,
+      "detail": "manifestOk=1"
+    },
+    {
+      "id": "online",
+      "name": "联网首开主菜单正常（8 GLB / 43 张贴图绑定 / 取景 ok）、零应用错误",
+      "ok": true,
+      "detail": "tris=185559 calls=142 tex=48 bound=43 vfit=ok errors=0"
+    },
+    {
+      "id": "offline",
+      "name": "断网 reload：Service Worker 接管下仍能启动（主菜单就绪、球房取景 ok、无 i18n 泄漏）",
+      "ok": true,
+      "detail": "loadMs=369 tris=185559 calls=142 controller=true vfit=ok leak=false"
+    },
+    {
+      "id": "offline",
+      "name": "断网游玩：真实点击「开始清台」进入英伦球房（43 贴图绑定 / 静景合批 / 16 球可见 / 取景 ok）",
+      "ok": true,
+      "detail": "merged=82 balls=16 bound=43 calls=173 tris=189787"
+    },
+    {
+      "id": "offline",
+      "name": "离线拖动瞄准 + 提示 + 击球：指针拖动改变瞄准角，提示写入瞄准，击球消耗杆数并完成物理结算",
+      "ok": true,
+      "detail": "{\"aimed\":-1.014,\"shotStarted\":{\"shotCount\":1,\"shotsLeft\":23,\"disabled\":true},\"shotSettled\":{\"shotCount\":1,\"shotsLeft\":23,\"score\":0,\"pocketed\":0,\"phase\":\"playing\",\"errors\":0}}"
+    },
+    {
+      "id": "offline",
+      "name": "离线清台结算：结算弹层弹出、成绩与星数写入本地最佳、ultra 后处理生效",
+      "ok": true,
+      "detail": "score=2070 stars=2 pocketed=15 best={\"stars\":2,\"score\":2070,\"plays\":1} quality=ultra"
+    },
+    {
+      "id": "offline",
+      "name": "离线全程零应用错误、取景 ok",
+      "ok": true,
+      "detail": "{\"appErrors\":[],\"exceptions\":[],\"vfit\":\"ok\"}"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零资源加载失败（离线预期内网络错误除外）",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"loadingFailed\":[],\"logErrors\":[]}"
+    }
+  ]
+}

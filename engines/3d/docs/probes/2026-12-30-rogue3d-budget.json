@@ -1,0 +1,274 @@
+{
+  "generatedAt": "2026-12-30T14:12:47.670Z",
+  "ok": true,
+  "softWarnings": 3,
+  "pending": 0,
+  "checks": [
+    {
+      "name": "JS gzip（入口 chunk 合计）",
+      "actual": 381367,
+      "soft": 1258291.2,
+      "hard": 1677721.6,
+      "status": "pass",
+      "detail": "index+three gzip=0.36 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）",
+      "unit": "bytes",
+      "display": {
+        "name": "JS gzip（入口 chunk 合计）",
+        "status": "PASS",
+        "actual": "0.36 MB",
+        "soft": "1.20 MB",
+        "hard": "1.60 MB",
+        "detail": "index+three gzip=0.36 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）"
+      }
+    },
+    {
+      "name": "首包（html+css+入口 js，gzip）",
+      "actual": 391530,
+      "soft": 2621440,
+      "hard": 3145728,
+      "status": "pass",
+      "detail": "html 2036B + css 8127B + js 381367B",
+      "unit": "bytes",
+      "display": {
+        "name": "首包（html+css+入口 js，gzip）",
+        "status": "PASS",
+        "actual": "0.37 MB",
+        "soft": "2.50 MB",
+        "hard": "3.00 MB",
+        "detail": "html 2036B + css 8127B + js 381367B"
+      }
+    },
+    {
+      "name": "GLB 模型合计",
+      "actual": 3098520,
+      "soft": 3670016,
+      "hard": 7340032,
+      "status": "pass",
+      "detail": "32 个 GLB",
+      "unit": "bytes",
+      "display": {
+        "name": "GLB 模型合计",
+        "status": "PASS",
+        "actual": "2.95 MB",
+        "soft": "3.50 MB",
+        "hard": "7.00 MB",
+        "detail": "32 个 GLB"
+      }
+    },
+    {
+      "name": "贴图合计",
+      "actual": 2210353,
+      "soft": 1572864,
+      "hard": 6291456,
+      "status": "warn",
+      "detail": "12 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）",
+      "unit": "bytes",
+      "display": {
+        "name": "贴图合计",
+        "status": "WARN",
+        "actual": "2.11 MB",
+        "soft": "1.50 MB",
+        "hard": "6.00 MB",
+        "detail": "12 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）"
+      }
+    },
+    {
+      "name": "音频合计",
+      "actual": 2142851,
+      "soft": 2097152,
+      "hard": 3145728,
+      "status": "warn",
+      "detail": "3 首 BGM + 16 个 SFX（程序化合成 mp3）",
+      "unit": "bytes",
+      "display": {
+        "name": "音频合计",
+        "status": "WARN",
+        "actual": "2.04 MB",
+        "soft": "2.00 MB",
+        "hard": "3.00 MB",
+        "detail": "3 首 BGM + 16 个 SFX（程序化合成 mp3）"
+      }
+    },
+    {
+      "name": "UI 图合计（启动屏 + 图标）",
+      "actual": 976549,
+      "soft": 1048576,
+      "hard": 1572864,
+      "status": "pass",
+      "detail": "splash ×2 + icons ×4",
+      "unit": "bytes",
+      "display": {
+        "name": "UI 图合计（启动屏 + 图标）",
+        "status": "PASS",
+        "actual": "0.93 MB",
+        "soft": "1.00 MB",
+        "hard": "1.50 MB",
+        "detail": "splash ×2 + icons ×4"
+      }
+    },
+    {
+      "name": "资产总计",
+      "actual": 8428273,
+      "soft": 10485760,
+      "hard": 15728640,
+      "status": "pass",
+      "detail": "manifest 69 项",
+      "unit": "bytes",
+      "display": {
+        "name": "资产总计",
+        "status": "PASS",
+        "actual": "8.04 MB",
+        "soft": "10.00 MB",
+        "hard": "15.00 MB",
+        "detail": "manifest 69 项"
+      }
+    },
+    {
+      "name": "PWA 套件 zip",
+      "actual": 6636954,
+      "soft": 13631488,
+      "hard": 16777216,
+      "status": "pass",
+      "detail": "examples/rogue3d/rogue3d-0.28.0-web.zip",
+      "unit": "bytes",
+      "display": {
+        "name": "PWA 套件 zip",
+        "status": "PASS",
+        "actual": "6.33 MB",
+        "soft": "13.00 MB",
+        "hard": "16.00 MB",
+        "detail": "examples/rogue3d/rogue3d-0.28.0-web.zip"
+      }
+    },
+    {
+      "name": "单文件 HTML",
+      "actual": 11801627,
+      "soft": 15728640,
+      "hard": 20971520,
+      "status": "pass",
+      "detail": "examples/rogue3d/rogue3d-0.28.0-single.html",
+      "unit": "bytes",
+      "display": {
+        "name": "单文件 HTML",
+        "status": "PASS",
+        "actual": "11.25 MB",
+        "soft": "15.00 MB",
+        "hard": "20.00 MB",
+        "detail": "examples/rogue3d/rogue3d-0.28.0-single.html"
+      }
+    },
+    {
+      "name": "draw calls 峰值",
+      "actual": 585,
+      "soft": 140,
+      "hard": null,
+      "status": "warn",
+      "detail": "探针：docs/probes/2026-12-30-rogue3d-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "draw calls 峰值",
+        "status": "WARN",
+        "actual": "585",
+        "soft": "140",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-30-rogue3d-smoke.json"
+      }
+    },
+    {
+      "name": "三角面峰值",
+      "actual": 162307,
+      "soft": 320000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-30-rogue3d-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "三角面峰值",
+        "status": "PASS",
+        "actual": "162,307",
+        "soft": "320,000",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-30-rogue3d-smoke.json"
+      }
+    },
+    {
+      "name": "显存占用（估算）",
+      "actual": 94,
+      "soft": 256,
+      "hard": null,
+      "status": "pass",
+      "detail": "textures=26 geometries=82（粗估 2.5MB/贴图 + 0.35MB/几何）",
+      "unit": "MB-est",
+      "display": {
+        "name": "显存占用（估算）",
+        "status": "PASS",
+        "actual": "94 MB(est)",
+        "soft": "256",
+        "hard": "n/a",
+        "detail": "textures=26 geometries=82（粗估 2.5MB/贴图 + 0.35MB/几何）"
+      }
+    },
+    {
+      "name": "加载耗时（navigate → ready）",
+      "actual": 1176,
+      "soft": 5000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-30-rogue3d-smoke.json",
+      "unit": "ms",
+      "display": {
+        "name": "加载耗时（navigate → ready）",
+        "status": "PASS",
+        "actual": "1176 ms",
+        "soft": "5000 ms",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-30-rogue3d-smoke.json"
+      }
+    }
+  ],
+  "build": {
+    "entryJs": [
+      {
+        "file": "assets/index-Ck6Dm9ut.js",
+        "bytes": 586777,
+        "gzip": 230396
+      },
+      {
+        "file": "assets/three-CkqPOpBw.js",
+        "bytes": 598594,
+        "gzip": 149299
+      },
+      {
+        "file": "game-config.js",
+        "bytes": 226,
+        "gzip": 242
+      },
+      {
+        "file": "sw.js",
+        "bytes": 3291,
+        "gzip": 1430
+      }
+    ],
+    "lazyJs": [
+      {
+        "file": "assets/basis_transcoder-o4Hde_L7.js",
+        "bytes": 57529,
+        "gzip": 15169
+      }
+    ],
+    "cssBytes": 35518,
+    "cssGzip": 8127,
+    "htmlBytes": 4892,
+    "htmlGzip": 2036,
+    "distTotalBytes": 10249316,
+    "pwaZip": {
+      "file": "examples/rogue3d/rogue3d-0.28.0-web.zip",
+      "bytes": 6636954
+    },
+    "singleHtml": {
+      "file": "examples/rogue3d/rogue3d-0.28.0-single.html",
+      "bytes": 11801627
+    }
+  },
+  "probe": "docs/probes/2026-12-30-rogue3d-smoke.json"
+}

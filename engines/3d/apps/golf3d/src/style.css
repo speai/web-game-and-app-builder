@@ -1,0 +1,1574 @@
+/* 迷你高尔夫（golf3d）样式：旗舰级移动端 App 感。
+ * 布局：3D 球场铺满；菜单页 3D 球道在品牌与底部卡组之间（横屏为左景右卡）；
+ * 游玩时顶栏（安全区）+ 底部控制台，均不遮挡球道（相机按 safe 区取景）。 */
+
+:root {
+  --golf-ink: #f6efe0;
+  --golf-dim: rgba(246, 239, 224, 0.72);
+  --golf-line: rgba(255, 255, 255, 0.14);
+  --golf-gold: #ffd166;
+  --golf-warn: #ffb15c;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #07140c;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+#app.game-root {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  color: var(--golf-ink);
+  font-family: 'PingFang SC', 'HarmonyOS Sans SC', 'Noto Sans SC', 'Microsoft YaHei UI', system-ui, -apple-system, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  /* 主题变量：花园（暖金 + 草绿） */
+  --golf-accent: #ffd166;
+  --golf-accent-2: #5fd68e;
+  --golf-accent-ink: #12210f;
+  --golf-glow: rgba(255, 209, 102, 0.45);
+  --golf-tint: rgba(255, 209, 102, 0.18);
+  --golf-glass: rgba(6, 20, 12, 0.62);
+  --golf-glass-strong: rgba(5, 16, 10, 0.93);
+}
+
+#app[data-theme='island'] {
+  --golf-accent: #ffd166;
+  --golf-accent-2: #2fd6c9;
+  --golf-accent-ink: #0a2220;
+  --golf-glow: rgba(47, 214, 201, 0.42);
+  --golf-tint: rgba(47, 214, 201, 0.18);
+}
+
+#app[data-theme='space'] {
+  --golf-accent: #56e6ff;
+  --golf-accent-2: #c05bff;
+  --golf-accent-ink: #04121c;
+  --golf-glow: rgba(86, 230, 255, 0.45);
+  --golf-tint: rgba(86, 230, 255, 0.16);
+  --golf-glass: rgba(7, 8, 28, 0.64);
+  --golf-glass-strong: rgba(5, 6, 22, 0.93);
+}
+
+.game-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 0;
+  outline: none;
+}
+
+#stage {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  touch-action: none;
+}
+
+#app[data-phase='playing'] #stage {
+  pointer-events: auto;
+  cursor: crosshair;
+}
+
+#ui {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.golf-ui {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.golf-menu-layer,
+.golf-hud-layer,
+.golf-modal-layer,
+.golf-toast-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.golf-menu-layer[data-show='0'],
+.golf-hud-layer[data-show='0'] {
+  display: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* 主菜单                                                              */
+/* ------------------------------------------------------------------ */
+
+.golf-menu {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 70% at 50% 0%, rgba(0, 0, 0, 0.38) 0%, rgba(0, 0, 0, 0) 40%),
+    linear-gradient(180deg, rgba(3, 10, 6, 0.66) 0%, rgba(3, 10, 6, 0.06) 28%, rgba(3, 10, 6, 0.02) 46%, rgba(3, 10, 6, 0.52) 66%, rgba(3, 10, 6, 0.88) 100%);
+}
+
+.golf-menu-inner {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  padding: calc(var(--safe-top) + 14px) 14px calc(var(--safe-bottom) + 12px);
+}
+
+.golf-brand {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.golf-kicker {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--golf-accent);
+  text-shadow: 0 0 14px var(--golf-glow);
+}
+
+.golf-title {
+  margin: 0;
+  font-size: clamp(30px, 8.4vw, 40px);
+  line-height: 1.08;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  color: #fffaf0;
+  text-shadow: 0 4px 22px rgba(0, 0, 0, 0.55), 0 0 28px var(--golf-glow);
+}
+
+.golf-sub {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.36em;
+  color: rgba(255, 244, 224, 0.86);
+  text-transform: uppercase;
+}
+
+.golf-tagline {
+  font-size: 11.5px;
+  color: var(--golf-dim);
+  letter-spacing: 0.08em;
+  margin-top: 2px;
+}
+
+.golf-menu-deck {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.golf-world-label {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--golf-dim);
+  padding-left: 4px;
+}
+
+.golf-world-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.golf-world-pill {
+  position: relative;
+  height: 76px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(8, 22, 14, 0.66);
+  overflow: hidden;
+  padding: 0;
+  cursor: pointer;
+  color: var(--golf-ink);
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.golf-world-pill::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.04) 0%, rgba(0, 0, 0, 0.1) 42%, rgba(3, 10, 6, 0.88) 100%);
+}
+
+.golf-world-thumb {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.35s ease;
+}
+
+.golf-world-pill:active .golf-world-thumb {
+  transform: scale(1.06);
+}
+
+.golf-world-text {
+  position: absolute;
+  left: 9px;
+  right: 8px;
+  bottom: 7px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  text-align: left;
+}
+
+.golf-world-name {
+  font-size: 13.5px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.golf-world-en {
+  font-size: 8.5px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: rgba(255, 246, 228, 0.78);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7);
+}
+
+.golf-world-pill.is-active {
+  border-color: var(--golf-accent);
+  box-shadow: 0 0 0 1px var(--golf-accent) inset, 0 8px 22px var(--golf-tint), 0 0 18px var(--golf-glow);
+}
+
+.golf-world-pill.is-active .golf-world-name {
+  color: var(--golf-accent);
+}
+
+.golf-cta-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.golf-cta {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 20px;
+  padding: 11px 13px;
+  background: rgba(6, 18, 12, 0.7);
+  color: var(--golf-ink);
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.14s ease, filter 0.14s ease;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.golf-cta:active {
+  transform: scale(0.98);
+}
+
+.golf-cta-primary {
+  background: linear-gradient(135deg, #ffe08a 0%, #ffd166 42%, var(--golf-accent-2) 100%);
+  color: var(--golf-accent-ink);
+  border: none;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35), 0 0 26px var(--golf-glow);
+  min-height: 66px;
+}
+
+.golf-cta-primary .golf-cta-ico {
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  background: rgba(8, 24, 12, 0.16);
+  display: grid;
+  place-items: center;
+  color: var(--golf-accent-ink);
+}
+
+.golf-cta-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.golf-cta-title {
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+}
+
+.golf-cta-sub {
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 0.82;
+  line-height: 1.3;
+}
+
+.golf-cta-primary .golf-cta-sub {
+  opacity: 0.78;
+}
+
+.golf-cta-meta {
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  font-size: 10px;
+  font-weight: 700;
+  text-align: right;
+  max-width: 42%;
+  line-height: 1.3;
+}
+
+.golf-cta-hint {
+  opacity: 0.72;
+}
+
+.golf-cta-chev {
+  font-size: 24px;
+  line-height: 1;
+  opacity: 0.7;
+  margin-left: 2px;
+}
+
+.golf-cta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.golf-cta-soft {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  padding: 10px 12px;
+  min-height: 66px;
+  border-radius: 18px;
+  justify-content: center;
+}
+
+.golf-cta-soft .golf-cta-title {
+  font-size: 15px;
+}
+
+.golf-cta-soft .golf-cta-sub {
+  font-size: 10.5px;
+  color: var(--golf-dim);
+  opacity: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.golf-stars {
+  display: inline-flex;
+  gap: 3px;
+  vertical-align: middle;
+}
+
+.golf-star {
+  display: inline-flex;
+  color: rgba(255, 255, 255, 0.18);
+}
+
+.golf-star svg {
+  fill: currentColor;
+  width: 22px;
+  height: 22px;
+}
+
+.golf-star.is-on {
+  color: var(--golf-accent);
+  filter: drop-shadow(0 0 6px var(--golf-glow));
+}
+
+.golf-stars-sm .golf-star svg {
+  width: 13px;
+  height: 13px;
+}
+
+.golf-cta-primary .golf-star {
+  color: rgba(18, 33, 15, 0.25);
+}
+
+.golf-cta-primary .golf-star.is-on {
+  color: #1d3a18;
+  filter: none;
+}
+
+.golf-menu-links {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+
+.golf-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 44px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(6, 18, 12, 0.6);
+  color: var(--golf-dim);
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.golf-link-btn:active {
+  transform: scale(0.96);
+  color: var(--golf-ink);
+}
+
+/* 横屏：左景右卡 */
+@media (orientation: landscape) {
+  .golf-menu {
+    background:
+      radial-gradient(90% 80% at 10% 0%, rgba(0, 0, 0, 0.34) 0%, rgba(0, 0, 0, 0) 46%),
+      linear-gradient(90deg, rgba(3, 10, 6, 0.5) 0%, rgba(3, 10, 6, 0) 38%, rgba(3, 10, 6, 0.66) 72%, rgba(3, 10, 6, 0.86) 100%);
+  }
+
+  .golf-menu-inner {
+    max-width: 1080px;
+    display: grid;
+    grid-template-columns: 1fr min(360px, 46vw);
+    align-items: center;
+    gap: 18px;
+    padding: calc(var(--safe-top) + 10px) calc(var(--safe-right) + 18px) calc(var(--safe-bottom) + 10px) calc(var(--safe-left) + 22px);
+  }
+
+  .golf-brand {
+    text-align: left;
+    align-items: flex-start;
+    padding-left: 4px;
+  }
+
+  .golf-title {
+    font-size: clamp(34px, 6.6vh, 46px);
+  }
+
+  .golf-menu-deck {
+    gap: 7px;
+  }
+
+  .golf-world-pill {
+    height: 64px;
+  }
+
+  .golf-cta-primary {
+    min-height: 58px;
+    padding: 9px 12px;
+  }
+
+  .golf-cta-soft {
+    min-height: 58px;
+  }
+}
+
+/* 矮横屏（手机横握）：压缩卡组高度 */
+@media (orientation: landscape) and (max-height: 460px) {
+  .golf-world-label {
+    display: none;
+  }
+
+  .golf-world-pill {
+    height: 52px;
+  }
+
+  .golf-world-en {
+    display: none;
+  }
+
+  .golf-cta-primary {
+    min-height: 52px;
+    padding: 8px 11px;
+  }
+
+  .golf-cta-ico {
+    flex-basis: 36px !important;
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  .golf-cta-primary .golf-cta-title {
+    font-size: 16px;
+  }
+
+  .golf-cta-soft {
+    min-height: 50px;
+    padding: 7px 10px;
+  }
+
+  .golf-cta-soft .golf-cta-sub {
+    -webkit-line-clamp: 1;
+  }
+
+  .golf-link-btn {
+    height: 44px;
+    padding: 0 10px;
+  }
+}
+
+/* 窄横屏（如 480×320 旧机横握）：左标题收窄、右卡加宽并隐藏 CTA 右侧说明，避免主 CTA 被挤成多行 */
+@media (orientation: landscape) and (max-width: 620px) {
+  .golf-menu-inner {
+    grid-template-columns: minmax(0, 1fr) min(250px, 54vw);
+    gap: 10px;
+    padding-left: calc(var(--safe-left) + 14px);
+    padding-right: calc(var(--safe-right) + 12px);
+  }
+
+  .golf-brand {
+    padding-left: 0;
+  }
+
+  .golf-kicker {
+    font-size: 9px;
+    letter-spacing: 0.14em;
+  }
+
+  .golf-title {
+    font-size: 26px;
+    letter-spacing: 0.02em;
+  }
+
+  .golf-sub {
+    font-size: 9.5px;
+    letter-spacing: 0.2em;
+  }
+
+  .golf-tagline {
+    font-size: 10px;
+  }
+
+  .golf-cta {
+    gap: 8px;
+    padding: 8px 10px;
+  }
+
+  .golf-cta-meta,
+  .golf-cta-chev {
+    display: none;
+  }
+
+  .golf-cta-primary .golf-cta-title {
+    font-size: 16px;
+  }
+
+  .golf-cta-primary .golf-cta-sub {
+    font-size: 10px;
+  }
+
+  .golf-world-pill {
+    height: 48px;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* HUD                                                                 */
+/* ------------------------------------------------------------------ */
+
+.golf-hud {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: calc(var(--safe-top) + 8px) 12px calc(var(--safe-bottom) + 10px);
+  pointer-events: none;
+}
+
+.golf-hud-head {
+  pointer-events: none;
+}
+
+.golf-hud-top,
+.golf-hud-bottom {
+  pointer-events: auto;
+}
+
+.golf-hud-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.golf-icon-btn {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: var(--golf-glass);
+  color: var(--golf-ink);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.golf-icon-btn:active {
+  transform: scale(0.94);
+}
+
+.golf-hud-center {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+  padding-top: 1px;
+}
+
+.golf-hud-holeline {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--golf-accent);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.golf-hud-world {
+  color: var(--golf-dim);
+  margin-left: 4px;
+}
+
+.golf-hud-name {
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  color: #fffaef;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.golf-hud-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.golf-strokes-box {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+  line-height: 1;
+}
+
+.golf-strokes-v {
+  font-size: 30px;
+  font-weight: 900;
+  color: var(--golf-accent);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55), 0 0 16px var(--golf-glow);
+  font-variant-numeric: tabular-nums;
+}
+
+.golf-strokes-l {
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--golf-dim);
+}
+
+.golf-hud-chips {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.golf-chip {
+  font-size: 10px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--golf-glass);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--golf-ink);
+  white-space: nowrap;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  font-variant-numeric: tabular-nums;
+}
+
+.golf-hud-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+  pointer-events: none;
+}
+
+.golf-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--golf-glass);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--golf-ink);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  font-variant-numeric: tabular-nums;
+}
+
+.golf-tag-wind.is-dim {
+  opacity: 0.6;
+}
+
+.golf-wind-arrow {
+  display: inline-block;
+  font-size: 9px;
+  line-height: 1;
+  color: var(--golf-accent);
+  transition: transform 0.25s ease;
+}
+
+.golf-tag-sand {
+  background: #e2b45f;
+  border-color: transparent;
+  color: #2a1c05;
+}
+
+.golf-hud-bottom {
+  align-self: center;
+  width: 100%;
+  max-width: 560px;
+  background: var(--golf-glass);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 22px;
+  padding: 8px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+}
+
+.golf-status-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 22px;
+  padding: 0 4px;
+}
+
+.golf-status {
+  flex: 1;
+  min-width: 0;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--golf-dim);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.golf-next-btn {
+  margin-left: auto;
+  padding: 5px 16px;
+  height: 32px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #ffe08a, var(--golf-accent-2));
+  color: var(--golf-accent-ink);
+  font-size: 12.5px;
+  font-weight: 900;
+  cursor: pointer;
+  animation: golfPulse 1.4s ease-in-out infinite;
+}
+
+.golf-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.golf-ctrl-btn {
+  flex: 0 0 46px;
+  width: 46px;
+  height: 54px;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--golf-ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.golf-ctrl-btn:active {
+  transform: scale(0.94);
+}
+
+.golf-ctrl-btn:disabled {
+  opacity: 0.36;
+  cursor: default;
+}
+
+.golf-ctrl-btn.is-on {
+  background: var(--golf-tint);
+  border-color: var(--golf-accent);
+  color: var(--golf-accent);
+}
+
+.golf-ctrl-ico {
+  display: grid;
+  place-items: center;
+  line-height: 0;
+}
+
+.golf-ctrl-txt {
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.golf-power-wrap {
+  flex: 1;
+  min-width: 0;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 8px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.golf-power {
+  -webkit-appearance: none;
+  appearance: none;
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.golf-power:disabled {
+  opacity: 0.5;
+}
+
+.golf-power::-webkit-slider-runnable-track {
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    var(--golf-accent) 0%,
+    var(--golf-accent-2) var(--p, 55%),
+    rgba(255, 255, 255, 0.16) var(--p, 55%),
+    rgba(255, 255, 255, 0.16) 100%
+  );
+}
+
+.golf-power::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  margin-top: -7px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff 0%, #ffe7a6 55%, #d8a43c 100%);
+  border: 2px solid rgba(0, 0, 0, 0.28);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.golf-power::-moz-range-track {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.golf-power::-moz-range-progress {
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--golf-accent), var(--golf-accent-2));
+}
+
+.golf-power::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff 0%, #ffe7a6 55%, #d8a43c 100%);
+  border: 2px solid rgba(0, 0, 0, 0.28);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.golf-power-val {
+  flex: 0 0 32px;
+  text-align: right;
+  font-size: 10.5px;
+  font-weight: 800;
+  color: var(--golf-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.golf-shoot-btn {
+  flex: 0 0 80px;
+  height: 54px;
+  border-radius: 17px;
+  border: none;
+  background: linear-gradient(135deg, #ffe08a 0%, var(--golf-accent) 45%, var(--golf-accent-2) 100%);
+  color: var(--golf-accent-ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 14.5px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  box-shadow: 0 6px 18px var(--golf-glow);
+  transition: transform 0.12s ease, filter 0.15s ease;
+}
+
+.golf-shoot-btn:active {
+  transform: scale(0.95);
+}
+
+.golf-shoot-btn:disabled {
+  filter: grayscale(0.55) brightness(0.7);
+  opacity: 0.6;
+  box-shadow: none;
+  cursor: default;
+}
+
+.golf-shoot-btn.is-ready {
+  animation: golfGlow 2.2s ease-in-out infinite;
+}
+
+@media (min-width: 430px) {
+  .golf-ctrl-btn {
+    flex-basis: 56px;
+    width: 56px;
+    font-size: 10.5px;
+  }
+
+  .golf-shoot-btn {
+    flex-basis: 96px;
+    font-size: 16px;
+  }
+
+  .golf-power-wrap {
+    padding: 0 12px;
+  }
+}
+
+/* 横屏游玩：控制台改为单行（状态 + 控件） */
+@media (orientation: landscape) and (max-height: 560px) {
+  .golf-hud {
+    padding: calc(var(--safe-top) + 6px) calc(var(--safe-right) + 14px) calc(var(--safe-bottom) + 8px) calc(var(--safe-left) + 14px);
+  }
+
+  .golf-hud-bottom {
+    max-width: 760px;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 10px;
+  }
+
+  .golf-status-row {
+    flex: 0 0 26%;
+    min-width: 96px;
+    max-width: 220px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    min-height: 0;
+  }
+
+  .golf-status {
+    width: 100%;
+    white-space: normal;
+    line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .golf-controls {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .golf-hud-tags {
+    margin-top: 4px;
+  }
+}
+
+/* 窄横屏游玩（≤600）：按钮改为 44px 宽、缩短间距，把力度条留给滑块本身 */
+@media (orientation: landscape) and (max-height: 560px) and (max-width: 600px) {
+  .golf-controls {
+    gap: 4px;
+  }
+
+  .golf-ctrl-btn {
+    flex-basis: 44px;
+    width: 44px;
+    height: 52px;
+    font-size: 9px;
+  }
+
+  .golf-shoot-btn {
+    flex-basis: 74px;
+    height: 52px;
+    font-size: 14px;
+  }
+
+  .golf-power-wrap {
+    height: 52px;
+    padding: 0 6px;
+    gap: 4px;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* 弹层                                                                */
+/* ------------------------------------------------------------------ */
+
+.golf-modal-layer {
+  z-index: 5;
+}
+
+.golf-modal-layer[data-open='1'] {
+  pointer-events: auto;
+}
+
+.golf-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(2, 8, 5, 0.62);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  animation: golfFade 0.2s ease;
+}
+
+.golf-modal {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(92vw, 400px);
+  max-height: 86vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  background: linear-gradient(180deg, rgba(16, 36, 24, 0.97) 0%, rgba(7, 18, 12, 0.98) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 26px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.62), 0 0 0 1px rgba(0, 0, 0, 0.3);
+  padding: 20px 18px;
+  animation: golfPop 0.22s cubic-bezier(0.2, 0.9, 0.3, 1.1);
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+}
+
+#app[data-theme='space'] .golf-modal {
+  background: linear-gradient(180deg, rgba(14, 16, 46, 0.97) 0%, rgba(6, 7, 24, 0.98) 100%);
+}
+
+.golf-sheet-kicker {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--golf-accent);
+  text-align: center;
+}
+
+.golf-sheet-title {
+  margin: 2px 0 4px;
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  color: #fffaf0;
+}
+
+.golf-sheet-kicker + .golf-sheet-title,
+.golf-sheet-sub {
+  text-align: center;
+}
+
+.golf-sheet-sub {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--golf-dim);
+  line-height: 1.5;
+}
+
+.golf-sheet-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.golf-sheet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.golf-sheet-head .golf-sheet-title {
+  margin: 0;
+}
+
+.golf-modal-x {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--golf-ink);
+  font-size: 14px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.golf-btn {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 16px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--golf-ink);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.15s ease;
+}
+
+.golf-btn:active {
+  transform: scale(0.97);
+}
+
+.golf-btn-primary {
+  background: linear-gradient(135deg, #ffe08a 0%, var(--golf-accent) 45%, var(--golf-accent-2) 100%);
+  color: var(--golf-accent-ink);
+  border: none;
+  box-shadow: 0 8px 22px var(--golf-glow);
+}
+
+.golf-btn-ghost {
+  background: transparent;
+  color: var(--golf-dim);
+}
+
+/* 结算 */
+.golf-modal-result {
+  width: min(92vw, 384px);
+  text-align: center;
+  padding: 22px 18px 18px;
+}
+
+.golf-result-kicker {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--golf-accent);
+}
+
+.golf-result-starwrap {
+  margin-top: 8px;
+  min-height: 36px;
+  display: flex;
+  justify-content: center;
+}
+
+.golf-result-starwrap .golf-star svg {
+  width: 32px;
+  height: 32px;
+}
+
+.golf-result-title {
+  margin: 4px 0 2px;
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  color: #fffaf0;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.5);
+}
+
+.golf-result-best {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 4px 13px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ffe08a, var(--golf-accent-2));
+  color: var(--golf-accent-ink);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  box-shadow: 0 4px 14px var(--golf-glow);
+}
+
+.golf-result-score {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  margin-top: 10px;
+}
+
+.golf-result-score-v {
+  font-size: 46px;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--golf-accent);
+  text-shadow: 0 0 22px var(--golf-glow);
+  font-variant-numeric: tabular-nums;
+}
+
+.golf-result-score-l {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--golf-dim);
+}
+
+.golf-result-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 14px 0 4px;
+}
+
+.golf-res-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 9px 11px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: left;
+}
+
+.golf-res-k {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--golf-dim);
+}
+
+.golf-res-v {
+  font-size: 16px;
+  font-weight: 900;
+  color: #fffaf0;
+  font-variant-numeric: tabular-nums;
+  word-break: break-all;
+}
+
+.golf-result-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+/* 设置 */
+.golf-set-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.golf-set-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.golf-set-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--golf-dim);
+  padding-left: 2px;
+}
+
+.golf-seg {
+  display: flex;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.golf-seg-btn {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  border-radius: 11px;
+  border: none;
+  background: transparent;
+  color: var(--golf-dim);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  padding: 0 4px;
+}
+
+.golf-seg-btn.is-on {
+  background: linear-gradient(135deg, #ffe08a 0%, var(--golf-accent) 50%, var(--golf-accent-2) 100%);
+  color: var(--golf-accent-ink);
+  font-weight: 900;
+  box-shadow: 0 3px 10px var(--golf-glow);
+}
+
+.golf-set-note {
+  margin: 12px 0 0;
+  font-size: 10.5px;
+  color: rgba(246, 239, 224, 0.5);
+  text-align: center;
+}
+
+/* 玩法 / 版权 */
+.golf-howto-list {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.golf-howto-item {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.golf-howto-n {
+  flex: 0 0 26px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffe08a, var(--golf-accent-2));
+  color: var(--golf-accent-ink);
+  font-size: 12.5px;
+  font-weight: 900;
+  display: grid;
+  place-items: center;
+  margin-top: 1px;
+}
+
+.golf-howto-t {
+  font-size: 14px;
+  font-weight: 900;
+  color: #fffaf0;
+}
+
+.golf-howto-d {
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--golf-dim);
+}
+
+.golf-credits-body p {
+  margin: 0 0 8px;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--golf-dim);
+}
+
+/* Toast */
+.golf-toast-layer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(var(--safe-top) + 118px);
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 0 12px;
+  pointer-events: none;
+}
+
+.golf-toast {
+  max-width: 88vw;
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 800;
+  text-align: center;
+  color: var(--golf-ink);
+  background: rgba(6, 18, 12, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+  animation: golfToastIn 0.22s ease;
+  transition: opacity 0.24s ease, transform 0.24s ease;
+}
+
+.golf-toast-good {
+  border-color: var(--golf-accent);
+  color: #fff5d8;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45), 0 0 18px var(--golf-glow);
+}
+
+.golf-toast-warn {
+  border-color: var(--golf-warn);
+  color: #ffe3c2;
+}
+
+.golf-toast.is-out {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+/* ------------------------------------------------------------------ */
+/* 动效                                                                */
+/* ------------------------------------------------------------------ */
+
+@keyframes golfFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes golfPop {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -47%) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes golfToastIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes golfPulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes golfGlow {
+  0%,
+  100% {
+    box-shadow: 0 6px 18px var(--golf-glow);
+  }
+  50% {
+    box-shadow: 0 6px 26px var(--golf-glow), 0 0 0 3px var(--golf-tint);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .golf-next-btn,
+  .golf-shoot-btn.is-ready {
+    animation: none;
+  }
+
+  .golf-modal,
+  .golf-toast,
+  .golf-modal-backdrop {
+    animation: none;
+  }
+}

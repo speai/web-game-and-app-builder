@@ -1,0 +1,111 @@
+{
+  "source": "assets-src/bowling/audio/synth_audio.py (numpy 合成 + ffmpeg libmp3lame 128k)",
+  "license": "CC0-1.0",
+  "sampleRate": 44100,
+  "bgm": {
+    "bgm-neon-strike": {
+      "file": "bgm-neon-strike.mp3",
+      "bytes": 344023,
+      "seconds": 21.43,
+      "rms": 0.114,
+      "peak": 0.913
+    },
+    "bgm-wood-lounge": {
+      "file": "bgm-wood-lounge.mp3",
+      "bytes": 376624,
+      "seconds": 23.48,
+      "rms": 0.168,
+      "peak": 0.423
+    },
+    "bgm-space-orbit": {
+      "file": "bgm-space-orbit.mp3",
+      "bytes": 366593,
+      "seconds": 22.86,
+      "rms": 0.1429,
+      "peak": 0.443
+    }
+  },
+  "sfx": {
+    "ui-tap": {
+      "file": "sfx-ui-tap.mp3",
+      "bytes": 2132,
+      "seconds": 0.07
+    },
+    "ui-confirm": {
+      "file": "sfx-ui-confirm.mp3",
+      "bytes": 5058,
+      "seconds": 0.26
+    },
+    "ui-cancel": {
+      "file": "sfx-ui-cancel.mp3",
+      "bytes": 4222,
+      "seconds": 0.2
+    },
+    "ui-toggle": {
+      "file": "sfx-ui-toggle.mp3",
+      "bytes": 2968,
+      "seconds": 0.11
+    },
+    "ui-error": {
+      "file": "sfx-ui-error.mp3",
+      "bytes": 4222,
+      "seconds": 0.2
+    },
+    "ui-countdown": {
+      "file": "sfx-ui-countdown.mp3",
+      "bytes": 2550,
+      "seconds": 0.1
+    },
+    "ui-go": {
+      "file": "sfx-ui-go.mp3",
+      "bytes": 4640,
+      "seconds": 0.22
+    },
+    "ui-win": {
+      "file": "sfx-ui-win.mp3",
+      "bytes": 9238,
+      "seconds": 0.5
+    },
+    "ui-lose": {
+      "file": "sfx-ui-lose.mp3",
+      "bytes": 5894,
+      "seconds": 0.3
+    },
+    "game-roll": {
+      "file": "sfx-game-roll.mp3",
+      "bytes": 31390,
+      "seconds": 1.9
+    },
+    "game-pin": {
+      "file": "sfx-game-pin.mp3",
+      "bytes": 6730,
+      "seconds": 0.34
+    },
+    "game-strike": {
+      "file": "sfx-game-strike.mp3",
+      "bytes": 9238,
+      "seconds": 0.5
+    },
+    "game-spare": {
+      "file": "sfx-game-spare.mp3",
+      "bytes": 6730,
+      "seconds": 0.35
+    },
+    "game-gutter": {
+      "file": "sfx-game-gutter.mp3",
+      "bytes": 8402,
+      "seconds": 0.45
+    },
+    "game-combo": {
+      "file": "sfx-game-combo.mp3",
+      "bytes": 10074,
+      "seconds": 0.55
+    },
+    "game-finish": {
+      "file": "sfx-game-finish.mp3",
+      "bytes": 18851,
+      "seconds": 1.1
+    }
+  },
+  "totalBytes": 1219579
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "1a5865a8-f8d2-45bb-ae52-464bda847a5a",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6251,
+  "promptText": "手机游戏应用图标设计：近距离特写一张精致奢华的绿色台呢台球桌，三角框里整齐摆满色彩鲜艳光亮的号码台球，前方一颗洁白母球与一根抛光木质球杆指向球堆，桌面有清漆高光与柔和倒影，上方暖金色吊灯光晕，背景是深色英式台球俱乐部虚化光影，3D 写实渲染旗舰手游图标质感，中心构图，色彩饱满，立体光影，干净醒目，无文字。",
+  "overrides": {
+    "5": {
+      "text": "手机游戏应用图标设计：近距离特写一张精致奢华的绿色台呢台球桌，三角框里整齐摆满色彩鲜艳光亮的号码台球，前方一颗洁白母球与一根抛光木质球杆指向球堆，桌面有清漆高光与柔和倒影，上方暖金色吊灯光晕，背景是深色英式台球俱乐部虚化光影，3D 写实渲染旗舰手游图标质感，中心构图，色彩饱满，立体光影，干净醒目，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 6251
+    },
+    "10": {
+      "filename_prefix": "games3d/pool3d/icon-master"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "icon-master_00001_.png",
+    "subfolder": "games3d\\pool3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\selected\\icon-master.png",
+  "bytes": 1159093,
+  "queueWaitAndRunMs": 4093,
+  "polls": 5,
+  "totalMs": 4142,
+  "wallMs": 4204,
+  "statsFile": null
+}

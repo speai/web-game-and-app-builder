@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "d1c93204-8ec7-40cc-9493-e34a8e52ce4d",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3611,
+  "promptText": "手机游戏应用图标，居中构图：一只圆润可爱的奶白木头发条机器人，戴青绿针织帽、系橘色围巾、两只发光的青色圆眼，正把一只带金色包角的木箱推上一块发光的金色圆形目标垫，脚下是暖木地板，背景是温暖的炉火木屋微缩房间，柔和暖光与金色光粒，圆润 3D 皮克斯风格渲染，干净无文字，高级 3D 休闲解谜游戏图标，纯白外底尽量少。",
+  "overrides": {
+    "5": {
+      "text": "手机游戏应用图标，居中构图：一只圆润可爱的奶白木头发条机器人，戴青绿针织帽、系橘色围巾、两只发光的青色圆眼，正把一只带金色包角的木箱推上一块发光的金色圆形目标垫，脚下是暖木地板，背景是温暖的炉火木屋微缩房间，柔和暖光与金色光粒，圆润 3D 皮克斯风格渲染，干净无文字，高级 3D 休闲解谜游戏图标，纯白外底尽量少。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3611
+    },
+    "10": {
+      "filename_prefix": "games3d/sokoban3d/icon-master"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "icon-master_00001_.png",
+    "subfolder": "games3d\\sokoban3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\selected\\icon-master.png",
+  "bytes": 887040,
+  "queueWaitAndRunMs": 4090,
+  "polls": 5,
+  "totalMs": 4146,
+  "wallMs": 4205,
+  "statsFile": null
+}

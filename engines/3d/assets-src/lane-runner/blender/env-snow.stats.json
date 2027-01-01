@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\blender\\env-snow.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\lane-runner\\public\\assets\\models\\env-snow.glb",
+  "bytes": 249704,
+  "elapsedMs": 680.0,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "EnvSnow",
+      "vertices": 1974,
+      "triangles": 3388,
+      "materials": [
+        "SnowRoad",
+        "SnowGround",
+        "SnowCurb",
+        "SnowStrip",
+        "SnowDash",
+        "SnowCap",
+        "SnowBark",
+        "SnowPine",
+        "SnowIce",
+        "SnowIceDark",
+        "SnowAurora",
+        "SnowFlagOrange",
+        "SnowFlagPurple"
+      ]
+    }
+  ],
+  "totalVertices": 1974,
+  "totalTriangles": 3388,
+  "materials": [
+    "SnowAurora",
+    "SnowBark",
+    "SnowCap",
+    "SnowCurb",
+    "SnowDash",
+    "SnowFlagOrange",
+    "SnowFlagPurple",
+    "SnowGround",
+    "SnowIce",
+    "SnowIceDark",
+    "SnowPine",
+    "SnowRoad",
+    "SnowStrip"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

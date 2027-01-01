@@ -1,0 +1,331 @@
+{
+  "generatedAt": "2026-12-29T04:05:13.570Z",
+  "suite": "whack3d-smoke",
+  "version": "0.17.1",
+  "browser": "Edg/159.0.4402.78",
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "dpr": 2
+  },
+  "loadMs": 1311,
+  "ok": true,
+  "passed": 31,
+  "total": 31,
+  "stage": {
+    "quality": "ultra",
+    "calls": 105,
+    "triangles": 34911,
+    "geometries": 70,
+    "textures": 87,
+    "postfx": true,
+    "flags": {
+      "ssao": true,
+      "bloom": true,
+      "smaa": true
+    },
+    "dpr": 2
+  },
+  "frame": {
+    "ok": true,
+    "safe": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 844
+    },
+    "box": {
+      "minX": 21.038711464205527,
+      "minY": 263.42092988125864,
+      "maxX": 368.9612885357945,
+      "maxY": 578.3468257084653
+    },
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "distance": 32.15931140924524
+  },
+  "scene": {
+    "holes": 9,
+    "skinnedMeshes": 63,
+    "bones": 42,
+    "clipNames": [
+      "hit",
+      "idle",
+      "pop"
+    ]
+  },
+  "quality": {
+    "ultra": {
+      "dataset": "ultra",
+      "quality": "ultra",
+      "dpr": 2,
+      "postfx": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "passes": 7,
+      "calls": 105,
+      "triangles": 34911
+    },
+    "high": {
+      "dataset": "high",
+      "quality": "high",
+      "dpr": 1.5,
+      "postfx": true,
+      "flags": {
+        "ssao": false,
+        "bloom": true,
+        "smaa": true
+      },
+      "passes": 7,
+      "calls": 104,
+      "triangles": 34910
+    },
+    "smooth": {
+      "dataset": "smooth",
+      "quality": "smooth",
+      "dpr": 1,
+      "postfx": false,
+      "flags": {
+        "ssao": false,
+        "bloom": false,
+        "smaa": false
+      },
+      "passes": 0,
+      "calls": 76,
+      "triangles": 30440
+    }
+  },
+  "themes": [
+    {
+      "theme": 0,
+      "sceneTheme": 0,
+      "themeMix": 1,
+      "calls": 106,
+      "triangles": 35551,
+      "ok": true
+    },
+    {
+      "theme": 1,
+      "sceneTheme": 1,
+      "themeMix": 1,
+      "calls": 107,
+      "triangles": 31039,
+      "ok": true
+    },
+    {
+      "theme": 2,
+      "sceneTheme": 2,
+      "themeMix": 1,
+      "calls": 104,
+      "triangles": 29675,
+      "ok": true
+    }
+  ],
+  "shots": [
+    "docs/probes/2026-12-29-whack3d-smoke-menu.png",
+    "docs/probes/2026-12-29-whack3d-smoke-play.png",
+    "docs/probes/2026-12-29-whack3d-smoke-hit.png",
+    "docs/probes/2026-12-29-whack3d-smoke-result.png"
+  ],
+  "checks": [
+    {
+      "id": "boot",
+      "name": "启动就绪：__whack3d.ready && phase=menu && 版本一致 && errors 为空",
+      "ok": true,
+      "detail": "version=0.17.1 loadMs=1311 manifestOk=1 quality=ultra"
+    },
+    {
+      "id": "boot",
+      "name": "启动屏移除 / 15 个 GLB 资产加载完成（9 洞 + 63 个蒙皮网格 + 42 根骨骼）",
+      "ok": true,
+      "detail": "bootGone=true holes=9 skinned=63 bones=42"
+    },
+    {
+      "id": "boot",
+      "name": "骨骼动画 clip 就绪（pop / idle / hit 三个片段）",
+      "ok": true,
+      "detail": "[\"hit\",\"idle\",\"pop\"]"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单 UI：标题 + 标语 + 三张模式卡 + 玩法/设置入口 + 无 i18n 键名泄漏",
+      "ok": true,
+      "detail": "title=\"地鼠三洞\" kicker=\"WHACK 3D · 三场景 · 六角色\" modes=3 tools=2 leak=false"
+    },
+    {
+      "id": "menu",
+      "name": "菜单取景：vfit=ok（3D 场景台完整落在安全区）",
+      "ok": true,
+      "detail": "vfit=ok box={\"minX\":21.038711464205527,\"minY\":263.42092988125864,\"maxX\":368.9612885357945,\"maxY\":578.3468257084653}"
+    },
+    {
+      "id": "sheet",
+      "name": "设置面板：可打开、标题非空、面板高度 > 200px、画质 4 档 + 语言 2 档按钮",
+      "ok": true,
+      "detail": "{\"open\":true,\"title\":\"设置\",\"h\":645,\"qualityBtns\":4,\"langBtns\":2}"
+    },
+    {
+      "id": "sheet",
+      "name": "设置面板：可关闭（sheet 与卡片均隐藏）",
+      "ok": true,
+      "detail": "closed=true"
+    },
+    {
+      "id": "sheet",
+      "name": "玩法面板：可打开、要点列表 ≥ 4 条",
+      "ok": true,
+      "detail": "{\"open\":true,\"title\":\"怎么玩\",\"items\":5}"
+    },
+    {
+      "id": "i18n",
+      "name": "中英文切换：菜单标题 / 模式卡与 HTML lang 同步切换",
+      "ok": true,
+      "detail": "{\"en\":{\"lang\":\"en\",\"title\":\"WHACK 3D\",\"card\":\"Classic 60s\"},\"zh\":{\"lang\":\"zh-CN\",\"title\":\"地鼠三洞\"}}"
+    },
+    {
+      "id": "skeleton",
+      "name": "角色冒头骨骼动画：命中前先播 pop 片段（<470ms）→ 过渡到 idle 循环",
+      "ok": true,
+      "detail": "first=pop@42ms idle=idle@583ms"
+    },
+    {
+      "id": "classic",
+      "name": "经典 60 秒开局：真实按钮触发倒计时 → 进入游玩（60s、3 条命、HUD 显示、GO 字样按时收起）",
+      "ok": true,
+      "detail": "from=countdown timeLeft=58634ms lives=3 hud=true cdHidden=true"
+    },
+    {
+      "id": "render",
+      "name": "画质 ultra：SSAO + Bloom + SMAA 后处理链生效，draw calls ≤140 / 三角面 ≤320k",
+      "ok": true,
+      "detail": "{\"quality\":\"ultra\",\"calls\":105,\"triangles\":34911,\"geometries\":70,\"textures\":87,\"postfx\":true,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"dpr\":2}"
+    },
+    {
+      "id": "frame",
+      "name": "游玩取景 vfit=ok：3D 场景台投影包围盒在安全区内",
+      "ok": true,
+      "detail": "box={\"minX\":21.038711464205527,\"minY\":263.42092988125864,\"maxX\":368.9612885357945,\"maxY\":578.3468257084653}"
+    },
+    {
+      "id": "input",
+      "name": "射线拾取：目标屏幕坐标 pickAt 命中同一洞号，clickAt 命中得分 + hit 动画 + 飘字 + 锤子挥击",
+      "ok": true,
+      "detail": "{\"hole\":3,\"pick\":3,\"click\":{\"hole\":3,\"delta\":10},\"before\":0,\"anim\":\"hit\",\"after\":10,\"hits\":1,\"combo\":1,\"popups\":1,\"hammer\":true}"
+    },
+    {
+      "id": "classic",
+      "name": "自动托管：连续命中得分、连击增长、HUD 与 dataset.score 同步",
+      "ok": true,
+      "detail": "score=75 hits=6 combo=6 strikes=5 hud=75"
+    },
+    {
+      "id": "audio",
+      "name": "音频解锁：上下文 running、BGM 已播放（bgm-garden-bounce）、未静音",
+      "ok": true,
+      "detail": "{\"unlocked\":true,\"muted\":false,\"musicVolume\":0.7,\"sfxVolume\":0.8,\"effectiveMusicVolume\":0.7,\"effectiveSfxVolume\":0.8,\"duck\":0,\"currentMusic\":\"bgm-garden-bounce\",\"backgroundPaused\":false}"
+    },
+    {
+      "id": "result",
+      "name": "时间到结算：result 面板打开、分数与得分一致、新纪录写入 bests.classic、aria-live 播报",
+      "ok": true,
+      "detail": "{\"score\":75,\"best\":75,\"stars\":0,\"nextStar\":275,\"title\":\"时间到！\",\"live\":\"本局结束，得分 75 分，最高连击 6\"}"
+    },
+    {
+      "id": "survival",
+      "name": "生存模式开局：mode=survival、3 条命、无倒计时计时（elapsedMs 递增）",
+      "ok": true,
+      "detail": "{\"mode\":\"survival\",\"phase\":\"playing\",\"lives\":3,\"maxLives\":3,\"elapsedMs\":275,\"dsLives\":\"3\"}"
+    },
+    {
+      "id": "survival",
+      "name": "生存模式可得分；命尽结算（result=lives、面板打开、bests.survival 已写入）",
+      "ok": true,
+      "detail": "{\"play\":{\"phase\":\"playing\",\"score\":21,\"lives\":3},\"end\":{\"phase\":\"result\",\"resultAttr\":\"lives\",\"reason\":\"lives\",\"mode\":\"survival\",\"sheetOpen\":true,\"bests\":{\"classic\":{\"score\":75,\"stars\":0,\"combo\":6,\"plays\":1},\"survival\":{\"score\":21,\"stars\":0,\"combo\":2,\"plays\":1},\"daily\":{\"score\":0,\"stars\":0,\"combo\":0,\"plays\":0,\"dateKey\":\"\"}}}}"
+    },
+    {
+      "id": "daily",
+      "name": "每日挑战：mode=daily、45s、dateKey=今日且 dataset.date 同步、取景通过",
+      "ok": true,
+      "detail": "{\"dateKey\":\"2026-12-29\",\"seed\":1092888201,\"timeLimitMs\":45000}"
+    },
+    {
+      "id": "daily",
+      "name": "每日挑战结算：得分 > 0、bests.daily.dateKey=今日且最高分已写入",
+      "ok": true,
+      "detail": "{\"score\":33,\"daily\":{\"score\":33,\"stars\":0,\"combo\":3,\"plays\":1,\"dateKey\":\"2026-12-29\"}}"
+    },
+    {
+      "id": "flow",
+      "name": "结算 → 主菜单：面板关闭、菜单可见、自动演示重新开始、取景 vfit=ok",
+      "ok": true,
+      "detail": "{\"phase\":\"menu\",\"menuVisible\":true,\"attract\":true,\"vfit\":\"ok\"}"
+    },
+    {
+      "id": "flow",
+      "name": "暂停：HUD 暂停键 → phase=paused、暂停面板打开、计时冻结",
+      "ok": true,
+      "detail": "timeLeft 59683.4→59683.4 frozen=true phase=paused"
+    },
+    {
+      "id": "flow",
+      "name": "暂停 → 设置 → 关闭设置返回暂停面板（不丢失暂停态）",
+      "ok": true,
+      "detail": "settings=true backPause=true"
+    },
+    {
+      "id": "flow",
+      "name": "继续按钮：回到游玩态",
+      "ok": true,
+      "detail": "resumed=true"
+    },
+    {
+      "id": "flow",
+      "name": "再来一局：结算面板重试按钮 → 新一局（分数清零、同模式、结算面板关闭）；暂停 → 返回主菜单",
+      "ok": true,
+      "detail": "{\"retriedPhase\":\"countdown\",\"score\":0,\"mode\":\"classic\",\"hits\":0,\"sheetHidden\":true}"
+    },
+    {
+      "id": "quality",
+      "name": "画质三档切换：ultra(SSAO+Bloom+SMAA) / high(Bloom) / smooth(无后处理) + DPR 上限",
+      "ok": true,
+      "detail": "{\"ultra\":{\"dataset\":\"ultra\",\"quality\":\"ultra\",\"dpr\":2,\"postfx\":true,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"passes\":7,\"calls\":105,\"triangles\":34911},\"high\":{\"dataset\":\"high\",\"quality\":\"high\",\"dpr\":1.5,\"postfx\":true,\"flags\":{\"ssao\":false,\"bloom\":true,\"smaa\":true},\"passes\":7,\"calls\":104,\"triangles\":34910},\"smooth\":{\"dataset\":\"smooth\",\"quality\":\"smooth\",\"dpr\":1,\"postfx\":false,\"flags\":{\"ssao\":false,\"bloom\":false,\"smaa\":false},\"passes\":0,\"calls\":76,\"triangles\":30440}}"
+    },
+    {
+      "id": "theme",
+      "name": "三主题场景切换（花园 → 厨房 → 工坊）：渲染恢复、取景保持 ok",
+      "ok": true,
+      "detail": "[{\"theme\":0,\"sceneTheme\":0,\"themeMix\":1,\"calls\":106,\"triangles\":35551,\"ok\":true},{\"theme\":1,\"sceneTheme\":1,\"themeMix\":1,\"calls\":107,\"triangles\":31039,\"ok\":true},{\"theme\":2,\"sceneTheme\":2,\"themeMix\":1,\"calls\":104,\"triangles\":29675,\"ok\":true}]"
+    },
+    {
+      "id": "runtime",
+      "name": "应用 errors 全程为空",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime",
+      "name": "触感调用已记录（hapticLog，受 WebView 支持度影响仅记录不报错）",
+      "ok": true,
+      "detail": "hapticCalls=32"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零网络失败",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"logErrors\":[],\"loadingFailed\":[],\"httpErrors\":[],\"allowed\":[]}"
+    }
+  ],
+  "page": {
+    "exceptions": [],
+    "consoleErrors": [],
+    "logErrors": [],
+    "loadingFailed": [],
+    "httpErrors": [],
+    "allowedConsole": []
+  }
+}

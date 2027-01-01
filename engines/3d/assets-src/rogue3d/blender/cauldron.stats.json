@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\cauldron.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\cauldron.glb",
+  "bytes": 92264,
+  "elapsedMs": 353.4,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "cauldron",
+      "vertices": 1672,
+      "triangles": 3304,
+      "materials": [
+        "R_Iron",
+        "R_Black",
+        "R_GlowGreen",
+        "R_Brass"
+      ]
+    }
+  ],
+  "totalVertices": 1672,
+  "totalTriangles": 3304,
+  "materials": [
+    "R_Black",
+    "R_Brass",
+    "R_GlowGreen",
+    "R_Iron"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

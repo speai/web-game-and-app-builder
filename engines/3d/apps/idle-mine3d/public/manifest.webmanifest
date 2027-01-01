@@ -1,0 +1,45 @@
+{
+  "id": "./",
+  "name": "放置小矿 · Idle Mine 3D",
+  "short_name": "放置小矿",
+  "description": "旗舰级 3D 放置挖矿：幽蓝水晶洞 / 落日金矿谷 / 熔岩深井三主题矿洞，点击矿脉暴击、四类升级、矿工矿车自动开采与 8 小时离线收益，经典放置 / 60 秒冲刺 / 每日矿脉三模式，支持全屏与离线安装。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0c0a18",
+  "theme_color": "#0c0a18",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    {
+      "name": "经典放置",
+      "short_name": "挖矿",
+      "description": "直接继续主矿洞深层放置",
+      "url": "./?start=mine",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "矿潮冲刺",
+      "short_name": "冲刺",
+      "description": "直接开始 60 秒矿潮冲刺",
+      "url": "./?start=rush",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "每日矿脉",
+      "short_name": "每日",
+      "description": "直接开始今日每日矿脉",
+      "url": "./?start=daily",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

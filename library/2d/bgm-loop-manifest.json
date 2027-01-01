@@ -1,0 +1,2039 @@
+{
+  "schemaVersion": "1.0",
+  "name": "SpecForge 2D 无缝循环 BGM 母带 manifest",
+  "generatedBy": "scripts/build-2d-bgm-loops.mjs",
+  "policy": {
+    "scope": "仅对 2D 复用 BGM 中客观 QC 不达标的曲目派生；3D 源文件保持原样、只读不改",
+    "trigger": "源曲首尾 0.5s RMS 差 > 6 dB，或尾段静音，或码率 < 128 kbps，或循环点 PCM 跳变比 > 6",
+    "derived": "裁去首尾淡入/淡出（阈值 = 中位帧能量 − 6 dB，留 50ms 余量）+ 2.0s 等功率交叠循环 + 48 kHz 立体声 MP3 160 kbps；峰值上限 0.94（-0.54 dBFS）",
+    "license": "CC BY 4.0（衍生自 SpecForge 素材库 CC BY 4.0 BGM，署名 SpecForge Contributors；已在导出署名中标注改动）",
+    "runtime": "2D standard / rich 档与 PWA 外置 assets/bgm.mp3 使用本循环母带；Asset Forge 目录中母带挂在源 BGM 的 loop2d 字段，原文件保持不变"
+  },
+  "counts": {
+    "uniqueSources": 51,
+    "loopMasters": 39,
+    "untouched": 12,
+    "loopBytes": 41113700
+  },
+  "entries": [
+    {
+      "bgmId": "3d:bowling:bgm-neon-strike",
+      "sourceId": "bgm-neon-strike",
+      "sourceFile": "engines/3d/apps/bowling/public/assets/audio/bgm-neon-strike.mp3",
+      "sourceBytes": 1161411,
+      "sourceSha256": "6944d2b8e7aaa31573724006fb851bf99b748727419f57d3163975835632b65e",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -33.2,
+        "tailRmsDb": -55.98,
+        "seamDiffDb": 22.78,
+        "rmsDb": -19.18,
+        "peakDb": -3.34,
+        "boundaryJumpRatio": 0.37
+      },
+      "trigger": [
+        "seamDiffDb=22.78>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/bowling__bgm-neon-strike.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/bowling__bgm-neon-strike.mp3",
+      "bytes": 1074332,
+      "sha256": "818d537ee7dfdd455341321aa022e90b6705d82883e5bf2d166e6d2d2bf10fe4",
+      "bitRate": 160348,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.75,
+      "trimEndSec": 56.85,
+      "trimmedDurationSec": 56.1,
+      "crossfadeSec": 2.5,
+      "loopDurationSec": 53.6,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -21.06,
+        "thresholdDb": -27.06
+      },
+      "metrics": {
+        "headRmsDb": -22.56,
+        "tailRmsDb": -22.77,
+        "seamDiffDb": 0.21,
+        "rmsDb": -19.43,
+        "peakDb": -3.71,
+        "boundaryJumpRatio": 0.41
+      },
+      "usedBy2d": [
+        "breakout",
+        "arcade-pong",
+        "arcade-pinball"
+      ]
+    },
+    {
+      "bgmId": "3d:bowling:bgm-space-orbit",
+      "sourceId": "bgm-space-orbit",
+      "sourceFile": "engines/3d/apps/bowling/public/assets/audio/bgm-space-orbit.mp3",
+      "sourceBytes": 1161411,
+      "sourceSha256": "abcae130f8777cf99eefc179bfb8d02f7d542ddb5aa8f3e46c7e2037ec455ce5",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -52.24,
+        "tailRmsDb": -70.51,
+        "seamDiffDb": 18.27,
+        "rmsDb": -19.25,
+        "peakDb": -3.55,
+        "boundaryJumpRatio": 2.19
+      },
+      "trigger": [
+        "seamDiffDb=18.27>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/bowling__bgm-space-orbit.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/bowling__bgm-space-orbit.mp3",
+      "bytes": 1057052,
+      "sha256": "58398ab298778d1a1015961ce449fc00cf0cc5b4462436f467de89dbee38f4b1",
+      "bitRate": 160311,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.65,
+      "trimEndSec": 55.15,
+      "trimmedDurationSec": 54.5,
+      "crossfadeSec": 1.75,
+      "loopDurationSec": 52.75,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -20.85,
+        "thresholdDb": -26.85
+      },
+      "metrics": {
+        "headRmsDb": -21.67,
+        "tailRmsDb": -21.41,
+        "seamDiffDb": 0.26,
+        "rmsDb": -19.4,
+        "peakDb": -3.03,
+        "boundaryJumpRatio": 0.21
+      },
+      "usedBy2d": [
+        "shooter"
+      ]
+    },
+    {
+      "bgmId": "3d:bowling:bgm-wood-lounge",
+      "sourceId": "bgm-wood-lounge",
+      "sourceFile": "engines/3d/apps/bowling/public/assets/audio/bgm-wood-lounge.mp3",
+      "sourceBytes": 1161411,
+      "sourceSha256": "f484c57d6a283b88abde9bd977efa8710b22544d598e1b9e5bcc1a84e63dea1c",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -28.69,
+        "tailRmsDb": -66.67,
+        "seamDiffDb": 37.98,
+        "rmsDb": -18.09,
+        "peakDb": -4.28,
+        "boundaryJumpRatio": 0.15
+      },
+      "trigger": [
+        "seamDiffDb=37.98>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/bowling__bgm-wood-lounge.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/bowling__bgm-wood-lounge.mp3",
+      "bytes": 1000412,
+      "sha256": "3863bd22092a10ff5418d4d3afe22f4a50f1cdd167757c183918fb370cf13da0",
+      "bitRate": 160386,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.65,
+      "trimEndSec": 53.55,
+      "trimmedDurationSec": 52.9,
+      "crossfadeSec": 3,
+      "loopDurationSec": 49.9,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.33,
+        "thresholdDb": -25.33
+      },
+      "metrics": {
+        "headRmsDb": -20.9,
+        "tailRmsDb": -20.8,
+        "seamDiffDb": 0.1,
+        "rmsDb": -18.09,
+        "peakDb": -4.71,
+        "boundaryJumpRatio": 0.34
+      },
+      "usedBy2d": [
+        "physics-darts"
+      ]
+    },
+    {
+      "bgmId": "3d:cube-turn:bgm-crystal",
+      "sourceId": "bgm-crystal",
+      "sourceFile": "engines/3d/apps/cube-turn/public/assets/audio/bgm/bgm-crystal.mp3",
+      "sourceBytes": 1161411,
+      "sourceSha256": "07e02d83933f197e2ba6bc80ac2b756c18bd51f72b74711a74233ef1848e025d",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -31.09,
+        "tailRmsDb": -76.26,
+        "seamDiffDb": 45.17,
+        "rmsDb": -18.96,
+        "peakDb": -7.59,
+        "boundaryJumpRatio": 0.38
+      },
+      "trigger": [
+        "seamDiffDb=45.17>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/cube-turn__bgm-crystal.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/cube-turn__bgm-crystal.mp3",
+      "bytes": 1073348,
+      "sha256": "2cdaa31bde715f6b0af1d60ad0de1890e3b1d8ae3654665a3380bfcbfc026494",
+      "bitRate": 160350,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.65,
+      "trimEndSec": 55.45,
+      "trimmedDurationSec": 54.8,
+      "crossfadeSec": 1.25,
+      "loopDurationSec": 53.55,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -18.7,
+        "thresholdDb": -24.7
+      },
+      "metrics": {
+        "headRmsDb": -19.08,
+        "tailRmsDb": -19.09,
+        "seamDiffDb": 0.01,
+        "rmsDb": -19.12,
+        "peakDb": -7.99,
+        "boundaryJumpRatio": 0.19
+      },
+      "usedBy2d": [
+        "grid-arrow",
+        "arcade-stack",
+        "grid-columns",
+        "grid-hex-block",
+        "quiz-math"
+      ]
+    },
+    {
+      "bgmId": "3d:cube-turn:bgm-gold",
+      "sourceId": "bgm-gold",
+      "sourceFile": "engines/3d/apps/cube-turn/public/assets/audio/bgm/bgm-gold.mp3",
+      "sourceBytes": 1161408,
+      "sourceSha256": "925871d2de01cf7600502979b15cdb52faaf518c9ac2f92a9e34d20cde6f3c26",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -37.19,
+        "tailRmsDb": -51.76,
+        "seamDiffDb": 14.58,
+        "rmsDb": -18.23,
+        "peakDb": -3.91,
+        "boundaryJumpRatio": 1.69
+      },
+      "trigger": [
+        "seamDiffDb=14.58>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/cube-turn__bgm-gold.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/cube-turn__bgm-gold.mp3",
+      "bytes": 1074284,
+      "sha256": "1ae0b5f69873d65afbe0623dbd27b1e9f0eb169a47e9ea1cc6dbb8aa42872a98",
+      "bitRate": 160340,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 1.25,
+      "trimEndSec": 56.85,
+      "trimmedDurationSec": 55.6,
+      "crossfadeSec": 2,
+      "loopDurationSec": 53.6,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.61,
+        "thresholdDb": -25.61
+      },
+      "metrics": {
+        "headRmsDb": -24.69,
+        "tailRmsDb": -23,
+        "seamDiffDb": 1.69,
+        "rmsDb": -18.47,
+        "peakDb": -4.22,
+        "boundaryJumpRatio": 0.02
+      },
+      "usedBy2d": [
+        "memory",
+        "board-reversi",
+        "grid-peg",
+        "grid-loop"
+      ]
+    },
+    {
+      "bgmId": "3d:diorama:bgm-daily",
+      "sourceId": "bgm-daily",
+      "sourceFile": "engines/3d/apps/diorama/public/assets/audio/bgm/bgm-daily.mp3",
+      "sourceBytes": 1161405,
+      "sourceSha256": "932b847d9df7681982033957099f5d295dbf8c7a7a33c7c2a803c6a52f3786e0",
+      "sourceBitRate": 160193,
+      "sourceMetrics": {
+        "headRmsDb": -38.11,
+        "tailRmsDb": -68.71,
+        "seamDiffDb": 30.6,
+        "rmsDb": -19.3,
+        "peakDb": -2.11,
+        "boundaryJumpRatio": 3.22
+      },
+      "trigger": [
+        "seamDiffDb=30.6>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/diorama__bgm-daily.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/diorama__bgm-daily.mp3",
+      "bytes": 1026284,
+      "sha256": "fd359e95336f139dbcb2314de2bff2f31f0ad229ac2c9997e935aa2324ae1323",
+      "bitRate": 160356,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.65,
+      "trimEndSec": 55.85,
+      "trimmedDurationSec": 55.2,
+      "crossfadeSec": 4,
+      "loopDurationSec": 51.2,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -28.97,
+        "thresholdDb": -34.97
+      },
+      "metrics": {
+        "headRmsDb": -19.75,
+        "tailRmsDb": -19.72,
+        "seamDiffDb": 0.03,
+        "rmsDb": -19.46,
+        "peakDb": -1.5,
+        "boundaryJumpRatio": 0.82
+      },
+      "usedBy2d": [
+        "idle",
+        "idle-pet",
+        "quiz-daily"
+      ]
+    },
+    {
+      "bgmId": "3d:diorama:bgm-dusk",
+      "sourceId": "bgm-dusk",
+      "sourceFile": "engines/3d/apps/diorama/public/assets/audio/bgm/bgm-dusk.mp3",
+      "sourceBytes": 1161404,
+      "sourceSha256": "f8f1b6092c75383f7bd1e4d10361cc7dafef4cc5f4f91a73a31f512f2a60df05",
+      "sourceBitRate": 160193,
+      "sourceMetrics": {
+        "headRmsDb": -24.9,
+        "tailRmsDb": -58.83,
+        "seamDiffDb": 33.93,
+        "rmsDb": -19.99,
+        "peakDb": -1.84,
+        "boundaryJumpRatio": 3.35
+      },
+      "trigger": [
+        "seamDiffDb=33.93>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/diorama__bgm-dusk.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/diorama__bgm-dusk.mp3",
+      "bytes": 1040196,
+      "sha256": "76fae667803205b410c771ebf63a7a58f68f325382d335553c15e446c19cef26",
+      "bitRate": 160338,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.05,
+      "trimEndSec": 52.95,
+      "trimmedDurationSec": 52.9,
+      "crossfadeSec": 1,
+      "loopDurationSec": 51.9,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -25.69,
+        "thresholdDb": -31.69
+      },
+      "metrics": {
+        "headRmsDb": -15.74,
+        "tailRmsDb": -17.26,
+        "seamDiffDb": 1.52,
+        "rmsDb": -19.98,
+        "peakDb": -2.25,
+        "boundaryJumpRatio": 0.59
+      },
+      "usedBy2d": [
+        "story-choices"
+      ]
+    },
+    {
+      "bgmId": "3d:diorama:bgm-isle",
+      "sourceId": "bgm-isle",
+      "sourceFile": "engines/3d/apps/diorama/public/assets/audio/bgm/bgm-isle.mp3",
+      "sourceBytes": 1161404,
+      "sourceSha256": "f2eb53fcb6cb4659fe84fc686b9e17be7ef262a0dbad844d369a77e3948b5506",
+      "sourceBitRate": 160193,
+      "sourceMetrics": {
+        "headRmsDb": -35.06,
+        "tailRmsDb": -66.45,
+        "seamDiffDb": 31.4,
+        "rmsDb": -18.99,
+        "peakDb": -1.96,
+        "boundaryJumpRatio": 0.2
+      },
+      "trigger": [
+        "seamDiffDb=31.4>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/diorama__bgm-isle.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/diorama__bgm-isle.mp3",
+      "bytes": 1085316,
+      "sha256": "840f120a8aee441f5c4d9fc4a8b24836abed9f0174b3001c8da39204e2b3a782",
+      "bitRate": 160342,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.85,
+      "trimEndSec": 56.75,
+      "trimmedDurationSec": 55.9,
+      "crossfadeSec": 1.75,
+      "loopDurationSec": 54.15,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.9,
+        "thresholdDb": -25.9
+      },
+      "metrics": {
+        "headRmsDb": -19.91,
+        "tailRmsDb": -19.58,
+        "seamDiffDb": 0.34,
+        "rmsDb": -19.23,
+        "peakDb": -2.08,
+        "boundaryJumpRatio": 0.23
+      },
+      "usedBy2d": [
+        "idle-hatch"
+      ]
+    },
+    {
+      "bgmId": "3d:escape-room:bgm-cabin",
+      "sourceId": "bgm-cabin",
+      "sourceFile": "engines/3d/apps/escape-room/public/assets/audio/bgm-cabin.mp3",
+      "sourceBytes": 1161413,
+      "sourceSha256": "b84dbbdb9f768ea69f868490869d809a7bfc08989d65f6c2ed37fc015c59105d",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -68.9,
+        "tailRmsDb": -63.43,
+        "seamDiffDb": 5.47,
+        "rmsDb": -22.58,
+        "peakDb": -2.07,
+        "boundaryJumpRatio": 12.61
+      },
+      "trigger": [
+        "boundaryJumpRatio=12.61>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/escape-room__bgm-cabin.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/escape-room__bgm-cabin.mp3",
+      "bytes": 940380,
+      "sha256": "4160b885dfdf25d927370889b77f712366954689795646f23c9ca9c93053184c",
+      "bitRate": 160405,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 6.35,
+      "trimEndSec": 54.75,
+      "trimmedDurationSec": 48.4,
+      "crossfadeSec": 1.5,
+      "loopDurationSec": 46.9,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -35.18,
+        "thresholdDb": -41.18
+      },
+      "metrics": {
+        "headRmsDb": -37.66,
+        "tailRmsDb": -37.87,
+        "seamDiffDb": 0.22,
+        "rmsDb": -22.1,
+        "peakDb": -2.53,
+        "boundaryJumpRatio": 0.13
+      },
+      "usedBy2d": [
+        "gadget-room"
+      ]
+    },
+    {
+      "bgmId": "3d:escape-room:bgm-lab",
+      "sourceId": "bgm-lab",
+      "sourceFile": "engines/3d/apps/escape-room/public/assets/audio/bgm-lab.mp3",
+      "sourceBytes": 1161411,
+      "sourceSha256": "f12a88689ea6c4f54372b20da269f128e6336289a76aadb9421b9c9ca8766b3b",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -26.34,
+        "tailRmsDb": -60.6,
+        "seamDiffDb": 34.26,
+        "rmsDb": -17.43,
+        "peakDb": -1.71,
+        "boundaryJumpRatio": 2.53
+      },
+      "trigger": [
+        "seamDiffDb=34.26>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/escape-room__bgm-lab.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/escape-room__bgm-lab.mp3",
+      "bytes": 1074284,
+      "sha256": "42742298c19b2008526c01f35112acb9524f227337efdef7fd6594ac4a8b27cf",
+      "bitRate": 160340,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.25,
+      "trimEndSec": 56.85,
+      "trimmedDurationSec": 56.6,
+      "crossfadeSec": 3,
+      "loopDurationSec": 53.6,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.11,
+        "thresholdDb": -25.11
+      },
+      "metrics": {
+        "headRmsDb": -16.84,
+        "tailRmsDb": -16.41,
+        "seamDiffDb": 0.43,
+        "rmsDb": -17.63,
+        "peakDb": -1.96,
+        "boundaryJumpRatio": 0.41
+      },
+      "usedBy2d": [
+        "grid-laser",
+        "gadget-brain"
+      ]
+    },
+    {
+      "bgmId": "3d:golf3d:bgm-space",
+      "sourceId": "bgm-space",
+      "sourceFile": "engines/3d/apps/golf3d/public/assets/audio/bgm-space.mp3",
+      "sourceBytes": 1161403,
+      "sourceSha256": "48d17a75d8f4d9437e9519b830c687c29ab6afee68e114593c28a51638794bc2",
+      "sourceBitRate": 160193,
+      "sourceMetrics": {
+        "headRmsDb": -30.96,
+        "tailRmsDb": -76.88,
+        "seamDiffDb": 45.92,
+        "rmsDb": -17.37,
+        "peakDb": -7.33,
+        "boundaryJumpRatio": 0.08
+      },
+      "trigger": [
+        "seamDiffDb=45.92>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/golf3d__bgm-space.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/golf3d__bgm-space.mp3",
+      "bytes": 1035400,
+      "sha256": "4b5fb9e9bca9c6f69cc2abb4e48bc486aaff168c1fe74d0ebd4edb5688ebaa8a",
+      "bitRate": 160371,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.95,
+      "trimEndSec": 55.35,
+      "trimmedDurationSec": 54.4,
+      "crossfadeSec": 2.75,
+      "loopDurationSec": 51.65,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -16.74,
+        "thresholdDb": -22.74
+      },
+      "metrics": {
+        "headRmsDb": -20.24,
+        "tailRmsDb": -20.07,
+        "seamDiffDb": 0.17,
+        "rmsDb": -17.53,
+        "peakDb": -7.86,
+        "boundaryJumpRatio": 0.15
+      },
+      "usedBy2d": [
+        "arcade-jet",
+        "physics-balance"
+      ]
+    },
+    {
+      "bgmId": "3d:hidden3d:bgm-attic-musicbox",
+      "sourceId": "bgm-attic-musicbox",
+      "sourceFile": "engines/3d/apps/hidden3d/public/assets/audio/bgm-attic-musicbox.mp3",
+      "sourceBytes": 1161416,
+      "sourceSha256": "25b87ccdbb9569623647e0a318203f430f82b684042e8b7f1992356b529e1f96",
+      "sourceBitRate": 160195,
+      "sourceMetrics": {
+        "headRmsDb": -17.77,
+        "tailRmsDb": -19.3,
+        "seamDiffDb": 1.53,
+        "rmsDb": -19.04,
+        "peakDb": -1.83,
+        "boundaryJumpRatio": 8.18
+      },
+      "trigger": [
+        "boundaryJumpRatio=8.18>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/hidden3d__bgm-attic-musicbox.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/hidden3d__bgm-attic-musicbox.mp3",
+      "bytes": 1140120,
+      "sha256": "0ec08b8af0af2b0b569c6403dd53eec38bb76d4d06444870a776d5ea1804182a",
+      "bitRate": 160298,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.05,
+      "trimEndSec": 57.95,
+      "trimmedDurationSec": 57.9,
+      "crossfadeSec": 1,
+      "loopDurationSec": 56.9,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -20.61,
+        "thresholdDb": -26.61
+      },
+      "metrics": {
+        "headRmsDb": -25.44,
+        "tailRmsDb": -23.01,
+        "seamDiffDb": 2.43,
+        "rmsDb": -19.49,
+        "peakDb": -2.31,
+        "boundaryJumpRatio": 0.33
+      },
+      "usedBy2d": [
+        "gadget-hidden",
+        "quiz-cards",
+        "word-search"
+      ]
+    },
+    {
+      "bgmId": "3d:hidden3d:bgm-sub-dive",
+      "sourceId": "bgm-sub-dive",
+      "sourceFile": "engines/3d/apps/hidden3d/public/assets/audio/bgm-sub-dive.mp3",
+      "sourceBytes": 1161410,
+      "sourceSha256": "c520adef216c2e9f993821fe02f795a595208aa3cfa8f181ed2ad70bffea405b",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -36.43,
+        "tailRmsDb": -58.8,
+        "seamDiffDb": 22.37,
+        "rmsDb": -18.71,
+        "peakDb": -1.88,
+        "boundaryJumpRatio": 5.69
+      },
+      "trigger": [
+        "seamDiffDb=22.37>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/hidden3d__bgm-sub-dive.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/hidden3d__bgm-sub-dive.mp3",
+      "bytes": 1033032,
+      "sha256": "c3eada8683d0c0eb049dcc56f60805ebfcdefb3c276bfb469f368b64e591bc03",
+      "bitRate": 160315,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.75,
+      "trimEndSec": 55.05,
+      "trimmedDurationSec": 54.3,
+      "crossfadeSec": 2.75,
+      "loopDurationSec": 51.55,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.34,
+        "thresholdDb": -25.34
+      },
+      "metrics": {
+        "headRmsDb": -22.94,
+        "tailRmsDb": -21.38,
+        "seamDiffDb": 1.55,
+        "rmsDb": -18.74,
+        "peakDb": -2.31,
+        "boundaryJumpRatio": 0.4
+      },
+      "usedBy2d": [
+        "arcade-grow",
+        "quiz-media"
+      ]
+    },
+    {
+      "bgmId": "3d:hop-platform:bgm-garden",
+      "sourceId": "bgm-garden",
+      "sourceFile": "engines/3d/apps/hop-platform/public/assets/audio/bgm/bgm-garden.mp3",
+      "sourceBytes": 1161416,
+      "sourceSha256": "52a1ff91d023ac13aabc75cad0c28b291dd8fca75a85ac75ca0eb9cb14ae1ea4",
+      "sourceBitRate": 160195,
+      "sourceMetrics": {
+        "headRmsDb": -33.84,
+        "tailRmsDb": -72.63,
+        "seamDiffDb": 38.79,
+        "rmsDb": -18.8,
+        "peakDb": -4.11,
+        "boundaryJumpRatio": 0.07
+      },
+      "trigger": [
+        "seamDiffDb=38.79>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/hop-platform__bgm-garden.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/hop-platform__bgm-garden.mp3",
+      "bytes": 1033032,
+      "sha256": "5b865bfb3aae14ce61baa82ddb3ca54aa727133f3c7dd2fc1d3af8326877a1b2",
+      "bitRate": 160315,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.45,
+      "trimEndSec": 53.75,
+      "trimmedDurationSec": 53.3,
+      "crossfadeSec": 1.75,
+      "loopDurationSec": 51.55,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -20.6,
+        "thresholdDb": -26.6
+      },
+      "metrics": {
+        "headRmsDb": -19.44,
+        "tailRmsDb": -19.02,
+        "seamDiffDb": 0.42,
+        "rmsDb": -18.82,
+        "peakDb": -3.74,
+        "boundaryJumpRatio": 0.09
+      },
+      "usedBy2d": [
+        "sim-farm",
+        "merge-rush",
+        "arcade-platformer"
+      ]
+    },
+    {
+      "bgmId": "3d:idle-mine3d:bgm-gold-gulch",
+      "sourceId": "bgm-gold-gulch",
+      "sourceFile": "engines/3d/apps/idle-mine3d/public/assets/audio/bgm-gold-gulch.mp3",
+      "sourceBytes": 1161418,
+      "sourceSha256": "503d4c73cee81f39c46fc11a1f19799db4ae9468358dac315320ffde3eedb38f",
+      "sourceBitRate": 160195,
+      "sourceMetrics": {
+        "headRmsDb": -34.41,
+        "tailRmsDb": -22.88,
+        "seamDiffDb": 11.53,
+        "rmsDb": -19.47,
+        "peakDb": -2.83,
+        "boundaryJumpRatio": 0.03
+      },
+      "trigger": [
+        "seamDiffDb=11.53>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/idle-mine3d__bgm-gold-gulch.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/idle-mine3d__bgm-gold-gulch.mp3",
+      "bytes": 1107460,
+      "sha256": "8a1217c6f409e02f0416f27fde20f0279b8e4ea31516ff83726489beac94fd7c",
+      "bitRate": 160356,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.75,
+      "trimEndSec": 57.75,
+      "trimmedDurationSec": 57,
+      "crossfadeSec": 1.75,
+      "loopDurationSec": 55.25,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -20.79,
+        "thresholdDb": -26.79
+      },
+      "metrics": {
+        "headRmsDb": -23.22,
+        "tailRmsDb": -22.86,
+        "seamDiffDb": 0.36,
+        "rmsDb": -19.77,
+        "peakDb": -2.5,
+        "boundaryJumpRatio": 0.03
+      },
+      "usedBy2d": [
+        "idle-miner"
+      ]
+    },
+    {
+      "bgmId": "3d:kart-lap:bgm-coast-breeze",
+      "sourceId": "bgm-coast-breeze",
+      "sourceFile": "engines/3d/apps/kart-lap/public/assets/audio/bgm-coast-breeze.mp3",
+      "sourceBytes": 1161414,
+      "sourceSha256": "c1af23300d390e45dcde68ae5e9b64d7569270acb518fc5d197ced31bbe6ddf6",
+      "sourceBitRate": 160195,
+      "sourceMetrics": {
+        "headRmsDb": -33.13,
+        "tailRmsDb": -51.25,
+        "seamDiffDb": 18.12,
+        "rmsDb": -18.93,
+        "peakDb": -4.31,
+        "boundaryJumpRatio": 0.22
+      },
+      "trigger": [
+        "seamDiffDb=18.12>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/kart-lap__bgm-coast-breeze.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/kart-lap__bgm-coast-breeze.mp3",
+      "bytes": 1039304,
+      "sha256": "6352b649e070dadc7238021c0c4f1894e63b8e0537441b0de54efaf3e3a031ec",
+      "bitRate": 160355,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.45,
+      "trimEndSec": 55.05,
+      "trimmedDurationSec": 54.6,
+      "crossfadeSec": 2.75,
+      "loopDurationSec": 51.85,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.17,
+        "thresholdDb": -25.17
+      },
+      "metrics": {
+        "headRmsDb": -19.12,
+        "tailRmsDb": -19.05,
+        "seamDiffDb": 0.07,
+        "rmsDb": -19.04,
+        "peakDb": -4.31,
+        "boundaryJumpRatio": 0.11
+      },
+      "usedBy2d": [
+        "arcade-bike"
+      ]
+    },
+    {
+      "bgmId": "3d:kart-lap:bgm-frost-drift",
+      "sourceId": "bgm-frost-drift",
+      "sourceFile": "engines/3d/apps/kart-lap/public/assets/audio/bgm-frost-drift.mp3",
+      "sourceBytes": 1161413,
+      "sourceSha256": "1cf1716364fb0cb8c74e2dad1b36eb4d308aa7e3ceb7fccca86bba7f03dbaade",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -34.12,
+        "tailRmsDb": -70.79,
+        "seamDiffDb": 36.67,
+        "rmsDb": -18.03,
+        "peakDb": -3.67,
+        "boundaryJumpRatio": 0.2
+      },
+      "trigger": [
+        "seamDiffDb=36.67>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/kart-lap__bgm-frost-drift.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/kart-lap__bgm-frost-drift.mp3",
+      "bytes": 907296,
+      "sha256": "4cf6b53911efff221aae34f0c1ce32ec63e6970654e7e85d3b589b208ecde861",
+      "bitRate": 160405,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.45,
+      "trimEndSec": 48.95,
+      "trimmedDurationSec": 48.5,
+      "crossfadeSec": 3.25,
+      "loopDurationSec": 45.25,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -18.15,
+        "thresholdDb": -24.15
+      },
+      "metrics": {
+        "headRmsDb": -20.74,
+        "tailRmsDb": -20.64,
+        "seamDiffDb": 0.1,
+        "rmsDb": -17.58,
+        "peakDb": -3.84,
+        "boundaryJumpRatio": 0.61
+      },
+      "usedBy2d": [
+        "arcade-gates"
+      ]
+    },
+    {
+      "bgmId": "3d:kart-lap:bgm-neon-pulse",
+      "sourceId": "bgm-neon-pulse",
+      "sourceFile": "engines/3d/apps/kart-lap/public/assets/audio/bgm-neon-pulse.mp3",
+      "sourceBytes": 1161412,
+      "sourceSha256": "dff299270b627e39efa3590cb33e6166f739f0b4ac742c85f3d9b1117a57b917",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -31.42,
+        "tailRmsDb": -21.24,
+        "seamDiffDb": 10.18,
+        "rmsDb": -18.78,
+        "peakDb": -3.86,
+        "boundaryJumpRatio": 0.78
+      },
+      "trigger": [
+        "seamDiffDb=10.18>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/kart-lap__bgm-neon-pulse.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/kart-lap__bgm-neon-pulse.mp3",
+      "bytes": 1110328,
+      "sha256": "b4fa8eb37cde0105156977b2c43967740b69956ae9d4e61d5472fde0b5d323bc",
+      "bitRate": 160336,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.45,
+      "trimEndSec": 57.85,
+      "trimmedDurationSec": 57.4,
+      "crossfadeSec": 2,
+      "loopDurationSec": 55.4,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -18.59,
+        "thresholdDb": -24.59
+      },
+      "metrics": {
+        "headRmsDb": -19.61,
+        "tailRmsDb": -19.55,
+        "seamDiffDb": 0.06,
+        "rmsDb": -19.13,
+        "peakDb": -4.27,
+        "boundaryJumpRatio": 0.14
+      },
+      "usedBy2d": [
+        "runner",
+        "arcade-racer"
+      ]
+    },
+    {
+      "bgmId": "3d:lane-runner:bgm-neon-drive",
+      "sourceId": "bgm-neon-drive",
+      "sourceFile": "engines/3d/apps/lane-runner/public/assets/audio/bgm-neon-drive.mp3",
+      "sourceBytes": 1161418,
+      "sourceSha256": "edc206514ebb064ea9a2b181856f0fec4615a3dad80f1598f93ffb5682b27d3c",
+      "sourceBitRate": 160195,
+      "sourceMetrics": {
+        "headRmsDb": -30.73,
+        "tailRmsDb": -41.58,
+        "seamDiffDb": 10.85,
+        "rmsDb": -19.28,
+        "peakDb": -4.42,
+        "boundaryJumpRatio": 1.62
+      },
+      "trigger": [
+        "seamDiffDb=10.85>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/lane-runner__bgm-neon-drive.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/lane-runner__bgm-neon-drive.mp3",
+      "bytes": 1058020,
+      "sha256": "e03f45a256a2ca3068ab85971aedb6630674eeee1c177736433399eab220a48b",
+      "bitRate": 160306,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.45,
+      "trimEndSec": 54.75,
+      "trimmedDurationSec": 54.3,
+      "crossfadeSec": 1.5,
+      "loopDurationSec": 52.8,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.49,
+        "thresholdDb": -25.49
+      },
+      "metrics": {
+        "headRmsDb": -18.68,
+        "tailRmsDb": -18.9,
+        "seamDiffDb": 0.22,
+        "rmsDb": -19.36,
+        "peakDb": -4.52,
+        "boundaryJumpRatio": 0.16
+      },
+      "usedBy2d": [
+        "dodge"
+      ]
+    },
+    {
+      "bgmId": "3d:match3-3d:bgm-candy",
+      "sourceId": "bgm-candy",
+      "sourceFile": "engines/3d/apps/match3-3d/public/assets/audio/bgm/bgm-candy.mp3",
+      "sourceBytes": 1161409,
+      "sourceSha256": "b95ebdd907faf09c8fcdac10fc0cef60ed50846d59e47956f660713e11b14d4a",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -32.39,
+        "tailRmsDb": -74.66,
+        "seamDiffDb": 42.27,
+        "rmsDb": -19.55,
+        "peakDb": -4.7,
+        "boundaryJumpRatio": 0.04
+      },
+      "trigger": [
+        "seamDiffDb=42.27>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/match3-3d__bgm-candy.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/match3-3d__bgm-candy.mp3",
+      "bytes": 1103092,
+      "sha256": "5c9ecc8886daaeb27e3429fcee63c77c4efc1c8a10320580e9698d2e8ad93bc9",
+      "bitRate": 160304,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.35,
+      "trimEndSec": 56.65,
+      "trimmedDurationSec": 56.3,
+      "crossfadeSec": 1.25,
+      "loopDurationSec": 55.05,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -20.1,
+        "thresholdDb": -26.1
+      },
+      "metrics": {
+        "headRmsDb": -19.58,
+        "tailRmsDb": -19.84,
+        "seamDiffDb": 0.26,
+        "rmsDb": -19.82,
+        "peakDb": -4.31,
+        "boundaryJumpRatio": 0.17
+      },
+      "usedBy2d": [
+        "2048",
+        "link",
+        "bubble",
+        "fruit-merge",
+        "grid-pop",
+        "grid-triple"
+      ]
+    },
+    {
+      "bgmId": "3d:match3-3d:bgm-ice",
+      "sourceId": "bgm-ice",
+      "sourceFile": "engines/3d/apps/match3-3d/public/assets/audio/bgm/bgm-ice.mp3",
+      "sourceBytes": 1161407,
+      "sourceSha256": "c1235441b86566b848cdfafb4b1a9b3d97fc63289efe8a8f0714cd3cb5217b7a",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -32.56,
+        "tailRmsDb": -71.46,
+        "seamDiffDb": 38.91,
+        "rmsDb": -18.66,
+        "peakDb": -4.2,
+        "boundaryJumpRatio": 2.77
+      },
+      "trigger": [
+        "seamDiffDb=38.91>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/match3-3d__bgm-ice.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/match3-3d__bgm-ice.mp3",
+      "bytes": 1038276,
+      "sha256": "6fd29343afaa26b8ccc40930047cc823fc9dae46cabc3b848471f434afd846d2",
+      "bitRate": 160351,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.55,
+      "trimEndSec": 55.35,
+      "trimmedDurationSec": 54.8,
+      "crossfadeSec": 3,
+      "loopDurationSec": 51.8,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.8,
+        "thresholdDb": -25.8
+      },
+      "metrics": {
+        "headRmsDb": -22.83,
+        "tailRmsDb": -22.8,
+        "seamDiffDb": 0.03,
+        "rmsDb": -18.78,
+        "peakDb": -4.12,
+        "boundaryJumpRatio": 0.11
+      },
+      "usedBy2d": [
+        "match3",
+        "gadget-spot",
+        "grid-fall"
+      ]
+    },
+    {
+      "bgmId": "3d:match3-3d:bgm-night",
+      "sourceId": "bgm-night",
+      "sourceFile": "engines/3d/apps/match3-3d/public/assets/audio/bgm/bgm-night.mp3",
+      "sourceBytes": 1161409,
+      "sourceSha256": "83bcbd45c3fd258d682b2188aeb86b9a9b0fcab0b916ff35fb5724e1670d1659",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -28.17,
+        "tailRmsDb": -64.4,
+        "seamDiffDb": 36.23,
+        "rmsDb": -18.45,
+        "peakDb": -1.81,
+        "boundaryJumpRatio": 2.39
+      },
+      "trigger": [
+        "seamDiffDb=36.23>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/match3-3d__bgm-night.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/match3-3d__bgm-night.mp3",
+      "bytes": 1019092,
+      "sha256": "1d1f73366e28361415e178722885e4c56de3fdbaf8dbe7369bc015ce88b7d7c6",
+      "bitRate": 160329,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.35,
+      "trimEndSec": 53.45,
+      "trimmedDurationSec": 53.1,
+      "crossfadeSec": 2.25,
+      "loopDurationSec": 50.85,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -20.26,
+        "thresholdDb": -26.26
+      },
+      "metrics": {
+        "headRmsDb": -18.4,
+        "tailRmsDb": -18.26,
+        "seamDiffDb": 0.13,
+        "rmsDb": -18.42,
+        "peakDb": -1.95,
+        "boundaryJumpRatio": 0.07
+      },
+      "usedBy2d": [
+        "sudoku"
+      ]
+    },
+    {
+      "bgmId": "3d:pool3d:bgm-classic",
+      "sourceId": "bgm-classic",
+      "sourceFile": "engines/3d/apps/pool3d/public/assets/audio/bgm-classic.mp3",
+      "sourceBytes": 1161405,
+      "sourceSha256": "b077cede4f08c74783760a56dd9a78a76e0e38e0fa1a460b4531cf5a8a775fb1",
+      "sourceBitRate": 160193,
+      "sourceMetrics": {
+        "headRmsDb": -31.64,
+        "tailRmsDb": -72.41,
+        "seamDiffDb": 40.77,
+        "rmsDb": -17.79,
+        "peakDb": -5.64,
+        "boundaryJumpRatio": 0.23
+      },
+      "trigger": [
+        "seamDiffDb=40.77>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/pool3d__bgm-classic.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/pool3d__bgm-classic.mp3",
+      "bytes": 1072376,
+      "sha256": "db5e85214acb08150ba7d76ef55b6df31bf7430d96ea5d4c4db0b01220d7e36f",
+      "bitRate": 160355,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.45,
+      "trimEndSec": 55.45,
+      "trimmedDurationSec": 55,
+      "crossfadeSec": 1.5,
+      "loopDurationSec": 53.5,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.25,
+        "thresholdDb": -25.25
+      },
+      "metrics": {
+        "headRmsDb": -21.17,
+        "tailRmsDb": -20.71,
+        "seamDiffDb": 0.46,
+        "rmsDb": -17.95,
+        "peakDb": -5.81,
+        "boundaryJumpRatio": 0.06
+      },
+      "usedBy2d": [
+        "board-battleship",
+        "physics-pool"
+      ]
+    },
+    {
+      "bgmId": "3d:pool3d:bgm-royal",
+      "sourceId": "bgm-royal",
+      "sourceFile": "engines/3d/apps/pool3d/public/assets/audio/bgm-royal.mp3",
+      "sourceBytes": 1161403,
+      "sourceSha256": "373eb0d11e3d256fb037f127f0aca6873f047775bccd620b1db5a12ca900d718",
+      "sourceBitRate": 160193,
+      "sourceMetrics": {
+        "headRmsDb": -31.69,
+        "tailRmsDb": -58.66,
+        "seamDiffDb": 26.97,
+        "rmsDb": -18.69,
+        "peakDb": -1.91,
+        "boundaryJumpRatio": 2.49
+      },
+      "trigger": [
+        "seamDiffDb=26.97>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/pool3d__bgm-royal.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/pool3d__bgm-royal.mp3",
+      "bytes": 993160,
+      "sha256": "68159b2bf5be4c773b3b0cdf5e04e819ffc07a91fc253f2dfdd3f97c15b653d3",
+      "bitRate": 160348,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.55,
+      "trimEndSec": 51.85,
+      "trimmedDurationSec": 51.3,
+      "crossfadeSec": 1.75,
+      "loopDurationSec": 49.55,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.16,
+        "thresholdDb": -25.16
+      },
+      "metrics": {
+        "headRmsDb": -17.13,
+        "tailRmsDb": -17.13,
+        "seamDiffDb": 0,
+        "rmsDb": -18.56,
+        "peakDb": -2.3,
+        "boundaryJumpRatio": 0.25
+      },
+      "usedBy2d": [
+        "board-dice"
+      ]
+    },
+    {
+      "bgmId": "3d:rhythm3d:bgm-cyber-drift",
+      "sourceId": "bgm-cyber-drift",
+      "sourceFile": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-cyber-drift.mp3",
+      "sourceBytes": 883243,
+      "sourceSha256": "b605c2cabf10c879a99f9e3d9b7a0f4e1ca751348e7e841699c5ef1a83682cbf",
+      "sourceBitRate": 112132,
+      "sourceMetrics": {
+        "headRmsDb": -17.36,
+        "tailRmsDb": null,
+        "seamDiffDb": null,
+        "rmsDb": -9.37,
+        "peakDb": -0.3,
+        "boundaryJumpRatio": 0.04
+      },
+      "trigger": [
+        "tailSilent",
+        "bitRate=112132<128000"
+      ],
+      "loopFile": "library/2d/bgm-loops/rhythm3d__bgm-cyber-drift.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/rhythm3d__bgm-cyber-drift.mp3",
+      "bytes": 1183828,
+      "sha256": "f39546e0c8427876bc4d527fc71d68a7db9c469cb017f366a654464052dc410f",
+      "bitRate": 160247,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.15,
+      "trimEndSec": 61.75,
+      "trimmedDurationSec": 61.6,
+      "crossfadeSec": 2.5,
+      "loopDurationSec": 59.1,
+      "gainDb": -0.23,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -9.78,
+        "thresholdDb": -15.78
+      },
+      "metrics": {
+        "headRmsDb": -17.27,
+        "tailRmsDb": -16.54,
+        "seamDiffDb": 0.74,
+        "rmsDb": -9.87,
+        "peakDb": -0.91,
+        "boundaryJumpRatio": 0.02
+      },
+      "usedBy2d": [
+        "rhythm-tap"
+      ]
+    },
+    {
+      "bgmId": "3d:rhythm3d:bgm-neon-pulse",
+      "sourceId": "bgm-neon-pulse",
+      "sourceFile": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-neon-pulse.mp3",
+      "sourceBytes": 859106,
+      "sourceSha256": "18d0f006fd1a15ed6212928ee8f786bc12930a29b991fd588658243f126d99bd",
+      "sourceBitRate": 112118,
+      "sourceMetrics": {
+        "headRmsDb": -17.34,
+        "tailRmsDb": null,
+        "seamDiffDb": null,
+        "rmsDb": -9.97,
+        "peakDb": -0.66,
+        "boundaryJumpRatio": 0.17
+      },
+      "trigger": [
+        "tailSilent",
+        "bitRate=112118<128000"
+      ],
+      "loopFile": "library/2d/bgm-loops/rhythm3d__bgm-neon-pulse.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/rhythm3d__bgm-neon-pulse.mp3",
+      "bytes": 1144940,
+      "sha256": "4bf552b76c1f341e15b6662c04aabd6961fadefcfd68700422cbf77863a50d94",
+      "bitRate": 160271,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.15,
+      "trimEndSec": 60.05,
+      "trimmedDurationSec": 59.9,
+      "crossfadeSec": 2.75,
+      "loopDurationSec": 57.15,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -10.43,
+        "thresholdDb": -16.43
+      },
+      "metrics": {
+        "headRmsDb": -17.15,
+        "tailRmsDb": -16.5,
+        "seamDiffDb": 0.65,
+        "rmsDb": -10.23,
+        "peakDb": -0.99,
+        "boundaryJumpRatio": 0.04
+      },
+      "usedBy2d": [
+        "snake",
+        "quiz-typing"
+      ]
+    },
+    {
+      "bgmId": "3d:rhythm3d:bgm-starlight-rush",
+      "sourceId": "bgm-starlight-rush",
+      "sourceFile": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-starlight-rush.mp3",
+      "sourceBytes": 903357,
+      "sourceSha256": "36ff4d91fa3afd42b87969c4cca3fe205c9aa3c2344906c7b964b7a885b97b62",
+      "sourceBitRate": 112117,
+      "sourceMetrics": {
+        "headRmsDb": -17.27,
+        "tailRmsDb": null,
+        "seamDiffDb": null,
+        "rmsDb": -9.3,
+        "peakDb": -0.3,
+        "boundaryJumpRatio": 0.2
+      },
+      "trigger": [
+        "tailSilent",
+        "bitRate=112117<128000"
+      ],
+      "loopFile": "library/2d/bgm-loops/rhythm3d__bgm-starlight-rush.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/rhythm3d__bgm-starlight-rush.mp3",
+      "bytes": 1215052,
+      "sha256": "7b5ebd093297c219154ebaa93a48b8827dbcee6f8575bc06d940d6a80362faf4",
+      "bitRate": 160270,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.75,
+      "trimEndSec": 63.15,
+      "trimmedDurationSec": 62.4,
+      "crossfadeSec": 1.75,
+      "loopDurationSec": 60.65,
+      "gainDb": -0.24,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -9.61,
+        "thresholdDb": -15.61
+      },
+      "metrics": {
+        "headRmsDb": -17.37,
+        "tailRmsDb": -15.98,
+        "seamDiffDb": 1.39,
+        "rmsDb": -9.8,
+        "peakDb": -0.8,
+        "boundaryJumpRatio": 0.22
+      },
+      "usedBy2d": [
+        "rhythm-memory",
+        "rhythm-piano",
+        "rhythm-tiles"
+      ]
+    },
+    {
+      "bgmId": "3d:rogue3d:bgm-dungeon-march",
+      "sourceId": "bgm-dungeon-march",
+      "sourceFile": "engines/3d/apps/rogue3d/public/assets/audio/bgm-dungeon-march.mp3",
+      "sourceBytes": 1161413,
+      "sourceSha256": "3093e3c557d31882cbff1a3d508570b7826cdaabf990b5af33504695a5f91d39",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -30.45,
+        "tailRmsDb": -71.56,
+        "seamDiffDb": 41.11,
+        "rmsDb": -18.36,
+        "peakDb": -4.46,
+        "boundaryJumpRatio": 1.96
+      },
+      "trigger": [
+        "seamDiffDb=41.11>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/rogue3d__bgm-dungeon-march.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/rogue3d__bgm-dungeon-march.mp3",
+      "bytes": 1031148,
+      "sha256": "312a6888f11548edec8d199c3b4991948a1f871adde2d8a2d4ba7fa0be121020",
+      "bitRate": 160333,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.45,
+      "trimEndSec": 55.15,
+      "trimmedDurationSec": 54.7,
+      "crossfadeSec": 3.25,
+      "loopDurationSec": 51.45,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.33,
+        "thresholdDb": -25.33
+      },
+      "metrics": {
+        "headRmsDb": -18,
+        "tailRmsDb": -18.17,
+        "seamDiffDb": 0.17,
+        "rmsDb": -18.53,
+        "peakDb": -4.77,
+        "boundaryJumpRatio": 0.09
+      },
+      "usedBy2d": [
+        "cards-roguelike",
+        "roguelike-grid",
+        "cards-dungeon"
+      ]
+    },
+    {
+      "bgmId": "3d:rogue3d:bgm-library-secrets",
+      "sourceId": "bgm-library-secrets",
+      "sourceFile": "engines/3d/apps/rogue3d/public/assets/audio/bgm-library-secrets.mp3",
+      "sourceBytes": 1161415,
+      "sourceSha256": "e0f3090bf196c46988915b2ecc911cd6e3d3db43fffbdd6c1027bec8250c54dc",
+      "sourceBitRate": 160195,
+      "sourceMetrics": {
+        "headRmsDb": -29.76,
+        "tailRmsDb": -40.57,
+        "seamDiffDb": 10.81,
+        "rmsDb": -19.09,
+        "peakDb": -4.41,
+        "boundaryJumpRatio": 0.5
+      },
+      "trigger": [
+        "seamDiffDb=10.81>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/rogue3d__bgm-library-secrets.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/rogue3d__bgm-library-secrets.mp3",
+      "bytes": 1062364,
+      "sha256": "fdef6b4e767e726cb5d0e48e42b523fd0832d5c47a5ec4bcb625cbfbf7be7eb4",
+      "bitRate": 160356,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.35,
+      "trimEndSec": 55.35,
+      "trimmedDurationSec": 55,
+      "crossfadeSec": 2,
+      "loopDurationSec": 53,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -20.33,
+        "thresholdDb": -26.33
+      },
+      "metrics": {
+        "headRmsDb": -16.86,
+        "tailRmsDb": -16.93,
+        "seamDiffDb": 0.07,
+        "rmsDb": -19.26,
+        "peakDb": -4.73,
+        "boundaryJumpRatio": 0.32
+      },
+      "usedBy2d": [
+        "idiom",
+        "quiz-chain"
+      ]
+    },
+    {
+      "bgmId": "3d:room-decor:bgm-cream-morning",
+      "sourceId": "bgm-cream-morning",
+      "sourceFile": "engines/3d/apps/room-decor/public/assets/audio/bgm-cream-morning.mp3",
+      "sourceBytes": 1161419,
+      "sourceSha256": "d5a107c79f1b4b93ab22ac542c94b1f988e35ace69918abcd848a4fc818d573f",
+      "sourceBitRate": 160195,
+      "sourceMetrics": {
+        "headRmsDb": -33.75,
+        "tailRmsDb": -68.23,
+        "seamDiffDb": 34.48,
+        "rmsDb": -18.78,
+        "peakDb": -1.58,
+        "boundaryJumpRatio": 0.27
+      },
+      "trigger": [
+        "seamDiffDb=34.48>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/room-decor__bgm-cream-morning.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/room-decor__bgm-cream-morning.mp3",
+      "bytes": 1075320,
+      "sha256": "40c67dba83a88e7995b2732fdf2bd2fb5c9776e03aa335524a4e2182d07672f7",
+      "bitRate": 160345,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.45,
+      "trimEndSec": 56.35,
+      "trimmedDurationSec": 55.9,
+      "crossfadeSec": 2.25,
+      "loopDurationSec": 53.65,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -20.07,
+        "thresholdDb": -26.07
+      },
+      "metrics": {
+        "headRmsDb": -17.98,
+        "tailRmsDb": -18.18,
+        "seamDiffDb": 0.2,
+        "rmsDb": -19.01,
+        "peakDb": -2.09,
+        "boundaryJumpRatio": 0.23
+      },
+      "usedBy2d": [
+        "solitaire",
+        "sim-cafe"
+      ]
+    },
+    {
+      "bgmId": "3d:room-decor:bgm-dusk-lounge",
+      "sourceId": "bgm-dusk-lounge",
+      "sourceFile": "engines/3d/apps/room-decor/public/assets/audio/bgm-dusk-lounge.mp3",
+      "sourceBytes": 1161417,
+      "sourceSha256": "3b99f4fc09567baaa2ba6cf47faaa1148bbac07e9ae844507dbb92b13f49f93e",
+      "sourceBitRate": 160195,
+      "sourceMetrics": {
+        "headRmsDb": -28.83,
+        "tailRmsDb": -65.02,
+        "seamDiffDb": 36.19,
+        "rmsDb": -17.93,
+        "peakDb": -1.57,
+        "boundaryJumpRatio": 4.54
+      },
+      "trigger": [
+        "seamDiffDb=36.19>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/room-decor__bgm-dusk-lounge.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/room-decor__bgm-dusk-lounge.mp3",
+      "bytes": 1009064,
+      "sha256": "64fe357d5545edcd5e3cc328992970f78641acc9293929cbd2d6227eaca1b9ff",
+      "bitRate": 160327,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.05,
+      "trimEndSec": 52.15,
+      "trimmedDurationSec": 52.1,
+      "crossfadeSec": 1.75,
+      "loopDurationSec": 50.35,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -23.07,
+        "thresholdDb": -29.07
+      },
+      "metrics": {
+        "headRmsDb": -14.56,
+        "tailRmsDb": -14.85,
+        "seamDiffDb": 0.29,
+        "rmsDb": -17.83,
+        "peakDb": -2.01,
+        "boundaryJumpRatio": 0.09
+      },
+      "usedBy2d": [
+        "grid-color",
+        "sim-dressup"
+      ]
+    },
+    {
+      "bgmId": "3d:room-decor:bgm-sage-garden",
+      "sourceId": "bgm-sage-garden",
+      "sourceFile": "engines/3d/apps/room-decor/public/assets/audio/bgm-sage-garden.mp3",
+      "sourceBytes": 1161417,
+      "sourceSha256": "85b806c00da54f7243368e70c4d293a9f34d3d230fcbfa6e47258f48afad2d00",
+      "sourceBitRate": 160195,
+      "sourceMetrics": {
+        "headRmsDb": -42.26,
+        "tailRmsDb": -69,
+        "seamDiffDb": 26.74,
+        "rmsDb": -18.42,
+        "peakDb": -4.01,
+        "boundaryJumpRatio": 5.05
+      },
+      "trigger": [
+        "seamDiffDb=26.74>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/room-decor__bgm-sage-garden.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/room-decor__bgm-sage-garden.mp3",
+      "bytes": 1047464,
+      "sha256": "2cb8cbc8688d19db0fd3b2cb8a1037502da042c2cf9cdeb2d5f9a81ce62a30b0",
+      "bitRate": 160377,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 2.85,
+      "trimEndSec": 56.85,
+      "trimmedDurationSec": 54,
+      "crossfadeSec": 1.75,
+      "loopDurationSec": 52.25,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -18.71,
+        "thresholdDb": -24.71
+      },
+      "metrics": {
+        "headRmsDb": -21.81,
+        "tailRmsDb": -21.69,
+        "seamDiffDb": 0.12,
+        "rmsDb": -18.5,
+        "peakDb": -4.35,
+        "boundaryJumpRatio": 0.07
+      },
+      "usedBy2d": [
+        "sim-fishing",
+        "sim-flower",
+        "quiz-language"
+      ]
+    },
+    {
+      "bgmId": "3d:sokoban3d:bgm-cabin",
+      "sourceId": "bgm-cabin",
+      "sourceFile": "engines/3d/apps/sokoban3d/public/assets/audio/bgm/bgm-cabin.mp3",
+      "sourceBytes": 1161409,
+      "sourceSha256": "db7d2135c05e52d2da2264f9c1671d41a5e18bf619532a15d79c5cfdd5928268",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -28.22,
+        "tailRmsDb": -67.97,
+        "seamDiffDb": 39.75,
+        "rmsDb": -18.99,
+        "peakDb": -2.75,
+        "boundaryJumpRatio": 0.69
+      },
+      "trigger": [
+        "seamDiffDb=39.75>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/sokoban3d__bgm-cabin.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/sokoban3d__bgm-cabin.mp3",
+      "bytes": 1003252,
+      "sha256": "5cfa706912e62a2c5b71f1f62cd366eecb92f283674f0ea393b52810e220bbc2",
+      "bitRate": 160359,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.15,
+      "trimEndSec": 52.45,
+      "trimmedDurationSec": 52.3,
+      "crossfadeSec": 2.25,
+      "loopDurationSec": 50.05,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -22.98,
+        "thresholdDb": -28.98
+      },
+      "metrics": {
+        "headRmsDb": -20.07,
+        "tailRmsDb": -20.08,
+        "seamDiffDb": 0,
+        "rmsDb": -18.89,
+        "peakDb": -3.02,
+        "boundaryJumpRatio": 0.07
+      },
+      "usedBy2d": [
+        "box-push",
+        "sim-organize",
+        "merge-board",
+        "physics-pin"
+      ]
+    },
+    {
+      "bgmId": "3d:sokoban3d:bgm-igloo",
+      "sourceId": "bgm-igloo",
+      "sourceFile": "engines/3d/apps/sokoban3d/public/assets/audio/bgm/bgm-igloo.mp3",
+      "sourceBytes": 1161409,
+      "sourceSha256": "92b9516baa57c85019f77d81981590c0c4bd1276e11e80d92610a3c3f8756b00",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -30.54,
+        "tailRmsDb": -39.59,
+        "seamDiffDb": 9.04,
+        "rmsDb": -19.08,
+        "peakDb": -1.65,
+        "boundaryJumpRatio": 4.36
+      },
+      "trigger": [
+        "seamDiffDb=9.04>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/sokoban3d__bgm-igloo.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/sokoban3d__bgm-igloo.mp3",
+      "bytes": 1105972,
+      "sha256": "28161178c8c724ae32cc9e10ef1e53f83ecb237a3b85a244cbc957d66f0b73b6",
+      "bitRate": 160285,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.75,
+      "trimEndSec": 57.45,
+      "trimmedDurationSec": 56.7,
+      "crossfadeSec": 1.5,
+      "loopDurationSec": 55.2,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -20.64,
+        "thresholdDb": -26.64
+      },
+      "metrics": {
+        "headRmsDb": -20.7,
+        "tailRmsDb": -21.55,
+        "seamDiffDb": 0.85,
+        "rmsDb": -19.38,
+        "peakDb": -1.99,
+        "boundaryJumpRatio": 0.49
+      },
+      "usedBy2d": [
+        "word-guess",
+        "grid-nonogram"
+      ]
+    },
+    {
+      "bgmId": "3d:td3d:bgm-grass",
+      "sourceId": "bgm-grass",
+      "sourceFile": "engines/3d/apps/td3d/public/assets/audio/bgm-grass.mp3",
+      "sourceBytes": 1161399,
+      "sourceSha256": "31bc4a75643db0b6f8d0f650c9319514f3bf3ad0d07b117820411f4490f878da",
+      "sourceBitRate": 160192,
+      "sourceMetrics": {
+        "headRmsDb": -33.82,
+        "tailRmsDb": -75.1,
+        "seamDiffDb": 41.28,
+        "rmsDb": -18.5,
+        "peakDb": -5.19,
+        "boundaryJumpRatio": 0.07
+      },
+      "trigger": [
+        "seamDiffDb=41.28>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/td3d__bgm-grass.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/td3d__bgm-grass.mp3",
+      "bytes": 1087232,
+      "sha256": "6ee716e673025b57b79b2990a93b71646dd3094c7bc1c4b2876632a93d244c67",
+      "bitRate": 160329,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.65,
+      "trimEndSec": 56.15,
+      "trimmedDurationSec": 55.5,
+      "crossfadeSec": 1.25,
+      "loopDurationSec": 54.25,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.87,
+        "thresholdDb": -25.87
+      },
+      "metrics": {
+        "headRmsDb": -20.75,
+        "tailRmsDb": -19.79,
+        "seamDiffDb": 0.96,
+        "rmsDb": -18.72,
+        "peakDb": -5.16,
+        "boundaryJumpRatio": 0.43
+      },
+      "usedBy2d": [
+        "physics-slingshot",
+        "tower-defense",
+        "roguelike-archer"
+      ]
+    },
+    {
+      "bgmId": "3d:td3d:bgm-snow",
+      "sourceId": "bgm-snow",
+      "sourceFile": "engines/3d/apps/td3d/public/assets/audio/bgm-snow.mp3",
+      "sourceBytes": 1161398,
+      "sourceSha256": "cbd968609aa864bef0d606e6b540f727fcb0388e9a141b30beb1e7aae22eb455",
+      "sourceBitRate": 160192,
+      "sourceMetrics": {
+        "headRmsDb": -35.4,
+        "tailRmsDb": -71.1,
+        "seamDiffDb": 35.71,
+        "rmsDb": -18.95,
+        "peakDb": -4.63,
+        "boundaryJumpRatio": 4.4
+      },
+      "trigger": [
+        "seamDiffDb=35.71>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/td3d__bgm-snow.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/td3d__bgm-snow.mp3",
+      "bytes": 1037304,
+      "sha256": "dc06ef4cbf00dc7adb62382db96ea8ecd049f57e2fa5b4ee7a9d0cd03c91f208",
+      "bitRate": 160356,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.75,
+      "trimEndSec": 55.75,
+      "trimmedDurationSec": 55,
+      "crossfadeSec": 3.25,
+      "loopDurationSec": 51.75,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.09,
+        "thresholdDb": -25.09
+      },
+      "metrics": {
+        "headRmsDb": -20.51,
+        "tailRmsDb": -20.2,
+        "seamDiffDb": 0.31,
+        "rmsDb": -19.07,
+        "peakDb": -4.99,
+        "boundaryJumpRatio": 0.13
+      },
+      "usedBy2d": [
+        "tower-maze"
+      ]
+    },
+    {
+      "bgmId": "3d:tilt-maze:bgm-cosmic-drift",
+      "sourceId": "bgm-cosmic-drift",
+      "sourceFile": "engines/3d/apps/tilt-maze/public/assets/audio/bgm-cosmic-drift.mp3",
+      "sourceBytes": 1161416,
+      "sourceSha256": "d90ed1096fcbdd0b38d004f7cb7bc12c4228e3efe1d08e2d8cab0d43a07bbb8f",
+      "sourceBitRate": 160195,
+      "sourceMetrics": {
+        "headRmsDb": -29.37,
+        "tailRmsDb": -64.2,
+        "seamDiffDb": 34.84,
+        "rmsDb": -18.52,
+        "peakDb": -2.04,
+        "boundaryJumpRatio": 0.41
+      },
+      "trigger": [
+        "seamDiffDb=34.84>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/tilt-maze__bgm-cosmic-drift.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/tilt-maze__bgm-cosmic-drift.mp3",
+      "bytes": 882348,
+      "sha256": "020d330cdeea51d2106f8d9aee2950e25ff676fa7a0686e98e3e308cf6ba3708",
+      "bitRate": 160426,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.55,
+      "trimEndSec": 47.55,
+      "trimmedDurationSec": 47,
+      "crossfadeSec": 3,
+      "loopDurationSec": 44,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -18.38,
+        "thresholdDb": -24.38
+      },
+      "metrics": {
+        "headRmsDb": -20.92,
+        "tailRmsDb": -21,
+        "seamDiffDb": 0.08,
+        "rmsDb": -17.9,
+        "peakDb": -2.53,
+        "boundaryJumpRatio": 0.13
+      },
+      "usedBy2d": [
+        "arcade-gravity"
+      ]
+    },
+    {
+      "bgmId": "3d:tilt-maze:bgm-garden-waltz",
+      "sourceId": "bgm-garden-waltz",
+      "sourceFile": "engines/3d/apps/tilt-maze/public/assets/audio/bgm-garden-waltz.mp3",
+      "sourceBytes": 1161416,
+      "sourceSha256": "69e07c48cd8715d0f5dc0f1297ecbb565aa14833f7f947fe8fcd39d3afb0ad25",
+      "sourceBitRate": 160195,
+      "sourceMetrics": {
+        "headRmsDb": -32.09,
+        "tailRmsDb": -75.98,
+        "seamDiffDb": 43.89,
+        "rmsDb": -19.15,
+        "peakDb": -7.17,
+        "boundaryJumpRatio": 0.14
+      },
+      "trigger": [
+        "seamDiffDb=43.89>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/tilt-maze__bgm-garden-waltz.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/tilt-maze__bgm-garden-waltz.mp3",
+      "bytes": 1018188,
+      "sha256": "71548c2b3680488c198f1d86b0ec3c50cd519d5a36e8ea1667966b18ac340a17",
+      "bitRate": 160344,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.75,
+      "trimEndSec": 53.05,
+      "trimmedDurationSec": 52.3,
+      "crossfadeSec": 1.5,
+      "loopDurationSec": 50.8,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.85,
+        "thresholdDb": -25.85
+      },
+      "metrics": {
+        "headRmsDb": -19.15,
+        "tailRmsDb": -19.73,
+        "seamDiffDb": 0.58,
+        "rmsDb": -19.1,
+        "peakDb": -7.37,
+        "boundaryJumpRatio": 0.17
+      },
+      "usedBy2d": [
+        "grid-maze"
+      ]
+    },
+    {
+      "bgmId": "3d:whack3d:bgm-kitchen-swing",
+      "sourceId": "bgm-kitchen-swing",
+      "sourceFile": "engines/3d/apps/whack3d/public/assets/audio/bgm-kitchen-swing.mp3",
+      "sourceBytes": 1161413,
+      "sourceSha256": "7fc3195e17b6450c2830ad2683094e51fac2703f02d017a99482dca198ba05b3",
+      "sourceBitRate": 160194,
+      "sourceMetrics": {
+        "headRmsDb": -32.62,
+        "tailRmsDb": -60.9,
+        "seamDiffDb": 28.28,
+        "rmsDb": -19.08,
+        "peakDb": -3.06,
+        "boundaryJumpRatio": 0.3
+      },
+      "trigger": [
+        "seamDiffDb=28.28>6"
+      ],
+      "loopFile": "library/2d/bgm-loops/whack3d__bgm-kitchen-swing.mp3",
+      "url": "/forge-assets/assetforge/file/2d/bgm-loops/whack3d__bgm-kitchen-swing.mp3",
+      "bytes": 1074348,
+      "sha256": "986bebadb55f93f7ad5371d083741981076641b2f65fcaea23de50ac171d3ce2",
+      "bitRate": 160350,
+      "sampleRate": 48000,
+      "channels": 2,
+      "trimStartSec": 0.75,
+      "trimEndSec": 55.35,
+      "trimmedDurationSec": 54.6,
+      "crossfadeSec": 1,
+      "loopDurationSec": 53.6,
+      "gainDb": 0,
+      "envelope": {
+        "frameSec": 0.1,
+        "medianDb": -19.51,
+        "thresholdDb": -25.51
+      },
+      "metrics": {
+        "headRmsDb": -20.03,
+        "tailRmsDb": -20.53,
+        "seamDiffDb": 0.5,
+        "rmsDb": -19.23,
+        "peakDb": -3.56,
+        "boundaryJumpRatio": 0.02
+      },
+      "usedBy2d": [
+        "arcade-slice",
+        "sim-cook",
+        "merge-orders",
+        "kids-literacy"
+      ]
+    }
+  ],
+  "untouched": [
+    {
+      "bgmId": "3d:cube-turn:bgm-wood",
+      "sourceId": "bgm-wood",
+      "origin": "ai",
+      "sourceSeamDiffDb": 0.99,
+      "sourceBitRate": 160194,
+      "reason": "源曲首尾能量差 ≤6 dB 且码率 ≥128k，直接沿用源文件"
+    },
+    {
+      "bgmId": "3d:escape-room:bgm-study",
+      "sourceId": "bgm-study",
+      "origin": "ai",
+      "sourceSeamDiffDb": 5.8,
+      "sourceBitRate": 160194,
+      "reason": "源曲首尾能量差 ≤6 dB 且码率 ≥128k，直接沿用源文件"
+    },
+    {
+      "bgmId": "3d:golf3d:bgm-garden",
+      "sourceId": "bgm-garden",
+      "origin": "ai",
+      "sourceSeamDiffDb": 0.26,
+      "sourceBitRate": 160193,
+      "reason": "源曲首尾能量差 ≤6 dB 且码率 ≥128k，直接沿用源文件"
+    },
+    {
+      "bgmId": "3d:golf3d:bgm-island",
+      "sourceId": "bgm-island",
+      "origin": "ai",
+      "sourceSeamDiffDb": 2.24,
+      "sourceBitRate": 160193,
+      "reason": "源曲首尾能量差 ≤6 dB 且码率 ≥128k，直接沿用源文件"
+    },
+    {
+      "bgmId": "3d:hidden3d:bgm-toys-march",
+      "sourceId": "bgm-toys-march",
+      "origin": "ai",
+      "sourceSeamDiffDb": 0.07,
+      "sourceBitRate": 160194,
+      "reason": "源曲首尾能量差 ≤6 dB 且码率 ≥128k，直接沿用源文件"
+    },
+    {
+      "bgmId": "3d:hoops:bgm-park-carnival",
+      "sourceId": "bgm-park-carnival",
+      "origin": "ai",
+      "sourceSeamDiffDb": 1.64,
+      "sourceBitRate": 160194,
+      "reason": "源曲首尾能量差 ≤6 dB 且码率 ≥128k，直接沿用源文件"
+    },
+    {
+      "bgmId": "3d:hoops:bgm-street-neon",
+      "sourceId": "bgm-street-neon",
+      "origin": "ai",
+      "sourceSeamDiffDb": 0.6,
+      "sourceBitRate": 160194,
+      "reason": "源曲首尾能量差 ≤6 dB 且码率 ≥128k，直接沿用源文件"
+    },
+    {
+      "bgmId": "3d:hop-platform:bgm-cloud",
+      "sourceId": "bgm-cloud",
+      "origin": "ai",
+      "sourceSeamDiffDb": 1.42,
+      "sourceBitRate": 160195,
+      "reason": "源曲首尾能量差 ≤6 dB 且码率 ≥128k，直接沿用源文件"
+    },
+    {
+      "bgmId": "3d:idle-mine3d:bgm-crystal-cavern",
+      "sourceId": "bgm-crystal-cavern",
+      "origin": "ai",
+      "sourceSeamDiffDb": 4.58,
+      "sourceBitRate": 160196,
+      "reason": "源曲首尾能量差 ≤6 dB 且码率 ≥128k，直接沿用源文件"
+    },
+    {
+      "bgmId": "3d:sokoban3d:bgm-garden",
+      "sourceId": "bgm-garden",
+      "origin": "ai",
+      "sourceSeamDiffDb": 5.6,
+      "sourceBitRate": 160194,
+      "reason": "源曲首尾能量差 ≤6 dB 且码率 ≥128k，直接沿用源文件"
+    },
+    {
+      "bgmId": "3d:whack3d:bgm-garden-bounce",
+      "sourceId": "bgm-garden-bounce",
+      "origin": "ai",
+      "sourceSeamDiffDb": 3.21,
+      "sourceBitRate": 160194,
+      "reason": "源曲首尾能量差 ≤6 dB 且码率 ≥128k，直接沿用源文件"
+    },
+    {
+      "bgmId": "3d:whack3d:bgm-workshop-groove",
+      "sourceId": "bgm-workshop-groove",
+      "origin": "ai",
+      "sourceSeamDiffDb": 0,
+      "sourceBitRate": 160195,
+      "reason": "源曲首尾能量差 ≤6 dB 且码率 ≥128k，直接沿用源文件"
+    }
+  ]
+}

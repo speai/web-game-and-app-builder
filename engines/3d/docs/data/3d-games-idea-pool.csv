@@ -1,0 +1,117 @@
+id,cat,nameCn,nameEn,play,kernel,tier,wave,fit,form,note
+lane-runner,C1,车道疾跑,Lane Dash,三车道自动前进，换道、跳跃、滑铲躲障碍并收集金币,kernel-lane-runner,A,P0,强,无尽,首发垂直切片；验证追尾相机、车道生成、对象池与触摸换道
+loop-runner,C1,回环疾跑,Loop Dash,沿螺旋回环坡道奔跑，换道躲开缺口与障碍,kernel-loop-runner,B,P3,强,无尽,复用 3D 车道原语
+ball-runner,C1,滚球冲关,Ball Runner,操控滚球下坡避障，过加速带与跳台吃宝石,kernel-ball-runner,B,P1,强,关卡,验证球体滚动与坡道碰撞
+slope-slide,C1,坡道滑行,Slope Slide,滑雪下坡左右转向，穿过旗门并收集雪花,kernel-slope-slide,C,P2,强,限时,复用坡道与地形条带原语
+hop-platform,C1,高空跳台,Sky Hopper,连续踩平台向上跳，躲开移动平台与弹簧,kernel-hop-platform,A,P1,强,关卡,平台跳跃 + 落脚判定 + 关卡数据
+tunnel-fly,C1,隧道飞行,Tunnel Fly,穿过圆环、躲开立柱，在管道里贴壁飞行,kernel-tunnel-fly,B,P1,强,无尽,隧道生成器 + 穿环判定
+roof-leap,C1,屋顶飞跃,Roof Leap,第一人称屋顶跑酷，助跑跳跃与滑索,kernel-roof-leap,C,P3,强,关卡,晕动风险：默认关闭镜头晃动并尊重 reduced-motion
+rail-dash,C1,变轨冲刺,Rail Dash,三条轨道间切换，躲车流吃能量,kernel-rail-dash,B,P2,强,无尽,与 lane-runner 共用车道与障碍原语
+lava-rise,C1,熔岩上升,Lava Rise,平台被上升熔岩淹没前不断向上跳,kernel-lava-rise,C,P3,强,无尽,复用跳台原语
+gate-run,C1,数字闸门,Gate Run,穿过加减乘除闸门改变队伍人数并冲向终点,kernel-gate-run,C,P3,中,关卡,门牌数字渲染 + 队伍小人 InstancedMesh
+match3-3d,C2,立体三消,Cube Match,在 3D 棋盘上交换相邻方块，三连消除并触发连锁,kernel-match3-3d,A,P1,中,关卡,立体棋盘 + 交换动画 + 死局重排
+sokoban3d,C2,立体推箱,Box Push 3D,在 3D 房间里把所有箱子推到目标点,kernel-sokoban3d,B,P1,强,关卡,关卡包必须带 BFS 可解性证明
+tilt-maze,C2,迷宫滚球,Tilt Maze,倾斜盘面让滚球避开深坑，收集星星后滚到终点,kernel-tilt-maze,A,P0,强,关卡,首发垂直切片；验证球体碰撞、斜坡与确定性回放
+slide3d,C2,立体滑块,Slide Block 3D,滑动方块让主块从出口滑出,kernel-slide3d,C,P3,中,关卡,2D 滑块内核思路的 3D 化
+cube-turn,C2,方块转面,Cube Turn,转动立方体每一层，把每个面都恢复同色,kernel-cube-turn,A,P1,强,限时,层旋转动画 + 复原校验；名称只用通用描述
+block-fit,C2,积木拼装,Block Fit,旋转 3D 拼块并落进对应槽位,kernel-block-fit,B,P2,强,关卡,吸附判定 + 网格数据
+pipe3d,C2,立体水管,Pipe Flow 3D,旋转管道把水源接到出口,kernel-pipe3d,C,P3,中,关卡,路径连通判定
+laser3d,C2,光线折镜,Mirror Beam,转动镜面让激光经多次反射击中靶心,kernel-laser3d,B,P3,强,关卡,射线反射 + 3D 镜面朝向
+tower-balance,C2,平衡抽木,Block Balance,逐层抽走木块，重心偏出就会倒塌,kernel-tower-balance,B,P2,中,回合,近似重心判定，不做完整刚体求解
+memory3d,C2,立体配对,Memory 3D,翻转 3D 卡片，找出相同图案配对,kernel-memory3d,C,P3,弱,关卡,3D 仅是展示壳，规则同 2D 翻牌
+layer-pop,C2,层层消除,Layer Pop,点选两个相同的外露方块成对消除,kernel-layer-pop,C,P3,中,关卡,外露判定
+cube-merge,C2,数字立方,Cube Merge,合并相同数字方块升阶，冲向目标数字,kernel-cube-merge,B,P2,中,无尽,数字方块 + 合并动画
+bridge-build,C2,空间搭桥,Bridge Build,用有限积木搭桥，让小球滚到终点,kernel-bridge-build,B,P3,强,关卡,简化结构判定：跨度 + 支撑点
+pin-pull3d,C2,立体拔针,Pin Pull 3D,按顺序拔掉插销，让机关落到目标位,kernel-pin-pull3d,B,P2,中,关卡,运动学下落 + 槽位吸附
+ring-align,C2,旋转对齐,Ring Align,旋转内外圆环让缺口对齐并穿环,kernel-ring-align,C,P3,中,限时,环角状态与判定
+wire-route,C2,立体走线,Wire Route,在 3D 网格上把起点和终点连成一条线,kernel-wire-route,C,P3,中,关卡,路径判定
+whack3d,C3,地鼠三洞,Whack 3D,地鼠从 3D 地洞冒头，点中得分，别打炸弹,kernel-whack3d,B,P0,中,限时,首发垂直切片；验证射线拾取、限时计分与 DOM 投影
+breakout3d,C3,立体打砖,Breakout 3D,移动挡板反弹球，击碎立体砖墙,kernel-breakout3d,B,P1,强,关卡,球体反射 + 砖块 InstancedMesh
+hoops,C3,投篮机,Hoop Shot,拖拽蓄力把篮球投进 3D 篮筐，连续命中加分,kernel-hoops,A,P1,强,限时,抛物线弹道 + 篮筐与篮板碰撞
+ring-toss,C3,套圈摊,Ring Toss,抛出手中的圈，套中越多奖品得分越高,kernel-ring-toss,B,P2,强,回合,抛掷弹道 + 套中判定
+snake3d,C3,方块贪吃,Snake 3D,在 3D 平面上吃果子变长，别撞墙和自己,kernel-snake3d,B,P2,中,无尽,网格贪吃蛇的 3D 呈现
+roll-merge,C3,滚球合成,Roll Merge,滚动同阶小球撞击合成大球，冲高分,kernel-roll-merge,A,P2,强,限时,球体运动学 + 合并规则
+ring-pass,C3,旋转穿环,Ring Pass,控制小球穿过不断旋转的圆环缺口,kernel-ring-pass,C,P3,强,无尽,环角 + 穿环判定
+bowling,C3,保龄球道,Bowling Lane,滑动投球，把球道尽头的球瓶全部击倒,kernel-bowling,B,P2,强,回合,轻量瓶体碰撞 + 击倒判定
+darts3d,C3,飞镖靶,Dart 3D,抛掷飞镖命中靶面，按环区计分,kernel-darts3d,C,P3,中,回合,落点判定 + 环区计分
+golf3d,C3,迷你高尔夫,Mini Golf 3D,拖拽推杆让球绕过障碍滚进洞杯,kernel-golf3d,B,P2,强,关卡,球体滚动 + 地形与洞杯判定
+pool3d,C3,台球清台,Pool 3D,拖动瞄准击球，把目标球全部打进袋口,kernel-pool3d,B,P2,强,关卡,弹性碰撞 + 袋口判定
+slice3d,C3,水果切切,Slice 3D,水果被抛起时划过切开，躲开炸弹并打连击,kernel-slice3d,B,P1,中,限时,弹道 + 滑动切割判定
+catch3d,C3,接果篮,Fruit Catch,移动果篮接住掉落的水果，别接炸弹,kernel-catch3d,C,P3,中,限时,轻量版落物玩法
+stack-jump,C3,弹跳叠高,Jump Stack,方块跳到下一块上，叠得越高分数越高,kernel-stack-jump,B,P1,中,无尽,跳跃蓄力 + 落点判定
+hammer-dodge,C3,摆锤闪避,Hammer Dodge,躲开旋转摆锤，走到终点拿到钥匙,kernel-hammer-dodge,C,P3,中,关卡,摆锤角度判定 + 走位
+pop3d,C3,踩气球,Balloon Pop,点击戳破 3D 气球阵，避开炸弹气球,kernel-pop3d,C,P3,中,限时,点选拾取
+stack-tower,C4,叠叠塔,Stack Tower,方块左右移动，看准时机落下叠到最高,kernel-stack-tower,B,P0,强,无尽,首发垂直切片；最薄 3D 模板基线
+balance-board,C4,平衡滚球盘,Balance Board,倾斜盘面让球收集星星并停到终点,kernel-balance-board,A,P1,强,关卡,三关三心三星；复用迷宫滚球物理原语
+domino,C4,多米诺,Domino Run,推倒第一块骨牌，触发整条连锁,kernel-domino,C,P2,中,关卡,序列判定 + 倒伏动画
+block-smash,C4,拆方块,Block Smash,击碎积木塔的关键支撑点让它倒下,kernel-block-smash,C,P2,中,关卡,简化支撑判定
+sling3d,C4,弹弓击塔,Sling Strike,拉弹弓发射弹丸击倒积木塔,kernel-sling3d,B,P2,强,关卡,弹道 + 积木冲击判定
+seesaw,C4,跷跷板配平,Seesaw Balance,往两端放砝码，让横梁保持平衡,kernel-seesaw,C,P3,中,关卡,力矩求和判定
+spin-balance,C4,转盘叠塔,Spin Stack,转盘把落下的方块接到塔顶，叠稳不倒,kernel-spin-balance,C,P3,中,无尽,转速 + 落点判定
+trampoline,C4,弹簧跳床,Trampoline,落到弹床上不断弹起，命中中心加倍,kernel-trampoline,C,P3,中,无尽,弹跳曲线 + 中心判定
+sand-fill,C4,倒沙填形,Sand Fill,把沙子倒进容器，填满目标轮廓,kernel-sand-fill,C,P3,中,关卡,近似体积填充
+bounce3d,C4,弹跳球,Bounce Ball,控制小球弹跳穿过浮台，落得越远越好,kernel-bounce3d,C,P3,中,无尽,弹跳运动学
+diorama,C5,小岛沙盘,Tiny Isle,在网格小岛上摆放建筑、树木和道路,kernel-diorama,A,P1,强,沙盒,网格存档 + 摆放相机；沙盘类旗舰
+voxel-build,C5,方块沙盒,Block Sandbox,用有限方块自由搭建并保存作品,kernel-voxel-build,B,P2,强,沙盒,体素数量上限 + 存档体积控制
+idle-mine3d,C5,放置小矿,Idle Mine 3D,挖方块得矿石升级工具，离线也有收益,kernel-idle-mine3d,B,P3,中,挂机,切后台必须暂停渲染，离线按时间结算
+farm3d,C5,立体农场,Farm 3D,播种、浇水、收获、出售的循环经营,kernel-farm3d,B,P2,强,挂机,格子农田 + 时间结算
+aquarium,C5,水族箱,Tiny Aquarium,养鱼、喂食，装饰自己的 3D 鱼缸,kernel-aquarium,B,P2,中,挂机,鱼群 InstancedMesh + 离线产出
+sweet-shop,C5,甜品铺,Sweet Shop,按订单制作甜品并升级设备,kernel-shop3d,C,P3,中,关卡,制作步骤状态机
+room-decor,C5,房间装扮,Room Decor,拖拽家具布置自己的 3D 小屋,kernel-room-decor,B,P2,强,沙盒,槽位吸附 + 饰品格
+merge-evolve,C5,合成进化,Merge Evolve,合成同阶物品，进化出新的物种,kernel-merge-evolve,B,P2,中,无尽,合成链数据
+capsule,C5,扭蛋机,Capsule Machine,投币扭蛋，开出公仔收集图鉴,kernel-capsule,C,P2,中,浏览,概率公示 + 图鉴存档
+pet3d,C5,立体电子宠,Pet 3D,喂食、玩耍、清洁，把宠物养大,kernel-pet3d,C,P3,中,挂机,状态衰减 + 离线结算
+tree-grow,C5,种树养成,Tree Grow,挂机浇水施肥，长成一棵大树,kernel-tree-grow,C,P3,弱,挂机,成长阶段 + 离线结算
+train-set,C5,轨道小火车,Train Set,拼接轨道，看小火车沿着轨道跑起来,kernel-train-set,B,P3,强,沙盒,轨道连通 + 样条行驶
+tower-build,C5,叠层大厦,Tower Build,逐层加建楼层，同时保持重心平衡,kernel-tower-build,C,P3,中,无尽,近似重心判定
+parking,C5,停车场调度,Parking Jam,挪走挡路的车，让目标车辆开出去,kernel-parking,C,P3,弱,关卡,滑块式车辆移动
+td3d,C6,立体塔防,Tower Defense 3D,在道路两侧建塔，守住一波波敌人,kernel-td3d,A,P2,强,关卡,寻路 + 建塔校验 + 八波守卫
+hex-tactics,C6,六角战棋,Hex Tactics,在六角格上移动单位，轮流攻击对手,kernel-hex-tactics,B,P2,中,回合,六角坐标 + 回合状态机
+rogue3d,C6,迷你肉鸽,Mini Rogue 3D,走格探索地牢、打怪升级、三选一强化,kernel-rogue3d,A,P3,强,关卡,回合地牢 + 肉鸽构筑
+base-defend,C6,基地守卫,Base Defend,自由摆放炮台，守住基地不被拆,kernel-base-defend,C,P3,中,关卡,炮台射程 + 波次
+auto-battle,C6,自动战团,Auto Squad,招募并合成单位，自动开打,kernel-auto-battle,C,P3,弱,挂机,数值对撞 + 阵容
+lane-push,C6,推塔对冲,Lane Push,派兵沿路对冲，先推掉对方塔获胜,kernel-lane-push,C,P3,中,关卡,兵线状态机
+battleship3d,C6,格子战船,Fleet Grid 3D,在 3D 海图上猜对方舰船的位置,kernel-battleship3d,C,P3,中,回合,棋盘猜位
+board3d,C6,立体棋局,Board 3D,在 3D 棋盘上下黑白翻转棋或连珠,kernel-board3d,B,P3,中,回合,翻转棋与连珠两选一
+escape-room,C7,密室开门,Escape Room,在 3D 房间里找线索、开机关、逃出去,kernel-escape-room,A,P2,强,关卡,物品栏 + 机关状态机 + 线索链
+hidden3d,C7,找物房间,Hidden Room 3D,按清单在 3D 房间里找出隐藏的小物件,kernel-hidden3d,B,P2,中,关卡,物品点位数据 + 误点计错
+walk-collect,C7,纸箱世界,Box World,在纸箱小岛里走动探索，收集物件入册,kernel-walk-collect,B,P3,强,关卡,固定小地图 + 收集册
+spot3d,C7,立体找不同,Spot 3D,对比两座 3D 场景，点出所有不同之处,kernel-spot3d,C,P2,强,关卡,差异点数据 + 点击判定
+memory-path,C7,记忆宫殿,Memory Path,记住亮起的台阶顺序，然后依次踩回去,kernel-memory-path,C,P3,中,关卡,序列记忆
+story3d,C7,分支小剧场,Diorama Story,在立体场景里做选择，触发不同结局,kernel-story3d,C,P3,中,浏览,分支叙事状态机（2D 叙事框架的 3D 版）
+gadget3d,C7,开关机关房,Gadget Room,点按开关、齿轮和滑块，把灯全部点亮,kernel-gadget3d,C,P3,中,关卡,开关状态机
+inspect3d,C7,线索侦探,Clue Inspector,旋转物品寻找隐藏线索，再回答问题,kernel-inspect3d,C,P3,中,浏览,旋转查看 + 线索标记
+lane-racer,C8,三线赛车,Lane Racer,三车道躲车流，按住氮气冲刺拿高分,kernel-lane-racer,B,P2,强,限时,与 lane-runner 共用车道原语
+kart-lap,C8,迷你卡丁,Mini Kart,绕环形赛道跑圈，刷新最快圈速,kernel-kart-lap,B,P3,强,限时,样条赛道 + 圈数计时
+penalty3d,C8,点球大战,Penalty 3D,拖拽射门，踢出弧线骗过守门员,kernel-penalty3d,B,P2,强,关卡,射门弹道 + 门将判定
+badminton,C8,羽毛球对打,Rally Badminton,左右移动挥拍，把羽毛球打回去,kernel-badminton,C,P3,中,回合,弹道 + 回击判定
+curling,C8,冰壶,Curling Club,滑出冰壶让它停在得分圈内,kernel-curling,C,P3,中,回合,摩擦滑行 + 得分圈
+disc-golf,C8,飞盘高尔夫,Disc Golf,抛飞盘让它飞进目标框,kernel-disc-golf,C,P3,中,关卡,弹道 + 目标框
+pong3d,C8,立体乒乓,Pong 3D,在 3D 球台上来回对拉,kernel-pong3d,C,P3,中,回合,球台反弹
+home-run,C8,全垒打,Home Run,看准时机挥棒，把球打得越远越好,kernel-home-run,C,P2,中,限时,时机判定 + 弹道
+rhythm3d,C9,立体音轨,Rhythm Highway,3D 跑道上的音符落到判定线时击打,kernel-rhythm3d,B,P2,中,关卡,谱面 + 判定窗口（沿用 2D 节奏内核思路）
+beat-tap3d,C9,敲击方块,Beat Blocks,跟着节拍点击亮起的方块,kernel-beat-tap3d,C,P3,中,关卡,节拍谱面
+music-fountain,C9,音乐喷泉,Beat Fountain,跟着节拍点击，让喷泉变色喷涌,kernel-beat-fountain,C,P3,弱,浏览,节奏触发粒子
+rhythm-hop,C9,节奏跳格,Rhythm Hop,踩在节拍点上跳到下一格,kernel-rhythm-hop,C,P3,中,无尽,节拍 + 跳跃判定
+count3d,C10,数数积木,Count Blocks,数一数图中有几块积木，选出答案,kernel-count3d,C,P2,中,关卡,计数题生成
+shape-sort3d,C10,形状配对,Shape Sort 3D,把立体形状投进对应的孔洞,kernel-shape-sort3d,C,P2,中,关卡,形状匹配
+letter-run,C10,字母收集,Letter Run,跑酷收集字母，拼出目标单词,kernel-letter-run,C,P3,中,关卡,词表自拟
+solar3d,C10,太阳系漫游,Solar Tour,点一点行星，看看它的知识卡片,kernel-solar3d,C,P3,中,浏览,知识点卡片（常识自拟）
+molecule,C10,分子拼装,Molecule Build,把原子拼成简单分子,kernel-molecule,C,P3,强,关卡,顶点吸附
+math-pick3d,C10,加减果篮,Math Basket,按算式捡起正确数量的水果,kernel-math-pick3d,C,P3,中,关卡,口算题生成
+color-sort3d,C10,颜色分拣,Color Sort 3D,把彩球扫进同色的桶里,kernel-color-sort3d,C,P2,中,关卡,碰撞分拣
+maze-kids,C10,儿童迷宫,Kids Maze 3D,走 3D 迷宫找到出口,kernel-maze-kids,C,P3,强,关卡,迷宫生成 + 可解性
+bubble3d,C11,捏泡泡墙,Bubble Wall,点破满满一面 3D 泡泡,kernel-bubble3d,C,P2,中,无尽,泡泡状态
+paint3d,C11,涂色模型,Paint 3D,给低多边形模型涂上喜欢的颜色,kernel-paint3d,B,P3,强,沙盒,面级上色 + 存档
+chop3d,C11,切切乐,Chop 3D,滑动刀刃，切开飞过来的物品,kernel-chop3d,C,P2,中,限时,滑动轨迹判定
+squish3d,C11,挤压解压,Squish 3D,按住挤压软乎乎的方块,kernel-squish3d,C,P3,中,浏览,挤压形变
+marble-run,C11,滚珠滑道,Marble Run,拼接滑道，让珠子一路滚到终点,kernel-marble-run,B,P3,强,沙盒,轨道连通 + 滚动
+spinner,C11,旋转陀螺,Spinner,滑动让陀螺转得更久,kernel-spinner,C,P3,弱,无尽,角速度衰减
+stargaze,C11,星空漫游,Stargaze,拖动视角看星座与行星,kernel-stargaze,C,P3,中,浏览,星空 Points + 相机环绕
+umbrella,C11,雨滴伞,Rain Umbrella,移动雨伞，接住落下的雨滴,kernel-umbrella,C,P3,弱,限时,落物判定
+showcase,C12,桌面摆件,Desk Showcase,360° 旋转查看奖杯或模型,kernel-showcase,C,P2,中,浏览,转台相机 + 光照风格展示
+snowglobe,C12,水晶球,Snow Globe,摇一摇，看雪花在球里飘落,kernel-snowglobe,C,P3,中,浏览,粒子雪花 + 摇晃检测
+cake,C12,生日蛋糕,Birthday Cake,插蜡烛、许愿、吹蜡烛,kernel-cake,C,P3,中,浏览,互动小仪式
+popup-card,C12,立体贺卡,Popup Card,翻开一张会弹出 3D 场景的贺卡,kernel-popup-card,C,P3,中,浏览,翻页动画 + 弹出
+voxel-paint,C12,体素画板,Voxel Paint,在 3D 体素画布上画画,kernel-voxel-paint,C,P3,强,沙盒,体素落点 + 存档
+turntable,C12,收藏转台,Turntable,旋转转台，展示收集到的藏品,kernel-turntable,C,P3,中,浏览,转台旋转 + 藏品槽

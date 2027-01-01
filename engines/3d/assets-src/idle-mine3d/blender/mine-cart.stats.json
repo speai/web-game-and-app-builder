@@ -1,0 +1,264 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\blender\\mine-cart.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\models\\mine-cart.glb",
+  "bytes": 174724,
+  "elapsedMs": 2050.5,
+  "scene": "Scene",
+  "objectCount": 28,
+  "objectsByType": {
+    "MESH": 28
+  },
+  "meshes": [
+    {
+      "name": "Chassis",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "Bed",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "WoodDark"
+      ]
+    },
+    {
+      "name": "SideL",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "SideR",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "EndF",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "EndB",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Rib-1_-0.5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "Rib-1_0.0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "Rib-1_0.5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "TopRail-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Steel"
+      ]
+    },
+    {
+      "name": "Rib1_-0.5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "Rib1_0.0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "Rib1_0.5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "TopRail1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Steel"
+      ]
+    },
+    {
+      "name": "TopRailF",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Steel"
+      ]
+    },
+    {
+      "name": "TopRailB",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Steel"
+      ]
+    },
+    {
+      "name": "LampBracket",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "LampGlow",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowWarm"
+      ]
+    },
+    {
+      "name": "OreHeap0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "OreHeap1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GoldDark"
+      ]
+    },
+    {
+      "name": "OreHeap2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "OreHeap3",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GoldDark"
+      ]
+    },
+    {
+      "name": "OreHeap4",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "OreHeap5",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GoldDark"
+      ]
+    },
+    {
+      "name": "Wheel_FL",
+      "vertices": 200,
+      "triangles": 372,
+      "materials": [
+        "IronDark",
+        "Steel"
+      ]
+    },
+    {
+      "name": "Wheel_FR",
+      "vertices": 200,
+      "triangles": 372,
+      "materials": [
+        "IronDark",
+        "Steel"
+      ]
+    },
+    {
+      "name": "Wheel_RL",
+      "vertices": 200,
+      "triangles": 372,
+      "materials": [
+        "IronDark",
+        "Steel"
+      ]
+    },
+    {
+      "name": "Wheel_RR",
+      "vertices": 200,
+      "triangles": 372,
+      "materials": [
+        "IronDark",
+        "Steel"
+      ]
+    }
+  ],
+  "totalVertices": 1682,
+  "totalTriangles": 3156,
+  "materials": [
+    "GlowWarm",
+    "Gold",
+    "GoldDark",
+    "IronDark",
+    "Steel",
+    "Wood",
+    "WoodDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

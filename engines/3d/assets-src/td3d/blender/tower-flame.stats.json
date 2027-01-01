@@ -1,0 +1,197 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\blender\\tower-flame.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\models\\tower-flame.glb",
+  "bytes": 92328,
+  "elapsedMs": 406.4,
+  "scene": "Scene",
+  "objectCount": 21,
+  "objectsByType": {
+    "MESH": 20,
+    "EMPTY": 1
+  },
+  "meshes": [
+    {
+      "name": "TowerFlame_Base0",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "TowerFlameStone"
+      ]
+    },
+    {
+      "name": "TowerFlame_Base1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "TowerFlameBrass"
+      ]
+    },
+    {
+      "name": "TowerFlame_BaseRing",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "TowerFlameBrass"
+      ]
+    },
+    {
+      "name": "TowerFlame_Body",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "TowerFlameIron"
+      ]
+    },
+    {
+      "name": "TowerFlame_Rib0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerFlameIronDark"
+      ]
+    },
+    {
+      "name": "TowerFlame_Rib1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerFlameIronDark"
+      ]
+    },
+    {
+      "name": "TowerFlame_Rib2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerFlameIronDark"
+      ]
+    },
+    {
+      "name": "TowerFlame_Rib3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerFlameIronDark"
+      ]
+    },
+    {
+      "name": "TowerFlame_Bowl",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "TowerFlameIronDark"
+      ]
+    },
+    {
+      "name": "TowerFlame_BowlRim",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "TowerFlameBrass"
+      ]
+    },
+    {
+      "name": "TowerFlame_BowlBand",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "TowerFlameBrass"
+      ]
+    },
+    {
+      "name": "TowerFlame_Pipe0",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "TowerFlameBrass"
+      ]
+    },
+    {
+      "name": "TowerFlame_Pipe1",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "TowerFlameBrass"
+      ]
+    },
+    {
+      "name": "TowerFlame_Pipe2",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "TowerFlameBrass"
+      ]
+    },
+    {
+      "name": "TowerFlame_Core",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "TowerFlameLava"
+      ]
+    },
+    {
+      "name": "TowerFlame_FlameA",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "TowerFlameFire"
+      ]
+    },
+    {
+      "name": "TowerFlame_FlameB",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "TowerFlameFireRed"
+      ]
+    },
+    {
+      "name": "TowerFlame_FlameC",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "TowerFlameFire"
+      ]
+    },
+    {
+      "name": "TowerFlame_Stoke",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TowerFlameIron"
+      ]
+    },
+    {
+      "name": "TowerFlame_StokeGlow",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "TowerFlameLava"
+      ]
+    }
+  ],
+  "totalVertices": 986,
+  "totalTriangles": 1904,
+  "materials": [
+    "TowerFlameBrass",
+    "TowerFlameFire",
+    "TowerFlameFireRed",
+    "TowerFlameIron",
+    "TowerFlameIronDark",
+    "TowerFlameLava",
+    "TowerFlameStone"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

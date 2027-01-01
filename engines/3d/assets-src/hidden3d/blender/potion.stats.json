@@ -1,0 +1,114 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\blender\\potion.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\models\\potion.glb",
+  "bytes": 53388,
+  "elapsedMs": 369.0,
+  "scene": "Scene",
+  "objectCount": 10,
+  "objectsByType": {
+    "MESH": 10
+  },
+  "meshes": [
+    {
+      "name": "Body",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "Glass"
+      ]
+    },
+    {
+      "name": "Liquid",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowGreen"
+      ]
+    },
+    {
+      "name": "Neck",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "Glass"
+      ]
+    },
+    {
+      "name": "Lip",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "GlowGreen"
+      ]
+    },
+    {
+      "name": "Cork",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "WoodLight"
+      ]
+    },
+    {
+      "name": "Collar",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "Rope"
+      ]
+    },
+    {
+      "name": "Tag",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Bubble0",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "GlowGreen"
+      ]
+    },
+    {
+      "name": "Bubble1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "GlowGreen"
+      ]
+    },
+    {
+      "name": "Bubble2",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "GlowGreen"
+      ]
+    }
+  ],
+  "totalVertices": 814,
+  "totalTriangles": 1596,
+  "materials": [
+    "Cream",
+    "Glass",
+    "GlowGreen",
+    "Rope",
+    "WoodLight"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

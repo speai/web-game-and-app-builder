@@ -1,0 +1,45 @@
+{
+  "id": "./",
+  "name": "台球清台 · Pool Clear 3D",
+  "short_name": "台球清台",
+  "description": "旗舰级 3D 台球清台：英伦球房 / 赛博霓虹 / 皇室酒红三主题，清台 / 限时 / 每日三模式，清漆台球桌与 16 颗号码球，支持全屏与离线安装。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#120b07",
+  "theme_color": "#120b07",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["games", "sports"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    {
+      "name": "清台模式",
+      "short_name": "清台",
+      "description": "直接开始一局清台挑战",
+      "url": "./?start=clear",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "限时挑战",
+      "short_name": "限时",
+      "description": "直接开始 90 秒限时挑战",
+      "url": "./?start=timed",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "每日球局",
+      "short_name": "每日",
+      "description": "直接开始今日每日球局",
+      "url": "./?start=daily",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

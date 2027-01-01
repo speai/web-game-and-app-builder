@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\pendant-lamp.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\pendant-lamp.glb",
+  "bytes": 49616,
+  "elapsedMs": 355.9,
+  "scene": "Scene",
+  "objectCount": 6,
+  "objectsByType": {
+    "MESH": 6
+  },
+  "meshes": [
+    {
+      "name": "Rose",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Cord",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "MetalDark"
+      ]
+    },
+    {
+      "name": "Shade",
+      "vertices": 314,
+      "triangles": 624,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "ShadeRim",
+      "vertices": 168,
+      "triangles": 336,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "GlowCore",
+      "vertices": 164,
+      "triangles": 324,
+      "materials": [
+        "Glow"
+      ]
+    },
+    {
+      "name": "Finial",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Metal"
+      ]
+    }
+  ],
+  "totalVertices": 830,
+  "totalTriangles": 1640,
+  "materials": [
+    "Glow",
+    "Metal",
+    "MetalDark",
+    "Palette"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

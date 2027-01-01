@@ -1,0 +1,1448 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:rhythm3d",
+  "engine": "3d",
+  "slug": "rhythm3d",
+  "title": "立体音轨",
+  "titleEn": "Beat Lane",
+  "category": {
+    "id": "arcade",
+    "label": "音乐节奏",
+    "labelEn": "Rhythm"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:26.422Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "霓虹夜店、复古赛博与星门舞台三座三维节奏舞台：音符沿三条发光音轨向判定线滑落，在恰当时机点击收下 Perfect / Great / Good，连续命中点燃连击、EQ 光柱、射灯光束与粒子；金音符额外加分。三模式（曲目挑战 3 首原创曲 / 每日曲目按日期生成谱面 / 无尽冲分 90 秒）、3–5 命或无限命、四档速度、三档判定、延迟校准与触感反馈；Blender 5.3 程序化建模 13 个 GLB、本地 ComfyUI（Z-Image Turbo）15 张 1024² 主题贴图与 9 张法线贴图、程序化合成 3 首原创曲目 BGM 与 16 个原创音效。",
+  "stats": {
+    "nodes": 25,
+    "verified": 25,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 63,
+    "assetsBytes": 16171995
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；本模板三主题舞台 / 音轨 / 音箱 / 灯光架 / 奖杯 GLB、3 首原创曲目 BGM 与 16 个音效为原创 / 程序化生成（CC0-1.0），15 张 1024² 主题贴图、图标与启动屏由本地 ComfyUI（Z-Image Turbo）生成",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:rhythm3d:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/rhythm3d/art-bible.md",
+          "bytes": 16430,
+          "sha256": "355f8cc30fed30cc8e5f050f0dbb5618a99423a56783fc2d9c9076804edb0be1"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-rhythm3d/package.json",
+          "bytes": 327,
+          "sha256": "c8bc41d953af226dcdcba29d60e9aa5731fae60dbd19606a1324e7f38bf99c83"
+        },
+        {
+          "path": "engines/3d/examples/rhythm3d/rhythm3d-1.1.0-single.json",
+          "bytes": 9187,
+          "sha256": "7ef043c244e3bea687037f2bb8934bea8ebf90b0abe1e5ce58a5738fa3ebfa58"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（曲目挑战 / 每日曲目 / 无尽冲分）· 内核包 kernel-rhythm3d",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-rhythm3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-rhythm3d",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-rhythm3d/src/charts.generated.ts",
+          "bytes": 11869,
+          "sha256": "247ebddc8c572174ff9da604cf0aabeb0e644376e6423008d421d38f8dc47e38"
+        },
+        {
+          "path": "engines/3d/packages/kernel-rhythm3d/src/index.ts",
+          "bytes": 24812,
+          "sha256": "5307b97f529b566416d61779f741315cefee6f6a88ba94365e3d0b4fddf20ecd"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "2 个源文件 · 单测 1 个文件 / 606 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-rhythm3d/test/kernel-rhythm3d.test.ts"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（13 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/models/stage.glb",
+          "bytes": 164892,
+          "sha256": "c80cd6d47f1706246567791885d5596d5d8f417d002f4c925ce910292e8f3b0a",
+          "label": "stage"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/models/lane.glb",
+          "bytes": 51532,
+          "sha256": "9e8ebd92771d7410e82185911ce149284ff499ca989e8b7ca9cacf901880977b",
+          "label": "lane"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/models/judge-line.glb",
+          "bytes": 61084,
+          "sha256": "9649db8e1fbc310daa1928de571afd6e3d081d3c934449bafc5de98ac3a63dab",
+          "label": "judge-line"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/models/note.glb",
+          "bytes": 50472,
+          "sha256": "8254b43dcf18c67c05a319a133f82983ab4e2db25ad35253bcb8c8a22ad363d0",
+          "label": "note"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/models/gold-note.glb",
+          "bytes": 56552,
+          "sha256": "719000df147aec4fbe9eccea89eb15b5ba11d82f581efcb286851871da8415ef",
+          "label": "gold-note"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/models/speaker.glb",
+          "bytes": 73568,
+          "sha256": "f92ac21dfcf559ee7163f7ba884b2f762ef714e3d2750c540b1196b2a7602fe0",
+          "label": "speaker"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/models/truss.glb",
+          "bytes": 140924,
+          "sha256": "e70411e408cb2be0113b15b4233d506b08b2673da7598a443fe6cf233935293f",
+          "label": "truss"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/models/eq-bar.glb",
+          "bytes": 29528,
+          "sha256": "e88b2a5eeebdfdd8d741316214599b37c3a77d5e782a8677f8a1da24279bdb53",
+          "label": "eq-bar"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/models/ring.glb",
+          "bytes": 51416,
+          "sha256": "48989b673dfafee7022002bae72b9bd9fe7d0b312f5e5c6e9a71fdff63acd41b",
+          "label": "ring"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/models/trophy.glb",
+          "bytes": 106084,
+          "sha256": "fc4a6c3dd6b68694a44929c014ce503f1d5d53510cbfdde38aef042238917b6b",
+          "label": "trophy"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/models/env-neon.glb",
+          "bytes": 236240,
+          "sha256": "6e982ac4ad44569a936ba6a929d6cc98677236ec7549292affdabf16e946282e",
+          "label": "env-neon"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/models/env-cyber.glb",
+          "bytes": 260556,
+          "sha256": "f117f6cccb5f4a9525f12c2dc881786051c60eb33a9c141d49384eb3ab970449",
+          "label": "env-cyber"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/models/env-cosmic.glb",
+          "bytes": 364796,
+          "sha256": "c63e2da6c149cfca816141bcf905d36ccc75153aed0b5485775791b0d98e6c81",
+          "label": "env-cosmic"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/rhythm3d/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/rhythm3d/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:tex-rhythm3d-neon-floor",
+      "stage": "texture",
+      "title": "neon 霓虹夜店主题环境地面基色（EnvFloor）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：霓虹夜店舞池的深紫黑色抛光环氧树脂地面，细密均匀的微磨砂颗粒与极细的银紫反光晶点，隐约透出规则排列的暗紫色六边形防滑压纹，表面干净高级，几乎纯色不抢眼，无文字无图案，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 8101,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-floor.jpg",
+          "bytes": 264634,
+          "sha256": "5fbc0e8b6760b051ebdd8ba1787e314f9e119c8bda3696af8426ec44ea10cbff",
+          "label": "tex-rhythm3d-neon-floor"
+        }
+      ],
+      "durationMs": 4236,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rhythm3d-neon-floor · 1024×1024 · 服务端 4171 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-floor.png）未入库，此处指向由母版派生的发布文件：tex-rhythm3d-neon-floor",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-neon-floor.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:tex-rhythm3d-neon-lane",
+      "stage": "texture",
+      "title": "neon 主题音符轨道面板基色（RhythmLanePanel）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：深靛蓝紫色的阳极氧化铝金属面板，竖向细密均匀的金属拉丝纹理，表面有极淡的规则微孔阵列与细腻的哑光缎面反光，高级电子舞台设备质感，无文字无标志无图案，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 8111,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-lane.jpg",
+          "bytes": 120123,
+          "sha256": "4fecc924d0d473fe38eed65f4e948fb1a0e5aea31c7b8c009f59ee988918f035",
+          "label": "tex-rhythm3d-neon-lane"
+        }
+      ],
+      "durationMs": 4217,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rhythm3d-neon-lane · 1024×1024 · 服务端 4153 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-lane.png）未入库，此处指向由母版派生的发布文件：tex-rhythm3d-neon-lane",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-neon-lane.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:tex-rhythm3d-neon-wall",
+      "stage": "texture",
+      "title": "neon 主题舞台背墙基色（RhythmStageWall）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：霓虹夜店舞台背墙的黑色吸音软包与哑光碳黑金属镶板，规则细密的菱格压纹，接缝处有极细的暗紫色金属饰条与小铆钉，暗调高级克制，无文字无标志，平面正交正对拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 8121,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-wall.jpg",
+          "bytes": 186971,
+          "sha256": "a21f2da28672356dee8da73d2767366953e84246326ec9bcae7b7ae48fe7f3b7",
+          "label": "tex-rhythm3d-neon-wall"
+        }
+      ],
+      "durationMs": 4209,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rhythm3d-neon-wall · 1024×1024 · 服务端 4147 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-wall.png）未入库，此处指向由母版派生的发布文件：tex-rhythm3d-neon-wall",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-neon-wall.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:tex-rhythm3d-art-neon",
+      "stage": "texture",
+      "title": "neon 主题主视觉（舞台大屏 RhythmScreen / 歌曲封面）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横构图未来感电子音乐节舞台主视觉：深邃的紫黑色夜店空间，巨大的霓虹拱门与竖直光管墙，品红与青蓝色激光束穿过薄雾，顶部悬挂镜面迪斯科球，舞台前沿发光灯带，空中漂浮少量几何音浪光环，强烈霓虹辉光与光晕，左右对称构图，高对比高饱和，电影级灯光与体积雾，画面干净无人物无文字无标志，高端游戏主视觉渲染，超精细。",
+      "seed": 8131,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-neon.jpg",
+          "bytes": 185260,
+          "sha256": "527dcb429f906431958277837c17c0013321f5d2afcbbd5665e3045ffa208410",
+          "label": "tex-rhythm3d-art-neon"
+        }
+      ],
+      "durationMs": 4196,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rhythm3d-art-neon · 1024×1024 · 服务端 4134 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-neon.png）未入库，此处指向由母版派生的发布文件：tex-rhythm3d-art-neon",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-art-neon.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:tex-rhythm3d-cyber-floor",
+      "stage": "texture",
+      "title": "cyber 赛博日落主题环境地面基色（EnvFloor）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：雨夜赛博都市的深色沥青与环氧地坪混合地面，细密均匀的颗粒质感，表面带着极克制的湿润反光与淡淡的品红橙色霓虹倒影，边缘略有细密裂纹与磨损纹理，整体暗调，无文字无图案，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 8201,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-floor.jpg",
+          "bytes": 333445,
+          "sha256": "f281dee5fccd752f24e38fd47979e8e263f79ee22c58684c7262e2e06e86ca21",
+          "label": "tex-rhythm3d-cyber-floor"
+        }
+      ],
+      "durationMs": 4224,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rhythm3d-cyber-floor · 1024×1024 · 服务端 4161 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-floor.png）未入库，此处指向由母版派生的发布文件：tex-rhythm3d-cyber-floor",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cyber-floor.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:tex-rhythm3d-cyber-lane",
+      "stage": "texture",
+      "title": "cyber 主题音符轨道面板基色（RhythmLanePanel）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：赛博朋克风格的深灰黑色碳纤维编织面板，细密清晰的斜纹碳纤维织理，边缘嵌有极细的暗金色金属箔线与微弱的橙色反光边，表面光滑高级，无文字无标志，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 8211,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-lane.jpg",
+          "bytes": 287851,
+          "sha256": "d392ea6bf17f141e3160b0d508e0b0a6183fa1455312a2ac5f4d0f8ad8d746e9",
+          "label": "tex-rhythm3d-cyber-lane"
+        }
+      ],
+      "durationMs": 4191,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rhythm3d-cyber-lane · 1024×1024 · 服务端 4125 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-lane.png）未入库，此处指向由母版派生的发布文件：tex-rhythm3d-cyber-lane",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cyber-lane.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:tex-rhythm3d-cyber-wall",
+      "stage": "texture",
+      "title": "cyber 主题舞台背墙基色（RhythmStageWall）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：赛博朋克都市高架下舞台背墙的深紫黑色金属百叶与工业镶板，横向规则排列的百叶格栅与细密铆钉，表面有轻微掉漆磨损与暗橙色锈迹细节，暗调高级，无文字无涂鸦，平面正交正对拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+      "seed": 8221,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-wall.jpg",
+          "bytes": 208672,
+          "sha256": "b50b67ce9529e181c6e885e07e039eb79f61a45f315eaa636ec8178add2d83ff",
+          "label": "tex-rhythm3d-cyber-wall"
+        }
+      ],
+      "durationMs": 4208,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rhythm3d-cyber-wall · 1024×1024 · 服务端 4144 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-wall.png）未入库，此处指向由母版派生的发布文件：tex-rhythm3d-cyber-wall",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cyber-wall.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:tex-rhythm3d-art-cyber",
+      "stage": "texture",
+      "title": "cyber 主题主视觉（舞台大屏 RhythmScreen / 歌曲封面）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横构图赛博朋克合成波日落城市主视觉：巨大的橙粉色条纹落日悬在城市天际线后方，深紫色高楼剪影与点点霓虹窗灯，高架光轨横跨天空，两侧棕榈树剪影，湿润地面映出霓虹倒影，橙粉与紫蓝色强烈对比，构图对称震撼，复古未来主义电影级渲染，画面干净无人物无文字无标志，高端游戏主视觉，超精细。",
+      "seed": 8231,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-cyber.jpg",
+          "bytes": 151585,
+          "sha256": "66f83e7c6776ed8ee28fad35b51bc7b175a5829dc76c32b4fbf39113b0a6f1fc",
+          "label": "tex-rhythm3d-art-cyber"
+        }
+      ],
+      "durationMs": 4220,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rhythm3d-art-cyber · 1024×1024 · 服务端 4160 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-cyber.png）未入库，此处指向由母版派生的发布文件：tex-rhythm3d-art-cyber",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-art-cyber.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:tex-rhythm3d-cosmic-floor",
+      "stage": "texture",
+      "title": "cosmic 星际轨道主题环境地面基色（EnvFloor）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：未来星际轨道站观景甲板的深蓝黑色金属地板，细密规则的防滑六边形网格纹路与极细的装甲拼接缝，金属表面点缀细微星尘般的光点颗粒与冷蓝色微反光，哑光细腻高级，无文字无标志，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。",
+      "seed": 8301,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-floor.jpg",
+          "bytes": 224041,
+          "sha256": "497d8916f6eedd65d2bb2148a67abb12b6d6f57c0783aeb7d828d97fbae7244f",
+          "label": "tex-rhythm3d-cosmic-floor"
+        }
+      ],
+      "durationMs": 4196,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rhythm3d-cosmic-floor · 1024×1024 · 服务端 4131 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-floor.png）未入库，此处指向由母版派生的发布文件：tex-rhythm3d-cosmic-floor",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cosmic-floor.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:tex-rhythm3d-cosmic-lane",
+      "stage": "texture",
+      "title": "cosmic 主题音符轨道面板基色（RhythmLanePanel）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：星际能量导轨的深蓝紫色半透明晶体玻璃面板，内部隐约可见极细的平行导光纤维与细小星云状蓝紫微光，表面光滑如镜带细微磨砂，科技感高级克制，无文字无标志，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。",
+      "seed": 8311,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-lane.jpg",
+          "bytes": 175918,
+          "sha256": "3cb69f7a5e5d9f0438270dfa3a5ffd8aaee7d343aff4b9a54482c7ee808c850b",
+          "label": "tex-rhythm3d-cosmic-lane"
+        }
+      ],
+      "durationMs": 4224,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rhythm3d-cosmic-lane · 1024×1024 · 服务端 4160 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-lane.png）未入库，此处指向由母版派生的发布文件：tex-rhythm3d-cosmic-lane",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cosmic-lane.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:tex-rhythm3d-cosmic-wall",
+      "stage": "texture",
+      "title": "cosmic 主题舞台背墙基色（RhythmStageWall）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：太空站内舱壁的深靛蓝色蜂窝轻质复合装甲板，规则细密的六边形蜂窝夹层纹理，板缝间嵌有极细的冷蓝色微弱导光线，表面哑光金属质感，干净高级，无文字无标志，平面正交正对拍摄，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。",
+      "seed": 8321,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-wall.jpg",
+          "bytes": 240632,
+          "sha256": "369e1f3f8dd8ef5bbd0aeb4c7af51034b8098f2f74fadb11211cf66be8f7f110",
+          "label": "tex-rhythm3d-cosmic-wall"
+        }
+      ],
+      "durationMs": 4214,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rhythm3d-cosmic-wall · 1024×1024 · 服务端 4150 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-wall.png）未入库，此处指向由母版派生的发布文件：tex-rhythm3d-cosmic-wall",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cosmic-wall.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:tex-rhythm3d-art-cosmic",
+      "stage": "texture",
+      "title": "cosmic 主题主视觉（舞台大屏 RhythmScreen / 歌曲封面）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横构图科幻星际舞台主视觉：深空背景中三重同心发光星门环矗立在舞台后方，巨大的蓝紫色行星与星环悬于一侧，粉紫色小卫星相伴，悬浮的蓝白水晶与陨石带，环形空间站与星尘光雾，冷蓝与紫粉色霓虹辉光交织，构图对称宏大，电影级太空渲染，画面干净无人物无文字无标志，高端游戏主视觉，超精细。",
+      "seed": 8331,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-cosmic.jpg",
+          "bytes": 209631,
+          "sha256": "2d9ce8162a499a543fb97b20c19c52f7b09a8e05c8ce00ea94e9cf43e9a69a39",
+          "label": "tex-rhythm3d-art-cosmic"
+        }
+      ],
+      "durationMs": 4204,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rhythm3d-art-cosmic · 1024×1024 · 服务端 4141 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-cosmic.png）未入库，此处指向由母版派生的发布文件：tex-rhythm3d-art-cosmic",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-art-cosmic.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版（三轨音符立体图标）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形移动应用游戏图标：深紫蓝色渐变背景上，三条由近及远透视汇聚的霓虹发光音轨（左品红、中冰蓝、右亮紫），近景中央一枚立体的发光六边形音符水晶徽章带金色光环，背景有柔和的霓虹光晕与细小星点，强烈立体感与发光质感，居中构图，圆角正方形图标底，画面内绝对无文字无字母无数字无标志，高端旗舰手游图标，超精细 3D 渲染。",
+      "seed": 8401,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/icons/icon-512.png",
+          "bytes": 274083,
+          "sha256": "097d46a5e2f27f284b9341de9cb6341b175e058fd322e8ba5bd59f279d0aa3bf",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/icons/icon-192.png",
+          "bytes": 51665,
+          "sha256": "4f6453b38a724b49315d0cfc3c7238d777c57fbf92929354a2d3995fb842f6ac",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/icons/icon-maskable-512.png",
+          "bytes": 167121,
+          "sha256": "89123bdda2f322da8d90a087db8bba6db93de199d2f0f378453938871fddd34b",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/icons/apple-touch-icon.png",
+          "bytes": 39330,
+          "sha256": "130ad118f5a95cae02e08ea61c8b56d63bff0fbc59a71c9f3a4c7ca0f6eb39d0",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": 4189,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4127 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/icon-master.png）未入库，此处指向由母版派生的发布文件：icon-512、icon-192、icon-maskable-512、apple-touch-icon",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "竖屏启动屏（1170×2532 WebP）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖构图旗舰音乐节奏手游启动屏主视觉：夜色中的未来霓虹音浪舞台，三条笔直的发光音轨从画面底部向远处的圆形高台与巨型霓虹拱门汇聚，轨道上点缀着发光的六边形音符水晶，中景两侧是巨型音箱与桁架射灯，空中漂浮霓虹光环与光束，品红与青蓝色强霓虹辉光，对称大透视构图，画面上方留有深色空旷空间，电影级灯光与体积雾，无人物无文字无标志，超精细 3D 渲染。",
+      "seed": 8411,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 107336,
+          "sha256": "798c8854e125e1a49ff69e2ecfceb0c9c9552cce03c30eea843f4c651a867304",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 156054,
+          "sha256": "ffca6206824a815712c48c208da2e8b22dad4a1a78cdd1d9e976c9dedf9f2cc3",
+          "label": "splash-landscape"
+        }
+      ],
+      "durationMs": 7284,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 896×1984 · 服务端 7222 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/splash-portrait.png）未入库，此处指向由母版派生的发布文件：splash-portrait、splash-landscape",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "横屏启动屏（2532×1170 WebP）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横构图旗舰音乐节奏手游启动屏主视觉：宽幅未来霓虹音浪舞台全景，舞台中央的巨型 LED 大屏与霓虹拱门，两侧对称的巨型音箱塔与高耸灯光桁架，五束舞台射灯穿过薄雾，三条发光音轨从前景向舞台汇聚，漂浮的几何音浪光环与音符水晶，品红与青蓝色强霓虹辉光，对称透视构图，左右两侧留有深色空间，电影级灯光与体积雾，无人物无文字无标志，超精细 3D 渲染。",
+      "seed": 8421,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 107336,
+          "sha256": "798c8854e125e1a49ff69e2ecfceb0c9c9552cce03c30eea843f4c651a867304",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 156054,
+          "sha256": "ffca6206824a815712c48c208da2e8b22dad4a1a78cdd1d9e976c9dedf9f2cc3",
+          "label": "splash-landscape"
+        }
+      ],
+      "durationMs": 7365,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1984×896 · 服务端 7303 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · 母版出图（apps/rhythm3d/public/assets/textures/splash-landscape.png）未入库，此处指向由母版派生的发布文件：splash-portrait、splash-landscape",
+      "evidence": [
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 18 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-floor.jpg",
+          "bytes": 264634,
+          "sha256": "5fbc0e8b6760b051ebdd8ba1787e314f9e119c8bda3696af8426ec44ea10cbff",
+          "label": "tex-rhythm3d-neon-floor"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-lane.jpg",
+          "bytes": 120123,
+          "sha256": "4fecc924d0d473fe38eed65f4e948fb1a0e5aea31c7b8c009f59ee988918f035",
+          "label": "tex-rhythm3d-neon-lane"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-wall.jpg",
+          "bytes": 186971,
+          "sha256": "a21f2da28672356dee8da73d2767366953e84246326ec9bcae7b7ae48fe7f3b7",
+          "label": "tex-rhythm3d-neon-wall"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-neon.jpg",
+          "bytes": 185260,
+          "sha256": "527dcb429f906431958277837c17c0013321f5d2afcbbd5665e3045ffa208410",
+          "label": "tex-rhythm3d-art-neon"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-floor.jpg",
+          "bytes": 333445,
+          "sha256": "f281dee5fccd752f24e38fd47979e8e263f79ee22c58684c7262e2e06e86ca21",
+          "label": "tex-rhythm3d-cyber-floor"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-lane.jpg",
+          "bytes": 287851,
+          "sha256": "d392ea6bf17f141e3160b0d508e0b0a6183fa1455312a2ac5f4d0f8ad8d746e9",
+          "label": "tex-rhythm3d-cyber-lane"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-wall.jpg",
+          "bytes": 208672,
+          "sha256": "b50b67ce9529e181c6e885e07e039eb79f61a45f315eaa636ec8178add2d83ff",
+          "label": "tex-rhythm3d-cyber-wall"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-cyber.jpg",
+          "bytes": 151585,
+          "sha256": "66f83e7c6776ed8ee28fad35b51bc7b175a5829dc76c32b4fbf39113b0a6f1fc",
+          "label": "tex-rhythm3d-art-cyber"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-floor.jpg",
+          "bytes": 224041,
+          "sha256": "497d8916f6eedd65d2bb2148a67abb12b6d6f57c0783aeb7d828d97fbae7244f",
+          "label": "tex-rhythm3d-cosmic-floor"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-lane.jpg",
+          "bytes": 175918,
+          "sha256": "3cb69f7a5e5d9f0438270dfa3a5ffd8aaee7d343aff4b9a54482c7ee808c850b",
+          "label": "tex-rhythm3d-cosmic-lane"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-wall.jpg",
+          "bytes": 240632,
+          "sha256": "369e1f3f8dd8ef5bbd0aeb4c7af51034b8098f2f74fadb11211cf66be8f7f110",
+          "label": "tex-rhythm3d-cosmic-wall"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-cosmic.jpg",
+          "bytes": 209631,
+          "sha256": "2d9ce8162a499a543fb97b20c19c52f7b09a8e05c8ce00ea94e9cf43e9a69a39",
+          "label": "tex-rhythm3d-art-cosmic"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 107336,
+          "sha256": "798c8854e125e1a49ff69e2ecfceb0c9c9552cce03c30eea843f4c651a867304",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 156054,
+          "sha256": "ffca6206824a815712c48c208da2e8b22dad4a1a78cdd1d9e976c9dedf9f2cc3",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/icons/icon-512.png",
+          "bytes": 274083,
+          "sha256": "097d46a5e2f27f284b9341de9cb6341b175e058fd322e8ba5bd59f279d0aa3bf",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/icons/icon-192.png",
+          "bytes": 51665,
+          "sha256": "4f6453b38a724b49315d0cfc3c7238d777c57fbf92929354a2d3995fb842f6ac",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/icons/icon-maskable-512.png",
+          "bytes": 167121,
+          "sha256": "89123bdda2f322da8d90a087db8bba6db93de199d2f0f378453938871fddd34b",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/icons/apple-touch-icon.png",
+          "bytes": 39330,
+          "sha256": "130ad118f5a95cae02e08ea61c8b56d63bff0fbc59a71c9f3a4c7ca0f6eb39d0",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（19 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-neon-pulse.mp3",
+          "bytes": 859106,
+          "sha256": "18d0f006fd1a15ed6212928ee8f786bc12930a29b991fd588658243f126d99bd",
+          "label": "bgm-neon-pulse"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-cyber-drift.mp3",
+          "bytes": 883243,
+          "sha256": "b605c2cabf10c879a99f9e3d9b7a0f4e1ca751348e7e841699c5ef1a83682cbf",
+          "label": "bgm-cyber-drift"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-starlight-rush.mp3",
+          "bytes": 903357,
+          "sha256": "36ff4d91fa3afd42b87969c4cca3fe205c9aa3c2344906c7b964b7a885b97b62",
+          "label": "bgm-starlight-rush"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-hit-perfect.mp3",
+          "bytes": 5058,
+          "sha256": "9cebc4027170d6e2a964f0740c51e2b904b8f81944aedd0250abd82ed06f457a",
+          "label": "sfx-hit-perfect"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-hit-great.mp3",
+          "bytes": 4640,
+          "sha256": "13ce891ecb95618a7ae8e921810b5797bb0cbf9c913a068c3fe2822baffca767",
+          "label": "sfx-hit-great"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-hit-good.mp3",
+          "bytes": 3804,
+          "sha256": "0a5d1fe42f4043dc300619194c35db6f1aaff33241a14ce6d36b768b9f214147",
+          "label": "sfx-hit-good"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-gold.mp3",
+          "bytes": 12582,
+          "sha256": "a1692c8be73be7a40aca36699dfb87549ea24d7f193c6affdf6c521cef8f6244",
+          "label": "sfx-gold"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-miss.mp3",
+          "bytes": 5058,
+          "sha256": "93d1cc04fc8d6e6d033100675d0f22911a070ce9c34c8785150c72bb8e19a18d",
+          "label": "sfx-miss"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-empty.mp3",
+          "bytes": 2132,
+          "sha256": "a267e642bd02c225ccf78c9f5d782cc30f849c85de091be0d0a8c6182af9f6c7",
+          "label": "sfx-empty"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-combo.mp3",
+          "bytes": 6730,
+          "sha256": "eb70d516c9306f573e609542ee764a69c50ea090772915c8ba44553cfd143c55",
+          "label": "sfx-combo"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-count.mp3",
+          "bytes": 3386,
+          "sha256": "4bd06007aa6522ae38e5781eedce74434367cb6335faa8b2a3f46efaaef59e13",
+          "label": "sfx-count"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-go.mp3",
+          "bytes": 7566,
+          "sha256": "9079e41bec101d4f520024c219585df83d7c17d70c3d5d4310c2fa11711e86e1",
+          "label": "sfx-go"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-life-lost.mp3",
+          "bytes": 6312,
+          "sha256": "5719640f28ea22fb194a5992be51db99479e1989ace04f4a7ce73fd84b3a6363",
+          "label": "sfx-life-lost"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-win.mp3",
+          "bytes": 20419,
+          "sha256": "670e04f556b9e5bf0fec4c1fb5e60e78aaede3fa6777e34b9f922b9eac823fce",
+          "label": "sfx-win"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-fail.mp3",
+          "bytes": 27211,
+          "sha256": "daea4b09fe369084f1fdd3641745d22ad7466570acf5177164b2330d64ad605c",
+          "label": "sfx-fail"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-ui-tap.mp3",
+          "bytes": 2132,
+          "sha256": "3f30e685d1651d32aa5926a7cfc84cc117bcfab680017524d6b6b690e3e62fd8",
+          "label": "sfx-ui-tap"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-ui-confirm.mp3",
+          "bytes": 5058,
+          "sha256": "e071b1809f0e48413ac95743d7838c26745ad8ef663061290273a825821fa940",
+          "label": "sfx-ui-confirm"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-ui-cancel.mp3",
+          "bytes": 4222,
+          "sha256": "64cf97bce469b7bd4dd34758236576b84a212b4457b42307519b5dd5f3cd4262",
+          "label": "sfx-ui-cancel"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/sfx-ui-toggle.mp3",
+          "bytes": 2550,
+          "sha256": "b810e2b19a61c432a081a2bd3d88b29a2e15c7a30d84f3bcbe64e4827c1714cf",
+          "label": "sfx-ui-toggle"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/rhythm3d/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/package.json",
+          "bytes": 329,
+          "sha256": "f262c88311157cd0ce522a3d91061733a4980574e734cbcacb6b2c8dafe3ed7f"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/index.html",
+          "bytes": 4659,
+          "sha256": "addf1d15aa12cf87263e629b4e20778bce933b2741ddd1995f5935cc7dffbb43"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/vite.config.ts",
+          "bytes": 1515,
+          "sha256": "772aafee2100acf3ff44c14e13b2ab6dd41d13d1d0e21821e9f5549db1e30b0e"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/src/audio.ts",
+          "bytes": 11636,
+          "sha256": "b823636b4d01ee9b11befe880dfad7c9356e0965d2025eb21c265496b7232198"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/src/i18n.ts",
+          "bytes": 11286,
+          "sha256": "c5ed9e340871f4cc2f9dbfa39df6c299b2aaf3b6e8260b4926619d2eeea0e331"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/src/main.ts",
+          "bytes": 47827,
+          "sha256": "d59d57c2d54192d854cc168a56b82a27cac7d52790b506c546050c1037bb09b8"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/src/options.ts",
+          "bytes": 10168,
+          "sha256": "9542c61a24b122077e13f4972e66efc96836786483c3934efbaffa558f7e8c17"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/src/scene.ts",
+          "bytes": 38306,
+          "sha256": "d722370f59abad85f3466e7291174bfdce0253308cb81fdacb7da2d50d159cb6"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/src/style.css",
+          "bytes": 30368,
+          "sha256": "cab79f619fb247664c068a24e4c0415d355d6648b0ffb4c36d590a8727b1a55b"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/src/ui.ts",
+          "bytes": 25947,
+          "sha256": "6115b95fa4de89d1fb2060649292a4a81f7aa0a1eb1fd9449ec6fa5662ac9110"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/rhythm3d-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/rhythm3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/rhythm3d/manifest.json",
+          "bytes": 6270,
+          "sha256": "9c10f761759fb6c2a86aa2bb8d2c42569749714145ea6602a7e6b47706da7154"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/rhythm3d/app.js",
+          "bytes": 1166016,
+          "sha256": "6b07b278a2b7a13c78d7000987794b0cbc03ff9e15735854d6e81e2dc914a199"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/rhythm3d/app.css",
+          "bytes": 22834,
+          "sha256": "55c26e0d69dc507c43891b7a3e48ae86c8dd621e1524b801da872e4591768106"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/dist/index.html",
+          "bytes": 4838,
+          "sha256": "708ca14b94e4f0fb57eece596ba822d15f55e6b91a5d2720ee89599295aa6400"
+        }
+      ],
+      "durationMs": 741,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:50:00.723Z · dist 71 文件 / 9.86 MB · app.js 1,166,016 B · app.css 22,834 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/rhythm3d/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/rhythm3d/rhythm3d-1.1.0-single.html",
+          "bytes": 10301521,
+          "sha256": "a9eb3ebf56ad7236c20c88278a24bac672a6825d7b5c0eac082ffcfc49d8433d"
+        },
+        {
+          "path": "engines/3d/examples/rhythm3d/rhythm3d-1.1.0-web.zip",
+          "bytes": 7754916,
+          "sha256": "6539d76332f6625c928c3a893985b9b132b1c0fc5d9880b05fb8c50bd9df1374"
+        }
+      ],
+      "durationMs": 1254,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 9.82 MB（软 15 / 硬 20 MB）· 内联 54 文件（14 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 1110 ms / 首屏 1336 ms） · Web ZIP 73 条目",
+      "evidence": [
+        "engines/3d/examples/rhythm3d/rhythm3d-1.1.0-single.json",
+        "engines/3d/examples/rhythm3d/rhythm3d-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:rhythm3d:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头缓慢穿过霓虹音轨舞台，中央圆形传送门脉动发光，地面光轨与音符随节拍流动，两侧灯箱闪烁，粒子光点飘散，赛博霓虹色调，画面稳定连贯，无文字",
+      "seed": 20261246,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 156054,
+          "sha256": "ffca6206824a815712c48c208da2e8b22dad4a1a78cdd1d9e976c9dedf9f2cc3",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/video/intro.mp4",
+          "bytes": 1413397,
+          "sha256": "15d9e8915960d775396503ad7b6f26a2637b63fb78af8ba5fac62ad9bfd55bde",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/video/intro-master.mp4",
+          "bytes": 3200904,
+          "sha256": "b32b80d95c7c82f548637cbd41a60b5b8613e9cb121d81167b7848a853395588",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/video/outro.mp4",
+          "bytes": 1183382,
+          "sha256": "d9445c6dd7585f01f929ef6db062ca94349d86cd1b2f4c43737a58bba5d64a5f",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/video/transition.mp4",
+          "bytes": 1842745,
+          "sha256": "6796fdeb2ee90ae982179382ffb8e0c2c3de717cc9f80641c4c49bf10d31eeb1",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1684016,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 1.35 MB · SSIM 0.851 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 3.05 MB · SSIM 0.887 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 1.13 MB · SSIM 0.855 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.76 MB · SSIM 0.854 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/rhythm3d/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/rhythm3d-intro-fast-20261231T081645.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/rhythm3d-strip.jpg",
+        "engines/3d/apps/rhythm3d/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/rhythm3d-intro-master-20261231T132325.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/rhythm3d-master-strip.jpg",
+        "engines/3d/apps/rhythm3d/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/rhythm3d-outro-fast-20261231T155243.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/rhythm3d-outro-strip.jpg",
+        "engines/3d/apps/rhythm3d/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/rhythm3d-transition-fast-20261231T165245.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/rhythm3d-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.851（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.887（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.855（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.854（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "19/19 项通过 · app v0.23.0 · 载入 700 ms",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-rhythm3d-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "13/13 项通过 · app v0.23.0",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-rhythm3d-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 63/63 · AppFeel 9/9 · 矩阵 46/46 · 探针 4/4 · 安全区 3/3 · 运行时 1/1",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-rhythm3d-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 2 · 待补 0",
+      "date": "2026-12-30",
+      "evidence": "engines/3d/docs/probes/2026-12-30-rhythm3d-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 1110 ms / 首屏 1336 ms · 内联 54 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/rhythm3d/rhythm3d-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 606 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-rhythm3d/test/kernel-rhythm3d.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/rhythm3d/assets.manifest.json",
+      "role": "manifest",
+      "note": "63 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/rhythm3d/rhythm3d-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-rhythm3d/test/kernel-rhythm3d.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "15 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-neon-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-neon-lane.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-neon-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-art-neon.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cyber-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cyber-lane.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cyber-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-art-cyber.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cosmic-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cosmic-lane.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cosmic-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-art-cosmic.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/rhythm3d/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 71 文件"
+    },
+    {
+      "path": "engines/3d/examples/rhythm3d/rhythm3d-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 73 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-rhythm3d-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-rhythm3d-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-rhythm3d-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-30-rhythm3d-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

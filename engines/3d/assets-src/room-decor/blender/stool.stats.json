@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\stool.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\stool.glb",
+  "bytes": 24724,
+  "elapsedMs": 358.4,
+  "scene": "Scene",
+  "objectCount": 5,
+  "objectsByType": {
+    "MESH": 5
+  },
+  "meshes": [
+    {
+      "name": "Seat",
+      "vertices": 144,
+      "triangles": 284,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "Leg0",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Leg1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Leg2",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "FootRing",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "Metal"
+      ]
+    }
+  ],
+  "totalVertices": 348,
+  "totalTriangles": 680,
+  "materials": [
+    "Metal",
+    "Palette",
+    "Wood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

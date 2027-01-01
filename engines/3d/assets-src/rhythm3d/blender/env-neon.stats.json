@@ -1,0 +1,934 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\blender\\env-neon.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\models\\env-neon.glb",
+  "bytes": 236240,
+  "elapsedMs": 426.3,
+  "scene": "Scene",
+  "objectCount": 112,
+  "objectsByType": {
+    "MESH": 112
+  },
+  "meshes": [
+    {
+      "name": "EnvFloor",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvFloor"
+      ]
+    },
+    {
+      "name": "NeonArchL-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "NeonArchIn-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "ArchOrb-1",
+      "vertices": 128,
+      "triangles": 252,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "NeonArchL1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "NeonArchIn1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "ArchOrb1",
+      "vertices": 128,
+      "triangles": 252,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "NeonArchTop",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "NeonArchTopIn",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "LightTube0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "LightTubeCapT0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "LightTubeCapB0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "LightTube1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "LightTubeCapT1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "LightTubeCapB1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "LightTube2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "LightTubeCapT2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "LightTubeCapB2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "LightTube5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "LightTubeCapT5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "LightTubeCapB5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "LightTube6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "LightTubeCapT6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "LightTubeCapB6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "LightTube7",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "LightTubeCapT7",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "LightTubeCapB7",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "Skyline0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "SkyWin00",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin01",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin02",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin03",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin04",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin05",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin06",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "Skyline1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "SkyWin10",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin11",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin12",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin13",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin14",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin15",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin16",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin17",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin18",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin19",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "Skyline2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "SkyWin20",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin21",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin22",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin23",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin24",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin25",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin26",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin27",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin28",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "Skyline3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "SkyWin30",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin31",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin32",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin33",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin34",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin35",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin36",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin37",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin38",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin39",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin310",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin311",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "Skyline4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "SkyWin40",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin41",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin42",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin43",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin44",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "Skyline5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "SkyWin50",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin51",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin52",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin53",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin54",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "SkyWin55",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "SkyWin56",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeonSoft"
+      ]
+    },
+    {
+      "name": "DiscoBall",
+      "vertices": 222,
+      "triangles": 440,
+      "materials": [
+        "RhythmDisco"
+      ]
+    },
+    {
+      "name": "DiscoStem",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "DiscoCut",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmDisco"
+      ]
+    },
+    {
+      "name": "SideStage-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "SideStageGlow-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "SideStageStep-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "RailPost-10",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "RailPost-11",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "RailPost-12",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "RailPost-13",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "RailBar-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "SideStage1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "SideStageGlow1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "SideStageStep1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvDark"
+      ]
+    },
+    {
+      "name": "RailPost10",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "RailPost11",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "RailPost12",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "RailPost13",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "RailBar1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "NoteSculpt0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "NoteSculptRing0",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "NoteSculpt1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "NoteSculptRing1",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "NoteSculpt2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "NoteSculptRing2",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "NoteSculpt3",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "NoteSculptRing3",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "FloorStrip-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "FloorStrip1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    }
+  ],
+  "totalVertices": 2114,
+  "totalTriangles": 3796,
+  "materials": [
+    "RhythmCyan",
+    "RhythmDisco",
+    "RhythmEnvDark",
+    "RhythmEnvFloor",
+    "RhythmGold",
+    "RhythmNeon",
+    "RhythmNeon2",
+    "RhythmNeonSoft",
+    "RhythmTrim"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

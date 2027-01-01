@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\fence.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\fence.glb",
+  "bytes": 93176,
+  "elapsedMs": 338.8,
+  "scene": "dio_fence",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "FenceMesh",
+      "vertices": 688,
+      "triangles": 1300,
+      "materials": [
+        "FenceWhite",
+        "FenceCream",
+        "FenceBase"
+      ]
+    }
+  ],
+  "totalVertices": 688,
+  "totalTriangles": 1300,
+  "materials": [
+    "FenceBase",
+    "FenceCream",
+    "FenceWhite"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

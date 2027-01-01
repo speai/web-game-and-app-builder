@@ -1,0 +1,381 @@
+{
+  "startedAt": "2026-12-31T17:50:10.891Z",
+  "template": "match3-3d",
+  "picks": {
+    "icon": "3d:bowling:icon-512",
+    "splash": "3d:cube-turn:splash-landscape",
+    "intro": "3d:lane-runner:intro",
+    "introMaster": "3d:lane-runner:intro-master",
+    "outro": "3d:whack3d:outro",
+    "transition": "3d:hoops:transition",
+    "themeTexture": "3d:room-decor:tex-roomdecor-art-a",
+    "model": "3d:diorama:windmill"
+  },
+  "checks": [
+    {
+      "name": "面板初始：图标 / 启动屏各 21 卡，片头 41 卡（20 轻量 + 20 高清母版），片尾 / 转场 / 主题底纹 / 摆件各 21 卡（默认 + 20），全部默认卡选中、全部缩略图加载成功",
+      "ok": true,
+      "detail": "{\"icon\":21,\"splash\":21,\"intro\":41,\"tiers\":[20,20],\"outro\":21,\"transition\":21,\"theme\":21,\"model\":21,\"counts\":{\"bgm\":58,\"iconSets\":20,\"splashPairs\":20,\"videos\":40,\"outros\":20,\"transitions\":20,\"themeTextures\":20,\"models\":20},\"cfg\":null,\"hasVideoPreview\":false,\"bad\":{\"icon\":[],\"splash\":[],\"intro\":[],\"outro\":[],\"transition\":[],\"theme\":[],\"model\":[]}}"
+    },
+    {
+      "name": "片头高清母版（intro-master）卡片点选：预览视频元数据 1280×592、src 指向 intro-master.mp4、配置与高亮同步",
+      "ok": true,
+      "detail": "{\"src\":\"./games/lane-runner/assets/video/intro-master.mp4\",\"w\":1280,\"h\":592}"
+    },
+    {
+      "name": "清空片头选择回到默认卡：assets.intro 复位为 undefined",
+      "ok": true,
+      "detail": "{\"assets\":null,\"introOnId\":\"\"}"
+    },
+    {
+      "name": "未选外观素材时基线单文件不含任何过场层 / 底纹 / 摆件徽章与 video data URI",
+      "ok": true,
+      "detail": "9.20 MB"
+    },
+    {
+      "name": "7 槽位点选后写入 GameConfig.assets（icon / splash / intro / outro / transition / themeTexture / model），每槽唯一高亮且出现「恢复模板原生图标」",
+      "ok": true,
+      "detail": "{\"icon\":\"3d:bowling:icon-512\",\"splash\":\"3d:cube-turn:splash-landscape\",\"intro\":\"3d:lane-runner:intro\",\"outro\":\"3d:whack3d:outro\",\"transition\":\"3d:hoops:transition\",\"themeTexture\":\"3d:room-decor:tex-roomdecor-art-a\",\"model\":\"3d:diorama:windmill\"}"
+    },
+    {
+      "name": "片头 / 片尾 / 转场三条预览 <video> 指向所选素材库路径（muted / playsinline / controls）且元数据载入 832×384",
+      "ok": true,
+      "detail": "[{\"src\":\"./games/lane-runner/assets/video/intro.mp4\",\"poster\":\"./games/lane-runner/assets/ui/splash-landscape.webp\",\"muted\":true,\"inline\":true,\"controls\":true,\"readyState\":4,\"w\":832,\"h\":384,\"error\":null},{\"src\":\"./games/whack3d/assets/video/outro.mp4\",\"poster\":\"./games/whack3d/assets/ui/splash-landscape.webp\",\"muted\":true,\"inline\":true,\"controls\":true,\"readyState\":4,\"w\":832,\"h\":384,\"error\":null},{\"src\":\"./games/hoops/assets/video/transition.mp4\",\"poster\":\"./games/hoops/assets/ui/splash-landscape.webp\",\"muted\":true,\"inline\":true,\"controls\":true,\"readyState\":4,\"w\":832,\"h\":384,\"error\":null}]"
+    },
+    {
+      "name": "主题底纹大图预览（room-decor）与 3D 摆件渲染预览（diorama 风车）均已加载且路径正确",
+      "ok": true,
+      "detail": "{\"theme\":{\"src\":\"./games/room-decor/assets/textures/tex-roomdecor-art-a.jpg\",\"ok\":true},\"model\":{\"src\":\"./games/diorama/assets/ui/model-windmill.webp\",\"ok\":true}}"
+    },
+    {
+      "name": "「恢复模板原生图标」清除 assets.icon 且默认卡重新高亮，其余 6 槽位选择保持不变",
+      "ok": true,
+      "detail": "{\"splash\":\"3d:cube-turn:splash-landscape\",\"intro\":\"3d:lane-runner:intro\",\"outro\":\"3d:whack3d:outro\",\"transition\":\"3d:hoops:transition\",\"themeTexture\":\"3d:room-decor:tex-roomdecor-art-a\",\"model\":\"3d:diorama:windmill\"}"
+    },
+    {
+      "name": "单文件导出内联所选片头 / 片尾 / 转场三条 mp4 data URI（与源文件逐字节一致）",
+      "ok": true,
+      "detail": "{\"lengths\":{\"intro\":1565144,\"outro\":1736124,\"transition\":2378988}}"
+    },
+    {
+      "name": "单文件已注入片头 / 片尾 / 转场三层（#g3d-outro-layer / #g3d-transition-layer / 跳过片尾 / Esc / prefers-reduced-motion）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "单文件已注入主题底纹层（--g3d-theme-texture data:image/jpeg；覆盖弹窗背板与开场/片尾层）与通用外观桥（真实 role=dialog 自动标记）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "单文件已注入 3D 摆件徽章（渲染图 data:image/webp 内联；GLB 原模型进单文件 payload）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "单文件内联的 icon-192 与 apple-touch 替换为 bowling 素材库图标（data URI 逐字节一致）",
+      "ok": true,
+      "detail": "{\"icons/icon-192.png\":true,\"icons/apple-touch-icon.png\":true}"
+    },
+    {
+      "name": "单文件横 / 竖启动屏均替换为 cube-turn 素材库启动屏（data URI 逐字节一致）",
+      "ok": true,
+      "detail": "{\"assets/ui/splash-landscape.webp\":true,\"assets/ui/splash-portrait.webp\":true}"
+    },
+    {
+      "name": "单文件体积增量 ≈ 7 项所选素材内联总大小（未被模板自带过场视频或重复数据放大）",
+      "ok": true,
+      "detail": "Δ 5.74 MB · 内联 base64 5.76 MB"
+    },
+    {
+      "name": "单文件内联配置携带 assets 全部 7 项外观选择",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA zip：4 图标 + 横竖启动屏全部替换为所选素材库文件且逐字节一致",
+      "ok": true,
+      "detail": "{\"icons/icon-192.png\":true,\"icons/icon-512.png\":true,\"icons/icon-maskable-512.png\":true,\"icons/apple-touch-icon.png\":true,\"assets/ui/splash-landscape.webp\":true,\"assets/ui/splash-portrait.webp\":true}"
+    },
+    {
+      "name": "PWA zip：片头 / 片尾 / 转场三条 mp4 + 主题底纹 jpg + 摆件渲染 webp + 摆件 GLB 全部按固定路径写入且逐字节一致",
+      "ok": true,
+      "detail": "{\"assets/video/studio-selected-intro.mp4\":true,\"assets/video/studio-selected-outro.mp4\":true,\"assets/video/studio-selected-transition.mp4\":true,\"assets/ui/studio-selected-theme-texture.jpg\":true,\"assets/ui/studio-selected-model.webp\":true,\"assets/models/studio-selected-model.glb\":true}"
+    },
+    {
+      "name": "PWA zip 不含模板自带的素材库源文件（intro / intro-master / outro / transition.mp4 与原始 model-*.webp 预览）",
+      "ok": true,
+      "detail": "{\"libraryOnlyLeaked\":[],\"modelPreviewLeaked\":[]}"
+    },
+    {
+      "name": "PWA index.html 注入开场层且引用 ./assets/video/studio-selected-intro.mp4 + poster 启动屏",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA index.html 注入片尾层 / 转场层 / 主题底纹变量 / 3D 摆件徽章 / 通用外观桥（均指向 ./assets/studio-selected-* 固定路径）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA sw-assets.json 预缓存 6 个 studio-selected-* 自选文件，且不含素材库源视频与 model-*.webp",
+      "ok": true,
+      "detail": "entries=63"
+    },
+    {
+      "name": "PWA game-config.js 携带全部 7 项自选素材",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA licenses.html 列出全部 7 项素材库自选素材（CC BY 4.0 署名）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "单文件许可证摘要 digest 与 PWA licenses.json 一致（同一自选配置）且 PWA licenses.json.selectedAssets 记录全部 7 项自选素材",
+      "ok": true,
+      "detail": "digest=5dc918e3"
+    },
+    {
+      "name": "静态站点 zip：含 6 个 studio-selected-* 自选文件与全部外观层，不含 sw.js / sw-assets.json / 素材库源视频",
+      "ok": true,
+      "detail": "71 entries · 10.70 MB"
+    },
+    {
+      "name": "成品运行时：开场层全屏置顶、视频静音自动播放（playsinline + 无 controls）且时间在推进，游戏画布仍在 DOM",
+      "ok": true,
+      "detail": "{\"play\":{\"layer\":true,\"display\":\"grid\",\"z\":\"99999\",\"muted\":true,\"inline\":true,\"autoplay\":false,\"paused\":false,\"currentTime\":0.1844,\"w\":832,\"h\":384,\"readyState\":4,\"src\":\"./assets/video/studio-selected-intro.mp4\",\"canvas\":true},\"play2\":{\"paused\":false,\"t\":0.7977}}"
+    },
+    {
+      "name": "点击「跳过开场」后开场层移除，游戏保留且页面标题为白标后标题",
+      "ok": true,
+      "detail": "{\"layer\":false,\"canvas\":true,\"title\":\"宝石三消 · GEM MATCH 3D\"}"
+    },
+    {
+      "name": "按 Esc 跳过开场（开场层移除）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "片头播放完毕（约 3.1s）自动淡出移除开场层并回到游戏",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "视频加载失败（error 事件）立即移除开场层回退到游戏",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "切后台（visibilitychange hidden）自动暂停片头且不跳过开场",
+      "ok": true,
+      "detail": "{\"paused\":true,\"layer\":true}"
+    },
+    {
+      "name": "成品运行时：主题底纹 CSS 变量生效、3D 摆件徽章在 DOM 且渲染图已加载（空闲时透明、pointer-events:none）、片尾/转场层均已注入",
+      "ok": true,
+      "detail": "{\"themeVar\":\"url(\\\"./assets/ui/studio-selected-theme-texture.jpg\\\")\",\"badge\":true,\"imgSrc\":\"./assets/ui/studio-selected-model.webp\",\"imgOk\":true,\"opacityIdle\":\"0\",\"pointer\":\"none\",\"outroLayer\":true,\"outroVideo\":true,\"outroSkip\":\"跳过片尾 ›\",\"transLayer\":true,\"transVideo\":true}"
+    },
+    {
+      "name": "打开真实 role=\"dialog\" 弹窗时：通用外观桥自动标记 .g3d-dialog-backdrop / html.g3d-overlay-open → 背板应用所选主题底纹（叠加暗色渐变），右下角 3D 摆件徽章淡入亮起",
+      "ok": true,
+      "detail": "{\"marked\":true,\"bodyOpen\":true,\"bgHasTheme\":true,\"badgeOpacity\":\"1\"}"
+    },
+    {
+      "name": "关闭弹窗后：通用外观桥移除 .g3d-overlay-open，3D 摆件徽章恢复透明不遮挡操作",
+      "ok": true,
+      "detail": "{\"bodyOpen\":false,\"badgeOpacity\":\"0\"}"
+    },
+    {
+      "name": "真实模板原生弹窗（match3-3d 设置面板）打开时：通用外观桥自动标记、主题底纹铺上弹窗背板、3D 摆件徽章亮起",
+      "ok": true,
+      "detail": "{\"open\":true,\"marked\":true,\"bodyOpen\":true,\"bgHasTheme\":true,\"badgeOpacity\":\"1\"}"
+    },
+    {
+      "name": "关闭真实模板原生弹窗后：标记与 html.g3d-overlay-open 自动移除、摆件徽章恢复透明",
+      "ok": true,
+      "detail": "{\"marked\":false,\"bodyOpen\":false,\"badgeOpacity\":\"0\"}"
+    },
+    {
+      "name": "片尾层：结算（#app[data-result]）出现时自动全屏静音播放所选 outro（832×384）、带跳过按钮、徽章随片尾亮起",
+      "ok": true,
+      "detail": "{\"cls\":\"is-show\",\"display\":\"grid\",\"z\":\"99998\",\"paused\":false,\"t\":0.3925,\"w\":832,\"h\":384,\"src\":\"./assets/video/studio-selected-outro.mp4\",\"muted\":true,\"skipVisible\":true,\"badgeOpacity\":\"1\"}"
+    },
+    {
+      "name": "片尾层：点「跳过片尾」立即淡出收回并暂停视频，不阻塞结算弹窗",
+      "ok": true,
+      "detail": "{\"cls\":\"\",\"paused\":true,\"skipBtn\":true}"
+    },
+    {
+      "name": "片尾层：结算状态清空后再次结算可重播（每轮只播一次），按 Esc 可跳过收回",
+      "ok": true,
+      "detail": "{\"cls\":\"\",\"paused\":true}"
+    },
+    {
+      "name": "转场层：进入对局叠加播放所选 transition（832×384，静音），整层 pointer-events:none 不拦截点击与键盘输入",
+      "ok": true,
+      "detail": "{\"cls\":\"is-show\",\"display\":\"grid\",\"z\":\"99997\",\"pointer\":\"none\",\"videoPointer\":\"none\",\"paused\":false,\"t\":0.3928,\"w\":832,\"h\":384,\"src\":\"./assets/video/studio-selected-transition.mp4\",\"muted\":true}"
+    },
+    {
+      "name": "转场层：播放结束（或 2.6s 上限）自动淡出收回、视频暂停，开局后不再遮挡",
+      "ok": true,
+      "detail": "{\"cls\":\"\",\"paused\":true,\"introGone\":true}"
+    },
+    {
+      "name": "prefers-reduced-motion: reduce 时开场层直接隐藏（脚本移除或 CSS display:none）",
+      "ok": true,
+      "detail": "{\"layer\":false,\"display\":null,\"canvas\":true}"
+    },
+    {
+      "name": "prefers-reduced-motion: reduce 时片尾层与转场层均不显示（display:none 且不进入 is-show）",
+      "ok": true,
+      "detail": "{\"outroDisplay\":\"none\",\"outroCls\":\"\",\"transDisplay\":\"none\",\"transCls\":\"\"}"
+    },
+    {
+      "name": "成品运行时零未捕获异常 / 零控制台错误",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"loadingFailed\":[]}"
+    },
+    {
+      "name": "Studio 页面零未捕获异常、零控制台错误",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"loadingFailed\":[\"net::ERR_ABORTED Script\",\"net::ERR_ABORTED Script\",\"net::ERR_ABORTED Script\",\"net::ERR_ABORTED Image\",\"net::ERR_ABORTED Media\"]}"
+    }
+  ],
+  "errors": {
+    "exceptions": [],
+    "consoleErrors": [],
+    "loadingFailed": [
+      "net::ERR_ABORTED Script",
+      "net::ERR_ABORTED Script",
+      "net::ERR_ABORTED Script",
+      "net::ERR_ABORTED Image",
+      "net::ERR_ABORTED Media"
+    ]
+  },
+  "browser": "Edg/159.0.4402.78",
+  "pwa": {
+    "bytes": 11222335,
+    "entries": 73,
+    "swEntries": 63
+  },
+  "single": {
+    "baseBytes": 9647399,
+    "pickedBytes": 15668371,
+    "delta": 6020972,
+    "b64Sum": 6044192
+  },
+  "static": {
+    "bytes": 11220052,
+    "entries": 71
+  },
+  "runtime": {
+    "initial": {
+      "layer": true,
+      "display": "grid",
+      "z": "99999",
+      "muted": true,
+      "inline": true,
+      "autoplay": false,
+      "paused": false,
+      "currentTime": 0.1844,
+      "w": 832,
+      "h": 384,
+      "readyState": 4,
+      "src": "./assets/video/studio-selected-intro.mp4",
+      "canvas": true
+    },
+    "skipWorked": true,
+    "escWorked": true,
+    "endedWorked": true,
+    "errorWorked": true,
+    "hidden": {
+      "paused": true,
+      "layer": true
+    },
+    "appearance": {
+      "themeVar": "url(\"./assets/ui/studio-selected-theme-texture.jpg\")",
+      "badge": true,
+      "imgSrc": "./assets/ui/studio-selected-model.webp",
+      "imgOk": true,
+      "opacityIdle": "0",
+      "pointer": "none",
+      "outroLayer": true,
+      "outroVideo": true,
+      "outroSkip": "跳过片尾 ›",
+      "transLayer": true,
+      "transVideo": true
+    },
+    "dialogLook": {
+      "bgHasTheme": true,
+      "badgeOpacity": "1"
+    },
+    "nativeDialog": {
+      "open": true,
+      "marked": true,
+      "bodyOpen": true,
+      "bgHasTheme": true,
+      "badgeOpacity": "1"
+    },
+    "nativeClosed": {
+      "marked": false,
+      "bodyOpen": false,
+      "badgeOpacity": "0"
+    },
+    "outroPlay": {
+      "cls": "is-show",
+      "display": "grid",
+      "z": "99998",
+      "paused": false,
+      "t": 0.3925,
+      "w": 832,
+      "h": 384,
+      "src": "./assets/video/studio-selected-outro.mp4",
+      "muted": true,
+      "skipVisible": true,
+      "badgeOpacity": "1"
+    },
+    "outroSkipped": {
+      "cls": "",
+      "paused": true,
+      "skipBtn": true
+    },
+    "outroEsc": {
+      "cls": "",
+      "paused": true
+    },
+    "transPlay": {
+      "cls": "is-show",
+      "display": "grid",
+      "z": "99997",
+      "pointer": "none",
+      "videoPointer": "none",
+      "paused": false,
+      "t": 0.3928,
+      "w": 832,
+      "h": 384,
+      "src": "./assets/video/studio-selected-transition.mp4",
+      "muted": true
+    },
+    "transEnd": {
+      "cls": "",
+      "paused": true,
+      "introGone": true
+    },
+    "reduced": {
+      "layer": false,
+      "display": null,
+      "canvas": true
+    },
+    "reducedLayers": {
+      "outroDisplay": "none",
+      "outroCls": "",
+      "transDisplay": "none",
+      "transCls": ""
+    }
+  },
+  "finishedAt": "2026-12-31T17:50:41.253Z",
+  "passed": 46,
+  "total": 46
+}

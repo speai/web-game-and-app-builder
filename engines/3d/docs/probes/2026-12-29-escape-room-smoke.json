@@ -1,0 +1,164 @@
+{
+  "suite": "escape-room-smoke",
+  "generatedAt": "2026-12-29T11:47:13.864Z",
+  "appVersion": "0.19.0",
+  "browser": "Edg/159.0.4402.78",
+  "loadMs": 620,
+  "vfit": "ok",
+  "stage": {
+    "calls": 103,
+    "triangles": 35115,
+    "geometries": 378,
+    "textures": 35,
+    "quality": "ultra",
+    "dpr": 2,
+    "postfx": true,
+    "theme": "study"
+  },
+  "checks": [
+    {
+      "id": "boot",
+      "name": "启动就绪进入主菜单（版本 0.19.0 / 默认原生品牌 / 三房 GLB 加载与贴图绑定 / 取景 ok / 零错误）",
+      "ok": true,
+      "detail": "loadMs=620 tris=36459 calls=99 geo=82 tex=27 theme=study"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单：三主题 chips + 三模式卡（章节逃脱 / 限时 90 秒 / 每日谜题）尺寸达标",
+      "ok": true,
+      "detail": "{\"chips\":[{\"val\":\"study\",\"on\":true,\"w\":122,\"h\":44},{\"val\":\"lab\",\"on\":false,\"w\":135,\"h\":44},{\"val\":\"cabin\",\"on\":false,\"w\":122,\"h\":44}],\"cards\":[{\"act\":\"menu-story\",\"w\":354,\"h\":110},{\"act\":\"menu-timed\",\"w\":354,\"h\":110},{\"act\":\"menu-daily\",\"w\":354,\"h\":110}]}"
+    },
+    {
+      "id": "ultra",
+      "name": "主菜单默认画质 ultra：SSAO + Bloom + SMAA 后处理链生效",
+      "ok": true,
+      "detail": "{\"ssao\":true,\"bloom\":true,\"smaa\":true}"
+    },
+    {
+      "id": "themes",
+      "name": "真实点击切换三间密室：书房 / 实验室 / 船舱场景与 dataset 同步、热点数正确、取景 ok",
+      "ok": true,
+      "detail": "[\"lab:11\",\"cabin:12\",\"study:11\"]"
+    },
+    {
+      "id": "sheets",
+      "name": "玩法与设置弹层真实打开 / 关闭，关闭后遮罩清理干净",
+      "ok": true,
+      "detail": "{\"howtoOpen\":true,\"settingsOpen\":true,\"sheetsGone\":true}"
+    },
+    {
+      "id": "story",
+      "name": "真实点击章节逃脱 → 章节选择弹层 → study-1：11 热点 / 光环可见 / 房间静态合批 / HUD 与计时器不重叠",
+      "ok": true,
+      "detail": "{\"inView\":7,\"mergedStatic\":296,\"hud\":{\"x\":10,\"y\":10,\"w\":119,\"h\":54},\"timer\":{\"x\":162,\"y\":10,\"w\":108,\"h\":48}}"
+    },
+    {
+      "id": "look",
+      "name": "拖拽环视限位生效：转动视角后屏外的地球仪热点进入可视屏内",
+      "ok": true,
+      "detail": "{\"before\":{\"x\":502.9,\"y\":478.6,\"visible\":false},\"after\":{\"x\":184.8,\"y\":468.8,\"visible\":true}}"
+    },
+    {
+      "id": "clue",
+      "name": "真实点选 3D 热点（挂钟）弹出线索弹层并记录线索，弹层期间时钟暂停",
+      "ok": true,
+      "detail": "{\"seen\":[\"study-clock\"],\"exam\":[\"clock\"]}"
+    },
+    {
+      "id": "hint",
+      "name": "提示系统：返回下一步调查热点并累加 hintsUsed",
+      "ok": true,
+      "detail": "{\"ok\":true,\"hotspotId\":\"note\",\"dial\":false,\"hintsUsed\":1}"
+    },
+    {
+      "id": "items",
+      "name": "拾取黄铜钥匙 → 使用于书桌抽屉 → 自动弹出线索卡 → 依次扳动三支烛台开关：顺序开关解谜通过",
+      "ok": true,
+      "detail": "{\"inv\":[],\"flags\":[\"saw-clock\",\"took-brass-key\",\"candles-ready\"],\"solved\":true}"
+    },
+    {
+      "id": "dial-wrong",
+      "name": "密码盘输错（000）：判定失败、错误计数 +1、弹层保留并给出错误态",
+      "ok": true,
+      "detail": "wrongCodes=1 uiWrong=false"
+    },
+    {
+      "id": "dial-ok",
+      "name": "密码盘真实点击调整三位数字 → 提交正确密码：dialSolved、出口解锁、弹层自动关闭",
+      "ok": true,
+      "detail": "digits=472 flags=saw-clock|took-brass-key|candles-ready|switches-done|saw-note|saw-painting|exit-open"
+    },
+    {
+      "id": "escape",
+      "name": "推门逃出：结局面板弹出、成绩与星数写入本地最佳、下一关按钮出现",
+      "ok": true,
+      "detail": "{\"phase\":\"escaped\",\"appPhase\":\"result\",\"result\":\"escaped\",\"stars\":2,\"bestPlays\":1,\"bestStars\":2,\"sheet\":true,\"nextBtn\":true,\"errors\":[]}"
+    },
+    {
+      "id": "next-level",
+      "name": "结算面板「下一关」真实点击进入 study-2 并重置房间机关",
+      "ok": true,
+      "detail": "level=study-2"
+    },
+    {
+      "id": "pause",
+      "name": "HUD 暂停按钮真实点击：暂停弹层打开 / 继续后回到游玩",
+      "ok": true,
+      "detail": "{\"paused\":true,\"resumed\":true}"
+    },
+    {
+      "id": "timed",
+      "name": "限时 90 秒：倒计时启动 / 逃出一间得分并续场 / 时间到结算写入限时最佳",
+      "ok": true,
+      "detail": "{\"startMs\":89625,\"gained\":1,\"midScore\":478,\"endPhase\":\"failed\",\"resScore\":478,\"best\":{\"score\":478,\"roomsCleared\":1,\"plays\":1}}"
+    },
+    {
+      "id": "daily",
+      "name": "每日谜题：按日期确定同一房间、180 秒限时，退出正确结算",
+      "ok": true,
+      "detail": "{\"levelId\":\"cabin-2\",\"want\":\"cabin-2\",\"mode\":\"daily\",\"timeLeftMs\":180000}"
+    },
+    {
+      "id": "quality",
+      "name": "画质三档切换：smooth 关闭后处理 / high 生效 / ultra 开启 SSAO+Bloom+SMAA",
+      "ok": true,
+      "detail": "{\"smooth\":{\"postfx\":false,\"q\":\"smooth\",\"ds\":\"smooth\"},\"high\":{\"postfx\":true,\"q\":\"high\",\"ds\":\"high\"},\"ultra\":{\"postfx\":true,\"q\":\"ultra\",\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"ds\":\"ultra\"},\"ds\":\"ultra\"}"
+    },
+    {
+      "id": "stats",
+      "name": "阶段统计与预算：draw calls ≤ 260 / 三角面 > 20000 / 贴图 ≥ 25 / draw call 预算内",
+      "ok": true,
+      "detail": "{\"errors\":[],\"vfit\":\"ok\",\"calls\":103,\"triangles\":35115,\"geometries\":378,\"textures\":35,\"env\":\"studio-2\",\"sw\":null,\"manifest\":\"1\"}"
+    },
+    {
+      "id": "manifest",
+      "name": "Web App Manifest 校验通过（离线安装能力见 npm run smoke:escape-room:pwa）",
+      "ok": true,
+      "detail": "manifestOk=1 sw=null"
+    },
+    {
+      "id": "errors",
+      "name": "页面零未捕获异常、零 console error、零失败请求、零 4xx/5xx",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"logErrors\":[],\"loadingFailed\":[],\"httpErrors\":[]}"
+    }
+  ],
+  "stats": {
+    "calls": 103,
+    "triangles": 35115,
+    "geometries": 378,
+    "textures": 35
+  },
+  "shots": [
+    "docs/probes/2026-12-29-escape-room-smoke-01-howto.png",
+    "docs/probes/2026-12-29-escape-room-smoke-02-settings.png",
+    "docs/probes/2026-12-29-escape-room-smoke-02b-levels.png",
+    "docs/probes/2026-12-29-escape-room-smoke-03-study-1-start.png",
+    "docs/probes/2026-12-29-escape-room-smoke-04-clue-inspect.png",
+    "docs/probes/2026-12-29-escape-room-smoke-05-dial.png",
+    "docs/probes/2026-12-29-escape-room-smoke-06-result.png",
+    "docs/probes/2026-12-29-escape-room-smoke-07-pause.png",
+    "docs/probes/2026-12-29-escape-room-smoke-08-timed-chain.png",
+    "docs/probes/2026-12-29-escape-room-smoke-09-timed-result.png"
+  ]
+}

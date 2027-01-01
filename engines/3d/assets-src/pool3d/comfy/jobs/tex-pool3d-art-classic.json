@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "8fec0b76-7136-49cb-bcb3-ebd9b4c56e39",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6241,
+  "promptText": "正方形古典油画：十九世纪英式绅士台球俱乐部的温暖室内场景，绿色台呢台球桌上方悬挂黄铜吊灯，几位穿礼服的绅士正在打台球，旁边有木质球杆架与书架，伦勃朗式暖金明暗光影，厚涂油画笔触，画布纹理细腻，高贵典雅，无文字，无画框。",
+  "overrides": {
+    "5": {
+      "text": "正方形古典油画：十九世纪英式绅士台球俱乐部的温暖室内场景，绿色台呢台球桌上方悬挂黄铜吊灯，几位穿礼服的绅士正在打台球，旁边有木质球杆架与书架，伦勃朗式暖金明暗光影，厚涂油画笔触，画布纹理细腻，高贵典雅，无文字，无画框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 6241
+    },
+    "10": {
+      "filename_prefix": "games3d/pool3d/art-classic"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "art-classic_00001_.png",
+    "subfolder": "games3d\\pool3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\pool3d\\public\\assets\\textures\\tex-pool3d-art-classic.png",
+  "bytes": 1492723,
+  "queueWaitAndRunMs": 4109,
+  "polls": 5,
+  "totalMs": 4159,
+  "wallMs": 4225,
+  "statsFile": null
+}

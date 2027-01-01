@@ -1,0 +1,96 @@
+{
+  "generatedAt": "2026-12-30T09:39:18.658Z",
+  "suite": "hidden3d-smoke",
+  "version": "0.27.0",
+  "loadMs": 418,
+  "stage": {
+    "calls": 1694,
+    "triangles": 274031,
+    "textures": 26,
+    "quality": "ultra",
+    "dpr": 2,
+    "postfx": {
+      "ssao": true,
+      "bloom": true,
+      "smaa": true
+    },
+    "theme": "toys"
+  },
+  "ok": true,
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw-assets.json 含 39 个 GLB / 19 段音频 / 12 张贴图 / 4 图标 / 2 启动屏（≥76 条）",
+      "ok": true,
+      "detail": "entries=76 glb=39 audio=19"
+    },
+    {
+      "id": "boot",
+      "name": "启动就绪：主菜单 / ultra + SSAO·Bloom·SMAA / DPR 2 / 单 canvas / 3 场景卡 · 3 模式卡 · 开始 CTA / 魔法阁楼 34 实例且 10 类目标各 ≥2 / 零报错 / 无 i18n 泄漏",
+      "ok": true,
+      "detail": "{\"q\":\"ultra\",\"dpr\":2,\"calls\":1204,\"tris\":170023,\"tex\":26,\"props\":44,\"lights\":6,\"brand\":\"找物房间\",\"scenes\":3,\"modes\":3,\"world\":{\"instances\":34,\"furniture\":9,\"all\":true}}"
+    },
+    {
+      "id": "menu",
+      "name": "真实点击：场景卡「玩具店」生效（app/scene/世界同步）· 模式卡「悠闲找物」选中 · 设置弹层切英文再切回中文（标题 Hide & Seek 3D / Start Hunting → 恢复中文）",
+      "ok": true,
+      "detail": "{\"picked\":{\"scene\":\"toys\",\"appScene\":\"toys\",\"worldScene\":\"toys\",\"worldAll\":true,\"cardActive\":\"true\"},\"modePick\":{\"menuMode\":\"zen\",\"appMode\":\"zen\",\"pressed\":\"true\"},\"modal1\":true,\"en\":{\"lang\":\"en\",\"htmlLang\":\"en\",\"cta\":\"Start Hunting\",\"title\":\"Hide & Seek 3D\",\"leak\":false},\"zh\":{\"lang\":\"zh\",\"modalClosed\":true,\"cta\":\"开始找物\"}}"
+    },
+    {
+      "id": "play-start",
+      "name": "真实点击「开始找物」→ 进入游玩（悠闲找物 / 玩具店 / ultra 后处理 / 清单 10 个 chip / 提示·放大镜按钮 / 场景 32+ 实例且目标齐全）",
+      "ok": true,
+      "detail": "{\"screen\":\"playing\",\"phase\":\"playing\",\"mode\":\"zen\",\"scene\":\"toys\",\"appPhase\":\"playing\",\"quality\":\"ultra\",\"dpr\":2,\"calls\":1694,\"triangles\":274031,\"textures\":26,\"props\":44,\"lights\":6,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"chips\":10,\"sideActs\":\"hint,toggle-magnifier\",\"worldScene\":\"toys\",\"worldAll\":true,\"instances\":34,\"total\":10}"
+    },
+    {
+      "id": "interact",
+      "name": "真实点击提示钮（剩余次数 3→2、光柱目标写入场景）/ HUD 放大镜钮开再关 / 找到 1 件（found=1 · 得分入账 · 连击 1 · 场景金色标记 · HUD 得分同步）/ 误点 1 次（misses=1 · 连击清零）",
+      "ok": true,
+      "detail": "{\"hint1\":{\"hintsLeft\":2,\"hintShow\":2.5335000000000014,\"hintTargetId\":\"robot\",\"worldHint\":\"robot\",\"hudHint\":\"12s\"},\"mag1\":{\"magnifier\":true,\"worldMag\":true,\"pressed\":\"true\"},\"firstTarget\":\"robot\",\"found1\":{\"found\":1,\"score\":128,\"combo\":1,\"maxCombo\":1,\"markers\":1,\"hudScore\":\"128\",\"floats\":1},\"missed1\":{\"misses\":1,\"combo\":0,\"score\":88}}"
+    },
+    {
+      "id": "pause",
+      "name": "真实点击 HUD 暂停钮 → 暂停弹层（继续 / 重开 / 设置 / 退出）· 暂停期间计时冻结 · 点击「继续找物」回到游玩且计时恢复",
+      "ok": true,
+      "detail": "{\"paused\":{\"phase\":\"paused\",\"modal\":\"pause\",\"modalOpen\":true,\"acts\":\"resume,restart,open-settings,quit\",\"elapsed\":2.216200000000005},\"paused2\":{\"elapsed\":2.216200000000005,\"phase\":\"paused\"},\"resumed\":{\"phase\":\"playing\",\"modal\":null,\"modalHidden\":true,\"elapsed\":2.841100000000005}}"
+    },
+    {
+      "id": "result-zen",
+      "name": "悠闲找物自动找齐 10 件 → 结算：玩具店 / found 10/10 / 得分 > 0 / 星级 1–3 与点亮相符 / 结算标题与 6 行数据 / 动作含 again·next·menu / 存档写入（best.zen.toys > 0 · plays ≥ 1）/ 无 i18n 泄漏",
+      "ok": true,
+      "detail": "{\"screen\":\"result\",\"r\":{\"mode\":\"zen\",\"scene\":\"toys\",\"dateKey\":null,\"score\":1907,\"stars\":3,\"found\":10,\"total\":10,\"misses\":1,\"maxCombo\":9,\"hintsUsed\":1,\"elapsed\":5,\"timeLeft\":0,\"won\":true,\"reason\":\"complete\",\"remaining\":[]},\"litStars\":3,\"title\":\"全部找到！\",\"acts\":\"next,again,menu\",\"rows\":6,\"save\":{\"best\":{\"timed\":{\"attic\":0,\"toys\":0,\"sub\":0},\"zen\":{\"attic\":0,\"toys\":1907,\"sub\":0},\"daily\":{\"attic\":0,\"toys\":0,\"sub\":0}},\"stars\":{\"timed\":{\"attic\":0,\"toys\":0,\"sub\":0},\"zen\":{\"attic\":0,\"toys\":3,\"sub\":0},\"daily\":{\"attic\":0,\"toys\":0,\"sub\":0}},\"dailyDate\":null,\"dailyBest\":0,\"dailyStars\":0,\"dailyScene\":null,\"plays\":1,\"foundTotal\":10,\"lastScene\":\"toys\",\"lastMode\":\"zen\"}}"
+    },
+    {
+      "id": "menu-save",
+      "name": "真实点击「主菜单」→ 主菜单记录条「悠闲最佳」显示得分（非「暂无纪录」）/ 「已收集」≥10 件 / 存档同步 / 无 i18n 泄漏",
+      "ok": true,
+      "detail": "{\"screen\":\"menu\",\"recs\":[\"暂无纪录\",\"1907\",\"暂无纪录\",\"10 件\"],\"save\":{\"best\":{\"timed\":{\"attic\":0,\"toys\":0,\"sub\":0},\"zen\":{\"attic\":0,\"toys\":1907,\"sub\":0},\"daily\":{\"attic\":0,\"toys\":0,\"sub\":0}},\"stars\":{\"timed\":{\"attic\":0,\"toys\":0,\"sub\":0},\"zen\":{\"attic\":0,\"toys\":3,\"sub\":0},\"daily\":{\"attic\":0,\"toys\":0,\"sub\":0}},\"dailyDate\":null,\"dailyBest\":0,\"dailyStars\":0,\"dailyScene\":null,\"plays\":1,\"foundTotal\":10,\"lastScene\":\"toys\",\"lastMode\":\"zen\"},\"leak\":false}"
+    },
+    {
+      "id": "timed",
+      "name": "限时寻物：真实点击模式卡 + 场景卡 + 开始 → 90 秒倒计时显示（魔法阁楼 · 7 件）→ 自动找齐结算（mode=timed · 得分 > 0 · 星级 1–3 · 存档 best.timed.attic 写入）",
+      "ok": true,
+      "detail": "{\"timedStart\":{\"mode\":\"timed\",\"scene\":\"attic\",\"total\":7,\"timeLeft\":89.48349999999992,\"timeShown\":true,\"chips\":7},\"r\":{\"mode\":\"timed\",\"scene\":\"attic\",\"dateKey\":null,\"score\":1359,\"stars\":3,\"found\":7,\"total\":7,\"misses\":0,\"maxCombo\":7,\"hintsUsed\":0,\"elapsed\":1.9,\"timeLeft\":89.48349999999992,\"won\":true,\"reason\":\"complete\",\"remaining\":[]},\"save\":{\"best\":{\"timed\":{\"attic\":1359,\"toys\":0,\"sub\":0},\"zen\":{\"attic\":0,\"toys\":1907,\"sub\":0},\"daily\":{\"attic\":0,\"toys\":0,\"sub\":0}},\"stars\":{\"timed\":{\"attic\":3,\"toys\":0,\"sub\":0},\"zen\":{\"attic\":0,\"toys\":3,\"sub\":0},\"daily\":{\"attic\":0,\"toys\":0,\"sub\":0}},\"dailyDate\":null,\"dailyBest\":0,\"dailyStars\":0,\"dailyScene\":null,\"plays\":2,\"foundTotal\":17,\"lastScene\":\"attic\",\"lastMode\":\"timed\"},\"kicker\":\"清单全部找齐\"}"
+    },
+    {
+      "id": "daily",
+      "name": "每日清单：真实点击菜单「每日清单」→ 场景锁定为今日确定性场景（卡片高亮 · 场景卡锁定）→ 开始（75 秒 · 7 件）→ 找齐结算（mode=daily · 存档 dailyDate 10 位 / dailyBest / dailyStars 写入）",
+      "ok": true,
+      "detail": "{\"dailyMenu\":{\"menuMode\":\"daily\",\"scene\":\"toys\",\"appScene\":\"toys\",\"cardOn\":true,\"locked\":1},\"dailyStart\":{\"mode\":\"daily\",\"scene\":\"toys\",\"total\":7,\"timeLeft\":74.49169999999992},\"r\":{\"mode\":\"daily\",\"scene\":\"toys\",\"dateKey\":\"2026-12-30\",\"score\":1631,\"stars\":3,\"found\":7,\"total\":7,\"misses\":0,\"maxCombo\":7,\"hintsUsed\":0,\"elapsed\":1.9,\"timeLeft\":74.49169999999992,\"won\":true,\"reason\":\"complete\",\"remaining\":[]},\"save\":{\"best\":{\"timed\":{\"attic\":1359,\"toys\":0,\"sub\":0},\"zen\":{\"attic\":0,\"toys\":1907,\"sub\":0},\"daily\":{\"attic\":0,\"toys\":1631,\"sub\":0}},\"stars\":{\"timed\":{\"attic\":3,\"toys\":0,\"sub\":0},\"zen\":{\"attic\":0,\"toys\":3,\"sub\":0},\"daily\":{\"attic\":0,\"toys\":0,\"sub\":0}},\"dailyDate\":\"2026-12-30\",\"dailyBest\":1631,\"dailyStars\":3,\"dailyScene\":\"toys\",\"plays\":3,\"foundTotal\":24,\"lastScene\":\"toys\",\"lastMode\":\"daily\"},\"kicker\":\"清单全部找齐\"}"
+    },
+    {
+      "id": "persist",
+      "name": "刷新页面后：存档保留（best.zen.toys 1907 / best.timed.attic 1359 / dailyDate 10 位 / plays ≥ 3）· 主菜单记录条按今日每日场景（玩具店）显示悠闲 1907 / 每日 1631 / 已收集 24 件 · 零应用错误",
+      "ok": true,
+      "detail": "{\"screen\":\"menu\",\"save\":{\"best\":{\"timed\":{\"attic\":1359,\"toys\":0,\"sub\":0},\"zen\":{\"attic\":0,\"toys\":1907,\"sub\":0},\"daily\":{\"attic\":0,\"toys\":1631,\"sub\":0}},\"stars\":{\"timed\":{\"attic\":3,\"toys\":0,\"sub\":0},\"zen\":{\"attic\":0,\"toys\":3,\"sub\":0},\"daily\":{\"attic\":0,\"toys\":0,\"sub\":0}},\"dailyDate\":\"2026-12-30\",\"dailyBest\":1631,\"dailyStars\":3,\"dailyScene\":\"toys\",\"plays\":3,\"foundTotal\":24,\"lastScene\":\"toys\",\"lastMode\":\"daily\"},\"recs\":[\"暂无纪录\",\"1907\",\"1631\",\"24 件\"],\"errors\":[]}"
+    },
+    {
+      "id": "runtime",
+      "name": "全程零未捕获异常 / 零 console error / 零 HTTP 错误 / 零日志错误",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"http\":[],\"logErrors\":[]}"
+    }
+  ]
+}

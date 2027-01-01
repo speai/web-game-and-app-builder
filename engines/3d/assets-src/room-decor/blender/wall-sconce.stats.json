@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\wall-sconce.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\wall-sconce.glb",
+  "bytes": 30620,
+  "elapsedMs": 352.5,
+  "scene": "Scene",
+  "objectCount": 6,
+  "objectsByType": {
+    "MESH": 6
+  },
+  "meshes": [
+    {
+      "name": "Plate",
+      "vertices": 120,
+      "triangles": 236,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Arm",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Shade",
+      "vertices": 44,
+      "triangles": 84,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "ShadeRim",
+      "vertices": 132,
+      "triangles": 264,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "Bulb",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "Glow"
+      ]
+    },
+    {
+      "name": "Cap",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "MetalDark"
+      ]
+    }
+  ],
+  "totalVertices": 414,
+  "totalTriangles": 808,
+  "materials": [
+    "Glow",
+    "Metal",
+    "MetalDark",
+    "Palette"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,59 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\house-cabin.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\house-cabin.glb",
+  "bytes": 77696,
+  "elapsedMs": 341.8,
+  "scene": "dio_house-cabin",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "HouseCabinMesh",
+      "vertices": 580,
+      "triangles": 1092,
+      "materials": [
+        "WoodPlank",
+        "WoodDark",
+        "Plaster",
+        "TrimWhite",
+        "GlassWarm",
+        "Brass",
+        "IronDark"
+      ]
+    }
+  ],
+  "totalVertices": 580,
+  "totalTriangles": 1092,
+  "materials": [
+    "Brass",
+    "GlassWarm",
+    "IronDark",
+    "Plaster",
+    "TrimWhite",
+    "WoodDark",
+    "WoodPlank"
+  ],
+  "images": [
+    "tex-diorama-plaster-normal.jpg",
+    "tex-diorama-plaster.jpg",
+    "tex-diorama-roof-normal.jpg",
+    "tex-diorama-roof.jpg",
+    "tex-diorama-stone-normal.jpg",
+    "tex-diorama-stone.jpg",
+    "tex-diorama-wood-normal.jpg",
+    "tex-diorama-wood.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

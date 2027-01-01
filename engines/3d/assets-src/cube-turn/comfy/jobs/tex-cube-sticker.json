@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\comfy\\workflows\\z-image-cube-turn.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "8fe6a506-cf6a-4f49-95bf-8c95acbe8d49",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 4904,
+  "promptText": "正方形无缝平铺游戏材质贴图：纯白至浅灰的细腻斜向拉丝磨砂质感，均匀细密的微细纹理与柔和哑光高光，干净无图案，光照均匀，无方向性阴影，四边可无缝拼接，旗舰 3D 游戏贴纸材质，无文字。",
+  "overrides": {
+    "5": {
+      "text": "正方形无缝平铺游戏材质贴图：纯白至浅灰的细腻斜向拉丝磨砂质感，均匀细密的微细纹理与柔和哑光高光，干净无图案，光照均匀，无方向性阴影，四边可无缝拼接，旗舰 3D 游戏贴纸材质，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 4904
+    },
+    "10": {
+      "filename_prefix": "games3d/cube-turn/tex-sticker"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-sticker_00002_.png",
+    "subfolder": "games3d\\cube-turn",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\cube-turn\\public\\assets\\textures\\tex-cube-sticker.png",
+  "bytes": 1281834,
+  "queueWaitAndRunMs": 14468,
+  "polls": 15,
+  "totalMs": 14568,
+  "wallMs": 14641,
+  "statsFile": null
+}

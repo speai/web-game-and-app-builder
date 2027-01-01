@@ -1,0 +1,447 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:word-guess",
+  "engine": "2d",
+  "slug": "word-guess",
+  "title": "猜词",
+  "titleEn": "Word Guess",
+  "category": {
+    "id": "quiz",
+    "label": "问答知识"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.256Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "中英双语猜词：4/5 字长度、6 或 8 次机会，绿黄灰逐字反馈，支持每日同词与打卡日历。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1212865
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:sokoban3d:bgm-igloo（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:word-guess:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id word-guess · 内核 kernel-word-guess · 3 项可调玩法 · 特性：中英双语 · 4/5 字长度 / 绿黄灰逐字反馈 · 6/8 次机会 / 每日同词 · 最佳步数 · 打卡日历",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:word-guess:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/quiz-word-guess/game.config.json",
+          "bytes": 547,
+          "sha256": "ba83783f2a1a154a44df0c1d66cb9681cf9e42d9cacd7e5023163f33058f3cb5"
+        },
+        {
+          "path": "engines/2d/apps/quiz-word-guess/package.json",
+          "bytes": 400,
+          "sha256": "0cc40e7da243bd15bd3efeceb93959cf5c2cf1759c0e10f3fcd6c2542bbbc26d"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 quiz-word-guess · 默认主题 cream · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/quiz-word-guess/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:word-guess:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-word-guess",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-word-guess/src/index.ts",
+          "bytes": 470,
+          "sha256": "1b83d660b523f3a39c3138371f122b5f34a199caeeacdb6939e55928e64c2312"
+        },
+        {
+          "path": "engines/2d/packages/kernel-word-guess/src/kernel.ts",
+          "bytes": 5143,
+          "sha256": "47285f3d6c714422881758d1cc3698d79ac2d6becf5b6068cd69b2c883e362ba"
+        },
+        {
+          "path": "engines/2d/packages/kernel-word-guess/src/types.ts",
+          "bytes": 1307,
+          "sha256": "6d51d0ff35d5fc708143ad3623b12f6ea5c5ce3801ccd6b2fcd952a662f7594f"
+        },
+        {
+          "path": "engines/2d/packages/kernel-word-guess/src/words.ts",
+          "bytes": 9051,
+          "sha256": "13e1d6d09584b3bed178592714201e14704856b6fa52596759d15c85eca7e71e"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "4 个源文件 · 单测 1 个文件 / 147 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-word-guess/test/kernel-word-guess.test.ts"
+      ]
+    },
+    {
+      "id": "2d:word-guess:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/quiz-word-guess/index.html",
+          "bytes": 892,
+          "sha256": "a72055c464b7116500d1873df860d5256cbee1de3eacf6760f000b72aac08aa8"
+        },
+        {
+          "path": "engines/2d/apps/quiz-word-guess/src/boot.ts",
+          "bytes": 14369,
+          "sha256": "a3c645a5d8a724db121a0b515908c098b50d62767240829c538db6edbedb8a57"
+        },
+        {
+          "path": "engines/2d/apps/quiz-word-guess/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/quiz-word-guess/src/main.ts",
+          "bytes": 606,
+          "sha256": "0ac1983e6f2664c5497cd3cab1cb555b47f2dbb2771a936ed1a39f56f489b85a"
+        },
+        {
+          "path": "engines/2d/apps/quiz-word-guess/src/runtime.ts",
+          "bytes": 2719,
+          "sha256": "7bb24f28ac3d0ea76132d91b4228c7066ff0a288b697f1ed48bc773ae0668a70"
+        },
+        {
+          "path": "engines/2d/apps/quiz-word-guess/src/shell.ts",
+          "bytes": 2387,
+          "sha256": "2ba2c3fe17cbc7220a8e5f215f99191b33577f658523ef76e8c16a74154865ff"
+        },
+        {
+          "path": "engines/2d/apps/quiz-word-guess/src/style.css",
+          "bytes": 5411,
+          "sha256": "8da8e11c2416dc236264543b4bfceef3a3f12922f81ac76c05fe3d176f6b650f"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/quiz-word-guess@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/quiz-word-guess/package.json"
+      ]
+    },
+    {
+      "id": "2d:word-guess:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/word-guess.js",
+          "bytes": 77959,
+          "sha256": "2082b0b39d3ea8a4fa1e327cb25d89c820554bf202c30500da5b390a52f73f17"
+        },
+        {
+          "path": "engines/2d/examples/word-guess-sakura-zh-4-8.html",
+          "bytes": 79966,
+          "sha256": "032f92644978933652cb1e965e320d414a5cd32198ac94ae53dbf7e3ee61d92c"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 76.1 KB · 示例 78.1 KB（word-guess-sakura-zh-4-8.html）",
+      "evidence": [
+        "engines/2d/examples/word-guess-sakura-zh-4-8.html"
+      ]
+    },
+    {
+      "id": "2d:word-guess:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20261537,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/word-guess/keyart.webp",
+          "bytes": 46134,
+          "sha256": "7406ff5d5458859a92cd2c9982e4b4977ec5b2e721cd6c26bb32787b452730e7"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（45.1 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/word-guess/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:word-guess:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:sokoban3d:bgm-igloo）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Gentle winter igloo puzzle music， celesta melody， airy soft pads， delicate bells， warm bass， cozy snowbound calm mood， crystalline clean mix， seamless loop. BPM 86. Key D major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123144,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/bgm/bgm-igloo.mp3",
+          "bytes": 1161409,
+          "sha256": "92b9516baa57c85019f77d81981590c0c4bd1276e11e80d92610a3c3f8756b00"
+        },
+        {
+          "path": "library/2d/bgm-loops/sokoban3d__bgm-igloo.mp3",
+          "bytes": 1105972,
+          "sha256": "28161178c8c724ae32cc9e10ef1e53f83ecb237a3b85a244cbc957d66f0b73b6",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.75s–57.45s，1.5s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:sokoban3d:bgm-igloo（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.75s–57.45s + 1.5s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1080.1 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/sokoban3d/public/assets/audio/bgm/bgm-igloo.mp3",
+        "library/2d/bgm-loops/sokoban3d__bgm-igloo.mp3"
+      ]
+    },
+    {
+      "id": "2d:word-guess:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：明亮纸感底纹，浅米色纸面上清晰的淡蓝横线、小星芒与彩色铅笔短线组成规则重复图案，色彩柔和清晰可辨。淡淡的横线纸纹、细小星芒与铅笔短线平铺，四边连续，整体均匀。平铺单元大小均匀、重复节奏清晰可见，色彩明快但不过分抢眼、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20293471,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/word-guess/texture.webp",
+          "bytes": 5322,
+          "sha256": "7c995bcf1d41d164c1b7183a0aee394269c93d55830183acac64461534235db1"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（5.2 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/word-guess/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 147 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-word-guess/test/kernel-word-guess.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "word-guess-sakura-zh-4-8.html 存在 · 79,966 B · sha256 032f92644978…",
+      "evidence": "engines/2d/examples/word-guess-sakura-zh-4-8.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=word-guess 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/quiz-word-guess/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-word-guess/test/kernel-word-guess.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/word-guess.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/word-guess-sakura-zh-4-8.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

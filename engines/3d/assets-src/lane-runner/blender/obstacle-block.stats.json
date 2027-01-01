@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\blender\\obstacle-block.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\lane-runner\\public\\assets\\models\\obstacle-block.glb",
+  "bytes": 103888,
+  "elapsedMs": 693.6,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "ObstacleBlock",
+      "vertices": 784,
+      "triangles": 1512,
+      "materials": [
+        "BlockDark",
+        "BlockMetal",
+        "BlockOrange",
+        "BlockPink"
+      ]
+    }
+  ],
+  "totalVertices": 784,
+  "totalTriangles": 1512,
+  "materials": [
+    "BlockDark",
+    "BlockMetal",
+    "BlockOrange",
+    "BlockPink"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

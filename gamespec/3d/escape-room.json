@@ -1,0 +1,1308 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:escape-room",
+  "engine": "3d",
+  "slug": "escape-room",
+  "title": "密室开门",
+  "titleEn": "One Room Out 3D",
+  "category": {
+    "id": "puzzle",
+    "label": "解谜",
+    "labelEn": "Puzzle"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:26.169Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "三间可环视的 3D 密室：烛影书房、量子实验室与幽灵船舱各 4 章共 12 关。点击发光物件调查线索、拾取关键道具、按顺序破解三处机关（烛台 / 闸刀 / 阀门）、输入三位密码打开保险箱 / 控制台 / 强密码箱，最后推开逃生之门。章节逃脱、限时连锁逃脱与每日谜题三种模式；Blender 三房原创 GLB（约 10.3 万三角面）+ 本地 ComfyUI（Z-Image Turbo）6 张 1024² 主题贴图 / 图标 / 启动屏 + 3 首原创 BGM 与 25 个原创音效。",
+  "stats": {
+    "nodes": 22,
+    "verified": 22,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 53,
+    "assetsBytes": 17545814
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；本模板三间密室 GLB 与音频为原创 / 程序化生成（CC0-1.0），6 张主题贴图、图标与启动屏由本地 ComfyUI（Z-Image Turbo）生成",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:escape-room:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/escape-room/art-bible.md",
+          "bytes": 6772,
+          "sha256": "6d6560c22720be57425c7ad93a001819df07a9f9a393aa19202d26065015f3fa"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/escape-room/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:escape-room:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-escape-room/package.json",
+          "bytes": 286,
+          "sha256": "16a2ee5f89121fc2628071e1a10b549359a0aeab941791645084c637af5110bd"
+        },
+        {
+          "path": "engines/3d/examples/escape-room/escape-room-1.1.0-single.json",
+          "bytes": 7897,
+          "sha256": "d5d76b3dddbbac287d53c3faed1de0c4e193f12b21bb68e63c66e0282bf5c24f"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（章节逃脱 / 限时逃脱 / 每日谜题）· 内核包 kernel-escape-room",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-escape-room/package.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-escape-room",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-escape-room/src/index.ts",
+          "bytes": 20774,
+          "sha256": "c78a9d85ab73524c927e9ece11b8cee69965187a39c761cdc2b7d25e64d13adc"
+        },
+        {
+          "path": "engines/3d/packages/kernel-escape-room/src/levels.ts",
+          "bytes": 15775,
+          "sha256": "59322f73fa24f3334d6eaf7cd2c763e10659435c3fb70fb331661cb3f30503ee"
+        },
+        {
+          "path": "engines/3d/packages/kernel-escape-room/src/solver.ts",
+          "bytes": 8844,
+          "sha256": "d7eb8ebd48919cc5bfdf64d54ea3da76970cbacf4a00390f00b9bf96ce3c456d"
+        },
+        {
+          "path": "engines/3d/packages/kernel-escape-room/src/types.ts",
+          "bytes": 4330,
+          "sha256": "b9a10e0375253783589c9e806ff4ebaab2f4be227d1b024ea291a00bb5adbc4a"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "4 个源文件 · 单测 1 个文件 / 355 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-escape-room/test/kernel-escape-room.test.ts"
+      ]
+    },
+    {
+      "id": "3d:escape-room:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（3 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/models/room-study.glb",
+          "bytes": 2087064,
+          "sha256": "d6f36ec784f34686c8c6a144ef949804d6e32c87e76c173639d0519685fdfd66",
+          "label": "room-study"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/models/room-lab.glb",
+          "bytes": 1279972,
+          "sha256": "ee902b79a7c9f3a3e59a5ff181df5e6a20ac1e03d4ae5b513ebbcdf18d5d3814",
+          "label": "room-lab"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/models/room-cabin.glb",
+          "bytes": 1652932,
+          "sha256": "e36bed7b115c44cf143493ab4b690826dfbe880f2e972c2a54be53c69f6bce42",
+          "label": "room-cabin"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/escape-room/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/escape-room/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:comfy:tex-escape-study-wall",
+      "stage": "texture",
+      "title": "书房墙面维多利亚大马士革壁纸（运行时贴到 StudyWallPaper 材质）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：维多利亚风格深酒红与墨绿色大马士革花纹壁纸，暗金色古典卷草纹样对称重复，细腻纸张纤维与轻微年代磨损，色调深沉典雅，平面正交，光照均匀，无高光无阴影，四边可无缝拼接，高清游戏材质贴图，无文字，无边框。",
+      "seed": 4101,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/textures/tex-escape-study-wall.jpg",
+          "bytes": 334758,
+          "sha256": "b0e76dc2b15de118983d87da9ccafeb7dd7e0bbc3fb76d266c26f9b0384b52ae",
+          "label": "tex-escape-study-wall"
+        }
+      ],
+      "durationMs": 4206,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-escape-study-wall · 1024×1024 · 服务端 4142 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\workflows\\z-image-escape-room.json · 母版出图（apps/escape-room/public/assets/textures/tex-escape-study-wall.png）未入库，此处指向由母版派生的发布文件：tex-escape-study-wall",
+      "evidence": [
+        "engines/3d/assets-src/escape-room/comfy/jobs/tex-escape-study-wall.json",
+        "engines/3d/assets-src/escape-room/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:comfy:tex-escape-study-floor",
+      "stage": "texture",
+      "title": "书房深胡桃鱼骨拼木地板（运行时贴到 StudyFloor 材质）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：深胡桃色鱼骨拼实木地板，V 字人字拼木板整齐铺满整个画面，木纹清晰温润，板缝细腻，轻微打蜡光泽，色调古朴典雅，平面正交俯视，光照均匀，无高光无阴影，四边可无缝拼接，高清写实游戏材质贴图，无文字，无边框。",
+      "seed": 4102,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/textures/tex-escape-study-floor.jpg",
+          "bytes": 164398,
+          "sha256": "bfea0ac0da72269a2c327b8e46204ddf08e9ac87c748f86a42742b04bdcc9817",
+          "label": "tex-escape-study-floor"
+        }
+      ],
+      "durationMs": 4198,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-escape-study-floor · 1024×1024 · 服务端 4135 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\workflows\\z-image-escape-room.json · 母版出图（apps/escape-room/public/assets/textures/tex-escape-study-floor.png）未入库，此处指向由母版派生的发布文件：tex-escape-study-floor",
+      "evidence": [
+        "engines/3d/assets-src/escape-room/comfy/jobs/tex-escape-study-floor.json",
+        "engines/3d/assets-src/escape-room/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:comfy:tex-escape-lab-wall",
+      "stage": "texture",
+      "title": "量子实验室拉丝金属墙板（运行时贴到 LabWallPanel 材质）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：深蓝黑色拉丝金属科幻实验室装甲墙板，规整矩形分缝，铆钉与散热格栅细节，隐约青色电路细线微光，轻微磨损与指印，厚重精密质感，平面正交，光照均匀，无高光无阴影，四边可无缝拼接，高清游戏材质贴图，无文字，无边框。",
+      "seed": 4103,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/textures/tex-escape-lab-wall.jpg",
+          "bytes": 189032,
+          "sha256": "a315847cf399c7050fefebd42f218b20026bb79609dae50c219103a52d01eae6",
+          "label": "tex-escape-lab-wall"
+        }
+      ],
+      "durationMs": 4212,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-escape-lab-wall · 1024×1024 · 服务端 4149 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\workflows\\z-image-escape-room.json · 母版出图（apps/escape-room/public/assets/textures/tex-escape-lab-wall.png）未入库，此处指向由母版派生的发布文件：tex-escape-lab-wall",
+      "evidence": [
+        "engines/3d/assets-src/escape-room/comfy/jobs/tex-escape-lab-wall.json",
+        "engines/3d/assets-src/escape-room/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:comfy:tex-escape-lab-floor",
+      "stage": "texture",
+      "title": "量子实验室深色环氧地面（运行时贴到 LabFloor 材质）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：深色环氧树脂实验室地面，细微防滑颗粒纹理，淡青色发光几何网格细线，局部金属磨损划痕与轻微反光，深蓝黑基调，平面正交俯视，光照均匀，无高光无阴影，四边可无缝拼接，高清游戏材质贴图，无文字，无边框。",
+      "seed": 4104,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/textures/tex-escape-lab-floor.jpg",
+          "bytes": 224696,
+          "sha256": "d36ded985f8b6fefed1bb2e43e2ef25627391775ea22a32eb8283c478cbb599b",
+          "label": "tex-escape-lab-floor"
+        }
+      ],
+      "durationMs": 4203,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-escape-lab-floor · 1024×1024 · 服务端 4140 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\workflows\\z-image-escape-room.json · 母版出图（apps/escape-room/public/assets/textures/tex-escape-lab-floor.png）未入库，此处指向由母版派生的发布文件：tex-escape-lab-floor",
+      "evidence": [
+        "engines/3d/assets-src/escape-room/comfy/jobs/tex-escape-lab-floor.json",
+        "engines/3d/assets-src/escape-room/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:comfy:tex-escape-cabin-wall",
+      "stage": "texture",
+      "title": "幽灵船舱斑驳铆接铁板墙（运行时贴到 CabinWall 材质）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：斑驳的深青绿色老船舱船体漆面铁板，矩形铁板拼接与铆钉排布，锈迹沿接缝与铆钉蔓延，盐渍水渍与海风侵蚀纹理，厚重工业质感，平面正交，光照均匀，无高光无阴影，四边可无缝拼接，高清写实游戏材质贴图，无文字，无边框。",
+      "seed": 4105,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/textures/tex-escape-cabin-wall.jpg",
+          "bytes": 189789,
+          "sha256": "2c5e2f442dc8078bef80610de5471a9611787a45abd35974034954b04bea18be",
+          "label": "tex-escape-cabin-wall"
+        }
+      ],
+      "durationMs": 4206,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-escape-cabin-wall · 1024×1024 · 服务端 4143 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\workflows\\z-image-escape-room.json · 母版出图（apps/escape-room/public/assets/textures/tex-escape-cabin-wall.png）未入库，此处指向由母版派生的发布文件：tex-escape-cabin-wall",
+      "evidence": [
+        "engines/3d/assets-src/escape-room/comfy/jobs/tex-escape-cabin-wall.json",
+        "engines/3d/assets-src/escape-room/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:comfy:tex-escape-cabin-floor",
+      "stage": "texture",
+      "title": "幽灵船舱风化橡木甲板（运行时贴到 CabinFloor 材质）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：风化的深褐色老船用橡木甲板木板，宽木板并排铺陈，木纹粗犷有结节，板缝填缝胶清晰，盐渍磨损与轻微潮湿反光，平面正交俯视，光照均匀，无高光无阴影，四边可无缝拼接，高清写实游戏材质贴图，无文字，无边框。",
+      "seed": 4106,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/textures/tex-escape-cabin-floor.jpg",
+          "bytes": 248987,
+          "sha256": "1693b1320f2d8779fe09b97e0578ae07f944564fefce3a40c079ef3f910988af",
+          "label": "tex-escape-cabin-floor"
+        }
+      ],
+      "durationMs": 4217,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-escape-cabin-floor · 1024×1024 · 服务端 4153 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\workflows\\z-image-escape-room.json · 母版出图（apps/escape-room/public/assets/textures/tex-escape-cabin-floor.png）未入库，此处指向由母版派生的发布文件：tex-escape-cabin-floor",
+      "evidence": [
+        "engines/3d/assets-src/escape-room/comfy/jobs/tex-escape-cabin-floor.json",
+        "engines/3d/assets-src/escape-room/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版（再由 Pillow 派生 512 / 192 / maskable / apple-touch）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标设计：一扇半开的古老雕花木门，温暖金色光芒从门缝倾泻而出，门上镶嵌华丽黄铜钥匙孔、齿轮与罗盘纹饰，深蓝墨绿神秘背景带星尘与萤火微光，3D 卡通渲染旗舰手游图标质感，中心构图，光影立体，干净醒目，无文字。",
+      "seed": 4111,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/escape-room/comfy/selected/icon-master.png",
+          "bytes": 1047941,
+          "sha256": "d8470075bd865ec1236dc878df88d4b874f3ce6ab55fea3c2b36c34df5ee13f2"
+        }
+      ],
+      "durationMs": 14516,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 14415 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\workflows\\z-image-escape-room.json",
+      "evidence": [
+        "engines/3d/assets-src/escape-room/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/escape-room/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "竖屏启动屏主视觉（转 WebP 1170×2532）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖屏手机游戏主视觉插画：三个神秘房间纵向层叠展开——上方是烛光温暖的书房书架，中间是青色发光的量子实验室反应堆，下方是月夜幽灵船舱的舷窗与航海图；画面中央一扇半开的发光古老木门，一把金色钥匙与星尘悬浮在门前，四周漂浮萤火与薄雾；顶部留出大面积干净深蓝渐变天空用于标题，电影级 3D 渲染，体积光，高细节，神秘史诗感，无文字。",
+      "seed": 4121,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/escape-room/comfy/selected/splash-portrait.png",
+          "bytes": 1409296,
+          "sha256": "92f01414eb72e70cf92d646d4094f08f441fa07167df939244a0709690ee4d2a"
+        }
+      ],
+      "durationMs": 5448,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 768×1664 · 服务端 5383 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\workflows\\z-image-escape-room.json",
+      "evidence": [
+        "engines/3d/assets-src/escape-room/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/escape-room/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "横屏启动屏主视觉（转 WebP 2532×1170）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横屏宽幅手机游戏主视觉插画：三个神秘房间横向铺开——左侧烛光温暖的书房书架，中央青色发光的量子实验室与一扇半开的发光古老木门，右侧月夜幽灵船舱的舷窗与航海图；金色钥匙与星尘悬浮在门前，四周漂浮萤火与薄雾；深蓝墨绿电影级构图，体积光，高细节，神秘史诗感，无文字。",
+      "seed": 4122,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/escape-room/comfy/selected/splash-landscape.png",
+          "bytes": 1574966,
+          "sha256": "69a21676ead3866a0df1588f64965273584a0b0e37f63a69e60fb34a6b7d04cd"
+        }
+      ],
+      "durationMs": 5229,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1664×768 · 服务端 5166 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\workflows\\z-image-escape-room.json",
+      "evidence": [
+        "engines/3d/assets-src/escape-room/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/escape-room/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 12 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/textures/tex-escape-study-wall.jpg",
+          "bytes": 334758,
+          "sha256": "b0e76dc2b15de118983d87da9ccafeb7dd7e0bbc3fb76d266c26f9b0384b52ae",
+          "label": "tex-escape-study-wall"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/textures/tex-escape-study-floor.jpg",
+          "bytes": 164398,
+          "sha256": "bfea0ac0da72269a2c327b8e46204ddf08e9ac87c748f86a42742b04bdcc9817",
+          "label": "tex-escape-study-floor"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/textures/tex-escape-lab-wall.jpg",
+          "bytes": 189032,
+          "sha256": "a315847cf399c7050fefebd42f218b20026bb79609dae50c219103a52d01eae6",
+          "label": "tex-escape-lab-wall"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/textures/tex-escape-lab-floor.jpg",
+          "bytes": 224696,
+          "sha256": "d36ded985f8b6fefed1bb2e43e2ef25627391775ea22a32eb8283c478cbb599b",
+          "label": "tex-escape-lab-floor"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/textures/tex-escape-cabin-wall.jpg",
+          "bytes": 189789,
+          "sha256": "2c5e2f442dc8078bef80610de5471a9611787a45abd35974034954b04bea18be",
+          "label": "tex-escape-cabin-wall"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/textures/tex-escape-cabin-floor.jpg",
+          "bytes": 248987,
+          "sha256": "1693b1320f2d8779fe09b97e0578ae07f944564fefce3a40c079ef3f910988af",
+          "label": "tex-escape-cabin-floor"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/ui/splash-portrait.webp",
+          "bytes": 118818,
+          "sha256": "955583594a513fa6fcc8c40ec2411d5f8f2fbb8eebf229f4fca713352f6c4ec9",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/ui/splash-landscape.webp",
+          "bytes": 137190,
+          "sha256": "e8be9b04b243b9e4b9e1d3f9a81e5814bacee05fe322175510755b5da05682cd",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/icons/icon-512.png",
+          "bytes": 338260,
+          "sha256": "1af7a5df6ca89136aa072695957697e12e0e90471f5dcf6e91745bb052cb31f9",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/icons/icon-192.png",
+          "bytes": 61002,
+          "sha256": "e6bcbe100256ae37869b369626aa10a3b2450010fb740135f4838b98762657bb",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/icons/icon-maskable-512.png",
+          "bytes": 203381,
+          "sha256": "72b4997a541ce6a54a64f0f29a2f6a6e68f545346420333b721a10aa41c42c1f",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/icons/apple-touch-icon.png",
+          "bytes": 46792,
+          "sha256": "894543aaaa5008ff8068d30d6e74ab442b54d8466822583d67728a5301627798",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:escape-room:bgm:bgm-study",
+      "stage": "audio",
+      "title": "BGM · bgm-study",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Mysterious Victorian study puzzle music, pizzicato strings, low clarinet, upright bass, ticking clock percussion, eerie celesta fragments, curious suspense, detailed chamber mix, steady tension, seamless loop.",
+      "seed": 2026123110,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/bgm-study.mp3",
+          "bytes": 1161413,
+          "sha256": "da3bc1ae8ed5b6fe0fa3b0204d1bf7690e171149b1accfe7a286eefc8cc993ac",
+          "label": "bgm-study"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "96 BPM · D minor · 母带 58s 无缝循环 · -16.48 LUFS · TP -3.97 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:09.338Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:escape-room:bgm:bgm-lab",
+      "stage": "audio",
+      "title": "BGM · bgm-lab",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Tense minimal electronic thriller for a secret laboratory, pulsing analog bass, ticking hi-hats, eerie evolving synth pad, sparse metallic percussion, muted piano notes, urgent scientific suspense, clean modern mix, seamless loop.",
+      "seed": 2026123111,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/bgm-lab.mp3",
+          "bytes": 1161411,
+          "sha256": "f12a88689ea6c4f54372b20da269f128e6336289a76aadb9421b9c9ca8766b3b",
+          "label": "bgm-lab"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "112 BPM · A minor · 母带 58s 无缝循环 · -16.78 LUFS · TP -1.71 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:13.110Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:escape-room:bgm:bgm-cabin",
+      "stage": "audio",
+      "title": "BGM · bgm-cabin",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Eerie rustic cabin suspense, detuned music box melody, low bowed strings, creaky wood percussion, dark ambient drone, distant wind-like pads, unsettling mystery, intimate cinematic mix, seamless loop.",
+      "seed": 2026123112,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/bgm-cabin.mp3",
+          "bytes": 1161413,
+          "sha256": "b84dbbdb9f768ea69f868490869d809a7bfc08989d65f6c2ed37fc015c59105d",
+          "label": "bgm-cabin"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "80 BPM · E minor · 母带 58s 无缝循环 · -17 LUFS · TP -2.07 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:17.145Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:escape-room:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（25 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-ui-tap.mp3",
+          "bytes": 1087,
+          "sha256": "b52247df53a99101d94351b19bc183b890271f2f9d785ee325ae5635b3ab6fca",
+          "label": "sfx-ui.tap"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-ui-confirm.mp3",
+          "bytes": 1923,
+          "sha256": "a92265c4dc5b0aa876f4f2fc7e539f7565a26fbf2a1deca52b722f028abc9810",
+          "label": "sfx-ui.confirm"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-ui-cancel.mp3",
+          "bytes": 1505,
+          "sha256": "c736b3e2b279ea2e482057ec93751c3f50b0ad4b61c8d24fb6c5c38980332576",
+          "label": "sfx-ui.cancel"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-ui-toggle.mp3",
+          "bytes": 878,
+          "sha256": "b2fd92f5a54f93d7ca4165be61d86bb21dcc54186b3ed8b6c3d3519350a6a47d",
+          "label": "sfx-ui.toggle"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-ui-error.mp3",
+          "bytes": 1923,
+          "sha256": "056f02c513227cc68edaf2f5918ce1558d9f39a4207d841b14e71b6da6b3a6d1",
+          "label": "sfx-ui.error"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-ui-countdown.mp3",
+          "bytes": 1923,
+          "sha256": "bc6c43e226ae26b2f9b8170bcf1aca3d81a9e41089e5296c08ec2bc3965a5933",
+          "label": "sfx-ui.countdown"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-ui-go.mp3",
+          "bytes": 3386,
+          "sha256": "59218dbbfb602b85106378e2ba8bc7a27fc2e14c7c70a2bb0c1bbaba71ca0a6d",
+          "label": "sfx-ui.go"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-ui-win.mp3",
+          "bytes": 9447,
+          "sha256": "c34cbac02211c2920f99480fad06f1d74b88d18e87c0314e1a9a708c332de305",
+          "label": "sfx-ui.win"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-ui-lose.mp3",
+          "bytes": 6521,
+          "sha256": "8f07dc141b5073c5104b7b618a204d383212335e7a83f65a9f84957a2b23032e",
+          "label": "sfx-ui.lose"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-clue.mp3",
+          "bytes": 5267,
+          "sha256": "8ab9e4ed512d02dd00d8477bd9524c43272cf433ee69194ba6eb6633227c9b8b",
+          "label": "sfx-game.clue"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-pickup.mp3",
+          "bytes": 3386,
+          "sha256": "c2fe52ad20266f4cddd50102dc3504de058c31c33aea6f419cc594b441a790c9",
+          "label": "sfx-game.pickup"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-use.mp3",
+          "bytes": 4640,
+          "sha256": "0da813628c4042c8fe05688be07913961244f09f0f237f50297f55f12a2ab100",
+          "label": "sfx-game.use"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-switch.mp3",
+          "bytes": 2550,
+          "sha256": "9c4a9606daafc2b797d05cd1aa2e0867d1a17184c9a7b128e0af812244e78b88",
+          "label": "sfx-game.switch"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-switch-wrong.mp3",
+          "bytes": 4222,
+          "sha256": "cde5ed3e5f856dcbca2b9bb4da766d35fb95b28d002d5ad43569ccf457439388",
+          "label": "sfx-game.switch-wrong"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-switch-solved.mp3",
+          "bytes": 8193,
+          "sha256": "d642d5005d3bce4ed14e6d814eddc3af23f427401cb2de7d9ad4279fb160ac70",
+          "label": "sfx-game.switch-solved"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-dial-tick.mp3",
+          "bytes": 1087,
+          "sha256": "70c0bca90cadb678d84c535acfb21a15ba3cfd2a883e5778b29de3f743d3376d",
+          "label": "sfx-game.dial-tick"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-dial-ok.mp3",
+          "bytes": 7357,
+          "sha256": "b87c5e2e8020834044b9a5f05fc0c2ff0944ce5682d55b63c072a8b23243e82a",
+          "label": "sfx-game.dial-ok"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-dial-wrong.mp3",
+          "bytes": 3804,
+          "sha256": "1aac4b6a5b218a1cf5944891bc27ddaa0e828a6fad2d35ac08e23bc33fb911cc",
+          "label": "sfx-game.dial-wrong"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-door-locked.mp3",
+          "bytes": 2759,
+          "sha256": "a0f3785f39eea581173c86071cabfc50908d223b45b3c8b3b73edbe93cb8a990",
+          "label": "sfx-game.door-locked"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-door-open.mp3",
+          "bytes": 10909,
+          "sha256": "6b98f6894a7f91f9689af98f705ccf2608a86679de64253599f980280a09011f",
+          "label": "sfx-game.door-open"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-hint.mp3",
+          "bytes": 4013,
+          "sha256": "d3b8599edfcd22ab9af5c8bcb2c92a1727c97d654c102b780bfbe84be00ef00f",
+          "label": "sfx-game.hint"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-tick.mp3",
+          "bytes": 1296,
+          "sha256": "46607e31c3d8c39c6ea02c8d572f19d557dce2f84d32ed9cb11acb6febcd2b98",
+          "label": "sfx-game.tick"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-win.mp3",
+          "bytes": 11745,
+          "sha256": "c7d489aa5878e6d21b7eeb1d50363b5adb4a3c97346fd0ff6f6b7484f90f3c13",
+          "label": "sfx-game.win"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-lose.mp3",
+          "bytes": 10909,
+          "sha256": "bed29094166285d30fc00550a6cfa49bd332b10699fe59807d391ee2e6f49b28",
+          "label": "sfx-game.lose"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/audio/sfx-game-blocked.mp3",
+          "bytes": 1714,
+          "sha256": "d0c16337acbbba14b157d9022959d9af0138ed1ff514e2ba7c8b00347c7130be",
+          "label": "sfx-game.blocked"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/escape-room/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/escape-room/audio/sfx-manifest.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/package.json",
+          "bytes": 341,
+          "sha256": "65b0d7e0eaa5d389c483a0d1a9156d1ac88fe8e120605d6a4ffcf585df32b1ea"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/index.html",
+          "bytes": 4717,
+          "sha256": "6e505ceeea03438c3a3a09685335a73da18fde70430ed3d7a002dc137cd47709"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/vite.config.ts",
+          "bytes": 1515,
+          "sha256": "aaf74796a931cb05b4bd84e389c205b8672ef9f4a574aad155cfb93d42a4b279"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/src/audio.ts",
+          "bytes": 2940,
+          "sha256": "97e0c3bb7377e403701bda5083cf96c54c18659f5fe646fb340164e5a33492bb"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/src/i18n.ts",
+          "bytes": 31787,
+          "sha256": "d010a2502303692d9987ac349e40fc7ab6ddbe78b33a218d0a25e1192380b816"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/src/main.ts",
+          "bytes": 61406,
+          "sha256": "32c10527246a9a6cf0752d3305f1a3990ef07559e63bc20b7c4e77aeb558bc0a"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/src/options.ts",
+          "bytes": 11177,
+          "sha256": "a2b182354ccaee628788e22e2e5d018df6dbf71a629643f8ded33120ecf70314"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/src/scene.ts",
+          "bytes": 40984,
+          "sha256": "139ff45b0eb7e101a146af9a303adc5ac0c242980557965da27a176e50f071f8"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/src/style.css",
+          "bytes": 45296,
+          "sha256": "95dcbca816aab56b4acad237e6604e6f1f18a5cab830c3edfbbc2c7376dade2f"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/src/ui.ts",
+          "bytes": 38686,
+          "sha256": "09abb53a544a7401a200411186b501882d02ca8a7c76c74c479e40e74d3f9aa1"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/escape-room-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/escape-room/package.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/escape-room/manifest.json",
+          "bytes": 5236,
+          "sha256": "7777d1bc765f8c69e48bdcb12ce78020c40f66d8b555fc1c9a89556a4dd61e70"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/escape-room/app.js",
+          "bytes": 1217498,
+          "sha256": "fac2a5439a6be29c8b7a7da2d42c7302c09545a06889f2e988340403c1c62677"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/escape-room/app.css",
+          "bytes": 33468,
+          "sha256": "ef68ecb6348110025443d5cb07e8ad8985056d9122d2047561c46806bded60cb"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/dist/index.html",
+          "bytes": 4896,
+          "sha256": "98cbd1b3ea324571a14edbb90e23d1ac113e1ba907db6e959a62ba84987565ae"
+        }
+      ],
+      "durationMs": 773,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:57.693Z · dist 59 文件 / 14.04 MB · app.js 1,217,498 B · app.css 33,468 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/escape-room/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/escape-room/escape-room-1.1.0-single.html",
+          "bytes": 11995007,
+          "sha256": "949a60e1bce28e9e7708f51c64e2a46c528c5efc31dd69d585065ba4ed23c84d"
+        },
+        {
+          "path": "engines/3d/examples/escape-room/escape-room-1.1.0-web.zip",
+          "bytes": 9177556,
+          "sha256": "59310ff7cf537758e9e7844145ed6f600db49692fb05d9c1b53a6c02c0a7747f"
+        }
+      ],
+      "durationMs": 1343,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 11.44 MB（软 15 / 硬 20 MB）· 内联 43 文件（3 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 1092 ms / 首屏 1074 ms） · Web ZIP 62 条目",
+      "evidence": [
+        "engines/3d/examples/escape-room/escape-room-1.1.0-single.json",
+        "engines/3d/examples/escape-room/escape-room-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:escape-room:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头缓慢推向发着翡翠绿光的古旧木门，炼金玻璃器皿中液体微微流动，烛火摇曳，星盘与水晶散落微光，空气尘埃漂浮，神秘雾气缓缓流动，画面稳定连贯，无文字",
+      "seed": 20261242,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/ui/splash-landscape.webp",
+          "bytes": 137190,
+          "sha256": "e8be9b04b243b9e4b9e1d3f9a81e5814bacee05fe322175510755b5da05682cd",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/video/intro.mp4",
+          "bytes": 746526,
+          "sha256": "032eb993bc01be84ef4fb3704b0b3e755a8be99c0ce039f939273720169a5082",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/video/intro-master.mp4",
+          "bytes": 1582568,
+          "sha256": "911463996a6b71d817e9d9eca3f5a96f2199934d6db142b2f2816c79ce980867",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/video/outro.mp4",
+          "bytes": 610727,
+          "sha256": "0b1f15ee3da78e1d50057aa2fbc072753d319a9b959520d50bedb6cfefc9a269",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/escape-room/public/assets/video/transition.mp4",
+          "bytes": 1732461,
+          "sha256": "fe828b64d0f5a2e4f2f1a5705d93326794f8b7cdb5b60b57184a8269b680b75c",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1949838,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.062s · 0.71 MB · SSIM 0.873 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.062s · 1.51 MB · SSIM 0.904 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 0.58 MB · SSIM 0.870 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.65 MB · SSIM 0.871 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/escape-room/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/escape-room-intro-fast-20261231T080011.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/escape-room-strip.jpg",
+        "engines/3d/apps/escape-room/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/escape-room-intro-master-20261231T120615.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/escape-room-master-strip.jpg",
+        "engines/3d/apps/escape-room/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/escape-room-outro-fast-20261231T154006.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/escape-room-outro-strip.jpg",
+        "engines/3d/apps/escape-room/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/escape-room-transition-fast-20261231T164103.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/escape-room-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.062s · 首帧 SSIM 0.873（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.062s · 首帧 SSIM 0.904（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.870（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.871（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "21/21 项通过 · app v0.19.0 · 载入 620 ms",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-escape-room-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "11/11 项通过 · app v0.19.0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-escape-room-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 62/62 · AppFeel 8/8 · 矩阵 46/46 · 探针 4/4 · 安全区 3/3 · 运行时 1/1",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-escape-room-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 2 · 待补 0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-escape-room-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 1092 ms / 首屏 1074 ms · 内联 43 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/escape-room/escape-room-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 355 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-escape-room/test/kernel-escape-room.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/escape-room/assets.manifest.json",
+      "role": "manifest",
+      "note": "53 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/escape-room/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/escape-room/escape-room-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-escape-room/test/kernel-escape-room.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/escape-room/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/escape-room/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "9 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/escape-room/comfy/jobs/tex-escape-study-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\workflows\\z-image-escape-room.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/escape-room/comfy/jobs/tex-escape-study-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/escape-room/comfy/jobs/tex-escape-lab-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/escape-room/comfy/jobs/tex-escape-lab-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/escape-room/comfy/jobs/tex-escape-cabin-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/escape-room/comfy/jobs/tex-escape-cabin-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/escape-room/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/escape-room/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/escape-room/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/assets-src/escape-room/audio/sfx-manifest.json",
+      "role": "manifest"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/escape-room/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 59 文件"
+    },
+    {
+      "path": "engines/3d/examples/escape-room/escape-room-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 62 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-escape-room-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-escape-room-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-escape-room-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-escape-room-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

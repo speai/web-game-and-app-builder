@@ -1,0 +1,129 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\blender\\trophy.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\models\\trophy.glb",
+  "bytes": 106084,
+  "elapsedMs": 362.4,
+  "scene": "Scene",
+  "objectCount": 12,
+  "objectsByType": {
+    "MESH": 12
+  },
+  "meshes": [
+    {
+      "name": "TrophyFootA",
+      "vertices": 168,
+      "triangles": 332,
+      "materials": [
+        "RhythmTrophyBase"
+      ]
+    },
+    {
+      "name": "TrophyFootB",
+      "vertices": 168,
+      "triangles": 332,
+      "materials": [
+        "RhythmTrophyBase"
+      ]
+    },
+    {
+      "name": "TrophyGoldRing",
+      "vertices": 256,
+      "triangles": 512,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "TrophyStem",
+      "vertices": 108,
+      "triangles": 212,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "TrophyDiscOuter",
+      "vertices": 240,
+      "triangles": 476,
+      "materials": [
+        "RhythmDisc"
+      ]
+    },
+    {
+      "name": "TrophyDiscRim",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "TrophyLabel",
+      "vertices": 156,
+      "triangles": 308,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "TrophyLabelInner",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "RhythmGoldGlow"
+      ]
+    },
+    {
+      "name": "TrophyGrooveA",
+      "vertices": 180,
+      "triangles": 360,
+      "materials": [
+        "RhythmDisc"
+      ]
+    },
+    {
+      "name": "TrophyGrooveB",
+      "vertices": 180,
+      "triangles": 360,
+      "materials": [
+        "RhythmDisc"
+      ]
+    },
+    {
+      "name": "TrophyStar",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmGoldGlow"
+      ]
+    },
+    {
+      "name": "TrophyTopStem",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "RhythmGold"
+      ]
+    }
+  ],
+  "totalVertices": 1848,
+  "totalTriangles": 3664,
+  "materials": [
+    "RhythmDisc",
+    "RhythmGold",
+    "RhythmGoldGlow",
+    "RhythmTrophyBase"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,120 @@
+{
+  "note": "whack3d ComfyUI 出图任务清单。所有任务共用 z-image-whack3d.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/whack3d/comfy/workflows/z-image-whack3d.json",
+  "jobs": [
+    {
+      "id": "tex-garden-meadow",
+      "ok": true,
+      "out": "apps/whack3d/public/assets/textures/tex-garden-meadow.png",
+      "seed": 3201,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/whack3d/comfy/workflows/z-image-whack3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "env-garden 草坪圆盘顶面贴图（同时嵌入 env-garden.glb）",
+      "bytes": 2590404,
+      "wallMs": 4283,
+      "completedAt": "2026-12-29T00:39:20.631Z",
+      "serverRunMs": 4108
+    },
+    {
+      "id": "tex-kitchen-tile",
+      "ok": true,
+      "out": "apps/whack3d/public/assets/textures/tex-kitchen-tile.png",
+      "seed": 3202,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/whack3d/comfy/workflows/z-image-whack3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "env-kitchen 厨房台面拼花贴图（同时嵌入 env-kitchen.glb）",
+      "bytes": 1584622,
+      "wallMs": 4271,
+      "completedAt": "2026-12-29T00:39:24.903Z",
+      "serverRunMs": 4102
+    },
+    {
+      "id": "tex-workshop-wood",
+      "ok": true,
+      "out": "apps/whack3d/public/assets/textures/tex-workshop-wood.png",
+      "seed": 3203,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/whack3d/comfy/workflows/z-image-whack3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "env-workshop 工坊木工台面贴图（同时嵌入 env-workshop.glb）",
+      "bytes": 1514540,
+      "wallMs": 4263,
+      "completedAt": "2026-12-29T00:39:29.168Z",
+      "serverRunMs": 4088
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "assets-src/whack3d/comfy/selected/icon-master.png",
+      "seed": 3211,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/whack3d/comfy/workflows/z-image-whack3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母版（再由 PIL 派生 512 / 192 / maskable / apple-touch）",
+      "bytes": 957360,
+      "wallMs": 4262,
+      "completedAt": "2026-12-27T13:37:14.570Z",
+      "serverRunMs": 4101
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "assets-src/whack3d/comfy/selected/splash-portrait.png",
+      "seed": 3221,
+      "width": 768,
+      "height": 1664,
+      "workflow": "assets-src/whack3d/comfy/workflows/z-image-whack3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "启动屏主视觉（竖屏，转 WebP 1170×2532）",
+      "bytes": 1439527,
+      "wallMs": 5324,
+      "completedAt": "2026-12-27T13:37:19.895Z",
+      "serverRunMs": 5150
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "assets-src/whack3d/comfy/selected/splash-landscape.png",
+      "seed": 3222,
+      "width": 1664,
+      "height": 768,
+      "workflow": "assets-src/whack3d/comfy/workflows/z-image-whack3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "启动屏主视觉（横屏，转 WebP 2532×1170）",
+      "bytes": 1777816,
+      "wallMs": 5319,
+      "completedAt": "2026-12-27T13:37:25.216Z",
+      "serverRunMs": 5130
+    }
+  ]
+}

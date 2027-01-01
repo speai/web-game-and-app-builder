@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\blender\\cup-flag.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\models\\cup-flag.glb",
+  "bytes": 38092,
+  "elapsedMs": 540.1,
+  "scene": "Scene",
+  "objectCount": 6,
+  "objectsByType": {
+    "MESH": 6
+  },
+  "meshes": [
+    {
+      "name": "CupDisc",
+      "vertices": 64,
+      "triangles": 124,
+      "materials": [
+        "GolfHole"
+      ]
+    },
+    {
+      "name": "CupRing",
+      "vertices": 256,
+      "triangles": 512,
+      "materials": [
+        "GolfAccent"
+      ]
+    },
+    {
+      "name": "FlagPole",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "GolfPole"
+      ]
+    },
+    {
+      "name": "FlagFinial",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GolfAccent"
+      ]
+    },
+    {
+      "name": "FlagCloth",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "GolfFlag"
+      ]
+    },
+    {
+      "name": "FlagStripe",
+      "vertices": 6,
+      "triangles": 8,
+      "materials": [
+        "GolfFlagHi"
+      ]
+    }
+  ],
+  "totalVertices": 542,
+  "totalTriangles": 1064,
+  "materials": [
+    "GolfAccent",
+    "GolfFlag",
+    "GolfFlagHi",
+    "GolfHole",
+    "GolfPole"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

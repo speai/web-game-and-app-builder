@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\blender\\chalk.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\pool3d\\public\\assets\\models\\chalk.glb",
+  "bytes": 24336,
+  "elapsedMs": 350.8,
+  "scene": "Scene",
+  "objectCount": 3,
+  "objectsByType": {
+    "MESH": 3
+  },
+  "meshes": [
+    {
+      "name": "ChalkCore",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "PoolChalk"
+      ]
+    },
+    {
+      "name": "ChalkSleeveA",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "PoolChalkSleeve"
+      ]
+    },
+    {
+      "name": "ChalkSleeveB",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "PoolChalkSleeve"
+      ]
+    }
+  ],
+  "totalVertices": 168,
+  "totalTriangles": 324,
+  "materials": [
+    "PoolChalk",
+    "PoolChalkSleeve"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

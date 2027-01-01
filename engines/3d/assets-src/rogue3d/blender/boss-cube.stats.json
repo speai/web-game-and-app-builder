@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\boss-cube.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\boss-cube.glb",
+  "bytes": 198816,
+  "elapsedMs": 355.2,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "boss-cube",
+      "vertices": 2055,
+      "triangles": 3974,
+      "materials": [
+        "R_StoneDark",
+        "R_Iron",
+        "R_Gold",
+        "R_GlowOrange",
+        "R_Black",
+        "R_GlowRed",
+        "R_ClothRed"
+      ]
+    }
+  ],
+  "totalVertices": 2055,
+  "totalTriangles": 3974,
+  "materials": [
+    "R_Black",
+    "R_ClothRed",
+    "R_GlowOrange",
+    "R_GlowRed",
+    "R_Gold",
+    "R_Iron",
+    "R_StoneDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

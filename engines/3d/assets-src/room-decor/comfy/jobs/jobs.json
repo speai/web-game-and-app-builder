@@ -1,0 +1,253 @@
+{
+  "note": "room-decor 房间装扮 ComfyUI 出图任务清单（3 张 1024² 壁纸 + 3 张 1024² 地板 + 4 张 1024² 油画挂画 + 图标母版 + 2 张启动屏 = 13 张）。所有任务共用 z-image-roomdecor.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，可完全免费商用且输出无使用限制；禁用 FLUX dev / FLUX.2 klein 9B / Qwen-Image-2.1）。",
+  "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+  "jobs": [
+    {
+      "id": "tex-roomdecor-wall-cream",
+      "ok": true,
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-wall-cream.png",
+      "seed": 9101,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "奶油原木壁纸基色（RoomBackWall / RoomLeftWall）",
+      "bytes": 1702220,
+      "wallMs": 10413,
+      "completedAt": "2026-12-30T03:07:49.806Z",
+      "serverRunMs": 10205
+    },
+    {
+      "id": "tex-roomdecor-wall-sage",
+      "ok": true,
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-wall-sage.png",
+      "seed": 9111,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "鼠尾草花园壁纸基色（RoomBackWall / RoomLeftWall）",
+      "bytes": 1246956,
+      "wallMs": 4266,
+      "completedAt": "2026-12-30T03:07:54.083Z",
+      "serverRunMs": 4094
+    },
+    {
+      "id": "tex-roomdecor-wall-dusk",
+      "ok": true,
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-wall-dusk.png",
+      "seed": 9121,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "暮色蓝调壁纸基色（RoomBackWall / RoomLeftWall）",
+      "bytes": 1316872,
+      "wallMs": 4279,
+      "completedAt": "2026-12-30T03:07:58.362Z",
+      "serverRunMs": 4085
+    },
+    {
+      "id": "tex-roomdecor-floor-oak",
+      "ok": true,
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-floor-oak.png",
+      "seed": 9131,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "暖橡木地板基色（RoomFloor）",
+      "bytes": 1675056,
+      "wallMs": 4293,
+      "completedAt": "2026-12-30T03:08:02.656Z",
+      "serverRunMs": 4105
+    },
+    {
+      "id": "tex-roomdecor-floor-terrazzo",
+      "ok": true,
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-floor-terrazzo.png",
+      "seed": 9141,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "奶油水磨石地板基色（RoomFloor）",
+      "bytes": 1679037,
+      "wallMs": 4267,
+      "completedAt": "2026-12-30T03:08:06.924Z",
+      "serverRunMs": 4091
+    },
+    {
+      "id": "tex-roomdecor-floor-walnut",
+      "ok": true,
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-floor-walnut.png",
+      "seed": 9151,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "深胡桃木地板基色（RoomFloor）",
+      "bytes": 1360601,
+      "wallMs": 4270,
+      "completedAt": "2026-12-30T03:08:11.196Z",
+      "serverRunMs": 4089
+    },
+    {
+      "id": "tex-roomdecor-art-a",
+      "ok": true,
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-art-a.png",
+      "seed": 9161,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "油画·麦田暖阳（painting-a 的 Art 材质画面）",
+      "bytes": 1435984,
+      "wallMs": 4256,
+      "completedAt": "2026-12-30T03:08:15.452Z",
+      "serverRunMs": 4080
+    },
+    {
+      "id": "tex-roomdecor-art-b",
+      "ok": true,
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-art-b.png",
+      "seed": 9171,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "油画·海岸清晨（painting-b 的 Art 材质画面）",
+      "bytes": 1276828,
+      "wallMs": 4272,
+      "completedAt": "2026-12-30T03:08:19.725Z",
+      "serverRunMs": 4105
+    },
+    {
+      "id": "tex-roomdecor-art-c",
+      "ok": true,
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-art-c.png",
+      "seed": 9181,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "油画·静物花束（painting-c 的 Art 材质画面）",
+      "bytes": 1631458,
+      "wallMs": 4266,
+      "completedAt": "2026-12-30T03:08:23.993Z",
+      "serverRunMs": 4103
+    },
+    {
+      "id": "tex-roomdecor-art-d",
+      "ok": true,
+      "out": "apps/room-decor/public/assets/textures/tex-roomdecor-art-d.png",
+      "seed": 9191,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "油画·森林小径（painting-d 的 Art 材质画面）",
+      "bytes": 1440056,
+      "wallMs": 4265,
+      "completedAt": "2026-12-30T03:08:28.259Z",
+      "serverRunMs": 4099
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "apps/room-decor/public/assets/textures/icon-master.png",
+      "seed": 9201,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "PWA 图标母版（派生 icon-512 / 192 / maskable / apple-touch-icon）",
+      "bytes": 910019,
+      "wallMs": 4270,
+      "completedAt": "2026-12-30T03:08:32.529Z",
+      "serverRunMs": 4101
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "apps/room-decor/public/assets/textures/splash-portrait.png",
+      "seed": 9211,
+      "width": 896,
+      "height": 1984,
+      "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "竖屏启动屏（WebP 1170×2532）",
+      "bytes": 2016428,
+      "wallMs": 7355,
+      "completedAt": "2026-12-30T03:08:39.885Z",
+      "serverRunMs": 7166
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "apps/room-decor/public/assets/textures/splash-landscape.png",
+      "seed": 9221,
+      "width": 1984,
+      "height": 896,
+      "workflow": "assets-src/room-decor/comfy/workflows/z-image-roomdecor.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "横屏启动屏（WebP 2532×1170）",
+      "bytes": 2037668,
+      "wallMs": 7317,
+      "completedAt": "2026-12-30T03:08:47.203Z",
+      "serverRunMs": 7151
+    }
+  ]
+}

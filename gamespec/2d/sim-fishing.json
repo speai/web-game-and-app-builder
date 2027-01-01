@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:sim-fishing",
+  "engine": "2d",
+  "slug": "sim-fishing",
+  "title": "静水垂钓",
+  "titleEn": "Pond Fishing",
+  "category": {
+    "id": "casual",
+    "label": "休闲创意"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.373Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "挑选水域与鱼竿，看准指针抛竿，在浮漂下沉的瞬间提竿，再按住收线、松开泄力，用张力节奏钓起 12 种淡水鱼。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1200159
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:room-decor:bgm-sage-garden（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:sim-fishing:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id sim-fishing · 内核 kernel-fishing · 2 项可调玩法 · 特性：三片水域 · 竹竿 / 碳素竿两种手感 / 抛竿时机 · 提竿窗口 · 收线张力三重操作 / 12 种淡水鱼图鉴 · 8 竿一局 · 重量与得分记录",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:sim-fishing:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/sim-fishing/game.config.json",
+          "bytes": 549,
+          "sha256": "880e8597bca92bcd5af2f8bca7bb541bcf457cf8a7e1f58984b9933a04e987ac"
+        },
+        {
+          "path": "engines/2d/apps/sim-fishing/package.json",
+          "bytes": 420,
+          "sha256": "ed74bcbc6650633563a4f0034547262f998bb382e3e0f2e02b0147f053507544"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 sim-fishing · 默认主题 cream · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/sim-fishing/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:sim-fishing:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-fishing",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-fishing/src/index.ts",
+          "bytes": 13846,
+          "sha256": "3acbff0765ee6a919b86ad96f0da0831b2e8848f0d69a57a6f0a0419dbc5a255"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 177 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-fishing/test/kernel-fishing.test.ts"
+      ]
+    },
+    {
+      "id": "2d:sim-fishing:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/sim-fishing/index.html",
+          "bytes": 978,
+          "sha256": "bceed759055635a10b618b3fb04ed9c04df16ee217f4db5d39040ad30ab0a518"
+        },
+        {
+          "path": "engines/2d/apps/sim-fishing/src/boot.ts",
+          "bytes": 40192,
+          "sha256": "da905cb55860ebff496fb1fe716eca13edabee1eddbae779ce314748d9fbf673"
+        },
+        {
+          "path": "engines/2d/apps/sim-fishing/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/sim-fishing/src/main.ts",
+          "bytes": 594,
+          "sha256": "6490a8df6cdddecbecc9f633cd6f0f4ac66e76ee1ab4377d0fe54ed8dbdd0e99"
+        },
+        {
+          "path": "engines/2d/apps/sim-fishing/src/runtime.ts",
+          "bytes": 2644,
+          "sha256": "2625116530a81d8c6bc60b0059725715e3853afc46f1df321ac57f2e90f8623c"
+        },
+        {
+          "path": "engines/2d/apps/sim-fishing/src/shell.ts",
+          "bytes": 2040,
+          "sha256": "77221c22b17c16ae6646a78b081e74f54bb10e77c4b8c8c634d283ebe1b820d1"
+        },
+        {
+          "path": "engines/2d/apps/sim-fishing/src/style.css",
+          "bytes": 1497,
+          "sha256": "3d0ea65234185fc694a6a6995907eae98af5de70b9acf247d7beb7d3e319a215"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/sim-fishing@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/sim-fishing/package.json"
+      ]
+    },
+    {
+      "id": "2d:sim-fishing:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/sim-fishing.js",
+          "bytes": 88905,
+          "sha256": "55660bce859311ca5026d14388586604e1228b67f01f6bbda39193819f088752"
+        },
+        {
+          "path": "engines/2d/examples/sim-fishing-midnight-river-bamboo.html",
+          "bytes": 91007,
+          "sha256": "6ee76c84fa0c8769585c71b85f5f17052d83725ca8e7c9e9eae81635e3a545d8"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 86.8 KB · 示例 88.9 KB（sim-fishing-midnight-river-bamboo.html）",
+      "evidence": [
+        "engines/2d/examples/sim-fishing-midnight-river-bamboo.html"
+      ]
+    },
+    {
+      "id": "2d:sim-fishing:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20262268,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/sim-fishing/keyart.webp",
+          "bytes": 31462,
+          "sha256": "f92198fa8306978d092fc8b897a2dd2615c64fc274b09a438ebef6e028a901b1"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（30.7 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/sim-fishing/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:sim-fishing:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:room-decor:bgm-sage-garden）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Calm sage-garden interior decorating folk， fingerpicked acoustic guitar， flute-like melody， light percussion， soft warm pad， peaceful botanical air， gentle delicate mix， seamless loop. BPM 78. Key G major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123140,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/room-decor/public/assets/audio/bgm-sage-garden.mp3",
+          "bytes": 1161417,
+          "sha256": "85b806c00da54f7243368e70c4d293a9f34d3d230fcbfa6e47258f48afad2d00"
+        },
+        {
+          "path": "library/2d/bgm-loops/room-decor__bgm-sage-garden.mp3",
+          "bytes": 1047464,
+          "sha256": "2cb8cbc8688d19db0fd3b2cb8a1037502da042c2cf9cdeb2d5f9a81ce62a30b0",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 2.85s–56.85s，1.75s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:room-decor:bgm-sage-garden（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 2.85s–56.85s + 1.75s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1022.9 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/room-decor/public/assets/audio/bgm-sage-garden.mp3",
+        "library/2d/bgm-loops/room-decor__bgm-sage-garden.mp3"
+      ]
+    },
+    {
+      "id": "2d:sim-fishing:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：温暖治愈系手绘底纹，奶油底色上若隐若现的咖啡渍、花叶与小圆点，粉彩水彩晕染，细腻柔和。小圆点、细枝叶与淡彩水渍重复平铺，四边连续，整体均匀。低对比度、柔和均匀、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20295889,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/sim-fishing/texture.webp",
+          "bytes": 7280,
+          "sha256": "4297625204669a62709565c6e2e9124bbea84ee7563be86e9fdfb59149d7564d"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（7.1 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/sim-fishing/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 177 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-fishing/test/kernel-fishing.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "sim-fishing-midnight-river-bamboo.html 存在 · 91,007 B · sha256 6ee76c84fa0c…",
+      "evidence": "engines/2d/examples/sim-fishing-midnight-river-bamboo.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=sim-fishing 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/sim-fishing/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-fishing/test/kernel-fishing.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/sim-fishing.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/sim-fishing-midnight-river-bamboo.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

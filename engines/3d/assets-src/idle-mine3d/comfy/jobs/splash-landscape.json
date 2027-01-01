@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "4f8884a5-40cf-4c26-8ae8-4c075508b24b",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9411,
+  "promptText": "横屏游戏启动画面：地下矿洞内发光水晶矿脉与矿车轨道向远处延伸，Q版卡通矿工站在矿脉旁举起矿镐，温暖矿灯与紫蓝水晶光线交织，电影级光影，3D渲染质感，宽银幕构图，高完成度，无文字。",
+  "overrides": {
+    "5": {
+      "text": "横屏游戏启动画面：地下矿洞内发光水晶矿脉与矿车轨道向远处延伸，Q版卡通矿工站在矿脉旁举起矿镐，温暖矿灯与紫蓝水晶光线交织，电影级光影，3D渲染质感，宽银幕构图，高完成度，无文字。"
+    },
+    "7": {
+      "width": 1536,
+      "height": 1024
+    },
+    "8": {
+      "seed": 9411
+    },
+    "10": {
+      "filename_prefix": "games3d/idlemine/splash-landscape"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-landscape_00001_.png",
+    "subfolder": "games3d\\idlemine",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\textures\\splash-landscape.png",
+  "bytes": 2157640,
+  "queueWaitAndRunMs": 6123,
+  "polls": 7,
+  "totalMs": 6182,
+  "wallMs": 6246,
+  "statsFile": null
+}

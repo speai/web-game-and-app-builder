@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\blender\\tire-stack.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\models\\tire-stack.glb",
+  "bytes": 35880,
+  "elapsedMs": 364.3,
+  "scene": "Scene",
+  "objectCount": 6,
+  "objectsByType": {
+    "MESH": 6
+  },
+  "meshes": [
+    {
+      "name": "Tire0",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "Tire"
+      ]
+    },
+    {
+      "name": "Rim0",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "MetalDark"
+      ]
+    },
+    {
+      "name": "Tire1",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "Tire"
+      ]
+    },
+    {
+      "name": "Rim1",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "MetalDark"
+      ]
+    },
+    {
+      "name": "Tire2",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "Tire"
+      ]
+    },
+    {
+      "name": "Rim2",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "MetalDark"
+      ]
+    }
+  ],
+  "totalVertices": 720,
+  "totalTriangles": 1440,
+  "materials": [
+    "MetalDark",
+    "Tire"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

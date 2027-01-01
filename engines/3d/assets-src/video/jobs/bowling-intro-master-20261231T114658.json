@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "brief": "bowling-intro",
+  "app": "bowling",
+  "slot": "video:intro",
+  "tier": "master",
+  "createdAt": "2026-12-31T11:46:58.378Z",
+  "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+  "width": 1280,
+  "height": 592,
+  "frames": 65,
+  "fps": 16,
+  "seed": 20261242,
+  "overrides": {
+    "3": {
+      "shift": 5
+    },
+    "4": {
+      "shift": 5
+    },
+    "8": {
+      "image": "g3d-intro-bowling.webp"
+    },
+    "10": {
+      "text": "镜头跟随保龄球沿霓虹球道平稳向前推进，球体旋转反光，前方发光保龄球瓶轻微闪烁，紫蓝霓虹灯带呼吸变化，球道倒影流动，电影级运镜，画面稳定连贯，无文字"
+    },
+    "11": {
+      "text": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW"
+    },
+    "12": {
+      "width": 1280,
+      "height": 592,
+      "length": 65
+    },
+    "13": {
+      "steps": 20,
+      "cfg": 3.5,
+      "noise_seed": 20261242
+    },
+    "14": {
+      "steps": 20,
+      "cfg": 3.5
+    },
+    "16": {
+      "fps": 16
+    },
+    "17": {
+      "filename_prefix": "g3d-video/bowling-intro-master"
+    }
+  },
+  "output": "D:/ComfyUI/output/g3d-video/bowling-intro-master.mp4",
+  "bytes": 1545151,
+  "sha256": "deec4760dfbfa55ae37da755d6c50db4a47ce9fb72a5f8c95a03616e3cd80384",
+  "wallMs": 1157348,
+  "promptId": "57d3ac3b-4c07-4607-a288-b5cec75750d3",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "models": [
+    "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+    "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+    "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "wan_2.1_vae.safetensors",
+    "clip_vision_h.safetensors"
+  ],
+  "status": "generated-unreviewed",
+  "note": "未抽帧评审、未入包、未入库、未签发授权；评审通过后按 briefs.json measured 登记。"
+}

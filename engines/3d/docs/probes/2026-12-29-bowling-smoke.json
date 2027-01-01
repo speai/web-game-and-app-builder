@@ -1,0 +1,203 @@
+{
+  "generatedAt": "2026-12-29T10:30:39.008Z",
+  "suite": "bowling-smoke",
+  "version": "0.18.0",
+  "loadMs": 371,
+  "stage": {
+    "calls": 110,
+    "triangles": 28355,
+    "textures": 29,
+    "geometries": 58,
+    "quality": "ultra",
+    "dpr": 2,
+    "postfx": true,
+    "postfxState": {
+      "active": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "passes": 7,
+      "bloom": {
+        "strength": 0.26,
+        "radius": 0.32,
+        "threshold": 0.9
+      }
+    },
+    "theme": "neon"
+  },
+  "shots": [
+    "docs/probes/2026-12-29-bowling-smoke-01-howto.png",
+    "docs/probes/2026-12-29-bowling-smoke-02-settings.png",
+    "docs/probes/2026-12-29-bowling-smoke-03-classic-aim.png",
+    "docs/probes/2026-12-29-bowling-smoke-04-pause.png",
+    "docs/probes/2026-12-29-bowling-smoke-05-classic-result.png",
+    "docs/probes/2026-12-29-bowling-smoke-06-timed-play.png",
+    "docs/probes/2026-12-29-bowling-smoke-07-timed-result.png"
+  ],
+  "metrics": {
+    "classic": {
+      "rolls": [
+        3,
+        7
+      ],
+      "score": 0,
+      "result": {
+        "score": 0,
+        "balls": 2,
+        "pins": 10,
+        "accuracy": 0.5
+      }
+    },
+    "timed": {
+      "score": 40,
+      "result": {
+        "score": 40,
+        "stars": 0
+      }
+    },
+    "quality": {
+      "highDpr": 1.5,
+      "ultraDpr": 2,
+      "calls": 110,
+      "triangles": 28355,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      }
+    }
+  },
+  "ok": true,
+  "passed": 21,
+  "total": 21,
+  "checks": [
+    {
+      "id": "boot",
+      "name": "应用就绪进入主菜单（版本 0.18.0 / 默认原生品牌 / 10 瓶就位 / 球道贴图加载 / 取景 ok / 零错误）",
+      "ok": true,
+      "detail": "loadMs=371 tris=24681 calls=90 title=undefined"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单：三模式卡（classic / timed / daily）尺寸达标 + 三球馆主题 chips（默认选中复古霓虹）",
+      "ok": true,
+      "detail": "{\"cards\":[{\"mode\":\"classic\",\"w\":362,\"h\":112},{\"mode\":\"timed\",\"w\":362,\"h\":112},{\"mode\":\"daily\",\"w\":362,\"h\":95}],\"themes\":[{\"id\":\"neon\",\"on\":true,\"pressed\":\"true\"},{\"id\":\"wood\",\"on\":false,\"pressed\":\"false\"},{\"id\":\"space\",\"on\":false,\"pressed\":\"false\"}]}"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单自动演示运行中（attract 对局推进且停在 menu / 球馆场景持续取景 ok）",
+      "ok": true,
+      "detail": "elapsed 1424→2336"
+    },
+    {
+      "id": "menu",
+      "name": "三球馆主题真实点击切换：木纹 / 太空 / 霓虹依次生效（场景 + dataset + 球道贴图 + 环境可见 + 选中态 + 取景 ok）",
+      "ok": true,
+      "detail": "[\"wood→tex-bowling-lane-wood.jpg\",\"space→tex-bowling-lane-space.jpg\",\"neon→tex-bowling-lane-neon.jpg\"]"
+    },
+    {
+      "id": "menu",
+      "name": "玩法面板：真实点「玩法」打开（≥5 条要点）、点「知道了」关闭",
+      "ok": true,
+      "detail": "{\"open\":true,\"items\":5,\"text\":218}"
+    },
+    {
+      "id": "menu",
+      "name": "设置面板：真实点击切画质 smooth（后处理关闭）→ ultra（SSAO+Bloom+SMAA 生效）",
+      "ok": true,
+      "detail": "{\"smooth\":{\"q\":\"smooth\",\"ds\":\"smooth\",\"key\":\"smooth\",\"postfx\":false,\"flags\":{\"ssao\":false,\"bloom\":false,\"smaa\":false}},\"ultra\":{\"q\":\"ultra\",\"dpr\":2,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true}}}"
+    },
+    {
+      "id": "menu",
+      "name": "设置面板：真实点击切语言 EN（品牌副标 3 Alleys 与模式卡切英文）→ 中文（三球馆）；触感开关切换并持久化",
+      "ok": true,
+      "detail": "{\"en\":{\"lang\":\"en\",\"htmlLang\":\"en\",\"kicker\":\"STRIKE LANE 3D · 3 ALLEYS\",\"start\":\"Classic 10 Frames\\nStandard 10-frame scoring with strikes, spares and a 3-ball 10th frame\\n☆☆☆\\nBest 0\"},\"zh\":{\"lang\":\"zh\",\"htmlLang\":\"zh-CN\",\"kicker\":\"STRIKE LANE 3D · 三球馆\"},\"hap\":\"true→false\"}"
+    },
+    {
+      "id": "classic",
+      "name": "真实点「经典 10 局」→ 倒计时 → 跳过 → 进入对局（HUD 显示、旋转三键可见）",
+      "ok": true,
+      "detail": "{\"hudHidden\":false,\"dockVisible\":true,\"score\":\"0\"}"
+    },
+    {
+      "id": "aim",
+      "name": "瞄准引导：aimTo 显示 18 枚引导光点（球 / 头瓶投影可见且落在取景框内）",
+      "ok": true,
+      "detail": "{\"dots\":18,\"spinOn\":1,\"ball\":{\"x\":195,\"y\":634.4299667168059,\"visible\":true},\"head\":{\"x\":195,\"y\":156.85650921706736,\"visible\":true},\"frameOk\":true}"
+    },
+    {
+      "id": "classic",
+      "name": "真实指针拖拽掷球：#stage pointerdown→move→up 同步触发出手（球进入 rolling、右向 vx>0 且 vz 向瓶区高速滚动、计 1 次出手）",
+      "ok": true,
+      "detail": "{\"phase\":\"rolling\",\"vx\":325,\"vz\":-9873,\"spin\":-1000,\"ballsThrown\":1,\"aims\":0}"
+    },
+    {
+      "id": "classic",
+      "name": "拖拽首球落定：第 1 局已记录 1 球（rolls 长度 1，倒瓶数 0–10 合法）",
+      "ok": true,
+      "detail": "rolls=[3] frame=0 ball=1"
+    },
+    {
+      "id": "classic",
+      "name": "旋转三键真实点击：右曲 / 直球 / 左曲依次高亮选中",
+      "ok": true,
+      "detail": "[{\"v\":\"1\",\"on\":\"1\"},{\"v\":\"0\",\"on\":\"0\"},{\"v\":\"-1\",\"on\":\"-1\"}]"
+    },
+    {
+      "id": "classic",
+      "name": "suggestThrow 补中求解：对 7 瓶残局给出精确球路并真实补中（预测瓶数 = 实际倒瓶数 = 7，第 1 局记为 Spare）",
+      "ok": true,
+      "detail": "drag=3 newRolls=[7] frame=1 spares=1 sol=[{\"predicted\":7,\"fired\":true,\"yaw\":-0.002,\"power\":0.72,\"spin\":400}]"
+    },
+    {
+      "id": "classic",
+      "name": "暂停 / 继续：真实点 HUD 暂停键打开暂停面板且对局计时冻结（elapsedMs 不再前进），点「继续」恢复",
+      "ok": true,
+      "detail": "{\"paused\":{\"phase\":\"paused\",\"sheet\":true},\"freeze\":[6288,6288,6288],\"resumed\":\"playing\"}"
+    },
+    {
+      "id": "classic",
+      "name": "经典结算面板：真实本局数据 + 记录写入（balls / pins / 击倒率 / 最佳成绩）",
+      "ok": true,
+      "detail": "{\"res\":{\"score\":0,\"balls\":2,\"pins\":10,\"acc\":0.5},\"best\":{\"score\":0,\"stars\":0,\"strikes\":0,\"plays\":1},\"ui\":\"0\"}"
+    },
+    {
+      "id": "classic",
+      "name": "「再来一局」：重置为全新经典对局（分数 0 / 第 0 局 / 无残留瓶）",
+      "ok": true,
+      "detail": "score=0 frame=0"
+    },
+    {
+      "id": "timed",
+      "name": "限时冲分（60 秒）：真实开局连投 2 球并按击倒计分（score>0、时间进度条与轮次文案更新）",
+      "ok": true,
+      "detail": "score=40 balls=2 timeLeft=53824 hud={\"time\":\"54\",\"frame\":\"第 3 轮\",\"kind\":\"time\"}"
+    },
+    {
+      "id": "timed",
+      "name": "限时结算：reason=time、分数 >0、最佳成绩写入 timed 记录且结算标题为时间到",
+      "ok": true,
+      "detail": "{\"score\":40,\"stars\":0,\"best\":{\"score\":40,\"stars\":0,\"strikes\":0,\"plays\":1}}"
+    },
+    {
+      "id": "daily",
+      "name": "每日挑战：同一日期（2026-12-29）两次开局随机种子一致、不同日期（2026-12-30）种子不同、mode=daily",
+      "ok": true,
+      "detail": "{\"da\":{\"mode\":\"daily\",\"dateKey\":\"2026-12-29\",\"seed\":1092888201},\"db\":{\"mode\":\"daily\",\"dateKey\":\"2026-12-29\",\"seed\":1092888201},\"dc\":{\"mode\":\"daily\",\"dateKey\":\"2026-12-30\",\"seed\":1311144343}}"
+    },
+    {
+      "id": "quality",
+      "name": "画质三档：high 降 dpr（1.5）保持后处理；ultra 回 dpr=2 + SSAO/Bloom/SMAA；draw calls ≤ 320 且 frame.ok",
+      "ok": true,
+      "detail": "high.dpr=1.5 ultra.dpr=2 calls=110 tris=28355"
+    },
+    {
+      "id": "runtime",
+      "name": "全程零应用错误 / 零未捕获异常 / 零 console error / 零资源加载失败",
+      "ok": true,
+      "detail": "{\"app\":[],\"exceptions\":[],\"console\":[],\"failed\":[]}"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\blender\\rock-b.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\models\\rock-b.glb",
+  "bytes": 19012,
+  "elapsedMs": 356.1,
+  "scene": "Scene",
+  "objectCount": 3,
+  "objectsByType": {
+    "MESH": 3
+  },
+  "meshes": [
+    {
+      "name": "Layer0",
+      "vertices": 54,
+      "triangles": 104,
+      "materials": [
+        "RockDark"
+      ]
+    },
+    {
+      "name": "Layer1",
+      "vertices": 112,
+      "triangles": 220,
+      "materials": [
+        "Rock"
+      ]
+    },
+    {
+      "name": "Layer2",
+      "vertices": 98,
+      "triangles": 192,
+      "materials": [
+        "RockWarm"
+      ]
+    }
+  ],
+  "totalVertices": 264,
+  "totalTriangles": 516,
+  "materials": [
+    "Rock",
+    "RockDark",
+    "RockWarm"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

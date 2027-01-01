@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\bowling\\blender\\ball.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\bowling\\public\\assets\\models\\ball.glb",
+  "bytes": 89560,
+  "elapsedMs": 2232.4,
+  "scene": "bl_ball",
+  "objectCount": 7,
+  "objectsByType": {
+    "MESH": 7
+  },
+  "meshes": [
+    {
+      "name": "BallCore",
+      "vertices": 610,
+      "triangles": 1216,
+      "materials": [
+        "BallBody"
+      ]
+    },
+    {
+      "name": "RingA",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "BallRingCyan"
+      ]
+    },
+    {
+      "name": "RingB",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "BallRingMagenta"
+      ]
+    },
+    {
+      "name": "RingC",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "BallRingGold"
+      ]
+    },
+    {
+      "name": "Hole0",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "BallHole"
+      ]
+    },
+    {
+      "name": "Hole1",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "BallHole"
+      ]
+    },
+    {
+      "name": "Hole2",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "BallHole"
+      ]
+    }
+  ],
+  "totalVertices": 1828,
+  "totalTriangles": 3640,
+  "materials": [
+    "BallBody",
+    "BallHole",
+    "BallRingCyan",
+    "BallRingGold",
+    "BallRingMagenta"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

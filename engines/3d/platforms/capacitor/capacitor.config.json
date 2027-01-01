@@ -1,0 +1,24 @@
+{
+  "appId": "com.games3d.shell",
+  "appName": "3D Game Shell",
+  "webDir": "www",
+  "backgroundColor": "#070b18",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "StatusBar": {
+      "overlaysWebView": false,
+      "style": "DARK",
+      "backgroundColor": "#070b18"
+    },
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "launchAutoHide": true,
+      "backgroundColor": "#070b18",
+      "showSpinner": false,
+      "androidScaleType": "CENTER_CROP",
+      "iosContentMode": "scaleAspectFill"
+    }
+  }
+}

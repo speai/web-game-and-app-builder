@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "宝石三消 · Gem Match 3D",
+  "short_name": "宝石三消",
+  "description": "旗舰级 3D 立体三消：7×7 棋盘交换宝石三连消除，直线火箭 / 炸弹 / 彩虹特殊块，三章 24 关、90 秒限时挑战与无尽升阶。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#2a1338",
+  "theme_color": "#2a1338",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "关卡模式", "short_name": "关卡", "description": "直接开始第 1 关", "url": "./?start=level", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "限时挑战", "short_name": "限时", "description": "直接开始 90 秒限时冲分", "url": "./?start=timed", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "无尽模式", "short_name": "无尽", "description": "直接开始无尽升阶", "url": "./?start=endless", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}

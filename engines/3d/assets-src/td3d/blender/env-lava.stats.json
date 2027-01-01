@@ -1,0 +1,1341 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\blender\\env-lava.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\models\\env-lava.glb",
+  "bytes": 411220,
+  "elapsedMs": 503.4,
+  "scene": "Scene",
+  "objectCount": 182,
+  "objectsByType": {
+    "MESH": 162,
+    "EMPTY": 20
+  },
+  "meshes": [
+    {
+      "name": "Lava_Top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLavaTop"
+      ]
+    },
+    {
+      "name": "Lava_Rim",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLavaRim"
+      ]
+    },
+    {
+      "name": "Lava_RockA",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLavaRockA"
+      ]
+    },
+    {
+      "name": "Lava_RockB",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLavaRockB"
+      ]
+    },
+    {
+      "name": "Lava_RockC",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLavaRockC"
+      ]
+    },
+    {
+      "name": "Lava_Drop0",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "EnvLavaRockB"
+      ]
+    },
+    {
+      "name": "Lava_Drop1",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "EnvLavaRockC"
+      ]
+    },
+    {
+      "name": "Lava_Drop2",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "EnvLavaRockB"
+      ]
+    },
+    {
+      "name": "Lava_Drop3",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "EnvLavaRockC"
+      ]
+    },
+    {
+      "name": "Lava_Drop4",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "EnvLavaRockB"
+      ]
+    },
+    {
+      "name": "Lava_Drop5",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "EnvLavaRockC"
+      ]
+    },
+    {
+      "name": "Lava_Drop6",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "EnvLavaRockB"
+      ]
+    },
+    {
+      "name": "Lava_Islet0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaRockB"
+      ]
+    },
+    {
+      "name": "Lava_IsletCap0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaTop"
+      ]
+    },
+    {
+      "name": "Lava_Islet1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaRockB"
+      ]
+    },
+    {
+      "name": "Lava_IsletCap1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaTop"
+      ]
+    },
+    {
+      "name": "Lava_Islet2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaRockB"
+      ]
+    },
+    {
+      "name": "Lava_IsletCap2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaTop"
+      ]
+    },
+    {
+      "name": "Lava_Islet3",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaRockB"
+      ]
+    },
+    {
+      "name": "Lava_IsletCap3",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaTop"
+      ]
+    },
+    {
+      "name": "Lava_CharTree0_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaTrunk"
+      ]
+    },
+    {
+      "name": "Lava_CharTree0_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree0_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree0_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree0_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree0_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree0_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree1_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaTrunk"
+      ]
+    },
+    {
+      "name": "Lava_CharTree1_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree1_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree1_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree1_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree1_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree1_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree2_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaTrunk"
+      ]
+    },
+    {
+      "name": "Lava_CharTree2_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree2_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree2_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree2_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree2_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree2_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree3_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaTrunk"
+      ]
+    },
+    {
+      "name": "Lava_CharTree3_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree3_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree3_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree3_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree3_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree3_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree4_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaTrunk"
+      ]
+    },
+    {
+      "name": "Lava_CharTree4_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree4_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree4_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree4_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree4_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree4_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree5_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaTrunk"
+      ]
+    },
+    {
+      "name": "Lava_CharTree5_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree5_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree5_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree5_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree5_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree5_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree6_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaTrunk"
+      ]
+    },
+    {
+      "name": "Lava_CharTree6_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree6_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree6_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree6_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree6_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree6_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree7_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaTrunk"
+      ]
+    },
+    {
+      "name": "Lava_CharTree7_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree7_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree7_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree7_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree7_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree7_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree8_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaTrunk"
+      ]
+    },
+    {
+      "name": "Lava_CharTree8_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree8_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree8_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree8_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree8_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree8_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree9_trunk",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaTrunk"
+      ]
+    },
+    {
+      "name": "Lava_CharTree9_leaf0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree9_leafS0",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree9_leaf1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree9_leafS1",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_CharTree9_leaf2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownA"
+      ]
+    },
+    {
+      "name": "Lava_CharTree9_leafS2",
+      "vertices": 18,
+      "triangles": 32,
+      "materials": [
+        "EnvLavaCrownB"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian0_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian0_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB0_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB0_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian1_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian1_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB1_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB1_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian2_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian2_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB2_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB2_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian3_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian3_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB3_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB3_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian4_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian4_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB4_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB4_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian5_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian5_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB5_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB5_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian6_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian6_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB6_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB6_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian7_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Obsidian7_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB7_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_ObsidianB7_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_LavaRock0_0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaRockA"
+      ]
+    },
+    {
+      "name": "Lava_LavaRock0_1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaRockB"
+      ]
+    },
+    {
+      "name": "Lava_Ember0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "EnvLavaEmber"
+      ]
+    },
+    {
+      "name": "Lava_LavaRock1_0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaRockA"
+      ]
+    },
+    {
+      "name": "Lava_LavaRock1_1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaRockB"
+      ]
+    },
+    {
+      "name": "Lava_Ember1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "EnvLavaEmber"
+      ]
+    },
+    {
+      "name": "Lava_LavaRock2_0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaRockA"
+      ]
+    },
+    {
+      "name": "Lava_LavaRock2_1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaRockB"
+      ]
+    },
+    {
+      "name": "Lava_Ember2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "EnvLavaEmber"
+      ]
+    },
+    {
+      "name": "Lava_LavaRock3_0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaRockA"
+      ]
+    },
+    {
+      "name": "Lava_LavaRock3_1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaRockB"
+      ]
+    },
+    {
+      "name": "Lava_Ember3",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "EnvLavaEmber"
+      ]
+    },
+    {
+      "name": "Lava_LavaPool",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "EnvLavaPool"
+      ]
+    },
+    {
+      "name": "Lava_LavaPoolRim",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "EnvLavaObsidian"
+      ]
+    },
+    {
+      "name": "Lava_Crack0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvLavaEmber"
+      ]
+    },
+    {
+      "name": "Lava_Crack1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvLavaEmber"
+      ]
+    },
+    {
+      "name": "Lava_Crack2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvLavaEmber"
+      ]
+    },
+    {
+      "name": "Lava_Crack3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvLavaEmber"
+      ]
+    },
+    {
+      "name": "Lava_Portal_pillar0",
+      "vertices": 60,
+      "triangles": 116,
+      "materials": [
+        "EnvLavaArchStone"
+      ]
+    },
+    {
+      "name": "Lava_Portal_pillarCap0",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvLavaTrim"
+      ]
+    },
+    {
+      "name": "Lava_Portal_pillarBase0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLavaArchStone"
+      ]
+    },
+    {
+      "name": "Lava_Portal_pillar1",
+      "vertices": 60,
+      "triangles": 116,
+      "materials": [
+        "EnvLavaArchStone"
+      ]
+    },
+    {
+      "name": "Lava_Portal_pillarCap1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvLavaTrim"
+      ]
+    },
+    {
+      "name": "Lava_Portal_pillarBase1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLavaArchStone"
+      ]
+    },
+    {
+      "name": "Lava_Portal_arch",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "EnvLavaArchStone"
+      ]
+    },
+    {
+      "name": "Lava_Portal_archGlow",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "EnvLavaGlow"
+      ]
+    },
+    {
+      "name": "Lava_Portal_gem_top",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaCrystal"
+      ]
+    },
+    {
+      "name": "Lava_Portal_gem_bot",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaCrystal"
+      ]
+    },
+    {
+      "name": "Lava_Portal_orb",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "EnvLavaGlow"
+      ]
+    },
+    {
+      "name": "Lava_Goal_p0",
+      "vertices": 84,
+      "triangles": 164,
+      "materials": [
+        "EnvLavaArchStone"
+      ]
+    },
+    {
+      "name": "Lava_Goal_p1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "EnvLavaTrim"
+      ]
+    },
+    {
+      "name": "Lava_Goal_ringOuter",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "EnvLavaGlow"
+      ]
+    },
+    {
+      "name": "Lava_Goal_ringInner",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "EnvLavaTrim"
+      ]
+    },
+    {
+      "name": "Lava_Goal_core_top",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaCrystal"
+      ]
+    },
+    {
+      "name": "Lava_Goal_core_bot",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "EnvLavaCrystal"
+      ]
+    },
+    {
+      "name": "Lava_Goal_sideA_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaCrystal"
+      ]
+    },
+    {
+      "name": "Lava_Goal_sideA_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaCrystal"
+      ]
+    },
+    {
+      "name": "Lava_Goal_sideB_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaCrystal"
+      ]
+    },
+    {
+      "name": "Lava_Goal_sideB_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "EnvLavaCrystal"
+      ]
+    },
+    {
+      "name": "Lava_Goal_glow",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "EnvLavaGlow"
+      ]
+    }
+  ],
+  "totalVertices": 3562,
+  "totalTriangles": 6496,
+  "materials": [
+    "EnvLavaArchStone",
+    "EnvLavaCrownA",
+    "EnvLavaCrownB",
+    "EnvLavaCrystal",
+    "EnvLavaEmber",
+    "EnvLavaGlow",
+    "EnvLavaObsidian",
+    "EnvLavaPool",
+    "EnvLavaRim",
+    "EnvLavaRockA",
+    "EnvLavaRockB",
+    "EnvLavaRockC",
+    "EnvLavaTop",
+    "EnvLavaTrim",
+    "EnvLavaTrunk"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

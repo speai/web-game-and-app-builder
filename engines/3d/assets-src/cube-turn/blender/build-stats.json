@@ -1,0 +1,174 @@
+{
+  "ok": true,
+  "blender": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+  "models": [
+    {
+      "name": "cubie",
+      "glb": "apps/cube-turn/public/assets/models/cubie.glb",
+      "bytes": 14808,
+      "triangles": 188,
+      "vertices": 96,
+      "objects": 1,
+      "materials": [
+        "CubieBody"
+      ],
+      "nodes": [
+        "CubieMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "sticker",
+      "glb": "apps/cube-turn/public/assets/models/sticker.glb",
+      "bytes": 14788,
+      "triangles": 188,
+      "vertices": 96,
+      "objects": 1,
+      "materials": [
+        "StickerFace"
+      ],
+      "nodes": [
+        "StickerMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "plinth-gold",
+      "glb": "apps/cube-turn/public/assets/models/plinth-gold.glb",
+      "bytes": 427920,
+      "triangles": 4404,
+      "vertices": 2240,
+      "objects": 1,
+      "materials": [
+        "GoldBright",
+        "GoldDeep",
+        "GoldFiligree"
+      ],
+      "nodes": [
+        "PlinthGoldMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "plinth-wood",
+      "glb": "apps/cube-turn/public/assets/models/plinth-wood.glb",
+      "bytes": 346968,
+      "triangles": 1912,
+      "vertices": 992,
+      "objects": 1,
+      "materials": [
+        "BrassCorner",
+        "WalnutDark",
+        "WoodGrain"
+      ],
+      "nodes": [
+        "PlinthWoodMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "plinth-crystal",
+      "glb": "apps/cube-turn/public/assets/models/plinth-crystal.glb",
+      "bytes": 383516,
+      "triangles": 1360,
+      "vertices": 720,
+      "objects": 1,
+      "materials": [
+        "CrystalFacet",
+        "IceBright",
+        "IceDeep"
+      ],
+      "nodes": [
+        "PlinthCrystalMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "crown",
+      "glb": "apps/cube-turn/public/assets/models/crown.glb",
+      "bytes": 35512,
+      "triangles": 968,
+      "vertices": 510,
+      "objects": 1,
+      "materials": [
+        "CrownGold",
+        "CrownRuby",
+        "CrownSapphire"
+      ],
+      "nodes": [
+        "CrownMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "sprout",
+      "glb": "apps/cube-turn/public/assets/models/sprout.glb",
+      "bytes": 52532,
+      "triangles": 1596,
+      "vertices": 820,
+      "objects": 1,
+      "materials": [
+        "Berry",
+        "SproutLeaf",
+        "SproutLeafLight",
+        "SproutPot",
+        "SproutSoil",
+        "SproutStem"
+      ],
+      "nodes": [
+        "SproutMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "crystal-a",
+      "glb": "apps/cube-turn/public/assets/models/crystal-a.glb",
+      "bytes": 332764,
+      "triangles": 220,
+      "vertices": 132,
+      "objects": 1,
+      "materials": [
+        "CrystalFacet",
+        "IceBright",
+        "IceDeep"
+      ],
+      "nodes": [
+        "CrystalA"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "crystal-b",
+      "glb": "apps/cube-turn/public/assets/models/crystal-b.glb",
+      "bytes": 331496,
+      "triangles": 200,
+      "vertices": 120,
+      "objects": 1,
+      "materials": [
+        "CrystalFacet",
+        "IceBright",
+        "IceDeep"
+      ],
+      "nodes": [
+        "CrystalB"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "ring",
+      "glb": "apps/cube-turn/public/assets/models/ring.glb",
+      "bytes": 47312,
+      "triangles": 1072,
+      "vertices": 544,
+      "objects": 1,
+      "materials": [
+        "RingGlow"
+      ],
+      "nodes": [
+        "RingMesh"
+      ],
+      "exportMs": null
+    }
+  ],
+  "builtAt": "2026-12-28T23:33:49.431Z"
+}

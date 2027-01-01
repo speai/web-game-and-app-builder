@@ -1,0 +1,45 @@
+{
+  "id": "./",
+  "name": "迷你肉鸽 · Rogue Cubes",
+  "short_name": "迷你肉鸽",
+  "description": "旗舰级 3D 回合肉鸽：沉眠地牢 / 霜晶冰窖 / 秘典图书馆三主题方块地牢，自动普攻与回合走位、星爆 / 回旋 / 圣盾三技能、12 祝福与 14 种 Build。冒险十层、每日固定种子 1.2 倍分、无尽冲层，支持全屏与离线安装。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0b0806",
+  "theme_color": "#0b0806",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    {
+      "name": "冒险模式",
+      "short_name": "冒险",
+      "description": "直接开始十层冒险肉鸽",
+      "url": "./?start=adventure",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "每日挑战",
+      "short_name": "每日",
+      "description": "直接开始今日固定种子挑战",
+      "url": "./?start=daily",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "无尽模式",
+      "short_name": "无尽",
+      "description": "直接开始无尽冲层",
+      "url": "./?start=endless",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

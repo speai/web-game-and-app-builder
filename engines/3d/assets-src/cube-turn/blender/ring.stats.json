@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\blender\\ring.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\cube-turn\\public\\assets\\models\\ring.glb",
+  "bytes": 47312,
+  "elapsedMs": 346.3,
+  "scene": "ct_ring",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "RingMesh",
+      "vertices": 544,
+      "triangles": 1072,
+      "materials": [
+        "RingGlow"
+      ]
+    }
+  ],
+  "totalVertices": 544,
+  "totalTriangles": 1072,
+  "materials": [
+    "RingGlow"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,2195 @@
+{
+  "generatedAt": "2026-12-28T06:09:49.936Z",
+  "suite": "match3-3d-adapt",
+  "version": "0.11.0",
+  "browser": "Edg/159.0.4402.78",
+  "ok": true,
+  "passed": 23,
+  "total": 23,
+  "matrix": [
+    {
+      "name": "iphone-se-320x568",
+      "w": 320,
+      "h": 568,
+      "menu": {
+        "cta": {
+          "x": 16,
+          "y": 71,
+          "w": 288,
+          "h": 54,
+          "r": 304,
+          "b": 125
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 29,
+        "frameOk": true,
+        "safe": {
+          "x": 12,
+          "y": 147,
+          "width": 293,
+          "height": 237
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 320,
+          "h": 568,
+          "r": 320,
+          "b": 568
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 13,
+          "y": 140,
+          "width": 294,
+          "height": 247
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 300,
+          "h": 103,
+          "r": 310,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 24,
+          "y": 484,
+          "w": 272,
+          "h": 70,
+          "r": 296,
+          "b": 554
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "android-360x640",
+      "w": 360,
+      "h": 640,
+      "menu": {
+        "cta": {
+          "x": 16,
+          "y": 143,
+          "w": 328,
+          "h": 54,
+          "r": 344,
+          "b": 197
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 34,
+        "frameOk": true,
+        "safe": {
+          "x": 13,
+          "y": 165,
+          "width": 331,
+          "height": 267
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 640,
+          "r": 360,
+          "b": 640
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 15,
+          "y": 159,
+          "width": 329,
+          "height": 277
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 340,
+          "h": 103,
+          "r": 350,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 44,
+          "y": 556,
+          "w": 272,
+          "h": 70,
+          "r": 316,
+          "b": 626
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "iphone-15-390x844",
+      "w": 390,
+      "h": 844,
+      "menu": {
+        "cta": {
+          "x": 16,
+          "y": 317,
+          "w": 358,
+          "h": 58,
+          "r": 374,
+          "b": 375
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 38,
+        "frameOk": true,
+        "safe": {
+          "x": 15,
+          "y": 250,
+          "width": 358,
+          "height": 294
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 844,
+          "r": 390,
+          "b": 844
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 16,
+          "y": 243,
+          "width": 358,
+          "height": 306
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 370,
+          "h": 103,
+          "r": 380,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 59,
+          "y": 760,
+          "w": 272,
+          "h": 70,
+          "r": 331,
+          "b": 830
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "promax-430x932",
+      "w": 430,
+      "h": 932,
+      "menu": {
+        "cta": {
+          "x": 16,
+          "y": 405,
+          "w": 398,
+          "h": 58,
+          "r": 414,
+          "b": 463
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 43,
+        "frameOk": true,
+        "safe": {
+          "x": 16,
+          "y": 276,
+          "width": 395,
+          "height": 325
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 430,
+          "h": 932,
+          "r": 430,
+          "b": 932
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 18,
+          "y": 269,
+          "width": 394,
+          "height": 337
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 410,
+          "h": 103,
+          "r": 420,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 79,
+          "y": 848,
+          "w": 272,
+          "h": 70,
+          "r": 351,
+          "b": 918
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "fold-cover-344x882",
+      "w": 344,
+      "h": 882,
+      "menu": {
+        "cta": {
+          "x": 16,
+          "y": 355,
+          "w": 312,
+          "h": 58,
+          "r": 328,
+          "b": 413
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 32,
+        "frameOk": true,
+        "safe": {
+          "x": 13,
+          "y": 287,
+          "width": 316,
+          "height": 263
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 344,
+          "h": 882,
+          "r": 344,
+          "b": 882
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 14,
+          "y": 280,
+          "width": 316,
+          "height": 273
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 324,
+          "h": 103,
+          "r": 334,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 36,
+          "y": 798,
+          "w": 272,
+          "h": 70,
+          "r": 308,
+          "b": 868
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "fold-inner-673x841",
+      "w": 673,
+      "h": 841,
+      "menu": {
+        "cta": {
+          "x": 16,
+          "y": 314,
+          "w": 641,
+          "h": 58,
+          "r": 657,
+          "b": 372
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 73,
+        "frameOk": true,
+        "safe": {
+          "x": 37,
+          "y": 246,
+          "width": 594,
+          "height": 417
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 673,
+          "h": 841,
+          "r": 673,
+          "b": 841
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 39,
+          "y": 236,
+          "width": 593,
+          "height": 441
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 653,
+          "h": 103,
+          "r": 663,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 201,
+          "y": 757,
+          "w": 272,
+          "h": 70,
+          "r": 473,
+          "b": 827
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "fold-inner-841x673-land",
+      "w": 841,
+      "h": 673,
+      "menu": {
+        "cta": {
+          "x": 28,
+          "y": 423,
+          "w": 292,
+          "h": 54,
+          "r": 320,
+          "b": 477
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 52,
+        "frameOk": true,
+        "safe": {
+          "x": 107,
+          "y": 165,
+          "width": 622,
+          "height": 423
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 841,
+          "h": 673,
+          "r": 841,
+          "b": 673
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 127,
+          "y": 162,
+          "width": 586,
+          "height": 425
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 821,
+          "h": 103,
+          "r": 831,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 731,
+          "y": 240,
+          "w": 96,
+          "h": 194,
+          "r": 827,
+          "b": 434
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "phone-land-844x390",
+      "w": 844,
+      "h": 390,
+      "menu": {
+        "cta": {
+          "x": 28,
+          "y": 140,
+          "w": 293,
+          "h": 54,
+          "r": 321,
+          "b": 194
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 53,
+        "frameOk": true,
+        "safe": {
+          "x": 241,
+          "y": 95,
+          "width": 360,
+          "height": 245
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 844,
+          "h": 390,
+          "r": 844,
+          "b": 390
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 252,
+          "y": 94,
+          "width": 340,
+          "height": 246
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 824,
+          "h": 103,
+          "r": 834,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 754,
+          "y": 116,
+          "w": 76,
+          "h": 158,
+          "r": 830,
+          "b": 274
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "legacy-land-480x320",
+      "w": 480,
+      "h": 320,
+      "menu": {
+        "cta": {
+          "x": 12,
+          "y": 47,
+          "w": 148,
+          "h": 46,
+          "r": 160,
+          "b": 93
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 34,
+        "frameOk": true,
+        "safe": {
+          "x": 91,
+          "y": 78,
+          "width": 296,
+          "height": 201
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 480,
+          "h": 320,
+          "r": 480,
+          "b": 320
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 100,
+          "y": 77,
+          "width": 279,
+          "height": 202
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 460,
+          "h": 103,
+          "r": 470,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 390,
+          "y": 81,
+          "w": 76,
+          "h": 158,
+          "r": 466,
+          "b": 239
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "iphone-se-land-568x320",
+      "w": 568,
+      "h": 320,
+      "menu": {
+        "cta": {
+          "x": 12,
+          "y": 47,
+          "w": 177,
+          "h": 46,
+          "r": 189,
+          "b": 93
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 41,
+        "frameOk": true,
+        "safe": {
+          "x": 135,
+          "y": 78,
+          "width": 296,
+          "height": 201
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 568,
+          "h": 320,
+          "r": 568,
+          "b": 320
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 144,
+          "y": 77,
+          "width": 279,
+          "height": 202
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 548,
+          "h": 103,
+          "r": 558,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 478,
+          "y": 81,
+          "w": 76,
+          "h": 158,
+          "r": 554,
+          "b": 239
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "iphone-8-land-667x375",
+      "w": 667,
+      "h": 375,
+      "menu": {
+        "cta": {
+          "x": 54,
+          "y": 74,
+          "w": 183,
+          "h": 46,
+          "r": 236,
+          "b": 120
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 43,
+        "frameOk": true,
+        "safe": {
+          "x": 159,
+          "y": 92,
+          "width": 346,
+          "height": 236
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 667,
+          "h": 375,
+          "r": 667,
+          "b": 375
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 170,
+          "y": 90,
+          "width": 327,
+          "height": 237
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 647,
+          "h": 103,
+          "r": 657,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 577,
+          "y": 109,
+          "w": 76,
+          "h": 158,
+          "r": 653,
+          "b": 267
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "iphone-x-land-812x375",
+      "w": 812,
+      "h": 375,
+      "menu": {
+        "cta": {
+          "x": 28,
+          "y": 125,
+          "w": 281,
+          "h": 54,
+          "r": 309,
+          "b": 179
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 50,
+        "frameOk": true,
+        "safe": {
+          "x": 231,
+          "y": 92,
+          "width": 346,
+          "height": 236
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 812,
+          "h": 375,
+          "r": 812,
+          "b": 375
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 242,
+          "y": 90,
+          "width": 327,
+          "height": 237
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 792,
+          "h": 103,
+          "r": 802,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 722,
+          "y": 109,
+          "w": 76,
+          "h": 158,
+          "r": 798,
+          "b": 267
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "promax-land-932x430",
+      "w": 932,
+      "h": 430,
+      "menu": {
+        "cta": {
+          "x": 28,
+          "y": 180,
+          "w": 328,
+          "h": 54,
+          "r": 356,
+          "b": 234
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 59,
+        "frameOk": true,
+        "safe": {
+          "x": 266,
+          "y": 105,
+          "width": 397,
+          "height": 270
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 932,
+          "h": 430,
+          "r": 932,
+          "b": 430
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 278,
+          "y": 104,
+          "width": 375,
+          "height": 272
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 912,
+          "h": 103,
+          "r": 922,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 842,
+          "y": 136,
+          "w": 76,
+          "h": 158,
+          "r": 918,
+          "b": 294
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "fold-cover-land-882x344",
+      "w": 882,
+      "h": 344,
+      "menu": {
+        "cta": {
+          "x": 28,
+          "y": 94,
+          "w": 308,
+          "h": 54,
+          "r": 336,
+          "b": 148
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 56,
+        "frameOk": true,
+        "safe": {
+          "x": 281,
+          "y": 84,
+          "width": 318,
+          "height": 216
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 882,
+          "h": 344,
+          "r": 882,
+          "b": 344
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 291,
+          "y": 83,
+          "width": 300,
+          "height": 217
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 862,
+          "h": 103,
+          "r": 872,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 792,
+          "y": 93,
+          "w": 76,
+          "h": 158,
+          "r": 868,
+          "b": 251
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "ipad-mini-744x1133",
+      "w": 744,
+      "h": 1133,
+      "menu": {
+        "cta": {
+          "x": 16,
+          "y": 606,
+          "w": 712,
+          "h": 58,
+          "r": 728,
+          "b": 664
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 82,
+        "frameOk": true,
+        "safe": {
+          "x": 41,
+          "y": 365,
+          "width": 657,
+          "height": 470
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 744,
+          "h": 1133,
+          "r": 744,
+          "b": 1133
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 43,
+          "y": 354,
+          "width": 657,
+          "height": 497
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 724,
+          "h": 103,
+          "r": 734,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 236,
+          "y": 1049,
+          "w": 272,
+          "h": 70,
+          "r": 508,
+          "b": 1119
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "ipad-mini-land-1133x744",
+      "w": 1133,
+      "h": 744,
+      "menu": {
+        "cta": {
+          "x": 88,
+          "y": 482,
+          "w": 360,
+          "h": 58,
+          "r": 448,
+          "b": 540
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 66,
+        "frameOk": true,
+        "safe": {
+          "x": 220,
+          "y": 182,
+          "width": 687,
+          "height": 468
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1133,
+          "h": 744,
+          "r": 1133,
+          "b": 744
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 242,
+          "y": 179,
+          "width": 648,
+          "height": 470
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 1113,
+          "h": 103,
+          "r": 1123,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 1023,
+          "y": 275,
+          "w": 96,
+          "h": 194,
+          "r": 1119,
+          "b": 469
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "ipad-768x1024",
+      "w": 768,
+      "h": 1024,
+      "menu": {
+        "cta": {
+          "x": 28,
+          "y": 762,
+          "w": 264,
+          "h": 58,
+          "r": 292,
+          "b": 820
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 47,
+        "frameOk": true,
+        "safe": {
+          "x": 45,
+          "y": 311,
+          "width": 674,
+          "height": 477
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 1024,
+          "r": 768,
+          "b": 1024
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 47,
+          "y": 299,
+          "width": 674,
+          "height": 504
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 748,
+          "h": 103,
+          "r": 758,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 248,
+          "y": 940,
+          "w": 272,
+          "h": 70,
+          "r": 520,
+          "b": 1010
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "ipad-1024x768-land",
+      "w": 1024,
+      "h": 768,
+      "menu": {
+        "cta": {
+          "x": 33,
+          "y": 506,
+          "w": 360,
+          "h": 58,
+          "r": 393,
+          "b": 564
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 66,
+        "frameOk": true,
+        "safe": {
+          "x": 155,
+          "y": 188,
+          "width": 709,
+          "height": 483
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1024,
+          "h": 768,
+          "r": 1024,
+          "b": 768
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 177,
+          "y": 185,
+          "width": 669,
+          "height": 485
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 1004,
+          "h": 103,
+          "r": 1014,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 914,
+          "y": 287,
+          "w": 96,
+          "h": 194,
+          "r": 1010,
+          "b": 481
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "ipad-820x1180",
+      "w": 820,
+      "h": 1180,
+      "menu": {
+        "cta": {
+          "x": 28,
+          "y": 918,
+          "w": 284,
+          "h": 58,
+          "r": 312,
+          "b": 976
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 51,
+        "frameOk": true,
+        "safe": {
+          "x": 46,
+          "y": 371,
+          "width": 722,
+          "height": 514
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 820,
+          "h": 1180,
+          "r": 820,
+          "b": 1180
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 49,
+          "y": 359,
+          "width": 721,
+          "height": 543
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 800,
+          "h": 103,
+          "r": 810,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 274,
+          "y": 1096,
+          "w": 272,
+          "h": 70,
+          "r": 546,
+          "b": 1166
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "ipad-1180x820-land",
+      "w": 1180,
+      "h": 820,
+      "menu": {
+        "cta": {
+          "x": 111,
+          "y": 558,
+          "w": 360,
+          "h": 58,
+          "r": 471,
+          "b": 616
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 66,
+        "frameOk": true,
+        "safe": {
+          "x": 208,
+          "y": 201,
+          "width": 757,
+          "height": 515
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1180,
+          "h": 820,
+          "r": 1180,
+          "b": 820
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 232,
+          "y": 197,
+          "width": 714,
+          "height": 518
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 1160,
+          "h": 103,
+          "r": 1170,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 1070,
+          "y": 313,
+          "w": 96,
+          "h": 194,
+          "r": 1166,
+          "b": 507
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "ipad-pro11-834x1194",
+      "w": 834,
+      "h": 1194,
+      "menu": {
+        "cta": {
+          "x": 28,
+          "y": 932,
+          "w": 290,
+          "h": 58,
+          "r": 318,
+          "b": 990
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 52,
+        "frameOk": true,
+        "safe": {
+          "x": 47,
+          "y": 374,
+          "width": 736,
+          "height": 524
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 834,
+          "h": 1194,
+          "r": 834,
+          "b": 1194
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 49,
+          "y": 362,
+          "width": 736,
+          "height": 554
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 814,
+          "h": 103,
+          "r": 824,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 281,
+          "y": 1110,
+          "w": 272,
+          "h": 70,
+          "r": 553,
+          "b": 1180
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "ipad-pro129-1024x1366",
+      "w": 1024,
+      "h": 1366,
+      "menu": {
+        "cta": {
+          "x": 33,
+          "y": 1104,
+          "w": 360,
+          "h": 58,
+          "r": 393,
+          "b": 1162
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 66,
+        "frameOk": true,
+        "safe": {
+          "x": 59,
+          "y": 414,
+          "width": 899,
+          "height": 636
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1024,
+          "h": 1366,
+          "r": 1024,
+          "b": 1366
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 62,
+          "y": 399,
+          "width": 899,
+          "height": 672
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 1004,
+          "h": 103,
+          "r": 1014,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 376,
+          "y": 1282,
+          "w": 272,
+          "h": 70,
+          "r": 648,
+          "b": 1352
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    },
+    {
+      "name": "ipad-pro129-land-1366x1024",
+      "w": 1366,
+      "h": 1024,
+      "menu": {
+        "cta": {
+          "x": 204,
+          "y": 762,
+          "w": 360,
+          "h": 58,
+          "r": 564,
+          "b": 820
+        },
+        "btns": 29,
+        "lvls": 24,
+        "lvlMinW": 66,
+        "frameOk": true,
+        "safe": {
+          "x": 206,
+          "y": 251,
+          "width": 946,
+          "height": 644
+        },
+        "vfit": "ok",
+        "menuRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1366,
+          "h": 1024,
+          "r": 1366,
+          "b": 1024
+        }
+      },
+      "play": {
+        "frameOk": true,
+        "safe": {
+          "x": 236,
+          "y": 247,
+          "width": 892,
+          "height": 647
+        },
+        "vfit": "ok",
+        "hud": {
+          "x": 10,
+          "y": 10,
+          "w": 1346,
+          "h": 103,
+          "r": 1356,
+          "b": 113
+        },
+        "pause": {
+          "x": 10,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "r": 54,
+          "b": 54
+        },
+        "pauseSize": 44,
+        "dock": {
+          "x": 1256,
+          "y": 415,
+          "w": 96,
+          "h": 194,
+          "r": 1352,
+          "b": 609
+        },
+        "quality": "ultra",
+        "corners": true
+      },
+      "issues": []
+    }
+  ],
+  "safeProfiles": [
+    {
+      "name": "safe-notch-390x844",
+      "w": 390,
+      "h": 844,
+      "insets": {
+        "top": 47,
+        "right": 0,
+        "bottom": 34,
+        "left": 0
+      },
+      "menu": {
+        "safe": {
+          "top": 47,
+          "right": 0,
+          "bottom": 34,
+          "left": 0
+        },
+        "exp": {
+          "x": 0,
+          "y": 47,
+          "r": 390,
+          "b": 810
+        },
+        "total": 29,
+        "badCount": 0,
+        "badSample": [],
+        "frameOk": true,
+        "frameSafe": {
+          "x": 13,
+          "y": 250,
+          "width": 358,
+          "height": 295
+        },
+        "vfit": "ok",
+        "vframe": "15,250,358,294",
+        "phase": "menu"
+      },
+      "play": {
+        "safe": {
+          "top": 47,
+          "right": 0,
+          "bottom": 34,
+          "left": 0
+        },
+        "exp": {
+          "x": 0,
+          "y": 47,
+          "r": 390,
+          "b": 810
+        },
+        "total": 4,
+        "badCount": 0,
+        "badSample": [],
+        "frameOk": true,
+        "frameSafe": {
+          "x": 16,
+          "y": 243,
+          "width": 358,
+          "height": 306
+        },
+        "vfit": "ok",
+        "vframe": "15,250,358,294",
+        "phase": "playing"
+      },
+      "issues": []
+    },
+    {
+      "name": "safe-notch-844x390-land",
+      "w": 844,
+      "h": 390,
+      "insets": {
+        "top": 0,
+        "right": 47,
+        "bottom": 21,
+        "left": 47
+      },
+      "menu": {
+        "safe": {
+          "top": 0,
+          "right": 47,
+          "bottom": 21,
+          "left": 47
+        },
+        "exp": {
+          "x": 47,
+          "y": 0,
+          "r": 797,
+          "b": 369
+        },
+        "total": 29,
+        "badCount": 0,
+        "badSample": [],
+        "frameOk": true,
+        "frameSafe": {
+          "x": 239,
+          "y": 95,
+          "width": 360,
+          "height": 246
+        },
+        "vfit": "ok",
+        "vframe": "240,95,360,245",
+        "phase": "menu"
+      },
+      "play": {
+        "safe": {
+          "top": 0,
+          "right": 47,
+          "bottom": 21,
+          "left": 47
+        },
+        "exp": {
+          "x": 47,
+          "y": 0,
+          "r": 797,
+          "b": 369
+        },
+        "total": 4,
+        "badCount": 0,
+        "badSample": [],
+        "frameOk": true,
+        "frameSafe": {
+          "x": 252,
+          "y": 94,
+          "width": 340,
+          "height": 246
+        },
+        "vfit": "ok",
+        "vframe": "240,95,360,245",
+        "phase": "playing"
+      },
+      "issues": []
+    },
+    {
+      "name": "safe-ipad-820x1180",
+      "w": 820,
+      "h": 1180,
+      "insets": {
+        "top": 24,
+        "right": 0,
+        "bottom": 20,
+        "left": 0
+      },
+      "menu": {
+        "safe": {
+          "top": 24,
+          "right": 0,
+          "bottom": 20,
+          "left": 0
+        },
+        "exp": {
+          "x": 0,
+          "y": 24,
+          "r": 820,
+          "b": 1160
+        },
+        "total": 29,
+        "badCount": 0,
+        "badSample": [],
+        "frameOk": true,
+        "frameSafe": {
+          "x": 43,
+          "y": 371,
+          "width": 722,
+          "height": 515
+        },
+        "vfit": "ok",
+        "vframe": "47,371,722,514",
+        "phase": "menu"
+      },
+      "play": {
+        "safe": {
+          "top": 24,
+          "right": 0,
+          "bottom": 20,
+          "left": 0
+        },
+        "exp": {
+          "x": 0,
+          "y": 24,
+          "r": 820,
+          "b": 1160
+        },
+        "total": 4,
+        "badCount": 0,
+        "badSample": [],
+        "frameOk": true,
+        "frameSafe": {
+          "x": 49,
+          "y": 359,
+          "width": 721,
+          "height": 543
+        },
+        "vfit": "ok",
+        "vframe": "47,371,722,514",
+        "phase": "playing"
+      },
+      "issues": []
+    }
+  ],
+  "probes": {
+    "vframe": {
+      "ok": true,
+      "viewports": 23,
+      "skipped": false
+    },
+    "quality": {
+      "ok": true,
+      "info": {
+        "ultra": {
+          "dataset": "ultra",
+          "quality": "ultra",
+          "dpr": 2,
+          "postfx": true,
+          "flags": {
+            "ssao": true,
+            "bloom": true,
+            "smaa": true
+          },
+          "calls": 50,
+          "triangles": 34690
+        },
+        "high": {
+          "dataset": "high",
+          "quality": "high",
+          "dpr": 1.5,
+          "postfx": true,
+          "flags": {
+            "ssao": false,
+            "bloom": true,
+            "smaa": true
+          },
+          "calls": 49,
+          "triangles": 34689
+        },
+        "smooth": {
+          "dataset": "smooth",
+          "quality": "smooth",
+          "dpr": 1,
+          "postfx": false,
+          "flags": {
+            "ssao": false,
+            "bloom": false,
+            "smaa": false
+          },
+          "calls": 32,
+          "triangles": 34672
+        }
+      },
+      "smoothScore": 1080,
+      "issues": []
+    },
+    "contextlost": {
+      "ok": true,
+      "lost": {
+        "ok": true,
+        "renderer": null
+      },
+      "during": {
+        "phase": "paused",
+        "lost": true,
+        "pauseOpen": true
+      },
+      "restored": {
+        "phase": "paused",
+        "lost": false,
+        "tris": 34690
+      },
+      "before": {
+        "phase": "playing",
+        "score": 0
+      },
+      "after": {
+        "phase": "playing",
+        "score": 240,
+        "ok": true
+      },
+      "issues": []
+    },
+    "firstFrame": {
+      "ok": true,
+      "loadMs": 236,
+      "info": {
+        "bootGone": true,
+        "version": "0.11.0",
+        "quality": "ultra",
+        "calls": 54,
+        "triangles": 36626,
+        "postfx": true,
+        "errors": []
+      },
+      "splashOk": true,
+      "issues": []
+    }
+  },
+  "appFeel": [
+    {
+      "id": "01-manifest",
+      "name": "manifest 字段齐全 + 快捷方式可直达（start=level / timed / endless）+ 图标 192/512/maskable/180 可访问",
+      "ok": true,
+      "detail": "icons=4 shortcuts=3"
+    },
+    {
+      "id": "02-standalone",
+      "name": "display-mode: standalone 检测（PWA 启动 dataset.standalone=1，普通标签页=0；matchMedia 由测试脚本 shim 注入）",
+      "ok": true,
+      "detail": "standalone={\"mq\":true,\"attr\":\"1\"} tab={\"mq\":false,\"attr\":\"0\"}"
+    },
+    {
+      "id": "03-fullscreen",
+      "name": "全屏按钮接线（设置面板内可点，进入/退出与状态同步；无头环境 requestFullscreen 以实测为准）",
+      "ok": true,
+      "detail": "btn=\"关\" entered=true attr=1 label=\"开\" afterExit=false"
+    },
+    {
+      "id": "04-no-scroll",
+      "name": "全屏后不可滚动（23 视口菜单 + 游玩均无滚动溢出）",
+      "ok": true,
+      "detail": "23/23 scrollW/H ≤ viewport"
+    },
+    {
+      "id": "05-no-zoom-no-select",
+      "name": "禁双击缩放 / 长按选中 / 右键菜单 / 双指手势（viewport-fit=cover + user-scalable=no + user-select:none + preventDefault）",
+      "ok": true,
+      "detail": "viewport ok, touchAction=[\"auto\",\"auto\",\"none\"]"
+    },
+    {
+      "id": "06-safe-area",
+      "name": "安全区（刘海/圆角/手势条/横屏双耳）HUD 与控件内缩 + FrameBox 内缩（3 档）",
+      "ok": true,
+      "detail": "3/3 profiles ok"
+    },
+    {
+      "id": "07-back-pause",
+      "name": "返回键/返回手势：游玩中 → 暂停，再按 → 继续，不离开页面",
+      "ok": true,
+      "detail": "history 36→36, phase playing→paused→playing"
+    },
+    {
+      "id": "08-visibility-pause",
+      "name": "切后台/切标签自动暂停且计时冻结，回前台不自动续玩，手动继续可恢复",
+      "ok": true,
+      "detail": "timeLeft 冻结 89558→89558，手动 resume → playing"
+    },
+    {
+      "id": "09-wakelock-haptics",
+      "name": "游玩时申请屏幕常亮、暂停释放；震动随设置开关（关后不再触发）",
+      "ok": true,
+      "detail": "wakeLock req=1 rel=1; haptic 0→11（关后 11→11）"
+    },
+    {
+      "id": "10-offline-pwa",
+      "name": "SW 注册 + 全量预缓存 + 接管页面（完整断网实测见 npm run smoke:match3-3d:pwa）",
+      "ok": true,
+      "detail": "cache=match3-3d-v0.11.0 entries=55 controller=true"
+    },
+    {
+      "id": "11-touch-targets",
+      "name": "主控件 ≥44px 且在视口内（23 视口菜单模式卡/页脚 + HUD 暂停键 + 底部工具条 + 5 视口设置面板；关卡条 24 格为紧凑矩阵：格高 ≥44，格宽 ≥36 / 500px 以下 ≥32 / 375px 以下 ≥28；设置面板逐项滚动到可见后量尺寸）",
+      "ok": true,
+      "detail": "23 视口 ok；设置面板按钮数 10/10/10/10/10"
+    },
+    {
+      "id": "12-splash-load",
+      "name": "启动屏（品牌 + 图标 + 进度条，横竖双图）首绘即现、就绪后移除、首屏 ≤3.0s",
+      "ok": true,
+      "detail": "bootInHtml=true bootGone=true loadMs=352 version=0.11.0"
+    },
+    {
+      "id": "13-reduced-motion",
+      "name": "prefers-reduced-motion: reduce 生效且仍可正常游玩",
+      "ok": true,
+      "detail": "reducedMotion=true, score=240"
+    },
+    {
+      "id": "14-fullscreen-run-e2e",
+      "name": "真实 UI 按钮一局 e2e：关卡卡 → 游玩得分 → 暂停 → 继续 → 暂停 → 主菜单 → 限时卡 → 结算 → 再来一局 → 主菜单",
+      "ok": true,
+      "detail": "score=720 steps=levelCard→playing→autoSwap→score→pauseBtn→paused→resumeBtn→playing→pauseMenuBtn→menu→timedCard→playing→finish→result→resultRetry→playing→finalMenuBtn→menu"
+    }
+  ],
+  "checks": [
+    {
+      "group": "matrix",
+      "name": "23 视口 × match3-3d（菜单 + 游玩：溢出 / 画布 / 取景 / 控件 / 触控目标 / 棋盘四角可见）",
+      "ok": true,
+      "detail": "flagged=0/23"
+    },
+    {
+      "group": "safe-area",
+      "name": "safe-notch-390x844",
+      "ok": true,
+      "detail": "menuCtrls=29 playCtrls=4 safe={\"x\":16,\"y\":243,\"width\":358,\"height\":306}"
+    },
+    {
+      "group": "safe-area",
+      "name": "safe-notch-844x390-land",
+      "ok": true,
+      "detail": "menuCtrls=29 playCtrls=4 safe={\"x\":252,\"y\":94,\"width\":340,\"height\":246}"
+    },
+    {
+      "group": "safe-area",
+      "name": "safe-ipad-820x1180",
+      "ok": true,
+      "detail": "menuCtrls=29 playCtrls=4 safe={\"x\":49,\"y\":359,\"width\":721,\"height\":543}"
+    },
+    {
+      "group": "3d",
+      "name": "probe-1 vframe（3D 棋盘台投影安全框落在安全区内 + 棋盘四角可见：菜单 + 游玩双帧）",
+      "ok": true,
+      "detail": "viewports=23 failed=—"
+    },
+    {
+      "group": "3d",
+      "name": "probe-2 quality（ultra / high / smooth 三档 + DPR 上限 + smooth 仍可自动托管三消得分）",
+      "ok": true,
+      "detail": "dpr=2/1.5/1 ultraFlags={\"ssao\":true,\"bloom\":true,\"smaa\":true} smoothFlags={\"ssao\":false,\"bloom\":false,\"smaa\":false} smoothScore=1080"
+    },
+    {
+      "group": "3d",
+      "name": "probe-3 contextlost（丢上下文 → 自动暂停 → 恢复 → 续玩交换得分）",
+      "ok": true,
+      "detail": "score 0→240, tris=34690"
+    },
+    {
+      "group": "3d",
+      "name": "probe-4 first-frame（启动屏首绘即现 + 就绪后移除 + 首屏 ≤3s + 3D 首帧已渲染）",
+      "ok": true,
+      "detail": "loadMs=236 tris=36626 quality=ultra splash=true"
+    },
+    {
+      "group": "app-feel",
+      "name": "01-manifest manifest 字段齐全 + 快捷方式可直达（start=level / timed / endless）+ 图标 192/512/maskable/180 可访问",
+      "ok": true,
+      "detail": "icons=4 shortcuts=3"
+    },
+    {
+      "group": "app-feel",
+      "name": "02-standalone display-mode: standalone 检测（PWA 启动 dataset.standalone=1，普通标签页=0；matchMedia 由测试脚本 shim 注入）",
+      "ok": true,
+      "detail": "standalone={\"mq\":true,\"attr\":\"1\"} tab={\"mq\":false,\"attr\":\"0\"}"
+    },
+    {
+      "group": "app-feel",
+      "name": "03-fullscreen 全屏按钮接线（设置面板内可点，进入/退出与状态同步；无头环境 requestFullscreen 以实测为准）",
+      "ok": true,
+      "detail": "btn=\"关\" entered=true attr=1 label=\"开\" afterExit=false"
+    },
+    {
+      "group": "app-feel",
+      "name": "04-no-scroll 全屏后不可滚动（23 视口菜单 + 游玩均无滚动溢出）",
+      "ok": true,
+      "detail": "23/23 scrollW/H ≤ viewport"
+    },
+    {
+      "group": "app-feel",
+      "name": "05-no-zoom-no-select 禁双击缩放 / 长按选中 / 右键菜单 / 双指手势（viewport-fit=cover + user-scalable=no + user-select:none + preventDefault）",
+      "ok": true,
+      "detail": "viewport ok, touchAction=[\"auto\",\"auto\",\"none\"]"
+    },
+    {
+      "group": "app-feel",
+      "name": "06-safe-area 安全区（刘海/圆角/手势条/横屏双耳）HUD 与控件内缩 + FrameBox 内缩（3 档）",
+      "ok": true,
+      "detail": "3/3 profiles ok"
+    },
+    {
+      "group": "app-feel",
+      "name": "07-back-pause 返回键/返回手势：游玩中 → 暂停，再按 → 继续，不离开页面",
+      "ok": true,
+      "detail": "history 36→36, phase playing→paused→playing"
+    },
+    {
+      "group": "app-feel",
+      "name": "08-visibility-pause 切后台/切标签自动暂停且计时冻结，回前台不自动续玩，手动继续可恢复",
+      "ok": true,
+      "detail": "timeLeft 冻结 89558→89558，手动 resume → playing"
+    },
+    {
+      "group": "app-feel",
+      "name": "09-wakelock-haptics 游玩时申请屏幕常亮、暂停释放；震动随设置开关（关后不再触发）",
+      "ok": true,
+      "detail": "wakeLock req=1 rel=1; haptic 0→11（关后 11→11）"
+    },
+    {
+      "group": "app-feel",
+      "name": "10-offline-pwa SW 注册 + 全量预缓存 + 接管页面（完整断网实测见 npm run smoke:match3-3d:pwa）",
+      "ok": true,
+      "detail": "cache=match3-3d-v0.11.0 entries=55 controller=true"
+    },
+    {
+      "group": "app-feel",
+      "name": "11-touch-targets 主控件 ≥44px 且在视口内（23 视口菜单模式卡/页脚 + HUD 暂停键 + 底部工具条 + 5 视口设置面板；关卡条 24 格为紧凑矩阵：格高 ≥44，格宽 ≥36 / 500px 以下 ≥32 / 375px 以下 ≥28；设置面板逐项滚动到可见后量尺寸）",
+      "ok": true,
+      "detail": "23 视口 ok；设置面板按钮数 10/10/10/10/10"
+    },
+    {
+      "group": "app-feel",
+      "name": "12-splash-load 启动屏（品牌 + 图标 + 进度条，横竖双图）首绘即现、就绪后移除、首屏 ≤3.0s",
+      "ok": true,
+      "detail": "bootInHtml=true bootGone=true loadMs=352 version=0.11.0"
+    },
+    {
+      "group": "app-feel",
+      "name": "13-reduced-motion prefers-reduced-motion: reduce 生效且仍可正常游玩",
+      "ok": true,
+      "detail": "reducedMotion=true, score=240"
+    },
+    {
+      "group": "app-feel",
+      "name": "14-fullscreen-run-e2e 真实 UI 按钮一局 e2e：关卡卡 → 游玩得分 → 暂停 → 继续 → 暂停 → 主菜单 → 限时卡 → 结算 → 再来一局 → 主菜单",
+      "ok": true,
+      "detail": "score=720 steps=levelCard→playing→autoSwap→score→pauseBtn→paused→resumeBtn→playing→pauseMenuBtn→menu→timedCard→playing→finish→result→resultRetry→playing→finalMenuBtn→menu"
+    },
+    {
+      "group": "runtime",
+      "name": "零未捕获异常 / 零应用错误 / 零控制台错误（白名单：全屏 API 与自动播放策略）",
+      "ok": true,
+      "detail": "exceptions=0 consoleErrors=0 logErrors=0 appErrors=0 allowed=0"
+    }
+  ],
+  "runtime": {
+    "exceptions": [],
+    "consoleErrors": [],
+    "logErrors": [],
+    "appErrors": [],
+    "allowedConsole": []
+  }
+}

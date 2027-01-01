@@ -1,0 +1,126 @@
+{
+  "generatedAt": "2026-12-30T06:18:53.869Z",
+  "suite": "kart-lap-pwa",
+  "version": "0.25.0",
+  "swVersion": "kart-lap-v0.25.0",
+  "cache": {
+    "key": "kart-lap-v0.25.0",
+    "entries": 66,
+    "assets": 59
+  },
+  "offlineLoadMs": 435,
+  "offlinePlay": {
+    "play": {
+      "screen": "race",
+      "phase": "playing",
+      "racePhase": "racing",
+      "mode": "time",
+      "track": "coast",
+      "lap": 1,
+      "laps": 3,
+      "totalKarts": 1,
+      "position": 1,
+      "time": 4.325000000000005,
+      "speed": 19.6,
+      "quality": "ultra",
+      "triangles": 46057,
+      "props": 103,
+      "calls": 542,
+      "errors": []
+    },
+    "result": {
+      "stars": 2,
+      "score": 4217,
+      "bestLap": 17.524999999999007,
+      "totalTime": 53.6499999999976
+    },
+    "cup2": {
+      "track": "neon",
+      "lap": 1,
+      "triangles": 75009
+    }
+  },
+  "shots": [
+    "docs/probes/2026-12-30-kart-lap-pwa-offline-menu.png",
+    "docs/probes/2026-12-30-kart-lap-pwa-offline-race.png",
+    "docs/probes/2026-12-30-kart-lap-pwa-offline-result.png",
+    "docs/probes/2026-12-30-kart-lap-pwa-offline-cup-neon.png"
+  ],
+  "ok": true,
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw.js VERSION 与版本一致（kart-lap-v<ver>）",
+      "ok": true,
+      "detail": "swVersion=kart-lap-v0.25.0"
+    },
+    {
+      "id": "dist",
+      "name": "sw-assets.json 含全部 22 GLB / 12 张贴图（3 天空 + 3 横幅 + 3 路面 + 3 法线）/ 19 段音频（3 BGM + 16 SFX）/ 4 图标 / 2 启动屏（59 条）",
+      "ok": true,
+      "detail": "entries=59 glb=22 tex=12 mp3=19"
+    },
+    {
+      "id": "sw",
+      "name": "Service Worker 注册成功并接管页面",
+      "ok": true,
+      "detail": "{\"active\":true,\"controller\":true,\"scope\":\"http://127.0.0.1:53662/\"}"
+    },
+    {
+      "id": "sw",
+      "name": "Cache Storage 预缓存完整（缓存名 kart-lap-v<ver>、条目 ≥ 64：壳层 + 构建产物 + 22 GLB / 12 贴图 / 19 音频 / 图标 / 启动屏）",
+      "ok": true,
+      "detail": "{\"key\":\"kart-lap-v0.25.0\",\"count\":66,\"probe\":{\"icons/icon-192.png\":true,\"assets/models/kart.glb\":true,\"assets/models/palm.glb\":true,\"assets/models/neon-tower-a.glb\":true,\"assets/models/snow-lodge.glb\":true,\"assets/models/mountain.glb\":true,\"assets/textures/tex-kartlap-sky-snow.jpg\":true,\"assets/textures/tex-kartlap-road-coast.jpg\":true,\"assets/textures/tex-kartlap-road-neon-normal.jpg\":true,\"assets/audio/bgm-coast-breeze.mp3\":true,\"assets/audio/sfx-drift.mp3\":true,\"assets/ui/splash-portrait.webp\":true}}"
+    },
+    {
+      "id": "sw",
+      "name": "manifest 自检通过（dataset.manifestOk=1）",
+      "ok": true,
+      "detail": "manifestOk=1"
+    },
+    {
+      "id": "online",
+      "name": "联网首开主菜单正常（ultra 后处理 / ≥24 贴图 / 主菜单 3D 布景 / 零应用错误）",
+      "ok": true,
+      "detail": "tris=59235 calls=651 tex=30 props=103 q=ultra errors=0"
+    },
+    {
+      "id": "offline",
+      "name": "断网 reload：Service Worker 接管下仍能启动（主菜单就绪 / ultra / ≥24 贴图 / 22 GLB 布景就绪 / 标题「迷你卡丁」/ 无 i18n 泄漏）",
+      "ok": true,
+      "detail": "loadMs=435 tris=59235 calls=651 tex=30 props=103 controller=true leak=false title=迷你卡丁"
+    },
+    {
+      "id": "offline",
+      "name": "断网开局：真实点击「开始比赛」→ 金湾海岸计时赛倒计时后开跑（4.3s：lap 1/3 · 速度 > 15 · 计时 > 3.5 · ultra · 布景 ≥80 · 零错误）",
+      "ok": true,
+      "detail": "{\"screen\":\"race\",\"phase\":\"playing\",\"racePhase\":\"racing\",\"mode\":\"time\",\"track\":\"coast\",\"lap\":1,\"laps\":3,\"totalKarts\":1,\"position\":1,\"time\":4.325000000000005,\"speed\":19.6,\"quality\":\"ultra\",\"triangles\":46057,\"props\":103,\"calls\":542,\"errors\":[]}"
+    },
+    {
+      "id": "offline",
+      "name": "离线完赛：autoFinish → 计时赛结算 DOM（冲线 / 第 1 名 / 星级 1–3 / 动作 again·menu / 存档 plays ≥ 1 / 无泄漏 / 零错误）",
+      "ok": true,
+      "detail": "{\"r\":{\"mode\":\"time\",\"trackId\":\"coast\",\"position\":1,\"totalTime\":53.6499999999976,\"bestLap\":17.524999999999007,\"stars\":2,\"score\":4217,\"quit\":false,\"won\":true,\"cupRound\":null,\"cupTotal\":null,\"cupDone\":false},\"title\":\"冲线！\",\"pos\":\"第 1 名 / 共 1 人\",\"acts\":\"again,menu\",\"save\":{\"tracks\":1,\"cup\":null,\"daily\":null,\"plays\":1}}"
+    },
+    {
+      "id": "offline",
+      "name": "离线杯赛：真实点「杯赛」→ 金湾海岸第 1 站（4 车）→ 结算「下一站」→ 点击进入霓虹都市第 2 站并开跑 4.2s（ultra / 新主题 GLB 与贴图均来自 SW 缓存 / 零错误）",
+      "ok": true,
+      "detail": "{\"cup1\":{\"start\":{\"mode\":\"cup\",\"track\":\"coast\",\"totalKarts\":4},\"screen\":\"result\",\"r\":{\"mode\":\"cup\",\"trackId\":\"coast\",\"position\":1,\"totalTime\":54.29999999999756,\"bestLap\":17.524999999999004,\"stars\":3,\"score\":1574,\"quit\":false,\"won\":true,\"cupRound\":0,\"cupTotal\":10,\"cupDone\":false},\"canNext\":true,\"nextBtn\":true},\"cup2\":{\"mode\":\"cup\",\"track\":\"neon\",\"totalKarts\":4,\"lap\":1,\"speed\":15.008638828507822,\"time\":4.275000000000002,\"quality\":\"ultra\",\"triangles\":75009,\"tex\":32,\"errors\":[]}}"
+    },
+    {
+      "id": "offline",
+      "name": "离线全程零应用错误",
+      "ok": true,
+      "detail": "{\"appErrors\":[],\"exceptions\":[]}"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零资源加载失败（离线预期内网络错误除外）",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"loadingFailed\":[],\"http\":[],\"logErrors\":[]}"
+    }
+  ]
+}

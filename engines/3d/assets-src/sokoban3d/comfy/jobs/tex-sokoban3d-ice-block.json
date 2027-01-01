@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "0d7719db-22ad-44e4-a1c9-f0c4fa39acfd",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3608,
+  "promptText": "正方形游戏材质贴图：蓝白色积雪覆盖的冰砖层层砌起，砖块半透明带霜纹与淡青色寒气，砖缝有白色冰霜，冷调清透，正交平面，光照均匀，高级极地 3D 游戏材质，无文字。",
+  "overrides": {
+    "5": {
+      "text": "正方形游戏材质贴图：蓝白色积雪覆盖的冰砖层层砌起，砖块半透明带霜纹与淡青色寒气，砖缝有白色冰霜，冷调清透，正交平面，光照均匀，高级极地 3D 游戏材质，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3608
+    },
+    "10": {
+      "filename_prefix": "games3d/sokoban3d/tex-ice-block"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-ice-block_00002_.png",
+    "subfolder": "games3d\\sokoban3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\textures\\tex-sokoban3d-ice-block.png",
+  "bytes": 1665692,
+  "queueWaitAndRunMs": 4087,
+  "polls": 5,
+  "totalMs": 4135,
+  "wallMs": 4197,
+  "statsFile": null
+}

@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\reeds.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\reeds.glb",
+  "bytes": 68064,
+  "elapsedMs": 343.4,
+  "scene": "dio_reeds",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "ReedsMesh",
+      "vertices": 1048,
+      "triangles": 2016,
+      "materials": [
+        "ReedFoam",
+        "ReedStem",
+        "Cattail",
+        "ReedLeaf",
+        "ReedLeafLight"
+      ]
+    }
+  ],
+  "totalVertices": 1048,
+  "totalTriangles": 2016,
+  "materials": [
+    "Cattail",
+    "ReedFoam",
+    "ReedLeaf",
+    "ReedLeafLight",
+    "ReedStem"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

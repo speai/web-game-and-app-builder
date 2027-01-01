@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "312e59aa-fcd4-4c4c-ae6f-6c01910ed6f7",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 20301,
+  "promptText": "微缩立体桌游地牢房间全景壁画：俯视等距视角，四方石砖地牢密室，四周是带倒角的灰色石墙、燃烧的火把与铁质火盆、石柱与符文旗幡，地面摆着骨堆、木桶与宝箱，中央一扇散发紫蓝旋涡光芒的传送门，暖橙火光与冷蓝传送门光芒交织，精致可爱的方块风格，电影级光影，3D渲染质感，横幅构图，高细节，无文字，无人物。",
+  "overrides": {
+    "5": {
+      "text": "微缩立体桌游地牢房间全景壁画：俯视等距视角，四方石砖地牢密室，四周是带倒角的灰色石墙、燃烧的火把与铁质火盆、石柱与符文旗幡，地面摆着骨堆、木桶与宝箱，中央一扇散发紫蓝旋涡光芒的传送门，暖橙火光与冷蓝传送门光芒交织，精致可爱的方块风格，电影级光影，3D渲染质感，横幅构图，高细节，无文字，无人物。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 512
+    },
+    "8": {
+      "seed": 20301
+    },
+    "10": {
+      "filename_prefix": "rogue3d/dungeon-mural"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "dungeon-mural_00001_.png",
+    "subfolder": "rogue3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\textures\\tex-rogue-dungeon-mural.png",
+  "bytes": 885161,
+  "queueWaitAndRunMs": 2256,
+  "polls": 3,
+  "totalMs": 2320,
+  "wallMs": 2389,
+  "statsFile": null
+}

@@ -1,0 +1,156 @@
+{
+  "note": "rhythm3d 立体音轨 ComfyUI 出图任务清单（三主题 neon / cyber / cosmic × 地板 floor / 轨道面板 lane / 背墙 wall / 主题主视觉 art = 12 张 1024² + 图标母版 + 2 张启动屏 = 15 张）。所有任务共用 z-image-rhythm3d.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/rhythm3d/comfy/workflows/z-image-rhythm3d.json",
+  "jobs": [
+    {
+      "id": "tex-rhythm3d-neon-floor",
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-floor.png",
+      "seed": 8101,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/rhythm3d/tex-neon-floor",
+      "use": "neon 霓虹夜店主题环境地面基色（EnvFloor）",
+      "prompt": "正方形四方连续平铺材质贴图：霓虹夜店舞池的深紫黑色抛光环氧树脂地面，细密均匀的微磨砂颗粒与极细的银紫反光晶点，隐约透出规则排列的暗紫色六边形防滑压纹，表面干净高级，几乎纯色不抢眼，无文字无图案，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-rhythm3d-neon-lane",
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-lane.png",
+      "seed": 8111,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/rhythm3d/tex-neon-lane",
+      "use": "neon 主题音符轨道面板基色（RhythmLanePanel）",
+      "prompt": "正方形四方连续平铺材质贴图：深靛蓝紫色的阳极氧化铝金属面板，竖向细密均匀的金属拉丝纹理，表面有极淡的规则微孔阵列与细腻的哑光缎面反光，高级电子舞台设备质感，无文字无标志无图案，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-rhythm3d-neon-wall",
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-wall.png",
+      "seed": 8121,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/rhythm3d/tex-neon-wall",
+      "use": "neon 主题舞台背墙基色（RhythmStageWall）",
+      "prompt": "正方形四方连续平铺材质贴图：霓虹夜店舞台背墙的黑色吸音软包与哑光碳黑金属镶板，规则细密的菱格压纹，接缝处有极细的暗紫色金属饰条与小铆钉，暗调高级克制，无文字无标志，平面正交正对拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-rhythm3d-art-neon",
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-neon.png",
+      "seed": 8131,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/rhythm3d/art-neon",
+      "use": "neon 主题主视觉（舞台大屏 RhythmScreen / 歌曲封面）",
+      "prompt": "横构图未来感电子音乐节舞台主视觉：深邃的紫黑色夜店空间，巨大的霓虹拱门与竖直光管墙，品红与青蓝色激光束穿过薄雾，顶部悬挂镜面迪斯科球，舞台前沿发光灯带，空中漂浮少量几何音浪光环，强烈霓虹辉光与光晕，左右对称构图，高对比高饱和，电影级灯光与体积雾，画面干净无人物无文字无标志，高端游戏主视觉渲染，超精细。"
+    },
+    {
+      "id": "tex-rhythm3d-cyber-floor",
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-floor.png",
+      "seed": 8201,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/rhythm3d/tex-cyber-floor",
+      "use": "cyber 赛博日落主题环境地面基色（EnvFloor）",
+      "prompt": "正方形四方连续平铺材质贴图：雨夜赛博都市的深色沥青与环氧地坪混合地面，细密均匀的颗粒质感，表面带着极克制的湿润反光与淡淡的品红橙色霓虹倒影，边缘略有细密裂纹与磨损纹理，整体暗调，无文字无图案，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-rhythm3d-cyber-lane",
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-lane.png",
+      "seed": 8211,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/rhythm3d/tex-cyber-lane",
+      "use": "cyber 主题音符轨道面板基色（RhythmLanePanel）",
+      "prompt": "正方形四方连续平铺材质贴图：赛博朋克风格的深灰黑色碳纤维编织面板，细密清晰的斜纹碳纤维织理，边缘嵌有极细的暗金色金属箔线与微弱的橙色反光边，表面光滑高级，无文字无标志，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-rhythm3d-cyber-wall",
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-wall.png",
+      "seed": 8221,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/rhythm3d/tex-cyber-wall",
+      "use": "cyber 主题舞台背墙基色（RhythmStageWall）",
+      "prompt": "正方形四方连续平铺材质贴图：赛博朋克都市高架下舞台背墙的深紫黑色金属百叶与工业镶板，横向规则排列的百叶格栅与细密铆钉，表面有轻微掉漆磨损与暗橙色锈迹细节，暗调高级，无文字无涂鸦，平面正交正对拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-rhythm3d-art-cyber",
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-cyber.png",
+      "seed": 8231,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/rhythm3d/art-cyber",
+      "use": "cyber 主题主视觉（舞台大屏 RhythmScreen / 歌曲封面）",
+      "prompt": "横构图赛博朋克合成波日落城市主视觉：巨大的橙粉色条纹落日悬在城市天际线后方，深紫色高楼剪影与点点霓虹窗灯，高架光轨横跨天空，两侧棕榈树剪影，湿润地面映出霓虹倒影，橙粉与紫蓝色强烈对比，构图对称震撼，复古未来主义电影级渲染，画面干净无人物无文字无标志，高端游戏主视觉，超精细。"
+    },
+    {
+      "id": "tex-rhythm3d-cosmic-floor",
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-floor.png",
+      "seed": 8301,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/rhythm3d/tex-cosmic-floor",
+      "use": "cosmic 星际轨道主题环境地面基色（EnvFloor）",
+      "prompt": "正方形四方连续平铺材质贴图：未来星际轨道站观景甲板的深蓝黑色金属地板，细密规则的防滑六边形网格纹路与极细的装甲拼接缝，金属表面点缀细微星尘般的光点颗粒与冷蓝色微反光，哑光细腻高级，无文字无标志，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-rhythm3d-cosmic-lane",
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-lane.png",
+      "seed": 8311,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/rhythm3d/tex-cosmic-lane",
+      "use": "cosmic 主题音符轨道面板基色（RhythmLanePanel）",
+      "prompt": "正方形四方连续平铺材质贴图：星际能量导轨的深蓝紫色半透明晶体玻璃面板，内部隐约可见极细的平行导光纤维与细小星云状蓝紫微光，表面光滑如镜带细微磨砂，科技感高级克制，无文字无标志，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-rhythm3d-cosmic-wall",
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-wall.png",
+      "seed": 8321,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/rhythm3d/tex-cosmic-wall",
+      "use": "cosmic 主题舞台背墙基色（RhythmStageWall）",
+      "prompt": "正方形四方连续平铺材质贴图：太空站内舱壁的深靛蓝色蜂窝轻质复合装甲板，规则细密的六边形蜂窝夹层纹理，板缝间嵌有极细的冷蓝色微弱导光线，表面哑光金属质感，干净高级，无文字无标志，平面正交正对拍摄，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-rhythm3d-art-cosmic",
+      "out": "apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-cosmic.png",
+      "seed": 8331,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/rhythm3d/art-cosmic",
+      "use": "cosmic 主题主视觉（舞台大屏 RhythmScreen / 歌曲封面）",
+      "prompt": "横构图科幻星际舞台主视觉：深空背景中三重同心发光星门环矗立在舞台后方，巨大的蓝紫色行星与星环悬于一侧，粉紫色小卫星相伴，悬浮的蓝白水晶与陨石带，环形空间站与星尘光雾，冷蓝与紫粉色霓虹辉光交织，构图对称宏大，电影级太空渲染，画面干净无人物无文字无标志，高端游戏主视觉，超精细。"
+    },
+    {
+      "id": "icon-master",
+      "out": "apps/rhythm3d/public/assets/textures/icon-master.png",
+      "seed": 8401,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/rhythm3d/icon",
+      "use": "应用图标母版（三轨音符立体图标）",
+      "prompt": "正方形移动应用游戏图标：深紫蓝色渐变背景上，三条由近及远透视汇聚的霓虹发光音轨（左品红、中冰蓝、右亮紫），近景中央一枚立体的发光六边形音符水晶徽章带金色光环，背景有柔和的霓虹光晕与细小星点，强烈立体感与发光质感，居中构图，圆角正方形图标底，画面内绝对无文字无字母无数字无标志，高端旗舰手游图标，超精细 3D 渲染。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "apps/rhythm3d/public/assets/textures/splash-portrait.png",
+      "seed": 8411,
+      "width": 896,
+      "height": 1984,
+      "prefix": "games3d/rhythm3d/splash-portrait",
+      "use": "竖屏启动屏（1170×2532 WebP）",
+      "prompt": "竖构图旗舰音乐节奏手游启动屏主视觉：夜色中的未来霓虹音浪舞台，三条笔直的发光音轨从画面底部向远处的圆形高台与巨型霓虹拱门汇聚，轨道上点缀着发光的六边形音符水晶，中景两侧是巨型音箱与桁架射灯，空中漂浮霓虹光环与光束，品红与青蓝色强霓虹辉光，对称大透视构图，画面上方留有深色空旷空间，电影级灯光与体积雾，无人物无文字无标志，超精细 3D 渲染。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "apps/rhythm3d/public/assets/textures/splash-landscape.png",
+      "seed": 8421,
+      "width": 1984,
+      "height": 896,
+      "prefix": "games3d/rhythm3d/splash-landscape",
+      "use": "横屏启动屏（2532×1170 WebP）",
+      "prompt": "横构图旗舰音乐节奏手游启动屏主视觉：宽幅未来霓虹音浪舞台全景，舞台中央的巨型 LED 大屏与霓虹拱门，两侧对称的巨型音箱塔与高耸灯光桁架，五束舞台射灯穿过薄雾，三条发光音轨从前景向舞台汇聚，漂浮的几何音浪光环与音符水晶，品红与青蓝色强霓虹辉光，对称透视构图，左右两侧留有深色空间，电影级灯光与体积雾，无人物无文字无标志，超精细 3D 渲染。"
+    }
+  ]
+}

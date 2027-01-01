@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\boat.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\boat.glb",
+  "bytes": 91052,
+  "elapsedMs": 343.2,
+  "scene": "dio_boat",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "BoatMesh",
+      "vertices": 840,
+      "triangles": 1624,
+      "materials": [
+        "HullCoral",
+        "HullWhite",
+        "BoatWood",
+        "CabinGlass",
+        "BoatMast",
+        "BoatBrass",
+        "SailCloth",
+        "SailStripe",
+        "BoatLamp"
+      ]
+    }
+  ],
+  "totalVertices": 840,
+  "totalTriangles": 1624,
+  "materials": [
+    "BoatBrass",
+    "BoatLamp",
+    "BoatMast",
+    "BoatWood",
+    "CabinGlass",
+    "HullCoral",
+    "HullWhite",
+    "SailCloth",
+    "SailStripe"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

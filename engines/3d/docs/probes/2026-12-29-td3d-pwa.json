@@ -1,0 +1,120 @@
+{
+  "generatedAt": "2026-12-29T12:51:05.558Z",
+  "suite": "td3d-pwa",
+  "version": "0.20.0",
+  "swVersion": "td3d-v0.20.0",
+  "cache": {
+    "key": "td3d-v0.20.0",
+    "entries": 66,
+    "assets": 59
+  },
+  "offlineLoadMs": 521,
+  "offlinePlay": {
+    "play": {
+      "level": "grass-1",
+      "mode": "campaign",
+      "theme": "grass",
+      "merged": 17,
+      "pathTiles": 21,
+      "calls": 57,
+      "triangles": 24095,
+      "vfit": "ok",
+      "errors": []
+    },
+    "mid": {
+      "wavePhase": "clearing",
+      "kills": 1,
+      "score": 1020,
+      "gold": 26,
+      "enemies": 4
+    },
+    "result": {
+      "score": 1520,
+      "stars": 3
+    },
+    "calls": 112,
+    "triangles": 41543
+  },
+  "shots": [
+    "docs/probes/2026-12-29-td3d-pwa-offline-menu.png",
+    "docs/probes/2026-12-29-td3d-pwa-offline-play.png",
+    "docs/probes/2026-12-29-td3d-pwa-offline-result.png"
+  ],
+  "ok": true,
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw.js VERSION 与版本一致（td3d-v<ver>）",
+      "ok": true,
+      "detail": "swVersion=td3d-v0.20.0"
+    },
+    {
+      "id": "dist",
+      "name": "sw-assets.json 非空且含关键资产（16 GLB / 12 主题贴图 / 3 BGM + 22 SFX / 2 启动屏 / 4 图标）",
+      "ok": true,
+      "detail": "entries=59"
+    },
+    {
+      "id": "sw",
+      "name": "Service Worker 注册成功并接管页面",
+      "ok": true,
+      "detail": "{\"active\":true,\"controller\":true,\"scope\":\"http://127.0.0.1:59206/\"}"
+    },
+    {
+      "id": "sw",
+      "name": "Cache Storage 预缓存完整（缓存名 td3d-v<ver>、条目 ≥ 59、关键资产在缓存内）",
+      "ok": true,
+      "detail": "{\"key\":\"td3d-v0.20.0\",\"count\":66,\"probe\":{\"icons/icon-192.png\":true,\"assets/models/env-grass.glb\":true,\"assets/textures/tex-td3d-snow-ground.jpg\":true,\"assets/audio/bgm-lava.mp3\":true,\"assets/audio/sfx-ui-tap.mp3\":true,\"assets/ui/splash-portrait.webp\":true}}"
+    },
+    {
+      "id": "sw",
+      "name": "manifest 自检通过（dataset.manifestOk=1）",
+      "ok": true,
+      "detail": "manifestOk=1"
+    },
+    {
+      "id": "online",
+      "name": "联网首开主菜单正常（16 GLB / 12 主题贴图绑定 / 取景 ok）、零应用错误",
+      "ok": true,
+      "detail": "tris=24053 calls=56 tex=25 vfit=ok errors=0"
+    },
+    {
+      "id": "offline",
+      "name": "断网 reload：Service Worker 接管下仍能启动（主菜单就绪、浮岛取景 ok、无 i18n 泄漏）",
+      "ok": true,
+      "detail": "loadMs=521 tris=24053 calls=56 controller=true vfit=ok leak=false"
+    },
+    {
+      "id": "offline",
+      "name": "断网游玩：真实点击战役 → 选 grass-1 进图（浮岛取景 ok / 静景合批 / 路径格就位）",
+      "ok": true,
+      "detail": "merged=17 pathTiles=21 calls=57 tris=24095"
+    },
+    {
+      "id": "offline",
+      "name": "离线建塔与守波：选塔建塔 + 建霜塔 + 3× 托管，开波后击杀敌人且得分 > 0",
+      "ok": true,
+      "detail": "{\"build\":{\"ok\":true,\"reason\":null,\"towerId\":1},\"mid\":{\"wavePhase\":\"clearing\",\"kills\":1,\"score\":1020,\"gold\":26,\"enemies\":4}}"
+    },
+    {
+      "id": "offline",
+      "name": "离线胜利结算：结算弹层弹出、成绩与星数写入本地最佳、ultra 后处理生效",
+      "ok": true,
+      "detail": "score=1520 stars=3 best={\"stars\":3,\"score\":1520,\"plays\":1} quality=ultra"
+    },
+    {
+      "id": "offline",
+      "name": "离线全程零应用错误、取景 ok",
+      "ok": true,
+      "detail": "{\"appErrors\":[],\"exceptions\":[],\"vfit\":\"ok\"}"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零资源加载失败（离线预期内网络错误除外）",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"loadingFailed\":[],\"logErrors\":[]}"
+    }
+  ]
+}

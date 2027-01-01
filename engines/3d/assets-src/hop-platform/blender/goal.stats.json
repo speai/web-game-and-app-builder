@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\blender\\goal.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hop-platform\\public\\assets\\models\\goal.glb",
+  "bytes": 130724,
+  "elapsedMs": 346.7,
+  "scene": "hop_goal",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "GoalMesh",
+      "vertices": 2214,
+      "triangles": 4364,
+      "materials": [
+        "GoalGold",
+        "GoalGlow",
+        "GoalPearl",
+        "GoalViolet"
+      ]
+    }
+  ],
+  "totalVertices": 2214,
+  "totalTriangles": 4364,
+  "materials": [
+    "GoalGlow",
+    "GoalGold",
+    "GoalPearl",
+    "GoalViolet"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

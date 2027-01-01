@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "4d37c37d-4d40-4565-9342-e32babf65178",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 1231,
+  "promptText": "竖屏手机游戏启动画面主视觉：暮色霓虹都市的雨夜街道，一条湿润反光的三车道公路从画面底部中央笔直延伸向远方，路面倒映着青色与粉红色的霓虹灯牌；画面下方中央是一位戴青色全息护目镜、背发光能量背包的跑者背影正向前冲刺，身后拉出青色与粉色的光带粒子；两侧是深紫色高楼、暖橙色落日、霓虹灯带与光晕，天空由上方的午夜蓝渐变到地平线的紫红与橙粉；电影级游戏主视觉插画，高细节，高对比，上方留出大面积干净天空，无文字。",
+  "overrides": {
+    "5": {
+      "text": "竖屏手机游戏启动画面主视觉：暮色霓虹都市的雨夜街道，一条湿润反光的三车道公路从画面底部中央笔直延伸向远方，路面倒映着青色与粉红色的霓虹灯牌；画面下方中央是一位戴青色全息护目镜、背发光能量背包的跑者背影正向前冲刺，身后拉出青色与粉色的光带粒子；两侧是深紫色高楼、暖橙色落日、霓虹灯带与光晕，天空由上方的午夜蓝渐变到地平线的紫红与橙粉；电影级游戏主视觉插画，高细节，高对比，上方留出大面积干净天空，无文字。"
+    },
+    "7": {
+      "width": 768,
+      "height": 1664
+    },
+    "8": {
+      "seed": 1231
+    },
+    "10": {
+      "filename_prefix": "games3d/lane-runner/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "games3d\\lane-runner",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\selected\\splash-portrait.png",
+  "bytes": 1387990,
+  "queueWaitAndRunMs": 5158,
+  "polls": 6,
+  "totalMs": 5213,
+  "wallMs": 5277,
+  "statsFile": null
+}

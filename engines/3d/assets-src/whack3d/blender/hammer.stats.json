@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\blender\\hammer.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\whack3d\\public\\assets\\models\\hammer.glb",
+  "bytes": 53524,
+  "elapsedMs": 351.0,
+  "scene": "WK_hammer",
+  "objectCount": 4,
+  "objectsByType": {
+    "MESH": 4
+  },
+  "meshes": [
+    {
+      "name": "HammerHandle",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "HammerWood"
+      ]
+    },
+    {
+      "name": "HammerBand_grp",
+      "vertices": 776,
+      "triangles": 1540,
+      "materials": [
+        "HammerBand"
+      ]
+    },
+    {
+      "name": "HammerHead",
+      "vertices": 44,
+      "triangles": 84,
+      "materials": [
+        "HammerHead"
+      ]
+    },
+    {
+      "name": "HammerStud",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "HammerGold"
+      ]
+    }
+  ],
+  "totalVertices": 890,
+  "totalTriangles": 1756,
+  "materials": [
+    "HammerBand",
+    "HammerGold",
+    "HammerHead",
+    "HammerWood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

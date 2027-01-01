@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\crate-gold.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\crate-gold.glb",
+  "bytes": 196608,
+  "elapsedMs": 345.7,
+  "scene": "s3_crate-gold",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "CrateGoldMesh",
+      "vertices": 1520,
+      "triangles": 2924,
+      "materials": [
+        "GoldBoxCore",
+        "GoldBoxFrame",
+        "GoldBoxFrameDeep",
+        "GoldBoxRune",
+        "GoldBoxGem"
+      ]
+    }
+  ],
+  "totalVertices": 1520,
+  "totalTriangles": 2924,
+  "materials": [
+    "GoldBoxCore",
+    "GoldBoxFrame",
+    "GoldBoxFrameDeep",
+    "GoldBoxGem",
+    "GoldBoxRune"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

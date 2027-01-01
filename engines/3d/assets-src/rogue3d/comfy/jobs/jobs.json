@@ -1,0 +1,234 @@
+{
+  "note": "rogue3d 迷你肉鸽（Rogue Cubes）ComfyUI 出图任务清单（3 张主题壁画 + 3 张可平铺墙纸 + 3 张可平铺地板 + 图标母版 + 2 张启动屏 = 12 张）。全部共用 z-image-rogue3d.json（z_image_turbo_int8_convrot + qwen_3_4b + ae，均为 docs/data/model-licenses.csv 已批准宽松许可模型，可完全免费商用、输出无使用限制；禁用 FLUX dev / FLUX.2 klein 9B / Qwen-Image-2.1）。",
+  "workflow": "assets-src/rogue3d/comfy/workflows/z-image-rogue3d.json",
+  "jobs": [
+    {
+      "id": "tex-rogue-dungeon-mural",
+      "ok": true,
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-dungeon-mural.png",
+      "seed": 20301,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/rogue3d/comfy/workflows/z-image-rogue3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "dungeon 菜单 / 结算背景壁画",
+      "bytes": 885161,
+      "wallMs": 2453,
+      "completedAt": "2026-12-30T13:30:24.871Z",
+      "serverRunMs": 2256
+    },
+    {
+      "id": "tex-rogue-ice-mural",
+      "ok": true,
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-ice-mural.png",
+      "seed": 20311,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/rogue3d/comfy/workflows/z-image-rogue3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "ice 菜单 / 结算背景壁画",
+      "bytes": 971699,
+      "wallMs": 2251,
+      "completedAt": "2026-12-30T13:30:27.126Z",
+      "serverRunMs": 2066
+    },
+    {
+      "id": "tex-rogue-library-mural",
+      "ok": true,
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-library-mural.png",
+      "seed": 20321,
+      "width": 1024,
+      "height": 512,
+      "workflow": "assets-src/rogue3d/comfy/workflows/z-image-rogue3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "library 菜单 / 结算背景壁画",
+      "bytes": 917876,
+      "wallMs": 2273,
+      "completedAt": "2026-12-30T13:30:29.399Z",
+      "serverRunMs": 2066
+    },
+    {
+      "id": "tex-rogue-dungeon-wall",
+      "ok": true,
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-dungeon-wall.png",
+      "seed": 20331,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rogue3d/comfy/workflows/z-image-rogue3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "dungeon 墙面 PBR 基色贴图（派生法线）",
+      "bytes": 1626332,
+      "wallMs": 4295,
+      "completedAt": "2026-12-30T13:30:33.695Z",
+      "serverRunMs": 4108
+    },
+    {
+      "id": "tex-rogue-ice-wall",
+      "ok": true,
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-ice-wall.png",
+      "seed": 20341,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rogue3d/comfy/workflows/z-image-rogue3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "ice 墙面 PBR 基色贴图（派生法线）",
+      "bytes": 2143117,
+      "wallMs": 4273,
+      "completedAt": "2026-12-30T13:30:37.969Z",
+      "serverRunMs": 4106
+    },
+    {
+      "id": "tex-rogue-library-wall",
+      "ok": true,
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-library-wall.png",
+      "seed": 20351,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rogue3d/comfy/workflows/z-image-rogue3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "library 墙面 PBR 基色贴图（派生法线）",
+      "bytes": 1611578,
+      "wallMs": 4325,
+      "completedAt": "2026-12-30T13:30:42.296Z",
+      "serverRunMs": 4111
+    },
+    {
+      "id": "tex-rogue-dungeon-floor",
+      "ok": true,
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-dungeon-floor.png",
+      "seed": 20361,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rogue3d/comfy/workflows/z-image-rogue3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "dungeon 地面 PBR 贴图",
+      "bytes": 1603443,
+      "wallMs": 4270,
+      "completedAt": "2026-12-30T13:30:46.567Z",
+      "serverRunMs": 4097
+    },
+    {
+      "id": "tex-rogue-ice-floor",
+      "ok": true,
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-ice-floor.png",
+      "seed": 20371,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rogue3d/comfy/workflows/z-image-rogue3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "ice 地面 PBR 贴图",
+      "bytes": 1817697,
+      "wallMs": 4268,
+      "completedAt": "2026-12-30T13:30:50.836Z",
+      "serverRunMs": 4093
+    },
+    {
+      "id": "tex-rogue-library-floor",
+      "ok": true,
+      "out": "apps/rogue3d/public/assets/textures/tex-rogue-library-floor.png",
+      "seed": 20381,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rogue3d/comfy/workflows/z-image-rogue3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "library 地面 PBR 贴图",
+      "bytes": 1486100,
+      "wallMs": 4265,
+      "completedAt": "2026-12-30T13:30:55.102Z",
+      "serverRunMs": 4081
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "apps/rogue3d/public/assets/textures/icon-master.png",
+      "seed": 20391,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/rogue3d/comfy/workflows/z-image-rogue3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "PWA 图标母版（派生 icon-512/192/maskable/apple-touch）",
+      "bytes": 1086899,
+      "wallMs": 4293,
+      "completedAt": "2026-12-30T13:30:59.396Z",
+      "serverRunMs": 4106
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "apps/rogue3d/public/assets/textures/splash-portrait.png",
+      "seed": 20401,
+      "width": 1024,
+      "height": 1536,
+      "workflow": "assets-src/rogue3d/comfy/workflows/z-image-rogue3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "竖屏启动屏（1170×2532 WebP）",
+      "bytes": 2006260,
+      "wallMs": 6433,
+      "completedAt": "2026-12-30T13:31:05.830Z",
+      "serverRunMs": 6245
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "apps/rogue3d/public/assets/textures/splash-landscape.png",
+      "seed": 20411,
+      "width": 1536,
+      "height": 1024,
+      "workflow": "assets-src/rogue3d/comfy/workflows/z-image-rogue3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "横屏启动屏（2532×1170 WebP）",
+      "bytes": 2050173,
+      "wallMs": 6352,
+      "completedAt": "2026-12-30T13:31:12.182Z",
+      "serverRunMs": 6148
+    }
+  ]
+}

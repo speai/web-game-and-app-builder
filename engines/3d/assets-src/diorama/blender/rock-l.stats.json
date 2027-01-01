@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\rock-l.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\rock-l.glb",
+  "bytes": 16744,
+  "elapsedMs": 342.3,
+  "scene": "dio_rock-l",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "RockLargeMesh",
+      "vertices": 198,
+      "triangles": 360,
+      "materials": [
+        "BoulderGrey",
+        "BoulderDark",
+        "BoulderLight",
+        "BoulderMoss",
+        "BoulderFlower"
+      ]
+    }
+  ],
+  "totalVertices": 198,
+  "totalTriangles": 360,
+  "materials": [
+    "BoulderDark",
+    "BoulderFlower",
+    "BoulderGrey",
+    "BoulderLight",
+    "BoulderMoss"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

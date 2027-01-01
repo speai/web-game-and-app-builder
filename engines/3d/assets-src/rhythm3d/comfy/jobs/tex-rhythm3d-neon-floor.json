@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "1a0bfab9-9303-46ae-a16a-947d07c05703",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 8101,
+  "promptText": "正方形四方连续平铺材质贴图：霓虹夜店舞池的深紫黑色抛光环氧树脂地面，细密均匀的微磨砂颗粒与极细的银紫反光晶点，隐约透出规则排列的暗紫色六边形防滑压纹，表面干净高级，几乎纯色不抢眼，无文字无图案，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：霓虹夜店舞池的深紫黑色抛光环氧树脂地面，细密均匀的微磨砂颗粒与极细的银紫反光晶点，隐约透出规则排列的暗紫色六边形防滑压纹，表面干净高级，几乎纯色不抢眼，无文字无图案，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 8101
+    },
+    "10": {
+      "filename_prefix": "games3d/rhythm3d/tex-neon-floor"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-neon-floor_00001_.png",
+    "subfolder": "games3d\\rhythm3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\textures\\tex-rhythm3d-neon-floor.png",
+  "bytes": 1863352,
+  "queueWaitAndRunMs": 4098,
+  "polls": 5,
+  "totalMs": 4171,
+  "wallMs": 4236,
+  "statsFile": null
+}

@@ -1,0 +1,234 @@
+{
+  "note": "sokoban3d（立体推箱）ComfyUI 出图任务清单。模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，Apache-2.0 等宽松许可，输出无使用限制（见 docs/data/model-licenses.csv approved）。",
+  "workflow": "assets-src/sokoban3d/comfy/workflows/z-image-sokoban3d.json",
+  "jobs": [
+    {
+      "id": "tex-sokoban3d-wood-planks",
+      "ok": true,
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-wood-planks.png",
+      "seed": 3601,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/sokoban3d/comfy/workflows/z-image-sokoban3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "炉火木屋 1x1 地板砖贴图（同时嵌入 floor-cabin.glb 与 bookshelf.glb）",
+      "bytes": 1786000,
+      "wallMs": 4289,
+      "completedAt": "2026-12-29T00:37:58.010Z",
+      "serverRunMs": 4106
+    },
+    {
+      "id": "tex-sokoban3d-wood-crate",
+      "ok": true,
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-wood-crate.png",
+      "seed": 3602,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/sokoban3d/comfy/workflows/z-image-sokoban3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "木箱正反面贴图（同时嵌入 crate.glb 与 crate-gold.glb）",
+      "bytes": 948548,
+      "wallMs": 4270,
+      "completedAt": "2026-12-29T00:38:02.282Z",
+      "serverRunMs": 4104
+    },
+    {
+      "id": "tex-sokoban3d-cabin-wall",
+      "ok": true,
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-cabin-wall.png",
+      "seed": 3603,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/sokoban3d/comfy/workflows/z-image-sokoban3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "炉火木屋墙块贴图（嵌入 wall-cabin.glb）",
+      "bytes": 1526525,
+      "wallMs": 4259,
+      "completedAt": "2026-12-29T00:38:06.541Z",
+      "serverRunMs": 4101
+    },
+    {
+      "id": "tex-sokoban3d-stone-hearth",
+      "ok": true,
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-stone-hearth.png",
+      "seed": 3604,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/sokoban3d/comfy/workflows/z-image-sokoban3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "壁炉石砌面贴图（嵌入 fireplace.glb）",
+      "bytes": 2033006,
+      "wallMs": 4255,
+      "completedAt": "2026-12-29T00:38:10.796Z",
+      "serverRunMs": 4085
+    },
+    {
+      "id": "tex-sokoban3d-stone-cobble",
+      "ok": true,
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-stone-cobble.png",
+      "seed": 3605,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/sokoban3d/comfy/workflows/z-image-sokoban3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "苔石庭院 1x1 地板砖贴图（同时嵌入 floor-garden.glb 与 fountain.glb）",
+      "bytes": 2158123,
+      "wallMs": 4272,
+      "completedAt": "2026-12-29T00:38:15.069Z",
+      "serverRunMs": 4092
+    },
+    {
+      "id": "tex-sokoban3d-hedge-leaf",
+      "ok": true,
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-hedge-leaf.png",
+      "seed": 3606,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/sokoban3d/comfy/workflows/z-image-sokoban3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "苔石庭院树篱墙块贴图（嵌入 wall-garden.glb）",
+      "bytes": 2093049,
+      "wallMs": 4297,
+      "completedAt": "2026-12-29T00:38:19.367Z",
+      "serverRunMs": 4086
+    },
+    {
+      "id": "tex-sokoban3d-ice-slab",
+      "ok": true,
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-ice-slab.png",
+      "seed": 3607,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/sokoban3d/comfy/workflows/z-image-sokoban3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "极光冰屋 1x1 地板砖贴图（嵌入 floor-ice.glb）",
+      "bytes": 1707556,
+      "wallMs": 4263,
+      "completedAt": "2026-12-29T00:38:23.631Z",
+      "serverRunMs": 4099
+    },
+    {
+      "id": "tex-sokoban3d-ice-block",
+      "ok": true,
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-ice-block.png",
+      "seed": 3608,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/sokoban3d/comfy/workflows/z-image-sokoban3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "极光冰屋冰砖墙块贴图（嵌入 wall-ice.glb）",
+      "bytes": 1665692,
+      "wallMs": 4252,
+      "completedAt": "2026-12-29T00:38:27.885Z",
+      "serverRunMs": 4087
+    },
+    {
+      "id": "tex-sokoban3d-rug-weave",
+      "ok": true,
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-rug-weave.png",
+      "seed": 3609,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/sokoban3d/comfy/workflows/z-image-sokoban3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "炉火木屋编织地毯贴图（嵌入 rug.glb）",
+      "bytes": 2453656,
+      "wallMs": 4279,
+      "completedAt": "2026-12-29T00:38:32.164Z",
+      "serverRunMs": 4100
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "assets-src/sokoban3d/comfy/selected/icon-master.png",
+      "seed": 3611,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/sokoban3d/comfy/workflows/z-image-sokoban3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母版（process_comfy.py 派生 4 个尺寸）",
+      "bytes": 887040,
+      "wallMs": 4262,
+      "completedAt": "2026-12-28T09:50:11.713Z",
+      "serverRunMs": 4090
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "assets-src/sokoban3d/comfy/selected/splash-portrait.png",
+      "seed": 3621,
+      "width": 768,
+      "height": 1664,
+      "workflow": "assets-src/sokoban3d/comfy/workflows/z-image-sokoban3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "竖屏启动屏（导出 WebP 1170×2532）",
+      "bytes": 1215284,
+      "wallMs": 5293,
+      "completedAt": "2026-12-28T09:50:17.007Z",
+      "serverRunMs": 5124
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "assets-src/sokoban3d/comfy/selected/splash-landscape.png",
+      "seed": 3622,
+      "width": 1664,
+      "height": 768,
+      "workflow": "assets-src/sokoban3d/comfy/workflows/z-image-sokoban3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "横屏启动屏（导出 WebP 2532×1170）",
+      "bytes": 1282099,
+      "wallMs": 5593,
+      "completedAt": "2026-12-28T09:50:22.600Z",
+      "serverRunMs": 5118
+    }
+  ]
+}

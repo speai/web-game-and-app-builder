@@ -1,0 +1,120 @@
+{
+  "note": "hop-platform（高空跳台）ComfyUI 出图任务清单。所有任务共用 z-image-hop-platform.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/hop-platform/comfy/workflows/z-image-hop-platform.json",
+  "jobs": [
+    {
+      "id": "tex-hop-platform-garden",
+      "ok": true,
+      "out": "apps/hop-platform/public/assets/textures/tex-hop-platform-garden.png",
+      "seed": 3401,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hop-platform/comfy/workflows/z-image-hop-platform.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "世界 0 花园平台顶面贴图（同时嵌入 platform-garden.glb）",
+      "bytes": 2219488,
+      "wallMs": 4276,
+      "completedAt": "2026-12-29T00:39:06.337Z",
+      "serverRunMs": 4104
+    },
+    {
+      "id": "tex-hop-platform-cloud",
+      "ok": true,
+      "out": "apps/hop-platform/public/assets/textures/tex-hop-platform-cloud.png",
+      "seed": 3402,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hop-platform/comfy/workflows/z-image-hop-platform.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "世界 1 云海平台顶面贴图（同时嵌入 platform-cloud.glb）",
+      "bytes": 1382540,
+      "wallMs": 4253,
+      "completedAt": "2026-12-29T00:39:10.591Z",
+      "serverRunMs": 4096
+    },
+    {
+      "id": "tex-hop-platform-night",
+      "ok": true,
+      "out": "apps/hop-platform/public/assets/textures/tex-hop-platform-night.png",
+      "seed": 3403,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hop-platform/comfy/workflows/z-image-hop-platform.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "世界 2 星夜平台顶面贴图（同时嵌入 platform-night.glb）",
+      "bytes": 1929660,
+      "wallMs": 4267,
+      "completedAt": "2026-12-29T00:39:14.858Z",
+      "serverRunMs": 4104
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "assets-src/hop-platform/comfy/selected/icon-master.png",
+      "seed": 3411,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/hop-platform/comfy/workflows/z-image-hop-platform.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母版（再由 PIL 派生 512 / 192 / maskable / apple-touch）",
+      "bytes": 1125886,
+      "wallMs": 4261,
+      "completedAt": "2026-12-28T03:18:12.286Z",
+      "serverRunMs": 4094
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "assets-src/hop-platform/comfy/selected/splash-portrait.png",
+      "seed": 3421,
+      "width": 768,
+      "height": 1664,
+      "workflow": "assets-src/hop-platform/comfy/workflows/z-image-hop-platform.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "启动屏主视觉（竖屏，转 WebP 1170×2532）",
+      "bytes": 1524048,
+      "wallMs": 5279,
+      "completedAt": "2026-12-28T03:18:17.565Z",
+      "serverRunMs": 5117
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "assets-src/hop-platform/comfy/selected/splash-landscape.png",
+      "seed": 3422,
+      "width": 1664,
+      "height": 768,
+      "workflow": "assets-src/hop-platform/comfy/workflows/z-image-hop-platform.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "启动屏主视觉（横屏，转 WebP 2532×1170）",
+      "bytes": 1694184,
+      "wallMs": 5303,
+      "completedAt": "2026-12-28T03:18:22.869Z",
+      "serverRunMs": 5130
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "d16a8c70-0418-47d2-b5af-4dd8587133d5",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3606,
+  "promptText": "正方形无缝平铺游戏材质贴图：修剪整齐的深绿黄杨树篱叶片表面，密实的椭圆小叶片层层叠叠，顶端嫩芽偏黄绿，底部深绿阴影，柔和自然光，正交平面，四边可无缝拼接，高级 3D 游戏材质，无文字。",
+  "overrides": {
+    "5": {
+      "text": "正方形无缝平铺游戏材质贴图：修剪整齐的深绿黄杨树篱叶片表面，密实的椭圆小叶片层层叠叠，顶端嫩芽偏黄绿，底部深绿阴影，柔和自然光，正交平面，四边可无缝拼接，高级 3D 游戏材质，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3606
+    },
+    "10": {
+      "filename_prefix": "games3d/sokoban3d/tex-hedge-leaf"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-hedge-leaf_00002_.png",
+    "subfolder": "games3d\\sokoban3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\textures\\tex-sokoban3d-hedge-leaf.png",
+  "bytes": 2093049,
+  "queueWaitAndRunMs": 4086,
+  "polls": 5,
+  "totalMs": 4177,
+  "wallMs": 4240,
+  "statsFile": null
+}

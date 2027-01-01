@@ -1,0 +1,1233 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:match3-3d",
+  "engine": "3d",
+  "slug": "match3-3d",
+  "title": "宝石三消",
+  "titleEn": "Gem Match 3D",
+  "category": {
+    "id": "puzzle",
+    "label": "益智消除",
+    "labelEn": "Puzzle"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:25.869Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "7×7 立体棋盘三连消除：糖果庭院 / 冰霜工坊 / 星夜甜品台三章 24 关，四连直线火箭、L/T 炸弹、五连彩虹特殊块，外加限时冲分与无尽升阶，Blender 16 件原创模型 + ComfyUI 主题贴图 + 3 首原创 BGM。",
+  "stats": {
+    "nodes": 19,
+    "verified": 19,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 55,
+    "assetsBytes": 11349411
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；三主题棋盘贴图 / 图标 / 启动屏由本地 ComfyUI 生成",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:match3-3d:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/match3-3d/art-bible.md",
+          "bytes": 8508,
+          "sha256": "3109d45096ceb3177c83b8e6a4a41a1b6198ee34cc9d446ff7e3f3cc4e06aae6"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/match3-3d/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-match3-3d/package.json",
+          "bytes": 272,
+          "sha256": "daa86c5ab1d4da3cf8b911291eefd4c2d81245030d4a4c7c16e07a61ce7cc224"
+        },
+        {
+          "path": "engines/3d/examples/match3-3d/match3-3d-1.1.0-single.json",
+          "bytes": 8294,
+          "sha256": "cf8ab75186ef30e0e0acd0d20b4171691c3ce6a4f7100a00db93b1c81d766c76"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（关卡模式 / 限时挑战 / 无尽升阶）· 内核包 kernel-match3-3d",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-match3-3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-match3-3d",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-match3-3d/src/index.ts",
+          "bytes": 34176,
+          "sha256": "e201e800420f13e4fe0c0172b0dc73b529aeef4786a374f3aea6426f19e850c9"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 396 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-match3-3d/test/kernel-match3-3d.test.ts"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（15 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/gem-red.glb",
+          "bytes": 12888,
+          "sha256": "3092bcea93071186962b25a4656294733114d52caab19e132eed87a00b2179db",
+          "label": "gem-red"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/gem-orange.glb",
+          "bytes": 23912,
+          "sha256": "13e8b4caa5a555d1919b046bd2248a95a483e8dd2495bb6555904dffb3ef2fe8",
+          "label": "gem-orange"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/gem-yellow.glb",
+          "bytes": 11376,
+          "sha256": "f90b921ea35803abe8a14241c593b208f2653e2d0d9f28752989bdd3f157998e",
+          "label": "gem-yellow"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/gem-green.glb",
+          "bytes": 12312,
+          "sha256": "fd51d83a4be376e19b0c538ebf8fd3851ec685d0ebece86f1855ad6cf6a34b62",
+          "label": "gem-green"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/gem-blue.glb",
+          "bytes": 11976,
+          "sha256": "a39a9af8ced09fd1ef81d5e9f4f4e96ae35b4c31bed25420a4ae80ab6f17c59c",
+          "label": "gem-blue"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/gem-purple.glb",
+          "bytes": 13400,
+          "sha256": "25fca22f64f59fefec4127fb4fc9d858ec6c5b838dc66973c02a551b6baa45cd",
+          "label": "gem-purple"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/gem-rainbow.glb",
+          "bytes": 20156,
+          "sha256": "3a22d234c356a6f3e9f90958156bd1e62ee681aba6c77e9423887be00661bff6",
+          "label": "gem-rainbow"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/gem-ring.glb",
+          "bytes": 18184,
+          "sha256": "d9745596fb6bded62a431c54482096b57b12cb2eae6aaf167dd2a976fd5d9694",
+          "label": "gem-ring"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/tray-candy.glb",
+          "bytes": 592100,
+          "sha256": "7b29a698f8f8428b4b6c05df1f0b526c63b831027ba75240a46f6e1c62108ebc",
+          "label": "tray-candy"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/tray-ice.glb",
+          "bytes": 742548,
+          "sha256": "aed039ffe98961c071d8196d07df7bb1a134b3053c3b6a9b53dbb01d12b6ce9a",
+          "label": "tray-ice"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/tray-night.glb",
+          "bytes": 699528,
+          "sha256": "36dbb0067c00555eafe98bcec4eb66792095a76ca9e202e7fb38cdeb9f283b65",
+          "label": "tray-night"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/jar.glb",
+          "bytes": 47244,
+          "sha256": "07dea30a18ce270f92ff97e679f72508e7d47f916658d75ec1fde2b1141a68de",
+          "label": "jar"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/env-candy.glb",
+          "bytes": 293056,
+          "sha256": "f7d9f363cfb2899d56f213b43d6b03575ee258584e4547a38956a69b847ef17e",
+          "label": "env-candy"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/env-ice.glb",
+          "bytes": 131720,
+          "sha256": "9b02f79b7952225d09427d9993d18444b026324730a8ad35f6f931919d3048fc",
+          "label": "env-ice"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/models/env-night.glb",
+          "bytes": 204268,
+          "sha256": "3a341253ffa5314bcd9b31b253f9271fae6d13ee8d8e7d2849bc0b1dc0014350",
+          "label": "env-night"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/match3-3d/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/match3-3d/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:comfy:tex-match3-3d-candy",
+      "stage": "texture",
+      "title": "三消棋盘糖果庭院托盘底纹（同时嵌入 tray-candy.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：糖果庭院的奶油粉色软糖大理石底纹，柔和的草莓粉与奶油白斜向条纹，撒着细小的彩色糖针与淡金色糖霜斑点，光泽柔和，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高级手绘质感 3D 消除游戏贴图，无文字。",
+      "seed": 3501,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/textures/tex-match3-3d-candy.jpg",
+          "bytes": 110083,
+          "sha256": "2209e0a68d98a2f07e8c49f1051cd246497272218403d2aaf078600afdfe4c7f",
+          "label": "tex-match3-3d-candy"
+        }
+      ],
+      "durationMs": 4207,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-match3-3d-candy · 1024×1024 · 服务端 4146 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json · 母版出图（apps/match3-3d/public/assets/textures/tex-match3-3d-candy.png）未入库，此处指向由母版派生的发布文件：tex-match3-3d-candy",
+      "evidence": [
+        "engines/3d/assets-src/match3-3d/comfy/jobs/tex-match3-3d-candy.json",
+        "engines/3d/assets-src/match3-3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:comfy:tex-match3-3d-ice",
+      "stage": "texture",
+      "title": "三消棋盘冰霜工坊托盘底纹（同时嵌入 tray-ice.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：冰霜工坊的浅冰蓝磨砂水晶底纹，冰蓝与奶白交融的细腻冰裂纹理，点缀极小的雪花晶片与银白糖霜颗粒，清冷通透，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高级 3D 消除游戏贴图，无文字。",
+      "seed": 3502,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/textures/tex-match3-3d-ice.jpg",
+          "bytes": 269517,
+          "sha256": "b7d41ffdb984166ae5af188bcbdc55a76d02e17e082b05fb309e8d2b390bb3dd",
+          "label": "tex-match3-3d-ice"
+        }
+      ],
+      "durationMs": 4199,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-match3-3d-ice · 1024×1024 · 服务端 4140 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json · 母版出图（apps/match3-3d/public/assets/textures/tex-match3-3d-ice.png）未入库，此处指向由母版派生的发布文件：tex-match3-3d-ice",
+      "evidence": [
+        "engines/3d/assets-src/match3-3d/comfy/jobs/tex-match3-3d-ice.json",
+        "engines/3d/assets-src/match3-3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:comfy:tex-match3-3d-night",
+      "stage": "texture",
+      "title": "三消棋盘星夜甜品台托盘底纹（同时嵌入 tray-night.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：星夜甜品台的深靛紫星空釉面底纹，深蓝紫渐变中悬浮着淡粉与金色星云，细小的金色星点与流星划痕若隐若现，像抛光的夜空珐琅，平面正交俯视，光照均匀，四边可无缝拼接，高级 3D 消除游戏贴图，无文字。",
+      "seed": 3503,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/textures/tex-match3-3d-night.jpg",
+          "bytes": 215938,
+          "sha256": "4179f43bf10f8cec5267529413dfbe49c92b84adfe07149fe5c58869459508bd",
+          "label": "tex-match3-3d-night"
+        }
+      ],
+      "durationMs": 4191,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-match3-3d-night · 1024×1024 · 服务端 4131 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json · 母版出图（apps/match3-3d/public/assets/textures/tex-match3-3d-night.png）未入库，此处指向由母版派生的发布文件：tex-match3-3d-night",
+      "evidence": [
+        "engines/3d/assets-src/match3-3d/comfy/jobs/tex-match3-3d-night.json",
+        "engines/3d/assets-src/match3-3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版（process_comfy.py 派生 4 个尺寸）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标，居中构图：三颗圆润闪亮的 3D 糖果宝石——红色八边形红宝石、绿色六边形祖母绿、蓝色五边形蓝宝石，呈品字形悬浮叠放，宝石带精致的切面、金色细边和果冻般的高光，背景是柔和的粉紫到天蓝渐变与细小星光，干净无文字，高级 3D 休闲消除游戏图标，纯白外底尽量少。",
+      "seed": 3511,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/match3-3d/comfy/selected/icon-master.png",
+          "bytes": 799900,
+          "sha256": "1079788b1fa08bff76ae7616e54ba3a9089458de06e31cb1efeca3bb854f505f"
+        }
+      ],
+      "durationMs": 88297,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 88218 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json",
+      "evidence": [
+        "engines/3d/assets-src/match3-3d/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/match3-3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "竖屏启动屏（导出 WebP 1170×2532）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖版手机游戏启动屏插画：梦幻的糖果宝石工坊，画面下方是粉紫色果冻般的棋盘台面，上面散落着红宝石、绿祖母绿、蓝宝石、紫水晶、黄水晶、橙琥珀六种圆润可爱的 3D 糖果宝石，周围飘浮着金色星点与彩虹糖霜，画面上方留出大片干净的深紫到粉色渐变夜空与柔光，无文字，高级 3D 休闲消除游戏启动页，竖构图。",
+      "seed": 3521,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/match3-3d/comfy/selected/splash-portrait.png",
+          "bytes": 1205848,
+          "sha256": "a852227f8a2533e090c54bde80a6a66ead6bde777c44e7e0712d70df0f6b5c0a"
+        }
+      ],
+      "durationMs": 89679,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 768×1664 · 服务端 89593 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json",
+      "evidence": [
+        "engines/3d/assets-src/match3-3d/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/match3-3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "横屏启动屏（导出 WebP 2532×1170）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横版手机游戏启动屏插画：梦幻的糖果宝石工坊，画面中央偏下是粉紫色果冻般的棋盘台面，上面整齐散落着红宝石、绿祖母绿、蓝宝石、紫水晶、黄水晶、橙琥珀六种圆润可爱的 3D 糖果宝石，周围飘浮金色星点与彩虹糖霜，左右两侧留出干净的深紫到粉色渐变夜空与柔光，无文字，高级 3D 休闲消除游戏启动页，横构图。",
+      "seed": 3522,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/match3-3d/comfy/selected/splash-landscape.png",
+          "bytes": 1238907,
+          "sha256": "2c8ca90b70213c3eccb8a40c8f2d0908965ffb2c9fa656b4479e538872f38da4"
+        }
+      ],
+      "durationMs": 72896,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1664×768 · 服务端 72819 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json",
+      "evidence": [
+        "engines/3d/assets-src/match3-3d/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/match3-3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 9 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/textures/tex-match3-3d-candy.jpg",
+          "bytes": 110083,
+          "sha256": "2209e0a68d98a2f07e8c49f1051cd246497272218403d2aaf078600afdfe4c7f",
+          "label": "tex-match3-3d-candy"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/textures/tex-match3-3d-ice.jpg",
+          "bytes": 269517,
+          "sha256": "b7d41ffdb984166ae5af188bcbdc55a76d02e17e082b05fb309e8d2b390bb3dd",
+          "label": "tex-match3-3d-ice"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/textures/tex-match3-3d-night.jpg",
+          "bytes": 215938,
+          "sha256": "4179f43bf10f8cec5267529413dfbe49c92b84adfe07149fe5c58869459508bd",
+          "label": "tex-match3-3d-night"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 70600,
+          "sha256": "d369f70407ec1c793ff97e1ab3416142f24961eeacc6d922c021a452d87b63e2",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 71710,
+          "sha256": "ddf827ece061d2d7d1865a6b1db43605e10c589df5d05c45936fb5e91d561e30",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/icons/icon-512.png",
+          "bytes": 314573,
+          "sha256": "814a58cc99eeb941373ddb5220561dd8bae4bd1b2ceadf8d7ae7e6696d52c86f",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/icons/icon-192.png",
+          "bytes": 56321,
+          "sha256": "b8034fca5e07edaceff615372804290975ca1e3ffc22294bf13937a5ea91f900",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/icons/icon-maskable-512.png",
+          "bytes": 190255,
+          "sha256": "7e94e4c0317eb1a9e1fbed91030038fb2b7b41e5c3dc4ec446c74e289501f5d7",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/icons/apple-touch-icon.png",
+          "bytes": 43545,
+          "sha256": "4413f29eab853109c88655b614875a88ff058b7e95ea1b4f172fb438bb5dfa5c",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:bgm:bgm-candy",
+      "stage": "audio",
+      "title": "BGM · bgm-candy",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Playful candy pop puzzle music, bubbly marimba, bright plucks, bouncy bass, light claps and shaker, sweet cheerful melody, colorful glossy production, seamless loop.",
+      "seed": 2026123133,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/bgm/bgm-candy.mp3",
+          "bytes": 1161409,
+          "sha256": "b95ebdd907faf09c8fcdac10fc0cef60ed50846d59e47956f660713e11b14d4a",
+          "label": "bgm-candy"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "116 BPM · C major · 母带 58s 无缝循环 · -16.41 LUFS · TP -4.7 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:19.611Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:bgm:bgm-ice",
+      "stage": "audio",
+      "title": "BGM · bgm-ice",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Sparkling ice puzzle music, glass bells, soft airy pads, light plucks, gentle shuffle groove, frosty magical cheerful mood, clear shimmering stereo mix, seamless loop.",
+      "seed": 2026123134,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/bgm/bgm-ice.mp3",
+          "bytes": 1161407,
+          "sha256": "c1235441b86566b848cdfafb4b1a9b3d97fc63289efe8a8f0714cd3cb5217b7a",
+          "label": "bgm-ice"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "104 BPM · F major · 母带 58s 无缝循环 · -16.43 LUFS · TP -4.07 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:22.679Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:bgm:bgm-night",
+      "stage": "audio",
+      "title": "BGM · bgm-night",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Calm night puzzle music, warm electric piano chords, music-box melody, soft bass, sparse percussion, cozy dreamy starlight mood, clean intimate mix, seamless loop.",
+      "seed": 2026123135,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/bgm/bgm-night.mp3",
+          "bytes": 1161409,
+          "sha256": "83bcbd45c3fd258d682b2188aeb86b9a9b0fcab0b916ff35fb5724e1670d1659",
+          "label": "bgm-night"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "88 BPM · A minor · 母带 58s 无缝循环 · -16.37 LUFS · TP -1.78 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:26.530Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（21 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/select.mp3",
+          "bytes": 15089,
+          "sha256": "56781638a9e82ef9349a07c63f235f7d01a2748c29b0ab6b4af38631c13213db",
+          "label": "sfx-select"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/swap.mp3",
+          "bytes": 3804,
+          "sha256": "31ee9f3a419fdcc044f00a3a48520f82692bc98b3798078ace542b26c701fe1b",
+          "label": "sfx-swap"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/invalid.mp3",
+          "bytes": 5058,
+          "sha256": "55a89bb7dcb4dfb890cd74b5a2ebbbad9ffec58cb59604b2c8af0b97bab67058",
+          "label": "sfx-invalid"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/match.mp3",
+          "bytes": 15925,
+          "sha256": "0258ef8f7ec0f3a85a2b69858efefa8d30b43a36604d18935ea4ecd1ebddd68d",
+          "label": "sfx-match"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/matchBig.mp3",
+          "bytes": 18015,
+          "sha256": "92e7cd8f749e85fc463007f992da6395ee44e05b8287b2858cb9bd02f53efb74",
+          "label": "sfx-matchBig"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/specialLine.mp3",
+          "bytes": 15925,
+          "sha256": "d2afc1ba964e31dd5546f8f8ad155758db8774b56fe32fa74669dec857029052",
+          "label": "sfx-specialLine"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/specialBomb.mp3",
+          "bytes": 12163,
+          "sha256": "1410b3bfc7aa9f73155ca07ae8dda259ab0f13efe9f92c195d1d9f0067b30ec7",
+          "label": "sfx-specialBomb"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/specialRainbow.mp3",
+          "bytes": 20523,
+          "sha256": "7221fe6c84f7dcc6149af78af2dd35a7d9206535911f3cfdbceb8d6a43e709f0",
+          "label": "sfx-specialRainbow"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/shuffle.mp3",
+          "bytes": 18433,
+          "sha256": "86827ec0f0bc554f3695a454648a2258138d1c0570982592cce630ea613f210c",
+          "label": "sfx-shuffle"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/hint.mp3",
+          "bytes": 15507,
+          "sha256": "3f7cea7c976e2b7395f9d19d0018c1d7d376c5b1067b88b7b3c6cbc54bf6470f",
+          "label": "sfx-hint"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/click.mp3",
+          "bytes": 2132,
+          "sha256": "9e1cb5a98f6ef363427b5436d7f46de4acbeb6250978772758b450984495d358",
+          "label": "sfx-click"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/confirm.mp3",
+          "bytes": 15925,
+          "sha256": "1056904a1740bb21d78fa9b8d1caa34bf3fb8e6715a211d2e6ab83f6c54e731f",
+          "label": "sfx-confirm"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/back.mp3",
+          "bytes": 16343,
+          "sha256": "574c2e218020f97469b845e550765aad84da430f2006d3e9daa62bc3ed42deae",
+          "label": "sfx-back"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/countdown.mp3",
+          "bytes": 3804,
+          "sha256": "30018c67ef36e64b25c6f49183020aac94c4cc3ab954254f1c9a3a7457656b89",
+          "label": "sfx-countdown"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/go.mp3",
+          "bytes": 16761,
+          "sha256": "0027b9b155f3e879226023539dad3216542198cf50089d55b9bb9e90d1f7d1b2",
+          "label": "sfx-go"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/levelClear.mp3",
+          "bytes": 26792,
+          "sha256": "c44d1458552309fb844759e2110af8f430de0716e7d3e1cca247797f8cbd5271",
+          "label": "sfx-levelClear"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/levelFail.mp3",
+          "bytes": 24284,
+          "sha256": "ba5628cf707bd2eff7616e3838c9ddb9c7a9b7df0af8b115ecee2942fe5053be",
+          "label": "sfx-levelFail"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/timeout.mp3",
+          "bytes": 20941,
+          "sha256": "fc7bb63a9aec2f2cc1a861c742e0491a8cace8e8f35809649b4d7ab8e1e111f4",
+          "label": "sfx-timeout"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/pause.mp3",
+          "bytes": 16343,
+          "sha256": "bc6c814ffabbee1962a340a51b9ed5ea5002b7de4bfbc57411938f80d91603c3",
+          "label": "sfx-pause"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/newRecord.mp3",
+          "bytes": 23448,
+          "sha256": "bbfc24d2effe3f3df12a456dd4db8cd008963da122fc6179cbfdd1ddb51aac51",
+          "label": "sfx-newRecord"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/audio/sfx/worldShift.mp3",
+          "bytes": 19687,
+          "sha256": "7aa18d8d4d1d5fc8629a4f6879c9e054cbf293bea53db7950084b319c4db354e",
+          "label": "sfx-worldShift"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/match3-3d/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/match3-3d/audio/sfx-manifest.json"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/match3-3d/package.json",
+          "bytes": 318,
+          "sha256": "9e6791d4a5f41e3a75b6fe20a201e5f58e695cd3160bb1fcb4de869a6c59ee80"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/index.html",
+          "bytes": 4142,
+          "sha256": "366d487fb7a288f5fe1ef4aff2f67dac41e4f30eb40a2e63bf11fb4c27a6f035"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "39980ddff058759d050183263eea38a6526e439dc81a4d211962a14f5aaa4482"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/src/audio.ts",
+          "bytes": 3306,
+          "sha256": "4722b8cc522857757e7b99bf5666994f1c1ee914030850ae71f79d70277ce96e"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/src/i18n.ts",
+          "bytes": 9697,
+          "sha256": "ce7033e754744214bbd91fbb42e06ef97d8829847e9a3e6c84912cd2de3e4691"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/src/main.ts",
+          "bytes": 46496,
+          "sha256": "c083d19e746bb5aa4b11ad462712b597a510a96c4188fff8004c093ae5d01ad9"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/src/options.ts",
+          "bytes": 8603,
+          "sha256": "7881ff7f745a300e8e3a0f2f1cf8294ec463180fe4f03478c8a52be549806c74"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/src/scene.ts",
+          "bytes": 31976,
+          "sha256": "c9240dd8c792cf67e367427c5341e26a1129d6cf9a7feb595c1d90c4bc924300"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/src/style.css",
+          "bytes": 39118,
+          "sha256": "48c5d7a5268aef6d511c60e25587a7404c490c8d76dcbc272764af516965de8e"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/src/ui.ts",
+          "bytes": 24168,
+          "sha256": "62d1c55d72511eb7e4b5e51d513935b4e1910f6edcb717b34fac341ed8487110"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/match3-3d-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/match3-3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/match3-3d/manifest.json",
+          "bytes": 5364,
+          "sha256": "fca16572fd00f165a46a0fa74b4232cec02e2567de11634472ca99e5367e6494"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/match3-3d/app.js",
+          "bytes": 1164014,
+          "sha256": "3cbe3d1afe1be335628aa8f0ca5de9c68987ae9010dfa3c89ab626a76707cf49"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/match3-3d/app.css",
+          "bytes": 28233,
+          "sha256": "58144927a95e8745219f4d162d2f7135ab79e6106edb7b166a171f892cba84d9"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/dist/index.html",
+          "bytes": 4321,
+          "sha256": "b32cb19ae0f493eb7902b39b085a8d307b4c306411810822298ad17f8caf2515"
+        }
+      ],
+      "durationMs": 753,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:53.851Z · dist 63 文件 / 9.50 MB · app.js 1,164,014 B · app.css 28,233 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/match3-3d/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/match3-3d/match3-3d-1.1.0-single.html",
+          "bytes": 9311772,
+          "sha256": "35de7f950a6c9e64e12e65b527f388afb1d8f552667c3c012c27f02b265e74a3"
+        },
+        {
+          "path": "engines/3d/examples/match3-3d/match3-3d-1.1.0-web.zip",
+          "bytes": 6998327,
+          "sha256": "c148d5b7848b8c03e8e3fdd76f7bdcb5dc3bdb74d43abbdf581b18ddffd76c72"
+        }
+      ],
+      "durationMs": 1292,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 8.88 MB（软 15 / 硬 20 MB）· 内联 46 文件（16 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 1037 ms / 首屏 1016 ms） · Web ZIP 65 条目",
+      "evidence": [
+        "engines/3d/examples/match3-3d/match3-3d-1.1.0-single.json",
+        "engines/3d/examples/match3-3d/match3-3d-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:match3-3d:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头缓慢俯拍环绕，粉紫色托盘上的红蓝绿紫宝石与星星宝石闪烁微光，光晕在宝石切面流动，星尘缓缓飘落，柔和霓虹灯光呼吸变化，画面稳定连贯，无文字",
+      "seed": 20261237,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 71710,
+          "sha256": "ddf827ece061d2d7d1865a6b1db43605e10c589df5d05c45936fb5e91d561e30",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/video/intro.mp4",
+          "bytes": 517761,
+          "sha256": "d1235b86577c2c300b4ccc4ac9aee201a8c741433249cb1f265611e1c5c98b6e",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/video/intro-master.mp4",
+          "bytes": 1023655,
+          "sha256": "12d01cd805174c521e9baff53b1519f637b778877b03700a3c65e20556dd8e81",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/video/outro.mp4",
+          "bytes": 545661,
+          "sha256": "6c9b7aebba0bbcafd9e2e27dd98be422f27ede8516c7581f88ae8d3214f59452",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/match3-3d/public/assets/video/transition.mp4",
+          "bytes": 1110226,
+          "sha256": "4a9c14cead47319fa143fd943014a89e794b9ba7da6fc83942db6a55cfd35c71",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1678924,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 0.49 MB · SSIM 0.936 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.062s · 0.98 MB · SSIM 0.951 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 0.52 MB · SSIM 0.938 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.06 MB · SSIM 0.939 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/match3-3d/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/match3-3d-intro-fast-20261231T073329.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/match3-3d-strip.jpg",
+        "engines/3d/apps/match3-3d/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/match3-3d-intro-master-20261231T102948.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/match3-3d-master-strip.jpg",
+        "engines/3d/apps/match3-3d/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/match3-3d-outro-fast-20261231T152003.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/match3-3d-outro-strip.jpg",
+        "engines/3d/apps/match3-3d/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/match3-3d-transition-fast-20261231T162610.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/match3-3d-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.936（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.062s · 首帧 SSIM 0.951（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.938（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.939（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "19/19 项通过 · app v0.17.1 · 载入 627 ms",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-match3-3d-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "11/11 项通过 · app v0.11.0",
+      "date": "2026-12-28",
+      "evidence": "engines/3d/docs/probes/2026-12-28-match3-3d-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 23/23 · 矩阵 1/1 · safe-area 3/3 · 3d 4/4 · app-feel 14/14 · 运行时 1/1",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-match3-3d-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 0 · 待补 0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-match3-3d-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 1037 ms / 首屏 1016 ms · 内联 46 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/match3-3d/match3-3d-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 396 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-match3-3d/test/kernel-match3-3d.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/match3-3d/assets.manifest.json",
+      "role": "manifest",
+      "note": "55 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/match3-3d/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/match3-3d/match3-3d-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-match3-3d/test/kernel-match3-3d.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/match3-3d/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/match3-3d/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "6 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/match3-3d/comfy/jobs/tex-match3-3d-candy.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/match3-3d/comfy/jobs/tex-match3-3d-ice.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/match3-3d/comfy/jobs/tex-match3-3d-night.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/match3-3d/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/match3-3d/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/match3-3d/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/assets-src/match3-3d/audio/sfx-manifest.json",
+      "role": "manifest"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/match3-3d/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 63 文件"
+    },
+    {
+      "path": "engines/3d/examples/match3-3d/match3-3d-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 65 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-match3-3d-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-28-match3-3d-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-match3-3d-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-match3-3d-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

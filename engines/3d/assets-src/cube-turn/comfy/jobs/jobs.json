@@ -1,0 +1,139 @@
+{
+  "note": "cube-turn（方块转面 / Cube Turn）ComfyUI 出图任务清单。模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，Apache-2.0 等宽松许可，输出无使用限制（见 docs/data/model-licenses.csv approved）。",
+  "workflow": "assets-src/cube-turn/comfy/workflows/z-image-cube-turn.json",
+  "jobs": [
+    {
+      "id": "tex-cube-gold",
+      "ok": true,
+      "out": "apps/cube-turn/public/assets/textures/tex-cube-gold.png",
+      "seed": 4901,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/cube-turn/comfy/workflows/z-image-cube-turn.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "金主题展台 / 装饰贴图（app 加载为金色拉丝浮雕贴图）",
+      "bytes": 1405412,
+      "wallMs": 11475,
+      "completedAt": "2026-12-28T23:31:17.418Z",
+      "serverRunMs": 11286
+    },
+    {
+      "id": "tex-cube-wood",
+      "ok": true,
+      "out": "apps/cube-turn/public/assets/textures/tex-cube-wood.png",
+      "seed": 4902,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/cube-turn/comfy/workflows/z-image-cube-turn.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "木主题展台 / 装饰贴图（app 加载为胡桃木纹贴图）",
+      "bytes": 1295486,
+      "wallMs": 14636,
+      "completedAt": "2026-12-28T23:31:32.055Z",
+      "serverRunMs": 14373
+    },
+    {
+      "id": "tex-cube-crystal",
+      "ok": true,
+      "out": "apps/cube-turn/public/assets/textures/tex-cube-crystal.png",
+      "seed": 4903,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/cube-turn/comfy/workflows/z-image-cube-turn.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "水晶主题展台 / 水晶簇贴图（app 加载为冰蓝水晶切面贴图）",
+      "bytes": 1649902,
+      "wallMs": 14630,
+      "completedAt": "2026-12-28T23:31:46.686Z",
+      "serverRunMs": 14435
+    },
+    {
+      "id": "tex-cube-sticker",
+      "ok": true,
+      "out": "apps/cube-turn/public/assets/textures/tex-cube-sticker.png",
+      "seed": 4904,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/cube-turn/comfy/workflows/z-image-cube-turn.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "方块贴纸表面纹理（app 乘色到六色贴纸上，提供细腻斜纹磨砂质感）",
+      "bytes": 1281834,
+      "wallMs": 14717,
+      "completedAt": "2026-12-28T23:32:01.404Z",
+      "serverRunMs": 14468
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "assets-src/cube-turn/comfy/selected/icon-master.png",
+      "seed": 4911,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/cube-turn/comfy/workflows/z-image-cube-turn.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母图（Pillow 裁剪派生 512/192/180/maskable）",
+      "bytes": 973935,
+      "wallMs": 4270,
+      "completedAt": "2026-12-28T13:14:07.375Z",
+      "serverRunMs": 4096
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "assets-src/cube-turn/comfy/selected/splash-portrait.png",
+      "seed": 4912,
+      "width": 768,
+      "height": 1664,
+      "workflow": "assets-src/cube-turn/comfy/workflows/z-image-cube-turn.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "竖版启动屏母图（Pillow 缩放到 1170×2532 WebP）",
+      "bytes": 1206917,
+      "wallMs": 5293,
+      "completedAt": "2026-12-28T13:14:12.670Z",
+      "serverRunMs": 5129
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "assets-src/cube-turn/comfy/selected/splash-landscape.png",
+      "seed": 4913,
+      "width": 1664,
+      "height": 768,
+      "workflow": "assets-src/cube-turn/comfy/workflows/z-image-cube-turn.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "横版启动屏母图（Pillow 缩放到 2532×1170 WebP）",
+      "bytes": 1324862,
+      "wallMs": 5293,
+      "completedAt": "2026-12-28T13:14:17.963Z",
+      "serverRunMs": 5122
+    }
+  ]
+}

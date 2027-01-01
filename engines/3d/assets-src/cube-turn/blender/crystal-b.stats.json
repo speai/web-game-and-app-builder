@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\blender\\crystal-b.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\cube-turn\\public\\assets\\models\\crystal-b.glb",
+  "bytes": 331496,
+  "elapsedMs": 352.3,
+  "scene": "ct_crystal-b",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "CrystalB",
+      "vertices": 120,
+      "triangles": 200,
+      "materials": [
+        "CrystalFacet",
+        "IceDeep",
+        "IceBright"
+      ]
+    }
+  ],
+  "totalVertices": 120,
+  "totalTriangles": 200,
+  "materials": [
+    "CrystalFacet",
+    "IceBright",
+    "IceDeep"
+  ],
+  "images": [
+    "tex-cube-crystal-normal.jpg",
+    "tex-cube-crystal.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

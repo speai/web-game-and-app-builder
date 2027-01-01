@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "57a624ff-2400-4fed-b970-587823491439",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3522,
+  "promptText": "横版手机游戏启动屏插画：梦幻的糖果宝石工坊，画面中央偏下是粉紫色果冻般的棋盘台面，上面整齐散落着红宝石、绿祖母绿、蓝宝石、紫水晶、黄水晶、橙琥珀六种圆润可爱的 3D 糖果宝石，周围飘浮金色星点与彩虹糖霜，左右两侧留出干净的深紫到粉色渐变夜空与柔光，无文字，高级 3D 休闲消除游戏启动页，横构图。",
+  "overrides": {
+    "5": {
+      "text": "横版手机游戏启动屏插画：梦幻的糖果宝石工坊，画面中央偏下是粉紫色果冻般的棋盘台面，上面整齐散落着红宝石、绿祖母绿、蓝宝石、紫水晶、黄水晶、橙琥珀六种圆润可爱的 3D 糖果宝石，周围飘浮金色星点与彩虹糖霜，左右两侧留出干净的深紫到粉色渐变夜空与柔光，无文字，高级 3D 休闲消除游戏启动页，横构图。"
+    },
+    "7": {
+      "width": 1664,
+      "height": 768
+    },
+    "8": {
+      "seed": 3522
+    },
+    "10": {
+      "filename_prefix": "games3d/match3-3d/splash-landscape"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-landscape_00001_.png",
+    "subfolder": "games3d\\match3-3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\selected\\splash-landscape.png",
+  "bytes": 1238907,
+  "queueWaitAndRunMs": 72764,
+  "polls": 72,
+  "totalMs": 72819,
+  "wallMs": 72896,
+  "statsFile": null
+}

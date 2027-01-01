@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\blender\\gem-orange.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\match3-3d\\public\\assets\\models\\gem-orange.glb",
+  "bytes": 23912,
+  "elapsedMs": 336.4,
+  "scene": "m3_gem-orange",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "GemMesh",
+      "vertices": 232,
+      "triangles": 456,
+      "materials": [
+        "AmberOrangeBody",
+        "AmberOrangeCore",
+        "AmberOrangeGold"
+      ]
+    }
+  ],
+  "totalVertices": 232,
+  "totalTriangles": 456,
+  "materials": [
+    "AmberOrangeBody",
+    "AmberOrangeCore",
+    "AmberOrangeGold"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

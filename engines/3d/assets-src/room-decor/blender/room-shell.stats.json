@@ -1,0 +1,269 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\room-shell.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\room-shell.glb",
+  "bytes": 179272,
+  "elapsedMs": 399.0,
+  "scene": "Scene",
+  "objectCount": 29,
+  "objectsByType": {
+    "MESH": 29
+  },
+  "meshes": [
+    {
+      "name": "Floor",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RoomFloor"
+      ]
+    },
+    {
+      "name": "BackWall",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RoomBackWall"
+      ]
+    },
+    {
+      "name": "LeftWall",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RoomLeftWall"
+      ]
+    },
+    {
+      "name": "BackBaseboard",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RoomTrim"
+      ]
+    },
+    {
+      "name": "LeftBaseboard",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RoomTrim"
+      ]
+    },
+    {
+      "name": "BackCrown",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RoomTrim"
+      ]
+    },
+    {
+      "name": "LeftCrown",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RoomTrim"
+      ]
+    },
+    {
+      "name": "CornerPost",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RoomTrim"
+      ]
+    },
+    {
+      "name": "RightEdgePost",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RoomTrim"
+      ]
+    },
+    {
+      "name": "WindowGlass",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "WindowGlass"
+      ]
+    },
+    {
+      "name": "WindowFrameTop",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RoomTrim"
+      ]
+    },
+    {
+      "name": "WindowFrameBottom",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RoomTrim"
+      ]
+    },
+    {
+      "name": "WindowFrameA",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RoomTrim"
+      ]
+    },
+    {
+      "name": "WindowFrameB",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RoomTrim"
+      ]
+    },
+    {
+      "name": "WindowMullionV",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RoomTrim"
+      ]
+    },
+    {
+      "name": "WindowMullionH",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RoomTrim"
+      ]
+    },
+    {
+      "name": "WindowSill",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RoomTrim"
+      ]
+    },
+    {
+      "name": "CurtainRod",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "CurtainFinialA",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "CurtainFinialB",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "CurtainPanelL",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Curtain"
+      ]
+    },
+    {
+      "name": "CurtainPleatL0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Curtain"
+      ]
+    },
+    {
+      "name": "CurtainPleatL1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Curtain"
+      ]
+    },
+    {
+      "name": "CurtainPleatL2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Curtain"
+      ]
+    },
+    {
+      "name": "CurtainPanelR",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Curtain"
+      ]
+    },
+    {
+      "name": "CurtainPleatR0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Curtain"
+      ]
+    },
+    {
+      "name": "CurtainPleatR1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Curtain"
+      ]
+    },
+    {
+      "name": "CurtainPleatR2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Curtain"
+      ]
+    },
+    {
+      "name": "WindowBloom",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "WindowHalo"
+      ]
+    }
+  ],
+  "totalVertices": 1364,
+  "totalTriangles": 2612,
+  "materials": [
+    "Curtain",
+    "Metal",
+    "RoomBackWall",
+    "RoomFloor",
+    "RoomLeftWall",
+    "RoomTrim",
+    "WindowGlass",
+    "WindowHalo"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\comfy\\workflows\\z-image-cube-turn.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "6ac3f9ff-ffc1-4d18-a95b-d5d4e4c9b470",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 4912,
+  "promptText": "竖版手机游戏启动屏插画：深蓝紫星幕下的巨大 3D 立体魔方，居中悬浮，方块有精致倒角，贴纸为白黄绿蓝红橙色，金色展台微光与星尘粒子环绕，水晶与金属质感交错，画面下方留出暗色渐变空间，电影级布光，高完成度，无文字。",
+  "overrides": {
+    "5": {
+      "text": "竖版手机游戏启动屏插画：深蓝紫星幕下的巨大 3D 立体魔方，居中悬浮，方块有精致倒角，贴纸为白黄绿蓝红橙色，金色展台微光与星尘粒子环绕，水晶与金属质感交错，画面下方留出暗色渐变空间，电影级布光，高完成度，无文字。"
+    },
+    "7": {
+      "width": 768,
+      "height": 1664
+    },
+    "8": {
+      "seed": 4912
+    },
+    "10": {
+      "filename_prefix": "games3d/cube-turn/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "games3d\\cube-turn",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\comfy\\selected\\splash-portrait.png",
+  "bytes": 1206917,
+  "queueWaitAndRunMs": 5129,
+  "polls": 6,
+  "totalMs": 5174,
+  "wallMs": 5236,
+  "statsFile": null
+}

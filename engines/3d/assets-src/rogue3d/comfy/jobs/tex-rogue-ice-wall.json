@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "b0f7f04b-5a3c-4101-838d-fd76a487d345",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 20341,
+  "promptText": "可无缝平铺游戏纹理：霜冻冰窖的冰晶砖墙，深蓝与青白色半透明冰砖交错砌成，砖面内封着细碎冰裂纹与发光霜花，冷青色内透微光，正视平面构图，四方连续无缝，高细节，无文字。",
+  "overrides": {
+    "5": {
+      "text": "可无缝平铺游戏纹理：霜冻冰窖的冰晶砖墙，深蓝与青白色半透明冰砖交错砌成，砖面内封着细碎冰裂纹与发光霜花，冷青色内透微光，正视平面构图，四方连续无缝，高细节，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 20341
+    },
+    "10": {
+      "filename_prefix": "rogue3d/ice-wall"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "ice-wall_00001_.png",
+    "subfolder": "rogue3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\textures\\tex-rogue-ice-wall.png",
+  "bytes": 2143117,
+  "queueWaitAndRunMs": 4106,
+  "polls": 5,
+  "totalMs": 4148,
+  "wallMs": 4212,
+  "statsFile": null
+}

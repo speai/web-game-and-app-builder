@@ -1,0 +1,114 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\bench-window.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\bench-window.glb",
+  "bytes": 79472,
+  "elapsedMs": 368.0,
+  "scene": "Scene",
+  "objectCount": 10,
+  "objectsByType": {
+    "MESH": 10
+  },
+  "meshes": [
+    {
+      "name": "BenchTop",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Cushion",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "LegA-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "LegB-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Pillow-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Fabric"
+      ]
+    },
+    {
+      "name": "LegA1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "LegB1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Pillow1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "BookSage"
+      ]
+    },
+    {
+      "name": "LowerShelf",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Basket",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ThrowSage"
+      ]
+    }
+  ],
+  "totalVertices": 560,
+  "totalTriangles": 1080,
+  "materials": [
+    "BookSage",
+    "Fabric",
+    "Palette",
+    "ThrowSage",
+    "Wood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

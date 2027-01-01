@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "0039bcce-0804-42e0-b4c0-09d66fdecfd1",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6121,
+  "promptText": "竖屏手机游戏主视觉插画：三座漂浮在云海之上的奇幻微缩沙盘岛屿纵向层叠——上方是阳光明媚的翠绿草原浮岛，岛上有蓝水晶箭塔与蜿蜒石板路；中间是飘雪的冰峰浮岛与冰晶魔法塔；下方是熔岩流淌的火山浮岛与烈焰炮台；圆滚滚的卡通史莱姆、举盾卫士与幼狼沿路进攻，魔法光芒与飞弹划出弧线；顶部留出大面积干净蓝天渐变用于标题，电影级 3D 卡通渲染，体积光，高细节，史诗塔防氛围，无文字。",
+  "overrides": {
+    "5": {
+      "text": "竖屏手机游戏主视觉插画：三座漂浮在云海之上的奇幻微缩沙盘岛屿纵向层叠——上方是阳光明媚的翠绿草原浮岛，岛上有蓝水晶箭塔与蜿蜒石板路；中间是飘雪的冰峰浮岛与冰晶魔法塔；下方是熔岩流淌的火山浮岛与烈焰炮台；圆滚滚的卡通史莱姆、举盾卫士与幼狼沿路进攻，魔法光芒与飞弹划出弧线；顶部留出大面积干净蓝天渐变用于标题，电影级 3D 卡通渲染，体积光，高细节，史诗塔防氛围，无文字。"
+    },
+    "7": {
+      "width": 768,
+      "height": 1664
+    },
+    "8": {
+      "seed": 6121
+    },
+    "10": {
+      "filename_prefix": "games3d/td3d/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "games3d\\td3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\selected\\splash-portrait.png",
+  "bytes": 1814229,
+  "queueWaitAndRunMs": 5372,
+  "polls": 6,
+  "totalMs": 5450,
+  "wallMs": 5513,
+  "statsFile": null
+}

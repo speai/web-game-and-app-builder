@@ -1,0 +1,120 @@
+{
+  "note": "match3-3d（立体三消）ComfyUI 出图任务清单。模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，Apache-2.0 等宽松许可，输出无使用限制（见 docs/data/model-licenses.csv approved）。",
+  "workflow": "assets-src/match3-3d/comfy/workflows/z-image-match3-3d.json",
+  "jobs": [
+    {
+      "id": "tex-match3-3d-candy",
+      "ok": true,
+      "out": "apps/match3-3d/public/assets/textures/tex-match3-3d-candy.png",
+      "seed": 3501,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/match3-3d/comfy/workflows/z-image-match3-3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "三消棋盘糖果庭院托盘底纹（同时嵌入 tray-candy.glb）",
+      "bytes": 1066512,
+      "wallMs": 4266,
+      "completedAt": "2026-12-29T00:38:52.147Z",
+      "serverRunMs": 4089
+    },
+    {
+      "id": "tex-match3-3d-ice",
+      "ok": true,
+      "out": "apps/match3-3d/public/assets/textures/tex-match3-3d-ice.png",
+      "seed": 3502,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/match3-3d/comfy/workflows/z-image-match3-3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "三消棋盘冰霜工坊托盘底纹（同时嵌入 tray-ice.glb）",
+      "bytes": 1844818,
+      "wallMs": 4257,
+      "completedAt": "2026-12-29T00:38:56.406Z",
+      "serverRunMs": 4091
+    },
+    {
+      "id": "tex-match3-3d-night",
+      "ok": true,
+      "out": "apps/match3-3d/public/assets/textures/tex-match3-3d-night.png",
+      "seed": 3503,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/match3-3d/comfy/workflows/z-image-match3-3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "三消棋盘星夜甜品台托盘底纹（同时嵌入 tray-night.glb）",
+      "bytes": 1344919,
+      "wallMs": 4248,
+      "completedAt": "2026-12-29T00:39:00.655Z",
+      "serverRunMs": 4074
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "assets-src/match3-3d/comfy/selected/icon-master.png",
+      "seed": 3511,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/match3-3d/comfy/workflows/z-image-match3-3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母版（process_comfy.py 派生 4 个尺寸）",
+      "bytes": 799900,
+      "wallMs": 88363,
+      "completedAt": "2026-12-28T04:18:39.588Z",
+      "serverRunMs": 88155
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "assets-src/match3-3d/comfy/selected/splash-portrait.png",
+      "seed": 3521,
+      "width": 768,
+      "height": 1664,
+      "workflow": "assets-src/match3-3d/comfy/workflows/z-image-match3-3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "竖屏启动屏（导出 WebP 1170×2532）",
+      "bytes": 1205848,
+      "wallMs": 89748,
+      "completedAt": "2026-12-28T04:20:09.337Z",
+      "serverRunMs": 89548
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "assets-src/match3-3d/comfy/selected/splash-landscape.png",
+      "seed": 3522,
+      "width": 1664,
+      "height": 768,
+      "workflow": "assets-src/match3-3d/comfy/workflows/z-image-match3-3d.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "横屏启动屏（导出 WebP 2532×1170）",
+      "bytes": 1238907,
+      "wallMs": 72961,
+      "completedAt": "2026-12-28T04:21:37.262Z",
+      "serverRunMs": 72764
+    }
+  ]
+}

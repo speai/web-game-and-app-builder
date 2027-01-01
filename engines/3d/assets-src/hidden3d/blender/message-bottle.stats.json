@@ -1,0 +1,147 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\blender\\message-bottle.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\models\\message-bottle.glb",
+  "bytes": 88724,
+  "elapsedMs": 393.4,
+  "scene": "Scene",
+  "objectCount": 14,
+  "objectsByType": {
+    "MESH": 14
+  },
+  "meshes": [
+    {
+      "name": "Body",
+      "vertices": 44,
+      "triangles": 84,
+      "materials": [
+        "Glass"
+      ]
+    },
+    {
+      "name": "Shoulder",
+      "vertices": 44,
+      "triangles": 84,
+      "materials": [
+        "Glass"
+      ]
+    },
+    {
+      "name": "Neck",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "Glass"
+      ]
+    },
+    {
+      "name": "Lip",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "Glass"
+      ]
+    },
+    {
+      "name": "Cork",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "WoodLight"
+      ]
+    },
+    {
+      "name": "Paper",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "PaperBand",
+      "vertices": 84,
+      "triangles": 168,
+      "materials": [
+        "Red"
+      ]
+    },
+    {
+      "name": "Water",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowCyan"
+      ]
+    },
+    {
+      "name": "Bubble0",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowCyan"
+      ]
+    },
+    {
+      "name": "Bubble1",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowCyan"
+      ]
+    },
+    {
+      "name": "Bubble2",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowCyan"
+      ]
+    },
+    {
+      "name": "StandA",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "WoodDark"
+      ]
+    },
+    {
+      "name": "StandB",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "WoodDark"
+      ]
+    },
+    {
+      "name": "Glow",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowCyan"
+      ]
+    }
+  ],
+  "totalVertices": 1202,
+  "totalTriangles": 2356,
+  "materials": [
+    "Cream",
+    "Glass",
+    "GlowCyan",
+    "Red",
+    "WoodDark",
+    "WoodLight"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

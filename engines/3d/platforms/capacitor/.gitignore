@@ -1,0 +1,20 @@
+# 原生壳依赖与构建产物（独立子工程，不进根 workspace / 根 node_modules）
+node_modules/
+generated/
+# 由 native:prepare --copy 注入，或由 cap sync 复制出来的 Web 产物
+www/*
+!www/.gitkeep
+# cap add 之后由 CLI 生成的产物（不签名、不编译）
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+ios/App/App/public/
+ios/App/App/capacitor.config.json
+ios/App/Pods/
+ios/App/DerivedData/
+ios/App/App.xcworkspace/xcuserdata/
+ios/App/App.xcodeproj/xcuserdata/

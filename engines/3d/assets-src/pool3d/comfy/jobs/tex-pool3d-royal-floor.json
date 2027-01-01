@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "8e38ffa6-0ae6-4290-9f2e-bf9e229351c7",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6223,
+  "promptText": "正方形四方连续平铺材质贴图：奢华宫廷风格的黑白大理石棋盘格拼花地板，黑色大理石带细微金色纹脉，白色大理石温润通透，石材抛光如镜，无文字，平面正交俯视，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：奢华宫廷风格的黑白大理石棋盘格拼花地板，黑色大理石带细微金色纹脉，白色大理石温润通透，石材抛光如镜，无文字，平面正交俯视，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 6223
+    },
+    "10": {
+      "filename_prefix": "games3d/pool3d/tex-royal-floor"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-royal-floor_00001_.png",
+    "subfolder": "games3d\\pool3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\pool3d\\public\\assets\\textures\\tex-pool3d-royal-floor.png",
+  "bytes": 1491162,
+  "queueWaitAndRunMs": 4097,
+  "polls": 5,
+  "totalMs": 4155,
+  "wallMs": 4220,
+  "statsFile": null
+}

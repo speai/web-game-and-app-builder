@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "aef87b31-2874-48d2-9f78-69954ab69aca",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 10311,
+  "promptText": "复古玩具店的微缩立体橱窗全景壁画：夜晚打烊后的温暖玩具店，金色橱窗灯光，彩色三角旗，架子上摆满泰迪熊、铁皮机器人、玩具火箭、小火车、军鼓、陀螺和风筝，奶白与青绿配色，暖金色灯光与红色点缀，电影级光影，3D渲染质感，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+  "overrides": {
+    "5": {
+      "text": "复古玩具店的微缩立体橱窗全景壁画：夜晚打烊后的温暖玩具店，金色橱窗灯光，彩色三角旗，架子上摆满泰迪熊、铁皮机器人、玩具火箭、小火车、军鼓、陀螺和风筝，奶白与青绿配色，暖金色灯光与红色点缀，电影级光影，3D渲染质感，游戏场景背景，横幅构图，高细节，无文字，无人物。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 512
+    },
+    "8": {
+      "seed": 10311
+    },
+    "10": {
+      "filename_prefix": "hidden3d/toys-mural"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "toys-mural_00001_.png",
+    "subfolder": "hidden3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\textures\\tex-hidden-toys-mural.png",
+  "bytes": 663930,
+  "queueWaitAndRunMs": 2058,
+  "polls": 3,
+  "totalMs": 2121,
+  "wallMs": 2184,
+  "statsFile": null
+}

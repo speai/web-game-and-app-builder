@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "fcab4ff0-c5fa-4a95-b5e8-fc247416f4e8",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3502,
+  "promptText": "正方形无缝平铺游戏材质贴图：冰霜工坊的浅冰蓝磨砂水晶底纹，冰蓝与奶白交融的细腻冰裂纹理，点缀极小的雪花晶片与银白糖霜颗粒，清冷通透，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高级 3D 消除游戏贴图，无文字。",
+  "overrides": {
+    "5": {
+      "text": "正方形无缝平铺游戏材质贴图：冰霜工坊的浅冰蓝磨砂水晶底纹，冰蓝与奶白交融的细腻冰裂纹理，点缀极小的雪花晶片与银白糖霜颗粒，清冷通透，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高级 3D 消除游戏贴图，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3502
+    },
+    "10": {
+      "filename_prefix": "games3d/match3-3d/gem-ice-tray"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "gem-ice-tray_00002_.png",
+    "subfolder": "games3d\\match3-3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\match3-3d\\public\\assets\\textures\\tex-match3-3d-ice.png",
+  "bytes": 1844818,
+  "queueWaitAndRunMs": 4091,
+  "polls": 5,
+  "totalMs": 4140,
+  "wallMs": 4199,
+  "statsFile": null
+}

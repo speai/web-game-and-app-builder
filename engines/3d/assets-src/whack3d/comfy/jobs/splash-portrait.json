@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\comfy\\workflows\\z-image-whack3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "3ac73dd5-2b26-4ed7-b604-3c2ffc8e766e",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3221,
+  "promptText": "竖屏手机游戏主视觉插画：黄昏金色光线下的梦幻3D卡通花园，画面中下方是一块圆润的草地游乐台，台上整齐排布九个彩虹色圆洞，几只圆滚滚的Q版小地鼠、奶黄包仔、辣椒仔和小机器人从洞里欢快地探出头来，一把红白配色的小木锤高高扬起，金色星星与闪光在空中飞舞；远处是微缩的温馨厨房与摆满齿轮的木工坊剪影，天空从暖橙渐变到淡紫，上方留出大面积干净的天空；电影级游戏主视觉，柔和体积光，高细节，温暖治愈，无文字。",
+  "overrides": {
+    "5": {
+      "text": "竖屏手机游戏主视觉插画：黄昏金色光线下的梦幻3D卡通花园，画面中下方是一块圆润的草地游乐台，台上整齐排布九个彩虹色圆洞，几只圆滚滚的Q版小地鼠、奶黄包仔、辣椒仔和小机器人从洞里欢快地探出头来，一把红白配色的小木锤高高扬起，金色星星与闪光在空中飞舞；远处是微缩的温馨厨房与摆满齿轮的木工坊剪影，天空从暖橙渐变到淡紫，上方留出大面积干净的天空；电影级游戏主视觉，柔和体积光，高细节，温暖治愈，无文字。"
+    },
+    "7": {
+      "width": 768,
+      "height": 1664
+    },
+    "8": {
+      "seed": 3221
+    },
+    "10": {
+      "filename_prefix": "games3d/whack3d/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "games3d\\whack3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\comfy\\selected\\splash-portrait.png",
+  "bytes": 1439527,
+  "queueWaitAndRunMs": 5150,
+  "polls": 6,
+  "totalMs": 5210,
+  "wallMs": 5267,
+  "statsFile": null
+}

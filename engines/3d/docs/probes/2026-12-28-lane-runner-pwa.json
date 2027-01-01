@@ -1,0 +1,133 @@
+{
+  "ok": true,
+  "suite": "lane-runner-pwa",
+  "generatedAt": "2026-12-28T02:50:02.915Z",
+  "url": "http://127.0.0.1:64542/",
+  "swVersion": "lane-runner-v0.9.0",
+  "swAssetsCount": 44,
+  "checks": [
+    {
+      "name": "SW 注册成功并激活（dataset.sw=1）",
+      "ok": true,
+      "detail": "{\"active\":true,\"scope\":\"http://127.0.0.1:64542/\"}"
+    },
+    {
+      "name": "SW 预缓存完整：Cache Storage[lane-runner-v0.9.0] 条目 ≥ 51（7 CORE + 44 资产）",
+      "ok": true,
+      "detail": "entries=51"
+    },
+    {
+      "name": "缓存命中关键文件（index.html / sw-assets.json / 入口 JS / three / CSS / GLB / BGM / 图标）",
+      "ok": true,
+      "detail": "{\"i\":true,\"a\":true,\"js\":true,\"three\":true,\"css\":true,\"g\":true,\"m\":true,\"ic\":true}"
+    },
+    {
+      "name": "SW 已接管页面（navigator.serviceWorker.controller 非空）",
+      "ok": true,
+      "detail": "manifestOk=1"
+    },
+    {
+      "name": "首次在线加载 manifest 自检通过",
+      "ok": true,
+      "detail": "manifestOk=1"
+    },
+    {
+      "name": "断网模拟生效（navigator.onLine=false，未缓存请求无法返回 200）",
+      "ok": true,
+      "detail": "{\"onLine\":false,\"uncached\":504}"
+    },
+    {
+      "name": "断网 reload：页面从 SW 缓存启动并进入主菜单",
+      "ok": true,
+      "detail": "offlineReloadMs=274"
+    },
+    {
+      "name": "断网：3D 场景就绪（主菜单三角面 > 8000、无页面错误）",
+      "ok": true,
+      "detail": "tris=75666 calls=83 quality=ultra errs=0 leak=false"
+    },
+    {
+      "name": "断网：可开局游玩并得分（phase=playing、score>0）",
+      "ok": true,
+      "detail": "phase=playing score=22 dist=44 tris=69386"
+    },
+    {
+      "name": "断网期间无异常资源失败（除离线预期的网络拒绝）",
+      "ok": true,
+      "detail": "networkFailures=0 nonExpected=0"
+    },
+    {
+      "name": "全程无未捕获异常",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "notes": {
+    "expectedCacheEntries": {
+      "total": 51,
+      "core": 8,
+      "swAssets": 44,
+      "buildAssets": [
+        "game-config.js",
+        "assets/index-BKA3o49D.js",
+        "assets/three-BlZpaXVC.js",
+        "assets/style-BO1NRMjG.css"
+      ]
+    },
+    "browser": "Edg/159.0.4402.78",
+    "firstLoadMs": 816,
+    "sw": {
+      "active": true,
+      "scope": "http://127.0.0.1:64542/",
+      "controlling": true,
+      "cacheKeys": [
+        "lane-runner-v0.9.0"
+      ],
+      "cacheCount": 51,
+      "expected": 51,
+      "hasIndex": true,
+      "hasSwAssets": true,
+      "hasSw": false,
+      "hasEntryJs": true,
+      "hasThreeJs": true,
+      "hasCss": true,
+      "hasGlb": true,
+      "hasBgm": true,
+      "hasIcon": true,
+      "manifestOk": "1"
+    },
+    "serverClosedBeforeOffline": true,
+    "offlineReloadMs": 274,
+    "offlinePlay": {
+      "pre": {
+        "ready": true,
+        "phase": "menu",
+        "errs": [],
+        "sw": "1",
+        "i18nLeak": false
+      },
+      "start": {
+        "quality": "ultra",
+        "triangles": 75666,
+        "calls": 83
+      },
+      "st": {
+        "phase": "playing",
+        "score": 22,
+        "dist": 44
+      },
+      "stats": {
+        "quality": "ultra",
+        "triangles": 69386,
+        "calls": 80,
+        "textures": 26
+      }
+    },
+    "offlineScreenshot": {
+      "file": "docs/probes/2026-12-28-lane-runner-pwa-offline.png",
+      "bytes": 1123247
+    }
+  },
+  "failedRequests": [],
+  "exceptions": []
+}

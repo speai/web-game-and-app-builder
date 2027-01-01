@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\skeleton.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\skeleton.glb",
+  "bytes": 207376,
+  "elapsedMs": 361.3,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "skeleton",
+      "vertices": 1764,
+      "triangles": 3416,
+      "materials": [
+        "R_Bone",
+        "R_Black",
+        "R_GlowRed",
+        "R_Iron",
+        "R_GlowOrange",
+        "R_Brass",
+        "R_Leather",
+        "R_WoodDark"
+      ]
+    }
+  ],
+  "totalVertices": 1764,
+  "totalTriangles": 3416,
+  "materials": [
+    "R_Black",
+    "R_Bone",
+    "R_Brass",
+    "R_GlowOrange",
+    "R_GlowRed",
+    "R_Iron",
+    "R_Leather",
+    "R_WoodDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

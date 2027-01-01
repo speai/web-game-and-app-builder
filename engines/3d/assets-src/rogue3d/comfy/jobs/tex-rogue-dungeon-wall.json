@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "13d77484-bbd8-4a2a-9ccc-3fa572e26b2f",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 20331,
+  "promptText": "可无缝平铺游戏纹理：地牢灰蓝色石砖墙面，大小错落的倒角方形石块与深色灰缝，砖面有细微裂纹与斑驳苔藓，暖色火把余光从上方斜照，手绘质感与写实材质结合，正视平面构图，光照均匀，四方连续无缝，高细节，无文字。",
+  "overrides": {
+    "5": {
+      "text": "可无缝平铺游戏纹理：地牢灰蓝色石砖墙面，大小错落的倒角方形石块与深色灰缝，砖面有细微裂纹与斑驳苔藓，暖色火把余光从上方斜照，手绘质感与写实材质结合，正视平面构图，光照均匀，四方连续无缝，高细节，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 20331
+    },
+    "10": {
+      "filename_prefix": "rogue3d/dungeon-wall"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "dungeon-wall_00001_.png",
+    "subfolder": "rogue3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\textures\\tex-rogue-dungeon-wall.png",
+  "bytes": 1626332,
+  "queueWaitAndRunMs": 4108,
+  "polls": 5,
+  "totalMs": 4165,
+  "wallMs": 4233,
+  "statsFile": null
+}

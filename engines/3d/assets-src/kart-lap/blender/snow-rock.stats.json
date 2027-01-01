@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\blender\\snow-rock.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\models\\snow-rock.glb",
+  "bytes": 12028,
+  "elapsedMs": 378.2,
+  "scene": "Scene",
+  "objectCount": 3,
+  "objectsByType": {
+    "MESH": 3
+  },
+  "meshes": [
+    {
+      "name": "Rock",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "Stone"
+      ]
+    },
+    {
+      "name": "RockSmall",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Stone"
+      ]
+    },
+    {
+      "name": "SnowTop",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "Snow"
+      ]
+    }
+  ],
+  "totalVertices": 156,
+  "totalTriangles": 300,
+  "materials": [
+    "Snow",
+    "Stone"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

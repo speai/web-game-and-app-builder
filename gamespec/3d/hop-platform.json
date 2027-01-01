@@ -1,0 +1,1197 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:hop-platform",
+  "engine": "3d",
+  "slug": "hop-platform",
+  "title": "高空跳台",
+  "titleEn": "Sky Hopper 3D",
+  "category": {
+    "id": "platformer",
+    "label": "平台跳跃",
+    "labelEn": "Platformer"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:25.818Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "Q 版骨骼角色 + 弹簧 / 移动平台 / 星星 / 终点星门的三世界 12 关平台跳跃：关卡冒险、无尽爬塔与每日 60 秒挑战。",
+  "stats": {
+    "nodes": 19,
+    "verified": 19,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 50,
+    "assetsBytes": 15515207
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；三世界平台贴图 / 图标 / 启动屏由本地 ComfyUI 生成",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:hop-platform:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/hop-platform/art-bible.md",
+          "bytes": 5403,
+          "sha256": "81f82454415f8230864a21323b9fe3eded7bc1df0b347eaaab057086357d8ce9"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/hop-platform/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-hop-platform/package.json",
+          "bytes": 275,
+          "sha256": "f808529dcdd4facf0402abf7942f1e50a7c5a7a05637f189498468d4ac138b90"
+        },
+        {
+          "path": "engines/3d/examples/hop-platform/hop-platform-1.1.0-single.json",
+          "bytes": 7776,
+          "sha256": "2d9c4aff32402f42904c4e8d0be3edae2ff2f17299fd74689d5df2d5e6c6edaf"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（关卡冒险 / 无尽爬塔 / 每日挑战）· 内核包 kernel-hop-platform",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-hop-platform/package.json"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-hop-platform",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-hop-platform/src/index.ts",
+          "bytes": 27259,
+          "sha256": "f11e2fb6cc093c535f92c0df17cb10b984b39d6e83bf794813bb45c724a6aa67"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 238 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-hop-platform/test/kernel-hop-platform.test.ts"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（10 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/models/player.glb",
+          "bytes": 429712,
+          "sha256": "d7f25050b1a286787ef0506c64f997257e61e87e3a4bf4d8cc8aa173b5979c7c",
+          "label": "player"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/models/platform-garden.glb",
+          "bytes": 678320,
+          "sha256": "488dba56328ea62fbef304876374b1a0b868ff389c7d2bb9cf7ba606034a0306",
+          "label": "platform-garden"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/models/platform-cloud.glb",
+          "bytes": 293136,
+          "sha256": "6867212295be30121de7cf00c5de16716bf1703e115ecd619b1679ed15e0065a",
+          "label": "platform-cloud"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/models/platform-night.glb",
+          "bytes": 456116,
+          "sha256": "348aae8eb7de8222b7879fa7ac0af1cb9515f414a86107bacbafbf6a393f5c0f",
+          "label": "platform-night"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/models/spring.glb",
+          "bytes": 57808,
+          "sha256": "0403a7fbbdc3f9c927a99e17ff23865f41623608c927200ede0090d31627cda1",
+          "label": "spring"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/models/star.glb",
+          "bytes": 17208,
+          "sha256": "7c5e769f44db4aed86d5c4c9b31773cbfd03977f820252df7c15613228d05ac2",
+          "label": "star"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/models/goal.glb",
+          "bytes": 130724,
+          "sha256": "bb26cb9e514a2d5db4e226fee908c483d28f81d32e873c4427e7bf14ad4af638",
+          "label": "goal"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/models/env-garden.glb",
+          "bytes": 244756,
+          "sha256": "e20cf26516409cfc7390a08dd89cb7c29d02dfc847c8fdd305bd4df76f6d2a61",
+          "label": "env-garden"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/models/env-cloud.glb",
+          "bytes": 155932,
+          "sha256": "1a62610e29e38a0c93cc48a55b2109520883034f78fc70017c27f709a9dfdccb",
+          "label": "env-cloud"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/models/env-night.glb",
+          "bytes": 336496,
+          "sha256": "c6f7d6ed731cc273eb1bc594210637ec97e3c7672f05c778f484ba43b4d81e3d",
+          "label": "env-night"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/hop-platform/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/hop-platform/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:comfy:tex-hop-platform-garden",
+      "stage": "texture",
+      "title": "世界 0 花园平台顶面贴图（同时嵌入 platform-garden.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：阳光花园里的苔藓石板小径，温润的浅灰米色石板间嵌着翠绿苔藓与三叶草，点缀几朵很小的粉色与奶白色野花，清爽明亮的春季配色，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高清手绘风格 3D 游戏贴图，无文字。",
+      "seed": 3401,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/textures/tex-hop-platform-garden.jpg",
+          "bytes": 443781,
+          "sha256": "9dffffa45428c462f17856df9949e41ca26262d08da727b1e3ffb127a58b0a75",
+          "label": "tex-hop-platform-garden"
+        }
+      ],
+      "durationMs": 4215,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hop-platform-garden · 1024×1024 · 服务端 4154 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\comfy\\workflows\\z-image-hop-platform.json · 母版出图（apps/hop-platform/public/assets/textures/tex-hop-platform-garden.png）未入库，此处指向由母版派生的发布文件：tex-hop-platform-garden",
+      "evidence": [
+        "engines/3d/assets-src/hop-platform/comfy/jobs/tex-hop-platform-garden.json",
+        "engines/3d/assets-src/hop-platform/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:comfy:tex-hop-platform-cloud",
+      "stage": "texture",
+      "title": "世界 1 云海平台顶面贴图（同时嵌入 platform-cloud.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：云端天宫的珠光白玉石砖，柔和的天蓝与珍珠白大理石纹路间镶着细细的香槟金线条与淡蓝水晶嵌片，明亮通透，梦幻云海配色，平面正交俯视，光照均匀，无接缝，高清 3D 游戏材质贴图，无文字。",
+      "seed": 3402,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/textures/tex-hop-platform-cloud.jpg",
+          "bytes": 173280,
+          "sha256": "18e5dd70126961d132938c8db3c7e9342414ead30c483b88a6c1b413f518162d",
+          "label": "tex-hop-platform-cloud"
+        }
+      ],
+      "durationMs": 4195,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hop-platform-cloud · 1024×1024 · 服务端 4136 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\comfy\\workflows\\z-image-hop-platform.json · 母版出图（apps/hop-platform/public/assets/textures/tex-hop-platform-cloud.png）未入库，此处指向由母版派生的发布文件：tex-hop-platform-cloud",
+      "evidence": [
+        "engines/3d/assets-src/hop-platform/comfy/jobs/tex-hop-platform-cloud.json",
+        "engines/3d/assets-src/hop-platform/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:comfy:tex-hop-platform-night",
+      "stage": "texture",
+      "title": "世界 2 星夜平台顶面贴图（同时嵌入 platform-night.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：星夜神殿的深靛蓝抛光玄石地砖，砖面有细腻的银河星尘纹路、淡紫色星云微光与金色星座细线，点缀细小的发光星点，高质感黑曜石与金箔镶嵌，平面正交俯视，光照均匀，无接缝，高清 3D 游戏材质贴图，无文字。",
+      "seed": 3403,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/textures/tex-hop-platform-night.jpg",
+          "bytes": 307862,
+          "sha256": "4d9264592000b56ce2f937e11352f0af6053bc2628703943c536002e38c928cf",
+          "label": "tex-hop-platform-night"
+        }
+      ],
+      "durationMs": 4209,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hop-platform-night · 1024×1024 · 服务端 4144 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\comfy\\workflows\\z-image-hop-platform.json · 母版出图（apps/hop-platform/public/assets/textures/tex-hop-platform-night.png）未入库，此处指向由母版派生的发布文件：tex-hop-platform-night",
+      "evidence": [
+        "engines/3d/assets-src/hop-platform/comfy/jobs/tex-hop-platform-night.json",
+        "engines/3d/assets-src/hop-platform/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版（再由 PIL 派生 512 / 192 / maskable / apple-touch）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标设计：湛蓝天空与柔软云海背景，一个戴着蓝色兜帽围巾、大眼睛的可爱 Q 版星跃旅人小男孩正从一座飘浮的花园浮空岛跃向更高的云朵平台，伸手去够一颗闪亮的金色星星，上方还有发光的星门，金色星星与白色速度光点环绕，色彩明亮饱和，电影级 3D 卡通渲染，中心构图，干净醒目，无文字。",
+      "seed": 3411,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/hop-platform/comfy/selected/icon-master.png",
+          "bytes": 1125886,
+          "sha256": "caf6439a7737aff81e4937415f7c8a1e9cb76782418edf15e875beba686022c6"
+        }
+      ],
+      "durationMs": 4201,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4142 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\comfy\\workflows\\z-image-hop-platform.json",
+      "evidence": [
+        "engines/3d/assets-src/hop-platform/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/hop-platform/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "启动屏主视觉（竖屏，转 WebP 1170×2532）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖屏手机游戏主视觉插画：三座浮空世界由下向上层叠——底部是鲜花盛开的苔藓浮岛花园，中部是云海中的白玉天宫与水晶，高处方尖是深蓝星夜与弯月极光；一条由发光浮空平台与金色星星构成的阶梯蜿蜒通向顶端星门，戴蓝色兜帽红围巾的可爱 Q 版小男孩正腾空跃起，围巾飘扬；上方留出大面积干净渐变天空，电影级 3D 卡通渲染，柔和体积光，梦幻明亮，高细节，无文字。",
+      "seed": 3421,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/hop-platform/comfy/selected/splash-portrait.png",
+          "bytes": 1524048,
+          "sha256": "facc77fd33fbcc06c9087417bbf4b6cbbf6a1b3ed09d2d0f383d8fe3235a1efe"
+        }
+      ],
+      "durationMs": 5225,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 768×1664 · 服务端 5165 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\comfy\\workflows\\z-image-hop-platform.json",
+      "evidence": [
+        "engines/3d/assets-src/hop-platform/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/hop-platform/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "启动屏主视觉（横屏，转 WebP 2532×1170）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横屏手机游戏主视觉插画：从左到右三座浮空世界并排——左侧阳光花园浮岛与大树瀑布，中间云海白玉天宫与彩虹，右侧星夜浮岛、弯月与极光；戴蓝色兜帽红围巾的可爱 Q 版小男孩从花园平台跃向云朵平台上的金色星星，远处有发光的星门，画面中央留出干净天空，电影级 3D 卡通渲染，柔和体积光，梦幻明亮，高细节，无文字。",
+      "seed": 3422,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/hop-platform/comfy/selected/splash-landscape.png",
+          "bytes": 1694184,
+          "sha256": "720fd09aa03c3f6662c1300f63499714fc162ecd0d592e1dd79727ea8c23c1aa"
+        }
+      ],
+      "durationMs": 5246,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1664×768 · 服务端 5186 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\comfy\\workflows\\z-image-hop-platform.json",
+      "evidence": [
+        "engines/3d/assets-src/hop-platform/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/hop-platform/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 9 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/textures/tex-hop-platform-garden.jpg",
+          "bytes": 443781,
+          "sha256": "9dffffa45428c462f17856df9949e41ca26262d08da727b1e3ffb127a58b0a75",
+          "label": "tex-hop-platform-garden"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/textures/tex-hop-platform-cloud.jpg",
+          "bytes": 173280,
+          "sha256": "18e5dd70126961d132938c8db3c7e9342414ead30c483b88a6c1b413f518162d",
+          "label": "tex-hop-platform-cloud"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/textures/tex-hop-platform-night.jpg",
+          "bytes": 307862,
+          "sha256": "4d9264592000b56ce2f937e11352f0af6053bc2628703943c536002e38c928cf",
+          "label": "tex-hop-platform-night"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/ui/splash-portrait.webp",
+          "bytes": 136838,
+          "sha256": "5e0e0d468c50b370c669028c86098ed8919d88e61d0e9fd58075cd6d21c50425",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/ui/splash-landscape.webp",
+          "bytes": 160608,
+          "sha256": "9bd135bbff61908246c900619d33d7e8fc9530947496b301e8a29b0db6973e88",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/icons/icon-512.png",
+          "bytes": 367252,
+          "sha256": "94030c15abd3812943908656a5d4f4b97b8d841f2861902913ea993f7cb3eea3",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/icons/icon-192.png",
+          "bytes": 67023,
+          "sha256": "e38078bb1e80ee5a1ea71f0ff260305c9de44b2399ce9333cb956f9d78c660ac",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/icons/icon-maskable-512.png",
+          "bytes": 219968,
+          "sha256": "ff919a64d4f31d76bc3fcc716a3c8ce8fae3e6bb3554cad45bd4a31379e62104",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/icons/apple-touch-icon.png",
+          "bytes": 51645,
+          "sha256": "c36f42c019aa296ac86af13ae9d455fde8acba7f9b0ade72b9ea626e1b5d513d",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:bgm:bgm-garden",
+      "stage": "audio",
+      "title": "BGM · bgm-garden",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Bright cheerful platformer garden tune, bouncy marimba lead, pizzicato strings, playful whistle melody, light snare and bass, happy energetic jump-and-run mood, colorful polished mix, seamless loop.",
+      "seed": 2026123122,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/bgm/bgm-garden.mp3",
+          "bytes": 1161416,
+          "sha256": "52a1ff91d023ac13aabc75cad0c28b291dd8fca75a85ac75ca0eb9cb14ae1ea4",
+          "label": "bgm-garden"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "124 BPM · C major · 母带 58s 无缝循环 · -16.42 LUFS · TP -4.04 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:49.135Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:bgm:bgm-cloud",
+      "stage": "audio",
+      "title": "BGM · bgm-cloud",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Dreamy sky platformer music, sparkling bells, airy fluttering pads, soft harp arpeggios, gentle bass pulse, floating weightless joyful mood, lush wide stereo mix, seamless loop.",
+      "seed": 2026123123,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/bgm/bgm-cloud.mp3",
+          "bytes": 1161415,
+          "sha256": "edd583c798d78460fa7a1fbde2d618e35f09e903d5b748d8f2c1447aca339bf8",
+          "label": "bgm-cloud"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "100 BPM · F major · 母带 58s 无缝循环 · -16.43 LUFS · TP -5.5 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:52.160Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:bgm:bgm-night",
+      "stage": "audio",
+      "title": "BGM · bgm-night",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Starry night platformer theme, celesta melody, warm soft pads, gentle bass, delicate shaker, mysterious cozy twilight mood, clear intimate mix, seamless loop.",
+      "seed": 2026123124,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/bgm/bgm-night.mp3",
+          "bytes": 1161415,
+          "sha256": "1c632129d2715ae94e4b030a22d5d33dd9a0af8a1ddc64a73da28f1fddf8e9fc",
+          "label": "bgm-night"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "90 BPM · A minor · 母带 58s 无缝循环 · -16.44 LUFS · TP -4.69 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:55.247Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（20 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/jump.mp3",
+          "bytes": 5058,
+          "sha256": "bb230847ddd0982150d8734ed6f65531ac9804dd36741fb2e5a67122bc4d63d8",
+          "label": "sfx-jump"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/doubleJump.mp3",
+          "bytes": 15925,
+          "sha256": "f646d828261db50876ea798ea192dba8d4b4aee9d44881a9545a0070b244aa86",
+          "label": "sfx-doubleJump"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/land.mp3",
+          "bytes": 4222,
+          "sha256": "12ce8c7041ce70c51db5c69de68a8e213c20e4e6b74abf4c013a1e9c20d7e11e",
+          "label": "sfx-land"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/spring.mp3",
+          "bytes": 9238,
+          "sha256": "dcf6aa3b6f86f3836c023db7df4f130fc74afb4be2c513a5822ab60e7609dacb",
+          "label": "sfx-spring"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/star.mp3",
+          "bytes": 15507,
+          "sha256": "6a052c46c1f1cced5fe90977f07d7f301b11bb3f0f6a9415bdc49a7b4a61eb6e",
+          "label": "sfx-star"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/starAll.mp3",
+          "bytes": 23866,
+          "sha256": "94348e96dfd9e1726346ea0f5eb39bae780549e12cbade6301422476de89657c",
+          "label": "sfx-starAll"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/goal.mp3",
+          "bytes": 24284,
+          "sha256": "132579a275d3e16df8d4e60173072e8cb9e204bc9efdfbf9557b7e3d4f7de6b6",
+          "label": "sfx-goal"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/fall.mp3",
+          "bytes": 12999,
+          "sha256": "3318336f05e76bb043dfd4267f4771b7552dc5fbfc6eed1c96c9a7795aa58f8b",
+          "label": "sfx-fall"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/respawn.mp3",
+          "bytes": 18433,
+          "sha256": "ca8216640d9fbf4e403917e12012b9ca754a635642e3b4dee572af2054f0e6d4",
+          "label": "sfx-respawn"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/click.mp3",
+          "bytes": 2132,
+          "sha256": "9e1cb5a98f6ef363427b5436d7f46de4acbeb6250978772758b450984495d358",
+          "label": "sfx-click"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/confirm.mp3",
+          "bytes": 15925,
+          "sha256": "1056904a1740bb21d78fa9b8d1caa34bf3fb8e6715a211d2e6ab83f6c54e731f",
+          "label": "sfx-confirm"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/back.mp3",
+          "bytes": 16343,
+          "sha256": "574c2e218020f97469b845e550765aad84da430f2006d3e9daa62bc3ed42deae",
+          "label": "sfx-back"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/countdown.mp3",
+          "bytes": 3804,
+          "sha256": "30018c67ef36e64b25c6f49183020aac94c4cc3ab954254f1c9a3a7457656b89",
+          "label": "sfx-countdown"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/go.mp3",
+          "bytes": 16761,
+          "sha256": "0027b9b155f3e879226023539dad3216542198cf50089d55b9bb9e90d1f7d1b2",
+          "label": "sfx-go"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/levelClear.mp3",
+          "bytes": 26792,
+          "sha256": "c44d1458552309fb844759e2110af8f430de0716e7d3e1cca247797f8cbd5271",
+          "label": "sfx-levelClear"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/levelFail.mp3",
+          "bytes": 24284,
+          "sha256": "ba5628cf707bd2eff7616e3838c9ddb9c7a9b7df0af8b115ecee2942fe5053be",
+          "label": "sfx-levelFail"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/timeout.mp3",
+          "bytes": 20941,
+          "sha256": "fc7bb63a9aec2f2cc1a861c742e0491a8cace8e8f35809649b4d7ab8e1e111f4",
+          "label": "sfx-timeout"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/pause.mp3",
+          "bytes": 16343,
+          "sha256": "bc6c814ffabbee1962a340a51b9ed5ea5002b7de4bfbc57411938f80d91603c3",
+          "label": "sfx-pause"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/newRecord.mp3",
+          "bytes": 23448,
+          "sha256": "bbfc24d2effe3f3df12a456dd4db8cd008963da122fc6179cbfdd1ddb51aac51",
+          "label": "sfx-newRecord"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/audio/sfx/worldShift.mp3",
+          "bytes": 19687,
+          "sha256": "695f98fefba2e809331ef522f4f866010dd97202fc2a0c59165632424d7a71db",
+          "label": "sfx-worldShift"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/hop-platform/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/hop-platform/audio/sfx-manifest.json"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hop-platform/package.json",
+          "bytes": 324,
+          "sha256": "f14701e25ebe003f5142dafed551a1ba74660c8c8ffd2d1a72bde0e13293b621"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/index.html",
+          "bytes": 4093,
+          "sha256": "b49f099fce9a61dbf46ba0cda2fed40e932e7e9d33c904502e57c75024c474c4"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "39980ddff058759d050183263eea38a6526e439dc81a4d211962a14f5aaa4482"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/src/audio.ts",
+          "bytes": 3259,
+          "sha256": "2c69697106ebb6f1e4cb700e576e4aff2cff61192a64fcfa75148597e3e2f074"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/src/i18n.ts",
+          "bytes": 8507,
+          "sha256": "5f827ea7f5ef1b12eaaacd21bc9468444ab3d251cb94439b6fc7ac3375468280"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/src/main.ts",
+          "bytes": 41480,
+          "sha256": "046c8678ba77f39dd59f79f4d864f5ca70c4b34292cfe0ead73ac498dc7f8c1b"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/src/options.ts",
+          "bytes": 8767,
+          "sha256": "4d02bea8aab648789956f27b6c33f9ddb59dc53331e1f156101b0b9282dc7476"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/src/scene.ts",
+          "bytes": 19380,
+          "sha256": "9806bfcef919ed2e470b5d204360f111ae787611ec8d1b1fcb2e947d823b2df3"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/src/style.css",
+          "bytes": 26307,
+          "sha256": "b20df4eed40481fa73f7d531345cf6d159d1571afcfc6cf7760c791f240d9752"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/src/ui.ts",
+          "bytes": 22689,
+          "sha256": "4ed1bea6c2bc8ea718363074c9d95aa4da7568c05d5e78636ca831a12e292a80"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/hop-platform-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/hop-platform/package.json"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/hop-platform/manifest.json",
+          "bytes": 4998,
+          "sha256": "d9ace22091d3ace66d49edd8ce066cf707c7ac99dfbac04088bf8e68b04cfbc3"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/hop-platform/app.js",
+          "bytes": 1177932,
+          "sha256": "2216b1f11ac4924a6750035feb75c112a2f82cd2072456b5e53090e0eb7d6f7d"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/hop-platform/app.css",
+          "bytes": 20137,
+          "sha256": "c4466dec78906f5d7518032b019514a6df0df2d7127a1bdca4d2560a81f591f0"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/dist/index.html",
+          "bytes": 4272,
+          "sha256": "4aa1500f6f4808095399b909595b537359637adc490b7011e7af78728013ae0e"
+        }
+      ],
+      "durationMs": 788,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:53.096Z · dist 58 文件 / 10.77 MB · app.js 1,177,932 B · app.css 20,137 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/hop-platform/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/hop-platform/hop-platform-1.1.0-single.html",
+          "bytes": 11595644,
+          "sha256": "24258b55c716d74df646d4f162a76a6ac984a505d40e25ea2b9ff836033568fa"
+        },
+        {
+          "path": "engines/3d/examples/hop-platform/hop-platform-1.1.0-web.zip",
+          "bytes": 8794961,
+          "sha256": "f51e55f8b310044fa243b73319af962075f5ff32b696deb324dbc0c149768f56"
+        }
+      ],
+      "durationMs": 1311,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 11.06 MB（软 15 / 硬 20 MB）· 内联 41 文件（11 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 545 ms / 首屏 858 ms） · Web ZIP 60 条目",
+      "evidence": [
+        "engines/3d/examples/hop-platform/hop-platform-1.1.0-single.json",
+        "engines/3d/examples/hop-platform/hop-platform-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:hop-platform:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头缓缓上升并向前推进，漂浮在云端的梦幻小岛，彩虹桥闪光，瀑布流动，圆滚滚的蓝色小英雄轻轻跳跃，云层漂移，星光闪烁，色彩明快，画面稳定连贯，无文字",
+      "seed": 20261236,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/ui/splash-landscape.webp",
+          "bytes": 160608,
+          "sha256": "9bd135bbff61908246c900619d33d7e8fc9530947496b301e8a29b0db6973e88",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/video/intro.mp4",
+          "bytes": 1183847,
+          "sha256": "621861f9d5634e03857f0bc7203c25a56e262191146d7eeb3fdbaca70e57b26c",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/video/intro-master.mp4",
+          "bytes": 2324746,
+          "sha256": "a2539d915f9b4d25d001b968f56f367de0b20728e82f86b93258633b32c8c448",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/video/outro.mp4",
+          "bytes": 1006339,
+          "sha256": "a3cbf13abeb3ea47073af332ca6fbf0fe42043349fbe905fb84bdd2c6f185f7c",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/hop-platform/public/assets/video/transition.mp4",
+          "bytes": 1518670,
+          "sha256": "24224f8c675127d4274e6e9a3ed65d640515a58dc6bea942672d90198a2675c3",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1683899,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.062s · 1.13 MB · SSIM 0.862 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 2.22 MB · SSIM 0.900 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 0.96 MB · SSIM 0.864 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.45 MB · SSIM 0.864 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/hop-platform/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/hop-platform-intro-fast-20261231T073033.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/hop-platform-strip.jpg",
+        "engines/3d/apps/hop-platform/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/hop-platform-intro-master-20261231T101031.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/hop-platform-master-strip.jpg",
+        "engines/3d/apps/hop-platform/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/hop-platform-outro-fast-20261231T151707.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/hop-platform-outro-strip.jpg",
+        "engines/3d/apps/hop-platform/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/hop-platform-transition-fast-20261231T162319.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/hop-platform-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.062s · 首帧 SSIM 0.862（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.900（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.864（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.864（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "16/16 项通过 · app v0.17.1 · 载入 140 ms",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-hop-platform-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "11/11 项通过 · app v0.11.0",
+      "date": "2026-12-28",
+      "evidence": "engines/3d/docs/probes/2026-12-28-hop-platform-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 5/5 · 视口 23/23",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-hop-platform-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 1 · 待补 0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-hop-platform-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 545 ms / 首屏 858 ms · 内联 41 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/hop-platform/hop-platform-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 238 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-hop-platform/test/kernel-hop-platform.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/hop-platform/assets.manifest.json",
+      "role": "manifest",
+      "note": "50 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/hop-platform/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/hop-platform/hop-platform-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-hop-platform/test/kernel-hop-platform.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/hop-platform/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/hop-platform/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "6 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/hop-platform/comfy/jobs/tex-hop-platform-garden.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\comfy\\workflows\\z-image-hop-platform.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/hop-platform/comfy/jobs/tex-hop-platform-cloud.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hop-platform/comfy/jobs/tex-hop-platform-night.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hop-platform/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hop-platform/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hop-platform/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/assets-src/hop-platform/audio/sfx-manifest.json",
+      "role": "manifest"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/hop-platform/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 58 文件"
+    },
+    {
+      "path": "engines/3d/examples/hop-platform/hop-platform-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 60 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-hop-platform-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-28-hop-platform-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-hop-platform-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-hop-platform-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

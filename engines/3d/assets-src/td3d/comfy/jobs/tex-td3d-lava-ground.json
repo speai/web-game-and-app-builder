@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "3fe6cc03-9a42-4874-86b9-706db2584ec7",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6105,
+  "promptText": "正方形四方连续平铺材质贴图：卡通奇幻风格的深褐黑色火山玄武岩地面，不规则的暗色冷却岩壳板块，板块裂缝间透出细窄的橙红色熔岩微光，火山灰与焦黑颗粒质感，整体偏暗以衬托路径，微缩沙盘质感，平面正交俯视，光照均匀，无高光，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：卡通奇幻风格的深褐黑色火山玄武岩地面，不规则的暗色冷却岩壳板块，板块裂缝间透出细窄的橙红色熔岩微光，火山灰与焦黑颗粒质感，整体偏暗以衬托路径，微缩沙盘质感，平面正交俯视，光照均匀，无高光，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 6105
+    },
+    "10": {
+      "filename_prefix": "games3d/td3d/tex-lava-ground"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-lava-ground_00001_.png",
+    "subfolder": "games3d\\td3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\textures\\tex-td3d-lava-ground.png",
+  "bytes": 1471191,
+  "queueWaitAndRunMs": 4103,
+  "polls": 5,
+  "totalMs": 4151,
+  "wallMs": 4214,
+  "statsFile": null
+}

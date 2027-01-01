@@ -1,0 +1,383 @@
+{
+  "suite": "escape-room-adapt",
+  "generatedAt": "2026-12-29T11:45:00.002Z",
+  "appVersion": "0.19.0",
+  "viewports": 23,
+  "passed": 62,
+  "total": 62,
+  "ok": true,
+  "checks": [
+    {
+      "group": "appfeel",
+      "name": "viewport 元信息：viewport-fit=cover + 禁止缩放 + 状态栏主题色",
+      "ok": true,
+      "detail": "viewport=width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    },
+    {
+      "group": "appfeel",
+      "name": "Web App Manifest：self-check ok / standalone / 自有图标与启动配置",
+      "ok": true,
+      "detail": "{\"name\":\"密室开门 · One Room Out 3D\",\"short\":\"密室开门\",\"display\":\"standalone\",\"orientation\":\"any\",\"start\":\"./\",\"scope\":\"./\",\"icons\":4,\"theme\":\"#0a1420\",\"bg\":\"#0a1420\"}"
+    },
+    {
+      "group": "appfeel",
+      "name": "原生 App 观感地基：position:fixed 根容器 / 不可滚动溢出 / 不可选中 / iOS standalone",
+      "ok": true,
+      "detail": "{\"fixed\":true,\"touchAction\":\"none\",\"apple\":\"yes\"}"
+    },
+    {
+      "group": "appfeel",
+      "name": "零外链脚本/样式（全量本地资源，离线可安装）",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "group": "appfeel",
+      "name": "prefers-reduced-motion：系统开启时场景与动效读到 reduced=true，恢复后回到 false",
+      "ok": true,
+      "detail": "{\"rmOn\":true,\"rmOff\":false}"
+    },
+    {
+      "group": "appfeel",
+      "name": "弹层触控目标：设置弹层所有可点按钮 ≥44px",
+      "ok": true,
+      "detail": "btns=17 small=[]"
+    },
+    {
+      "group": "appfeel",
+      "name": "Android 返回键（popstate）在游玩中呼出暂停而非退出应用",
+      "ok": true,
+      "detail": "paused=true"
+    },
+    {
+      "group": "appfeel",
+      "name": "切后台（visibilitychange hidden）自动暂停对局",
+      "ok": true,
+      "detail": "paused=true"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-se-320x568] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=320x568 vp=320x568 cards=284x52,284x52,284x52 chips=122x44,135x44,122x44 foot=66x44,66x44,66x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-se-320x568] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,320,568 phase=playing top=true touch=true bottom=true canvas=true scroll=320x568/320x568 chip={\"x\":10,\"y\":10,\"w\":76,\"h\":54,\"r\":86,\"b\":64} timer={\"x\":92,\"y\":10,\"w\":108,\"h\":48,\"r\":200,\"b\":58} hint={\"x\":206,\"y\":10,\"w\":48,\"h\":48,\"r\":254,\"b\":58} pause={\"x\":262,\"y\":10,\"w\":48,\"h\":48,\"r\":310,\"b\":58} clues={\"x\":175,\"y\":508,\"w\":133,\"h\":48,\"r\":308,\"b\":556} bag={\"x\":12,\"y\":508,\"w\":153,\"h\":48,\"r\":165,\"b\":556} overlap=false rings=11 inView=10 calls=145 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[android-360x640] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=360x640 vp=360x640 cards=324x52,324x52,324x52 chips=122x44,135x44,122x44 foot=66x44,66x44,66x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[android-360x640] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,360,640 phase=playing top=true touch=true bottom=true canvas=true scroll=360x640/360x640 chip={\"x\":10,\"y\":10,\"w\":116,\"h\":54,\"r\":126,\"b\":64} timer={\"x\":132,\"y\":10,\"w\":108,\"h\":48,\"r\":240,\"b\":58} hint={\"x\":246,\"y\":10,\"w\":48,\"h\":48,\"r\":294,\"b\":58} pause={\"x\":302,\"y\":10,\"w\":48,\"h\":48,\"r\":350,\"b\":58} clues={\"x\":215,\"y\":580,\"w\":133,\"h\":48,\"r\":348,\"b\":628} bag={\"x\":12,\"y\":580,\"w\":193,\"h\":48,\"r\":205,\"b\":628} overlap=false rings=11 inView=10 calls=145 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-15-390x844] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=390x844 vp=390x844 cards=354x110,354x110,354x110 chips=122x44,135x44,122x44 foot=76x44,76x44,76x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-15-390x844] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,390,844 phase=playing top=true touch=true bottom=true canvas=true scroll=390x844/390x844 chip={\"x\":10,\"y\":10,\"w\":119,\"h\":54,\"r\":129,\"b\":64} timer={\"x\":162,\"y\":10,\"w\":108,\"h\":48,\"r\":270,\"b\":58} hint={\"x\":276,\"y\":10,\"w\":48,\"h\":48,\"r\":324,\"b\":58} pause={\"x\":332,\"y\":10,\"w\":48,\"h\":48,\"r\":380,\"b\":58} clues={\"x\":245,\"y\":784,\"w\":133,\"h\":48,\"r\":378,\"b\":832} bag={\"x\":12,\"y\":784,\"w\":223,\"h\":48,\"r\":235,\"b\":832} overlap=false rings=11 inView=7 calls=134 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[promax-430x932] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=430x932 vp=430x932 cards=394x110,394x110,394x110 chips=122x44,135x44,122x44 foot=76x44,76x44,76x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[promax-430x932] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,430,932 phase=playing top=true touch=true bottom=true canvas=true scroll=430x932/430x932 chip={\"x\":10,\"y\":10,\"w\":119,\"h\":54,\"r\":129,\"b\":64} timer={\"x\":202,\"y\":10,\"w\":108,\"h\":48,\"r\":310,\"b\":58} hint={\"x\":316,\"y\":10,\"w\":48,\"h\":48,\"r\":364,\"b\":58} pause={\"x\":372,\"y\":10,\"w\":48,\"h\":48,\"r\":420,\"b\":58} clues={\"x\":285,\"y\":872,\"w\":133,\"h\":48,\"r\":418,\"b\":920} bag={\"x\":12,\"y\":872,\"w\":263,\"h\":48,\"r\":275,\"b\":920} overlap=false rings=11 inView=7 calls=134 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-cover-344x882] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=344x882 vp=344x882 cards=308x110,308x110,308x110 chips=122x44,135x44,122x44 foot=76x44,76x44,76x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-cover-344x882] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,344,882 phase=playing top=true touch=true bottom=true canvas=true scroll=344x882/344x882 chip={\"x\":10,\"y\":10,\"w\":100,\"h\":54,\"r\":110,\"b\":64} timer={\"x\":116,\"y\":10,\"w\":108,\"h\":48,\"r\":224,\"b\":58} hint={\"x\":230,\"y\":10,\"w\":48,\"h\":48,\"r\":278,\"b\":58} pause={\"x\":286,\"y\":10,\"w\":48,\"h\":48,\"r\":334,\"b\":58} clues={\"x\":199,\"y\":822,\"w\":133,\"h\":48,\"r\":332,\"b\":870} bag={\"x\":12,\"y\":822,\"w\":177,\"h\":48,\"r\":189,\"b\":870} overlap=false rings=11 inView=7 calls=128 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-inner-673x841] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=673x841 vp=673x841 cards=460x110,460x110,460x93 chips=122x44,135x44,122x44 foot=76x44,76x44,76x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-inner-673x841] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,673,841 phase=playing top=true touch=true bottom=true canvas=true scroll=673x841/673x841 chip={\"x\":10,\"y\":10,\"w\":119,\"h\":54,\"r\":129,\"b\":64} timer={\"x\":445,\"y\":10,\"w\":108,\"h\":48,\"r\":553,\"b\":58} hint={\"x\":559,\"y\":10,\"w\":48,\"h\":48,\"r\":607,\"b\":58} pause={\"x\":615,\"y\":10,\"w\":48,\"h\":48,\"r\":663,\"b\":58} clues={\"x\":528,\"y\":781,\"w\":133,\"h\":48,\"r\":661,\"b\":829} bag={\"x\":12,\"y\":781,\"w\":506,\"h\":48,\"r\":518,\"b\":829} overlap=false rings=11 inView=10 calls=146 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-inner-841x673-land] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=841x673 vp=841x673 cards=460x110,460x110,460x93 chips=122x44,135x44,122x44 foot=76x44,76x44,76x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-inner-841x673-land] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,841,673 phase=playing top=true touch=true bottom=true canvas=true scroll=841x673/841x673 chip={\"x\":10,\"y\":10,\"w\":119,\"h\":54,\"r\":129,\"b\":64} timer={\"x\":613,\"y\":10,\"w\":108,\"h\":48,\"r\":721,\"b\":58} hint={\"x\":727,\"y\":10,\"w\":48,\"h\":48,\"r\":775,\"b\":58} pause={\"x\":783,\"y\":10,\"w\":48,\"h\":48,\"r\":831,\"b\":58} clues={\"x\":696,\"y\":613,\"w\":133,\"h\":48,\"r\":829,\"b\":661} bag={\"x\":12,\"y\":613,\"w\":674,\"h\":48,\"r\":686,\"b\":661} overlap=false rings=11 inView=11 calls=150 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[phone-land-844x390] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=844x390 vp=844x390 cards=360x46,360x46,360x46 chips=104x44,116x44,104x44 foot=66x44,66x44,66x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[phone-land-844x390] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,844,390 phase=playing top=true touch=true bottom=true canvas=true scroll=844x390/844x390 chip={\"x\":10,\"y\":6,\"w\":119,\"h\":47,\"r\":129,\"b\":53} timer={\"x\":626,\"y\":6,\"w\":106,\"h\":44,\"r\":732,\"b\":50} hint={\"x\":738,\"y\":6,\"w\":44,\"h\":44,\"r\":782,\"b\":50} pause={\"x\":790,\"y\":6,\"w\":44,\"h\":44,\"r\":834,\"b\":50} clues={\"x\":699,\"y\":338,\"w\":133,\"h\":44,\"r\":832,\"b\":382} bag={\"x\":12,\"y\":338,\"w\":677,\"h\":44,\"r\":689,\"b\":382} overlap=false rings=11 inView=11 calls=153 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[legacy-land-480x320] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=480x320 vp=480x320 cards=211x46,211x46,211x46 chips=104x44,116x44,104x44 foot=66x44,66x44,66x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[legacy-land-480x320] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,480,320 phase=playing top=true touch=true bottom=true canvas=true scroll=480x320/480x320 chip={\"x\":10,\"y\":6,\"w\":119,\"h\":47,\"r\":129,\"b\":53} timer={\"x\":262,\"y\":6,\"w\":106,\"h\":44,\"r\":368,\"b\":50} hint={\"x\":374,\"y\":6,\"w\":44,\"h\":44,\"r\":418,\"b\":50} pause={\"x\":426,\"y\":6,\"w\":44,\"h\":44,\"r\":470,\"b\":50} clues={\"x\":335,\"y\":268,\"w\":133,\"h\":44,\"r\":468,\"b\":312} bag={\"x\":12,\"y\":268,\"w\":313,\"h\":44,\"r\":325,\"b\":312} overlap=false rings=11 inView=11 calls=152 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-se-land-568x320] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=568x320 vp=568x320 cards=253x46,253x46,253x46 chips=104x44,116x44,104x44 foot=66x44,66x44,66x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-se-land-568x320] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,568,320 phase=playing top=true touch=true bottom=true canvas=true scroll=568x320/568x320 chip={\"x\":10,\"y\":6,\"w\":119,\"h\":47,\"r\":129,\"b\":53} timer={\"x\":350,\"y\":6,\"w\":106,\"h\":44,\"r\":456,\"b\":50} hint={\"x\":462,\"y\":6,\"w\":44,\"h\":44,\"r\":506,\"b\":50} pause={\"x\":514,\"y\":6,\"w\":44,\"h\":44,\"r\":558,\"b\":50} clues={\"x\":423,\"y\":268,\"w\":133,\"h\":44,\"r\":556,\"b\":312} bag={\"x\":12,\"y\":268,\"w\":401,\"h\":44,\"r\":413,\"b\":312} overlap=false rings=11 inView=11 calls=153 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-8-land-667x375] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=667x375 vp=667x375 cards=301x46,301x46,301x46 chips=104x44,116x44,104x44 foot=66x44,66x44,66x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-8-land-667x375] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,667,375 phase=playing top=true touch=true bottom=true canvas=true scroll=667x375/667x375 chip={\"x\":10,\"y\":6,\"w\":119,\"h\":47,\"r\":129,\"b\":53} timer={\"x\":449,\"y\":6,\"w\":106,\"h\":44,\"r\":555,\"b\":50} hint={\"x\":561,\"y\":6,\"w\":44,\"h\":44,\"r\":605,\"b\":50} pause={\"x\":613,\"y\":6,\"w\":44,\"h\":44,\"r\":657,\"b\":50} clues={\"x\":522,\"y\":323,\"w\":133,\"h\":44,\"r\":655,\"b\":367} bag={\"x\":12,\"y\":323,\"w\":500,\"h\":44,\"r\":512,\"b\":367} overlap=false rings=11 inView=11 calls=153 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-x-land-812x375] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=812x375 vp=812x375 cards=360x46,360x46,360x46 chips=104x44,116x44,104x44 foot=66x44,66x44,66x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-x-land-812x375] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,812,375 phase=playing top=true touch=true bottom=true canvas=true scroll=812x375/812x375 chip={\"x\":10,\"y\":6,\"w\":119,\"h\":47,\"r\":129,\"b\":53} timer={\"x\":594,\"y\":6,\"w\":106,\"h\":44,\"r\":700,\"b\":50} hint={\"x\":706,\"y\":6,\"w\":44,\"h\":44,\"r\":750,\"b\":50} pause={\"x\":758,\"y\":6,\"w\":44,\"h\":44,\"r\":802,\"b\":50} clues={\"x\":667,\"y\":323,\"w\":133,\"h\":44,\"r\":800,\"b\":367} bag={\"x\":12,\"y\":323,\"w\":645,\"h\":44,\"r\":657,\"b\":367} overlap=false rings=11 inView=11 calls=153 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[promax-land-932x430] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=932x430 vp=932x430 cards=360x46,360x46,360x46 chips=104x44,116x44,104x44 foot=66x44,66x44,66x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[promax-land-932x430] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,932,430 phase=playing top=true touch=true bottom=true canvas=true scroll=932x430/932x430 chip={\"x\":10,\"y\":6,\"w\":119,\"h\":47,\"r\":129,\"b\":53} timer={\"x\":714,\"y\":6,\"w\":106,\"h\":44,\"r\":820,\"b\":50} hint={\"x\":826,\"y\":6,\"w\":44,\"h\":44,\"r\":870,\"b\":50} pause={\"x\":878,\"y\":6,\"w\":44,\"h\":44,\"r\":922,\"b\":50} clues={\"x\":787,\"y\":378,\"w\":133,\"h\":44,\"r\":920,\"b\":422} bag={\"x\":12,\"y\":378,\"w\":765,\"h\":44,\"r\":777,\"b\":422} overlap=false rings=11 inView=11 calls=153 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-cover-land-882x344] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=882x344 vp=882x344 cards=360x46,360x46,360x46 chips=104x44,116x44,104x44 foot=66x44,66x44,66x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-cover-land-882x344] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,882,344 phase=playing top=true touch=true bottom=true canvas=true scroll=882x344/882x344 chip={\"x\":10,\"y\":6,\"w\":119,\"h\":47,\"r\":129,\"b\":53} timer={\"x\":664,\"y\":6,\"w\":106,\"h\":44,\"r\":770,\"b\":50} hint={\"x\":776,\"y\":6,\"w\":44,\"h\":44,\"r\":820,\"b\":50} pause={\"x\":828,\"y\":6,\"w\":44,\"h\":44,\"r\":872,\"b\":50} clues={\"x\":737,\"y\":292,\"w\":133,\"h\":44,\"r\":870,\"b\":336} bag={\"x\":12,\"y\":292,\"w\":715,\"h\":44,\"r\":727,\"b\":336} overlap=false rings=11 inView=11 calls=153 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-mini-744x1133] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=744x1133 vp=744x1133 cards=520x101,520x119,520x101 chips=122x44,135x44,122x44 foot=76x44,76x44,76x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-mini-744x1133] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,744,1133 phase=playing top=true touch=true bottom=true canvas=true scroll=744x1133/744x1133 chip={\"x\":10,\"y\":10,\"w\":119,\"h\":54,\"r\":129,\"b\":64} timer={\"x\":516,\"y\":10,\"w\":108,\"h\":48,\"r\":624,\"b\":58} hint={\"x\":630,\"y\":10,\"w\":48,\"h\":48,\"r\":678,\"b\":58} pause={\"x\":686,\"y\":10,\"w\":48,\"h\":48,\"r\":734,\"b\":58} clues={\"x\":599,\"y\":1073,\"w\":133,\"h\":48,\"r\":732,\"b\":1121} bag={\"x\":12,\"y\":1073,\"w\":577,\"h\":48,\"r\":589,\"b\":1121} overlap=false rings=11 inView=10 calls=148 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-mini-land-1133x744] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=1133x744 vp=1133x744 cards=417x110,417x110,417x110 chips=122x44,135x44,122x44 foot=76x44,76x44,76x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-mini-land-1133x744] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,1133,744 phase=playing top=true touch=true bottom=true canvas=true scroll=1133x744/1133x744 chip={\"x\":10,\"y\":10,\"w\":119,\"h\":54,\"r\":129,\"b\":64} timer={\"x\":905,\"y\":10,\"w\":108,\"h\":48,\"r\":1013,\"b\":58} hint={\"x\":1019,\"y\":10,\"w\":48,\"h\":48,\"r\":1067,\"b\":58} pause={\"x\":1075,\"y\":10,\"w\":48,\"h\":48,\"r\":1123,\"b\":58} clues={\"x\":988,\"y\":684,\"w\":133,\"h\":48,\"r\":1121,\"b\":732} bag={\"x\":12,\"y\":684,\"w\":966,\"h\":48,\"r\":978,\"b\":732} overlap=false rings=11 inView=11 calls=152 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-768x1024] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=768x1024 vp=768x1024 cards=520x101,520x119,520x101 chips=122x44,135x44,122x44 foot=76x44,76x44,76x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-768x1024] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,768,1024 phase=playing top=true touch=true bottom=true canvas=true scroll=768x1024/768x1024 chip={\"x\":10,\"y\":10,\"w\":119,\"h\":54,\"r\":129,\"b\":64} timer={\"x\":540,\"y\":10,\"w\":108,\"h\":48,\"r\":648,\"b\":58} hint={\"x\":654,\"y\":10,\"w\":48,\"h\":48,\"r\":702,\"b\":58} pause={\"x\":710,\"y\":10,\"w\":48,\"h\":48,\"r\":758,\"b\":58} clues={\"x\":623,\"y\":964,\"w\":133,\"h\":48,\"r\":756,\"b\":1012} bag={\"x\":12,\"y\":964,\"w\":601,\"h\":48,\"r\":613,\"b\":1012} overlap=false rings=11 inView=11 calls=149 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-1024x768-land] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=1024x768 vp=1024x768 cards=375x110,375x110,375x110 chips=122x44,135x44,122x44 foot=76x44,76x44,76x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-1024x768-land] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,1024,768 phase=playing top=true touch=true bottom=true canvas=true scroll=1024x768/1024x768 chip={\"x\":10,\"y\":10,\"w\":119,\"h\":54,\"r\":129,\"b\":64} timer={\"x\":796,\"y\":10,\"w\":108,\"h\":48,\"r\":904,\"b\":58} hint={\"x\":910,\"y\":10,\"w\":48,\"h\":48,\"r\":958,\"b\":58} pause={\"x\":966,\"y\":10,\"w\":48,\"h\":48,\"r\":1014,\"b\":58} clues={\"x\":879,\"y\":708,\"w\":133,\"h\":48,\"r\":1012,\"b\":756} bag={\"x\":12,\"y\":708,\"w\":857,\"h\":48,\"r\":869,\"b\":756} overlap=false rings=11 inView=11 calls=151 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-820x1180] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=820x1180 vp=820x1180 cards=520x101,520x119,520x101 chips=122x44,135x44,122x44 foot=76x44,76x44,76x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-820x1180] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,820,1180 phase=playing top=true touch=true bottom=true canvas=true scroll=820x1180/820x1180 chip={\"x\":10,\"y\":10,\"w\":119,\"h\":54,\"r\":129,\"b\":64} timer={\"x\":592,\"y\":10,\"w\":108,\"h\":48,\"r\":700,\"b\":58} hint={\"x\":706,\"y\":10,\"w\":48,\"h\":48,\"r\":754,\"b\":58} pause={\"x\":762,\"y\":10,\"w\":48,\"h\":48,\"r\":810,\"b\":58} clues={\"x\":675,\"y\":1120,\"w\":133,\"h\":48,\"r\":808,\"b\":1168} bag={\"x\":12,\"y\":1120,\"w\":653,\"h\":48,\"r\":665,\"b\":1168} overlap=false rings=11 inView=10 calls=148 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-1180x820-land] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=1180x820 vp=1180x820 cards=420x110,420x110,420x110 chips=122x44,135x44,122x44 foot=76x44,76x44,76x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-1180x820-land] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,1180,820 phase=playing top=true touch=true bottom=true canvas=true scroll=1180x820/1180x820 chip={\"x\":10,\"y\":10,\"w\":119,\"h\":54,\"r\":129,\"b\":64} timer={\"x\":952,\"y\":10,\"w\":108,\"h\":48,\"r\":1060,\"b\":58} hint={\"x\":1066,\"y\":10,\"w\":48,\"h\":48,\"r\":1114,\"b\":58} pause={\"x\":1122,\"y\":10,\"w\":48,\"h\":48,\"r\":1170,\"b\":58} clues={\"x\":1035,\"y\":760,\"w\":133,\"h\":48,\"r\":1168,\"b\":808} bag={\"x\":12,\"y\":760,\"w\":1013,\"h\":48,\"r\":1025,\"b\":808} overlap=false rings=11 inView=11 calls=152 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro11-834x1194] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=834x1194 vp=834x1194 cards=520x101,520x119,520x101 chips=122x44,135x44,122x44 foot=76x44,76x44,76x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro11-834x1194] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,834,1194 phase=playing top=true touch=true bottom=true canvas=true scroll=834x1194/834x1194 chip={\"x\":10,\"y\":10,\"w\":119,\"h\":54,\"r\":129,\"b\":64} timer={\"x\":606,\"y\":10,\"w\":108,\"h\":48,\"r\":714,\"b\":58} hint={\"x\":720,\"y\":10,\"w\":48,\"h\":48,\"r\":768,\"b\":58} pause={\"x\":776,\"y\":10,\"w\":48,\"h\":48,\"r\":824,\"b\":58} clues={\"x\":689,\"y\":1134,\"w\":133,\"h\":48,\"r\":822,\"b\":1182} bag={\"x\":12,\"y\":1134,\"w\":667,\"h\":48,\"r\":679,\"b\":1182} overlap=false rings=11 inView=10 calls=148 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro129-1024x1366] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=1024x1366 vp=1024x1366 cards=520x101,520x119,520x101 chips=122x44,135x44,122x44 foot=76x44,76x44,76x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro129-1024x1366] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,1024,1366 phase=playing top=true touch=true bottom=true canvas=true scroll=1024x1366/1024x1366 chip={\"x\":10,\"y\":10,\"w\":119,\"h\":54,\"r\":129,\"b\":64} timer={\"x\":796,\"y\":10,\"w\":108,\"h\":48,\"r\":904,\"b\":58} hint={\"x\":910,\"y\":10,\"w\":48,\"h\":48,\"r\":958,\"b\":58} pause={\"x\":966,\"y\":10,\"w\":48,\"h\":48,\"r\":1014,\"b\":58} clues={\"x\":879,\"y\":1306,\"w\":133,\"h\":48,\"r\":1012,\"b\":1354} bag={\"x\":12,\"y\":1306,\"w\":857,\"h\":48,\"r\":869,\"b\":1354} overlap=false rings=11 inView=11 calls=149 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro129-land-1366x1024] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=1366x1024 vp=1366x1024 cards=420x110,420x110,420x110 chips=122x44,135x44,122x44 foot=76x44,76x44,76x44 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro129-land-1366x1024] 游玩：HUD 不溢出且房间条/计时器不重叠 / 暂停·提示·线索按钮 ≥44px / 11 热点环与 ≥4 可见 / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=0,0,1366,1024 phase=playing top=true touch=true bottom=true canvas=true scroll=1366x1024/1366x1024 chip={\"x\":10,\"y\":10,\"w\":119,\"h\":54,\"r\":129,\"b\":64} timer={\"x\":1138,\"y\":10,\"w\":108,\"h\":48,\"r\":1246,\"b\":58} hint={\"x\":1252,\"y\":10,\"w\":48,\"h\":48,\"r\":1300,\"b\":58} pause={\"x\":1308,\"y\":10,\"w\":48,\"h\":48,\"r\":1356,\"b\":58} clues={\"x\":1221,\"y\":964,\"w\":133,\"h\":48,\"r\":1354,\"b\":1012} bag={\"x\":12,\"y\":964,\"w\":1199,\"h\":48,\"r\":1211,\"b\":1012} overlap=false rings=11 inView=11 calls=151 err=0"
+    },
+    {
+      "group": "probes",
+      "name": "ultra 档：SSAO + Bloom + SMAA 后处理生效，DPR=2，画布像素与 CSS 尺寸 2× 匹配",
+      "ok": true,
+      "detail": "{\"quality\":\"ultra\",\"dpr\":2,\"cw\":780,\"ch\":1688,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true}}"
+    },
+    {
+      "group": "probes",
+      "name": "渲染预算：draw calls ≤ 260 / 三角面 > 20k / 贴图 ≥ 25 / 6 张主题贴图已绑定",
+      "ok": true,
+      "detail": "calls=134 tris=44155 tex=27 env=studio-2"
+    },
+    {
+      "group": "probes",
+      "name": "取景体检 ok：vframe 全屏 + 热点环 11/11 就位 + 房间静态合批 ≥150",
+      "ok": true,
+      "detail": "vframe=0,0,390,844 rings=11 merged=296"
+    },
+    {
+      "group": "probes",
+      "name": "WebGL 上下文丢失：事件被接管并自动暂停对局",
+      "ok": true,
+      "detail": "prevented=true phase=paused"
+    },
+    {
+      "group": "safe",
+      "name": "[safe-notch-390x844] 安全区 47/0/34/0：3D 安全框内缩到 390×763 且取景 ok / HUD 控件避开刘海与底部横条",
+      "ok": true,
+      "detail": "vframe=0,47,390,763 vfit=ok chip={\"x\":10,\"y\":57,\"w\":119,\"h\":54,\"r\":129,\"b\":111} pause={\"x\":332,\"y\":57,\"w\":48,\"h\":48,\"r\":380,\"b\":105} clues={\"x\":245,\"y\":750,\"w\":133,\"h\":48,\"r\":378,\"b\":798}"
+    },
+    {
+      "group": "safe",
+      "name": "[safe-notch-844x390-land] 安全区 0/47/21/47：3D 安全框内缩到 750×369 且取景 ok / HUD 控件避开刘海与底部横条",
+      "ok": true,
+      "detail": "vframe=47,0,750,369 vfit=ok chip={\"x\":57,\"y\":6,\"w\":119,\"h\":47,\"r\":176,\"b\":53} pause={\"x\":743,\"y\":6,\"w\":44,\"h\":44,\"r\":787,\"b\":50} clues={\"x\":652,\"y\":317,\"w\":133,\"h\":44,\"r\":785,\"b\":361}"
+    },
+    {
+      "group": "safe",
+      "name": "[safe-ipad-820x1180] 安全区 24/0/20/0：3D 安全框内缩到 820×1136 且取景 ok / HUD 控件避开刘海与底部横条",
+      "ok": true,
+      "detail": "vframe=0,24,820,1136 vfit=ok chip={\"x\":10,\"y\":34,\"w\":119,\"h\":54,\"r\":129,\"b\":88} pause={\"x\":762,\"y\":34,\"w\":48,\"h\":48,\"r\":810,\"b\":82} clues={\"x\":675,\"y\":1100,\"w\":133,\"h\":48,\"r\":808,\"b\":1148}"
+    },
+    {
+      "group": "runtime",
+      "name": "全程零未捕获异常 / 零 console error / 零 HTTP 错误 / 零应用错误",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"logErrors\":[],\"http\":[]}"
+    }
+  ]
+}

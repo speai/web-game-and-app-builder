@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\blender\\obstacle-beam.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\lane-runner\\public\\assets\\models\\obstacle-beam.glb",
+  "bytes": 121112,
+  "elapsedMs": 688.6,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "ObstacleBeam",
+      "vertices": 896,
+      "triangles": 1728,
+      "materials": [
+        "BeamMetal",
+        "BeamDark",
+        "BeamPink"
+      ]
+    }
+  ],
+  "totalVertices": 896,
+  "totalTriangles": 1728,
+  "materials": [
+    "BeamDark",
+    "BeamMetal",
+    "BeamPink"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

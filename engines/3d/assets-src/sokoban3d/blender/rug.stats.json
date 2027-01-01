@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\rug.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\rug.glb",
+  "bytes": 154368,
+  "elapsedMs": 344.5,
+  "scene": "s3_rug",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "RugMesh",
+      "vertices": 1120,
+      "triangles": 2160,
+      "materials": [
+        "RugWeave",
+        "RugEdge",
+        "RugFringe"
+      ]
+    }
+  ],
+  "totalVertices": 1120,
+  "totalTriangles": 2160,
+  "materials": [
+    "RugEdge",
+    "RugFringe",
+    "RugWeave"
+  ],
+  "images": [
+    "tex-sokoban3d-rug-weave-normal.jpg",
+    "tex-sokoban3d-rug-weave.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

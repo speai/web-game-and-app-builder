@@ -1,0 +1,274 @@
+{
+  "generatedAt": "2026-12-30T00:45:21.913Z",
+  "ok": true,
+  "softWarnings": 5,
+  "pending": 0,
+  "checks": [
+    {
+      "name": "JS gzip（入口 chunk 合计）",
+      "actual": 377268,
+      "soft": 1258291.2,
+      "hard": 1677721.6,
+      "status": "pass",
+      "detail": "index+three gzip=0.36 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）",
+      "unit": "bytes",
+      "display": {
+        "name": "JS gzip（入口 chunk 合计）",
+        "status": "PASS",
+        "actual": "0.36 MB",
+        "soft": "1.20 MB",
+        "hard": "1.60 MB",
+        "detail": "index+three gzip=0.36 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）"
+      }
+    },
+    {
+      "name": "首包（html+css+入口 js，gzip）",
+      "actual": 384398,
+      "soft": 2621440,
+      "hard": 3145728,
+      "status": "pass",
+      "detail": "html 2019B + css 5111B + js 377268B",
+      "unit": "bytes",
+      "display": {
+        "name": "首包（html+css+入口 js，gzip）",
+        "status": "PASS",
+        "actual": "0.37 MB",
+        "soft": "2.50 MB",
+        "hard": "3.00 MB",
+        "detail": "html 2019B + css 5111B + js 377268B"
+      }
+    },
+    {
+      "name": "GLB 模型合计",
+      "actual": 2747304,
+      "soft": 3670016,
+      "hard": 7340032,
+      "status": "pass",
+      "detail": "14 个 GLB",
+      "unit": "bytes",
+      "display": {
+        "name": "GLB 模型合计",
+        "status": "PASS",
+        "actual": "2.62 MB",
+        "soft": "3.50 MB",
+        "hard": "7.00 MB",
+        "detail": "14 个 GLB"
+      }
+    },
+    {
+      "name": "贴图合计",
+      "actual": 6178661,
+      "soft": 1572864,
+      "hard": 6291456,
+      "status": "warn",
+      "detail": "28 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）",
+      "unit": "bytes",
+      "display": {
+        "name": "贴图合计",
+        "status": "WARN",
+        "actual": "5.89 MB",
+        "soft": "1.50 MB",
+        "hard": "6.00 MB",
+        "detail": "28 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）"
+      }
+    },
+    {
+      "name": "音频合计",
+      "actual": 2076923,
+      "soft": 2097152,
+      "hard": 3145728,
+      "status": "pass",
+      "detail": "3 首 BGM + 16 个 SFX（程序化合成 mp3）",
+      "unit": "bytes",
+      "display": {
+        "name": "音频合计",
+        "status": "PASS",
+        "actual": "1.98 MB",
+        "soft": "2.00 MB",
+        "hard": "3.00 MB",
+        "detail": "3 首 BGM + 16 个 SFX（程序化合成 mp3）"
+      }
+    },
+    {
+      "name": "UI 图合计（启动屏 + 图标）",
+      "actual": 1331379,
+      "soft": 1048576,
+      "hard": 1572864,
+      "status": "warn",
+      "detail": "splash ×2 + icons ×4",
+      "unit": "bytes",
+      "display": {
+        "name": "UI 图合计（启动屏 + 图标）",
+        "status": "WARN",
+        "actual": "1.27 MB",
+        "soft": "1.00 MB",
+        "hard": "1.50 MB",
+        "detail": "splash ×2 + icons ×4"
+      }
+    },
+    {
+      "name": "资产总计",
+      "actual": 12334267,
+      "soft": 10485760,
+      "hard": 15728640,
+      "status": "warn",
+      "detail": "manifest 67 项",
+      "unit": "bytes",
+      "display": {
+        "name": "资产总计",
+        "status": "WARN",
+        "actual": "11.76 MB",
+        "soft": "10.00 MB",
+        "hard": "15.00 MB",
+        "detail": "manifest 67 项"
+      }
+    },
+    {
+      "name": "PWA 套件 zip",
+      "actual": 10548453,
+      "soft": 13631488,
+      "hard": 16777216,
+      "status": "pass",
+      "detail": "examples/golf3d/golf3d-0.22.0-web.zip",
+      "unit": "bytes",
+      "display": {
+        "name": "PWA 套件 zip",
+        "status": "PASS",
+        "actual": "10.06 MB",
+        "soft": "13.00 MB",
+        "hard": "16.00 MB",
+        "detail": "examples/golf3d/golf3d-0.22.0-web.zip"
+      }
+    },
+    {
+      "name": "单文件 HTML",
+      "actual": 16755551,
+      "soft": 15728640,
+      "hard": 20971520,
+      "status": "warn",
+      "detail": "examples/golf3d/golf3d-0.22.0-single.html",
+      "unit": "bytes",
+      "display": {
+        "name": "单文件 HTML",
+        "status": "WARN",
+        "actual": "15.98 MB",
+        "soft": "15.00 MB",
+        "hard": "20.00 MB",
+        "detail": "examples/golf3d/golf3d-0.22.0-single.html"
+      }
+    },
+    {
+      "name": "draw calls 峰值",
+      "actual": 145,
+      "soft": 140,
+      "hard": null,
+      "status": "warn",
+      "detail": "探针：docs/probes/2026-12-30-golf3d-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "draw calls 峰值",
+        "status": "WARN",
+        "actual": "145",
+        "soft": "140",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-30-golf3d-smoke.json"
+      }
+    },
+    {
+      "name": "三角面峰值",
+      "actual": 60037,
+      "soft": 320000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-30-golf3d-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "三角面峰值",
+        "status": "PASS",
+        "actual": "60,037",
+        "soft": "320,000",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-30-golf3d-smoke.json"
+      }
+    },
+    {
+      "name": "显存占用（估算）",
+      "actual": 144,
+      "soft": 256,
+      "hard": null,
+      "status": "pass",
+      "detail": "textures=44 geometries=97（粗估 2.5MB/贴图 + 0.35MB/几何）",
+      "unit": "MB-est",
+      "display": {
+        "name": "显存占用（估算）",
+        "status": "PASS",
+        "actual": "144 MB(est)",
+        "soft": "256",
+        "hard": "n/a",
+        "detail": "textures=44 geometries=97（粗估 2.5MB/贴图 + 0.35MB/几何）"
+      }
+    },
+    {
+      "name": "加载耗时（navigate → ready）",
+      "actual": 636,
+      "soft": 5000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-30-golf3d-smoke.json",
+      "unit": "ms",
+      "display": {
+        "name": "加载耗时（navigate → ready）",
+        "status": "PASS",
+        "actual": "636 ms",
+        "soft": "5000 ms",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-30-golf3d-smoke.json"
+      }
+    }
+  ],
+  "build": {
+    "entryJs": [
+      {
+        "file": "assets/index-DLoFPazR.js",
+        "bytes": 568213,
+        "gzip": 225770
+      },
+      {
+        "file": "assets/three-DnUAHcH3.js",
+        "bytes": 600005,
+        "gzip": 149825
+      },
+      {
+        "file": "game-config.js",
+        "bytes": 225,
+        "gzip": 241
+      },
+      {
+        "file": "sw.js",
+        "bytes": 3284,
+        "gzip": 1432
+      }
+    ],
+    "lazyJs": [
+      {
+        "file": "assets/basis_transcoder-o4Hde_L7.js",
+        "bytes": 57529,
+        "gzip": 15169
+      }
+    ],
+    "cssBytes": 22894,
+    "cssGzip": 5111,
+    "htmlBytes": 4854,
+    "htmlGzip": 2019,
+    "distTotalBytes": 14125531,
+    "pwaZip": {
+      "file": "examples/golf3d/golf3d-0.22.0-web.zip",
+      "bytes": 10548453
+    },
+    "singleHtml": {
+      "file": "examples/golf3d/golf3d-0.22.0-single.html",
+      "bytes": 16755551
+    }
+  },
+  "probe": "docs/probes/2026-12-30-golf3d-smoke.json"
+}

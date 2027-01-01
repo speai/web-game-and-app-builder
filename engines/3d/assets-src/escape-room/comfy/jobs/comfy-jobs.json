@@ -1,0 +1,96 @@
+{
+  "note": "escape-room ComfyUI 出图任务清单（6 张 1024² 主题 PBR 基色 + 图标母版 + 2 张启动屏）。所有任务共用 z-image-escape-room.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/escape-room/comfy/workflows/z-image-escape-room.json",
+  "jobs": [
+    {
+      "id": "tex-escape-study-wall",
+      "out": "apps/escape-room/public/assets/textures/tex-escape-study-wall.png",
+      "seed": 4101,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/escape-room/tex-study-wall",
+      "use": "书房墙面维多利亚大马士革壁纸（运行时贴到 StudyWallPaper 材质）",
+      "prompt": "正方形四方连续平铺材质贴图：维多利亚风格深酒红与墨绿色大马士革花纹壁纸，暗金色古典卷草纹样对称重复，细腻纸张纤维与轻微年代磨损，色调深沉典雅，平面正交，光照均匀，无高光无阴影，四边可无缝拼接，高清游戏材质贴图，无文字，无边框。"
+    },
+    {
+      "id": "tex-escape-study-floor",
+      "out": "apps/escape-room/public/assets/textures/tex-escape-study-floor.png",
+      "seed": 4102,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/escape-room/tex-study-floor",
+      "use": "书房深胡桃鱼骨拼木地板（运行时贴到 StudyFloor 材质）",
+      "prompt": "正方形四方连续平铺材质贴图：深胡桃色鱼骨拼实木地板，V 字人字拼木板整齐铺满整个画面，木纹清晰温润，板缝细腻，轻微打蜡光泽，色调古朴典雅，平面正交俯视，光照均匀，无高光无阴影，四边可无缝拼接，高清写实游戏材质贴图，无文字，无边框。"
+    },
+    {
+      "id": "tex-escape-lab-wall",
+      "out": "apps/escape-room/public/assets/textures/tex-escape-lab-wall.png",
+      "seed": 4103,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/escape-room/tex-lab-wall",
+      "use": "量子实验室拉丝金属墙板（运行时贴到 LabWallPanel 材质）",
+      "prompt": "正方形四方连续平铺材质贴图：深蓝黑色拉丝金属科幻实验室装甲墙板，规整矩形分缝，铆钉与散热格栅细节，隐约青色电路细线微光，轻微磨损与指印，厚重精密质感，平面正交，光照均匀，无高光无阴影，四边可无缝拼接，高清游戏材质贴图，无文字，无边框。"
+    },
+    {
+      "id": "tex-escape-lab-floor",
+      "out": "apps/escape-room/public/assets/textures/tex-escape-lab-floor.png",
+      "seed": 4104,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/escape-room/tex-lab-floor",
+      "use": "量子实验室深色环氧地面（运行时贴到 LabFloor 材质）",
+      "prompt": "正方形四方连续平铺材质贴图：深色环氧树脂实验室地面，细微防滑颗粒纹理，淡青色发光几何网格细线，局部金属磨损划痕与轻微反光，深蓝黑基调，平面正交俯视，光照均匀，无高光无阴影，四边可无缝拼接，高清游戏材质贴图，无文字，无边框。"
+    },
+    {
+      "id": "tex-escape-cabin-wall",
+      "out": "apps/escape-room/public/assets/textures/tex-escape-cabin-wall.png",
+      "seed": 4105,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/escape-room/tex-cabin-wall",
+      "use": "幽灵船舱斑驳铆接铁板墙（运行时贴到 CabinWall 材质）",
+      "prompt": "正方形四方连续平铺材质贴图：斑驳的深青绿色老船舱船体漆面铁板，矩形铁板拼接与铆钉排布，锈迹沿接缝与铆钉蔓延，盐渍水渍与海风侵蚀纹理，厚重工业质感，平面正交，光照均匀，无高光无阴影，四边可无缝拼接，高清写实游戏材质贴图，无文字，无边框。"
+    },
+    {
+      "id": "tex-escape-cabin-floor",
+      "out": "apps/escape-room/public/assets/textures/tex-escape-cabin-floor.png",
+      "seed": 4106,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/escape-room/tex-cabin-floor",
+      "use": "幽灵船舱风化橡木甲板（运行时贴到 CabinFloor 材质）",
+      "prompt": "正方形四方连续平铺材质贴图：风化的深褐色老船用橡木甲板木板，宽木板并排铺陈，木纹粗犷有结节，板缝填缝胶清晰，盐渍磨损与轻微潮湿反光，平面正交俯视，光照均匀，无高光无阴影，四边可无缝拼接，高清写实游戏材质贴图，无文字，无边框。"
+    },
+    {
+      "id": "icon-master",
+      "out": "assets-src/escape-room/comfy/selected/icon-master.png",
+      "seed": 4111,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/escape-room/icon-master",
+      "use": "应用图标母版（再由 Pillow 派生 512 / 192 / maskable / apple-touch）",
+      "prompt": "手机游戏应用图标设计：一扇半开的古老雕花木门，温暖金色光芒从门缝倾泻而出，门上镶嵌华丽黄铜钥匙孔、齿轮与罗盘纹饰，深蓝墨绿神秘背景带星尘与萤火微光，3D 卡通渲染旗舰手游图标质感，中心构图，光影立体，干净醒目，无文字。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "assets-src/escape-room/comfy/selected/splash-portrait.png",
+      "seed": 4121,
+      "width": 768,
+      "height": 1664,
+      "prefix": "games3d/escape-room/splash-portrait",
+      "use": "竖屏启动屏主视觉（转 WebP 1170×2532）",
+      "prompt": "竖屏手机游戏主视觉插画：三个神秘房间纵向层叠展开——上方是烛光温暖的书房书架，中间是青色发光的量子实验室反应堆，下方是月夜幽灵船舱的舷窗与航海图；画面中央一扇半开的发光古老木门，一把金色钥匙与星尘悬浮在门前，四周漂浮萤火与薄雾；顶部留出大面积干净深蓝渐变天空用于标题，电影级 3D 渲染，体积光，高细节，神秘史诗感，无文字。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "assets-src/escape-room/comfy/selected/splash-landscape.png",
+      "seed": 4122,
+      "width": 1664,
+      "height": 768,
+      "prefix": "games3d/escape-room/splash-landscape",
+      "use": "横屏启动屏主视觉（转 WebP 2532×1170）",
+      "prompt": "横屏宽幅手机游戏主视觉插画：三个神秘房间横向铺开——左侧烛光温暖的书房书架，中央青色发光的量子实验室与一扇半开的发光古老木门，右侧月夜幽灵船舱的舷窗与航海图；金色钥匙与星尘悬浮在门前，四周漂浮萤火与薄雾；深蓝墨绿电影级构图，体积光，高细节，神秘史诗感，无文字。"
+    }
+  ]
+}

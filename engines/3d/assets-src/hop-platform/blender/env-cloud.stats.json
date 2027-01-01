@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\blender\\env-cloud.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hop-platform\\public\\assets\\models\\env-cloud.glb",
+  "bytes": 155932,
+  "elapsedMs": 347.0,
+  "scene": "hop_env-cloud",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "EnvMesh",
+      "vertices": 2192,
+      "triangles": 4116,
+      "materials": [
+        "EnvCloud",
+        "EnvCloudShade",
+        "EnvMarble",
+        "EnvCloudGold",
+        "EnvCloudCrystal",
+        "EnvBalloon",
+        "EnvRainbow"
+      ]
+    }
+  ],
+  "totalVertices": 2192,
+  "totalTriangles": 4116,
+  "materials": [
+    "EnvBalloon",
+    "EnvCloud",
+    "EnvCloudCrystal",
+    "EnvCloudGold",
+    "EnvCloudShade",
+    "EnvMarble",
+    "EnvRainbow"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

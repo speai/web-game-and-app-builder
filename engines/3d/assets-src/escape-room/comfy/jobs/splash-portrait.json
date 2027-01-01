@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\workflows\\z-image-escape-room.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "62aae674-c1bd-478f-9dd6-eafaa5fb5f05",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 4121,
+  "promptText": "竖屏手机游戏主视觉插画：三个神秘房间纵向层叠展开——上方是烛光温暖的书房书架，中间是青色发光的量子实验室反应堆，下方是月夜幽灵船舱的舷窗与航海图；画面中央一扇半开的发光古老木门，一把金色钥匙与星尘悬浮在门前，四周漂浮萤火与薄雾；顶部留出大面积干净深蓝渐变天空用于标题，电影级 3D 渲染，体积光，高细节，神秘史诗感，无文字。",
+  "overrides": {
+    "5": {
+      "text": "竖屏手机游戏主视觉插画：三个神秘房间纵向层叠展开——上方是烛光温暖的书房书架，中间是青色发光的量子实验室反应堆，下方是月夜幽灵船舱的舷窗与航海图；画面中央一扇半开的发光古老木门，一把金色钥匙与星尘悬浮在门前，四周漂浮萤火与薄雾；顶部留出大面积干净深蓝渐变天空用于标题，电影级 3D 渲染，体积光，高细节，神秘史诗感，无文字。"
+    },
+    "7": {
+      "width": 768,
+      "height": 1664
+    },
+    "8": {
+      "seed": 4121
+    },
+    "10": {
+      "filename_prefix": "games3d/escape-room/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "games3d\\escape-room",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\selected\\splash-portrait.png",
+  "bytes": 1409296,
+  "queueWaitAndRunMs": 5320,
+  "polls": 6,
+  "totalMs": 5383,
+  "wallMs": 5448,
+  "statsFile": null
+}

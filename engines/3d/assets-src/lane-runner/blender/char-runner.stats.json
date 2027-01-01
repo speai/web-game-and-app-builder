@@ -1,0 +1,121 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\blender\\char-runner.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\lane-runner\\public\\assets\\models\\char-runner.glb",
+  "bytes": 341896,
+  "elapsedMs": 2382.1,
+  "scene": "Scene",
+  "objectCount": 8,
+  "objectsByType": {
+    "EMPTY": 1,
+    "MESH": 7
+  },
+  "meshes": [
+    {
+      "name": "LegL",
+      "vertices": 288,
+      "triangles": 552,
+      "materials": [
+        "RunnerPants",
+        "RunnerArmor",
+        "RunnerCyan",
+        "RunnerShoe",
+        "RunnerAccent"
+      ]
+    },
+    {
+      "name": "LegR",
+      "vertices": 288,
+      "triangles": 552,
+      "materials": [
+        "RunnerPants",
+        "RunnerArmor",
+        "RunnerCyan",
+        "RunnerShoe",
+        "RunnerAccent"
+      ]
+    },
+    {
+      "name": "Torso",
+      "vertices": 728,
+      "triangles": 1404,
+      "materials": [
+        "RunnerPants",
+        "RunnerJacket",
+        "RunnerArmor",
+        "RunnerCyan",
+        "RunnerAccent",
+        "RunnerPink"
+      ]
+    },
+    {
+      "name": "Head",
+      "vertices": 612,
+      "triangles": 1188,
+      "materials": [
+        "RunnerGlove",
+        "RunnerHelmet",
+        "RunnerJacket",
+        "RunnerVisor",
+        "RunnerPink",
+        "RunnerArmor"
+      ]
+    },
+    {
+      "name": "ArmL",
+      "vertices": 260,
+      "triangles": 496,
+      "materials": [
+        "RunnerArmor",
+        "RunnerJacket",
+        "RunnerCyan",
+        "RunnerGlove"
+      ]
+    },
+    {
+      "name": "ArmR",
+      "vertices": 260,
+      "triangles": 496,
+      "materials": [
+        "RunnerArmor",
+        "RunnerJacket",
+        "RunnerCyan",
+        "RunnerGlove"
+      ]
+    },
+    {
+      "name": "Scarf",
+      "vertices": 168,
+      "triangles": 324,
+      "materials": [
+        "RunnerPink",
+        "RunnerAccent"
+      ]
+    }
+  ],
+  "totalVertices": 2604,
+  "totalTriangles": 5012,
+  "materials": [
+    "RunnerAccent",
+    "RunnerArmor",
+    "RunnerCyan",
+    "RunnerGlove",
+    "RunnerHelmet",
+    "RunnerJacket",
+    "RunnerPants",
+    "RunnerPink",
+    "RunnerShoe",
+    "RunnerVisor"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

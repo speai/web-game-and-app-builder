@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "7d73e226-795b-4f2e-877a-7004f9ae9a8d",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 8311,
+  "promptText": "正方形四方连续平铺材质贴图：星际能量导轨的深蓝紫色半透明晶体玻璃面板，内部隐约可见极细的平行导光纤维与细小星云状蓝紫微光，表面光滑如镜带细微磨砂，科技感高级克制，无文字无标志，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：星际能量导轨的深蓝紫色半透明晶体玻璃面板，内部隐约可见极细的平行导光纤维与细小星云状蓝紫微光，表面光滑如镜带细微磨砂，科技感高级克制，无文字无标志，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 8311
+    },
+    "10": {
+      "filename_prefix": "games3d/rhythm3d/tex-cosmic-lane"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-cosmic-lane_00001_.png",
+    "subfolder": "games3d\\rhythm3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\textures\\tex-rhythm3d-cosmic-lane.png",
+  "bytes": 1360466,
+  "queueWaitAndRunMs": 4107,
+  "polls": 5,
+  "totalMs": 4160,
+  "wallMs": 4224,
+  "statsFile": null
+}

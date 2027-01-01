@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "239863e1-9fe6-4fbf-8835-cd402dd7558c",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9311,
+  "promptText": "落日时分的金矿峡谷矿洞内部全景壁画，暖金色矿脉嵌在棕褐色岩壁中，粗壮木支架支撑矿道，金色夕阳余晖从洞口斜射进来，空气中漂浮金色尘埃，电影级光影，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+  "overrides": {
+    "5": {
+      "text": "落日时分的金矿峡谷矿洞内部全景壁画，暖金色矿脉嵌在棕褐色岩壁中，粗壮木支架支撑矿道，金色夕阳余晖从洞口斜射进来，空气中漂浮金色尘埃，电影级光影，游戏场景背景，横幅构图，高细节，无文字，无人物。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 512
+    },
+    "8": {
+      "seed": 9311
+    },
+    "10": {
+      "filename_prefix": "games3d/idlemine/cave-gold"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "cave-gold_00001_.png",
+    "subfolder": "games3d\\idlemine",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\textures\\tex-idlemine-cave-gold.png",
+  "bytes": 807401,
+  "queueWaitAndRunMs": 2069,
+  "polls": 3,
+  "totalMs": 2145,
+  "wallMs": 2212,
+  "statsFile": null
+}

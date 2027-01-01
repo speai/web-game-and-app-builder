@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "小岛沙盘 · Tiny Isle 3D",
+  "short_name": "小岛沙盘",
+  "description": "旗舰级 3D 小岛沙盘：24 件原创模型自由摆放，昼夜与晴雨雪雾随时间流转，每日主题挑战与移轴拍照，支持离线安装。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#123c52",
+  "theme_color": "#123c52",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "自由沙盘", "short_name": "沙盘", "description": "直接开始自由摆放小岛", "url": "./?start=free", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "每日主题", "short_name": "每日", "description": "直接开始今天的每日主题", "url": "./?start=daily", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "拍照模式", "short_name": "拍照", "description": "隐藏界面拍一张移轴明信片", "url": "./?start=photo", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}

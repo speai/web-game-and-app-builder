@@ -1,0 +1,113 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\blender\\pickaxe.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\models\\pickaxe.glb",
+  "bytes": 39556,
+  "elapsedMs": 358.5,
+  "scene": "Scene",
+  "objectCount": 10,
+  "objectsByType": {
+    "MESH": 10
+  },
+  "meshes": [
+    {
+      "name": "Handle",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "WoodLight"
+      ]
+    },
+    {
+      "name": "Grip0.06",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Rope"
+      ]
+    },
+    {
+      "name": "Grip0.14",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Rope"
+      ]
+    },
+    {
+      "name": "Grip0.22",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Rope"
+      ]
+    },
+    {
+      "name": "HeadCenter",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Steel"
+      ]
+    },
+    {
+      "name": "HeadL",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Steel"
+      ]
+    },
+    {
+      "name": "HeadR",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Steel"
+      ]
+    },
+    {
+      "name": "TipL",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "Steel"
+      ]
+    },
+    {
+      "name": "TipR",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "Steel"
+      ]
+    },
+    {
+      "name": "Collar",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "IronDark"
+      ]
+    }
+  ],
+  "totalVertices": 300,
+  "totalTriangles": 560,
+  "materials": [
+    "IronDark",
+    "Rope",
+    "Steel",
+    "WoodLight"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,1481 @@
+{
+  "startedAt": "2026-12-31T17:52:00.891Z",
+  "studioVersion": "1.1.0",
+  "browser": "Edg/159.0.4402.78",
+  "server": "http://127.0.0.1:63421",
+  "checks": [
+    {
+      "name": "Studio 四步工作台启动就绪（data-ready=1）",
+      "ok": true,
+      "detail": "v1.1.0 49ms"
+    },
+    {
+      "name": "20 款旗舰模板全部展示且无低端占位",
+      "ok": true,
+      "detail": "cards=20 cols=2"
+    },
+    {
+      "name": "20 张模板实机截图全部加载成功",
+      "ok": true,
+      "detail": "[\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\",\"780x1688\"]"
+    },
+    {
+      "name": "默认选中 lane-runner 且 hash 预览就绪",
+      "ok": true,
+      "detail": "previewOk=true"
+    },
+    {
+      "name": "预览 iframe 白标 runtime 生效（source=hash, active）",
+      "ok": true,
+      "detail": "{\"active\":true,\"source\":\"hash\",\"template\":\"lane-runner\",\"brand\":\"车道疾跑\",\"sw\":true}"
+    },
+    {
+      "name": "预览 DOM 品牌 / 标题 / 数据集同步（车道疾跑）",
+      "ok": true,
+      "detail": "车道疾跑 · 暮色霓虹 · 极速追尾跑酷 | 车道疾跑"
+    },
+    {
+      "name": "调色预设 dusk 作用于 canvas CSS filter",
+      "ok": true,
+      "detail": "sepia(0.14) saturate(1.18) contrast(1.04) brightness(0.97) hue-rotate(-4deg)"
+    },
+    {
+      "name": "预览 3D 场景真实渲染（ultra 画质、draw calls / 三角面 / 后处理）",
+      "ok": true,
+      "detail": "calls=84 tris=75667 geo=54 tex=26"
+    },
+    {
+      "name": "预览运行时零 errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "桌面 1440 无横向溢出",
+      "ok": true,
+      "detail": "{\"sw\":1440,\"iw\":1440}"
+    },
+    {
+      "name": "搜索「投篮」精确命中 hoops",
+      "ok": true,
+      "detail": "{\"cards\":[\"hoops\"],\"empty\":false}"
+    },
+    {
+      "name": "无结果时显示空态而非占位卡片",
+      "ok": true,
+      "detail": "{\"cards\":0,\"empty\":true}"
+    },
+    {
+      "name": "收藏 hoops 后「收藏」筛选只显示已收藏模板",
+      "ok": true,
+      "detail": "{\"cards\":[\"hoops\"],\"favCount\":1,\"chipText\":\"★ 收藏 1\"}"
+    },
+    {
+      "name": "分类「跑酷」只显示 lane-runner",
+      "ok": true,
+      "detail": "{\"cards\":[\"lane-runner\"]}"
+    },
+    {
+      "name": "点击卡片切到 hoops：预览销毁旧实例并重载就绪",
+      "ok": true,
+      "detail": "destroy=1 switches=2"
+    },
+    {
+      "name": "hoops 预览白标品牌 / 主题 / 数据集正确",
+      "ok": true,
+      "detail": "投篮机 · HOOP SHOT 3D | theme=noir/dusk | brandTitle=投篮机"
+    },
+    {
+      "name": "hoops 预览场景渲染正常、errors 为空",
+      "ok": true,
+      "detail": "calls=49 tris=20791"
+    },
+    {
+      "name": "切到 whack3d 预览就绪且白标恢复模板默认（ember / neon）",
+      "ok": true,
+      "detail": "地鼠三洞 · WHACK 3D theme=ember/neon"
+    },
+    {
+      "name": "Step 2 展示 whack3d 声明的 4 项玩法参数",
+      "ok": true,
+      "detail": "[\"classicSeconds\",\"survivalLives\",\"hazards\",\"themeSpanSec\"]"
+    },
+    {
+      "name": "点击选项后配置与 UI 标记同步（经典 30 秒 + 炸弹密集）",
+      "ok": true,
+      "detail": "{\"classicSeconds\":30,\"survivalLives\":3,\"hazards\":\"high\",\"themeSpanSec\":20}"
+    },
+    {
+      "name": "参数变化触发预览重载并回到菜单",
+      "ok": true,
+      "detail": "appPhase=menu"
+    },
+    {
+      "name": "「试玩一局」真实开局，经典时长 30s 写入内核（timeLimitMs=30000）",
+      "ok": true,
+      "detail": "{\"phase\":\"playing\",\"appPhase\":\"playing\",\"timeLimitMs\":30000,\"hazardScale\":1.6,\"themeSpanMs\":20000,\"whitelabel\":{\"active\":true,\"source\":\"hash\",\"template\":\"whack3d\",\"brand\":\"地鼠三洞\",\"sw\":true}}"
+    },
+    {
+      "name": "炸弹密度「密集」生效（hazardScale=1.6）",
+      "ok": true,
+      "detail": "hazardScale=1.6"
+    },
+    {
+      "name": "皮肤选择写入配置（午夜色 UI × 胶片调色 × 自定义主色）",
+      "ok": true,
+      "detail": "{\"theme\":\"midnight\",\"stylePack\":\"film\",\"accent\":\"#7c9cff\"}"
+    },
+    {
+      "name": "预览主题 / 风格 / 指纹与 Studio 配置一致",
+      "ok": true,
+      "detail": "{\"g3dTemplate\":\"whack3d\",\"g3dTheme\":\"midnight\",\"g3dStyle\":\"film\",\"g3dDigest\":\"6655748d\"}"
+    },
+    {
+      "name": "胶片调色预设作用于 canvas CSS filter",
+      "ok": true,
+      "detail": "sepia(0.26) saturate(0.84) contrast(1.08) brightness(0.96)"
+    },
+    {
+      "name": "白标 CSS 注入主题背景色到运行时",
+      "ok": true,
+      "detail": "rgb(26, 16, 32) | sepia(0.26) saturate(0.84) contrast(1.08) brightness(0.96)"
+    },
+    {
+      "name": "本地上传 PNG 自动生成 4 张图标（192 / 512 / maskable 512 / apple 180）",
+      "ok": true,
+      "detail": "[{\"key\":\"icons/icon-192.png\",\"size\":192,\"bytes\":4275},{\"key\":\"icons/icon-512.png\",\"size\":512,\"bytes\":22478},{\"key\":\"icons/icon-maskable-512.png\",\"size\":512,\"bytes\":25583},{\"key\":\"icons/apple-touch-icon.png\",\"size\":180,\"bytes\":5103}]"
+    },
+    {
+      "name": "图标网格正常展示且 Step 3 无横向溢出",
+      "ok": true,
+      "detail": "[\"192x192\",\"512x512\",\"512x512\",\"180x180\"]"
+    },
+    {
+      "name": "品牌名 / 副标题写入配置并实时同步预览",
+      "ok": true,
+      "detail": "夜喵工坊 · NEKO NIGHT ARCADE | brandTitle=夜喵工坊"
+    },
+    {
+      "name": "品牌预览卡片同步（起名即所见）",
+      "ok": true,
+      "detail": "夜喵工坊 / NEKO NIGHT ARCADE"
+    },
+    {
+      "name": "未勾选合规时 4 张导出卡与底部快捷导出全部禁用",
+      "ok": true,
+      "detail": "cards=4/4 all=5"
+    },
+    {
+      "name": "未勾选合规时即使直调导出也被拒绝",
+      "ok": true,
+      "detail": "{\"form\":\"json\",\"error\":\"compliance-required\"}"
+    },
+    {
+      "name": "勾选合规后解锁 4 个导出按钮",
+      "ok": true,
+      "detail": "{\"compliance\":true,\"disabled\":0,\"disabledAll\":0,\"checked\":true,\"okClass\":true}"
+    },
+    {
+      "name": "导出 配置 JSON：可下载且含完整配置与 generator 元信息",
+      "ok": true,
+      "detail": "whack3d-0bdc0676.game.config.json 441B"
+    },
+    {
+      "name": "导出 PWA 安装套件（ZIP，真实下载，字节数与回执一致）",
+      "ok": true,
+      "detail": "whack3d-0bdc0676-pwa.zip 7.56MB tier=ok"
+    },
+    {
+      "name": "PWA 套件含 sw.js / sw-assets.json / manifest / 4 图标 / 许可与合规文本",
+      "ok": true,
+      "detail": "entries=66"
+    },
+    {
+      "name": "PWA game-config.js 写入品牌 / 皮肤 / 玩法参数 / sw 开",
+      "ok": true,
+      "detail": "{\"brand\":{\"name\":\"夜喵工坊\",\"subtitle\":\"NEKO NIGHT ARCADE\"},\"sw\":true}"
+    },
+    {
+      "name": "PWA manifest 名称 / 短名 / 主题色被白标重写",
+      "ok": true,
+      "detail": "name=夜喵工坊 · NEKO NIGHT ARCADE short=夜喵工坊"
+    },
+    {
+      "name": "PWA index.html 重写 title / 白标样式 / boot 品牌 / game-config 引用",
+      "ok": true,
+      "detail": "titleOk=true bootOk=true cfgOk=true"
+    },
+    {
+      "name": "自定义图标替换 4 张 PNG 且尺寸 / 字节数与生成结果一致",
+      "ok": true,
+      "detail": "[{\"path\":\"icons/icon-192.png\",\"ok\":true,\"w\":192,\"h\":192,\"zipBytes\":4275,\"expectBytes\":4275,\"expectSize\":192},{\"path\":\"icons/icon-512.png\",\"ok\":true,\"w\":512,\"h\":512,\"zipBytes\":22478,\"expectBytes\":22478,\"expectSize\":512},{\"path\":\"icons/icon-maskable-512.png\",\"ok\":true,\"w\":512,\"h\":512,\"zipBytes\":25583,\"expectBytes\":25583,\"expectSize\":512},{\"path\":\"icons/apple-touch-icon.png\",\"ok\":true,\"w\":180,\"h\":180,\"zipBytes\":5103,\"expectBytes\":5103,\"expectSize\":180}]"
+    },
+    {
+      "name": "licenses.json / licenses.html 含模板许可与本地模型登记",
+      "ok": true,
+      "detail": "code=MIT models=3"
+    },
+    {
+      "name": "导出 单文件 HTML（.html，≤20MB 硬上限，tier != fail）",
+      "ok": true,
+      "detail": "whack3d-0bdc0676-whack3d-single.html 10.69MB tier=ok"
+    },
+    {
+      "name": "单文件 HTML 内联品牌 / 白标样式 / 配置 / 资产表",
+      "ok": true,
+      "detail": "len=10.67MB"
+    },
+    {
+      "name": "导出 静态站点包（ZIP，真实下载，字节数一致）",
+      "ok": true,
+      "detail": "whack3d-0bdc0676-static.zip 7.55MB tier=ok"
+    },
+    {
+      "name": "静态站点包移除 Service Worker 并关闭 SW 注册",
+      "ok": true,
+      "detail": "swKeys=false/false publish.sw=false"
+    },
+    {
+      "name": "四种导出全部在预算硬上限内（回执 tier 非 fail）",
+      "ok": true,
+      "detail": "4/4"
+    },
+    {
+      "name": "PWA 解压后本地 HTTP 加载：启动就绪、manifest 自检通过",
+      "ok": true,
+      "detail": "version=1.1.0 sw=1 regs=1"
+    },
+    {
+      "name": "PWA Service Worker 已注册并接管（dataset.sw=1）",
+      "ok": true,
+      "detail": "[{\"scope\":\"http://127.0.0.1:58248/pwa/\",\"active\":true}]"
+    },
+    {
+      "name": "PWA 白标来自导出 game-config.js（source=window, 品牌/主题/调色）",
+      "ok": true,
+      "detail": "夜喵工坊 · NEKO NIGHT ARCADE | {\"active\":true,\"source\":\"window\",\"template\":\"whack3d\",\"brand\":\"夜喵工坊\",\"sw\":true} | filter=sepia(0.26) saturate(0.84) contrast(1.08) brightness(0.96)"
+    },
+    {
+      "name": "PWA 白标玩法参数进入内核（30s / 炸弹密集 1.6）并可真实游玩得分",
+      "ok": true,
+      "detail": "phase=playing score=33 calls=110 tris=37307"
+    },
+    {
+      "name": "静态站点包本地 HTTP 加载：启动就绪、无 Service Worker 注册",
+      "ok": true,
+      "detail": "version=1.1.0 sw=off staticRegs=[] allRegs=[\"http://127.0.0.1:58248/pwa/\"]"
+    },
+    {
+      "name": "静态站点包白标（source=window）与游戏可玩得分",
+      "ok": true,
+      "detail": "title=夜喵工坊 · NEKO NIGHT ARCADE phase=playing score=41"
+    },
+    {
+      "name": "单文件 HTML file:// 离线打开：启动就绪、内联 manifest 自检通过",
+      "ok": true,
+      "detail": "version=1.1.0 assets=46 embedded=9.10MB"
+    },
+    {
+      "name": "单文件 HTML 离线零外部请求（除 file/data/blob）",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "单文件 HTML 白标完整：品牌 / 主题 midnight / 胶片调色 / 指纹",
+      "ok": true,
+      "detail": "夜喵工坊 · NEKO NIGHT ARCADE | {\"template\":\"whack3d\",\"theme\":\"midnight\",\"style\":\"film\",\"digest\":\"0bdc0676\"}"
+    },
+    {
+      "name": "单文件 HTML 离线实玩：30s / 炸弹 1.6 / ultra 后处理 / 得分",
+      "ok": true,
+      "detail": "phase=playing score=33 limit=30000 calls=110 tris=37307 flags={\"ssao\":true,\"bloom\":true,\"smaa\":true}"
+    },
+    {
+      "name": "单文件 HTML 全程零未捕获异常 / console error",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"loadingFailed\":[]}"
+    },
+    {
+      "name": "分享链接为 #c= 配置 hash",
+      "ok": true,
+      "detail": "http://127.0.0.1:63421/index.html#c=eyJ2IjoxLCJ0Ijoid2hhY2szZCIsImIiOlsi5aSc5Za15bel5Z2KIiwiTkVLTyBOSUdIVCBBUkNBREUiXSwi"
+    },
+    {
+      "name": "打开分享链接 #c= 直接进入 Step 4 并完整还原配置",
+      "ok": true,
+      "detail": "step=3 digest=0bdc0676"
+    },
+    {
+      "name": "分享链接预览自动应用品牌 / 皮肤（whack3d + 夜喵工坊）",
+      "ok": true,
+      "detail": "夜喵工坊 · NEKO NIGHT ARCADE | {\"active\":true,\"source\":\"hash\",\"template\":\"whack3d\",\"brand\":\"夜喵工坊\",\"sw\":true}"
+    },
+    {
+      "name": "顶部「导入配置」：JSON 文件完整还原 whack3d 方案并跳到 Step 4",
+      "ok": true,
+      "detail": "template=whack3d digest=0bdc0676"
+    },
+    {
+      "name": "导入后预览就绪并应用品牌与肤质",
+      "ok": true,
+      "detail": "夜喵工坊 · NEKO NIGHT ARCADE"
+    },
+    {
+      "name": "[lane-runner] Studio 预览就绪，白标模板 lane-runner",
+      "ok": true,
+      "detail": "车道疾跑 · 暮色霓虹 · 极速追尾跑酷"
+    },
+    {
+      "name": "[lane-runner] Studio 导出单文件 HTML（≤20MB）",
+      "ok": true,
+      "detail": "5.56MB tier=ok"
+    },
+    {
+      "name": "[lane-runner] 单文件离线白标与标题正确、零外部请求",
+      "ok": true,
+      "detail": "车道疾跑 · 暮色霓虹 · 极速追尾跑酷 | assets=39 | brandTitle=车道疾跑"
+    },
+    {
+      "name": "[lane-runner] 单文件离线真实游玩：ultra / 得分推进 / 场景渲染",
+      "ok": true,
+      "detail": "phase=playing score=22 dist=44 stars=0 calls=84 tris=75667"
+    },
+    {
+      "name": "[lane-runner] 单文件离线运行零异常 / console error",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"loadingFailed\":[]}"
+    },
+    {
+      "name": "[lane-runner] Studio 导出 PWA 套件（含 sw.js + 白标配置，预算内）",
+      "ok": true,
+      "detail": "4.30MB tier=ok entries=59"
+    },
+    {
+      "name": "[tilt-maze] Studio 预览就绪，白标模板 tilt-maze",
+      "ok": true,
+      "detail": "倾斜迷宫 · TILT MAZE"
+    },
+    {
+      "name": "[tilt-maze] Studio 导出单文件 HTML（≤20MB）",
+      "ok": true,
+      "detail": "8.03MB tier=ok"
+    },
+    {
+      "name": "[tilt-maze] 单文件离线白标与标题正确、零外部请求",
+      "ok": true,
+      "detail": "倾斜迷宫 · TILT MAZE | assets=40 | brandTitle=倾斜迷宫"
+    },
+    {
+      "name": "[tilt-maze] 单文件离线真实游玩：ultra / 得分推进 / 场景渲染",
+      "ok": true,
+      "detail": "phase=playing score=250 dist=0 stars=1 calls=53 tris=47201"
+    },
+    {
+      "name": "[tilt-maze] 单文件离线运行零异常 / console error",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"loadingFailed\":[]}"
+    },
+    {
+      "name": "[tilt-maze] Studio 导出 PWA 套件（含 sw.js + 白标配置，预算内）",
+      "ok": true,
+      "detail": "5.90MB tier=ok entries=60"
+    },
+    {
+      "name": "[hoops] Studio 预览就绪，白标模板 hoops",
+      "ok": true,
+      "detail": "投篮机 · HOOP SHOT 3D"
+    },
+    {
+      "name": "[hoops] Studio 导出单文件 HTML（≤20MB）",
+      "ok": true,
+      "detail": "9.98MB tier=ok"
+    },
+    {
+      "name": "[hoops] 单文件离线白标与标题正确、零外部请求",
+      "ok": true,
+      "detail": "投篮机 · HOOP SHOT 3D | assets=37 | brandTitle=投篮机"
+    },
+    {
+      "name": "[hoops] 单文件离线真实游玩：ultra / 得分推进 / 场景渲染",
+      "ok": true,
+      "detail": "phase=playing score=3 dist=0 stars=0 calls=48 tris=20731"
+    },
+    {
+      "name": "[hoops] 单文件离线运行零异常 / console error",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"loadingFailed\":[]}"
+    },
+    {
+      "name": "[hoops] Studio 导出 PWA 套件（含 sw.js + 白标配置，预算内）",
+      "ok": true,
+      "detail": "7.44MB tier=ok entries=57"
+    },
+    {
+      "name": "连续切换 20 次：每次先调 __GAME_DESTROY__ 再重载（destroy +20）",
+      "ok": true,
+      "detail": "destroy +20, switches +20, 7.9s"
+    },
+    {
+      "name": "20 次切换后 WebGL 资源计数回落（tracked 总量无线性累积）",
+      "ok": true,
+      "detail": "tracked 275 → 275（geo 50→50，tex 47→47，prog 27→27）"
+    },
+    {
+      "name": "点击「全屏预览」进入 Fullscreen：手机框铺满视口、隐藏刘海栏、iframe 撑满",
+      "ok": true,
+      "detail": "{\"ok\":true,\"fsId\":\"phone-frame\",\"vw\":1440,\"vh\":960,\"pr\":{\"w\":1440,\"h\":960},\"fr\":{\"w\":1440,\"h\":960},\"barDisplay\":\"none\",\"btnText\":\"退出全屏\"}"
+    },
+    {
+      "name": "退出全屏后恢复预览面板与按钮文案",
+      "ok": true,
+      "detail": "{\"fs\":null,\"btnText\":\"全屏预览\"}"
+    },
+    {
+      "name": "移动端 390×844：四步均无横向溢出，卡片单列",
+      "ok": true,
+      "detail": "s0:390/390 s1:390/390 s2:390/390 s3:390/390"
+    },
+    {
+      "name": "移动端预览手机框与 iframe 宽度自适应、按钮可点（高度 ≥ 32）",
+      "ok": true,
+      "detail": "{\"x\":34,\"y\":9987,\"w\":322,\"h\":558}"
+    },
+    {
+      "name": "移动端顶栏 / 工作区 / 预览面板均在视口内",
+      "ok": true,
+      "detail": "topbar=390x59 phone=340x600"
+    },
+    {
+      "name": "Studio 全流程零未捕获异常、零 console error",
+      "ok": true,
+      "detail": "{\"ex\":[],\"ce\":[]}"
+    },
+    {
+      "name": "Studio 全流程无失败网络请求（仅预览切换时的主动中止除外）",
+      "ok": true,
+      "detail": "abortedBySwitch=0 realFailed=[]"
+    },
+    {
+      "name": "导出物离线页面零未捕获异常 / console error",
+      "ok": true,
+      "detail": "{\"pwa\":[],\"static\":[]}"
+    }
+  ],
+  "sections": {
+    "boot": {
+      "version": "1.1.0",
+      "readyMs": 49,
+      "ready": true,
+      "title": "3D 游戏工坊 · Studio 旗舰版",
+      "step": 0,
+      "template": "lane-runner",
+      "brand": {
+        "name": "车道疾跑",
+        "subtitle": "暮色霓虹 · 极速追尾跑酷"
+      },
+      "theme": "midnight",
+      "stylePack": "dusk",
+      "accent": "#38e8ff",
+      "digest": "dfc51b63",
+      "switches": 1,
+      "destroyCalls": 0,
+      "overflow": {
+        "sw": 1440,
+        "iw": 1440
+      },
+      "cards": 20,
+      "imgs": [
+        {
+          "src": "./shots/lane-runner.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/tilt-maze.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/whack3d.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/hoops.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/hop-platform.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/match3-3d.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/sokoban3d.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/diorama.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/cube-turn.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/bowling.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/escape-room.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/td3d.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/pool3d.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/golf3d.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/rhythm3d.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/room-decor.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/kart-lap.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/idle-mine3d.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/hidden3d.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        },
+        {
+          "src": "./shots/rogue3d.png",
+          "w": 780,
+          "h": 1688,
+          "complete": true
+        }
+      ],
+      "gridCols": 2,
+      "pv": {
+        "hookName": "__laneRunner",
+        "ready": true,
+        "version": "1.1.0",
+        "errors": [],
+        "whitelabel": {
+          "active": true,
+          "source": "hash",
+          "template": "lane-runner",
+          "brand": "车道疾跑",
+          "sw": true
+        },
+        "state": {
+          "phase": "menu",
+          "mode": null,
+          "score": 0,
+          "best": 0,
+          "dist": 0,
+          "lane": 1,
+          "y": 0,
+          "grounded": true,
+          "sliding": false,
+          "combo": 0,
+          "mult": 1,
+          "speed": 15.012,
+          "theme": 0,
+          "coins": 0,
+          "shield": 0,
+          "surge": 0,
+          "surgeMs": 0,
+          "magnetMs": 0,
+          "timeLeftMs": -1,
+          "over": false,
+          "endReason": "",
+          "scoreAttr": null,
+          "phaseAttr": "menu",
+          "resultAttr": null,
+          "readyAttr": "1",
+          "quality": "ultra",
+          "qualitySetting": "auto",
+          "fps": 120,
+          "isNewRecord": false,
+          "summary": null,
+          "sheet": false,
+          "sheetClosedRecently": false,
+          "lastAnnouncement": null,
+          "audio": {
+            "unlocked": false,
+            "muted": false,
+            "music": "bgm-menu",
+            "decoded": 0,
+            "stats": {
+              "decodeOk": 0,
+              "decodeFail": 0,
+              "cuesPlayed": 0,
+              "cuesSynth": 0,
+              "musicStarts": 0
+            }
+          },
+          "fullscreen": false,
+          "standalone": false,
+          "capabilities": {
+            "fullscreen": true,
+            "orientationLock": true,
+            "wakeLock": true,
+            "vibrate": true,
+            "serviceWorker": true,
+            "standalone": false,
+            "touch": false
+          },
+          "modelCount": 10
+        },
+        "appPhase": "menu",
+        "stats": {
+          "quality": "ultra",
+          "width": 352,
+          "height": 598,
+          "dpr": 1,
+          "postfx": true,
+          "postfxState": {
+            "active": true,
+            "flags": {
+              "ssao": true,
+              "bloom": true,
+              "smaa": true
+            },
+            "passes": 7,
+            "bloom": {
+              "strength": 0.15,
+              "radius": 0.38,
+              "threshold": 2.2
+            }
+          },
+          "calls": 84,
+          "triangles": 75667,
+          "points": 360,
+          "geometries": 54,
+          "textures": 26,
+          "programs": 25,
+          "frameMs": 0.3999999985098839,
+          "tracked": {
+            "geometry": 91,
+            "material": 69,
+            "texture": 3,
+            "renderTarget": 1,
+            "total": 164
+          },
+          "contextLost": false,
+          "env": "studio-2"
+        },
+        "docTitle": "车道疾跑 · 暮色霓虹 · 极速追尾跑酷",
+        "brandTitle": "车道疾跑",
+        "rootDataset": {
+          "g3dTemplate": "lane-runner",
+          "g3dTheme": "midnight",
+          "g3dStyle": "dusk",
+          "g3dDigest": "dfc51b63"
+        },
+        "hasWhitelabelStyle": true,
+        "canvasFilter": "sepia(0.14) saturate(1.18) contrast(1.04) brightness(0.97) hue-rotate(-4deg)",
+        "bodyBg": "rgb(7, 11, 24)"
+      },
+      "previewOk": true,
+      "pvStatusOn": false
+    },
+    "whackOptionsPlay": {
+      "phase": "playing",
+      "appPhase": "playing",
+      "timeLimitMs": 30000,
+      "hazardScale": 1.6,
+      "themeSpanMs": 20000,
+      "whitelabel": {
+        "active": true,
+        "source": "hash",
+        "template": "whack3d",
+        "brand": "地鼠三洞",
+        "sw": true
+      }
+    },
+    "skin": {
+      "config": {
+        "theme": "midnight",
+        "stylePack": "film",
+        "accent": "#7c9cff",
+        "digest": "6655748d"
+      },
+      "pv": {
+        "rootDataset": {
+          "g3dTemplate": "whack3d",
+          "g3dTheme": "midnight",
+          "g3dStyle": "film",
+          "g3dDigest": "6655748d"
+        },
+        "canvasFilter": "sepia(0.26) saturate(0.84) contrast(1.08) brightness(0.96)",
+        "bodyBg": "rgb(26, 16, 32)",
+        "hasWhitelabelStyle": true,
+        "whitelabel": {
+          "active": true,
+          "source": "hash",
+          "template": "whack3d",
+          "brand": "地鼠三洞",
+          "sw": true
+        }
+      }
+    },
+    "iconSource": {
+      "bytes": 24606,
+      "dims": "256x256"
+    },
+    "icon": {
+      "items": [
+        {
+          "key": "icons/icon-192.png",
+          "size": 192,
+          "bytes": 4275
+        },
+        {
+          "key": "icons/icon-512.png",
+          "size": 512,
+          "bytes": 22478
+        },
+        {
+          "key": "icons/icon-maskable-512.png",
+          "size": 512,
+          "bytes": 25583
+        },
+        {
+          "key": "icons/apple-touch-icon.png",
+          "size": 180,
+          "bytes": 5103
+        }
+      ],
+      "tiles": [
+        {
+          "cap": "主图标 192 · 192px · 4.2 KB",
+          "w": 192,
+          "h": 192
+        },
+        {
+          "cap": "主图标 512 · 512px · 22.0 KB",
+          "w": 512,
+          "h": 512
+        },
+        {
+          "cap": "Maskable 512 · 512px · 25.0 KB",
+          "w": 512,
+          "h": 512
+        },
+        {
+          "cap": "Apple Touch 180 · 180px · 5.0 KB",
+          "w": 180,
+          "h": 180
+        }
+      ]
+    },
+    "brand": {
+      "brand": {
+        "name": "夜喵工坊",
+        "subtitle": "NEKO NIGHT ARCADE"
+      },
+      "digest": "0bdc0676",
+      "docTitle": "夜喵工坊 · NEKO NIGHT ARCADE",
+      "brandTitle": "夜喵工坊",
+      "whitelabel": {
+        "active": true,
+        "source": "hash",
+        "template": "whack3d",
+        "brand": "夜喵工坊",
+        "sw": true
+      },
+      "share": "http://127.0.0.1:63421/index.html#c=eyJ2IjoxLCJ0Ijoid2hhY2szZCIsImIiOlsi5aSc5Za15bel5Z2KIiwiTkVLTyBOSUdIVCBBUkNBREUiXSwidGgiOiJtaWRuaWdodCIsInNwIjoiZmlsbSIsImEiOiIjN2M5Y2ZmIiwibyI6eyJjbGFzc2ljU2Vjb25kcyI6MzAsInN1cnZpdmFsTGl2ZXMiOjMsImhhemFyZHMiOiJoaWdoIiwidGhlbWVTcGFuU2VjIjoyMH19"
+    },
+    "share": {
+      "step": 3,
+      "template": "whack3d",
+      "brand": {
+        "name": "夜喵工坊",
+        "subtitle": "NEKO NIGHT ARCADE"
+      },
+      "theme": "midnight",
+      "stylePack": "film",
+      "accent": "#7c9cff",
+      "options": {
+        "classicSeconds": 30,
+        "survivalLives": 3,
+        "hazards": "high",
+        "themeSpanSec": 20
+      },
+      "digest": "0bdc0676",
+      "docTitle": "夜喵工坊 · NEKO NIGHT ARCADE",
+      "wl": {
+        "active": true,
+        "source": "hash",
+        "template": "whack3d",
+        "brand": "夜喵工坊",
+        "sw": true
+      }
+    },
+    "import": {
+      "step": 3,
+      "template": "whack3d",
+      "brand": {
+        "name": "夜喵工坊",
+        "subtitle": "NEKO NIGHT ARCADE"
+      },
+      "theme": "midnight",
+      "stylePack": "film",
+      "accent": "#7c9cff",
+      "options": {
+        "classicSeconds": 30,
+        "survivalLives": 3,
+        "hazards": "high",
+        "themeSpanSec": 20
+      },
+      "digest": "0bdc0676",
+      "docTitle": "夜喵工坊 · NEKO NIGHT ARCADE",
+      "wl": {
+        "active": true,
+        "source": "hash",
+        "template": "whack3d",
+        "brand": "夜喵工坊",
+        "sw": true
+      }
+    },
+    "fullscreen": {
+      "ok": true,
+      "fsId": "phone-frame",
+      "vw": 1440,
+      "vh": 960,
+      "pr": {
+        "w": 1440,
+        "h": 960
+      },
+      "fr": {
+        "w": 1440,
+        "h": 960
+      },
+      "barDisplay": "none",
+      "btnText": "退出全屏"
+    }
+  },
+  "offline": {
+    "pwa": {
+      "hook": "__whack3d",
+      "version": "1.1.0",
+      "errors": [],
+      "title": "夜喵工坊 · NEKO NIGHT ARCADE",
+      "brandTitle": "夜喵工坊",
+      "docDataset": {
+        "template": "whack3d",
+        "theme": "midnight",
+        "style": "film",
+        "digest": "0bdc0676"
+      },
+      "hasStyle": true,
+      "canvasFilter": "sepia(0.26) saturate(0.84) contrast(1.08) brightness(0.96)",
+      "manifestOk": "1",
+      "sw": "1",
+      "wl": {
+        "active": true,
+        "source": "window",
+        "template": "whack3d",
+        "brand": "夜喵工坊",
+        "sw": true
+      },
+      "stats": {
+        "quality": "ultra",
+        "width": 390,
+        "height": 844,
+        "dpr": 2,
+        "postfx": true,
+        "postfxState": {
+          "active": true,
+          "flags": {
+            "ssao": true,
+            "bloom": true,
+            "smaa": true
+          },
+          "passes": 7,
+          "bloom": {
+            "strength": 0.1362,
+            "radius": 0.32,
+            "threshold": 0.9
+          }
+        },
+        "calls": 109,
+        "triangles": 36667,
+        "points": 360,
+        "geometries": 50,
+        "textures": 47,
+        "programs": 27,
+        "frameMs": 1.5,
+        "tracked": {
+          "geometry": 140,
+          "material": 132,
+          "texture": 2,
+          "renderTarget": 1,
+          "total": 275
+        },
+        "contextLost": false,
+        "env": "studio-2"
+      },
+      "swRegs": [
+        {
+          "scope": "http://127.0.0.1:58248/pwa/",
+          "active": true
+        }
+      ],
+      "play": {
+        "phase": "playing",
+        "score": 33,
+        "timeLimitMs": 30000,
+        "hazardScale": 1.6,
+        "calls": 110,
+        "triangles": 37307,
+        "errors": []
+      }
+    },
+    "static": {
+      "version": "1.1.0",
+      "errors": [],
+      "title": "夜喵工坊 · NEKO NIGHT ARCADE",
+      "sw": "off",
+      "manifestOk": "1",
+      "wl": {
+        "active": true,
+        "source": "window",
+        "template": "whack3d",
+        "brand": "夜喵工坊",
+        "sw": false
+      },
+      "docDataset": {
+        "theme": "midnight",
+        "style": "film"
+      },
+      "swRegs": null,
+      "swRegsAll": [
+        "http://127.0.0.1:58248/pwa/"
+      ],
+      "swRegsUnderStatic": [],
+      "play": {
+        "phase": "playing",
+        "score": 41,
+        "calls": 95,
+        "triangles": 30459,
+        "errors": []
+      }
+    },
+    "single": {
+      "version": "1.1.0",
+      "errors": [],
+      "title": "夜喵工坊 · NEKO NIGHT ARCADE",
+      "brandTitle": "夜喵工坊",
+      "sw": "off",
+      "manifestOk": "1",
+      "wl": {
+        "active": true,
+        "source": "window",
+        "template": "whack3d",
+        "brand": "夜喵工坊",
+        "sw": false
+      },
+      "docDataset": {
+        "template": "whack3d",
+        "theme": "midnight",
+        "style": "film",
+        "digest": "0bdc0676"
+      },
+      "hasStyle": true,
+      "canvasFilter": "sepia(0.26) saturate(0.84) contrast(1.08) brightness(0.96)",
+      "single": {
+        "version": "1.1.0",
+        "template": "whack3d",
+        "brand": "夜喵工坊",
+        "assetCount": 46,
+        "embeddedBytes": 9545076
+      },
+      "resourceEntries": [],
+      "play": {
+        "phase": "playing",
+        "score": 33,
+        "timeLimitMs": 30000,
+        "hazardScale": 1.6,
+        "themeSpanMs": 20000,
+        "calls": 110,
+        "triangles": 37307,
+        "quality": "ultra",
+        "flags": {
+          "ssao": true,
+          "bloom": true,
+          "smaa": true
+        },
+        "errors": []
+      },
+      "externalRequests": []
+    },
+    "templates": {
+      "lane-runner": {
+        "boot": {
+          "version": "1.1.0",
+          "errors": [],
+          "title": "车道疾跑 · 暮色霓虹 · 极速追尾跑酷",
+          "brandTitle": "车道疾跑",
+          "wl": {
+            "active": true,
+            "source": "window",
+            "template": "lane-runner",
+            "brand": "车道疾跑",
+            "sw": false
+          },
+          "ds": {
+            "template": "lane-runner"
+          },
+          "hasStyle": true,
+          "assets": 39,
+          "resources": []
+        },
+        "play": {
+          "phase": "playing",
+          "score": 22,
+          "dist": 44,
+          "starsGot": 0,
+          "calls": 84,
+          "triangles": 75667,
+          "quality": "ultra",
+          "errors": []
+        },
+        "single": {
+          "bytes": 5834120,
+          "tier": "ok"
+        }
+      },
+      "tilt-maze": {
+        "boot": {
+          "version": "1.1.0",
+          "errors": [],
+          "title": "倾斜迷宫 · TILT MAZE",
+          "brandTitle": "倾斜迷宫",
+          "wl": {
+            "active": true,
+            "source": "window",
+            "template": "tilt-maze",
+            "brand": "倾斜迷宫",
+            "sw": false
+          },
+          "ds": {
+            "template": "tilt-maze"
+          },
+          "hasStyle": true,
+          "assets": 40,
+          "resources": []
+        },
+        "play": {
+          "phase": "playing",
+          "score": 250,
+          "dist": 0,
+          "starsGot": 1,
+          "calls": 53,
+          "triangles": 47201,
+          "quality": "ultra",
+          "errors": []
+        },
+        "single": {
+          "bytes": 8420430,
+          "tier": "ok"
+        }
+      },
+      "hoops": {
+        "boot": {
+          "version": "1.1.0",
+          "errors": [],
+          "title": "投篮机 · HOOP SHOT 3D",
+          "brandTitle": "投篮机",
+          "wl": {
+            "active": true,
+            "source": "window",
+            "template": "hoops",
+            "brand": "投篮机",
+            "sw": false
+          },
+          "ds": {
+            "template": "hoops"
+          },
+          "hasStyle": true,
+          "assets": 37,
+          "resources": []
+        },
+        "play": {
+          "phase": "playing",
+          "score": 3,
+          "dist": 0,
+          "starsGot": 0,
+          "calls": 48,
+          "triangles": 20731,
+          "quality": "ultra",
+          "errors": []
+        },
+        "single": {
+          "bytes": 10460693,
+          "tier": "ok"
+        }
+      }
+    }
+  },
+  "stress": {
+    "N": 20,
+    "ms": 7855,
+    "base": {
+      "switches": 12,
+      "destroy": 11,
+      "tracked": {
+        "geometry": 140,
+        "material": 132,
+        "texture": 2,
+        "renderTarget": 1,
+        "total": 275
+      },
+      "geometries": 50,
+      "textures": 47,
+      "programs": 27,
+      "contextLost": false
+    },
+    "after": {
+      "switches": 32,
+      "destroy": 31,
+      "tracked": {
+        "geometry": 140,
+        "material": 132,
+        "texture": 2,
+        "renderTarget": 1,
+        "total": 275
+      },
+      "geometries": 50,
+      "textures": 47,
+      "programs": 27,
+      "contextLost": false,
+      "template": "whack3d",
+      "ready": true,
+      "errors": []
+    },
+    "dDestroy": 20,
+    "dSwitch": 20
+  },
+  "mobile": {
+    "viewport": "390x844@2x",
+    "steps": [
+      {
+        "step": 0,
+        "sw": 390,
+        "iw": 390,
+        "sh": 10805,
+        "topbar": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 59
+        },
+        "grid": 1,
+        "phone": {
+          "x": 25,
+          "y": 9954,
+          "w": 340,
+          "h": 600
+        },
+        "frame": {
+          "x": 34,
+          "y": 9987,
+          "w": 322,
+          "h": 558
+        },
+        "previewActions": [
+          {
+            "text": "试玩一局",
+            "h": 38
+          },
+          {
+            "text": "重载",
+            "h": 38
+          },
+          {
+            "text": "全屏预览",
+            "h": 38
+          }
+        ],
+        "stepW": 366,
+        "overflowEls": [
+          "rail__steps",
+          "LI",
+          "rail__step  ",
+          "rail__text"
+        ]
+      },
+      {
+        "step": 1,
+        "sw": 390,
+        "iw": 390,
+        "sh": 2657,
+        "topbar": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 59
+        },
+        "grid": null,
+        "phone": {
+          "x": 25,
+          "y": 1806,
+          "w": 340,
+          "h": 600
+        },
+        "frame": {
+          "x": 34,
+          "y": 1839,
+          "w": 322,
+          "h": 558
+        },
+        "previewActions": [
+          {
+            "text": "试玩一局",
+            "h": 38
+          },
+          {
+            "text": "重载",
+            "h": 38
+          },
+          {
+            "text": "全屏预览",
+            "h": 38
+          }
+        ],
+        "stepW": 366,
+        "overflowEls": [
+          "rail__steps",
+          "LI",
+          "rail__step  ",
+          "rail__text"
+        ]
+      },
+      {
+        "step": 2,
+        "sw": 390,
+        "iw": 390,
+        "sh": 6945,
+        "topbar": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 59
+        },
+        "grid": null,
+        "phone": {
+          "x": 25,
+          "y": 6094,
+          "w": 340,
+          "h": 600
+        },
+        "frame": {
+          "x": 34,
+          "y": 6127,
+          "w": 322,
+          "h": 558
+        },
+        "previewActions": [
+          {
+            "text": "试玩一局",
+            "h": 38
+          },
+          {
+            "text": "重载",
+            "h": 38
+          },
+          {
+            "text": "全屏预览",
+            "h": 38
+          }
+        ],
+        "stepW": 366,
+        "overflowEls": [
+          "rail__steps",
+          "LI",
+          "rail__step  ",
+          "rail__text"
+        ]
+      },
+      {
+        "step": 3,
+        "sw": 390,
+        "iw": 390,
+        "sh": 4206,
+        "topbar": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 59
+        },
+        "grid": null,
+        "phone": {
+          "x": 25,
+          "y": 3355,
+          "w": 340,
+          "h": 600
+        },
+        "frame": {
+          "x": 34,
+          "y": 3388,
+          "w": 322,
+          "h": 558
+        },
+        "previewActions": [
+          {
+            "text": "试玩一局",
+            "h": 38
+          },
+          {
+            "text": "重载",
+            "h": 38
+          },
+          {
+            "text": "全屏预览",
+            "h": 38
+          }
+        ],
+        "stepW": 366,
+        "overflowEls": [
+          "rail__steps",
+          "LI",
+          "rail__step is-on ",
+          "rail__text"
+        ]
+      }
+    ]
+  },
+  "errors": {
+    "studioA": {
+      "exceptions": [],
+      "consoleErrors": [],
+      "loadingFailed": []
+    },
+    "studioB": {
+      "exceptions": [],
+      "consoleErrors": [],
+      "loadingFailed": []
+    },
+    "studioC": {
+      "exceptions": [],
+      "consoleErrors": [],
+      "loadingFailed": []
+    }
+  },
+  "exportsSummary": {
+    "json": {
+      "filename": "whack3d-0bdc0676.game.config.json",
+      "bytes": 441
+    },
+    "pwa:whack3d": {
+      "filename": "whack3d-0bdc0676-pwa.zip",
+      "bytes": 7923328,
+      "tier": "ok",
+      "entries": 66
+    },
+    "single:whack3d": {
+      "filename": "whack3d-0bdc0676-whack3d-single.html",
+      "bytes": 11208815,
+      "tier": "ok"
+    },
+    "static:whack3d": {
+      "filename": "whack3d-0bdc0676-static.zip",
+      "bytes": 7921094,
+      "tier": "ok",
+      "entries": 64
+    },
+    "pwa:lane-runner": {
+      "filename": "lane-runner-dfc51b63-pwa.zip",
+      "bytes": 4505943,
+      "tier": "ok",
+      "entries": 59
+    },
+    "single:lane-runner": {
+      "filename": "lane-runner-dfc51b63-lane-runner-single.html",
+      "bytes": 5834120,
+      "tier": "ok"
+    },
+    "pwa:tilt-maze": {
+      "filename": "tilt-maze-5215998b-pwa.zip",
+      "bytes": 6182803,
+      "tier": "ok",
+      "entries": 60
+    },
+    "single:tilt-maze": {
+      "filename": "tilt-maze-5215998b-tilt-maze-single.html",
+      "bytes": 8420430,
+      "tier": "ok"
+    },
+    "pwa:hoops": {
+      "filename": "hoops-cc45103b-pwa.zip",
+      "bytes": 7796288,
+      "tier": "ok",
+      "entries": 57
+    },
+    "single:hoops": {
+      "filename": "hoops-cc45103b-hoops-single.html",
+      "bytes": 10460693,
+      "tier": "ok"
+    }
+  },
+  "finishedAt": "2026-12-31T17:53:01.065Z",
+  "summary": {
+    "ok": true,
+    "total": 91,
+    "passed": 91,
+    "failed": []
+  }
+}

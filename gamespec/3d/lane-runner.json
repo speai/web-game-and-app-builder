@@ -1,0 +1,1275 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:lane-runner",
+  "engine": "3d",
+  "slug": "lane-runner",
+  "title": "车道疾跑",
+  "titleEn": "Lane Runner 3D",
+  "category": {
+    "id": "run",
+    "label": "跑酷",
+    "labelEn": "Runner"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:25.585Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "暮色霓虹里的三车道追尾跑酷：换道、跳跃、滑铲，擦身超车拿连击，三段主题世界越跑越快。",
+  "stats": {
+    "nodes": 20,
+    "verified": 20,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 48,
+    "assetsBytes": 11137423
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；街景贴图 / 图标 / 启动屏由本地 ComfyUI 生成",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:lane-runner:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/lane-runner/art-bible.md",
+          "bytes": 15285,
+          "sha256": "bb2ef7d75fd21152ba61d392dbd9fca1ec96d318d59f4a65e50f8ce697206331"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/lane-runner/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-lane-runner/package.json",
+          "bytes": 274,
+          "sha256": "00c145fcb1307176b3689b3394facae0b4306b3c7318192c9b2d21aaa099b79e"
+        },
+        {
+          "path": "engines/3d/examples/lane-runner/lane-runner-1.1.0-single.json",
+          "bytes": 7457,
+          "sha256": "99ba9a1ba5897f9381711a9a484972ef44a91be8dd37a0899b4ca4de409ba114"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 6 项 · 模式 3 个（无尽冲刺 / 限时冲分 / 每日挑战）· 内核包 kernel-lane-runner",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-lane-runner/package.json"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-lane-runner",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-lane-runner/src/constants.ts",
+          "bytes": 3407,
+          "sha256": "2520c95648b908d50fa8c069edb5df35ca4c2c431a2a1b48311c51fd11b2eef4"
+        },
+        {
+          "path": "engines/3d/packages/kernel-lane-runner/src/index.ts",
+          "bytes": 140,
+          "sha256": "05f391929dabb6ff14d32b3ad50260d242702796dacd4cba9bd6cbb267ee4b48"
+        },
+        {
+          "path": "engines/3d/packages/kernel-lane-runner/src/kernel.ts",
+          "bytes": 13404,
+          "sha256": "b0c5fd6464532ca9f66c296a935808dfc4ad192f707af8eac9c5a86de8695271"
+        },
+        {
+          "path": "engines/3d/packages/kernel-lane-runner/src/spawner.ts",
+          "bytes": 7553,
+          "sha256": "c8f8c50b22a2c8b3bb2f70adc614e6a45479b73ff2f4cc2b9ecd047e5708a7e3"
+        },
+        {
+          "path": "engines/3d/packages/kernel-lane-runner/src/types.ts",
+          "bytes": 4320,
+          "sha256": "644e564e8c84c1dfcb91741d2fdf2b0b1fe1decff4013b5a324db7bc2b8d4a86"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "5 个源文件 · 单测 1 个文件 / 669 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-lane-runner/test/kernel.test.ts"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（10 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/models/char-runner.glb",
+          "bytes": 341896,
+          "sha256": "1cf60d230bd2f0e0ddae75d08f30dedb5692ade0e771578aec45e74d4c37e856",
+          "label": "char-runner"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/models/obstacle-block.glb",
+          "bytes": 103888,
+          "sha256": "8b543576cfc29b880c44639505b467af901f4d7e63cb12d69487b2884949ea24",
+          "label": "obstacle-block"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/models/obstacle-hurdle.glb",
+          "bytes": 91680,
+          "sha256": "8b76c4655b87b3bd47f92d4dd6be230a4c568770386f1b07e1d347f23c94e755",
+          "label": "obstacle-hurdle"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/models/obstacle-beam.glb",
+          "bytes": 121112,
+          "sha256": "1dd291f3acf68f915d363c6a3a20e5d73c595b0e1d5ee7eb7078bc07038191b6",
+          "label": "obstacle-beam"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/models/pickup-coin.glb",
+          "bytes": 22192,
+          "sha256": "bc8b9cdefd0d025300310fbe10996ec4f1d8b9d002f63118ff0a863ebac6795d",
+          "label": "pickup-coin"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/models/pickup-shield.glb",
+          "bytes": 25208,
+          "sha256": "b7e76d9c79bb598da8af51d947e2abf871f0fe63ec973be15763d064f652196a",
+          "label": "pickup-shield"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/models/pickup-magnet.glb",
+          "bytes": 61328,
+          "sha256": "3159985e3a39558a32c82b71a9d6813430cc316848219c912ea6e2a1cf6fb135",
+          "label": "pickup-magnet"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/models/env-city.glb",
+          "bytes": 371984,
+          "sha256": "89b3cb928620019d8bf7ed68e3a6d64788d52ddaa311d4ccfa4b86fd962089c1",
+          "label": "env-city"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/models/env-canyon.glb",
+          "bytes": 184372,
+          "sha256": "803059888f04010fb7159d00677bb92a8c758efe47f19b58ba2a506e8cc4516f",
+          "label": "env-canyon"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/models/env-snow.glb",
+          "bytes": 249704,
+          "sha256": "c909e1c0a328dfa3e600e235b14d22861753933c1b54fc67cdc5c13f6e061bee",
+          "label": "env-snow"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/lane-runner/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/lane-runner/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:comfy:concept-city",
+      "stage": "texture",
+      "title": "Art Bible 情绪板 · 霓虹城主题",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "游戏概念美术：暮色蓝调时刻的霓虹赛博都市，一条被雨水打湿、反光的宽阔马路笔直伸向远方，三车道；画面下方中央是一个背着发光能量背包、戴青色全息护目镜的未来感跑者背影，正向前奔跑；两侧是深紫与午夜蓝的高楼剪影，楼体挂着青色与粉红色的霓虹灯带与抽象灯牌，路缘嵌着青色发光灯带，远景是雾中发光的城市轮廓与巨大的暖橙色落日余晖；电影级游戏概念设计，高对比霓虹配色，干净利落的构图，画面通透，无文字。",
+      "seed": 1201,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/lane-runner/comfy/selected/concept-city.png",
+          "bytes": 1265992,
+          "sha256": "4c40111eecf4691c05e9f40c97d4219f4e53b0f1c551f9bcbf98fe3e1aa48525"
+        }
+      ],
+      "durationMs": 87832,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job concept-city · 768×1344 · 服务端 87769 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+      "evidence": [
+        "engines/3d/assets-src/lane-runner/comfy/jobs/concept-city.json",
+        "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:comfy:concept-canyon",
+      "stage": "texture",
+      "title": "Art Bible 情绪板 · 赤岩峡谷主题",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "游戏概念美术：赤岩峡谷的日落追逐，一条三车道公路在巨大的红色砂岩台地与石柱之间笔直延伸，路面略带暖色反光，路缘嵌着暖橙色发光灯带；画面下方中央是一个背着发光蓝色能量背包的跑者背影正向前奔跑；两侧是高耸的层叠红岩、天然石拱门与发光的青色水晶簇，空气中有温暖的金色尘雾，远景是燃烧般的橙红色晚霞与紫色云层；电影级游戏概念设计，强烈冷暖对比，干净利落的构图，画面通透，无文字。",
+      "seed": 1202,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/lane-runner/comfy/selected/concept-canyon.png",
+          "bytes": 1381121,
+          "sha256": "ca634ff1cfd246fc5e5d2e8d12ab1ec33ce65875b0b5e78cc292798f74cb07b8"
+        }
+      ],
+      "durationMs": 4269,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job concept-canyon · 768×1344 · 服务端 4190 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+      "evidence": [
+        "engines/3d/assets-src/lane-runner/comfy/jobs/concept-canyon.json",
+        "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:comfy:concept-snow",
+      "stage": "texture",
+      "title": "Art Bible 情绪板 · 极光雪原主题",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "游戏概念美术：极光雪原之夜，一条三车道冰封公路笔直伸向远方，路面泛着冷蓝色反光，路缘嵌着青绿色发光灯带；画面下方中央是一个背着发光能量背包的跑者背影正向前奔跑；两侧是覆雪的松树、蓝白色冰晶岩柱与半透明的冰拱门，路旁飘着极光色的旗幡，天空中绿色与紫色的极光带舞动，远处是雪山轮廓，细雪飘落；电影级游戏概念设计，冷峻通透的蓝绿配色，干净利落的构图，无文字。",
+      "seed": 1203,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/lane-runner/comfy/selected/concept-snow.png",
+          "bytes": 1541460,
+          "sha256": "98d5e45536c333d72b2a300c395f4449a857808e40a84328ad4e9fe22ca9e41a"
+        }
+      ],
+      "durationMs": 4216,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job concept-snow · 768×1344 · 服务端 4151 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+      "evidence": [
+        "engines/3d/assets-src/lane-runner/comfy/jobs/concept-snow.json",
+        "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:comfy:tex-neon-sign-a",
+      "stage": "texture",
+      "title": "env-city 霓虹招牌贴图 A（同时嵌入 env-city.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "一块正方形霓虹灯牌特写：深蓝黑色金属底板上，由青色与洋红色的发光霓虹灯管组成的抽象几何图案——向前的双箭头、三道速度线与六边形环，灯管边缘有柔和光晕，玻璃灯管质感，对称居中构图，平面正视设计图，极简，无文字无字母。",
+      "seed": 1211,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/textures/tex-neon-sign-a.jpg",
+          "bytes": 156932,
+          "sha256": "cfbb48c725d27b487cec9bc4d86fcc7962c0b471d5bf6d98058e07247a9634ec",
+          "label": "tex-neon-sign-a"
+        }
+      ],
+      "durationMs": 4205,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-neon-sign-a · 1024×1024 · 服务端 4142 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json · 母版出图（apps/lane-runner/public/assets/textures/tex-neon-sign-a.png）未入库，此处指向由母版派生的发布文件：tex-neon-sign-a",
+      "evidence": [
+        "engines/3d/assets-src/lane-runner/comfy/jobs/tex-neon-sign-a.json",
+        "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:comfy:tex-neon-sign-b",
+      "stage": "texture",
+      "title": "env-city 霓虹招牌贴图 B（同时嵌入 env-city.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "一块正方形霓虹灯牌特写：深紫黑色金属格栅底板上，由暖橙色与粉红色的发光霓虹灯管组成的抽象图案——一轮半圆落日、向远方延伸的透视车道线、星芒点缀，灯管边缘有柔和光晕，玻璃灯管质感，对称居中构图，平面正视设计图，极简，无文字无字母。",
+      "seed": 1212,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/textures/tex-neon-sign-b.jpg",
+          "bytes": 128584,
+          "sha256": "bb2b3e0d8aa7c0f34a409d5c24c68825e12ee305e3fe18ba9a44641c9ea6f2d5",
+          "label": "tex-neon-sign-b"
+        }
+      ],
+      "durationMs": 4222,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-neon-sign-b · 1024×1024 · 服务端 4158 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json · 母版出图（apps/lane-runner/public/assets/textures/tex-neon-sign-b.png）未入库，此处指向由母版派生的发布文件：tex-neon-sign-b",
+      "evidence": [
+        "engines/3d/assets-src/lane-runner/comfy/jobs/tex-neon-sign-b.json",
+        "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版（再由 PIL 派生 512 / 192 / maskable / apple-touch）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标设计：深靛蓝色圆角方形底，中央是一个向前冲刺的未来感跑者剪影（戴发光护目镜、背发光能量背包），脚下是三条向远处汇聚的青色发光车道线，背景有一轮暖橙色落日和洋红色速度光线，霓虹渐变，强烈的中心构图，扁平与微立体结合的高级图标质感，干净、醒目、高对比，无文字。",
+      "seed": 1221,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/lane-runner/comfy/selected/icon-master.png",
+          "bytes": 843130,
+          "sha256": "3cb2f5a4b1ad61284a39af2c8d29b43432b2d1fa10474d2225f78838949b9585"
+        }
+      ],
+      "durationMs": 4276,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4217 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+      "evidence": [
+        "engines/3d/assets-src/lane-runner/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "启动屏主视觉（竖屏，转 WebP 1170×2532）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖屏手机游戏启动画面主视觉：暮色霓虹都市的雨夜街道，一条湿润反光的三车道公路从画面底部中央笔直延伸向远方，路面倒映着青色与粉红色的霓虹灯牌；画面下方中央是一位戴青色全息护目镜、背发光能量背包的跑者背影正向前冲刺，身后拉出青色与粉色的光带粒子；两侧是深紫色高楼、暖橙色落日、霓虹灯带与光晕，天空由上方的午夜蓝渐变到地平线的紫红与橙粉；电影级游戏主视觉插画，高细节，高对比，上方留出大面积干净天空，无文字。",
+      "seed": 1231,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/lane-runner/comfy/selected/splash-portrait.png",
+          "bytes": 1387990,
+          "sha256": "3a0ad1dcb53dba0b706ce9e2f3551ba83dd0d20d38b1953985b93b0989a4b033"
+        }
+      ],
+      "durationMs": 5277,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 768×1664 · 服务端 5213 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+      "evidence": [
+        "engines/3d/assets-src/lane-runner/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "启动屏主视觉（横屏，转 WebP 2532×1170）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横屏宽幅手机游戏主视觉插画：暮色蓝调时刻的霓虹赛博都市，一条被雨水打湿、倒映着霓虹灯光的三车道公路从画面底部中央笔直伸向远方地平线的暖橙色落日；画面中央偏下是一位戴青色全息护目镜、背发光能量背包的跑者背影正向前奔跑；两侧是深紫与午夜蓝的高楼剪影、青色与粉红色的霓虹灯牌与光带、路缘青色灯带，远处是雾中的城市轮廓；超宽电影级构图，高对比霓虹配色，画面通透，无文字。",
+      "seed": 1232,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/lane-runner/comfy/selected/splash-landscape.png",
+          "bytes": 1462993,
+          "sha256": "99fb1da031b4cd2df866e9ec84b911b84c8b8626b2a0f01e24192c03379f1e4a"
+        }
+      ],
+      "durationMs": 5260,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1664×768 · 服务端 5199 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+      "evidence": [
+        "engines/3d/assets-src/lane-runner/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 8 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/textures/tex-neon-sign-a.jpg",
+          "bytes": 156932,
+          "sha256": "cfbb48c725d27b487cec9bc4d86fcc7962c0b471d5bf6d98058e07247a9634ec",
+          "label": "tex-neon-sign-a"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/textures/tex-neon-sign-b.jpg",
+          "bytes": 128584,
+          "sha256": "bb2b3e0d8aa7c0f34a409d5c24c68825e12ee305e3fe18ba9a44641c9ea6f2d5",
+          "label": "tex-neon-sign-b"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/ui/splash-portrait.webp",
+          "bytes": 108768,
+          "sha256": "6dfe78fa0a1df8d0bcbcaeebea44fb2538fbc2a9583e6256b9a13e91f04c1faa",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/ui/splash-landscape.webp",
+          "bytes": 121292,
+          "sha256": "953af367c363ab9bd723048c3aaa12f28c5be5145fd7edcbfdf7972416d1a7b0",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/icons/icon-512.png",
+          "bytes": 295736,
+          "sha256": "22c754415f5b884f1da64276834fd0c8fb1bb9fccb7c166787128fd1d1757379",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/icons/icon-192.png",
+          "bytes": 55099,
+          "sha256": "022a711a41624a189caf48a8f507b0e046ac2f7ca08c4639c8edb1a0213a896f",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/icons/icon-maskable-512.png",
+          "bytes": 181320,
+          "sha256": "985d45d7311fcd9ae0eaf102b2a78552add1b6bc4c49883ef6202143615229e9",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/icons/apple-touch-icon.png",
+          "bytes": 42644,
+          "sha256": "96bd4d788b326c388d021fc487f6565a0abc5baca8b3ef07f60ac80ddc9a3c38",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:bgm:bgm-neon-drive",
+      "stage": "audio",
+      "title": "BGM · bgm-neon-drive",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "High-energy neon city endless runner, driving synthwave beat, pulsing octave bass, bright arpeggios, heroic synth lead, funky guitar chops, fast night chase momentum, powerful wide stereo mix, seamless loop.",
+      "seed": 2026123131,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/bgm-neon-drive.mp3",
+          "bytes": 1161418,
+          "sha256": "edc206514ebb064ea9a2b181856f0fec4615a3dad80f1598f93ffb5682b27d3c",
+          "label": "bgm-neon-drive"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "128 BPM · E minor · 母带 58s 无缝循环 · -16.37 LUFS · TP -3.9 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:05:33.169Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:bgm:bgm-canyon-pulse",
+      "stage": "audio",
+      "title": "BGM · bgm-canyon-pulse",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Cinematic desert canyon chase rock-electro, gritty analog bass, driving tribal drums, twangy tremolo guitar motif, echoing synth pads, urgent adventure momentum, bold wide stereo mix, seamless loop.",
+      "seed": 2026123132,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/bgm-canyon-pulse.mp3",
+          "bytes": 1161420,
+          "sha256": "fb53b1a29440612c5a163c6447d69746e1d201f7a26557997cd59d0b69cf6cfd",
+          "label": "bgm-canyon-pulse"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "120 BPM · D minor · 母带 58s 无缝循环 · -16.41 LUFS · TP -4.15 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:16.551Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（24 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-ui-tap.mp3",
+          "bytes": 1087,
+          "sha256": "96c26e351c2d7e0ec96636f5423e7fbcd47b3cb3cac3608653310b11d7d132f0",
+          "label": "sfx-ui.tap"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-ui-confirm.mp3",
+          "bytes": 2341,
+          "sha256": "cea53847b06aa12f09e4425d3e44d09388581461a0ffc5c3d4bc6e78695f0af7",
+          "label": "sfx-ui.confirm"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-ui-cancel.mp3",
+          "bytes": 1923,
+          "sha256": "ca5807e4c3b6b7d889ca69c92675cff7cdd822690dcc41d7191a4b5314614a92",
+          "label": "sfx-ui.cancel"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-ui-toggle.mp3",
+          "bytes": 1296,
+          "sha256": "54a38445e551568479a6ab27ff39e85349248ae3b66cc621ebfe91208adffb83",
+          "label": "sfx-ui.toggle"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-ui-error.mp3",
+          "bytes": 2550,
+          "sha256": "907db0ec2a3434db8d9dcc01f98236f69d0b21757d4822ceb7e90ec339ccbed0",
+          "label": "sfx-ui.error"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-ui-countdown.mp3",
+          "bytes": 1923,
+          "sha256": "7111d3e90be9d77011404211fdc2b1b56a58fab84d93a9073789bb342b1a74b4",
+          "label": "sfx-ui.countdown"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-ui-go.mp3",
+          "bytes": 2968,
+          "sha256": "6c7f72749838e24e91886b28d7f95cdd70a34aee50c8883e8a8f7cf116f50508",
+          "label": "sfx-ui.go"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-ui-win.mp3",
+          "bytes": 7775,
+          "sha256": "f4400487d96af5a04127b1d176be0c33fb89bbfeaa1bb49395edbe6155774134",
+          "label": "sfx-ui.win"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-ui-lose.mp3",
+          "bytes": 6521,
+          "sha256": "f3125e4fa7310c26c084eabb3172759a4e05a2744d12ed5f86300cf01ae52f60",
+          "label": "sfx-ui.lose"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-game-coin.mp3",
+          "bytes": 2132,
+          "sha256": "91e659c4296bb6ada86cb5d18089a09935e03320a0ec39f795c3f7da0010fe73",
+          "label": "sfx-game.coin"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-game-combo.mp3",
+          "bytes": 2968,
+          "sha256": "46f07dfbed687bfb88ae22cfb4cf3ccc290a074039b576ef2183612ab6eefca6",
+          "label": "sfx-game.combo"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-game-combo-break.mp3",
+          "bytes": 2968,
+          "sha256": "19c2ec343d4c9f415a8368acee26a7675435afb0af8a5eba105c75eca50af16f",
+          "label": "sfx-game.combo-break"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-game-jump.mp3",
+          "bytes": 2132,
+          "sha256": "00be0fc3b76e9232f274b3e253f8b889049cadfcb059c3e29e6ca1ea23be9780",
+          "label": "sfx-game.jump"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-game-land.mp3",
+          "bytes": 1923,
+          "sha256": "13cfd282621f584b0990a1ce21e760f4e7daa6c6ccb3a7dba11715289dd673c4",
+          "label": "sfx-game.land"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-game-slide.mp3",
+          "bytes": 3386,
+          "sha256": "8b50cf789a28e92b294b5b890ba78bdf4253d2ead835cd4a72541e5ae8de0283",
+          "label": "sfx-game.slide"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-game-dash.mp3",
+          "bytes": 5058,
+          "sha256": "ddba8840e028330cb2e186355e17604e209993cb47306a0f535df2bded22a7c7",
+          "label": "sfx-game.dash"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-game-hit.mp3",
+          "bytes": 2759,
+          "sha256": "02b43fc392b2015ba9eb031e083af14ff6b28106e34ff636c2ca9c8c8079a7f0",
+          "label": "sfx-game.hit"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-game-shield.mp3",
+          "bytes": 4013,
+          "sha256": "781b4ee336bf8d7d2a652dd0eb03b618105aa8a725d1599105e7097d2accd902",
+          "label": "sfx-game.shield"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-game-powerup.mp3",
+          "bytes": 3386,
+          "sha256": "16b495624c7b1f4ac6b25c303d1e7927c76ddcf67ff3e786d7262bf3d90e19a4",
+          "label": "sfx-game.powerup"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-game-powerdown.mp3",
+          "bytes": 2968,
+          "sha256": "1ca5751dc624ea758caad9b5f0ef9b0635f17978ec6aa3bb155cb2fce5795bf4",
+          "label": "sfx-game.powerdown"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-obj-magnet.mp3",
+          "bytes": 3386,
+          "sha256": "fe4e39d4f4b5e91cf8dcb7c77a732e8834c87a2704fca01701f048270f9693ee",
+          "label": "sfx-obj.magnet"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-obj-metal-hit.mp3",
+          "bytes": 4013,
+          "sha256": "2d8144421e7b3da32b4c7e8787f1d8010c4f7834aa8730e67eed3e9d51103e88",
+          "label": "sfx-obj.metal-hit"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-game-score.mp3",
+          "bytes": 2341,
+          "sha256": "b40c82594d50426dd47c2a711c5a8ff1501ec3b916293574512b37cca9f85b15",
+          "label": "sfx-game.score"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/audio/sfx-sport-whistle.mp3",
+          "bytes": 4013,
+          "sha256": "576f99dc29523aac6ec03b42ae7d760f7b2d80156b3c35979774c598b23f829f",
+          "label": "sfx-sport.whistle"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/lane-runner/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/lane-runner/audio/sfx-manifest.json"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/lane-runner/package.json",
+          "bytes": 322,
+          "sha256": "164b87d82a9e6a4db8c531dfad3ea40bf626bb9fcf5c31196f7f066902948015"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/index.html",
+          "bytes": 4151,
+          "sha256": "7157ebc1d63d68b138122f7b513bc03592ee1c188b0508993269b9b288ea72a3"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "39980ddff058759d050183263eea38a6526e439dc81a4d211962a14f5aaa4482"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/src/audio.ts",
+          "bytes": 1705,
+          "sha256": "8b6ce8275d9277a2a811705165f5907653f63b4549d4fe4400dad5213953e89b"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/src/env.d.ts",
+          "bytes": 104,
+          "sha256": "227a9b68a24f0ec0c094c290a60b785074d8d2a4225137b63f2555479b2f32af"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/src/i18n.ts",
+          "bytes": 15137,
+          "sha256": "228adab392f96b1c0e928a3405399d746cb3fe53775694b9dd4d68ea159fc330"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/src/input.ts",
+          "bytes": 6266,
+          "sha256": "1d399b994ae0e60f022d5c3383d89bb8b9f787b388081aedc75a07a0d7b1acfe"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/src/main.ts",
+          "bytes": 49201,
+          "sha256": "29d4903490b6526b9d70393a41e2d66c86b137c3666802208296605edfe51acd"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/src/options.ts",
+          "bytes": 10697,
+          "sha256": "645dace754ca150a77f90ff7ad6c567789b2bb4f456601ba79d59e906d9482c1"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/src/scene.ts",
+          "bytes": 36835,
+          "sha256": "aab7a6c7b69c06e0c56c1957e9eacbefdf7a3fd385505d935dcf96b8742fdc40"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/src/style.css",
+          "bytes": 38688,
+          "sha256": "f7245d89415b32af6d3b4c9fa55dece86ffbf29921f66f317f0b1813b5ffd38d"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/src/ui.ts",
+          "bytes": 41342,
+          "sha256": "126ab6ace75dc418b15568fc51cb7588aab4af529342a587f89f10b471f32c39"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/lane-runner-app@1.1.0（9 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/lane-runner/package.json"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/lane-runner/manifest.json",
+          "bytes": 4736,
+          "sha256": "98b89f546c5dcea2caa7d08444765b3087627202ab1c65459397329875837a7d"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/lane-runner/app.js",
+          "bytes": 1184582,
+          "sha256": "22717f875f65e1c5fff6e9f1ba2ac7db56092222a338d49965348da04c682d49"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/lane-runner/app.css",
+          "bytes": 34050,
+          "sha256": "73ebc3be2608cb7344de339ef08732193c6234c150f45ceab29373a969683172"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/dist/index.html",
+          "bytes": 4330,
+          "sha256": "b8ea89021a7642778c6192c5dfaebd11e166fc038dade495f73383e4e5e7e0b9"
+        }
+      ],
+      "durationMs": 1270,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:49.870Z · dist 55 文件 / 6.57 MB · app.js 1,184,582 B · app.css 34,050 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/lane-runner/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/lane-runner/lane-runner-1.1.0-single.html",
+          "bytes": 5497374,
+          "sha256": "0d2f1dc0dd208621e03db8b3ae5fafbfc3be7dd9b22a6217fcd5f22867693149"
+        },
+        {
+          "path": "engines/3d/examples/lane-runner/lane-runner-1.1.0-web.zip",
+          "bytes": 4499084,
+          "sha256": "b25d4362342bad7f3e0caf5fdddc1a6383b455772228bb30f08e6eb9b04d8542"
+        }
+      ],
+      "durationMs": 1230,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 5.24 MB（软 15 / 硬 20 MB）· 内联 38 文件（10 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 502 ms / 首屏 480 ms） · Web ZIP 57 条目",
+      "evidence": [
+        "engines/3d/examples/lane-runner/lane-runner-1.1.0-single.json",
+        "engines/3d/examples/lane-runner/lane-runner-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:lane-runner:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头缓慢向前推进，雨夜霓虹赛博都市的三车道公路笔直伸向远方，湿润路面上的霓虹倒影随水波微微晃动，远处暖橙色落日余晖闪烁，跑者背影的发光能量背包呼吸灯明暗变化，两侧霓虹灯牌轻微闪烁，细雨飘落，电影级运镜，画面稳定连贯，无文字",
+      "seed": 20261231,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/ui/splash-landscape.webp",
+          "bytes": 121292,
+          "sha256": "953af367c363ab9bd723048c3aaa12f28c5be5145fd7edcbfdf7972416d1a7b0",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/video/intro.mp4",
+          "bytes": 1173857,
+          "sha256": "cbdbd9936a45e49cddea57bca6c2fecbf175f87fd1a44ba94c9b6fe89b1813f0",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/video/intro-master.mp4",
+          "bytes": 2332969,
+          "sha256": "48cdac1b1282ec7cce0ce1aaf63b76ccd5ead85cd1380e56d1f8561e92881c08",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/video/outro.mp4",
+          "bytes": 1160256,
+          "sha256": "797ffc4fd37efbe58d501c2a29be6f18be967d35efab89993a3a0dae62ca2081",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/lane-runner/public/assets/video/transition.mp4",
+          "bytes": 1407934,
+          "sha256": "7ad105467f6f0a1b8aab8894e891485ed64e69bb6b99d424b59d7e73f188ac84",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1688941,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 1.12 MB · SSIM 0.882 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 2.22 MB · SSIM 0.916 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 1.11 MB · SSIM 0.883 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.34 MB · SSIM 0.884 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/lane-runner/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/lane-runner-intro-fast-20261231T042957.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/lane-runner-strip.jpg",
+        "engines/3d/apps/lane-runner/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/lane-runner-intro-master-20261231T042000.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/lane-runner-master-strip.jpg",
+        "engines/3d/apps/lane-runner/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/lane-runner-outro-fast-20261231T150506.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/lane-runner-outro-strip.jpg",
+        "engines/3d/apps/lane-runner/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/lane-runner-transition-fast-20261231T161122.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/lane-runner-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.882（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.916（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.883（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.884（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "44/44 项通过 · app v0.17.1 · 载入 423 ms",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-lane-runner-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "11/11 项通过 · app v?",
+      "date": "2026-12-28",
+      "evidence": "engines/3d/docs/probes/2026-12-28-lane-runner-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 24/24 · 视口 23/23 · 安全区 3/3 · 探针 5/5 · AppFeel 14/14 · 异常 0 · console error 0 · 耗时 108s",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-lane-runner-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 0 · 待补 0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-lane-runner-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 502 ms / 首屏 480 ms · 内联 38 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/lane-runner/lane-runner-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 669 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-lane-runner/test/kernel.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 2 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/lane-runner/assets.manifest.json",
+      "role": "manifest",
+      "note": "48 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/lane-runner/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/lane-runner/lane-runner-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-lane-runner/test/kernel.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/lane-runner/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "8 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/lane-runner/comfy/jobs/concept-city.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/lane-runner/comfy/jobs/concept-canyon.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/lane-runner/comfy/jobs/concept-snow.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/lane-runner/comfy/jobs/tex-neon-sign-a.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/lane-runner/comfy/jobs/tex-neon-sign-b.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/lane-runner/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/lane-runner/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/lane-runner/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/assets-src/lane-runner/audio/sfx-manifest.json",
+      "role": "manifest"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/lane-runner/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 55 文件"
+    },
+    {
+      "path": "engines/3d/examples/lane-runner/lane-runner-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 57 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-lane-runner-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-28-lane-runner-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-lane-runner-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-lane-runner-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

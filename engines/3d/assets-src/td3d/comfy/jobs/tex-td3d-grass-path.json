@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "fc26ad1a-4063-4e73-bb6c-aa74c19efa37",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6102,
+  "promptText": "正方形四方连续平铺材质贴图：卡通奇幻风格的古老暖米色石板小路，大小不一的圆角鹅卵石与青石板整齐镶嵌，石缝间夹着少量青苔，表面细腻温润，微缩沙盘质感，平面正交俯视，光照均匀柔和，无高光无阴影，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：卡通奇幻风格的古老暖米色石板小路，大小不一的圆角鹅卵石与青石板整齐镶嵌，石缝间夹着少量青苔，表面细腻温润，微缩沙盘质感，平面正交俯视，光照均匀柔和，无高光无阴影，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 6102
+    },
+    "10": {
+      "filename_prefix": "games3d/td3d/tex-grass-path"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-grass-path_00001_.png",
+    "subfolder": "games3d\\td3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\textures\\tex-td3d-grass-path.png",
+  "bytes": 1392580,
+  "queueWaitAndRunMs": 14411,
+  "polls": 15,
+  "totalMs": 14528,
+  "wallMs": 14604,
+  "statsFile": null
+}

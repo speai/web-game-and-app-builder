@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\blender\\tray-candy.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\match3-3d\\public\\assets\\models\\tray-candy.glb",
+  "bytes": 592100,
+  "elapsedMs": 355.0,
+  "scene": "m3_tray-candy",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "TrayMesh",
+      "vertices": 3920,
+      "triangles": 7536,
+      "materials": [
+        "TrayTopCandy",
+        "TrayRim",
+        "TrayTrim",
+        "TrayPadA",
+        "TrayDot",
+        "TrayPadB"
+      ]
+    }
+  ],
+  "totalVertices": 3920,
+  "totalTriangles": 7536,
+  "materials": [
+    "TrayDot",
+    "TrayPadA",
+    "TrayPadB",
+    "TrayRim",
+    "TrayTopCandy",
+    "TrayTrim"
+  ],
+  "images": [
+    "tex-match3-3d-candy-normal.jpg",
+    "tex-match3-3d-candy.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

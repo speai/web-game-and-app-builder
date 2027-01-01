@@ -1,0 +1,146 @@
+{
+  "suite": "rhythm3d-smoke",
+  "generatedAt": "2026-12-30T02:25:05.610Z",
+  "appVersion": "0.23.0",
+  "browser": "Edg/159.0.4402.78",
+  "loadMs": 700,
+  "stage": {
+    "calls": 118,
+    "triangles": 13691,
+    "texturesTotal": 21,
+    "eqBars": 8,
+    "quality": "ultra",
+    "dpr": 2,
+    "postfx": true,
+    "theme": "neon"
+  },
+  "checks": [
+    {
+      "id": "boot",
+      "name": "启动就绪进入主菜单（版本一致 / 原生品牌「立体音轨」/ 无白标覆盖 / 默认霓虹主题 / 零错误 / manifest 校验通过）",
+      "ok": true,
+      "detail": "loadMs=700 tris=13691 calls=118 tex=21 manifestOk=1"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单：三模式页签 + 三曲目卡 + 开始 CTA + 顶部三按钮（玩法 / 设置 / 全屏），触控 ≥44px",
+      "ok": true,
+      "detail": "{\"tabs\":[{\"mode\":\"stage\",\"on\":true,\"w\":109,\"h\":68},{\"mode\":\"daily\",\"on\":false,\"w\":109,\"h\":68},{\"mode\":\"endless\",\"on\":false,\"w\":109,\"h\":68}],\"cta\":{\"w\":338,\"h\":53},\"tops\":[{\"act\":\"howto\",\"w\":44,\"h\":44},{\"act\":\"settings\",\"w\":44,\"h\":44},{\"act\":\"fullscreen\",\"w\":44,\"h\":44}]}"
+    },
+    {
+      "id": "ultra",
+      "name": "主菜单默认画质 ultra：SSAO + Bloom + SMAA 后处理链生效，均衡器光柱 8 根",
+      "ok": true,
+      "detail": "{\"q\":\"ultra\",\"postfx\":true,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"eq\":8}"
+    },
+    {
+      "id": "themes",
+      "name": "真实点击三曲目卡切换三舞台主题（cyber / cosmic / neon）：3D 场景与 dataset 同步、曲目卡高亮同步、零错误",
+      "ok": true,
+      "detail": "[\"cyber:cyber-drift\",\"cosmic:starlight-rush\",\"neon:neon-pulse\"]"
+    },
+    {
+      "id": "modals",
+      "name": "玩法与设置弹层真实打开 / 关闭：改速度 3 + 判定宽松后重开弹层仍高亮（已落盘）→ 重置恢复默认（速度 2 / 标准）",
+      "ok": true,
+      "detail": "{\"howtoOpen\":true,\"settingsOpen\":true,\"reopened\":{\"speed\":\"3\",\"judge\":\"relaxed\"},\"reset\":{\"speed\":2,\"judge\":\"normal\"},\"modalClosed\":true}"
+    },
+    {
+      "id": "start",
+      "name": "真实点击「开始演奏」：进入曲目挑战（霓虹脉冲）→ 倒计时 3-2-1 显示 → HUD 面板切换",
+      "ok": true,
+      "detail": "{\"runPhase\":\"countdown\",\"playing\":\"1\",\"song\":\"neon-pulse\",\"mode\":\"stage\",\"screen\":\"hud\",\"countdownOn\":true,\"cdText\":\"3\"}"
+    },
+    {
+      "id": "playing",
+      "name": "倒计时结束进入内核 playing：时钟推进、布局取景 ok（三轨入画 / 判定线位于 50%–86% 高度）",
+      "ok": true,
+      "detail": "{\"phase\":\"playing\",\"layout\":{\"edgeL\":74,\"edgeR\":315,\"judgeY\":530,\"spawnY\":678,\"ok\":true}}"
+    },
+    {
+      "id": "input",
+      "name": "真实输入：Pointer 点按中轨（.lane-zone[data-lane=1]）与键盘 D 均触发判定事件（空拍 → empty 音效 cue 计数 +1）",
+      "ok": true,
+      "detail": "{\"cuesBefore\":15,\"afterTap\":[16,\"empty\"],\"afterKey\":[17,\"empty\"]}"
+    },
+    {
+      "id": "keyboard",
+      "name": "键盘 Esc 暂停（进入 pause 弹层）→ 再按 Esc 恢复演奏（弹层清理）",
+      "ok": true,
+      "detail": "{\"paused\":\"paused\",\"pModal\":\"pause\",\"resumed\":\"playing\",\"rModal\":null}"
+    },
+    {
+      "id": "score",
+      "name": "托管连击计分：≥10 音符全完美、得分 / 连击 / 准确率 100%、HUD 数字与 dataset 同步、飘字在屏、取景 ok",
+      "ok": true,
+      "detail": "{\"judged\":10,\"score\":10450,\"combo\":10,\"maxCombo\":10,\"accuracy\":1,\"counts\":{\"perfect\":10,\"great\":0,\"good\":0,\"miss\":0,\"empty\":2,\"goldHit\":0,\"goldTotal\":28},\"dscore\":\"10450\",\"dcombo\":\"10\",\"hudScore\":\"10,450\",\"hudCombo\":\"10\",\"hudAcc\":\"100.0%\",\"pops\":2,\"vfit\":\"ok\",\"layout\":true}"
+    },
+    {
+      "id": "pause",
+      "name": "真实点击 HUD 暂停按钮：进入暂停弹层（继续 / 重开 / 设置 / 返回菜单）→ 点击继续恢复演奏",
+      "ok": true,
+      "detail": "{\"paused\":\"paused\",\"btns\":[\"resume\",\"restart\",\"settings\",\"quit\"],\"resumed\":\"playing\"}"
+    },
+    {
+      "id": "result",
+      "name": "完整结算：评级 S+ / 三星 / 得分与内核一致 / 新纪录徽标 + toast / 四档计数 / 再来一次·下一首·返回菜单三按钮 / 进度落盘",
+      "ok": true,
+      "detail": "{\"grade\":\"S+\",\"score\":356250,\"actions\":\"retry,next,menu\",\"plays\":1,\"vfit\":\"result\"}"
+    },
+    {
+      "id": "retry",
+      "name": "真实点击「再来一次」：立刻重开（倒计时 / 得分清零）→ 第二次结算同分不重复新纪录徽标、最佳分保持、游玩次数 +1",
+      "ok": true,
+      "detail": "{\"retryState\":{\"runPhase\":\"countdown\",\"mode\":\"stage\",\"song\":\"neon-pulse\",\"score\":0,\"judged\":0},\"res2\":{\"newBest\":false,\"plays\":2,\"best\":356250,\"grade\":\"S+\"}}"
+    },
+    {
+      "id": "next",
+      "name": "真实点击「下一首」：切到赛博漂移（复古赛博主题 / 140 BPM / 333 音符）→ 结算 → 点击「返回菜单」回到主菜单",
+      "ok": true,
+      "detail": "{\"nextState\":{\"song\":\"cyber-drift\",\"theme\":\"cyber\",\"mode\":\"stage\",\"runPhase\":\"countdown\",\"bpm\":140,\"totalNotes\":333},\"resCyber\":{\"grade\":\"S+\",\"mode\":\"曲目挑战 · 赛博漂移\",\"nextBtn\":true},\"back\":\"menu\"}"
+    },
+    {
+      "id": "daily",
+      "name": "每日曲目：真实点击每日页签（今日谱面卡）→ 开始 → 今日确定性谱面（dailyKey 一致 / 音符数固定）→ 托管得分 → 结算记录当日最佳（无下一首按钮）",
+      "ok": true,
+      "detail": "{\"cta\":\"开始今日曲目\",\"dailyStart\":{\"mode\":\"daily\",\"dsMode\":\"daily\",\"dailyKey\":\"2026-12-30\",\"totalNotes\":282,\"runPhase\":\"countdown\"},\"dailyPlay\":{\"judged\":6,\"score\":6150,\"total\":282},\"dailyRes\":{\"newBest\":true,\"dailyPlays\":1,\"dailyKey\":\"2026-12-30\",\"hasMeta\":true,\"nextBtn\":false}}"
+    },
+    {
+      "id": "endless",
+      "name": "无尽冲分：真实点击无尽页签 → 开始（默认 5 命 / 90 秒谱面 / 蓝调曲目）→ 托管连击、HUD 生命显示 → 结算（无尽标题 / 5 档计数含空拍 / 无下一首）",
+      "ok": true,
+      "detail": "{\"endStart\":{\"mode\":\"endless\",\"dsMode\":\"endless\",\"song\":\"cyber-drift\",\"livesLeft\":5,\"livesMax\":5,\"durationMs\":90000,\"totalNotes\":427},\"endPlay\":{\"judged\":6,\"score\":6150,\"combo\":6,\"livesLeft\":5,\"hudLives\":\"♥♥♥♥♥\"},\"endRes\":{\"resultMode\":\"无尽冲分 · 赛博漂移\",\"grade\":\"S+\",\"cnts\":5,\"reason\":\"skip\",\"passed\":true,\"nextBtn\":false}}"
+    },
+    {
+      "id": "quality",
+      "name": "画质三档真实切换：smooth（关后处理）→ high（开后处理）→ auto（governor=0 锁定 ultra）",
+      "ok": true,
+      "detail": "{\"qSmooth\":{\"setting\":\"smooth\",\"quality\":\"smooth\",\"ds\":\"smooth\",\"postfx\":false},\"qHigh\":{\"setting\":\"high\",\"quality\":\"high\",\"ds\":\"high\",\"postfx\":true},\"qAuto\":{\"setting\":\"auto\",\"quality\":\"ultra\",\"ds\":\"ultra\",\"postfx\":true}}"
+    },
+    {
+      "id": "lang",
+      "name": "语言切换：English → 品牌标题变「Beat Lane」，切回中文 → 「立体音轨」，弹层关闭干净",
+      "ok": true,
+      "detail": "{\"enTitle\":\"Beat Lane\",\"zhTitle\":\"立体音轨\"}"
+    },
+    {
+      "id": "errors",
+      "name": "全流程零报错：运行时 errors 0 / 控制台错误 0 / 未捕获异常 0 / 资源加载失败 0 / HTTP ≥400 为 0",
+      "ok": true,
+      "detail": "{\"runtime\":\"[]\",\"console\":0,\"exceptions\":0,\"loadingFailed\":0,\"http\":0}"
+    }
+  ],
+  "shots": [
+    "docs/probes/2026-12-30-rhythm3d-smoke-01-menu.png",
+    "docs/probes/2026-12-30-rhythm3d-smoke-02-howto.png",
+    "docs/probes/2026-12-30-rhythm3d-smoke-03-settings.png",
+    "docs/probes/2026-12-30-rhythm3d-smoke-04-countdown.png",
+    "docs/probes/2026-12-30-rhythm3d-smoke-05-play.png",
+    "docs/probes/2026-12-30-rhythm3d-smoke-06-pause.png",
+    "docs/probes/2026-12-30-rhythm3d-smoke-07-result.png",
+    "docs/probes/2026-12-30-rhythm3d-smoke-08-daily-play.png",
+    "docs/probes/2026-12-30-rhythm3d-smoke-09-daily-result.png",
+    "docs/probes/2026-12-30-rhythm3d-smoke-10-endless-play.png",
+    "docs/probes/2026-12-30-rhythm3d-smoke-11-endless-result.png"
+  ]
+}

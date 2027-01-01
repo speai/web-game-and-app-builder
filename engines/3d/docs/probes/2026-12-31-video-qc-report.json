@@ -1,0 +1,639 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-31T08:32:24.538Z",
+  "tier": "fast",
+  "ffmpegVersion": "ffmpeg version 9.0.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "thresholds": {
+    "ssimFirstFrameMin": 0.55,
+    "freezeMinSec": 0.4,
+    "blackMinSec": 0.15
+  },
+  "summary": {
+    "total": 20,
+    "ok": 20,
+    "failed": 0,
+    "allOk": true
+  },
+  "items": [
+    {
+      "id": "lane-runner-intro/fast",
+      "app": "lane-runner",
+      "title": "午夜霓虹赛道 · 片头推进镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/lane-runner-intro-fast.mp4",
+      "job": "lane-runner-intro-fast-20261231T042957.json",
+      "bytes": 1173857,
+      "sha256": "cbdbd9936a45e49cddea57bca6c2fecbf175f87fd1a44ba94c9b6fe89b1813f0",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1173857,
+        "bitrate": 3066401
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.881997
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/lane-runner-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "tilt-maze-intro/fast",
+      "app": "tilt-maze",
+      "title": "云海浮岛迷宫 · 晨曦环绕镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/tilt-maze-intro-fast.mp4",
+      "job": "tilt-maze-intro-fast-20261231T072122.json",
+      "bytes": 1242343,
+      "sha256": "39415665b2790b22dad24a8d9bd12b3b9e313410ae7d71478d93ef6c3733c6db",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1242343,
+        "bitrate": 3245304
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.879234
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/tilt-maze-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "whack3d-intro/fast",
+      "app": "whack3d",
+      "title": "童话牧场地鼠 · 轻推镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/whack3d-intro-fast.mp4",
+      "job": "whack3d-intro-fast-20261231T072442.json",
+      "bytes": 1590862,
+      "sha256": "55501594770ac9d3721adf37c349c19507dcf79dcc9ffd2b07893b716ec85b50",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1590862,
+        "bitrate": 4155721
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.840341
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/whack3d-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "hoops-intro/fast",
+      "app": "hoops",
+      "title": "日落海滨球场 · 空心入网镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/hoops-intro-fast.mp4",
+      "job": "hoops-intro-fast-20261231T072738.json",
+      "bytes": 833009,
+      "sha256": "70db88211954a77810b8866f0a312b0d30c1ed11259808f85d04aa7007f57b4f",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 833009,
+        "bitrate": 2176023
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.877625
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/hoops-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "hop-platform-intro/fast",
+      "app": "hop-platform",
+      "title": "彩虹浮空岛 · 升降航拍镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/hop-platform-intro-fast.mp4",
+      "job": "hop-platform-intro-fast-20261231T073033.json",
+      "bytes": 1183847,
+      "sha256": "621861f9d5634e03857f0bc7203c25a56e262191146d7eeb3fdbaca70e57b26c",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.062,
+        "sizeBytes": 1183847,
+        "bitrate": 3092991
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.862426
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/hop-platform-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "match3-3d-intro/fast",
+      "app": "match3-3d",
+      "title": "宝石托盘 · 流光环绕镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/match3-3d-intro-fast.mp4",
+      "job": "match3-3d-intro-fast-20261231T073329.json",
+      "bytes": 517761,
+      "sha256": "d1235b86577c2c300b4ccc4ac9aee201a8c741433249cb1f265611e1c5c98b6e",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 517761,
+        "bitrate": 1352518
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.935772
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/match3-3d-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "sokoban3d-intro/fast",
+      "app": "sokoban3d",
+      "title": "暖灯木屋推箱 · 微缩推进镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/sokoban3d-intro-fast.mp4",
+      "job": "sokoban3d-intro-fast-20261231T074812.json",
+      "bytes": 454781,
+      "sha256": "f1ef7ce9f3401b0081da6dfc6204ccaac5edccf9e1faa36a0f78bf1108d8db6a",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 454781,
+        "bitrate": 1187999
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.940901
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/sokoban3d-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "diorama-intro/fast",
+      "app": "diorama",
+      "title": "碧海小岛沙盘 · 环岛巡航镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/diorama-intro-fast.mp4",
+      "job": "diorama-intro-fast-20261231T075124.json",
+      "bytes": 548051,
+      "sha256": "a46f79598c2c543c28a45fde5887dc4a344270829323cf62f447f690b8e41908",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.062,
+        "sizeBytes": 548051,
+        "bitrate": 1431871
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.91668
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/diorama-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "cube-turn-intro/fast",
+      "app": "cube-turn",
+      "title": "黄金展台魔方 · 悬浮旋转镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/cube-turn-intro-fast.mp4",
+      "job": "cube-turn-intro-fast-20261231T075419.json",
+      "bytes": 705813,
+      "sha256": "2717aadce3342d2f8bc61595d9d119b7ba0d2f5354cf1d7a3c7efbc1ad71c982",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 705813,
+        "bitrate": 1843756
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.935549
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/cube-turn-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "bowling-intro/fast",
+      "app": "bowling",
+      "title": "霓虹球道 · 跟球推进镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/bowling-intro-fast.mp4",
+      "job": "bowling-intro-fast-20261231T075715.json",
+      "bytes": 466163,
+      "sha256": "54ffd1c76491f3df01447a9fa58bc4a6b4efddfdcf3abf05386442bd92d29f66",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.062,
+        "sizeBytes": 466163,
+        "bitrate": 1217925
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.96014
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/bowling-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "escape-room-intro/fast",
+      "app": "escape-room",
+      "title": "翡翠谜室 · 推门镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/escape-room-intro-fast.mp4",
+      "job": "escape-room-intro-fast-20261231T080011.json",
+      "bytes": 746526,
+      "sha256": "032eb993bc01be84ef4fb3704b0b3e755a8be99c0ce039f939273720169a5082",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.062,
+        "sizeBytes": 746526,
+        "bitrate": 1950419
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.872556
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/escape-room-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "td3d-intro/fast",
+      "app": "td3d",
+      "title": "三界浮空战场 · 史诗环绕镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/td3d-intro-fast.mp4",
+      "job": "td3d-intro-fast-20261231T080322.json",
+      "bytes": 1386962,
+      "sha256": "1a18d1f77cf90922af9224b925f90e40a00673a318094dd4542c9c70267c33df",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1386962,
+        "bitrate": 3623084
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.839291
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/td3d-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "pool3d-intro/fast",
+      "app": "pool3d",
+      "title": "古典台球厅 · 低空滑轨镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/pool3d-intro-fast.mp4",
+      "job": "pool3d-intro-fast-20261231T080617.json",
+      "bytes": 868748,
+      "sha256": "7bf3f818e0b94f844024fbb6b19add28e295c35b01e088cb0bceec5495250245",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 868748,
+        "bitrate": 2269382
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.860603
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/pool3d-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "golf3d-intro/fast",
+      "app": "golf3d",
+      "title": "庄园迷你高尔夫 · 绿地推进镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/golf3d-intro-fast.mp4",
+      "job": "golf3d-intro-fast-20261231T081350.json",
+      "bytes": 1499945,
+      "sha256": "b57cb63ab66571ff27b30a3c81ca310a7aeddf41e9284f8730194278ec94618d",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1499945,
+        "bitrate": 3918223
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.792741
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/golf3d-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "rhythm3d-intro/fast",
+      "app": "rhythm3d",
+      "title": "霓虹音轨舞台 · 穿门推进镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/rhythm3d-intro-fast.mp4",
+      "job": "rhythm3d-intro-fast-20261231T081645.json",
+      "bytes": 1413397,
+      "sha256": "15d9e8915960d775396503ad7b6f26a2637b63fb78af8ba5fac62ad9bfd55bde",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1413397,
+        "bitrate": 3692139
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.851273
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/rhythm3d-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "room-decor-intro/fast",
+      "app": "room-decor",
+      "title": "晨光客厅 · 横移巡航镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/room-decor-intro-fast.mp4",
+      "job": "room-decor-intro-fast-20261231T081941.json",
+      "bytes": 590921,
+      "sha256": "580c4312e8ce3b3095ef425f22d1e1012035784c1370e64ddb50c54b826ed7a8",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 590921,
+        "bitrate": 1543630
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.908198
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/room-decor-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "kart-lap-intro/fast",
+      "app": "kart-lap",
+      "title": "海岸落日卡丁 · 低机位追尾镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/kart-lap-intro-fast.mp4",
+      "job": "kart-lap-intro-fast-20261231T082242.json",
+      "bytes": 1204491,
+      "sha256": "6990f14be4cdc0595ff66400d86c7fdbf0d8cef8ab3f3fe01ee9583f37d21fe9",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1204491,
+        "bitrate": 3146425
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.924177
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/kart-lap-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "idle-mine3d-intro/fast",
+      "app": "idle-mine3d",
+      "title": "水晶矿洞 · 矿车推进镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/idle-mine3d-intro-fast.mp4",
+      "job": "idle-mine3d-intro-fast-20261231T082538.json",
+      "bytes": 1300426,
+      "sha256": "1404deb133ba606090b45c4a97d91c749e8d960795b550d1ca9c75442683fa72",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1300426,
+        "bitrate": 3397031
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.834296
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/idle-mine3d-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "hidden3d-intro/fast",
+      "app": "hidden3d",
+      "title": "三联微缩房间 · 横移寻物镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/hidden3d-intro-fast.mp4",
+      "job": "hidden3d-intro-fast-20261231T082833.json",
+      "bytes": 912989,
+      "sha256": "a679fb21fcd7ca75a0d1780a156b7f32139aaf9e550db52a3e428ba30f632615",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 912989,
+        "bitrate": 2384950
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.880221
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/hidden3d-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "rogue3d-intro/fast",
+      "app": "rogue3d",
+      "title": "地牢方块战场 · 传送门推进镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/rogue3d-intro-fast.mp4",
+      "job": "rogue3d-intro-fast-20261231T083129.json",
+      "bytes": 1413356,
+      "sha256": "f91400d1aca1cf00581f8a7ebca6c90ae5a7a4cc59c472b984171eb4f28d1aab",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.062,
+        "sizeBytes": 1413356,
+        "bitrate": 3692620
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.833541
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/rogue3d-strip.jpg",
+      "ok": true,
+      "reasons": []
+    }
+  ]
+}

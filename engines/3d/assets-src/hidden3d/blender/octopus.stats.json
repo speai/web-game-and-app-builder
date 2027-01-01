@@ -1,0 +1,492 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\blender\\octopus.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\models\\octopus.glb",
+  "bytes": 275224,
+  "elapsedMs": 409.8,
+  "scene": "Scene",
+  "objectCount": 57,
+  "objectsByType": {
+    "MESH": 57
+  },
+  "meshes": [
+    {
+      "name": "Head",
+      "vertices": 262,
+      "triangles": 520,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "HeadShine",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Eye-1",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "White"
+      ]
+    },
+    {
+      "name": "Pupil-1",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Black"
+      ]
+    },
+    {
+      "name": "Cheek-1",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Pink"
+      ]
+    },
+    {
+      "name": "Eye1",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "White"
+      ]
+    },
+    {
+      "name": "Pupil1",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Black"
+      ]
+    },
+    {
+      "name": "Cheek1",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Pink"
+      ]
+    },
+    {
+      "name": "Tent0_0",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Tent0_1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Tent0_2",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Sucker0_2",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent0_3",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Sucker0_3",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent1_0",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Tent1_1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Tent1_2",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Sucker1_2",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent1_3",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Sucker1_3",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent2_0",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Tent2_1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Tent2_2",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Sucker2_2",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent2_3",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Sucker2_3",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent3_0",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Tent3_1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Tent3_2",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Sucker3_2",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent3_3",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Sucker3_3",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent4_0",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Tent4_1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Tent4_2",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Sucker4_2",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent4_3",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Sucker4_3",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent5_0",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Tent5_1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Tent5_2",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Sucker5_2",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent5_3",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Sucker5_3",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent6_0",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Tent6_1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Tent6_2",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Sucker6_2",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent6_3",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Sucker6_3",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent7_0",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Tent7_1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Tent7_2",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Sucker7_2",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "Tent7_3",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Sucker7_3",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "TopButton",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowPink"
+      ]
+    }
+  ],
+  "totalVertices": 4406,
+  "totalTriangles": 8584,
+  "materials": [
+    "Black",
+    "Cream",
+    "GlowPink",
+    "Pink",
+    "Purple",
+    "Violet",
+    "White"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

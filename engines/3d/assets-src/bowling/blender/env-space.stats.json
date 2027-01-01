@@ -1,0 +1,918 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\bowling\\blender\\env-space.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\bowling\\public\\assets\\models\\env-space.glb",
+  "bytes": 399152,
+  "elapsedMs": 441.5,
+  "scene": "bl_env-space",
+  "objectCount": 110,
+  "objectsByType": {
+    "MESH": 110
+  },
+  "meshes": [
+    {
+      "name": "SpaceDeck",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceDeck"
+      ]
+    },
+    {
+      "name": "HullPanel-1_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "HullStrip-1_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "HullLine-1_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "HullPanel-1_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "HullStrip-1_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceNebula"
+      ]
+    },
+    {
+      "name": "HullLine-1_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "HullPanel-1_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "HullStrip-1_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "HullLine-1_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "HullPanel-1_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "HullStrip-1_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceNebula"
+      ]
+    },
+    {
+      "name": "HullLine-1_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "HullPanel-1_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "HullStrip-1_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "HullLine-1_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "HullPanel-1_5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "HullStrip-1_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceNebula"
+      ]
+    },
+    {
+      "name": "HullLine-1_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "HullPanel-1_6",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "HullStrip-1_6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "HullLine-1_6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "HullPanel1_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "HullStrip1_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "HullLine1_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "HullPanel1_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "HullStrip1_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceNebula"
+      ]
+    },
+    {
+      "name": "HullLine1_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "HullPanel1_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "HullStrip1_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "HullLine1_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "HullPanel1_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "HullStrip1_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceNebula"
+      ]
+    },
+    {
+      "name": "HullLine1_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "HullPanel1_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "HullStrip1_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "HullLine1_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "HullPanel1_5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "HullStrip1_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceNebula"
+      ]
+    },
+    {
+      "name": "HullLine1_5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "HullPanel1_6",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "HullStrip1_6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "HullLine1_6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "Star0",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star1",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star2",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star3",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star4",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star5",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star6",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star7",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star8",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star9",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star10",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star11",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star12",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star13",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star14",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star15",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star16",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star17",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star18",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star19",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star20",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star21",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star22",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star23",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star24",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star25",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star26",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star27",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star28",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star29",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star30",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star31",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star32",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star33",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star34",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star35",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star36",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star37",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star38",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star39",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star40",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star41",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star42",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star43",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star44",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Star45",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "StarGlow"
+      ]
+    },
+    {
+      "name": "Planet-1",
+      "vertices": 362,
+      "triangles": 720,
+      "materials": [
+        "PlanetBody"
+      ]
+    },
+    {
+      "name": "PlanetRingA-1",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "PlanetRing"
+      ]
+    },
+    {
+      "name": "Planet1",
+      "vertices": 362,
+      "triangles": 720,
+      "materials": [
+        "PlanetBody2"
+      ]
+    },
+    {
+      "name": "PlanetRingA1",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "SpacePillar-1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "PillarGlow-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "SpacePillar1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "SpacePanel"
+      ]
+    },
+    {
+      "name": "PillarGlow1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "SpaceArch",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "SpaceNebula"
+      ]
+    },
+    {
+      "name": "Crystal-1_0",
+      "vertices": 7,
+      "triangles": 10,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "CrystalLow-1_0",
+      "vertices": 7,
+      "triangles": 10,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "Crystal-1_1",
+      "vertices": 7,
+      "triangles": 10,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "CrystalLow-1_1",
+      "vertices": 7,
+      "triangles": 10,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "Crystal-1_2",
+      "vertices": 7,
+      "triangles": 10,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "CrystalLow-1_2",
+      "vertices": 7,
+      "triangles": 10,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "Crystal1_0",
+      "vertices": 7,
+      "triangles": 10,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "CrystalLow1_0",
+      "vertices": 7,
+      "triangles": 10,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "Crystal1_1",
+      "vertices": 7,
+      "triangles": 10,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "CrystalLow1_1",
+      "vertices": 7,
+      "triangles": 10,
+      "materials": [
+        "SpaceCyan"
+      ]
+    },
+    {
+      "name": "Crystal1_2",
+      "vertices": 7,
+      "triangles": 10,
+      "materials": [
+        "SpacePink"
+      ]
+    },
+    {
+      "name": "CrystalLow1_2",
+      "vertices": 7,
+      "triangles": 10,
+      "materials": [
+        "SpacePink"
+      ]
+    }
+  ],
+  "totalVertices": 4756,
+  "totalTriangles": 9084,
+  "materials": [
+    "PlanetBody",
+    "PlanetBody2",
+    "PlanetRing",
+    "SpaceCyan",
+    "SpaceDeck",
+    "SpaceNebula",
+    "SpacePanel",
+    "SpacePink",
+    "StarGlow"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

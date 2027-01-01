@@ -1,0 +1,107 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\blender\\ball.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\models\\ball.glb",
+  "bytes": 82796,
+  "elapsedMs": 417.9,
+  "scene": "Scene",
+  "objectCount": 9,
+  "objectsByType": {
+    "MESH": 9
+  },
+  "meshes": [
+    {
+      "name": "Ball",
+      "vertices": 362,
+      "triangles": 720,
+      "materials": [
+        "RoyalBlue"
+      ]
+    },
+    {
+      "name": "BandA",
+      "vertices": 224,
+      "triangles": 448,
+      "materials": [
+        "Yellow"
+      ]
+    },
+    {
+      "name": "BandB",
+      "vertices": 224,
+      "triangles": 448,
+      "materials": [
+        "White"
+      ]
+    },
+    {
+      "name": "Patch0",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Red"
+      ]
+    },
+    {
+      "name": "Patch1",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Red"
+      ]
+    },
+    {
+      "name": "Patch2",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Red"
+      ]
+    },
+    {
+      "name": "Patch3",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Red"
+      ]
+    },
+    {
+      "name": "Seam",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Shine",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GlowCyan"
+      ]
+    }
+  ],
+  "totalVertices": 1454,
+  "totalTriangles": 2880,
+  "materials": [
+    "GlowCyan",
+    "Gold",
+    "Red",
+    "RoyalBlue",
+    "White",
+    "Yellow"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

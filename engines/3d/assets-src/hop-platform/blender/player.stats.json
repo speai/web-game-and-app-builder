@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\blender\\player.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hop-platform\\public\\assets\\models\\player.glb",
+  "bytes": 429712,
+  "elapsedMs": 406.2,
+  "scene": "hop_player",
+  "objectCount": 2,
+  "objectsByType": {
+    "MESH": 1,
+    "ARMATURE": 1
+  },
+  "meshes": [
+    {
+      "name": "BodyMesh",
+      "vertices": 4186,
+      "triangles": 8252,
+      "materials": [
+        "PlayerSuitDeep",
+        "PlayerCream",
+        "PlayerGold",
+        "PlayerSuit",
+        "PlayerScarf",
+        "PlayerSkin",
+        "PlayerGlow",
+        "PlayerEye",
+        "PlayerWhite",
+        "PlayerCheek"
+      ]
+    }
+  ],
+  "totalVertices": 4186,
+  "totalTriangles": 8252,
+  "materials": [
+    "PlayerCheek",
+    "PlayerCream",
+    "PlayerEye",
+    "PlayerGlow",
+    "PlayerGold",
+    "PlayerScarf",
+    "PlayerSkin",
+    "PlayerSuit",
+    "PlayerSuitDeep",
+    "PlayerWhite"
+  ],
+  "images": [],
+  "actions": 3,
+  "keepCameras": false,
+  "keepLights": false
+}

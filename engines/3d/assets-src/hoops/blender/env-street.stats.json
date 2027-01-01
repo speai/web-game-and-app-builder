@@ -1,0 +1,203 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\blender\\env-street.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hoops\\public\\assets\\models\\env-street.glb",
+  "bytes": 946660,
+  "elapsedMs": 385.3,
+  "scene": "HP_env-street",
+  "objectCount": 19,
+  "objectsByType": {
+    "MESH": 19
+  },
+  "meshes": [
+    {
+      "name": "FloorAsphalt",
+      "vertices": 4,
+      "triangles": 2,
+      "materials": [
+        "StreetAsphalt"
+      ]
+    },
+    {
+      "name": "FloorSlab",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "StreetConcrete"
+      ]
+    },
+    {
+      "name": "LinePaint_grp",
+      "vertices": 1160,
+      "triangles": 2292,
+      "materials": [
+        "LinePaint"
+      ]
+    },
+    {
+      "name": "KeyFill",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "KeyPaint"
+      ]
+    },
+    {
+      "name": "WallBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "WallDeep"
+      ]
+    },
+    {
+      "name": "FencePost_grp",
+      "vertices": 1320,
+      "triangles": 2352,
+      "materials": [
+        "FencePost"
+      ]
+    },
+    {
+      "name": "MuralCoral",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "MuralCoral"
+      ]
+    },
+    {
+      "name": "MuralTeal_grp",
+      "vertices": 112,
+      "triangles": 216,
+      "materials": [
+        "MuralTeal"
+      ]
+    },
+    {
+      "name": "MuralGold_grp",
+      "vertices": 180,
+      "triangles": 324,
+      "materials": [
+        "MuralGold"
+      ]
+    },
+    {
+      "name": "MuralViolet_grp",
+      "vertices": 64,
+      "triangles": 120,
+      "materials": [
+        "MuralViolet"
+      ]
+    },
+    {
+      "name": "CreamWhite_grp",
+      "vertices": 88,
+      "triangles": 164,
+      "materials": [
+        "CreamWhite"
+      ]
+    },
+    {
+      "name": "FenceWire_grp",
+      "vertices": 1040,
+      "triangles": 1560,
+      "materials": [
+        "FenceWire"
+      ]
+    },
+    {
+      "name": "LampWarm_grp",
+      "vertices": 112,
+      "triangles": 216,
+      "materials": [
+        "LampWarm"
+      ]
+    },
+    {
+      "name": "BulbWarm_grp",
+      "vertices": 1560,
+      "triangles": 3000,
+      "materials": [
+        "BulbWarm"
+      ]
+    },
+    {
+      "name": "BenchWood_grp",
+      "vertices": 280,
+      "triangles": 540,
+      "materials": [
+        "BenchWood"
+      ]
+    },
+    {
+      "name": "BoomDark_grp",
+      "vertices": 112,
+      "triangles": 212,
+      "materials": [
+        "BoomDark"
+      ]
+    },
+    {
+      "name": "BoomCone_grp",
+      "vertices": 72,
+      "triangles": 136,
+      "materials": [
+        "BoomCone"
+      ]
+    },
+    {
+      "name": "ConeOrange_grp",
+      "vertices": 64,
+      "triangles": 120,
+      "materials": [
+        "ConeOrange"
+      ]
+    },
+    {
+      "name": "TrashCan",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "BinGreen"
+      ]
+    }
+  ],
+  "totalVertices": 6328,
+  "totalTriangles": 11554,
+  "materials": [
+    "BenchWood",
+    "BinGreen",
+    "BoomCone",
+    "BoomDark",
+    "BulbWarm",
+    "ConeOrange",
+    "CreamWhite",
+    "FencePost",
+    "FenceWire",
+    "KeyPaint",
+    "LampWarm",
+    "LinePaint",
+    "MuralCoral",
+    "MuralGold",
+    "MuralTeal",
+    "MuralViolet",
+    "StreetAsphalt",
+    "StreetConcrete",
+    "WallDeep"
+  ],
+  "images": [
+    "tex-hoops-street-asphalt-normal.jpg",
+    "tex-hoops-street-asphalt.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "e1393251-dab5-4aa8-92c5-58203921351e",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 20411,
+  "promptText": "横屏游戏启动画面：三座精致的立体微缩桌游地牢房间并排陈列在深色展台上——左侧火把石砖地牢、中间幽蓝冰晶冰窖、右侧魔法图书馆，蓝色铠甲方块骑士与怪物在房间中对峙，中央悬浮紫蓝旋涡传送门，金色星尘飞舞，电影级光影，3D渲染质感，宽银幕构图，高细节，高完成度，无文字，无人物。",
+  "overrides": {
+    "5": {
+      "text": "横屏游戏启动画面：三座精致的立体微缩桌游地牢房间并排陈列在深色展台上——左侧火把石砖地牢、中间幽蓝冰晶冰窖、右侧魔法图书馆，蓝色铠甲方块骑士与怪物在房间中对峙，中央悬浮紫蓝旋涡传送门，金色星尘飞舞，电影级光影，3D渲染质感，宽银幕构图，高细节，高完成度，无文字，无人物。"
+    },
+    "7": {
+      "width": 1536,
+      "height": 1024
+    },
+    "8": {
+      "seed": 20411
+    },
+    "10": {
+      "filename_prefix": "rogue3d/splash-landscape"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-landscape_00001_.png",
+    "subfolder": "rogue3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\textures\\splash-landscape.png",
+  "bytes": 2050173,
+  "queueWaitAndRunMs": 6148,
+  "polls": 7,
+  "totalMs": 6218,
+  "wallMs": 6286,
+  "statsFile": null
+}

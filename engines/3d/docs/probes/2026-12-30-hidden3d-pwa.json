@@ -1,0 +1,114 @@
+{
+  "generatedAt": "2026-12-30T14:43:43.871Z",
+  "suite": "hidden3d-pwa",
+  "version": "0.28.0",
+  "swVersion": "hidden3d-v0.28.0",
+  "cache": {
+    "key": "hidden3d-v0.28.0",
+    "entries": 83,
+    "assets": 76
+  },
+  "offlineLoadMs": 886,
+  "offlinePlay": {
+    "play": {
+      "found": 1,
+      "score": 129,
+      "calls": 1208,
+      "triangles": 170263
+    },
+    "result": {
+      "stars": 3,
+      "score": 1358,
+      "found": 7
+    },
+    "zen": {
+      "scene": "toys",
+      "triangles": 274031,
+      "stars": 3,
+      "score": 2049
+    }
+  },
+  "shots": [
+    "docs/probes/2026-12-30-hidden3d-pwa-offline-menu.png",
+    "docs/probes/2026-12-30-hidden3d-pwa-offline-play.png",
+    "docs/probes/2026-12-30-hidden3d-pwa-offline-result.png",
+    "docs/probes/2026-12-30-hidden3d-pwa-offline-zen-result.png"
+  ],
+  "ok": true,
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw.js VERSION 与版本一致（hidden3d-v<ver>）",
+      "ok": true,
+      "detail": "swVersion=hidden3d-v0.28.0"
+    },
+    {
+      "id": "dist",
+      "name": "sw-assets.json 含全部 39 GLB / 12 张贴图（3 场景壁画 + 3 墙 + 3 墙法线 + 3 地面）/ 19 段音频（3 BGM + 16 SFX）/ 4 图标 / 2 启动屏（76 条）",
+      "ok": true,
+      "detail": "entries=76 glb=39 tex=12 mp3=19"
+    },
+    {
+      "id": "sw",
+      "name": "Service Worker 注册成功并接管页面",
+      "ok": true,
+      "detail": "{\"active\":true,\"controller\":true,\"scope\":\"http://127.0.0.1:57798/\"}"
+    },
+    {
+      "id": "sw",
+      "name": "Cache Storage 预缓存完整（缓存名 hidden3d-v<ver>、条目 ≥ 80：壳层 + 构建产物 + 39 GLB / 12 贴图 / 19 音频 / 图标 / 启动屏）",
+      "ok": true,
+      "detail": "{\"key\":\"hidden3d-v0.28.0\",\"count\":83,\"probe\":{\"icons/icon-192.png\":true,\"assets/models/shelf.glb\":true,\"assets/models/attic-shell.glb\":true,\"assets/models/toys-shell.glb\":true,\"assets/models/spellbook.glb\":true,\"assets/models/crystal-ball.glb\":true,\"assets/models/teddy.glb\":true,\"assets/textures/tex-hidden-attic-mural.jpg\":true,\"assets/textures/tex-hidden-toys-wall.jpg\":true,\"assets/textures/tex-hidden-sub-wall-normal.jpg\":true,\"assets/textures/tex-hidden-sub-floor.jpg\":true,\"assets/audio/bgm-attic-musicbox.mp3\":true,\"assets/audio/sfx-tap.mp3\":true,\"assets/ui/splash-portrait.webp\":true}}"
+    },
+    {
+      "id": "sw",
+      "name": "manifest 自检通过（dataset.manifestOk=1）",
+      "ok": true,
+      "detail": "manifestOk=1"
+    },
+    {
+      "id": "online",
+      "name": "联网首开主菜单正常（ultra 后处理 / ≥24 贴图 / 魔法阁楼 3D 房间 / 6 灯 / 零应用错误）",
+      "ok": true,
+      "detail": "tris=170023 calls=1204 tex=26 props=44 q=ultra errors=0"
+    },
+    {
+      "id": "offline",
+      "name": "断网 reload：Service Worker 接管下仍能启动（主菜单就绪 / ultra / ≥24 贴图 / 魔法阁楼 34 实例且目标齐全 / 标题「找物房间」/ 3 场景 · 3 模式 / 无 i18n 泄漏）",
+      "ok": true,
+      "detail": "loadMs=886 tris=170023 calls=1204 tex=26 props=44 controller=true leak=false title=找物房间"
+    },
+    {
+      "id": "offline",
+      "name": "断网开局：真实点击「开始找物」→ 魔法阁楼限时寻物（点提示钮 + 找到 1 件：found=1 · 得分入账 · 清单 7 chip · ultra + SSAO·Bloom·SMAA · 6 灯 · 目标齐全 · 零错误）",
+      "ok": true,
+      "detail": "{\"screen\":\"playing\",\"phase\":\"playing\",\"mode\":\"timed\",\"scene\":\"attic\",\"found\":1,\"score\":129,\"chips\":7,\"quality\":\"ultra\",\"triangles\":170263,\"props\":44,\"lights\":6,\"calls\":1208,\"textures\":26,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"worldAll\":true,\"errors\":[]}"
+    },
+    {
+      "id": "offline",
+      "name": "离线找齐结算：限时寻物 7/7 结算 DOM（标题非空 / 星级 1–3 / 动作 next·again·menu / 存档 best.timed.attic > 0 · plays ≥ 1 / 无泄漏 / 零错误）",
+      "ok": true,
+      "detail": "{\"r\":{\"mode\":\"timed\",\"scene\":\"attic\",\"dateKey\":null,\"score\":1358,\"stars\":3,\"found\":7,\"total\":7,\"misses\":0,\"maxCombo\":7,\"hintsUsed\":1,\"elapsed\":2.8,\"timeLeft\":88.39199999999977,\"won\":true,\"reason\":\"complete\",\"remaining\":[]},\"title\":\"全部找到！\",\"acts\":\"next,again,menu\",\"save\":{\"best\":{\"timed\":{\"attic\":1358,\"toys\":0,\"sub\":0},\"zen\":{\"attic\":0,\"toys\":0,\"sub\":0},\"daily\":{\"attic\":0,\"toys\":0,\"sub\":0}},\"stars\":{\"timed\":{\"attic\":3,\"toys\":0,\"sub\":0},\"zen\":{\"attic\":0,\"toys\":0,\"sub\":0},\"daily\":{\"attic\":0,\"toys\":0,\"sub\":0}},\"dailyDate\":null,\"dailyBest\":0,\"dailyStars\":0,\"dailyScene\":null,\"plays\":1,\"foundTotal\":7,\"lastScene\":\"attic\",\"lastMode\":\"timed\"}}"
+    },
+    {
+      "id": "offline",
+      "name": "离线玩具店 · 悠闲找物：真实点场景卡与模式卡 → 新场景 GLB 与贴图均来自 SW 缓存（ultra · 274k 三角面 · 目标齐全 · 零错误）→ 找齐 10 件结算（mode=zen · 玩具店 · 存档 best.zen.toys 写入）",
+      "ok": true,
+      "detail": "{\"zen0\":{\"mode\":\"zen\",\"scene\":\"toys\",\"total\":10,\"chips\":10,\"quality\":\"ultra\",\"triangles\":274031,\"tex\":26,\"worldScene\":\"toys\",\"worldAll\":true,\"errors\":[]},\"r\":{\"mode\":\"zen\",\"scene\":\"toys\",\"dateKey\":null,\"score\":2049,\"stars\":3,\"found\":10,\"total\":10,\"misses\":0,\"maxCombo\":10,\"hintsUsed\":0,\"elapsed\":2.7,\"timeLeft\":0,\"won\":true,\"reason\":\"complete\",\"remaining\":[]},\"save\":{\"best\":{\"timed\":{\"attic\":1358,\"toys\":0,\"sub\":0},\"zen\":{\"attic\":0,\"toys\":2049,\"sub\":0},\"daily\":{\"attic\":0,\"toys\":0,\"sub\":0}},\"stars\":{\"timed\":{\"attic\":3,\"toys\":0,\"sub\":0},\"zen\":{\"attic\":0,\"toys\":3,\"sub\":0},\"daily\":{\"attic\":0,\"toys\":0,\"sub\":0}},\"dailyDate\":null,\"dailyBest\":0,\"dailyStars\":0,\"dailyScene\":null,\"plays\":2,\"foundTotal\":17,\"lastScene\":\"toys\",\"lastMode\":\"zen\"},\"kicker\":\"清单全部找齐\"}"
+    },
+    {
+      "id": "offline",
+      "name": "离线全程零应用错误",
+      "ok": true,
+      "detail": "{\"appErrors\":[],\"exceptions\":[]}"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零资源加载失败（离线预期内网络错误除外）",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"loadingFailed\":[],\"http\":[],\"logErrors\":[]}"
+    }
+  ]
+}

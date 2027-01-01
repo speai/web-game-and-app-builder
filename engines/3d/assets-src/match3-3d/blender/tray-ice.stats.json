@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\blender\\tray-ice.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\match3-3d\\public\\assets\\models\\tray-ice.glb",
+  "bytes": 742548,
+  "elapsedMs": 359.9,
+  "scene": "m3_tray-ice",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "TrayMesh",
+      "vertices": 3448,
+      "triangles": 6576,
+      "materials": [
+        "TrayTopIce",
+        "TrayRim",
+        "TrayTrim",
+        "TrayPadA",
+        "TrayDot",
+        "TrayPadB"
+      ]
+    }
+  ],
+  "totalVertices": 3448,
+  "totalTriangles": 6576,
+  "materials": [
+    "TrayDot",
+    "TrayPadA",
+    "TrayPadB",
+    "TrayRim",
+    "TrayTopIce",
+    "TrayTrim"
+  ],
+  "images": [
+    "tex-match3-3d-ice-normal.jpg",
+    "tex-match3-3d-ice.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

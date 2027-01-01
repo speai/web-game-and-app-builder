@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#080a0f" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="3D 网页游戏生成器 Studio：四款旗舰 3D 游戏模板，四步完成白标定制、全屏实时预览，并在浏览器本地导出 PWA 套件 / 单文件 HTML / 静态站点包 / 配置 JSON。零上传、零依赖服务。"
+    />
+    <meta name="generator" content="3d-game-generator studio" />
+    <title>3D 游戏工坊 · Studio 旗舰版</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080a0f'/%3E%3Cpath d='M32 10 52 21v22L32 54 12 43V21Z' fill='none' stroke='%235fe3ff' stroke-width='4'/%3E%3Cpath d='M32 32 52 21M32 32 12 21M32 32v22' stroke='%23ffb347' stroke-width='4' fill='none'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div id="app" data-ready="0" data-step="0" data-template="lane-runner">
+      <header class="topbar">
+        <div class="topbar__brand">
+          <span class="logo" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="34" height="34"><path d="M20 4 35 12.5v15L20 36 5 27.5v-15Z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 20 35 12.5M20 20 5 12.5M20 20v16" stroke="var(--accent)" stroke-width="2.4" fill="none"/><circle cx="20" cy="20" r="2.6" fill="var(--accent)"/></svg>
+          </span>
+          <div class="topbar__titles">
+            <strong>3D 游戏工坊 <em>Studio</em></strong>
+            <span>旗舰模板白标生成器 · <span id="top-version">v0.12.0</span></span>
+          </div>
+        </div>
+        <div class="topbar__meta">
+          <span class="pill pill--ok"><i></i>本地生成 · 零上传</span>
+          <span class="pill">4 款旗舰已上线</span>
+          <button type="button" class="btn btn--ghost btn--sm" id="import-btn" title="导入此前导出的配置 JSON">导入配置</button>
+          <input type="file" id="import-file" accept="application/json,.json" hidden />
+        </div>
+      </header>
+
+      <main class="shell">
+        <aside class="rail" id="rail" aria-label="生成步骤"></aside>
+
+        <section class="workspace" id="workspace" aria-live="polite"></section>
+
+        <aside class="preview" id="preview-panel" aria-label="实时预览">
+          <div class="preview__head">
+            <div class="preview__ident">
+              <span class="eyebrow">LIVE PREVIEW</span>
+              <h2 id="pv-name">车道疾跑</h2>
+              <p id="pv-sub">暮色霓虹 · 极速追尾跑酷</p>
+            </div>
+            <div class="preview__actions">
+              <button type="button" class="btn btn--ghost btn--sm" id="pv-play" title="跳过倒计时直接开一局">试玩一局</button>
+              <button type="button" class="btn btn--ghost btn--sm" id="pv-reload" title="释放并重新加载预览">重载</button>
+              <button type="button" class="btn btn--primary btn--sm" id="pv-fullscreen" title="全屏预览（Esc 退出）">全屏预览</button>
+            </div>
+          </div>
+          <div class="phone" id="phone-frame">
+            <div class="phone__bar" aria-hidden="true"><i></i><span id="pv-url-hint">Studio preview</span></div>
+            <iframe
+              id="pv-frame"
+              title="游戏实时预览"
+              sandbox="allow-scripts allow-same-origin allow-forms allow-modals allow-popups"
+              allow="fullscreen; autoplay; gamepad; focus-without-user-activation"
+              allowfullscreen
+            ></iframe>
+            <div class="phone__status" id="pv-status" data-state="idle"><span></span><b>准备预览…</b><small></small></div>
+          </div>
+          <div class="preview__meta">
+            <div class="meta-chip"><span>模板</span><b id="pv-meta-template">—</b></div>
+            <div class="meta-chip"><span>主题 / 调色</span><b id="pv-meta-skin">—</b></div>
+            <div class="meta-chip"><span>指纹</span><b id="pv-meta-digest">—</b></div>
+            <div class="meta-chip"><span>切换次数</span><b id="pv-meta-switches">0</b></div>
+          </div>
+          <p class="preview__note">
+            预览运行在真实构建产物上（iframe 同源 + 全屏 API）。切模板 / 改配置时先调用
+            <code>__GAME_DESTROY__()</code> 释放 GPU 资源再重载；全屏后即为移动端 App 体验。
+          </p>
+        </aside>
+      </main>
+
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "ok": false,
+  "workflow": "tools/comfy/workflows/probe-text-to-image.json",
+  "out": "docs/probes/2026-12-27-comfy-probe.png",
+  "wallMs": 600417,
+  "exitCode": 1,
+  "error": "[comfy workflow-job] ERROR: Error: timed out waiting for prompt d9783628-63c5-450f-bf04-e8265563e528 after 600000ms (polls=1064); last poll error: The operation was aborted due to timeout\n    at ComfyClient.waitForOutputs (file:///C:/Users/chenhua/Desktop/3d-game-generator/tools/comfy/comfy_client.mjs:168:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async main (file:///C:/Users/chenhua/Desktop/3d-game-generator/tools/comfy/workflow-job.mjs:100:18)"
+}

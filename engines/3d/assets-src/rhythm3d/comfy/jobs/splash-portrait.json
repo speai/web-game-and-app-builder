@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "c6eca94f-f3b3-4273-9396-4499a557677b",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 8411,
+  "promptText": "竖构图旗舰音乐节奏手游启动屏主视觉：夜色中的未来霓虹音浪舞台，三条笔直的发光音轨从画面底部向远处的圆形高台与巨型霓虹拱门汇聚，轨道上点缀着发光的六边形音符水晶，中景两侧是巨型音箱与桁架射灯，空中漂浮霓虹光环与光束，品红与青蓝色强霓虹辉光，对称大透视构图，画面上方留有深色空旷空间，电影级灯光与体积雾，无人物无文字无标志，超精细 3D 渲染。",
+  "overrides": {
+    "5": {
+      "text": "竖构图旗舰音乐节奏手游启动屏主视觉：夜色中的未来霓虹音浪舞台，三条笔直的发光音轨从画面底部向远处的圆形高台与巨型霓虹拱门汇聚，轨道上点缀着发光的六边形音符水晶，中景两侧是巨型音箱与桁架射灯，空中漂浮霓虹光环与光束，品红与青蓝色强霓虹辉光，对称大透视构图，画面上方留有深色空旷空间，电影级灯光与体积雾，无人物无文字无标志，超精细 3D 渲染。"
+    },
+    "7": {
+      "width": 896,
+      "height": 1984
+    },
+    "8": {
+      "seed": 8411
+    },
+    "10": {
+      "filename_prefix": "games3d/rhythm3d/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "games3d\\rhythm3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\textures\\splash-portrait.png",
+  "bytes": 1976212,
+  "queueWaitAndRunMs": 7174,
+  "polls": 8,
+  "totalMs": 7222,
+  "wallMs": 7284,
+  "statsFile": null
+}

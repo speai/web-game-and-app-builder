@@ -1,0 +1,3710 @@
+{
+  "schemaVersion": "1.0",
+  "name": "SpecForge 2D AI 素材 Briefs（L0 主视觉）",
+  "generatedBy": "scripts/build-2d-ai-assets.mjs --briefs",
+  "note": "每条 brief 对应 2D 模板的一张 1024×1024 主视觉（Z-Image-Turbo，Apache-2.0）；只做开始页 / 背景美观层，不参与玩法判定。",
+  "counts": {
+    "templates": 123,
+    "assets": 123
+  },
+  "briefs": [
+    {
+      "assetId": "keyart",
+      "id": "2d:2048:keyart",
+      "slug": "2048",
+      "title": "数字合并",
+      "titleEn": "Number Merge",
+      "category": "数字合并",
+      "categoryId": "merge",
+      "tags": [
+        "数字",
+        "合并",
+        "滑动",
+        "益智",
+        "方格"
+      ],
+      "style": "极简扁平矢量插画，柔和马卡龙配色，干净通透，留白舒适",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：极简扁平矢量插画，柔和马卡龙配色，干净通透，留白舒适。画面元素：奶油白、蜜桃粉、薄荷绿与淡蓝的圆角方块像软糖一样层叠漂浮在柔和渐变空间里，微微发光，柔和体积光，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261231,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/2048/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:whack:keyart",
+      "slug": "whack",
+      "title": "打地鼠",
+      "titleEn": "Mole Tap",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "打地鼠",
+        "地鼠",
+        "反应",
+        "手速",
+        "街机",
+        "whack"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261248,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/whack/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:2248:keyart",
+      "slug": "2248",
+      "title": "数字连并",
+      "titleEn": "Number Chain",
+      "category": "数字合并",
+      "categoryId": "merge",
+      "tags": [
+        "连并",
+        "数字",
+        "滑动",
+        "合并",
+        "斜滑"
+      ],
+      "style": "极简扁平矢量插画，柔和马卡龙配色，干净通透，留白舒适",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：极简扁平矢量插画，柔和马卡龙配色，干净通透，留白舒适。画面元素：奶油白、蜜桃粉、薄荷绿与淡蓝的圆角方块像软糖一样层叠漂浮在柔和渐变空间里，微微发光，柔和体积光，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261265,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/2248/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:water:keyart",
+      "slug": "water",
+      "title": "倒水排序",
+      "titleEn": "Water Sort",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "倒水",
+        "排序",
+        "试管",
+        "分类",
+        "water",
+        "sort"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261282,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/water/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:sudoku:keyart",
+      "slug": "sudoku",
+      "title": "数独",
+      "titleEn": "Sudoku",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "数独",
+        "sudoku",
+        "九宫格",
+        "逻辑"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261299,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/sudoku/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:mines:keyart",
+      "slug": "mines",
+      "title": "扫雷",
+      "titleEn": "Minesweeper",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "扫雷",
+        "minesweeper",
+        "雷",
+        "标旗"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261316,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/mines/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:memory:keyart",
+      "slug": "memory",
+      "title": "记忆翻牌",
+      "titleEn": "Memory Match",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "记忆",
+        "翻牌",
+        "配对",
+        "memory",
+        "翻翻乐"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261333,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/memory/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:snake:keyart",
+      "slug": "snake",
+      "title": "贪吃蛇",
+      "titleEn": "Snake",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "贪吃蛇",
+        "蛇",
+        "snake",
+        "街机",
+        "方向键"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261350,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/snake/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:dodge:keyart",
+      "slug": "dodge",
+      "title": "穿越缝隙",
+      "titleEn": "Gap Flyer",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "穿越缝隙",
+        "飞翔",
+        "小鸟",
+        "管道",
+        "dodge",
+        "街机"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261367,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/dodge/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:box-push:keyart",
+      "slug": "box-push",
+      "title": "推箱入位",
+      "titleEn": "Box Push",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "推箱入位",
+        "箱子",
+        "入位",
+        "关卡",
+        "滑动"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261384,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/box-push/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:pipe:keyart",
+      "slug": "pipe",
+      "title": "接水管",
+      "titleEn": "Pipe Connect",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "接水管",
+        "水管",
+        "管道",
+        "旋转",
+        "pipe",
+        "连通"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261401,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/pipe/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:block:keyart",
+      "slug": "block",
+      "title": "方块拼盘",
+      "titleEn": "Block Puzzle",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "方块",
+        "拼盘",
+        "block",
+        "拼图",
+        "摆块",
+        "消除"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261418,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/block/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:gomoku:keyart",
+      "slug": "gomoku",
+      "title": "五子棋",
+      "titleEn": "Gomoku",
+      "category": "棋类对弈",
+      "categoryId": "board",
+      "tags": [
+        "五子棋",
+        "五子",
+        "连珠",
+        "棋",
+        "gomoku",
+        "人机",
+        "AI"
+      ],
+      "style": "精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静。画面元素：木纹、玉石棋子与细腻织物纹理的抽象静物，暖光斜照，典雅安静，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261435,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/gomoku/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:idiom:keyart",
+      "slug": "idiom",
+      "title": "猜成语",
+      "titleEn": "Idiom Quiz",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "猜成语",
+        "成语",
+        "问答",
+        "quiz",
+        "知识",
+        "答题"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261452,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/idiom/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:link:keyart",
+      "slug": "link",
+      "title": "连连看",
+      "titleEn": "Link Match",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "连连看",
+        "连一连",
+        "消除",
+        "配对",
+        "link",
+        "onnet",
+        "水果"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261469,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/link/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:trivia:keyart",
+      "slug": "trivia",
+      "title": "知识答题",
+      "titleEn": "Trivia Quiz",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "知识答题",
+        "问答",
+        "百科",
+        "常识",
+        "trivia",
+        "quiz",
+        "答题"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261486,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/trivia/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:solitaire:keyart",
+      "slug": "solitaire",
+      "title": "纸牌接龙",
+      "titleEn": "Solitaire",
+      "category": "棋类对弈",
+      "categoryId": "board",
+      "tags": [
+        "纸牌接龙",
+        "接龙",
+        "纸牌",
+        "克朗代克",
+        "solitaire",
+        "klondike",
+        "扑克"
+      ],
+      "style": "精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静。画面元素：木纹、玉石棋子与细腻织物纹理的抽象静物，暖光斜照，典雅安静，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261503,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/solitaire/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:idle:keyart",
+      "slug": "idle",
+      "title": "点击放置",
+      "titleEn": "Idle Clicker",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "点击放置",
+        "放置",
+        "挂机",
+        "增量",
+        "idle",
+        "clicker",
+        "转生",
+        "经营"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261520,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/idle/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:word-guess:keyart",
+      "slug": "word-guess",
+      "title": "猜词",
+      "titleEn": "Word Guess",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "猜词",
+        "猜单词",
+        "中英",
+        "字母",
+        "每日",
+        "打卡"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261537,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/word-guess/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:breakout:keyart",
+      "slug": "breakout",
+      "title": "打砖块",
+      "titleEn": "Brick Buster",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "打砖块",
+        "砖块",
+        "弹球",
+        "街机",
+        "挡板",
+        "清砖"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261554,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/breakout/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:shooter:keyart",
+      "slug": "shooter",
+      "title": "飞机射击",
+      "titleEn": "Sky Shooter",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "飞机射击",
+        "飞机",
+        "射击",
+        "打飞机",
+        "弹幕",
+        "shooter",
+        "shmup",
+        "街机"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261571,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/shooter/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:bubble:keyart",
+      "slug": "bubble",
+      "title": "彩球连消",
+      "titleEn": "Bubble Match",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "彩球",
+        "泡泡",
+        "消除",
+        "弹珠",
+        "bubble",
+        "连消"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261588,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/bubble/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:match3:keyart",
+      "slug": "match3",
+      "title": "三消",
+      "titleEn": "Match 3",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "三消",
+        "消除",
+        "宝石",
+        "match3",
+        "match-3",
+        "连锁"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261605,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/match3/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:fruit-merge:keyart",
+      "slug": "fruit-merge",
+      "title": "水果罐罐",
+      "titleEn": "Fruit Merge",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "水果罐罐",
+        "水果合成",
+        "合成",
+        "水果",
+        "merge",
+        "physics",
+        "物理",
+        "西瓜"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261622,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/fruit-merge/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:runner:keyart",
+      "slug": "runner",
+      "title": "2D 跑酷",
+      "titleEn": "2D Runner",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "跑酷",
+        "2d 跑酷",
+        "横版",
+        "跳跃",
+        "runner",
+        "parkour",
+        "jump",
+        "endless"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261639,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/runner/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-nonogram:keyart",
+      "slug": "grid-nonogram",
+      "title": "数织",
+      "titleEn": "Nonogram",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "数织",
+        "grid-nonogram",
+        "模板",
+        "自定义"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261656,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-nonogram/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-slide:keyart",
+      "slug": "grid-slide",
+      "title": "华容道",
+      "titleEn": "Block Escape",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "华容道",
+        "grid-slide",
+        "模板",
+        "自定义"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261673,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-slide/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:physics-slingshot:keyart",
+      "slug": "physics-slingshot",
+      "title": "弹弓抛射",
+      "titleEn": "Slingshot",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "弹弓抛射",
+        "physics-slingshot",
+        "模板",
+        "自定义"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261690,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/physics-slingshot/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-slice:keyart",
+      "slug": "arcade-slice",
+      "title": "切水果",
+      "titleEn": "Fruit Slice",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "切水果",
+        "arcade-slice",
+        "模板",
+        "自定义"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261707,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-slice/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:tower-defense:keyart",
+      "slug": "tower-defense",
+      "title": "塔防",
+      "titleEn": "Tower Defense",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "塔防",
+        "tower-defense",
+        "建塔",
+        "防守",
+        "波次",
+        "策略"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261724,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/tower-defense/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:cards-roguelike:keyart",
+      "slug": "cards-roguelike",
+      "title": "肉鸽牌组",
+      "titleEn": "Rogue Deckbuilder",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "肉鸽",
+        "牌组",
+        "卡牌",
+        "cards-roguelike",
+        "构筑",
+        "roguelike"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261741,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/cards-roguelike/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:idle-miner:keyart",
+      "slug": "idle-miner",
+      "title": "挖矿放置",
+      "titleEn": "Mine Clicker",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "挖矿",
+        "放置",
+        "idle-miner",
+        "离线",
+        "矿脉",
+        "点击"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261758,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/idle-miner/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:sim-farm:keyart",
+      "slug": "sim-farm",
+      "title": "农场种植",
+      "titleEn": "Farm Harvest",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "农场",
+        "种植",
+        "sim-farm",
+        "播种",
+        "收获",
+        "经营"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261775,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/sim-farm/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:gadget-hidden:keyart",
+      "slug": "gadget-hidden",
+      "title": "寻找隐藏物",
+      "titleEn": "Hidden Objects",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "寻物",
+        "隐藏物品",
+        "gadget-hidden",
+        "眼力",
+        "找东西"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261792,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/gadget-hidden/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:roguelike-grid:keyart",
+      "slug": "roguelike-grid",
+      "title": "回合地牢",
+      "titleEn": "Dungeon Turns",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "回合地牢",
+        "地牢",
+        "roguelike-grid",
+        "迷宫",
+        "回合制",
+        "roguelike"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261809,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/roguelike-grid/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-jump:keyart",
+      "slug": "arcade-jump",
+      "title": "屋檐连跳",
+      "titleEn": "Jump Master",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "屋檐连跳",
+        "跳跃",
+        "蓄力",
+        "平台",
+        "落点",
+        "节奏"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261826,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-jump/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-pong:keyart",
+      "slug": "arcade-pong",
+      "title": "乒乓球对打",
+      "titleEn": "Paddle Duel",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "乒乓球",
+        "对打",
+        "球拍",
+        "arcade-pong",
+        "人机",
+        "街机"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261843,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-pong/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:physics-hoop:keyart",
+      "slug": "physics-hoop",
+      "title": "投篮",
+      "titleEn": "Hoop Shot",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "投篮",
+        "篮球",
+        "抛射",
+        "physics-hoop",
+        "抛物线",
+        "空心"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261860,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/physics-hoop/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:rhythm-memory:keyart",
+      "slug": "rhythm-memory",
+      "title": "节奏记忆",
+      "titleEn": "Beat Memory",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "节奏",
+        "记忆",
+        "音序",
+        "音块",
+        "复现"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261877,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/rhythm-memory/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:story-choices:keyart",
+      "slug": "story-choices",
+      "title": "分支故事",
+      "titleEn": "Story Choices",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "互动小说",
+        "分支故事",
+        "剧情",
+        "多结局",
+        "文字",
+        "选择"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261894,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/story-choices/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:story-chat:keyart",
+      "slug": "story-chat",
+      "title": "聊天谜案",
+      "titleEn": "Chat Mystery",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "聊天谜案",
+        "对话",
+        "叙事",
+        "推理",
+        "线索",
+        "多结局"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261911,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/story-chat/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:gadget-spot:keyart",
+      "slug": "gadget-spot",
+      "title": "找不同",
+      "titleEn": "Spot the Diff",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "找不同",
+        "寻物",
+        "观察",
+        "眼力",
+        "双图",
+        "眼力挑战"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261928,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/gadget-spot/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:sim-cafe:keyart",
+      "slug": "sim-cafe",
+      "title": "云朵咖啡",
+      "titleEn": "Cloud Cafe",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "云朵咖啡",
+        "咖啡馆",
+        "经营",
+        "模拟",
+        "配方",
+        "咖啡",
+        "放置"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261945,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/sim-cafe/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:board-reversi:keyart",
+      "slug": "board-reversi",
+      "title": "黑白棋",
+      "titleEn": "Reversi",
+      "category": "棋类对弈",
+      "categoryId": "board",
+      "tags": [
+        "黑白棋",
+        "翻转棋",
+        "夹击",
+        "翻面",
+        "棋",
+        "人机",
+        "AI"
+      ],
+      "style": "精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静。画面元素：木纹、玉石棋子与细腻织物纹理的抽象静物，暖光斜照，典雅安静，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261962,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/board-reversi/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:board-battleship:keyart",
+      "slug": "board-battleship",
+      "title": "海战棋",
+      "titleEn": "Fleet Grid",
+      "category": "棋类对弈",
+      "categoryId": "board",
+      "tags": [
+        "海战棋",
+        "舰队",
+        "排阵",
+        "开火",
+        "猜位",
+        "棋盘",
+        "人机"
+      ],
+      "style": "精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静。画面元素：木纹、玉石棋子与细腻织物纹理的抽象静物，暖光斜照，典雅安静，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261979,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/board-battleship/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-maze:keyart",
+      "slug": "grid-maze",
+      "title": "迷宫穿行",
+      "titleEn": "Maze Path",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "迷宫",
+        "寻路",
+        "穿行",
+        "完美迷宫",
+        "限时",
+        "方向键",
+        "滑动"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20261996,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-maze/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-peg:keyart",
+      "slug": "grid-peg",
+      "title": "孔明棋",
+      "titleEn": "Peg Solitaire",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "孔明棋",
+        "跳棋",
+        "隔子跳跃",
+        "十字棋盘",
+        "求解器",
+        "必胜提示"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262013,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-peg/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:board-checkers:keyart",
+      "slug": "board-checkers",
+      "title": "方格跳棋",
+      "titleEn": "Grid Draughts",
+      "category": "棋类对弈",
+      "categoryId": "board",
+      "tags": [
+        "方格跳棋",
+        "跳棋",
+        "斜走",
+        "跳吃",
+        "升王",
+        "人机",
+        "棋盘"
+      ],
+      "style": "精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静。画面元素：木纹、玉石棋子与细腻织物纹理的抽象静物，暖光斜照，典雅安静，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262030,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/board-checkers/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-path:keyart",
+      "slug": "grid-path",
+      "title": "一笔画",
+      "titleEn": "One Stroke",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "一笔画",
+        "画线",
+        "路径",
+        "全盘",
+        "拖动",
+        "益智"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262047,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-path/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-laser:keyart",
+      "slug": "grid-laser",
+      "title": "激光反射",
+      "titleEn": "Laser Mirror",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "激光反射",
+        "激光",
+        "反射",
+        "镜子",
+        "光路",
+        "益智"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262064,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-laser/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:board-dice:keyart",
+      "slug": "board-dice",
+      "title": "快艇骰子",
+      "titleEn": "Yacht Dice",
+      "category": "棋类对弈",
+      "categoryId": "board",
+      "tags": [
+        "快艇骰子",
+        "骰子",
+        "快艇",
+        "计分卡",
+        "上区",
+        "运气"
+      ],
+      "style": "精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静。画面元素：木纹、玉石棋子与细腻织物纹理的抽象静物，暖光斜照，典雅安静，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262081,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/board-dice/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-fall:keyart",
+      "slug": "grid-fall",
+      "title": "方块消行",
+      "titleEn": "Block Clear",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "方块消行",
+        "下落",
+        "消行",
+        "叠块",
+        "方块",
+        "旋转",
+        "暂存",
+        "gravity"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262098,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-fall/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-arrow:keyart",
+      "slug": "grid-arrow",
+      "title": "箭头消消",
+      "titleEn": "Arrow Out",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "箭头消消",
+        "箭头",
+        "方向",
+        "滑出",
+        "清场",
+        "益智"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262115,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-arrow/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-pop:keyart",
+      "slug": "grid-pop",
+      "title": "同色点消",
+      "titleEn": "Color Pop",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "同色点消",
+        "点消",
+        "同色",
+        "消除",
+        "连消",
+        "下落",
+        "益智"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262132,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-pop/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-stack:keyart",
+      "slug": "arcade-stack",
+      "title": "堆叠大师",
+      "titleEn": "Stack Master",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "堆叠大师",
+        "堆叠",
+        "叠塔",
+        "时机",
+        "完美",
+        "连击",
+        "街机"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262149,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-stack/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:physics-pool:keyart",
+      "slug": "physics-pool",
+      "title": "台球",
+      "titleEn": "Pool Clear",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "台球",
+        "桌球",
+        "白球",
+        "瞄准",
+        "反弹",
+        "进袋",
+        "清台"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262166,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/physics-pool/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:physics-golf:keyart",
+      "slug": "physics-golf",
+      "title": "迷你高尔夫",
+      "titleEn": "Mini Golf",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "迷你高尔夫",
+        "高尔夫",
+        "推杆",
+        "球洞",
+        "沙地",
+        "水池",
+        "球场",
+        "杆数"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262183,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/physics-golf/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:physics-soccer:keyart",
+      "slug": "physics-soccer",
+      "title": "点球射门",
+      "titleEn": "Penalty Kick",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "点球",
+        "射门",
+        "门将",
+        "弧线",
+        "足球",
+        "罚球",
+        "死角",
+        "限时"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262200,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/physics-soccer/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:physics-darts:keyart",
+      "slug": "physics-darts",
+      "title": "飞镖挑战",
+      "titleEn": "Dart Board",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "飞镖",
+        "镖盘",
+        "红心",
+        "靶心",
+        "三倍",
+        "双倍",
+        "瞄准",
+        "投掷"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262217,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/physics-darts/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:casual-flip:keyart",
+      "slug": "casual-flip",
+      "title": "翻转瓶",
+      "titleEn": "Flip Bottle",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "翻转瓶",
+        "翻瓶",
+        "翻转",
+        "时机",
+        "指针",
+        "玻璃瓶",
+        "休闲",
+        "flip"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262234,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/casual-flip/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:casual-skip:keyart",
+      "slug": "casual-skip",
+      "title": "打水漂",
+      "titleEn": "Stone Skipper",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "打水漂",
+        "水漂",
+        "石子",
+        "水面",
+        "连跳",
+        "时机",
+        "抛力",
+        "skip"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262251,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/casual-skip/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:sim-fishing:keyart",
+      "slug": "sim-fishing",
+      "title": "静水垂钓",
+      "titleEn": "Pond Fishing",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "垂钓",
+        "钓鱼",
+        "鱼竿",
+        "收线",
+        "张力",
+        "鱼图鉴",
+        "淡水鱼",
+        "fishing"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262268,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/sim-fishing/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:rhythm-piano:keyart",
+      "slug": "rhythm-piano",
+      "title": "节拍琴键",
+      "titleEn": "Beat Keys",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "节拍",
+        "琴键",
+        "音游",
+        "四轨",
+        "音符",
+        "五声音阶",
+        "连击",
+        "rhythm"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262285,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/rhythm-piano/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-color:keyart",
+      "slug": "grid-color",
+      "title": "数字填色",
+      "titleEn": "Color by Number",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "数字填色",
+        "填色",
+        "涂色",
+        "像素",
+        "数字",
+        "色板",
+        "color"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262302,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-color/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:gadget-scratch:keyart",
+      "slug": "gadget-scratch",
+      "title": "涂抹修复",
+      "titleEn": "Scratch Reveal",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "涂抹修复",
+        "涂抹",
+        "擦雾",
+        "刮开",
+        "雾气",
+        "修复",
+        "scratch"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262319,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/gadget-scratch/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:gadget-fidget:keyart",
+      "slug": "gadget-fidget",
+      "title": "捏泡泡",
+      "titleEn": "Bubble Press",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "捏泡泡",
+        "捏泡",
+        "解压",
+        "连击",
+        "气泡膜",
+        "fidget",
+        "bubble"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262336,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/gadget-fidget/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:sim-organize:keyart",
+      "slug": "sim-organize",
+      "title": "收纳整理",
+      "titleEn": "Tidy Bins",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "收纳整理",
+        "收纳",
+        "整理",
+        "分类",
+        "归位",
+        "tidy",
+        "organize"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262353,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/sim-organize/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-jet:keyart",
+      "slug": "arcade-jet",
+      "title": "喷气飞行",
+      "titleEn": "Jet Flight",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "喷气飞行",
+        "喷气机",
+        "飞行",
+        "穿门",
+        "金币",
+        "jet",
+        "arcade"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262370,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-jet/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-gravity:keyart",
+      "slug": "arcade-gravity",
+      "title": "重力翻转",
+      "titleEn": "Gravity Flip",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "重力翻转",
+        "重力",
+        "翻转",
+        "光球",
+        "障碍门",
+        "gravity",
+        "arcade"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262387,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-gravity/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-glider:keyart",
+      "slug": "arcade-glider",
+      "title": "纸飞机滑翔",
+      "titleEn": "Paper Glider",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "纸飞机滑翔",
+        "纸飞机",
+        "滑翔",
+        "滑翔翼",
+        "气流",
+        "glider",
+        "arcade"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262404,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-glider/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-tower:keyart",
+      "slug": "arcade-tower",
+      "title": "平衡塔",
+      "titleEn": "Balance Tower",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "平衡塔",
+        "平衡",
+        "叠塔",
+        "吊车",
+        "重心",
+        "落块",
+        "tower",
+        "balance"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262421,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-tower/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:sim-cook:keyart",
+      "slug": "sim-cook",
+      "title": "下厨时刻",
+      "titleEn": "Kitchen Steps",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "下厨时刻",
+        "下厨",
+        "做菜",
+        "菜谱",
+        "翻炒",
+        "食材",
+        "cook",
+        "kitchen"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262438,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/sim-cook/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:sim-fix:keyart",
+      "slug": "sim-fix",
+      "title": "修补小屋",
+      "titleEn": "Repair Room",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "修补小屋",
+        "修补",
+        "修理",
+        "工具",
+        "按住",
+        "维修",
+        "fix",
+        "repair"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262455,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/sim-fix/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:sim-flower:keyart",
+      "slug": "sim-flower",
+      "title": "花束工坊",
+      "titleEn": "Bouquet Studio",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "花束工坊",
+        "花束",
+        "插花",
+        "花材",
+        "顺序",
+        "花园",
+        "flower",
+        "bouquet"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262472,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/sim-flower/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:sim-dressup:keyart",
+      "slug": "sim-dressup",
+      "title": "衣橱搭配",
+      "titleEn": "Wardrobe Match",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "衣橱搭配",
+        "衣橱",
+        "搭配",
+        "穿搭",
+        "纸娃娃",
+        "标签",
+        "dressup",
+        "wardrobe"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262489,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/sim-dressup/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-columns:keyart",
+      "slug": "grid-columns",
+      "title": "宝石方阵",
+      "titleEn": "Gem Columns",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "宝石方阵",
+        "方阵",
+        "竖条",
+        "下落",
+        "宝石",
+        "三连",
+        "消除",
+        "columns"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262506,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-columns/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-triple:keyart",
+      "slug": "grid-triple",
+      "title": "三合一消除",
+      "titleEn": "Triple Merge",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "三合一消除",
+        "三合一",
+        "合成",
+        "合成消除",
+        "连组",
+        "腾格子",
+        "triple"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262523,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-triple/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-lines:keyart",
+      "slug": "grid-lines",
+      "title": "连线方块",
+      "titleEn": "Line Five",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "连线方块",
+        "连线",
+        "五连",
+        "五子",
+        "落子",
+        "填满",
+        "lines"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262540,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-lines/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:merge-orders:keyart",
+      "slug": "merge-orders",
+      "title": "合成订单",
+      "titleEn": "Merge Orders",
+      "category": "数字合并",
+      "categoryId": "merge",
+      "tags": [
+        "合成订单",
+        "订单",
+        "合并数字",
+        "限时",
+        "翻倍",
+        "倒计时",
+        "orders"
+      ],
+      "style": "极简扁平矢量插画，柔和马卡龙配色，干净通透，留白舒适",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：极简扁平矢量插画，柔和马卡龙配色，干净通透，留白舒适。画面元素：奶油白、蜜桃粉、薄荷绿与淡蓝的圆角方块像软糖一样层叠漂浮在柔和渐变空间里，微微发光，柔和体积光，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262557,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/merge-orders/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-hex-block:keyart",
+      "slug": "grid-hex-block",
+      "title": "六边形拼盘",
+      "titleEn": "Hex Block",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "六边形拼盘",
+        "六边形",
+        "拼盘",
+        "轴向直线",
+        "消除",
+        "连击",
+        "hexblock",
+        "hex"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262574,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-hex-block/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-tangram:keyart",
+      "slug": "grid-tangram",
+      "title": "七巧板拼图",
+      "titleEn": "Tangram Puzzle",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "七巧板拼图",
+        "七巧板",
+        "拼图",
+        "剪影",
+        "旋转",
+        "翻转",
+        "tangram"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262591,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-tangram/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-dots:keyart",
+      "slug": "grid-dots",
+      "title": "划线消除",
+      "titleEn": "Dots & Lines",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "划线消除",
+        "连线",
+        "同色",
+        "铺满",
+        "路径",
+        "一笔画",
+        "dots"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262608,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-dots/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-loop:keyart",
+      "slug": "grid-loop",
+      "title": "数字搭桥",
+      "titleEn": "Bridge Islands",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "数字搭桥",
+        "搭桥",
+        "数桥",
+        "小岛",
+        "桥",
+        "逻辑",
+        "loop"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262625,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-loop/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:quiz-math:keyart",
+      "slug": "quiz-math",
+      "title": "速算闯关",
+      "titleEn": "Speed Math",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "速算闯关",
+        "速算",
+        "口算",
+        "四则运算",
+        "限时",
+        "连击",
+        "drill"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262642,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/quiz-math/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:cards-24:keyart",
+      "slug": "cards-24",
+      "title": "24 点",
+      "titleEn": "Number 24",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "24 点",
+        "算 24",
+        "数字卡",
+        "四则运算",
+        "括号",
+        "算点",
+        "number24"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262659,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/cards-24/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:quiz-cards:keyart",
+      "slug": "quiz-cards",
+      "title": "知识卡片",
+      "titleEn": "Knowledge Cards",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "知识卡片",
+        "卡片",
+        "闪卡",
+        "翻卡记忆",
+        "选择题",
+        "复习",
+        "记忆"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262676,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/quiz-cards/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:quiz-typing:keyart",
+      "slug": "quiz-typing",
+      "title": "打字练习",
+      "titleEn": "Typing Practice",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "打字练习",
+        "打字",
+        "输入",
+        "英文",
+        "中文",
+        "手速",
+        "typing"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262693,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/quiz-typing/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:quiz-chain:keyart",
+      "slug": "quiz-chain",
+      "title": "成语接龙",
+      "titleEn": "Idiom Chain",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "成语接龙",
+        "接龙",
+        "成语",
+        "首尾相接",
+        "词串",
+        "chain"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262710,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/quiz-chain/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:word-search:keyart",
+      "slug": "word-search",
+      "title": "找词拼图",
+      "titleEn": "Word Search",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "找词拼图",
+        "找词",
+        "拼词",
+        "字格",
+        "连选",
+        "词表",
+        "wordsearch"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262727,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/word-search/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:word-cross:keyart",
+      "slug": "word-cross",
+      "title": "填字游戏",
+      "titleEn": "Mini Crossword",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "填字游戏",
+        "填字",
+        "交叉词",
+        "线索",
+        "字库",
+        "crossword"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262744,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/word-cross/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:quiz-hanzi:keyart",
+      "slug": "quiz-hanzi",
+      "title": "汉字找茬",
+      "titleEn": "Hanzi Spot",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "汉字找茬",
+        "汉字",
+        "找茬",
+        "形近字",
+        "偏旁",
+        "组字",
+        "hanzi"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262761,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/quiz-hanzi/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:board-bingo:keyart",
+      "slug": "board-bingo",
+      "title": "宾果",
+      "titleEn": "Bingo",
+      "category": "棋类对弈",
+      "categoryId": "board",
+      "tags": [
+        "宾果",
+        "bingo",
+        "连线",
+        "叫号",
+        "号码",
+        "棋盘"
+      ],
+      "style": "精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静。画面元素：木纹、玉石棋子与细腻织物纹理的抽象静物，暖光斜照，典雅安静，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262778,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/board-bingo/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:grid-sort:keyart",
+      "slug": "grid-sort",
+      "title": "分类大师",
+      "titleEn": "Sort Master",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "分类",
+        "整理",
+        "拖拽",
+        "颜色",
+        "形状",
+        "点数",
+        "sort"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262795,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/grid-sort/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:idle-pet:keyart",
+      "slug": "idle-pet",
+      "title": "电子宠物",
+      "titleEn": "Idle Pet",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "电子宠物",
+        "宠物",
+        "养成",
+        "喂养",
+        "照料",
+        "pet"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262812,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/idle-pet/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:quiz-duo:keyart",
+      "slug": "quiz-duo",
+      "title": "同屏对战答题",
+      "titleEn": "Quiz Duel",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "双人",
+        "对战",
+        "答题",
+        "同屏",
+        "同屏对战",
+        "问答",
+        "duo"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262829,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/quiz-duo/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-grow:keyart",
+      "slug": "arcade-grow",
+      "title": "大鱼吃小鱼",
+      "titleEn": "Fish Growth",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "大鱼吃小鱼",
+        "大鱼",
+        "吃小鱼",
+        "海底",
+        "长大",
+        "连击",
+        "grow"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262846,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-grow/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-gates:keyart",
+      "slug": "arcade-gates",
+      "title": "数字门跑酷",
+      "titleEn": "Number Gates",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "数字门",
+        "跑酷",
+        "车道",
+        "加减乘除",
+        "人群",
+        "越多越好",
+        "gates"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262863,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-gates/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:idle-hatch:keyart",
+      "slug": "idle-hatch",
+      "title": "开蛋收集",
+      "titleEn": "Egg Hatch",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "开蛋",
+        "孵化",
+        "收集",
+        "图鉴",
+        "放置",
+        "离线",
+        "hatch"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262880,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/idle-hatch/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:kids-math:keyart",
+      "slug": "kids-math",
+      "title": "儿童数学",
+      "titleEn": "Kids Math",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "儿童",
+        "数学",
+        "口算",
+        "数一数",
+        "比多少",
+        "加减法",
+        "乘法",
+        "kids"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262897,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/kids-math/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:rhythm-tap:keyart",
+      "slug": "rhythm-tap",
+      "title": "节奏点击",
+      "titleEn": "Rhythm Tap",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "节奏",
+        "音游",
+        "四轨",
+        "下落",
+        "长按",
+        "判定",
+        "评级",
+        "rhythm"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262914,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/rhythm-tap/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-boxer:keyart",
+      "slug": "arcade-boxer",
+      "title": "反应拳击",
+      "titleEn": "Reflex Boxer",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "拳击",
+        "反应",
+        "闪避",
+        "出拳",
+        "连击",
+        "快打",
+        "boxer"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262931,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-boxer/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-claw:keyart",
+      "slug": "arcade-claw",
+      "title": "抓娃娃机",
+      "titleEn": "Claw Machine",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "抓娃娃",
+        "娃娃机",
+        "爪子",
+        "毛绒",
+        "玩偶",
+        "图鉴",
+        "收集",
+        "claw"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262948,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-claw/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:quiz-daily:keyart",
+      "slug": "quiz-daily",
+      "title": "每日一题",
+      "titleEn": "Daily Quiz",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "每日一题",
+        "每日",
+        "打卡",
+        "冷知识",
+        "题库",
+        "连续",
+        "问答",
+        "daily"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262965,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/quiz-daily/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:merge-board:keyart",
+      "slug": "merge-board",
+      "title": "合成小铺",
+      "titleEn": "Merge Shop",
+      "category": "数字合并",
+      "categoryId": "merge",
+      "tags": [
+        "合成",
+        "合成棋盘",
+        "订单",
+        "经营",
+        "小铺",
+        "果园",
+        "烘焙",
+        "花坊",
+        "merge"
+      ],
+      "style": "极简扁平矢量插画，柔和马卡龙配色，干净通透，留白舒适",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：极简扁平矢量插画，柔和马卡龙配色，干净通透，留白舒适。画面元素：奶油白、蜜桃粉、薄荷绿与淡蓝的圆角方块像软糖一样层叠漂浮在柔和渐变空间里，微微发光，柔和体积光，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262982,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/merge-board/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:merge-rush:keyart",
+      "slug": "merge-rush",
+      "title": "合成冲刺",
+      "titleEn": "Merge Rush",
+      "category": "数字合并",
+      "categoryId": "merge",
+      "tags": [
+        "合成冲刺",
+        "限时合成",
+        "合成",
+        "连击",
+        "订单",
+        "倒计时",
+        "冲刺",
+        "merge"
+      ],
+      "style": "极简扁平矢量插画，柔和马卡龙配色，干净通透，留白舒适",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：极简扁平矢量插画，柔和马卡龙配色，干净通透，留白舒适。画面元素：奶油白、蜜桃粉、薄荷绿与淡蓝的圆角方块像软糖一样层叠漂浮在柔和渐变空间里，微微发光，柔和体积光，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20262999,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/merge-rush/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:physics-balance:keyart",
+      "slug": "physics-balance",
+      "title": "平衡滚球",
+      "titleEn": "Balance Ball",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "平衡滚球",
+        "滚球",
+        "倾斜",
+        "物理",
+        "平衡",
+        "拾星",
+        "过关",
+        "balance"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263016,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/physics-balance/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-pinball:keyart",
+      "slug": "arcade-pinball",
+      "title": "弹珠台",
+      "titleEn": "Pinball Table",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "弹珠台",
+        "弹珠",
+        "街机",
+        "挡板",
+        "连击",
+        "弹柱",
+        "pinball",
+        "arcade"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263033,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-pinball/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:quiz-language:keyart",
+      "slug": "quiz-language",
+      "title": "外语闯关",
+      "titleEn": "Word Quest",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "外语",
+        "英语",
+        "日语",
+        "法语",
+        "单词",
+        "背单词",
+        "听音",
+        "拼写",
+        "language",
+        "quiz"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263050,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/quiz-language/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-racer:keyart",
+      "slug": "arcade-racer",
+      "title": "极速车道",
+      "titleEn": "Turbo Lanes",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "赛车",
+        "竞速",
+        "车道",
+        "躲车",
+        "氮气",
+        "车流",
+        "racer",
+        "racing"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263067,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-racer/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-platformer:keyart",
+      "slug": "arcade-platformer",
+      "title": "云阶跳跃",
+      "titleEn": "Sky Steps",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "平台跳跃",
+        "跳跃",
+        "马里奥",
+        "横版",
+        "踩怪",
+        "闯关",
+        "platformer",
+        "jump"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263084,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-platformer/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:physics-pin:keyart",
+      "slug": "physics-pin",
+      "title": "拔针解谜",
+      "titleEn": "Pull the Pin",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "拔针",
+        "拔插销",
+        "拉针",
+        "落球",
+        "物理解谜",
+        "彩球",
+        "pin",
+        "pull"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263101,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/physics-pin/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:physics-draw:keyart",
+      "slug": "physics-draw",
+      "title": "画线引路",
+      "titleEn": "Draw the Path",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "画线",
+        "引路",
+        "画线物理",
+        "墨线",
+        "轨道",
+        "星杯",
+        "一笔",
+        "物理",
+        "draw",
+        "ink"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263118,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/physics-draw/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:physics-screw:keyart",
+      "slug": "physics-screw",
+      "title": "螺丝拆板",
+      "titleEn": "Screw Boards",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "螺丝",
+        "拆板",
+        "拧螺丝",
+        "工具盘",
+        "三消",
+        "压板",
+        "物理解谜",
+        "screw",
+        "bolt"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263135,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/physics-screw/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:rhythm-tiles:keyart",
+      "slug": "rhythm-tiles",
+      "title": "下落音游",
+      "titleEn": "Falling Tiles",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "音游",
+        "下落",
+        "四轨",
+        "长条",
+        "双押",
+        "节奏",
+        "评级",
+        "全连",
+        "rhythm",
+        "tiles"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263152,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/rhythm-tiles/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:arcade-bike:keyart",
+      "slug": "arcade-bike",
+      "title": "坡道单车",
+      "titleEn": "Ridge Rider",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "单车",
+        "摩托车",
+        "越野",
+        "坡道",
+        "翻转",
+        "特技",
+        "骑行",
+        "山地",
+        "bike",
+        "moto"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263169,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/arcade-bike/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:tower-maze:keyart",
+      "slug": "tower-maze",
+      "title": "迷宫塔防",
+      "titleEn": "Maze Tower Defense",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "塔防",
+        "迷宫",
+        "建塔",
+        "守塔",
+        "波次",
+        "风弦塔",
+        "霜晶塔",
+        "重炮塔",
+        "tower",
+        "maze"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263186,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/tower-maze/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:cards-dungeon:keyart",
+      "slug": "cards-dungeon",
+      "title": "卡牌闯关",
+      "titleEn": "Card Dungeon",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "卡牌",
+        "牌组",
+        "地牢",
+        "肉鸽",
+        "回合制",
+        "抽牌",
+        "闯关",
+        "卡牌闯关",
+        "deck",
+        "dungeon"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263203,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/cards-dungeon/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:gadget-room:keyart",
+      "slug": "gadget-room",
+      "title": "密室逃脱",
+      "titleEn": "Escape Room",
+      "category": "网格益智",
+      "categoryId": "puzzle",
+      "tags": [
+        "密室",
+        "逃脱",
+        "解谜",
+        "房间",
+        "道具",
+        "合成",
+        "背包",
+        "寻物",
+        "escape",
+        "room"
+      ],
+      "style": "精致扁平插画，高级配色，构图饱满",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致扁平插画，高级配色，构图饱满。画面元素：柔和渐变与几何色块层叠，光斑景深。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263220,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/gadget-room/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:roguelike-archer:keyart",
+      "slug": "roguelike-archer",
+      "title": "弓箭手肉鸽",
+      "titleEn": "Rogue Archer",
+      "category": "街机反应",
+      "categoryId": "arcade",
+      "tags": [
+        "弓箭手",
+        "肉鸽",
+        "射击",
+        "幸存者",
+        "波次",
+        "升级",
+        "三选一",
+        "森林",
+        "archer",
+        "roguelike"
+      ],
+      "style": "高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263237,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/roguelike-archer/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:quiz-media:keyart",
+      "slug": "quiz-media",
+      "title": "声画猜谜",
+      "titleEn": "Sound & Shadow Quiz",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "声画猜谜",
+        "猜谜",
+        "听音",
+        "剪影",
+        "声音",
+        "旋律",
+        "图片",
+        "猜一猜",
+        "quiz",
+        "audio",
+        "silhouette"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263254,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/quiz-media/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:gadget-brain:keyart",
+      "slug": "gadget-brain",
+      "title": "脑洞解谜",
+      "titleEn": "Brain Teaser",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "脑洞解谜",
+        "脑洞",
+        "脑筋急转弯",
+        "反常识",
+        "谜题",
+        "猜谜",
+        "生活",
+        "文字",
+        "brain",
+        "riddle"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263271,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/gadget-brain/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:kids-literacy:keyart",
+      "slug": "kids-literacy",
+      "title": "儿童识字",
+      "titleEn": "Kids Characters",
+      "category": "问答知识",
+      "categoryId": "quiz",
+      "tags": [
+        "儿童识字",
+        "识字",
+        "认字",
+        "拼音",
+        "汉字",
+        "儿童",
+        "启蒙",
+        "早教",
+        "kids",
+        "literacy"
+      ],
+      "style": "活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263288,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/kids-literacy/keyart.webp"
+    },
+    {
+      "assetId": "keyart",
+      "id": "2d:kids-puzzle:keyart",
+      "slug": "kids-puzzle",
+      "title": "儿童形状配对",
+      "titleEn": "Kids Shape Match",
+      "category": "休闲创意",
+      "categoryId": "casual",
+      "tags": [
+        "儿童形状配对",
+        "形状",
+        "配对",
+        "剪影",
+        "图形",
+        "儿童",
+        "认知",
+        "启蒙",
+        "puzzle",
+        "shape"
+      ],
+      "style": "温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：温暖治愈系手绘插画，柔和粉彩，生活小物与轻松氛围，细腻柔和。画面元素：治愈系生活小物（咖啡杯、花束、毛线球、绿植、烘焙点心）的抽象拼贴，柔和粉彩与温暖日光。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "negativePrompt": "文字，水印，签名，UI 截图，低清晰度，模糊，畸变",
+      "size": [
+        1024,
+        1024
+      ],
+      "seed": 20263305,
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "workflow": "library/2d/workflows/z-image-2d.json",
+      "budgetBytes": 260000,
+      "output": "library/2d/kids-puzzle/keyart.webp"
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:quiz-typing",
+  "engine": "2d",
+  "slug": "quiz-typing",
+  "title": "打字练习",
+  "titleEn": "Typing Practice",
+  "category": {
+    "id": "quiz",
+    "label": "问答知识"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.418Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "每局五句原创练习文本，支持英文 / 中文与单词 / 句子 / 混合三种模式。逐字高亮正确与错误输入，完成后自动进入下一句，按每句长度与击键失误计分，最佳成绩分别保存。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 915584
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:rhythm3d:bgm-neon-pulse（程序化原创，CC0 1.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:quiz-typing:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id quiz-typing · 内核 kernel-quiz-typing · 2 项可调玩法 · 特性：英文 / 中文 × 单词 / 句子 / 混合三种模式 / 逐字对照高亮 · 完成一句自动进入下一句 / 按句长与击键失误计分 · 支持跳过本句 · 按模式语言保存最佳",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:quiz-typing:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/quiz-typing/game.config.json",
+          "bytes": 655,
+          "sha256": "b3e63b7b71ae5494d4c3b38118a2014ad0ed494a3d571845572e10b7de586e55"
+        },
+        {
+          "path": "engines/2d/apps/quiz-typing/package.json",
+          "bytes": 397,
+          "sha256": "58c836ae626f592f9d943e58ff1f97649a8d4707bd1a1ccb605133fb5acc9f4b"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 quiz-typing · 默认主题 midnight · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/quiz-typing/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:quiz-typing:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-quiz-typing",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-quiz-typing/src/index.ts",
+          "bytes": 9139,
+          "sha256": "3c842edade712884167922e9847c43035d05df761cafcb6c242144935528b3e7"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 193 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-quiz-typing/test/quiz-typing.test.ts"
+      ]
+    },
+    {
+      "id": "2d:quiz-typing:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/quiz-typing/index.html",
+          "bytes": 912,
+          "sha256": "c553df1284019412f1cf1cf414983fe1ae87d8cd733ee8e3d88ff53e7cf30994"
+        },
+        {
+          "path": "engines/2d/apps/quiz-typing/src/boot.ts",
+          "bytes": 10430,
+          "sha256": "fed6e9af96a7cea20771bf1f371eefa850d68d350fa576e2f958131b66b01b52"
+        },
+        {
+          "path": "engines/2d/apps/quiz-typing/src/main.ts",
+          "bytes": 614,
+          "sha256": "33a31e55be05c5bdb4b232247138776151c0f22dcd89bb294cde6655b7f7ced6"
+        },
+        {
+          "path": "engines/2d/apps/quiz-typing/src/runtime.ts",
+          "bytes": 2676,
+          "sha256": "2c97d5b220d05da51a027eea627bfb4eac5994ca8a7d7fff83168314703738ad"
+        },
+        {
+          "path": "engines/2d/apps/quiz-typing/src/shell.ts",
+          "bytes": 3097,
+          "sha256": "5234361f8ac331121f51dbc79a5762b6103bdd34e8eccf684f378027d6375390"
+        },
+        {
+          "path": "engines/2d/apps/quiz-typing/src/style.css",
+          "bytes": 4557,
+          "sha256": "91422704da9a62e26ec40bffc48b917b0291baa997fc25e75edb79dc66103f47"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "5 个源文件（@games/quiz-typing@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/quiz-typing/package.json"
+      ]
+    },
+    {
+      "id": "2d:quiz-typing:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/quiz-typing.js",
+          "bytes": 67234,
+          "sha256": "2bd388b6067bb4386a34828fac330d4ff9248f87d114e91bcef71f59faa0a4ed"
+        },
+        {
+          "path": "engines/2d/examples/quiz-typing-midnight-zh-sentences.html",
+          "bytes": 69554,
+          "sha256": "9f26912f0bfcf0cd14e5b6b17aa56ba91024f644bc61c9b79c0837d554630d6c"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 65.7 KB · 示例 67.9 KB（quiz-typing-midnight-zh-sentences.html）",
+      "evidence": [
+        "engines/2d/examples/quiz-typing-midnight-zh-sentences.html"
+      ]
+    },
+    {
+      "id": "2d:quiz-typing:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20262693,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/quiz-typing/keyart.webp",
+          "bytes": 44278,
+          "sha256": "7e6aaa5dd383e7c0190ea0181c09f32a8ba4d203dfa79d6750e0b1082819e734"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（43.2 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/quiz-typing/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:quiz-typing:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:rhythm3d:bgm-neon-pulse）→ compose 运行时内联（standard 档位）",
+      "model": "",
+      "prompt": "",
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-neon-pulse.mp3",
+          "bytes": 859106,
+          "sha256": "18d0f006fd1a15ed6212928ee8f786bc12930a29b991fd588658243f126d99bd"
+        },
+        {
+          "path": "library/2d/bgm-loops/rhythm3d__bgm-neon-pulse.mp3",
+          "bytes": 1144940,
+          "sha256": "4bf552b76c1f341e15b6662c04aabd6961fadefcfd68700422cbf77863a50d94",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.15s–60.05s，2.75s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:rhythm3d:bgm-neon-pulse（839.0 KB，程序化原创 · CC0 1.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.15s–60.05s + 2.75s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1118.1 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/rhythm3d/public/assets/audio/bgm-neon-pulse.mp3",
+        "library/2d/bgm-loops/rhythm3d__bgm-neon-pulse.mp3"
+      ]
+    },
+    {
+      "id": "2d:quiz-typing:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：明亮纸感底纹，浅米色纸面上清晰的淡蓝横线、小星芒与彩色铅笔短线组成规则重复图案，色彩柔和清晰可辨。淡淡的横线纸纹、细小星芒与铅笔短线平铺，四边连续，整体均匀。平铺单元大小均匀、重复节奏清晰可见，色彩明快但不过分抢眼、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20297470,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/quiz-typing/texture.webp",
+          "bytes": 12200,
+          "sha256": "f0fad0eefa95b51b677dc6f390d0cf254dfc959e6cbee118cde8d9ebb2e9c926"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（11.9 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/quiz-typing/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 193 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-quiz-typing/test/quiz-typing.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "quiz-typing-midnight-zh-sentences.html 存在 · 69,554 B · sha256 9f26912f0bfc…",
+      "evidence": "engines/2d/examples/quiz-typing-midnight-zh-sentences.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=quiz-typing 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/quiz-typing/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-quiz-typing/test/quiz-typing.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/quiz-typing.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/quiz-typing-midnight-zh-sentences.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

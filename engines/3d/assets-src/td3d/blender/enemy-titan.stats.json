@@ -1,0 +1,412 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\blender\\enemy-titan.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\models\\enemy-titan.glb",
+  "bytes": 165228,
+  "elapsedMs": 400.3,
+  "scene": "Scene",
+  "objectCount": 54,
+  "objectsByType": {
+    "MESH": 47,
+    "EMPTY": 7
+  },
+  "meshes": [
+    {
+      "name": "Titan_Leg0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TitanObsidian"
+      ]
+    },
+    {
+      "name": "Titan_Foot0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TitanObsidianLight"
+      ]
+    },
+    {
+      "name": "Titan_KneeGlow0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_Leg1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TitanObsidian"
+      ]
+    },
+    {
+      "name": "Titan_Foot1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TitanObsidianLight"
+      ]
+    },
+    {
+      "name": "Titan_KneeGlow1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_Torso",
+      "vertices": 114,
+      "triangles": 224,
+      "materials": [
+        "TitanObsidian"
+      ]
+    },
+    {
+      "name": "Titan_ChestPlate",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TitanObsidianLight"
+      ]
+    },
+    {
+      "name": "Titan_Core",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_CoreRing",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "TitanGold"
+      ]
+    },
+    {
+      "name": "Titan_CrackA",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_CrackB",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_Shoulder0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "TitanObsidianLight"
+      ]
+    },
+    {
+      "name": "Titan_Spike0_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TitanObsidianLight"
+      ]
+    },
+    {
+      "name": "Titan_Spike0_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TitanObsidianLight"
+      ]
+    },
+    {
+      "name": "Titan_UpperArm0",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "TitanObsidian"
+      ]
+    },
+    {
+      "name": "Titan_Fist0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "TitanObsidianLight"
+      ]
+    },
+    {
+      "name": "Titan_KnuckleGlow0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_ArmCrystal0_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_ArmCrystal0_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_Shoulder1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "TitanObsidianLight"
+      ]
+    },
+    {
+      "name": "Titan_Spike1_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TitanObsidianLight"
+      ]
+    },
+    {
+      "name": "Titan_Spike1_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TitanObsidianLight"
+      ]
+    },
+    {
+      "name": "Titan_UpperArm1",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "TitanObsidian"
+      ]
+    },
+    {
+      "name": "Titan_Fist1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "TitanObsidianLight"
+      ]
+    },
+    {
+      "name": "Titan_KnuckleGlow1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_ArmCrystal1_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_ArmCrystal1_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_Head",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "TitanObsidianLight"
+      ]
+    },
+    {
+      "name": "Titan_Brow",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TitanObsidian"
+      ]
+    },
+    {
+      "name": "Titan_eyeW0",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "TitanObsidian"
+      ]
+    },
+    {
+      "name": "Titan_eyeP0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_eyeG0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "TitanEyeGlint"
+      ]
+    },
+    {
+      "name": "Titan_eyeW1",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "TitanObsidian"
+      ]
+    },
+    {
+      "name": "Titan_eyeP1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_eyeG1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "TitanEyeGlint"
+      ]
+    },
+    {
+      "name": "Titan_Jaw",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TitanObsidian"
+      ]
+    },
+    {
+      "name": "Titan_HornA0",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "TitanHorn"
+      ]
+    },
+    {
+      "name": "Titan_HornB0",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "TitanHorn"
+      ]
+    },
+    {
+      "name": "Titan_HornA1",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "TitanHorn"
+      ]
+    },
+    {
+      "name": "Titan_HornB1",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "TitanHorn"
+      ]
+    },
+    {
+      "name": "Titan_Spine0_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_Spine0_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_Spine1_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_Spine1_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_Spine2_top",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TitanMagma"
+      ]
+    },
+    {
+      "name": "Titan_Spine2_bot",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "TitanMagma"
+      ]
+    }
+  ],
+  "totalVertices": 1448,
+  "totalTriangles": 2712,
+  "materials": [
+    "TitanEyeGlint",
+    "TitanGold",
+    "TitanHorn",
+    "TitanMagma",
+    "TitanObsidian",
+    "TitanObsidianLight"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\goal-pad.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\goal-pad.glb",
+  "bytes": 50960,
+  "elapsedMs": 342.6,
+  "scene": "s3_goal-pad",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "GoalPadMesh",
+      "vertices": 752,
+      "triangles": 1476,
+      "materials": [
+        "PadStone",
+        "PadGlow",
+        "PadBrass",
+        "PadRing",
+        "PadStud"
+      ]
+    }
+  ],
+  "totalVertices": 752,
+  "totalTriangles": 1476,
+  "materials": [
+    "PadBrass",
+    "PadGlow",
+    "PadRing",
+    "PadStone",
+    "PadStud"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

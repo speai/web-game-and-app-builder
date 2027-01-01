@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "41c02053-650a-4554-ae21-6a0e5a6585b7",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6211,
+  "promptText": "正方形四方连续平铺材质贴图：英伦绅士俱乐部台球桌的抛光深红棕色桃花心木与胡桃木实木饰面，细腻优雅的天然木纹纹理，温润通透的漆面质感，无划痕无污渍无文字，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 木纹材质贴图，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：英伦绅士俱乐部台球桌的抛光深红棕色桃花心木与胡桃木实木饰面，细腻优雅的天然木纹纹理，温润通透的漆面质感，无划痕无污渍无文字，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 木纹材质贴图，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 6211
+    },
+    "10": {
+      "filename_prefix": "games3d/pool3d/tex-classic-wood"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-classic-wood_00001_.png",
+    "subfolder": "games3d\\pool3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\pool3d\\public\\assets\\textures\\tex-pool3d-classic-wood.png",
+  "bytes": 1308979,
+  "queueWaitAndRunMs": 4086,
+  "polls": 5,
+  "totalMs": 4147,
+  "wallMs": 4213,
+  "statsFile": null
+}

@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:kids-literacy",
+  "engine": "2d",
+  "slug": "kids-literacy",
+  "title": "儿童识字",
+  "titleEn": "Kids Characters",
+  "category": {
+    "id": "quiz",
+    "label": "问答知识"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.500Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "看一幅大插图，从三个大字里选出对应的汉字：自然启蒙、生活伙伴、可爱动物三套主题各 8 个常用字，共 24 个字，每个字配拼音、组词与一句童趣解释。拼音启蒙模式始终显示拼音；独立认字模式先自己认，需要时点提示揭晓拼音。答错不扣分可以再试，第一次就认对可得 3 星。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1211115
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:whack3d:bgm-kitchen-swing（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:kids-literacy:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id kids-literacy · 内核 kernel-kids-literacy · 2 项可调玩法 · 特性：三套主题（自然启蒙 / 生活伙伴 / 可爱动物）× 8 个字 · 24 幅原创大插图 / 拼音启蒙与独立认字两档 · 三选一大字卡 · 答错不扣分可重试 / 答对展示组词与释义 · 一次认对计满星 · 提示降分 · 最佳得分保存",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:kids-literacy:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/kids-literacy/game.config.json",
+          "bytes": 736,
+          "sha256": "3581fe900a04775e798f049c6adc39e6bf274260f1d4cc2fb124ebb6403a7260"
+        },
+        {
+          "path": "engines/2d/apps/kids-literacy/package.json",
+          "bytes": 376,
+          "sha256": "57604e8d10715712408041fe47c829c1ae6bd944b1f1f172d34d413ab2b6cc55"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 kids-literacy · 默认主题 cream · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/kids-literacy/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:kids-literacy:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-kids-literacy",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-kids-literacy/src/index.ts",
+          "bytes": 13362,
+          "sha256": "3310432263a7c30a8995418f5d6aa539917ec79e0d10a107dff58d7323016eb3"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 234 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-kids-literacy/test/kids-literacy.test.ts"
+      ]
+    },
+    {
+      "id": "2d:kids-literacy:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/kids-literacy/index.html",
+          "bytes": 987,
+          "sha256": "2264c0a2e5ccd4b75889572cc0a767a9a1b4d986b9d0125e8eeacc942933e02a"
+        },
+        {
+          "path": "engines/2d/apps/kids-literacy/src/art.ts",
+          "bytes": 13323,
+          "sha256": "4921235a24879ea48a7f337ac95c7c0e8c1521c326068369321f64dd23c653a3"
+        },
+        {
+          "path": "engines/2d/apps/kids-literacy/src/boot.ts",
+          "bytes": 14540,
+          "sha256": "59449642aca8af09138a35e28a7907e671eac3c358d2788e8962112c12feb4f3"
+        },
+        {
+          "path": "engines/2d/apps/kids-literacy/src/main.ts",
+          "bytes": 635,
+          "sha256": "85802a6dd71dc0d24d8c2d083578c36ca6746f91524e7713ab9332e7d18fb945"
+        },
+        {
+          "path": "engines/2d/apps/kids-literacy/src/runtime.ts",
+          "bytes": 2580,
+          "sha256": "3b4c3a227f2a10d49875d38610f878a465b455ea2c6a0f709f3093e4d2c5d4fa"
+        },
+        {
+          "path": "engines/2d/apps/kids-literacy/src/shell.ts",
+          "bytes": 3068,
+          "sha256": "aa4834eb65229ab1a25d373feb82a5cf6761d1c4b75ed741e6550d3d8a2fe740"
+        },
+        {
+          "path": "engines/2d/apps/kids-literacy/src/style.css",
+          "bytes": 11206,
+          "sha256": "641de3e72a2e51f2d53b6fbff0514548d4b01294af40c674efc6880c89108430"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/kids-literacy@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/kids-literacy/package.json"
+      ]
+    },
+    {
+      "id": "2d:kids-literacy:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/kids-literacy.js",
+          "bytes": 92681,
+          "sha256": "870a7f5d5a68ac15bd3871d5795888d4058b7f9e533a949bec0abb9d78d6cd32"
+        },
+        {
+          "path": "engines/2d/examples/kids-literacy-cream-nature-guided.html",
+          "bytes": 94783,
+          "sha256": "519cfb5d89ba69648afd5d1af3d0d31306536778b69a2a8db08b541a4889d385"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 90.5 KB · 示例 92.6 KB（kids-literacy-cream-nature-guided.html）",
+      "evidence": [
+        "engines/2d/examples/kids-literacy-cream-nature-guided.html"
+      ]
+    },
+    {
+      "id": "2d:kids-literacy:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：活泼知识问答插画，明亮配色，书本、灯泡与星芒元素，亲和力强。画面元素：漂浮的书页、发光灯泡、星芒与彩色铅笔的抽象插画，明亮柔和配色，纸感纹理。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20263288,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/kids-literacy/keyart.webp",
+          "bytes": 45466,
+          "sha256": "fdfe884ebc04de18b1685f01cdb4742e2467c813277d8c52324763a608443f8c"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（44.4 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/kids-literacy/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:kids-literacy:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:whack3d:bgm-kitchen-swing）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Playful kitchen swing jazz， walking bass， bright vibraphone melody， brushed snare， cheeky brass stabs， upbeat cooking-show energy， lively warm studio mix， seamless loop. BPM 126. Key F major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123151,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/whack3d/public/assets/audio/bgm-kitchen-swing.mp3",
+          "bytes": 1161413,
+          "sha256": "7fc3195e17b6450c2830ad2683094e51fac2703f02d017a99482dca198ba05b3"
+        },
+        {
+          "path": "library/2d/bgm-loops/whack3d__bgm-kitchen-swing.mp3",
+          "bytes": 1074348,
+          "sha256": "986bebadb55f93f7ad5371d083741981076641b2f65fcaea23de50ac171d3ce2",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.75s–55.35s，1s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:whack3d:bgm-kitchen-swing（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.75s–55.35s + 1s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1049.2 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/whack3d/public/assets/audio/bgm-kitchen-swing.mp3",
+        "library/2d/bgm-loops/whack3d__bgm-kitchen-swing.mp3"
+      ]
+    },
+    {
+      "id": "2d:kids-literacy:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：明亮纸感底纹，浅米色纸面上清晰的淡蓝横线、小星芒与彩色铅笔短线组成规则重复图案，色彩柔和清晰可辨。淡淡的横线纸纹、细小星芒与铅笔短线平铺，四边连续，整体均匀。平铺单元大小均匀、重复节奏清晰可见，色彩明快但不过分抢眼、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20302554,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/kids-literacy/texture.webp",
+          "bytes": 4236,
+          "sha256": "4891b143d925ef51de5ceaf0bc3e4af3c626e36c293c144fb0aa78bd588dd6a1"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（4.1 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/kids-literacy/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 234 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-kids-literacy/test/kids-literacy.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "kids-literacy-cream-nature-guided.html 存在 · 94,783 B · sha256 519cfb5d89ba…",
+      "evidence": "engines/2d/examples/kids-literacy-cream-nature-guided.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=kids-literacy 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/kids-literacy/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-kids-literacy/test/kids-literacy.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/kids-literacy.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/kids-literacy-cream-nature-guided.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

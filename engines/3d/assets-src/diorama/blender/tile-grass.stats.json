@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\tile-grass.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\tile-grass.glb",
+  "bytes": 47756,
+  "elapsedMs": 338.9,
+  "scene": "dio_tile-grass",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "TileGrassMesh",
+      "vertices": 336,
+      "triangles": 648,
+      "materials": [
+        "GrassSoil",
+        "GrassTop",
+        "GrassLip"
+      ]
+    }
+  ],
+  "totalVertices": 336,
+  "totalTriangles": 648,
+  "materials": [
+    "GrassLip",
+    "GrassSoil",
+    "GrassTop"
+  ],
+  "images": [
+    "tex-diorama-grass-normal.jpg",
+    "tex-diorama-grass.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

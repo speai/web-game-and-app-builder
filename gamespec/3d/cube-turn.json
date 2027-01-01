@@ -1,0 +1,1249 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:cube-turn",
+  "engine": "3d",
+  "slug": "cube-turn",
+  "title": "方块转面",
+  "titleEn": "Cube Turn 3D",
+  "category": {
+    "id": "puzzle",
+    "label": "立体益智",
+    "labelEn": "3D Puzzle"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:26.059Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "一颗倒角圆润的 3×3 立体魔方摆在金 / 木 / 水晶三座主题展台上：点击贴纸或底部六面键转动每一层，让六个面恢复同色。限时复原（90 秒）、步数挑战（28 步预算）与每日打乱（每日同一题面）三种模式；六面进度条、空闲自动提示光环、拖拽轨道视角、双指捏合缩放、全屏与 PWA 离线安装。Blender 10 件原创模型 + ComfyUI 4 张贴图 / 图标 / 启动屏 + 3 首原创 BGM 与 21 个原创音效。",
+  "stats": {
+    "nodes": 20,
+    "verified": 20,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 52,
+    "assetsBytes": 11830086
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；4 张主题贴图、图标与启动屏由本地 ComfyUI（Z-Image Turbo）生成",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:cube-turn:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/cube-turn/art-bible.md",
+          "bytes": 7254,
+          "sha256": "2bb9614c1e23be53535c39bb307c24dea29edfb0c2077d75fe467e42de51d72a"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/cube-turn/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-cube-turn/package.json",
+          "bytes": 284,
+          "sha256": "ec394e900ea9464ce316ccc642e4512b9dc1dfd8fe0e0b6ecb7e437eb83989ee"
+        },
+        {
+          "path": "engines/3d/examples/cube-turn/cube-turn-1.1.0-single.json",
+          "bytes": 7840,
+          "sha256": "0cb823802a880dbd80c24badbaf424e063586d24c3415d4971cc8b95dda3cb1f"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（限时复原 / 步数挑战 / 每日打乱）· 内核包 kernel-cube-turn",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-cube-turn/package.json"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-cube-turn",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-cube-turn/src/index.ts",
+          "bytes": 408,
+          "sha256": "3415a2c71a5616e3524dc9c92fbdcf5f378bbeea7000479d6bf13795100d38a4"
+        },
+        {
+          "path": "engines/3d/packages/kernel-cube-turn/src/state.ts",
+          "bytes": 14002,
+          "sha256": "7911b7b537c139fb1eaf0541ad9cce9961ade6f021358e6db3ef118305b4fcb0"
+        },
+        {
+          "path": "engines/3d/packages/kernel-cube-turn/src/types.ts",
+          "bytes": 3983,
+          "sha256": "0d547105c697cdf2b202b54c6f84a8d797664b04fa51221b8e32c13d75a8deed"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "3 个源文件 · 单测 1 个文件 / 231 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-cube-turn/test/kernel-cube-turn.test.ts"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（10 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/models/cubie.glb",
+          "bytes": 14808,
+          "sha256": "fdce82fe8c17e08f55830282fb459de18a629f616c7a1ee6e8cbdac47296ef07",
+          "label": "cubie"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/models/sticker.glb",
+          "bytes": 14788,
+          "sha256": "c3f843e32986c766a8238f97c3f70be06eb4d45addca437463ba4f1c89b7a8a6",
+          "label": "sticker"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/models/plinth-gold.glb",
+          "bytes": 427920,
+          "sha256": "a69ce47c59ac75916db0c4230d78325ee92c194564617856671306819ea933f9",
+          "label": "plinth-gold"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/models/plinth-wood.glb",
+          "bytes": 346968,
+          "sha256": "00f24bb2e1af6fbeba0e7978c5a5f1af6cb0e408d521b497c8b3e7fc0e07b679",
+          "label": "plinth-wood"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/models/plinth-crystal.glb",
+          "bytes": 383516,
+          "sha256": "739b89c163721063493f99460ec4c34a3934e3ea1fd81550c3b01601684542ed",
+          "label": "plinth-crystal"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/models/crown.glb",
+          "bytes": 35512,
+          "sha256": "f960d2a6bc5ffb3de0436dc003c39439b590c1570f750661212d3b10ba8f6dc5",
+          "label": "crown"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/models/sprout.glb",
+          "bytes": 52532,
+          "sha256": "d26333ba029c59f2bc90b9c6963e17ff993ae31863ee8e3e90b51e04bf17a30d",
+          "label": "sprout"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/models/crystal-a.glb",
+          "bytes": 332764,
+          "sha256": "de1672c5ccb6dddfd313ceba8e85223d4141a7761d777a8a3142b791f2dcd07b",
+          "label": "crystal-a"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/models/crystal-b.glb",
+          "bytes": 331496,
+          "sha256": "50a2428e45a989fb0505dea231763bacdca97cd73327b63becc4a2fd2bf8b242",
+          "label": "crystal-b"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/models/ring.glb",
+          "bytes": 47312,
+          "sha256": "82974e7c04f8d1c7aa5bff886b18b833bbad0bb1f58e58aa6130bf4866306907",
+          "label": "ring"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/cube-turn/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/cube-turn/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:comfy:tex-cube-gold",
+      "stage": "texture",
+      "title": "金主题展台 / 装饰贴图（app 加载为金色拉丝浮雕贴图）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：拉丝古金色金属表面，细密优雅的几何回纹浮雕与柔和镜面高光，局部暖香槟色渐变，质感高级精致，光照均匀，无方向性阴影，四边可无缝拼接，旗舰 3D 游戏金属材质，无文字。",
+      "seed": 4901,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/textures/tex-cube-gold.jpg",
+          "bytes": 233057,
+          "sha256": "541c54cc437c88594cc947e74b4ad703255f9fae54eaecb04e3dc7f5d8c8e822",
+          "label": "tex-cube-gold"
+        }
+      ],
+      "durationMs": 11413,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-cube-gold · 1024×1024 · 服务端 11325 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\comfy\\workflows\\z-image-cube-turn.json · 母版出图（apps/cube-turn/public/assets/textures/tex-cube-gold.png）未入库，此处指向由母版派生的发布文件：tex-cube-gold",
+      "evidence": [
+        "engines/3d/assets-src/cube-turn/comfy/jobs/tex-cube-gold.json",
+        "engines/3d/assets-src/cube-turn/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:comfy:tex-cube-wood",
+      "stage": "texture",
+      "title": "木主题展台 / 装饰贴图（app 加载为胡桃木纹贴图）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：深胡桃木与暖栗色相间的细腻木纹，年轮与细长木纹温润清晰，带细小木节与柔和的蜂蜡清漆光泽，正交俯视平铺，光照均匀，无方向性阴影，四边可无缝拼接，旗舰 3D 游戏木质材质，无文字。",
+      "seed": 4902,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/textures/tex-cube-wood.jpg",
+          "bytes": 177313,
+          "sha256": "2859ff59798b4212500c3de5e042d462f4f4e33b8c0d520d5cbcce6f1620c1ab",
+          "label": "tex-cube-wood"
+        }
+      ],
+      "durationMs": 14562,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-cube-wood · 1024×1024 · 服务端 14484 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\comfy\\workflows\\z-image-cube-turn.json · 母版出图（apps/cube-turn/public/assets/textures/tex-cube-wood.png）未入库，此处指向由母版派生的发布文件：tex-cube-wood",
+      "evidence": [
+        "engines/3d/assets-src/cube-turn/comfy/jobs/tex-cube-wood.json",
+        "engines/3d/assets-src/cube-turn/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:comfy:tex-cube-crystal",
+      "stage": "texture",
+      "title": "水晶主题展台 / 水晶簇贴图（app 加载为冰蓝水晶切面贴图）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：冰蓝与淡紫罗兰色的水晶矿切面，清晰的多边形折射棱面与细密冰裂纹，内部有柔和的冷白微光与星点闪光，通透干净，光照均匀，无方向性阴影，四边可无缝拼接，旗舰 3D 游戏水晶材质，无文字。",
+      "seed": 4903,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/textures/tex-cube-crystal.jpg",
+          "bytes": 239475,
+          "sha256": "0f08983630858a0a1dc02040564656aefabaf1dba1513661b14415f8fb62843f",
+          "label": "tex-cube-crystal"
+        }
+      ],
+      "durationMs": 14565,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-cube-crystal · 1024×1024 · 服务端 14486 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\comfy\\workflows\\z-image-cube-turn.json · 母版出图（apps/cube-turn/public/assets/textures/tex-cube-crystal.png）未入库，此处指向由母版派生的发布文件：tex-cube-crystal",
+      "evidence": [
+        "engines/3d/assets-src/cube-turn/comfy/jobs/tex-cube-crystal.json",
+        "engines/3d/assets-src/cube-turn/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:comfy:tex-cube-sticker",
+      "stage": "texture",
+      "title": "方块贴纸表面纹理（app 乘色到六色贴纸上，提供细腻斜纹磨砂质感）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：纯白至浅灰的细腻斜向拉丝磨砂质感，均匀细密的微细纹理与柔和哑光高光，干净无图案，光照均匀，无方向性阴影，四边可无缝拼接，旗舰 3D 游戏贴纸材质，无文字。",
+      "seed": 4904,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/textures/tex-cube-sticker.jpg",
+          "bytes": 126208,
+          "sha256": "0d559511629dea4aef26a8ab891a1ba7c1fddb6bbb323e4a06e2120ce24cb7ef",
+          "label": "tex-cube-sticker"
+        }
+      ],
+      "durationMs": 14641,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-cube-sticker · 1024×1024 · 服务端 14568 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\comfy\\workflows\\z-image-cube-turn.json · 母版出图（apps/cube-turn/public/assets/textures/tex-cube-sticker.png）未入库，此处指向由母版派生的发布文件：tex-cube-sticker",
+      "evidence": [
+        "engines/3d/assets-src/cube-turn/comfy/jobs/tex-cube-sticker.json",
+        "engines/3d/assets-src/cube-turn/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母图（Pillow 裁剪派生 512/192/180/maskable）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标，居中构图：一颗圆润精致的 3×3 立体魔方，方块带倒角与高级质感，九宫格贴纸为白黄绿蓝红橙色，金属边与水晶高光交错，悬浮在深蓝紫渐变背景中央，周围有柔和金色光晕与细小星点，3D 渲染质感，圆润可爱，高完成度，无文字。",
+      "seed": 4911,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/cube-turn/comfy/selected/icon-master.png",
+          "bytes": 973935,
+          "sha256": "508b026c598b7a0a81d23b9ac89e187c5cd97e8e51fc44abbdf84860fb477ed0"
+        }
+      ],
+      "durationMs": 4208,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4145 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\comfy\\workflows\\z-image-cube-turn.json",
+      "evidence": [
+        "engines/3d/assets-src/cube-turn/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/cube-turn/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "竖版启动屏母图（Pillow 缩放到 1170×2532 WebP）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖版手机游戏启动屏插画：深蓝紫星幕下的巨大 3D 立体魔方，居中悬浮，方块有精致倒角，贴纸为白黄绿蓝红橙色，金色展台微光与星尘粒子环绕，水晶与金属质感交错，画面下方留出暗色渐变空间，电影级布光，高完成度，无文字。",
+      "seed": 4912,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/cube-turn/comfy/selected/splash-portrait.png",
+          "bytes": 1206917,
+          "sha256": "793d329f6034156b2ed36bf249b24ee643927a4a46f0bf65525f1e67f85e6cbd"
+        }
+      ],
+      "durationMs": 5236,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 768×1664 · 服务端 5174 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\comfy\\workflows\\z-image-cube-turn.json",
+      "evidence": [
+        "engines/3d/assets-src/cube-turn/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/cube-turn/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "横版启动屏母图（Pillow 缩放到 2532×1170 WebP）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横版手机游戏启动屏插画：深蓝紫星幕下的巨大 3D 立体魔方居中悬浮，方块精致倒角，贴纸为白黄绿蓝红橙色，两侧有金色展台、水晶簇与星尘粒子环绕，水晶与金属质感交错，电影级布光，四周留出暗色渐变空间，高完成度，无文字。",
+      "seed": 4913,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/cube-turn/comfy/selected/splash-landscape.png",
+          "bytes": 1324862,
+          "sha256": "7be6bfe10ef06c1e3d672dabe5fe5d813653e4f23c96ab13a1e41c7a4c2eda47"
+        }
+      ],
+      "durationMs": 5233,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1664×768 · 服务端 5172 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\comfy\\workflows\\z-image-cube-turn.json",
+      "evidence": [
+        "engines/3d/assets-src/cube-turn/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/cube-turn/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 10 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/textures/tex-cube-gold.jpg",
+          "bytes": 233057,
+          "sha256": "541c54cc437c88594cc947e74b4ad703255f9fae54eaecb04e3dc7f5d8c8e822",
+          "label": "tex-cube-gold"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/textures/tex-cube-wood.jpg",
+          "bytes": 177313,
+          "sha256": "2859ff59798b4212500c3de5e042d462f4f4e33b8c0d520d5cbcce6f1620c1ab",
+          "label": "tex-cube-wood"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/textures/tex-cube-crystal.jpg",
+          "bytes": 239475,
+          "sha256": "0f08983630858a0a1dc02040564656aefabaf1dba1513661b14415f8fb62843f",
+          "label": "tex-cube-crystal"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/textures/tex-cube-sticker.jpg",
+          "bytes": 126208,
+          "sha256": "0d559511629dea4aef26a8ab891a1ba7c1fddb6bbb323e4a06e2120ce24cb7ef",
+          "label": "tex-cube-sticker"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/ui/splash-portrait.webp",
+          "bytes": 74764,
+          "sha256": "974aa933f24879d0ee22115f094fdd5131f8e29f243ec07b7912ec4ad44328a2",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/ui/splash-landscape.webp",
+          "bytes": 81716,
+          "sha256": "a5cbb9d1af5736ca1f05bfac8590720b2fe1e55e1bc8429fc827cefb25cd55ac",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/icons/icon-512.png",
+          "bytes": 312703,
+          "sha256": "de55ddb403216914a5d0b82ad114040d0e1bd36be794fdfb81954e4f7f32e11a",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/icons/icon-192.png",
+          "bytes": 57272,
+          "sha256": "ae514c7d6e3ef68c028a43ab75ad12aba3cdd05cfc39f20adca7c679dfcb1bec",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/icons/icon-maskable-512.png",
+          "bytes": 188966,
+          "sha256": "bf8c422725b0e6888e9a018a918e0eb740c1f19272bdd04a7c6b58f342f252cc",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/icons/apple-touch-icon.png",
+          "bytes": 43619,
+          "sha256": "63bdf7236115b12e21ae8df47204bed267d44aa5a136ed34ba8112209397f622",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:bgm:bgm-gold",
+      "stage": "audio",
+      "title": "BGM · bgm-gold",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Elegant golden chamber-pop groove, sparkling harpsichord plucks, pizzicato strings, celesta and brass bells, smooth light funk bass, soft shaker and rim clicks, luxurious playful puzzle mood, polished studio mix, seamless loop.",
+      "seed": 2026123104,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/bgm/bgm-gold.mp3",
+          "bytes": 1161408,
+          "sha256": "925871d2de01cf7600502979b15cdb52faaf518c9ac2f92a9e34d20cde6f3c26",
+          "label": "bgm-gold"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "100 BPM · G major · 母带 58s 无缝循环 · -16.44 LUFS · TP -3.87 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:05:50.382Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:bgm:bgm-wood",
+      "stage": "audio",
+      "title": "BGM · bgm-wood",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Cozy acoustic folk-jazz for a wooden puzzle workshop, warm marimba melody, plucked nylon guitar, soft upright bass, light shaker and cajon, friendly handcrafted atmosphere, natural warm mix, gentle steady groove, seamless loop.",
+      "seed": 2026123105,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/bgm/bgm-wood.mp3",
+          "bytes": 1161408,
+          "sha256": "0bb4a6cfcef989da24748409d114c44de178569426427e77a78eebcf3f686787",
+          "label": "bgm-wood"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "96 BPM · C major · 母带 58s 无缝循环 · -16.44 LUFS · TP -4.57 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:05:53.455Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:bgm:bgm-crystal",
+      "stage": "audio",
+      "title": "BGM · bgm-crystal",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Crystalline ambient electronic puzzle music, glass chimes, bell arpeggios, airy shimmering pads, soft sub pulse, light ticking percussion, magical ice palace atmosphere, clean wide stereo reverb, seamless loop.",
+      "seed": 2026123106,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/bgm/bgm-crystal.mp3",
+          "bytes": 1161411,
+          "sha256": "07e02d83933f197e2ba6bc80ac2b756c18bd51f72b74711a74233ef1848e025d",
+          "label": "bgm-crystal"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "88 BPM · E minor · 母带 58s 无缝循环 · -16.44 LUFS · TP -7.46 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:05:56.561Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（21 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/click.mp3",
+          "bytes": 2132,
+          "sha256": "03a24455a8e96f03497ec84e5ce862125b88fbfb94cbefd3cbf56f49332fbe29",
+          "label": "sfx-click"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/confirm.mp3",
+          "bytes": 15925,
+          "sha256": "1056904a1740bb21d78fa9b8d1caa34bf3fb8e6715a211d2e6ab83f6c54e731f",
+          "label": "sfx-confirm"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/back.mp3",
+          "bytes": 16343,
+          "sha256": "e6312551fa9b610b6253f93f3f97309a04965a692ffd399cebcf1229d6858dc7",
+          "label": "sfx-back"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/pause.mp3",
+          "bytes": 16761,
+          "sha256": "4d39e3a9d591aee41c95d2363a0a93503dbbaf38dc28b4bd1a7c8ec865099b1f",
+          "label": "sfx-pause"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/invalid.mp3",
+          "bytes": 3804,
+          "sha256": "2eaad6ebdca095a8d7a8330d364925e221aa1e0d9d5f131dfcf1341f28f3ab10",
+          "label": "sfx-invalid"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/countdown.mp3",
+          "bytes": 14671,
+          "sha256": "2ac95c863b0b78f82e9ad1a1ed922c65e8692df2dff69de9676179efbf3cd923",
+          "label": "sfx-countdown"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/go.mp3",
+          "bytes": 16343,
+          "sha256": "65eb2346b55f0055578a192f766345a12489053ffd50818c82448e80db339ca2",
+          "label": "sfx-go"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/levelClear.mp3",
+          "bytes": 23448,
+          "sha256": "550d47df615de0dfb4a1ec828cca9a41d6e1e93d1daad9b3c5f95dbd15a0aa06",
+          "label": "sfx-levelClear"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/levelFail.mp3",
+          "bytes": 20941,
+          "sha256": "55dbfb26bb962545d4b0b480a8508b2dfd8a303ec9ebf1d24b915ee80626b40c",
+          "label": "sfx-levelFail"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/newRecord.mp3",
+          "bytes": 19687,
+          "sha256": "e0745c42b1465090824e6aa11d18bc740be5b8b9da44235b9789f5bb7861e8c4",
+          "label": "sfx-newRecord"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/match.mp3",
+          "bytes": 14671,
+          "sha256": "047a6e1a3e4d751d860a42bab303ad7bde42503483fcf96a9646781f1265e3c4",
+          "label": "sfx-match"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/matchBig.mp3",
+          "bytes": 17179,
+          "sha256": "e2e6115ccc53affa2f322a15d2cf4c4826d63ef0270fa68658609d7cfd4e4957",
+          "label": "sfx-matchBig"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/swap.mp3",
+          "bytes": 3804,
+          "sha256": "f6538cc176d996b167564027e8069b1b182e74ab424975922412c6b91e2ae39c",
+          "label": "sfx-swap"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/select.mp3",
+          "bytes": 2550,
+          "sha256": "75716c8cfdab62781ea74424de41e92d6567df10c0f649ccec7db6ee07fbc324",
+          "label": "sfx-select"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/shuffle.mp3",
+          "bytes": 18015,
+          "sha256": "dc7433d44971db57b095c39c316fed3b08f33fda87e18715cd16022cfb8547ce",
+          "label": "sfx-shuffle"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/hint.mp3",
+          "bytes": 16343,
+          "sha256": "59f41a205ad8781093bd8c12e1f8666623d0ec05d830521331390d111499a691",
+          "label": "sfx-hint"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/specialLine.mp3",
+          "bytes": 15925,
+          "sha256": "4282cf422cdbc0cf287fa4241e7d1d8a38402df350de102fc9cea466a819232b",
+          "label": "sfx-specialLine"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/specialRainbow.mp3",
+          "bytes": 19269,
+          "sha256": "29d63137b488d8823264523603397bf7950ba95ac5c7d5aa7dbb90c3d5d45f36",
+          "label": "sfx-specialRainbow"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/specialBomb.mp3",
+          "bytes": 7566,
+          "sha256": "ab19c40537e7a332dd6ec922674ccf5628a8b13ba2138c4071935c468aef4447",
+          "label": "sfx-specialBomb"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/worldShift.mp3",
+          "bytes": 8402,
+          "sha256": "fbfa95a89de05c8708ad8220499fda8d50fc2ee302de6b1411f3107c4b46e61f",
+          "label": "sfx-worldShift"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/audio/sfx/timeout.mp3",
+          "bytes": 19269,
+          "sha256": "b31a2db3a9d44fc65c95bcfa2ea0f6825f45d1004cc191e1e39228a6ef2c5308",
+          "label": "sfx-timeout"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/cube-turn/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/cube-turn/audio/sfx-manifest.json"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/package.json",
+          "bytes": 318,
+          "sha256": "bb2f85df75265fa6d2e3baa1725aff5e2690f1a12e2437f7a4267e69cc21b91a"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/index.html",
+          "bytes": 4147,
+          "sha256": "5612ee8177f017abef4e404ed5e32977d2a4213d7a59594d23ad28e4eaea2505"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "39980ddff058759d050183263eea38a6526e439dc81a4d211962a14f5aaa4482"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/src/audio.ts",
+          "bytes": 3341,
+          "sha256": "b3a7d4bcefe65426c5f5db6451bf1b8656df836e1a87a74ebfb42cac6ab5d960"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/src/i18n.ts",
+          "bytes": 9794,
+          "sha256": "e2f6a44041861a7196841eded68882d7a0425e58b3721eb9d2f6d375b5479c96"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/src/main.ts",
+          "bytes": 51206,
+          "sha256": "cdbb9594a6223c740c1bdc015060dd8c23d74548da6702b1062e91f52c6e435f"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/src/options.ts",
+          "bytes": 7866,
+          "sha256": "1842f07200e34e0775e65a44b276146740974480341682c2a3fcc5a600c44e6c"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/src/scene.ts",
+          "bytes": 40456,
+          "sha256": "7bc9907974fb6b53f8c834c64bbc8bc3ea685b326157e5561736e3cc813bdb2c"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/src/style.css",
+          "bytes": 51855,
+          "sha256": "45c9aff6a10ee58a33e396d616a92c5d912a3ba1e5efbc7c8a5dbd2ec8c86967"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/src/ui.ts",
+          "bytes": 24774,
+          "sha256": "79278098a87c72a7c15254771f0d2fbaba82e9dbfd9bc4a6d3b767e2134caa8a"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/cube-turn-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/cube-turn/package.json"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/cube-turn/manifest.json",
+          "bytes": 5117,
+          "sha256": "da4db70d8cabec1b002bd554525f65893e9d1cb3531779e883a7a34636a47ab7"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/cube-turn/app.js",
+          "bytes": 1159897,
+          "sha256": "0b05728ceeacabdd9a14cb4f77e92cbc1c13ebd920e7eaedc34c1b6a48b298e6"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/cube-turn/app.css",
+          "bytes": 38650,
+          "sha256": "5944eb7ea01315738ade6c984934a640e531803067558679b715994d25bfe4cc"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/dist/index.html",
+          "bytes": 4326,
+          "sha256": "5abd49863ee95e9984267f7786146c55744b49d9094e5ed9fcd1b842998d920d"
+        }
+      ],
+      "durationMs": 786,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:56.175Z · dist 60 文件 / 8.96 MB · app.js 1,159,897 B · app.css 38,650 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/cube-turn/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/cube-turn/cube-turn-1.1.0-single.html",
+          "bytes": 10300144,
+          "sha256": "2732056c3fc87f4d7ffcb6d570a54a31a01ed2761ae16f2ccac6f5f00d4f22e1"
+        },
+        {
+          "path": "engines/3d/examples/cube-turn/cube-turn-1.1.0-web.zip",
+          "bytes": 7727628,
+          "sha256": "8e6acaa079f830af04428a541c2b5911d6bd8a4ee66eb1f7e466fcf25ab9af6d"
+        }
+      ],
+      "durationMs": 1271,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 9.82 MB（软 15 / 硬 20 MB）· 内联 43 文件（9 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 915 ms / 首屏 897 ms） · Web ZIP 62 条目",
+      "evidence": [
+        "engines/3d/examples/cube-turn/cube-turn-1.1.0-single.json",
+        "engines/3d/examples/cube-turn/cube-turn-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:cube-turn:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头缓慢环绕悬浮的三阶魔方，魔方在金色展台上轻轻旋转，彩色贴纸反射流动高光，四周水晶与金色托盘微光闪烁，星点漂浮，画面稳定连贯，无文字",
+      "seed": 20261240,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/ui/splash-landscape.webp",
+          "bytes": 81716,
+          "sha256": "a5cbb9d1af5736ca1f05bfac8590720b2fe1e55e1bc8429fc827cefb25cd55ac",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/video/intro.mp4",
+          "bytes": 705813,
+          "sha256": "2717aadce3342d2f8bc61595d9d119b7ba0d2f5354cf1d7a3c7efbc1ad71c982",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/video/intro-master.mp4",
+          "bytes": 1460913,
+          "sha256": "9b71c451abc3d5538396c1ac7fcd1cafacc0675880997d52052677e05e076889",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/video/outro.mp4",
+          "bytes": 801898,
+          "sha256": "4c840b83e29e1b6ccaa21db953c9820c1de3ce78da58e408db87236b5129c0d0",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/cube-turn/public/assets/video/transition.mp4",
+          "bytes": 1287436,
+          "sha256": "7c71e0d153981a8192dc7105c2dcb65efac4d4178193a10f7bfa99d0725d4ada",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1683730,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 0.67 MB · SSIM 0.936 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 1.39 MB · SSIM 0.953 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.062s · 0.76 MB · SSIM 0.936 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.23 MB · SSIM 0.936 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/cube-turn/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/cube-turn-intro-fast-20261231T075419.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/cube-turn-strip.jpg",
+        "engines/3d/apps/cube-turn/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/cube-turn-intro-master-20261231T112741.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/cube-turn-master-strip.jpg",
+        "engines/3d/apps/cube-turn/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/cube-turn-outro-fast-20261231T152909.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/cube-turn-outro-strip.jpg",
+        "engines/3d/apps/cube-turn/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/cube-turn-transition-fast-20261231T163516.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/cube-turn-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.936（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.953（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.062s · 首帧 SSIM 0.936（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.936（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "23/23 项通过 · app v0.17.1 · 载入 576 ms",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-cube-turn-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "11/11 项通过 · app v0.15.0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-cube-turn-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 37/37 · 视口探测 23 项",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-cube-turn-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 0 · 待补 0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-cube-turn-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 915 ms / 首屏 897 ms · 内联 43 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/cube-turn/cube-turn-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 231 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-cube-turn/test/kernel-cube-turn.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/cube-turn/assets.manifest.json",
+      "role": "manifest",
+      "note": "52 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/cube-turn/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/cube-turn/cube-turn-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-cube-turn/test/kernel-cube-turn.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/cube-turn/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/cube-turn/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "7 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/cube-turn/comfy/jobs/tex-cube-gold.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\comfy\\workflows\\z-image-cube-turn.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/cube-turn/comfy/jobs/tex-cube-wood.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/cube-turn/comfy/jobs/tex-cube-crystal.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/cube-turn/comfy/jobs/tex-cube-sticker.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/cube-turn/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/cube-turn/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/cube-turn/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/assets-src/cube-turn/audio/sfx-manifest.json",
+      "role": "manifest"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/cube-turn/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 60 文件"
+    },
+    {
+      "path": "engines/3d/examples/cube-turn/cube-turn-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 62 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-cube-turn-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-cube-turn-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-cube-turn-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-cube-turn-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

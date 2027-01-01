@@ -1,0 +1,126 @@
+{
+  "note": "hidden3d 找物房间（Find It 3D）ComfyUI 出图任务清单（3 张场景壁画 + 3 张可平铺墙纸 + 3 张可平铺地板 + 图标母版 + 2 张启动屏 = 12 张）。全部共用 z-image-hidden3d.json（z_image_turbo_int8_convrot + qwen_3_4b + ae，均为 docs/data/model-licenses.csv 已批准宽松许可模型，可完全免费商用、输出无使用限制；禁用 FLUX dev / FLUX.2 klein 9B / Qwen-Image-2.1）。",
+  "workflow": "assets-src/hidden3d/comfy/workflows/z-image-hidden3d.json",
+  "jobs": [
+    {
+      "id": "tex-hidden-attic-mural",
+      "width": 1024,
+      "height": 512,
+      "seed": 10301,
+      "prefix": "hidden3d/attic-mural",
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-attic-mural.png",
+      "prompt": "魔法阁楼的微缩立体场景全景壁画：月光透过圆形阁楼窗洒进旧木屋，粗木横梁，堆叠的古书、发光水晶球、猫头鹰摆件、魔药瓶、黄铜烛台与悬浮的紫金色星尘，暖色烛光与冷色月光交织，电影级光影，3D渲染质感，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+      "use": "attic 场景菜单背景壁画 / 场景卡"
+    },
+    {
+      "id": "tex-hidden-toys-mural",
+      "width": 1024,
+      "height": 512,
+      "seed": 10311,
+      "prefix": "hidden3d/toys-mural",
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-toys-mural.png",
+      "prompt": "复古玩具店的微缩立体橱窗全景壁画：夜晚打烊后的温暖玩具店，金色橱窗灯光，彩色三角旗，架子上摆满泰迪熊、铁皮机器人、玩具火箭、小火车、军鼓、陀螺和风筝，奶白与青绿配色，暖金色灯光与红色点缀，电影级光影，3D渲染质感，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+      "use": "toys 场景菜单背景壁画 / 场景卡"
+    },
+    {
+      "id": "tex-hidden-sub-mural",
+      "width": 1024,
+      "height": 512,
+      "seed": 10321,
+      "prefix": "hidden3d/sub-mural",
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-sub-mural.png",
+      "prompt": "蒸汽朋克海底观景舱的微缩立体全景壁画：巨大的黄铜舷窗外是深蓝海底与成群发光鱼影，舱内铜管、铆钉金属板、青色灯带，潜水头盔、船锚、发光珍珠、海星、小章鱼与漂流瓶点缀其间，深蓝与青色冷光配黄铜暖色高光，电影级光影，3D渲染质感，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+      "use": "sub 场景菜单背景壁画 / 场景卡"
+    },
+    {
+      "id": "tex-hidden-attic-wall",
+      "width": 1024,
+      "height": 1024,
+      "seed": 10331,
+      "prefix": "hidden3d/attic-wall",
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-attic-wall.png",
+      "prompt": "可平铺无缝做旧深棕色实木木板墙纹理，竖向拼接的旧橡木护墙板，细腻木纹、节疤与岁月磨损，温暖胡桃木色调，均匀受光无强阴影，俯视正交 PBR 基色贴图，正方形，无文字，无边框。",
+      "use": "attic-shell 墙面基色贴图（可平铺，派生法线）"
+    },
+    {
+      "id": "tex-hidden-toys-wall",
+      "width": 1024,
+      "height": 1024,
+      "seed": 10341,
+      "prefix": "hidden3d/toys-wall",
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-toys-wall.png",
+      "prompt": "可平铺无缝复古儿童玩具店墙纸纹理，奶油白底色配青绿色细竖条纹与小金色星星波点，柔和哑光纸质，干净整齐的重复图案，均匀受光，正交 PBR 基色贴图，正方形，无文字，无边框。",
+      "use": "toys-shell 墙面基色贴图（可平铺，派生法线）"
+    },
+    {
+      "id": "tex-hidden-sub-wall",
+      "width": 1024,
+      "height": 1024,
+      "seed": 10351,
+      "prefix": "hidden3d/sub-wall",
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-sub-wall.png",
+      "prompt": "可平铺无缝深海军蓝铆钉金属舱壁板纹理，整齐的矩形钢板拼缝与圆形铆钉，做旧船漆与细微划痕，钢蓝色调带冷色金属光泽，均匀受光，正交 PBR 基色贴图，正方形，无文字，无边框。",
+      "use": "sub-shell 墙面基色贴图（可平铺，派生法线）"
+    },
+    {
+      "id": "tex-hidden-attic-floor",
+      "width": 1024,
+      "height": 1024,
+      "seed": 10361,
+      "prefix": "hidden3d/attic-floor",
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-attic-floor.png",
+      "prompt": "可平铺无缝做旧深色橡木地板纹理，平行铺设的长条木地板，清晰的木纹与板缝，深暖棕色带柔和琥珀光泽，俯视正交均匀受光，PBR 基色贴图，正方形，无文字，无边框。",
+      "use": "attic-shell 地板基色贴图（可平铺）"
+    },
+    {
+      "id": "tex-hidden-toys-floor",
+      "width": 1024,
+      "height": 1024,
+      "seed": 10371,
+      "prefix": "hidden3d/toys-floor",
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-toys-floor.png",
+      "prompt": "可平铺无缝复古棋盘格地胶纹理，奶油白与青绿色大方格交替，清脆红色细镶边，轻微做旧磨砂质感，明亮饱和的玩具店配色，俯视正交均匀受光，PBR 基色贴图，正方形，无文字，无边框。",
+      "use": "toys-shell 地板基色贴图（可平铺）"
+    },
+    {
+      "id": "tex-hidden-sub-floor",
+      "width": 1024,
+      "height": 1024,
+      "seed": 10381,
+      "prefix": "hidden3d/sub-floor",
+      "out": "apps/hidden3d/public/assets/textures/tex-hidden-sub-floor.png",
+      "prompt": "可平铺无缝深蓝灰钢制防滑甲板纹理，菱形花纹钢板与铆钉边框，做旧拉丝金属与细微水渍，冷色工业质感，俯视正交均匀受光，PBR 基色贴图，正方形，无文字，无边框。",
+      "use": "sub-shell 地板基色贴图（可平铺）"
+    },
+    {
+      "id": "icon-master",
+      "width": 1024,
+      "height": 1024,
+      "seed": 10391,
+      "prefix": "hidden3d/icon",
+      "out": "apps/hidden3d/public/assets/textures/icon-master.png",
+      "prompt": "手机游戏应用图标：一把精致金色放大镜悬在微缩立体魔法阁楼小房间上方，房间里藏着猫头鹰摆件、发光水晶球、泰迪熊、魔药瓶与黄铜钥匙，暖色烛光与冷色月光交织，饱和鲜明，3D渲染质感，主体居中，圆角方形构图，极致精致，无文字。",
+      "use": "PWA 图标母版（派生 icon-512/192/maskable/apple-touch）"
+    },
+    {
+      "id": "splash-portrait",
+      "width": 1024,
+      "height": 1536,
+      "seed": 10401,
+      "prefix": "hidden3d/splash-portrait",
+      "out": "apps/hidden3d/public/assets/textures/splash-portrait.png",
+      "prompt": "竖屏游戏启动画面：精致的立体微缩魔法阁楼剖面房间，圆窗透入冷蓝月光，木梁与壁炉架上摆满魔法书、水晶球、猫头鹰摆件、烛台与发光蘑菇，漂浮金色星尘，下方是玩具店与海底舱的小小一角，电影级光影，3D渲染质感，竖构图，高细节，高完成度，无文字，无人物。",
+      "use": "竖屏启动屏（1170×2532 WebP）"
+    },
+    {
+      "id": "splash-landscape",
+      "width": 1536,
+      "height": 1024,
+      "seed": 10411,
+      "prefix": "hidden3d/splash-landscape",
+      "out": "apps/hidden3d/public/assets/textures/splash-landscape.png",
+      "prompt": "横屏游戏启动画面：三座精致的立体微缩房间剖面并排陈列在深色展台上——左侧月光魔法阁楼、中间暖金灯光玩具店、右侧青蓝海底观景舱，每个房间里都藏满精致小物件，金色放大镜悬浮在前景，电影级光影，3D渲染质感，宽银幕构图，高细节，高完成度，无文字，无人物。",
+      "use": "横屏启动屏（2532×1170 WebP）"
+    }
+  ]
+}

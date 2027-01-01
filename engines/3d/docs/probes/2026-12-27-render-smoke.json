@@ -1,0 +1,645 @@
+{
+  "generatedAt": "2026-12-27T11:58:47.299Z",
+  "ok": true,
+  "page": {
+    "url": "http://127.0.0.1:63644/",
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "deviceScaleFactor": 2,
+      "mobile": true
+    }
+  },
+  "screenshot": "docs/probes/2026-12-27-render-smoke.png",
+  "checks": [
+    {
+      "name": "render/stage-created",
+      "ok": true,
+      "detail": {
+        "quality": "ultra",
+        "dpr": 2,
+        "toneMapping": true,
+        "shadowMap": true,
+        "shadowSize": 4096,
+        "outputColorSpace": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "cx": 195,
+          "cy": 422,
+          "aspect": 0.46208530805687204,
+          "portrait": true,
+          "safe": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "designAspect": null
+        }
+      }
+    },
+    {
+      "name": "render/postfx-ultra-pass-chain",
+      "ok": true,
+      "detail": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      }
+    },
+    {
+      "name": "render/glb-loaded",
+      "ok": true,
+      "detail": {
+        "id": "smoke-probe",
+        "meshes": 3,
+        "vertices": 1233,
+        "triangles": 1726,
+        "animations": 0,
+        "fitScale": 0.3583
+      }
+    },
+    {
+      "name": "render/ktx2-texture-loaded",
+      "ok": true,
+      "detail": {
+        "width": 64,
+        "height": 64,
+        "colorSpace": "srgb",
+        "flipY": true,
+        "isDataTexture": true
+      }
+    },
+    {
+      "name": "render/first-frame-non-empty",
+      "ok": true,
+      "detail": {
+        "nonBgRatio": 0.949,
+        "stdLum": 78.12,
+        "colorBuckets": 359,
+        "centerPixel": [
+          221,
+          185,
+          184
+        ]
+      }
+    },
+    {
+      "name": "render/first-frame-renderer-info",
+      "ok": true,
+      "detail": {
+        "quality": "ultra",
+        "width": 390,
+        "height": 844,
+        "dpr": 2,
+        "postfx": true,
+        "postfxState": {
+          "active": true,
+          "flags": {
+            "ssao": true,
+            "bloom": true,
+            "smaa": true
+          },
+          "passes": 5,
+          "bloom": {
+            "strength": 0.55,
+            "radius": 0.55,
+            "threshold": 0.72
+          }
+        },
+        "calls": 29,
+        "triangles": 8688,
+        "points": 0,
+        "geometries": 8,
+        "textures": 24,
+        "programs": 17,
+        "frameMs": 0.4,
+        "tracked": {
+          "geometry": 7,
+          "material": 7,
+          "texture": 2,
+          "renderTarget": 1,
+          "total": 17
+        }
+      }
+    },
+    {
+      "name": "render/first-frame-postfx-flags",
+      "ok": true,
+      "detail": {
+        "active": true,
+        "flags": {
+          "ssao": true,
+          "bloom": true,
+          "smaa": true
+        },
+        "passes": 5,
+        "bloom": {
+          "strength": 0.55,
+          "radius": 0.55,
+          "threshold": 0.72
+        }
+      }
+    },
+    {
+      "name": "render/quality-high",
+      "ok": true,
+      "detail": {
+        "quality": "high",
+        "width": 390,
+        "height": 844,
+        "dpr": 1.5,
+        "postfx": true,
+        "postfxState": {
+          "active": true,
+          "flags": {
+            "ssao": false,
+            "bloom": true,
+            "smaa": true
+          },
+          "passes": 5,
+          "bloom": {
+            "strength": 0.55,
+            "radius": 0.55,
+            "threshold": 0.72
+          }
+        },
+        "calls": 28,
+        "triangles": 8687,
+        "points": 0,
+        "geometries": 8,
+        "textures": 22,
+        "programs": 16,
+        "frameMs": 0.5,
+        "tracked": {
+          "geometry": 7,
+          "material": 7,
+          "texture": 2,
+          "renderTarget": 1,
+          "total": 17
+        }
+      }
+    },
+    {
+      "name": "render/quality-smooth",
+      "ok": true,
+      "detail": {
+        "quality": "smooth",
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "postfx": false,
+        "postfxState": {
+          "active": false,
+          "flags": {
+            "ssao": false,
+            "bloom": false,
+            "smaa": false
+          },
+          "passes": 0,
+          "bloom": {
+            "strength": 0.55,
+            "radius": 0.55,
+            "threshold": 0.72
+          }
+        },
+        "calls": 7,
+        "triangles": 6932,
+        "points": 0,
+        "geometries": 7,
+        "textures": 3,
+        "programs": 7,
+        "frameMs": 119,
+        "tracked": {
+          "geometry": 7,
+          "material": 7,
+          "texture": 2,
+          "renderTarget": 1,
+          "total": 17
+        }
+      }
+    },
+    {
+      "name": "render/quality-back-to-ultra",
+      "ok": true,
+      "detail": {
+        "quality": "ultra",
+        "width": 390,
+        "height": 844,
+        "dpr": 2,
+        "postfx": true,
+        "postfxState": {
+          "active": true,
+          "flags": {
+            "ssao": true,
+            "bloom": true,
+            "smaa": true
+          },
+          "passes": 5,
+          "bloom": {
+            "strength": 0.55,
+            "radius": 0.55,
+            "threshold": 0.72
+          }
+        },
+        "calls": 29,
+        "triangles": 8688,
+        "points": 0,
+        "geometries": 8,
+        "textures": 22,
+        "programs": 20,
+        "frameMs": 33.3,
+        "tracked": {
+          "geometry": 7,
+          "material": 7,
+          "texture": 2,
+          "renderTarget": 1,
+          "total": 17
+        }
+      }
+    },
+    {
+      "name": "render/governor-auto-lowers-ultra-to-high",
+      "ok": true,
+      "detail": {
+        "lastQ": "high",
+        "governor": "ultra→high after 3000ms sustained <45fps"
+      }
+    },
+    {
+      "name": "render/governor-manual-reset-stays-ultra",
+      "ok": true,
+      "detail": {
+        "quality": "ultra"
+      }
+    },
+    {
+      "name": "render/look-switch",
+      "ok": true,
+      "detail": {
+        "theme": "ember",
+        "stylePack": "dusk",
+        "background": 2759997,
+        "bloomStrength": 0.42
+      }
+    },
+    {
+      "name": "ui/theme-css-tokens-6",
+      "ok": true,
+      "detail": [
+        {
+          "key": "cream",
+          "accent": "#e5683a",
+          "bg": "#fbf5e9",
+          "mode": "light"
+        },
+        {
+          "key": "noir",
+          "accent": "#e7b34c",
+          "bg": "#101114",
+          "mode": "dark"
+        },
+        {
+          "key": "mint",
+          "accent": "#12a37f",
+          "bg": "#eefaf5",
+          "mode": "light"
+        },
+        {
+          "key": "sakura",
+          "accent": "#e45886",
+          "bg": "#fff3f6",
+          "mode": "light"
+        },
+        {
+          "key": "midnight",
+          "accent": "#38e8ff",
+          "bg": "#070b18",
+          "mode": "dark"
+        },
+        {
+          "key": "ember",
+          "accent": "#ff7a2f",
+          "bg": "#1a0f0b",
+          "mode": "dark"
+        }
+      ]
+    },
+    {
+      "name": "ui/dialog-open-focus",
+      "ok": true,
+      "detail": {
+        "openFocus": "resume",
+        "ariaModal": true,
+        "title": "暂停菜单"
+      }
+    },
+    {
+      "name": "ui/dialog-tab-trap-cycles",
+      "ok": true,
+      "detail": {
+        "focusAfterTab": "restart",
+        "focusAfterShiftTab": "resume"
+      }
+    },
+    {
+      "name": "ui/dialog-escape-close-restores-focus",
+      "ok": true,
+      "detail": {
+        "closedByEsc": true,
+        "focusRestored": true,
+        "dialogCloses": 1,
+        "dialogAction": ""
+      }
+    },
+    {
+      "name": "ui/dialog-aria-live-announced",
+      "ok": true,
+      "detail": {
+        "lastMessage": "暂停菜单"
+      }
+    },
+    {
+      "name": "ui/dialog-primary-action-click",
+      "ok": true,
+      "detail": {
+        "dialogAction": "again",
+        "isOpen": false
+      }
+    },
+    {
+      "name": "ui/chrome-hud-state",
+      "ok": true,
+      "detail": {
+        "mutedPressed": "true",
+        "hudValues": {
+          "score": "1280",
+          "best": "2048",
+          "combo": "×5",
+          "timer": "42",
+          "objective": "收集 3 枚水晶"
+        },
+        "chromeState": {
+          "started": false,
+          "muted": false,
+          "paused": false,
+          "fullscreen": false
+        },
+        "chromePauseSeen": null
+      }
+    },
+    {
+      "name": "platform/capabilities-detected",
+      "ok": true,
+      "detail": {
+        "fullscreen": true,
+        "orientationLock": true,
+        "wakeLock": true,
+        "vibrate": true,
+        "serviceWorker": true,
+        "standalone": false,
+        "touch": true
+      }
+    },
+    {
+      "name": "platform/storage-roundtrip",
+      "ok": true,
+      "detail": {
+        "persistent": true
+      }
+    },
+    {
+      "name": "platform/fullscreen-button-wires-and-degrades",
+      "ok": true,
+      "detail": {
+        "supported": true,
+        "enabled": true,
+        "attempts": 1,
+        "entered": false
+      }
+    },
+    {
+      "name": "platform/wake-lock-attempt-and-release",
+      "ok": true,
+      "detail": {
+        "supported": true,
+        "acquired": true,
+        "wantedAfterRelease": false
+      }
+    },
+    {
+      "name": "platform/orientation-degrades-silently",
+      "ok": true,
+      "detail": {
+        "orientationLock": true,
+        "orientationResult": false,
+        "vibrateCapability": true
+      }
+    },
+    {
+      "name": "platform/back-interceptor-consume-then-release",
+      "ok": true,
+      "detail": {
+        "guardArmed": true,
+        "consumedOk": true,
+        "allowedOk": true
+      }
+    },
+    {
+      "name": "platform/pwa-manifest-valid",
+      "ok": true,
+      "detail": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "name": "input/keyboard-real-events",
+      "ok": true,
+      "detail": {
+        "axis": {
+          "x": 0.7071067811865475,
+          "y": -0.7071067811865475
+        },
+        "consumed": [
+          "right",
+          "up"
+        ],
+        "secondConsume": [],
+        "released": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "audio/unlock-on-start-and-duck",
+      "ok": true,
+      "detail": {
+        "unlockAttempts": 1,
+        "unlocked": true,
+        "cueOk": true,
+        "currentMusic": "bgm-main",
+        "duckedVolume": 0.35,
+        "calls": [
+          "sfxVolume:0.800",
+          "unlock",
+          "cue:game.coin",
+          "music:bgm-main",
+          "musicVolume:0.350",
+          "musicVolume:0.700"
+        ]
+      }
+    },
+    {
+      "name": "render/resources-tracked-before-dispose",
+      "ok": true,
+      "detail": {
+        "tracked": {
+          "geometry": 7,
+          "material": 7,
+          "texture": 2,
+          "renderTarget": 1,
+          "total": 17
+        },
+        "infoGeometries": 8,
+        "infoTextures": 24
+      }
+    },
+    {
+      "name": "render/dispose-releases-resources",
+      "ok": true,
+      "detail": {
+        "after": {
+          "geometry": 0,
+          "material": 0,
+          "texture": 0,
+          "renderTarget": 0,
+          "total": 0
+        },
+        "infoAfter": {
+          "geometries": 0,
+          "textures": 0
+        },
+        "textureTrackedCount": 2
+      }
+    }
+  ],
+  "passed": 31,
+  "failed": 0,
+  "errors": [],
+  "consoleErrors": [],
+  "logErrors": [],
+  "exceptions": [],
+  "info": {
+    "env": {
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+      "viewport": [
+        390,
+        844
+      ],
+      "devicePixelRatio": 2,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "gpu": "ANGLE (Intel, Intel(R) Graphics (0x00007D67) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "glsl": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)"
+    },
+    "firstFrame": {
+      "buffer": [
+        780,
+        1688
+      ],
+      "nonBgRatio": 0.949,
+      "meanLum": 97.72,
+      "stdLum": 78.12,
+      "colorBuckets": 359,
+      "centerPixel": [
+        221,
+        185,
+        184
+      ],
+      "background": [
+        86,
+        51,
+        94
+      ],
+      "stats": {
+        "quality": "ultra",
+        "width": 390,
+        "height": 844,
+        "dpr": 2,
+        "postfx": true,
+        "postfxState": {
+          "active": true,
+          "flags": {
+            "ssao": true,
+            "bloom": true,
+            "smaa": true
+          },
+          "passes": 5,
+          "bloom": {
+            "strength": 0.55,
+            "radius": 0.55,
+            "threshold": 0.72
+          }
+        },
+        "calls": 29,
+        "triangles": 8688,
+        "points": 0,
+        "geometries": 8,
+        "textures": 24,
+        "programs": 17,
+        "frameMs": 0.4,
+        "tracked": {
+          "geometry": 7,
+          "material": 7,
+          "texture": 2,
+          "renderTarget": 1,
+          "total": 17
+        }
+      }
+    },
+    "finalStats": {
+      "quality": "ultra",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "postfx": true,
+      "postfxState": {
+        "active": true,
+        "flags": {
+          "ssao": true,
+          "bloom": true,
+          "smaa": true
+        },
+        "passes": 5,
+        "bloom": {
+          "strength": 0.55,
+          "radius": 0.55,
+          "threshold": 0.72
+        }
+      },
+      "calls": 29,
+      "triangles": 8688,
+      "points": 0,
+      "geometries": 8,
+      "textures": 24,
+      "programs": 20,
+      "frameMs": 2.1,
+      "tracked": {
+        "geometry": 7,
+        "material": 7,
+        "texture": 2,
+        "renderTarget": 1,
+        "total": 17
+      }
+    },
+    "elapsedMsBeforeScreenshot": 987,
+    "checksBeforeDispose": 29,
+    "elapsedMs": 1290
+  },
+  "durationMs": 1290
+}

@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": [
+    "packages/*/src/**/*.ts",
+    "packages/*/test/**/*.ts",
+    "apps/*/src/**/*.ts"
+  ],
+  "exclude": [
+    "apps/hop-platform",
+    "apps/match3-3d", "apps/sokoban3d", "apps/diorama", "apps/cube-turn"
+  ]
+}
+

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "b755b097-413d-4079-a55a-b40e0ff2fcb0",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6106,
+  "promptText": "正方形四方连续平铺材质贴图：卡通奇幻风格的暗紫灰色黑曜石地砖道路，规整圆角方形与六边形石砖镶嵌，砖缝间流淌细窄明亮的橙黄熔岩发光线条，砖面有轻微火山玻璃反光与余烬斑点，炽热神秘，微缩沙盘质感，平面正交俯视，光照均匀，无高光，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：卡通奇幻风格的暗紫灰色黑曜石地砖道路，规整圆角方形与六边形石砖镶嵌，砖缝间流淌细窄明亮的橙黄熔岩发光线条，砖面有轻微火山玻璃反光与余烬斑点，炽热神秘，微缩沙盘质感，平面正交俯视，光照均匀，无高光，四边可无缝拼接，高清旗舰手游材质贴图，无文字，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 6106
+    },
+    "10": {
+      "filename_prefix": "games3d/td3d/tex-lava-path"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-lava-path_00001_.png",
+    "subfolder": "games3d\\td3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\textures\\tex-td3d-lava-path.png",
+  "bytes": 1391950,
+  "queueWaitAndRunMs": 4108,
+  "polls": 5,
+  "totalMs": 4154,
+  "wallMs": 4219,
+  "statsFile": null
+}

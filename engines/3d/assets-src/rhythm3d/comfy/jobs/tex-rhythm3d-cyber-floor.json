@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "43d6a0e2-4f46-4765-b795-aa5fdce6e353",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 8201,
+  "promptText": "正方形四方连续平铺材质贴图：雨夜赛博都市的深色沥青与环氧地坪混合地面，细密均匀的颗粒质感，表面带着极克制的湿润反光与淡淡的品红橙色霓虹倒影，边缘略有细密裂纹与磨损纹理，整体暗调，无文字无图案，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：雨夜赛博都市的深色沥青与环氧地坪混合地面，细密均匀的颗粒质感，表面带着极克制的湿润反光与淡淡的品红橙色霓虹倒影，边缘略有细密裂纹与磨损纹理，整体暗调，无文字无图案，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 8201
+    },
+    "10": {
+      "filename_prefix": "games3d/rhythm3d/tex-cyber-floor"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-cyber-floor_00001_.png",
+    "subfolder": "games3d\\rhythm3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\textures\\tex-rhythm3d-cyber-floor.png",
+  "bytes": 1992351,
+  "queueWaitAndRunMs": 4104,
+  "polls": 5,
+  "totalMs": 4161,
+  "wallMs": 4224,
+  "statsFile": null
+}

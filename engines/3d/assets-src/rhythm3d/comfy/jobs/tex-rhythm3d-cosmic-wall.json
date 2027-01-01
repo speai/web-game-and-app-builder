@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "d72aff85-172d-4f6c-929f-8995b6b01b38",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 8321,
+  "promptText": "正方形四方连续平铺材质贴图：太空站内舱壁的深靛蓝色蜂窝轻质复合装甲板，规则细密的六边形蜂窝夹层纹理，板缝间嵌有极细的冷蓝色微弱导光线，表面哑光金属质感，干净高级，无文字无标志，平面正交正对拍摄，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：太空站内舱壁的深靛蓝色蜂窝轻质复合装甲板，规则细密的六边形蜂窝夹层纹理，板缝间嵌有极细的冷蓝色微弱导光线，表面哑光金属质感，干净高级，无文字无标志，平面正交正对拍摄，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 8321
+    },
+    "10": {
+      "filename_prefix": "games3d/rhythm3d/tex-cosmic-wall"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-cosmic-wall_00001_.png",
+    "subfolder": "games3d\\rhythm3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\textures\\tex-rhythm3d-cosmic-wall.png",
+  "bytes": 1799235,
+  "queueWaitAndRunMs": 4099,
+  "polls": 5,
+  "totalMs": 4150,
+  "wallMs": 4214,
+  "statsFile": null
+}

@@ -1,0 +1,115 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\cactus.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\cactus.glb",
+  "bytes": 60780,
+  "elapsedMs": 368.7,
+  "scene": "Scene",
+  "objectCount": 10,
+  "objectsByType": {
+    "MESH": 10
+  },
+  "meshes": [
+    {
+      "name": "Pot",
+      "vertices": 120,
+      "triangles": 236,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "PotRim",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "Soil",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "Soil"
+      ]
+    },
+    {
+      "name": "Body",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "Leaf"
+      ]
+    },
+    {
+      "name": "Top",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Leaf"
+      ]
+    },
+    {
+      "name": "ArmA",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "LeafLight"
+      ]
+    },
+    {
+      "name": "ArmATop",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "LeafLight"
+      ]
+    },
+    {
+      "name": "RibA",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "LeafLight"
+      ]
+    },
+    {
+      "name": "Flower",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "Flower"
+      ]
+    },
+    {
+      "name": "FlowerCore",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "FlowerYellow"
+      ]
+    }
+  ],
+  "totalVertices": 912,
+  "totalTriangles": 1788,
+  "materials": [
+    "Flower",
+    "FlowerYellow",
+    "Leaf",
+    "LeafLight",
+    "Palette",
+    "Soil"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

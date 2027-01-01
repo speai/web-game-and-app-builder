@@ -1,0 +1,158 @@
+{
+  "note": "lane-runner ComfyUI 出图任务清单。所有任务共用 z-image-lane-runner.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved）。",
+  "workflow": "assets-src/lane-runner/comfy/workflows/z-image-lane-runner.json",
+  "jobs": [
+    {
+      "id": "concept-city",
+      "ok": true,
+      "out": "assets-src/lane-runner/comfy/selected/concept-city.png",
+      "seed": 1201,
+      "width": 768,
+      "height": 1344,
+      "workflow": "assets-src/lane-runner/comfy/workflows/z-image-lane-runner.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "Art Bible 情绪板 · 霓虹城主题",
+      "bytes": 1265992,
+      "wallMs": 87890,
+      "completedAt": "2026-12-27T08:50:38.033Z",
+      "serverRunMs": 87270
+    },
+    {
+      "id": "concept-canyon",
+      "ok": true,
+      "out": "assets-src/lane-runner/comfy/selected/concept-canyon.png",
+      "seed": 1202,
+      "width": 768,
+      "height": 1344,
+      "workflow": "assets-src/lane-runner/comfy/workflows/z-image-lane-runner.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "Art Bible 情绪板 · 赤岩峡谷主题",
+      "bytes": 1381121,
+      "wallMs": 4343,
+      "completedAt": "2026-12-27T08:50:42.378Z",
+      "serverRunMs": 4101
+    },
+    {
+      "id": "concept-snow",
+      "ok": true,
+      "out": "assets-src/lane-runner/comfy/selected/concept-snow.png",
+      "seed": 1203,
+      "width": 768,
+      "height": 1344,
+      "workflow": "assets-src/lane-runner/comfy/workflows/z-image-lane-runner.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "Art Bible 情绪板 · 极光雪原主题",
+      "bytes": 1541460,
+      "wallMs": 4279,
+      "completedAt": "2026-12-27T08:50:46.659Z",
+      "serverRunMs": 4092
+    },
+    {
+      "id": "tex-neon-sign-a",
+      "ok": true,
+      "out": "apps/lane-runner/public/assets/textures/tex-neon-sign-a.png",
+      "seed": 1211,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/lane-runner/comfy/workflows/z-image-lane-runner.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "env-city 霓虹招牌贴图 A（同时嵌入 env-city.glb）",
+      "bytes": 1091080,
+      "wallMs": 4265,
+      "completedAt": "2026-12-29T00:39:49.307Z",
+      "serverRunMs": 4090
+    },
+    {
+      "id": "tex-neon-sign-b",
+      "ok": true,
+      "out": "apps/lane-runner/public/assets/textures/tex-neon-sign-b.png",
+      "seed": 1212,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/lane-runner/comfy/workflows/z-image-lane-runner.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "env-city 霓虹招牌贴图 B（同时嵌入 env-city.glb）",
+      "bytes": 1015578,
+      "wallMs": 4278,
+      "completedAt": "2026-12-29T00:39:53.586Z",
+      "serverRunMs": 4101
+    },
+    {
+      "id": "icon-master",
+      "ok": true,
+      "out": "assets-src/lane-runner/comfy/selected/icon-master.png",
+      "seed": 1221,
+      "width": 1024,
+      "height": 1024,
+      "workflow": "assets-src/lane-runner/comfy/workflows/z-image-lane-runner.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "应用图标母版（再由 PIL 派生 512 / 192 / maskable / apple-touch）",
+      "bytes": 843130,
+      "wallMs": 4334,
+      "completedAt": "2026-12-27T08:51:01.366Z",
+      "serverRunMs": 4133
+    },
+    {
+      "id": "splash-portrait",
+      "ok": true,
+      "out": "assets-src/lane-runner/comfy/selected/splash-portrait.png",
+      "seed": 1231,
+      "width": 768,
+      "height": 1664,
+      "workflow": "assets-src/lane-runner/comfy/workflows/z-image-lane-runner.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "启动屏主视觉（竖屏，转 WebP 1170×2532）",
+      "bytes": 1387990,
+      "wallMs": 5338,
+      "completedAt": "2026-12-27T08:51:06.704Z",
+      "serverRunMs": 5158
+    },
+    {
+      "id": "splash-landscape",
+      "ok": true,
+      "out": "assets-src/lane-runner/comfy/selected/splash-landscape.png",
+      "seed": 1232,
+      "width": 1664,
+      "height": 768,
+      "workflow": "assets-src/lane-runner/comfy/workflows/z-image-lane-runner.json",
+      "models": [
+        "z_image_turbo_int8_convrot.safetensors",
+        "qwen_3_4b.safetensors",
+        "ae.safetensors"
+      ],
+      "use": "启动屏主视觉（横屏，转 WebP 2532×1170）",
+      "bytes": 1462993,
+      "wallMs": 5315,
+      "completedAt": "2026-12-27T08:51:12.021Z",
+      "serverRunMs": 5149
+    }
+  ]
+}

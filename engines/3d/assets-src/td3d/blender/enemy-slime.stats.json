@@ -1,0 +1,156 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\blender\\enemy-slime.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\models\\enemy-slime.glb",
+  "bytes": 70444,
+  "elapsedMs": 408.3,
+  "scene": "Scene",
+  "objectCount": 15,
+  "objectsByType": {
+    "MESH": 15
+  },
+  "meshes": [
+    {
+      "name": "Slime_Body",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "SlimeBody"
+      ]
+    },
+    {
+      "name": "Slime_Belly",
+      "vertices": 114,
+      "triangles": 224,
+      "materials": [
+        "SlimeBelly"
+      ]
+    },
+    {
+      "name": "Slime_Drop",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "SlimeBody"
+      ]
+    },
+    {
+      "name": "Slime_LeafStem",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "SlimeLeaf"
+      ]
+    },
+    {
+      "name": "Slime_LeafA",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "SlimeLeaf"
+      ]
+    },
+    {
+      "name": "Slime_LeafB",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "SlimeLeaf"
+      ]
+    },
+    {
+      "name": "Slime_eyeW0",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "SlimeEyeWhite"
+      ]
+    },
+    {
+      "name": "Slime_eyeP0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "SlimeEyePupil"
+      ]
+    },
+    {
+      "name": "Slime_eyeG0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "SlimeEyeGlint"
+      ]
+    },
+    {
+      "name": "Slime_eyeW1",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "SlimeEyeWhite"
+      ]
+    },
+    {
+      "name": "Slime_eyeP1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "SlimeEyePupil"
+      ]
+    },
+    {
+      "name": "Slime_eyeG1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "SlimeEyeGlint"
+      ]
+    },
+    {
+      "name": "Slime_BlushL",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "SlimeBlush"
+      ]
+    },
+    {
+      "name": "Slime_BlushR",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "SlimeBlush"
+      ]
+    },
+    {
+      "name": "Slime_Mouth",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SlimeEyePupil"
+      ]
+    }
+  ],
+  "totalVertices": 922,
+  "totalTriangles": 1784,
+  "materials": [
+    "SlimeBelly",
+    "SlimeBlush",
+    "SlimeBody",
+    "SlimeEyeGlint",
+    "SlimeEyePupil",
+    "SlimeEyeWhite",
+    "SlimeLeaf"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

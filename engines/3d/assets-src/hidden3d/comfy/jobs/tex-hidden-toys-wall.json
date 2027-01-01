@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "bca04d61-ac36-4cf2-92aa-fc528f29f9f8",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 10341,
+  "promptText": "可平铺无缝复古儿童玩具店墙纸纹理，奶油白底色配青绿色细竖条纹与小金色星星波点，柔和哑光纸质，干净整齐的重复图案，均匀受光，正交 PBR 基色贴图，正方形，无文字，无边框。",
+  "overrides": {
+    "5": {
+      "text": "可平铺无缝复古儿童玩具店墙纸纹理，奶油白底色配青绿色细竖条纹与小金色星星波点，柔和哑光纸质，干净整齐的重复图案，均匀受光，正交 PBR 基色贴图，正方形，无文字，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 10341
+    },
+    "10": {
+      "filename_prefix": "hidden3d/toys-wall"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "toys-wall_00001_.png",
+    "subfolder": "hidden3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\textures\\tex-hidden-toys-wall.png",
+  "bytes": 1160815,
+  "queueWaitAndRunMs": 4085,
+  "polls": 5,
+  "totalMs": 4124,
+  "wallMs": 4193,
+  "statsFile": null
+}

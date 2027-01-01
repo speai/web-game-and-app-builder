@@ -1,0 +1,156 @@
+{
+  "source": "procedural synthesis (numpy), self-authored original audio, no ML model used",
+  "license": "CC0-1.0",
+  "sampleRate": 44100,
+  "bgm": {
+    "bgm-study": {
+      "file": "bgm-study.mp3",
+      "bytes": 250820,
+      "seconds": 25.0,
+      "rms": 0.1359,
+      "peak": 0.8
+    },
+    "bgm-lab": {
+      "file": "bgm-lab.mp3",
+      "bytes": 185252,
+      "seconds": 18.46,
+      "rms": 0.1301,
+      "peak": 0.8
+    },
+    "bgm-cabin": {
+      "file": "bgm-cabin.mp3",
+      "bytes": 253432,
+      "seconds": 25.26,
+      "rms": 0.1248,
+      "peak": 0.8
+    }
+  },
+  "sfx": {
+    "ui.tap": {
+      "file": "sfx-ui-tap.mp3",
+      "bytes": 1087,
+      "seconds": 0.07
+    },
+    "ui.confirm": {
+      "file": "sfx-ui-confirm.mp3",
+      "bytes": 1923,
+      "seconds": 0.17
+    },
+    "ui.cancel": {
+      "file": "sfx-ui-cancel.mp3",
+      "bytes": 1505,
+      "seconds": 0.11
+    },
+    "ui.toggle": {
+      "file": "sfx-ui-toggle.mp3",
+      "bytes": 878,
+      "seconds": 0.05
+    },
+    "ui.error": {
+      "file": "sfx-ui-error.mp3",
+      "bytes": 1923,
+      "seconds": 0.16
+    },
+    "ui.countdown": {
+      "file": "sfx-ui-countdown.mp3",
+      "bytes": 1923,
+      "seconds": 0.16
+    },
+    "ui.go": {
+      "file": "sfx-ui-go.mp3",
+      "bytes": 3386,
+      "seconds": 0.34
+    },
+    "ui.win": {
+      "file": "sfx-ui-win.mp3",
+      "bytes": 9447,
+      "seconds": 1.1
+    },
+    "ui.lose": {
+      "file": "sfx-ui-lose.mp3",
+      "bytes": 6521,
+      "seconds": 0.75
+    },
+    "game.clue": {
+      "file": "sfx-game-clue.mp3",
+      "bytes": 5267,
+      "seconds": 0.6
+    },
+    "game.pickup": {
+      "file": "sfx-game-pickup.mp3",
+      "bytes": 3386,
+      "seconds": 0.34
+    },
+    "game.use": {
+      "file": "sfx-game-use.mp3",
+      "bytes": 4640,
+      "seconds": 0.5
+    },
+    "game.switch": {
+      "file": "sfx-game-switch.mp3",
+      "bytes": 2550,
+      "seconds": 0.26
+    },
+    "game.switch-wrong": {
+      "file": "sfx-game-switch-wrong.mp3",
+      "bytes": 4222,
+      "seconds": 0.45
+    },
+    "game.switch-solved": {
+      "file": "sfx-game-switch-solved.mp3",
+      "bytes": 8193,
+      "seconds": 0.95
+    },
+    "game.dial-tick": {
+      "file": "sfx-game-dial-tick.mp3",
+      "bytes": 1087,
+      "seconds": 0.07
+    },
+    "game.dial-ok": {
+      "file": "sfx-game-dial-ok.mp3",
+      "bytes": 7357,
+      "seconds": 0.85
+    },
+    "game.dial-wrong": {
+      "file": "sfx-game-dial-wrong.mp3",
+      "bytes": 3804,
+      "seconds": 0.4
+    },
+    "game.door-locked": {
+      "file": "sfx-game-door-locked.mp3",
+      "bytes": 2759,
+      "seconds": 0.28
+    },
+    "game.door-open": {
+      "file": "sfx-game-door-open.mp3",
+      "bytes": 10909,
+      "seconds": 1.3
+    },
+    "game.hint": {
+      "file": "sfx-game-hint.mp3",
+      "bytes": 4013,
+      "seconds": 0.42
+    },
+    "game.tick": {
+      "file": "sfx-game-tick.mp3",
+      "bytes": 1296,
+      "seconds": 0.09
+    },
+    "game.win": {
+      "file": "sfx-game-win.mp3",
+      "bytes": 11745,
+      "seconds": 1.4
+    },
+    "game.lose": {
+      "file": "sfx-game-lose.mp3",
+      "bytes": 10909,
+      "seconds": 1.3
+    },
+    "game.blocked": {
+      "file": "sfx-game-blocked.mp3",
+      "bytes": 1714,
+      "seconds": 0.14
+    }
+  },
+  "totalBytes": 801948
+}

@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\torch.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\torch.glb",
+  "bytes": 56168,
+  "elapsedMs": 353.2,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "torch",
+      "vertices": 454,
+      "triangles": 864,
+      "materials": [
+        "R_Iron",
+        "R_StoneDark",
+        "R_Brass",
+        "R_Black",
+        "R_GlowOrange",
+        "R_GlowGold",
+        "R_GlowCyan"
+      ]
+    }
+  ],
+  "totalVertices": 454,
+  "totalTriangles": 864,
+  "materials": [
+    "R_Black",
+    "R_Brass",
+    "R_GlowCyan",
+    "R_GlowGold",
+    "R_GlowOrange",
+    "R_Iron",
+    "R_StoneDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

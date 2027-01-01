@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\blender\\star.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\tilt-maze\\public\\assets\\models\\star.glb",
+  "bytes": 2936,
+  "elapsedMs": 334.8,
+  "scene": "TM_star",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "Star",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "StarGold"
+      ]
+    }
+  ],
+  "totalVertices": 20,
+  "totalTriangles": 36,
+  "materials": [
+    "StarGold"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

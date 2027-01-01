@@ -1,0 +1,96 @@
+{
+  "generatedAt": "2026-12-30T07:47:31.555Z",
+  "suite": "idle-mine3d-smoke",
+  "version": "0.26.0",
+  "loadMs": 664,
+  "stage": {
+    "calls": 575,
+    "triangles": 49767,
+    "textures": 29,
+    "quality": "ultra",
+    "dpr": 2,
+    "postfx": {
+      "ssao": true,
+      "bloom": true,
+      "smaa": true
+    },
+    "theme": "gold"
+  },
+  "ok": true,
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw-assets.json 含 22 个 GLB / 19 段音频 / 12 张贴图 / 4 图标 / 2 启动屏（59 条）",
+      "ok": true,
+      "detail": "entries=59 glb=22 audio=19"
+    },
+    {
+      "id": "boot",
+      "name": "启动就绪：主菜单 / ultra + SSAO·Bloom·SMAA / DPR 2 / 单 canvas / 3 模式 · 3 主题卡 · 开始 CTA / 零报错 / 无 i18n 泄漏 / 白标默认关",
+      "ok": true,
+      "detail": "{\"q\":\"ultra\",\"dpr\":2,\"calls\":544,\"tris\":45127,\"tex\":26,\"props\":30,\"lights\":5,\"env\":\"studio-2\",\"brand\":\"放置小矿\",\"themes\":3,\"modes\":3}"
+    },
+    {
+      "id": "menu",
+      "name": "真实点击：主题卡「落日金峡谷」生效（app/scene/卡片同步）· 模式卡「矿潮冲刺」/「经典放置」切换 · 设置弹层切英文再切回中文（标题与开始按钮随语言切换）",
+      "ok": true,
+      "detail": "{\"picked\":{\"theme\":\"gold\",\"menuTheme\":\"gold\",\"appTheme\":\"gold\",\"sceneTheme\":\"gold\",\"cardActive\":\"true\"},\"modePick\":{\"menuMode\":\"rush\",\"appMode\":\"rush\",\"pressed\":\"true\"},\"modal1\":true,\"en\":{\"lang\":\"en\",\"htmlLang\":\"en\",\"cta\":\"Start Mining\",\"title\":\"Idle Mine\",\"leak\":false},\"zh\":{\"lang\":\"zh\",\"modalClosed\":true,\"cta\":\"开始挖矿\"}}"
+    },
+    {
+      "id": "play-start",
+      "name": "真实点击「开始挖矿」→ 进入游玩（经典放置 / 落日金峡谷 / ultra 后处理 / 4 张升级卡 + 点击区可见 / 5 灯 / 布景与贴图加载）",
+      "ok": true,
+      "detail": "{\"screen\":\"play\",\"phase\":\"playing\",\"mode\":\"mine\",\"theme\":\"gold\",\"appPhase\":\"playing\",\"quality\":\"ultra\",\"dpr\":2,\"calls\":575,\"triangles\":49767,\"textures\":29,\"props\":30,\"lights\":5,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"upCards\":4,\"tapZone\":true,\"hudOre\":\"0\",\"depth\":1}"
+    },
+    {
+      "id": "tap-buy",
+      "name": "真实 Pointer 敲矿脉 70 次：clicks=70 / 矿石入账 / HUD 同步 / 升级卡进入可买高亮 · 点击「精钢矿镐」升级卡：pick Lv.1（DOM Lv 文本同步）",
+      "ok": true,
+      "detail": "{\"afterTap\":{\"clicks\":70,\"ore\":892,\"depth\":5,\"before\":\"true\",\"hudOre\":\"892\",\"floats\":28},\"afterBuy\":{\"pick\":1,\"lvText\":\"Lv.1\",\"ore\":877}}"
+    },
+    {
+      "id": "pause",
+      "name": "真实点击 HUD 暂停钮 → 暂停弹层（继续 / 重开 / 设置 / 退出结算）· 暂停期间游玩计时冻结 · 点击「继续」回到游玩且计时恢复",
+      "ok": true,
+      "detail": "{\"paused\":{\"phase\":\"paused\",\"modal\":\"pause\",\"modalOpen\":true,\"acts\":\"resume,restart,open-settings,quit\",\"elapsed\":0.7915000000000004},\"paused2\":{\"elapsed\":0.7915000000000004,\"phase\":\"paused\"},\"resumed\":{\"phase\":\"playing\",\"modal\":null,\"modalHidden\":true,\"elapsed\":1.4330670000000023}}"
+    },
+    {
+      "id": "result-mine",
+      "name": "自动收工 → 结算：经典放置 / 落日金峡谷 / 深度与总矿石 > 0 / 星级 0–3 与点亮相符 / 结算 DOM 标题与行数据 / 动作含 again·next·menu / 存档写入（bestDepth ≥ 1 · plays ≥ 1）/ 无 i18n 泄漏",
+      "ok": true,
+      "detail": "{\"screen\":\"result\",\"r\":{\"mode\":\"mine\",\"theme\":\"gold\",\"dateKey\":null,\"depth\":9,\"totalOre\":6824,\"clicks\":70,\"crits\":3,\"stars\":2,\"score\":6824,\"duration\":47,\"quit\":false,\"won\":true},\"litStars\":2,\"title\":\"满载而归\",\"acts\":\"next,again,menu\",\"save\":{\"hasProgress\":true,\"progressTheme\":\"gold\",\"progressDepth\":9,\"progressOre\":471,\"bestDepth\":9,\"bestOre\":6824,\"rushBest\":0,\"rushStars\":0,\"dailyDate\":null,\"dailyBest\":0,\"dailyStars\":0,\"plays\":1,\"lastSeenAt\":1798616844741}}"
+    },
+    {
+      "id": "menu-save",
+      "name": "真实点击「返回主菜单」→ 主菜单记录条显示最佳层数（非「尚无纪录」）/ 存档同步 / 无 i18n 泄漏",
+      "ok": true,
+      "detail": "{\"screen\":\"menu\",\"recs\":[\"9 层\",\"6.82K\",\"尚无纪录\",\"尚无纪录\"],\"save\":{\"hasProgress\":true,\"progressTheme\":\"gold\",\"progressDepth\":9,\"progressOre\":471,\"bestDepth\":9,\"bestOre\":6824,\"rushBest\":0,\"rushStars\":0,\"dailyDate\":null,\"dailyBest\":0,\"dailyStars\":0,\"plays\":1,\"lastSeenAt\":1798616844741},\"hasProgress\":true,\"leak\":false}"
+    },
+    {
+      "id": "rush",
+      "name": "矿潮冲刺：真实点击模式卡 + 开始 → 60 秒倒计时显示（落日金峡谷）→ 托管 75 秒完赛结算（mode=rush · 总矿石 > 0 · 星级 1–3 · 存档 rushBest/rushStars 写入）",
+      "ok": true,
+      "detail": "{\"rushStart\":{\"mode\":\"rush\",\"theme\":\"gold\",\"timeLeft\":59.475100000000005,\"timerShown\":true},\"r\":{\"mode\":\"rush\",\"theme\":\"gold\",\"dateKey\":null,\"depth\":19,\"totalOre\":527858,\"clicks\":198,\"crits\":37,\"stars\":3,\"score\":527858,\"duration\":60,\"quit\":false,\"won\":true},\"save\":{\"hasProgress\":true,\"progressTheme\":\"gold\",\"progressDepth\":9,\"progressOre\":471,\"bestDepth\":9,\"bestOre\":6824,\"rushBest\":527858,\"rushStars\":3,\"dailyDate\":null,\"dailyBest\":0,\"dailyStars\":0,\"plays\":2,\"lastSeenAt\":1798616846911},\"kicker\":\"矿潮冲刺 · 60 秒\"}"
+    },
+    {
+      "id": "daily",
+      "name": "每日矿脉：真实点击菜单「每日矿脉」→ 主题锁定为今日确定性主题（卡片高亮 · 主题卡锁定）→ 开始（75 秒倒计时）→ 完赛结算（mode=daily · 存档 dailyDate/dailyBest/dailyStars 写入）",
+      "ok": true,
+      "detail": "{\"dailyMenu\":{\"menuMode\":\"daily\",\"theme\":\"lava\",\"appTheme\":\"lava\",\"cardOn\":true,\"locked\":1},\"dailyStart\":{\"mode\":\"daily\",\"theme\":\"lava\",\"timeLeft\":74.48339999999993},\"r\":{\"mode\":\"daily\",\"theme\":\"lava\",\"dateKey\":\"2026-12-30\",\"depth\":23,\"totalOre\":3540707,\"clicks\":248,\"crits\":70,\"stars\":3,\"score\":3540707,\"duration\":75,\"quit\":false,\"won\":true},\"save\":{\"hasProgress\":true,\"progressTheme\":\"gold\",\"progressDepth\":9,\"progressOre\":471,\"bestDepth\":9,\"bestOre\":6824,\"rushBest\":527858,\"rushStars\":3,\"dailyDate\":\"2026-12-30\",\"dailyBest\":3540707,\"dailyStars\":3,\"plays\":3,\"lastSeenAt\":1798616849776},\"kicker\":\"每日矿脉 · 2026-12-30\"}"
+    },
+    {
+      "id": "persist",
+      "name": "刷新页面后：存档保留（bestDepth ≥ 1 / plays ≥ 1 / rushBest > 0 / dailyDate 10 位）· 主菜单记录条四项均非「尚无纪录」· 零应用错误",
+      "ok": true,
+      "detail": "{\"screen\":\"menu\",\"save\":{\"hasProgress\":true,\"progressTheme\":\"gold\",\"progressDepth\":9,\"progressOre\":471,\"bestDepth\":9,\"bestOre\":6824,\"rushBest\":527858,\"rushStars\":3,\"dailyDate\":\"2026-12-30\",\"dailyBest\":3540707,\"dailyStars\":3,\"plays\":3,\"lastSeenAt\":1798616849806},\"recs\":[\"9 层\",\"6.82K\",\"528K\",\"3.54M\"],\"errors\":[]}"
+    },
+    {
+      "id": "runtime",
+      "name": "全程零未捕获异常 / 零 console error / 零 HTTP 错误 / 零日志错误",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"http\":[],\"logErrors\":[]}"
+    }
+  ]
+}

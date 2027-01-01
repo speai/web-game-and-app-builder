@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\wall-stone.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\wall-stone.glb",
+  "bytes": 91480,
+  "elapsedMs": 349.0,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "wall-stone",
+      "vertices": 680,
+      "triangles": 1308,
+      "materials": [
+        "R_Stone",
+        "R_StoneDark",
+        "R_StoneWarm",
+        "R_Black",
+        "R_DungeonMoss"
+      ]
+    }
+  ],
+  "totalVertices": 680,
+  "totalTriangles": 1308,
+  "materials": [
+    "R_Black",
+    "R_DungeonMoss",
+    "R_Stone",
+    "R_StoneDark",
+    "R_StoneWarm"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

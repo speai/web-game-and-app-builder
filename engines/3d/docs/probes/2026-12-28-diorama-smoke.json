@@ -1,0 +1,254 @@
+{
+  "app": "diorama",
+  "version": "0.13.0",
+  "date": "2026-12-28",
+  "loadMs": 822,
+  "ok": true,
+  "passed": 24,
+  "total": 24,
+  "checks": [
+    {
+      "id": "boot",
+      "name": "启动就绪：ready / phase=menu / 版本 0.13.0 / errors 为空",
+      "ok": true,
+      "detail": "version=0.13.0 loadMs=822 manifestOk=1 quality=ultra"
+    },
+    {
+      "id": "boot",
+      "name": "启动屏移除 / 主菜单自动演示小岛：3D 场景已渲染（地形批次 ≥ 1、摆件 ≥ 10、draw calls > 20、三角面 > 8000）",
+      "ok": true,
+      "detail": "attract={\"source\":\"demo\",\"items\":15,\"score\":496} scene={\"size\":9,\"terrainBatches\":5,\"itemBatches\":25,\"windmills\":1,\"canonicalMaterials\":137,\"weather\":\"clear\",\"timeOfDay\":9.5,\"night\":0,\"lightsOn\":0,\"autoCycle\":false,\"camera\":{\"az\":0.62,\"el\":0.66,\"dist\":61.17945194244385,\"zoom\":1,\"targetZoom\":1},\"weatherPoints\":0} calls=96 tris=94659"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单 UI：3 张模式卡 + 3 档尺寸 + 12 个主题 + 24 种摆件 + 无 i18n 键泄漏",
+      "ok": true,
+      "detail": "cards=3 sizes=3 themes=12 items=24 leak=false"
+    },
+    {
+      "id": "frame",
+      "name": "窄屏取景：vfit=ok + 小岛包围盒落在安全区内",
+      "ok": true,
+      "detail": "vfit=ok vframe=10,155,370,386 safe={\"x\":10,\"y\":155,\"width\":370,\"height\":386} bounds={\"left\":14.000018743947237,\"right\":370.1317784059849,\"top\":235.93550878966943,\"bottom\":474.27076526142514}"
+    },
+    {
+      "id": "sheet",
+      "name": "设置面板：真实按钮打开、含画质 4 档（含自动）/ 语言 / 4 个开关 / 音量滑杆、高度合理",
+      "ok": true,
+      "detail": "{\"sheet\":\"settings\",\"open\":true,\"h\":677,\"qual\":4,\"lang\":2,\"toggles\":4,\"sliders\":2}"
+    },
+    {
+      "id": "sheet",
+      "name": "玩法面板：真实按钮打开、说明文案可读",
+      "ok": true,
+      "detail": "{\"sheet\":\"howto\",\"open\":true,\"text\":377}"
+    },
+    {
+      "id": "free",
+      "name": "真实点击「自由沙盘」开局：phase=playing、HUD 可见、天气 4 键 / 3 分类 / 8 格摆件、取景 ok、draw calls ≤ 140",
+      "ok": true,
+      "detail": "{\"mode\":\"free\",\"size\":9,\"weatherBtns\":4,\"cats\":3,\"palette\":8,\"calls\":36,\"vfit\":\"ok\"}"
+    },
+    {
+      "id": "place",
+      "name": "真实选分类 / 选摆件后点岛面格子：第 1 件摆件落地、得分 > 0、draw calls ≤ 140",
+      "ok": true,
+      "detail": "inHand=house-cottage cell={\"x\":5,\"y\":4} tap={\"ok\":true,\"action\":\"place\",\"cell\":{\"x\":5,\"y\":4}} count=1 score=74 calls=50"
+    },
+    {
+      "id": "edit",
+      "name": "选中摆件（选择条出现）：真实按钮旋转改变朝向 → 删除归零 → Dock 撤销恢复 → 重做归零 → 再撤销恢复，撤销 / 重做栈状态正确",
+      "ok": true,
+      "detail": "{\"sel0\":{\"selected\":true,\"barVisible\":true,\"rotateBtn\":true,\"removeBtn\":true,\"rot\":0},\"rot\":1,\"rm\":{\"count\":0,\"canUndo\":true},\"un\":{\"count\":1,\"canRedo\":true},\"rd\":{\"count\":0,\"canUndo\":true},\"un2\":{\"count\":1},\"cell\":\"{\\\"x\\\":5,\\\"y\\\":4}\"}"
+    },
+    {
+      "id": "bulk",
+      "name": "自由沙盘摆满 12 件：评分提升、评级 0..3、draw calls ≤ 140、取景仍 ok、风车在转",
+      "ok": true,
+      "detail": "placed=11 count=12 score=481 rating=2 calls=92 tris=89731 windmills=1"
+    },
+    {
+      "id": "weather",
+      "name": "真实点击天气四键：rain / snow / fog / clear 依次生效，雨雪雾有天气粒子、雨天自动亮灯、晴天粒子归零",
+      "ok": true,
+      "detail": "[{\"weather\":\"rain\",\"sceneWeather\":\"rain\",\"lightsOn\":0.42,\"points\":423,\"pressed\":\"true\"},{\"weather\":\"snow\",\"sceneWeather\":\"snow\",\"lightsOn\":0.16,\"points\":368,\"pressed\":\"true\"},{\"weather\":\"fog\",\"sceneWeather\":\"fog\",\"lightsOn\":0.42,\"points\":101,\"pressed\":\"true\"},{\"weather\":\"clear\",\"sceneWeather\":\"clear\",\"lightsOn\":0,\"points\":0,\"pressed\":\"true\"}]"
+    },
+    {
+      "id": "time",
+      "name": "昼夜切换：21 点 night ≥ 0.9 / lightsOn ≥ 0.9，10 点 night=0 / lightsOn=0，HUD 时间文案同步",
+      "ok": true,
+      "detail": "night={\"time\":21,\"night\":0.96,\"lightsOn\":0.96} day={\"time\":10,\"night\":0,\"lightsOn\":0,\"lightTxt\":\"10:00\"}"
+    },
+    {
+      "id": "share",
+      "name": "分享面板：自动生成分享码（非空）、显示体积、提供复制与导入控件",
+      "ok": true,
+      "detail": "{\"sheet\":\"share\",\"len\":66,\"meta\":\"46 字节 · 轻巧可贴进聊天框\"}"
+    },
+    {
+      "id": "flow",
+      "name": "暂停（sheet=pause）→ 继续（playing）→ 重开（摆件清空回到 playing）→ 返回主菜单（menu）",
+      "ok": true,
+      "detail": "{\"paused\":{\"phase\":\"paused\",\"sheet\":\"pause\",\"open\":true},\"resumed\":\"playing\",\"restarted\":{\"phase\":\"playing\",\"count\":0},\"toMenu\":\"menu\"}"
+    },
+    {
+      "id": "daily",
+      "name": "真实点击「每日主题」：phase=playing / mode=daily / 今日日期键 / 有主题目标与初始摆件 / 取景 ok",
+      "ok": true,
+      "detail": "{\"mode\":\"daily\",\"dayKey\":\"2026-12-28\",\"title\":\"风车牧场\",\"goals\":4,\"items\":0}"
+    },
+    {
+      "id": "daily",
+      "name": "每日主题自动摆放：完成全部主题目标 → themeComplete=true、评级写出、每日打卡入账（done=1 / streak≥1 / bestScore=本局）、draw calls ≤ 140",
+      "ok": true,
+      "detail": "{\"placed\":20,\"score\":1015,\"rating\":3,\"themeComplete\":true,\"goalsMet\":4,\"themeScore\":0,\"daily\":{\"lastDay\":\"2026-12-28\",\"streak\":1,\"bestStreak\":1,\"done\":1,\"bestScore\":1015},\"rating2\":3,\"cans\":4,\"vfit\":\"ok\",\"calls\":104}"
+    },
+    {
+      "id": "theme",
+      "name": "主题面板：真实按钮打开、12 张主题卡可选",
+      "ok": true,
+      "detail": "{\"sheet\":\"themes\",\"open\":true,\"cards\":12,\"text\":636}"
+    },
+    {
+      "id": "theme",
+      "name": "真实点击主题卡开局：playMode=theme / 主题 3 标题命中 / 主题目标就位 / 取景 ok",
+      "ok": true,
+      "detail": "{\"mode\":\"theme\",\"theme\":{\"index\":2,\"id\":\"pine-camp\",\"title\":\"松林营地\",\"titleEn\":\"Pine Camp\"},\"goals\":3,\"items\":0}"
+    },
+    {
+      "id": "theme",
+      "name": "主题挑战完成：全部目标达成、评分与评级提升、draw calls ≤ 140",
+      "ok": true,
+      "detail": "{\"complete\":true,\"met\":3,\"total\":3,\"score\":1005,\"rating\":3,\"calls\":106}"
+    },
+    {
+      "id": "photo",
+      "name": "真实点击相机键：进入拍照模式、HUD 隐藏、取景框与快门按钮就位、小岛在取景安全区内",
+      "ok": true,
+      "detail": "{\"photoMode\":true,\"hudHidden\":true,\"shutter\":true,\"exit\":true,\"frame\":{\"ok\":true,\"narrow\":true,\"viewW\":390,\"viewH\":844,\"safe\":{\"x\":10,\"y\":68,\"width\":370,\"height\":766},\"bounds\":{\"left\":14.00001874394726,\"right\":370.1317784059849,\"top\":330.7264386873383,\"bottom\":587.4836588738702},\"dist\":61.17945194244385,\"zoom\":1},\"insets\":{\"top\":76,\"bottom\":140}}"
+    },
+    {
+      "id": "photo",
+      "name": "真实点击快门：异步合成明信片（JPEG dataURL > 20KB、预览图加载完成、HUD 仍隐藏、提供保存 / 继续拍）",
+      "ok": true,
+      "detail": "{\"urlLen\":151467,\"open\":true,\"hudHidden\":true,\"img\":true,\"imgLoaded\":true,\"download\":true,\"retake\":true}"
+    },
+    {
+      "id": "photo",
+      "name": "继续拍 → 回到取景（快门就位）；退出拍照 → 恢复游玩（photoMode=false / HUD 恢复 / 取景 vfit=ok）",
+      "ok": true,
+      "detail": "{\"p2\":{\"photoMode\":true,\"cardOpen\":false,\"shutter\":true,\"hudHidden\":true},\"p3\":{\"photoMode\":false,\"phase\":\"playing\",\"hudHidden\":false,\"layerHidden\":true,\"vfit\":\"ok\"}}"
+    },
+    {
+      "id": "quality",
+      "name": "三档画质切换：ultra / high / smooth 依次生效，ultra 开后处理（SSAO / Bloom / SMAA）、smooth 关后处理，游玩态 draw calls ≤ 140 且取景 ok",
+      "ok": true,
+      "detail": "ultra=106/110883 high=105 smooth=52 postfx=true/false"
+    },
+    {
+      "id": "errors",
+      "name": "零运行时报错 / 零控制台错误 / 零网络失败",
+      "ok": true,
+      "detail": "H.errors=0 pageErrors=0"
+    }
+  ],
+  "shots": [
+    "docs/probes/2026-12-28-diorama-smoke-menu.png",
+    "docs/probes/2026-12-28-diorama-smoke-settings.png",
+    "docs/probes/2026-12-28-diorama-smoke-free-empty.png",
+    "docs/probes/2026-12-28-diorama-smoke-free-12.png",
+    "docs/probes/2026-12-28-diorama-smoke-weather-rain.png",
+    "docs/probes/2026-12-28-diorama-smoke-weather-snow.png",
+    "docs/probes/2026-12-28-diorama-smoke-night.png",
+    "docs/probes/2026-12-28-diorama-smoke-share.png",
+    "docs/probes/2026-12-28-diorama-smoke-pause.png",
+    "docs/probes/2026-12-28-diorama-smoke-daily-start.png",
+    "docs/probes/2026-12-28-diorama-smoke-daily-done.png",
+    "docs/probes/2026-12-28-diorama-smoke-themes.png",
+    "docs/probes/2026-12-28-diorama-smoke-theme-3.png",
+    "docs/probes/2026-12-28-diorama-smoke-photo-frame.png",
+    "docs/probes/2026-12-28-diorama-smoke-photo-card.png"
+  ],
+  "quality": {
+    "ultra": {
+      "key": "ultra",
+      "calls": 106,
+      "tris": 110883,
+      "geos": 57,
+      "texs": 36,
+      "postfx": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true,
+        "dof": true
+      },
+      "vfit": "ok",
+      "q": "ultra"
+    },
+    "high": {
+      "key": "high",
+      "calls": 105,
+      "tris": 110882,
+      "geos": 57,
+      "texs": 36,
+      "postfx": true,
+      "flags": {
+        "ssao": false,
+        "bloom": true,
+        "smaa": true,
+        "dof": true
+      },
+      "vfit": "ok",
+      "q": "high"
+    },
+    "smooth": {
+      "key": "smooth",
+      "calls": 52,
+      "tris": 80452,
+      "geos": 56,
+      "texs": 15,
+      "postfx": false,
+      "flags": {
+        "ssao": false,
+        "bloom": false,
+        "smaa": false
+      },
+      "vfit": "ok",
+      "q": "smooth"
+    },
+    "final": {
+      "key": "ultra",
+      "calls": 106,
+      "frame": {
+        "ok": true,
+        "narrow": true,
+        "viewW": 390,
+        "viewH": 844,
+        "safe": {
+          "x": 10,
+          "y": 164,
+          "width": 370,
+          "height": 404
+        },
+        "bounds": {
+          "left": 14.000018743947216,
+          "right": 370.13177840598485,
+          "top": 252.50091401450473,
+          "bottom": 494.05554278593
+        },
+        "dist": 61.17945194244385,
+        "zoom": 1
+      },
+      "vfit": "ok"
+    }
+  },
+  "stage": {
+    "calls": 106,
+    "triangles": 110883,
+    "postfx": true,
+    "preset": "ultra",
+    "textures": 36,
+    "geometries": 57
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\fountain.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\fountain.glb",
+  "bytes": 82968,
+  "elapsedMs": 341.1,
+  "scene": "s3_fountain",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "FountainMesh",
+      "vertices": 1282,
+      "triangles": 2472,
+      "materials": [
+        "FountainStoneTex",
+        "FountainStone",
+        "FountainStoneDark",
+        "FountainWater",
+        "FountainBrass",
+        "FountainSpray"
+      ]
+    }
+  ],
+  "totalVertices": 1282,
+  "totalTriangles": 2472,
+  "materials": [
+    "FountainBrass",
+    "FountainSpray",
+    "FountainStone",
+    "FountainStoneDark",
+    "FountainStoneTex",
+    "FountainWater"
+  ],
+  "images": [
+    "tex-sokoban3d-stone-cobble-normal.jpg",
+    "tex-sokoban3d-stone-cobble.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

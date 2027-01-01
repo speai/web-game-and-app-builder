@@ -1,0 +1,1174 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:tilt-maze",
+  "engine": "3d",
+  "slug": "tilt-maze",
+  "title": "倾斜迷宫",
+  "titleEn": "Tilt Maze 3D",
+  "category": {
+    "id": "puzzle",
+    "label": "解谜",
+    "labelEn": "Puzzle"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:25.640Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "三主题 12 关滚球迷宫：倾斜、惯性、翻板、传送带与移动挡板，外加限时挑战与每日迷宫。",
+  "stats": {
+    "nodes": 18,
+    "verified": 18,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 49,
+    "assetsBytes": 11857257
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；贴图 / 图标 / 启动屏由本地 ComfyUI 生成",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:tilt-maze:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/tilt-maze/art-bible.md",
+          "bytes": 10374,
+          "sha256": "43324dc4e39a337793056fd7eff6c4967a33105d473bb1da5ce7866fcdcedd14"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/tilt-maze/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-tilt-maze/package.json",
+          "bytes": 272,
+          "sha256": "2cd2d34acf3eabcf30555ccbef9637809630f8c049f8636254097c082ec8e15e"
+        },
+        {
+          "path": "engines/3d/examples/tilt-maze/tilt-maze-1.1.0-single.json",
+          "bytes": 7661,
+          "sha256": "b45737c34f04aa05e30c6e861ecb1901da41efa884f606b9b13b0fd2ba02ba75"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（战役 12 关 / 限时挑战 / 每日迷宫）· 内核包 kernel-tilt-maze",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-tilt-maze/package.json"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-tilt-maze",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-tilt-maze/src/index.ts",
+          "bytes": 25938,
+          "sha256": "53ac0323ea87b75c660e4f8c6b4273c0a6d2daf178401fbbc17e8663281f7b33"
+        },
+        {
+          "path": "engines/3d/packages/kernel-tilt-maze/src/levels.ts",
+          "bytes": 7917,
+          "sha256": "5a94f0f508cc66661b9286335e4ea9f973ac9ac5ae87a0eff8123707c2b67298"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "2 个源文件 · 单测 1 个文件 / 455 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-tilt-maze/test/kernel-tilt-maze.test.ts"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（12 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/models/tile-floor.glb",
+          "bytes": 20584,
+          "sha256": "bec4c7031e456671477edb1fc10ce4e5c514482217b15c68f8287153258af695",
+          "label": "tile-floor"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/models/tile-wall.glb",
+          "bytes": 29800,
+          "sha256": "b1fb8c4d379550e236632c678f323190d4bb8d0b0cb3a8430ab55e1b7d5b7793",
+          "label": "tile-wall"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/models/tile-pit.glb",
+          "bytes": 38148,
+          "sha256": "3ccf21500ff57aa6aeeaa056c6889e6e6be3bbca0335bed060ac098e605b6e07",
+          "label": "tile-pit"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/models/tile-flipper.glb",
+          "bytes": 42960,
+          "sha256": "a8c7407c925440badc54543378d71e19b3b74fd8653ca3788427def9d41ba5b9",
+          "label": "tile-flipper"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/models/tile-conveyor.glb",
+          "bytes": 57480,
+          "sha256": "5a3c4ab3b6bab4b85bb8407c90835aa127d9841d0714186b2c4007ce45b2085a",
+          "label": "tile-conveyor"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/models/tile-goal.glb",
+          "bytes": 41144,
+          "sha256": "9fb3897e2e6886f01bced31bd225b574f7375cedcc4f2eeac82280f2c2f65721",
+          "label": "tile-goal"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/models/star.glb",
+          "bytes": 2936,
+          "sha256": "befe57ac8fe9deaddb4871f73116df97f2e84b8ff9a318963f8dafaf654b02fd",
+          "label": "star"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/models/ball.glb",
+          "bytes": 72536,
+          "sha256": "28c5fdb8559b7792c449444b6a62fa53464cb80811621570e2503da07d5cba61",
+          "label": "ball"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/models/mover.glb",
+          "bytes": 44040,
+          "sha256": "d593c43482f71bfce051bbdc287f9b6505f610c6d509ccb6f57e487816207e01",
+          "label": "mover"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/models/env-garden.glb",
+          "bytes": 428232,
+          "sha256": "b157c82e7853edfcbd395b5ba9d22d027087f58e421124cbe18b7e17fd197b9a",
+          "label": "env-garden"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/models/env-machine.glb",
+          "bytes": 458472,
+          "sha256": "d3808b1aba62bc5d22788674b47330cb3188cf627d17c47cef50ef7814751810",
+          "label": "env-machine"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/models/env-celestial.glb",
+          "bytes": 508692,
+          "sha256": "ca60197ad9bd497045a61f20d860fcf0cc4ae926346543a38b38c59e3cfbc428",
+          "label": "env-celestial"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/tilt-maze/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/tilt-maze/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:comfy:tex-garden-stone",
+      "stage": "texture",
+      "title": "env-garden 苔石基座贴图（同时嵌入 env-garden.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺材质贴图：温润的浅苔绿色抛光玉石地面，细密的天然石纹与柔和的金色细脉，表面带细微的露珠光泽，漫射光均匀，平面正交俯视，无阴影方向，无接缝，高清材质球贴图质感，无文字。",
+      "seed": 2201,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/textures/tex-garden-stone.jpg",
+          "bytes": 140256,
+          "sha256": "3ef8d3a542ca43e1ccc08e20d61deb7daf82abbdc412a5d86d437eae20652bae",
+          "label": "tex-garden-stone"
+        }
+      ],
+      "durationMs": 4199,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-garden-stone · 1024×1024 · 服务端 4137 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\comfy\\workflows\\z-image-tilt-maze.json · 母版出图（apps/tilt-maze/public/assets/textures/tex-garden-stone.png）未入库，此处指向由母版派生的发布文件：tex-garden-stone",
+      "evidence": [
+        "engines/3d/assets-src/tilt-maze/comfy/jobs/tex-garden-stone.json",
+        "engines/3d/assets-src/tilt-maze/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:comfy:tex-machine-brass",
+      "stage": "texture",
+      "title": "env-machine 黄铜铭牌贴图（同时嵌入 env-machine.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺材质贴图：抛光黄铜金属面板，细腻的拉丝纹路与同心圆车削刻痕，暖金色高光，铆钉孔点缀在四角，工业精密仪器质感，平面正交俯视，光照均匀，无接缝，无文字。",
+      "seed": 2202,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/textures/tex-machine-brass.jpg",
+          "bytes": 197136,
+          "sha256": "f07cc23ba2fb174f131c80d8b002ff6ed1e4696f2c19bedcbe77db5f0600defb",
+          "label": "tex-machine-brass"
+        }
+      ],
+      "durationMs": 4196,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-machine-brass · 1024×1024 · 服务端 4134 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\comfy\\workflows\\z-image-tilt-maze.json · 母版出图（apps/tilt-maze/public/assets/textures/tex-machine-brass.png）未入库，此处指向由母版派生的发布文件：tex-machine-brass",
+      "evidence": [
+        "engines/3d/assets-src/tilt-maze/comfy/jobs/tex-machine-brass.json",
+        "engines/3d/assets-src/tilt-maze/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:comfy:tex-celestial-marble",
+      "stage": "texture",
+      "title": "env-celestial 星象仪基座贴图（同时嵌入 env-celestial.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺材质贴图：深邃午夜蓝的抛光星空大理石，内部有细密的金色裂纹脉络与点点星尘微光，像被抛光的宇宙水晶石板，平面正交俯视，光照均匀，无接缝，高级奢华材质，无文字。",
+      "seed": 2203,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/textures/tex-celestial-marble.jpg",
+          "bytes": 281094,
+          "sha256": "df32315469aabfea5402be93329a5dbea081cc77804a22c969bcf3b37e814a48",
+          "label": "tex-celestial-marble"
+        }
+      ],
+      "durationMs": 4210,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-celestial-marble · 1024×1024 · 服务端 4150 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\comfy\\workflows\\z-image-tilt-maze.json · 母版出图（apps/tilt-maze/public/assets/textures/tex-celestial-marble.png）未入库，此处指向由母版派生的发布文件：tex-celestial-marble",
+      "evidence": [
+        "engines/3d/assets-src/tilt-maze/comfy/jobs/tex-celestial-marble.json",
+        "engines/3d/assets-src/tilt-maze/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版（再由 PIL 派生 512 / 192 / maskable / apple-touch）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标设计：深墨绿色圆角方形底，中央是一颗悬浮在倾斜棋盘迷宫上方的抛光翡翠色玻璃弹珠，弹珠带金色环带与高光反射，下方是立体的石质迷宫方块与一颗发光的金色星星，暖金色轮廓光，柔和的雾光，强烈的中心构图，扁平与微立体结合的高级图标质感，干净、醒目、高对比，无文字。",
+      "seed": 2211,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/tilt-maze/comfy/selected/icon-master.png",
+          "bytes": 868294,
+          "sha256": "0fb40fca284f5648aa17d8d86988ba3626f157abb92040ea66ca958251c90b03"
+        }
+      ],
+      "durationMs": 4215,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4153 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\comfy\\workflows\\z-image-tilt-maze.json",
+      "evidence": [
+        "engines/3d/assets-src/tilt-maze/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/tilt-maze/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "启动屏主视觉（竖屏，转 WebP 1170×2532）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖屏手机游戏主视觉插画：一座悬浮在暮色云海之上的立体倾斜迷宫，由温润的苔绿色玉石方砖、金色镶边与发光的星星组成，迷宫在画面中下方，一条蜿蜒路径通向发光的金色拱门终点；画面中央一颗抛光翡翠色玻璃弹珠带着金色尾迹沿着迷宫滚动；四周是薄雾、发光的萤火、远处悬浮的星象环与暖金色落日余晖，天空从墨绿渐变到琥珀金，上方留出大面积干净天空；电影级游戏主视觉，高细节，通透，无文字。",
+      "seed": 2221,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/tilt-maze/comfy/selected/splash-portrait.png",
+          "bytes": 1482312,
+          "sha256": "8961259ae24e2a983944dba3cc8d0d7445a154482ffdb34fd60773f627b5aecb"
+        }
+      ],
+      "durationMs": 5229,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 768×1664 · 服务端 5167 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\comfy\\workflows\\z-image-tilt-maze.json",
+      "evidence": [
+        "engines/3d/assets-src/tilt-maze/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/tilt-maze/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "启动屏主视觉（横屏，转 WebP 2532×1170）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横屏宽幅手机游戏主视觉插画：一座悬浮在暮色云海之上的立体倾斜迷宫，由温润的苔绿色玉石方砖、金色镶边与发光的星星组成，迷宫在画面中央偏下，一条蜿蜒路径通向发光的金色拱门终点；一颗抛光翡翠色玻璃弹珠带着金色尾迹沿着迷宫滚动；四周是薄雾、萤火微光、远处的星象环与暖金色落日余晖，天空从墨绿渐变到琥珀金；超宽电影级构图，高细节，通透明亮，无文字。",
+      "seed": 2222,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/tilt-maze/comfy/selected/splash-landscape.png",
+          "bytes": 1634463,
+          "sha256": "0c1becb4c28ee88e14155de5b3b8462f71c393626e2018c7206b95fb4bb913ce"
+        }
+      ],
+      "durationMs": 5238,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1664×768 · 服务端 5177 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\comfy\\workflows\\z-image-tilt-maze.json",
+      "evidence": [
+        "engines/3d/assets-src/tilt-maze/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/tilt-maze/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 9 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/textures/tex-garden-stone.jpg",
+          "bytes": 140256,
+          "sha256": "3ef8d3a542ca43e1ccc08e20d61deb7daf82abbdc412a5d86d437eae20652bae",
+          "label": "tex-garden-stone"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/textures/tex-machine-brass.jpg",
+          "bytes": 197136,
+          "sha256": "f07cc23ba2fb174f131c80d8b002ff6ed1e4696f2c19bedcbe77db5f0600defb",
+          "label": "tex-machine-brass"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/textures/tex-celestial-marble.jpg",
+          "bytes": 281094,
+          "sha256": "df32315469aabfea5402be93329a5dbea081cc77804a22c969bcf3b37e814a48",
+          "label": "tex-celestial-marble"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/ui/splash-portrait.webp",
+          "bytes": 123960,
+          "sha256": "66e613ca9bc248e52458ae4308646ec629b7231ee6e87ba3adf5e52137b98f52",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/ui/splash-landscape.webp",
+          "bytes": 144050,
+          "sha256": "374bb9a4959759ab5527b569e3572d592ee32888236d42dd224ee08e47cb009f",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/icons/icon-512.png",
+          "bytes": 317281,
+          "sha256": "592706abd37791f4fc324aeae79e6e1890ae87513f2d5a9f09e40bbcdaeea22f",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/icons/icon-192.png",
+          "bytes": 59274,
+          "sha256": "6b72bf2d93acac841e4b087b1f553c4c0c3b547e39a325c5c65b27e91d8b0e42",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/icons/icon-maskable-512.png",
+          "bytes": 193753,
+          "sha256": "cf476e1d4bcd3625dca17042c1d1e1499650afb16ae18ce4c29946fcd90dec94",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/icons/apple-touch-icon.png",
+          "bytes": 45969,
+          "sha256": "5b796ac7a6a3b3b15638d97fb4e7d2b0cc41dd58c2448d7bf63c27d361fcbee2",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:bgm:bgm-garden-waltz",
+      "stage": "audio",
+      "title": "BGM · bgm-garden-waltz",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Charming garden waltz in 3/4 for a rolling-ball maze, celesta melody, flowing harp arpeggios, soft strings, light triangle, graceful playful sunny mood, elegant airy mix, seamless loop.",
+      "seed": 2026123148,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/bgm-garden-waltz.mp3",
+          "bytes": 1161416,
+          "sha256": "69e07c48cd8715d0f5dc0f1297ecbb565aa14833f7f947fe8fcd39d3afb0ad25",
+          "label": "bgm-garden-waltz"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "108 BPM · F major · 母带 58s 无缝循环 · -16.44 LUFS · TP -7.16 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:08:09.392Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:bgm:bgm-cosmic-drift",
+      "stage": "audio",
+      "title": "BGM · bgm-cosmic-drift",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Spacey ambient puzzle music for a cosmic maze, slow pulsing synth, glassy bells, floating pads, gentle sub bass, weightless meditative exploration mood, expansive clean mix, seamless loop.",
+      "seed": 2026123149,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/bgm-cosmic-drift.mp3",
+          "bytes": 1161416,
+          "sha256": "d90ed1096fcbdd0b38d004f7cb7bc12c4228e3efe1d08e2d8cab0d43a07bbb8f",
+          "label": "bgm-cosmic-drift"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "84 BPM · E minor · 母带 58s 无缝循环 · -16.44 LUFS · TP -2.04 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:08:12.477Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（17 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-ui-tap.mp3",
+          "bytes": 1087,
+          "sha256": "adf100ab88133bd15319a440b8831573704469b6efab84e33b3699da67f6a221",
+          "label": "sfx-ui.tap"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-ui-confirm.mp3",
+          "bytes": 2550,
+          "sha256": "928dd49191cbea099825e3145de43484e53b50dab3ee0a8cb8a603db91601c2c",
+          "label": "sfx-ui.confirm"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-ui-cancel.mp3",
+          "bytes": 2550,
+          "sha256": "b83b16c1d6468869e7bff16dbc8625840123bf9157b710bbe19f870113f1afe6",
+          "label": "sfx-ui.cancel"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-ui-toggle.mp3",
+          "bytes": 878,
+          "sha256": "6fd472917d905e91b5e4e1e3b8a8a3bff6e00b6064cf7e28f1f2c4367d618343",
+          "label": "sfx-ui.toggle"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-ui-error.mp3",
+          "bytes": 2759,
+          "sha256": "1fd9c0a5bb65ad45d0293757c193b4987e1430bb4c5aac673ce30cffb89a28a4",
+          "label": "sfx-ui.error"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-ui-countdown.mp3",
+          "bytes": 1505,
+          "sha256": "23c1c3123ee7ca6ede1093891cacf70f5edc3e9fc7e37236a44ee483878aa881",
+          "label": "sfx-ui.countdown"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-ui-go.mp3",
+          "bytes": 4013,
+          "sha256": "a2db7190c450ed9c6647c8129f8d9ebc14e9d8c1004bb12acb7ba5fc708dfba0",
+          "label": "sfx-ui.go"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-ui-win.mp3",
+          "bytes": 6730,
+          "sha256": "e15a2196d93e4fae758bf2332819def021a5fe8be2d707d23838c09ad419e684",
+          "label": "sfx-ui.win"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-ui-lose.mp3",
+          "bytes": 6312,
+          "sha256": "74c2a659edb10bf7bf27466cca823aebe31e248fd4196411949a512bf14680fd",
+          "label": "sfx-ui.lose"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-game-star.mp3",
+          "bytes": 4013,
+          "sha256": "5ca700cbda9d3977caf4bf5abc7ebe6baeec92b8279bb6daaed205604c38dd3d",
+          "label": "sfx-game.star"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-game-bounce.mp3",
+          "bytes": 1714,
+          "sha256": "07d85f37d8701ef818d4653fe38e5709ab5eb32b35c572b7e67211f36e667753",
+          "label": "sfx-game.bounce"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-game-mover-hit.mp3",
+          "bytes": 3386,
+          "sha256": "486b424db3e1de0a50a749f4da6e971403e35d56b955043b9ed482b1c59e2f61",
+          "label": "sfx-game.mover-hit"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-game-fall.mp3",
+          "bytes": 5267,
+          "sha256": "2bdec98d2f51aacb22106fbb1e448d9ebd6977b2096afe1f1b21ebd075775e81",
+          "label": "sfx-game.fall"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-game-goal.mp3",
+          "bytes": 8193,
+          "sha256": "59561f1f95b3394d503b196635a8fc0abfdbf1655c5d1d298561693e3f91772e",
+          "label": "sfx-game.goal"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-game-flipper.mp3",
+          "bytes": 2550,
+          "sha256": "532863eb0625f50e101c49283cd36e41ffd6346da1e06333a3113b28ae726db9",
+          "label": "sfx-game.flipper"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-game-timeup.mp3",
+          "bytes": 8193,
+          "sha256": "592bf27363bba986e726790c555e33857edf62bb09f1824848f4f31f9547f3d5",
+          "label": "sfx-game.timeup"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/audio/sfx-game-level-clear.mp3",
+          "bytes": 10492,
+          "sha256": "9aa4e05bad581b5443b8da5e2bac8ee485a6589b456edc3b6b7a051d14b43423",
+          "label": "sfx-game.level-clear"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/tilt-maze/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/tilt-maze/audio/sfx-manifest.json"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/tilt-maze/package.json",
+          "bytes": 318,
+          "sha256": "673593e1d6c66b6009ec5ddc4b91ad75eeba8854440e398b614734acf9c8b3d0"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/index.html",
+          "bytes": 4842,
+          "sha256": "46a0f9e83e463d915dea87283e49d4810c411f955c8523ee0e79b6d06e970006"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "39980ddff058759d050183263eea38a6526e439dc81a4d211962a14f5aaa4482"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/src/audio.ts",
+          "bytes": 4029,
+          "sha256": "1fecd0b1685b71e980da4b61e399e8299496484f75bfc011e52d6545a860a377"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/src/i18n.ts",
+          "bytes": 11583,
+          "sha256": "2400785c0b1733bf0a3872fbbdbcf67f0619cd0ac9a8f61a80bb0b8d491fe47a"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/src/input.ts",
+          "bytes": 9247,
+          "sha256": "5c261020f340307ebd517f20091718f703855d0586224645fec5c64f00174c6e"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/src/main.ts",
+          "bytes": 53908,
+          "sha256": "930f69097458d48a0ff7eaef1409ab183fa66e58ff2ce461245aa0f4c2474ce2"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/src/options.ts",
+          "bytes": 9750,
+          "sha256": "a51060a16d02037fa6959271cc16abc38c80d20c7b4d8a13018c18185845fbd8"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/src/scene.ts",
+          "bytes": 34049,
+          "sha256": "672ccd5b9c2fc4966b631fd01458c1a22afc626ba177aecc6cf7d3aa35a0f33f"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/src/style.css",
+          "bytes": 31711,
+          "sha256": "9a3b90ec8926cbdb37ef5c78b23c16ad22ad1c8c93e766d37d673be4869544f7"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/src/ui.ts",
+          "bytes": 42301,
+          "sha256": "c83b87b0c551de7ab311ffe10827b0548d42322e562d4651f5daa51ea1e98f7b"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/tilt-maze-app@1.1.0（8 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/tilt-maze/package.json"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/tilt-maze/manifest.json",
+          "bytes": 4853,
+          "sha256": "974f676ef6e1994639139ff68b191b6cf2c602b9aaeb25d0ece227be5f491212"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/tilt-maze/app.js",
+          "bytes": 1197703,
+          "sha256": "b55e6e77a7e5dc488837ec3c6d43e1fbc4868a538ae8d61e55e0b850af33911f"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/tilt-maze/app.css",
+          "bytes": 29740,
+          "sha256": "a716c645329278f5e0236e1eade5c993bb7fc2ca5196e8abe45439b8b8154728"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/dist/index.html",
+          "bytes": 5021,
+          "sha256": "d34c7ecdf59081b1fde3f708479ec37dd6f42f9c691a27c0e328fe7f2e0acc80"
+        }
+      ],
+      "durationMs": 863,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:50.735Z · dist 56 文件 / 7.62 MB · app.js 1,197,703 B · app.css 29,740 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/tilt-maze/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/tilt-maze/tilt-maze-1.1.0-single.html",
+          "bytes": 8086368,
+          "sha256": "41c005c46db544184ff8d69efffb42c9bdf6484ce397fe7af5e89de88577d9cf"
+        },
+        {
+          "path": "engines/3d/examples/tilt-maze/tilt-maze-1.1.0-web.zip",
+          "bytes": 6177911,
+          "sha256": "eb4ddbbc92b018042d06481b171c27f603b02bce73242f9de3e559e4b175f910"
+        }
+      ],
+      "durationMs": 1282,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 7.71 MB（软 15 / 硬 20 MB）· 内联 39 文件（12 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 1022 ms / 首屏 1009 ms） · Web ZIP 58 条目",
+      "evidence": [
+        "engines/3d/examples/tilt-maze/tilt-maze-1.1.0-single.json",
+        "engines/3d/examples/tilt-maze/tilt-maze-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:tilt-maze:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头缓慢环绕并略微抬升，云海中发光的青苔石砖迷宫浮岛，金色拱门终点散发暖光，彩旗随风轻摆，流云缓缓流动，晨光在石面与水面闪烁，电影级运镜，画面稳定连贯，无文字",
+      "seed": 20261233,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/ui/splash-landscape.webp",
+          "bytes": 144050,
+          "sha256": "374bb9a4959759ab5527b569e3572d592ee32888236d42dd224ee08e47cb009f",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/video/intro.mp4",
+          "bytes": 1242343,
+          "sha256": "39415665b2790b22dad24a8d9bd12b3b9e313410ae7d71478d93ef6c3733c6db",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/video/intro-master.mp4",
+          "bytes": 1927675,
+          "sha256": "ad913a09c56d2e6710007a8ee3368ff37c7884006eb9065b6b6bc461fef89f52",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/video/outro.mp4",
+          "bytes": 861578,
+          "sha256": "9c37d4264c3b831e0fce7121c712385ab1c7f538d819f108ea9ef80ea037146e",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/tilt-maze/public/assets/video/transition.mp4",
+          "bytes": 1669501,
+          "sha256": "b447b4a73d34a491f224ded372ce641c74580a0d7b37ac41bf7fcd4aee8285e1",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1739114,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 1.18 MB · SSIM 0.879 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 1.84 MB · SSIM 0.913 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 0.82 MB · SSIM 0.883 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.59 MB · SSIM 0.884 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/tilt-maze/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/tilt-maze-intro-fast-20261231T072122.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/tilt-maze-strip.jpg",
+        "engines/3d/apps/tilt-maze/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/tilt-maze-intro-master-20261231T091234.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/tilt-maze-master-strip.jpg",
+        "engines/3d/apps/tilt-maze/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/tilt-maze-outro-fast-20261231T150821.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/tilt-maze-outro-strip.jpg",
+        "engines/3d/apps/tilt-maze/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/tilt-maze-transition-fast-20261231T161418.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/tilt-maze-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.879（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.913（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.883（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.884（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "24/24 项通过 · app v0.17.1 · 载入 602 ms",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-tilt-maze-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "11/11 项通过 · app v0.17.1",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-tilt-maze-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 23/23 · 矩阵 1/1 · safe-area 3/3 · 3d 4/4 · app-feel 14/14 · 运行时 1/1",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-tilt-maze-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 0 · 待补 0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-tilt-maze-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 1022 ms / 首屏 1009 ms · 内联 39 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/tilt-maze/tilt-maze-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 455 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-tilt-maze/test/kernel-tilt-maze.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 2 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/tilt-maze/assets.manifest.json",
+      "role": "manifest",
+      "note": "49 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/tilt-maze/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/tilt-maze/tilt-maze-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-tilt-maze/test/kernel-tilt-maze.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/tilt-maze/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/tilt-maze/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "6 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/tilt-maze/comfy/jobs/tex-garden-stone.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\comfy\\workflows\\z-image-tilt-maze.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/tilt-maze/comfy/jobs/tex-machine-brass.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/tilt-maze/comfy/jobs/tex-celestial-marble.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/tilt-maze/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/tilt-maze/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/tilt-maze/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/assets-src/tilt-maze/audio/sfx-manifest.json",
+      "role": "manifest"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/tilt-maze/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 56 文件"
+    },
+    {
+      "path": "engines/3d/examples/tilt-maze/tilt-maze-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 58 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-tilt-maze-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-tilt-maze-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-tilt-maze-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-tilt-maze-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

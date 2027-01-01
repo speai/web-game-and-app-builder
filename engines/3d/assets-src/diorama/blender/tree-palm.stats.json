@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\tree-palm.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\tree-palm.glb",
+  "bytes": 68932,
+  "elapsedMs": 344.0,
+  "scene": "dio_tree-palm",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "TreePalmMesh",
+      "vertices": 1154,
+      "triangles": 2244,
+      "materials": [
+        "PalmTrunk",
+        "PalmTrunkDark",
+        "PalmLeaf",
+        "PalmLeafLight",
+        "Coconut"
+      ]
+    }
+  ],
+  "totalVertices": 1154,
+  "totalTriangles": 2244,
+  "materials": [
+    "Coconut",
+    "PalmLeaf",
+    "PalmLeafLight",
+    "PalmTrunk",
+    "PalmTrunkDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

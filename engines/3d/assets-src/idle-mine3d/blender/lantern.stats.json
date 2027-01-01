@@ -1,0 +1,129 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\blender\\lantern.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\models\\lantern.glb",
+  "bytes": 37144,
+  "elapsedMs": 366.8,
+  "scene": "Scene",
+  "objectCount": 12,
+  "objectsByType": {
+    "MESH": 12
+  },
+  "meshes": [
+    {
+      "name": "Base",
+      "vertices": 60,
+      "triangles": 116,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "BaseRim",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Steel"
+      ]
+    },
+    {
+      "name": "FuelTank",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "GlassCage",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Glass"
+      ]
+    },
+    {
+      "name": "Core",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowWarm"
+      ]
+    },
+    {
+      "name": "CageWire0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "CageWire1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "CageWire2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "CageWire3",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "TopCap",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "Chimney",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "Handle",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "Steel"
+      ]
+    }
+  ],
+  "totalVertices": 446,
+  "totalTriangles": 848,
+  "materials": [
+    "Glass",
+    "GlowWarm",
+    "IronDark",
+    "Steel"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

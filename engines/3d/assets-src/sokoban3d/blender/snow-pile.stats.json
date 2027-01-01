@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\snow-pile.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\snow-pile.glb",
+  "bytes": 28204,
+  "elapsedMs": 341.7,
+  "scene": "s3_snow-pile",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "SnowPileMesh",
+      "vertices": 460,
+      "triangles": 896,
+      "materials": [
+        "PileSnow",
+        "PileSnowShade",
+        "PileSpark"
+      ]
+    }
+  ],
+  "totalVertices": 460,
+  "totalTriangles": 896,
+  "materials": [
+    "PileSnow",
+    "PileSnowShade",
+    "PileSpark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

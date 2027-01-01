@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\comfy\\workflows\\z-image-hop-platform.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "16e60f90-c0a3-4dfc-81da-46692399f707",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3422,
+  "promptText": "横屏手机游戏主视觉插画：从左到右三座浮空世界并排——左侧阳光花园浮岛与大树瀑布，中间云海白玉天宫与彩虹，右侧星夜浮岛、弯月与极光；戴蓝色兜帽红围巾的可爱 Q 版小男孩从花园平台跃向云朵平台上的金色星星，远处有发光的星门，画面中央留出干净天空，电影级 3D 卡通渲染，柔和体积光，梦幻明亮，高细节，无文字。",
+  "overrides": {
+    "5": {
+      "text": "横屏手机游戏主视觉插画：从左到右三座浮空世界并排——左侧阳光花园浮岛与大树瀑布，中间云海白玉天宫与彩虹，右侧星夜浮岛、弯月与极光；戴蓝色兜帽红围巾的可爱 Q 版小男孩从花园平台跃向云朵平台上的金色星星，远处有发光的星门，画面中央留出干净天空，电影级 3D 卡通渲染，柔和体积光，梦幻明亮，高细节，无文字。"
+    },
+    "7": {
+      "width": 1664,
+      "height": 768
+    },
+    "8": {
+      "seed": 3422
+    },
+    "10": {
+      "filename_prefix": "games3d/hop-platform/splash-landscape"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-landscape_00001_.png",
+    "subfolder": "games3d\\hop-platform",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\comfy\\selected\\splash-landscape.png",
+  "bytes": 1694184,
+  "queueWaitAndRunMs": 5130,
+  "polls": 6,
+  "totalMs": 5186,
+  "wallMs": 5246,
+  "statsFile": null
+}

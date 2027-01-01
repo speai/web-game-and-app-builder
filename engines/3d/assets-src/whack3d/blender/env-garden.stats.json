@@ -1,0 +1,122 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\blender\\env-garden.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\whack3d\\public\\assets\\models\\env-garden.glb",
+  "bytes": 1139968,
+  "elapsedMs": 371.6,
+  "scene": "WK_env-garden",
+  "objectCount": 10,
+  "objectsByType": {
+    "MESH": 10
+  },
+  "meshes": [
+    {
+      "name": "GardenTop",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "GardenMeadowTex"
+      ]
+    },
+    {
+      "name": "GardenBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GardenSoil"
+      ]
+    },
+    {
+      "name": "GardenWood_grp",
+      "vertices": 1472,
+      "triangles": 2776,
+      "materials": [
+        "GardenWood"
+      ]
+    },
+    {
+      "name": "GardenLeaf2_grp",
+      "vertices": 344,
+      "triangles": 672,
+      "materials": [
+        "GardenLeaf2"
+      ]
+    },
+    {
+      "name": "GardenLeaf_grp",
+      "vertices": 488,
+      "triangles": 912,
+      "materials": [
+        "GardenLeaf"
+      ]
+    },
+    {
+      "name": "FlowerPink_grp",
+      "vertices": 840,
+      "triangles": 1600,
+      "materials": [
+        "FlowerPink"
+      ]
+    },
+    {
+      "name": "FlowerYellow_grp",
+      "vertices": 984,
+      "triangles": 1840,
+      "materials": [
+        "FlowerYellow"
+      ]
+    },
+    {
+      "name": "FlowerWhite_grp",
+      "vertices": 912,
+      "triangles": 1720,
+      "materials": [
+        "FlowerWhite"
+      ]
+    },
+    {
+      "name": "MushroomRed_grp",
+      "vertices": 260,
+      "triangles": 512,
+      "materials": [
+        "MushroomRed"
+      ]
+    },
+    {
+      "name": "GardenStone_grp",
+      "vertices": 84,
+      "triangles": 156,
+      "materials": [
+        "GardenStone"
+      ]
+    }
+  ],
+  "totalVertices": 5536,
+  "totalTriangles": 10484,
+  "materials": [
+    "FlowerPink",
+    "FlowerWhite",
+    "FlowerYellow",
+    "GardenLeaf",
+    "GardenLeaf2",
+    "GardenMeadowTex",
+    "GardenSoil",
+    "GardenStone",
+    "GardenWood",
+    "MushroomRed"
+  ],
+  "images": [
+    "tex-garden-meadow-normal.jpg",
+    "tex-garden-meadow.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

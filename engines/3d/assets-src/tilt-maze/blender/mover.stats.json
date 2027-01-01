@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\blender\\mover.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\tilt-maze\\public\\assets\\models\\mover.glb",
+  "bytes": 44040,
+  "elapsedMs": 340.3,
+  "scene": "TM_mover",
+  "objectCount": 3,
+  "objectsByType": {
+    "MESH": 3
+  },
+  "meshes": [
+    {
+      "name": "MoverBody",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "MoverMetal"
+      ]
+    },
+    {
+      "name": "MoverGlow_grp",
+      "vertices": 168,
+      "triangles": 324,
+      "materials": [
+        "MoverGlow"
+      ]
+    },
+    {
+      "name": "AccentGold_grp",
+      "vertices": 48,
+      "triangles": 80,
+      "materials": [
+        "AccentGold"
+      ]
+    }
+  ],
+  "totalVertices": 272,
+  "totalTriangles": 512,
+  "materials": [
+    "AccentGold",
+    "MoverGlow",
+    "MoverMetal"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

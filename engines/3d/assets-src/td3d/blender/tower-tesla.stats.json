@@ -1,0 +1,221 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\blender\\tower-tesla.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\models\\tower-tesla.glb",
+  "bytes": 89908,
+  "elapsedMs": 405.9,
+  "scene": "Scene",
+  "objectCount": 24,
+  "objectsByType": {
+    "MESH": 23,
+    "EMPTY": 1
+  },
+  "meshes": [
+    {
+      "name": "TowerTesla_Base0",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "TowerTeslaStone"
+      ]
+    },
+    {
+      "name": "TowerTesla_Base1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "TowerTeslaGold"
+      ]
+    },
+    {
+      "name": "TowerTesla_BaseRing",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "TowerTeslaGold"
+      ]
+    },
+    {
+      "name": "TowerTesla_Body",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "TowerTeslaIron"
+      ]
+    },
+    {
+      "name": "TowerTesla_Ring0",
+      "vertices": 126,
+      "triangles": 252,
+      "materials": [
+        "TowerTeslaCopper"
+      ]
+    },
+    {
+      "name": "TowerTesla_Ring1",
+      "vertices": 126,
+      "triangles": 252,
+      "materials": [
+        "TowerTeslaCopperDark"
+      ]
+    },
+    {
+      "name": "TowerTesla_Ring2",
+      "vertices": 126,
+      "triangles": 252,
+      "materials": [
+        "TowerTeslaCopper"
+      ]
+    },
+    {
+      "name": "TowerTesla_Ring3",
+      "vertices": 126,
+      "triangles": 252,
+      "materials": [
+        "TowerTeslaCopperDark"
+      ]
+    },
+    {
+      "name": "TowerTesla_Strut0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "TowerTeslaGlow"
+      ]
+    },
+    {
+      "name": "TowerTesla_Strut1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "TowerTeslaGlow"
+      ]
+    },
+    {
+      "name": "TowerTesla_Strut2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "TowerTeslaGlow"
+      ]
+    },
+    {
+      "name": "TowerTesla_Strut3",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "TowerTeslaGlow"
+      ]
+    },
+    {
+      "name": "TowerTesla_Neck",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "TowerTeslaCopper"
+      ]
+    },
+    {
+      "name": "TowerTesla_TopRing",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "TowerTeslaGold"
+      ]
+    },
+    {
+      "name": "TowerTesla_Orb",
+      "vertices": 128,
+      "triangles": 252,
+      "materials": [
+        "TowerTeslaOrb"
+      ]
+    },
+    {
+      "name": "TowerTesla_OrbitA",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "TowerTeslaGlow"
+      ]
+    },
+    {
+      "name": "TowerTesla_OrbitB",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "TowerTeslaGlow"
+      ]
+    },
+    {
+      "name": "TowerTesla_Prong0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "TowerTeslaCopper"
+      ]
+    },
+    {
+      "name": "TowerTesla_ProngTip0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "TowerTeslaGlow"
+      ]
+    },
+    {
+      "name": "TowerTesla_Prong1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "TowerTeslaCopper"
+      ]
+    },
+    {
+      "name": "TowerTesla_ProngTip1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "TowerTeslaGlow"
+      ]
+    },
+    {
+      "name": "TowerTesla_Prong2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "TowerTeslaCopper"
+      ]
+    },
+    {
+      "name": "TowerTesla_ProngTip2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "TowerTeslaGlow"
+      ]
+    }
+  ],
+  "totalVertices": 1418,
+  "totalTriangles": 2776,
+  "materials": [
+    "TowerTeslaCopper",
+    "TowerTeslaCopperDark",
+    "TowerTeslaGlow",
+    "TowerTeslaGold",
+    "TowerTeslaIron",
+    "TowerTeslaOrb",
+    "TowerTeslaStone"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

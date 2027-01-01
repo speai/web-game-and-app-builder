@@ -1,0 +1,20 @@
+{
+  "id": "kids-puzzle",
+  "name": "儿童形状配对",
+  "tagline": "看剪影找图形 · 4 对与 6 对 · 三套主题 24 个图形",
+  "description": "先点一个彩色图形，再点它对应的灰色剪影槽位：配对正确就点亮，配错不扣分只轻轻抖一下。形状乐园、自然花园、甜品小屋三套主题各 8 个图形，每局 2 块板，支持 4 对和 6 对两档难度；每块板有一次提示，连续配对得分更高。",
+  "defaultTheme": "mint",
+  "themeColors": {
+    "cream": "#faf8ef",
+    "noir": "#0c0f15",
+    "mint": "#f0faf7",
+    "sakura": "#fff5f7",
+    "midnight": "#070b18",
+    "ember": "#140d0b"
+  },
+  "storagePrefix": "games:",
+  "game": {
+    "theme": "shapes",
+    "pairs": 4
+  }
+}

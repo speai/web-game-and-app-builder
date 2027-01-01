@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\blender\\env-machine.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\tilt-maze\\public\\assets\\models\\env-machine.glb",
+  "bytes": 458472,
+  "elapsedMs": 363.6,
+  "scene": "TM_env-machine",
+  "objectCount": 4,
+  "objectsByType": {
+    "MESH": 4
+  },
+  "meshes": [
+    {
+      "name": "MachinePedestal",
+      "vertices": 112,
+      "triangles": 220,
+      "materials": [
+        "MachinePedestalTex"
+      ]
+    },
+    {
+      "name": "MachineDark_grp",
+      "vertices": 1088,
+      "triangles": 2128,
+      "materials": [
+        "MachineDark"
+      ]
+    },
+    {
+      "name": "MachineBrass_grp",
+      "vertices": 944,
+      "triangles": 1616,
+      "materials": [
+        "MachineBrass"
+      ]
+    },
+    {
+      "name": "MachineGlow_grp",
+      "vertices": 688,
+      "triangles": 1360,
+      "materials": [
+        "MachineGlow"
+      ]
+    }
+  ],
+  "totalVertices": 2832,
+  "totalTriangles": 5324,
+  "materials": [
+    "MachineBrass",
+    "MachineDark",
+    "MachineGlow",
+    "MachinePedestalTex"
+  ],
+  "images": [
+    "tex-machine-brass-normal.jpg",
+    "tex-machine-brass.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

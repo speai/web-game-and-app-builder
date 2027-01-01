@@ -1,0 +1,108 @@
+{
+  "generatedAt": "2026-12-29T11:38:47.224Z",
+  "suite": "escape-room-pwa",
+  "version": "0.19.0",
+  "swVersion": "escape-room-v0.19.0",
+  "cache": {
+    "key": "escape-room-v0.19.0",
+    "entries": 56,
+    "assets": 49
+  },
+  "offlineLoadMs": 357,
+  "offlinePlay": {
+    "play": {
+      "level": "study-1",
+      "mode": "story",
+      "hotspots": 11,
+      "ringsVisible": 11,
+      "merged": 296,
+      "calls": 134,
+      "triangles": 44155,
+      "vfit": "ok",
+      "errors": []
+    },
+    "steps": 10,
+    "result": {
+      "score": 996,
+      "stars": 3
+    },
+    "calls": 98,
+    "triangles": 34783
+  },
+  "shots": [
+    "docs/probes/2026-12-29-escape-room-pwa-offline-menu.png",
+    "docs/probes/2026-12-29-escape-room-pwa-offline-play.png",
+    "docs/probes/2026-12-29-escape-room-pwa-offline-result.png"
+  ],
+  "ok": true,
+  "passed": 11,
+  "total": 11,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw.js VERSION 与版本一致（escape-room-v<ver>）",
+      "ok": true,
+      "detail": "swVersion=escape-room-v0.19.0"
+    },
+    {
+      "id": "dist",
+      "name": "sw-assets.json 非空且含关键资产（3 房间 GLB / 6 主题贴图 + 6 法线 / 3 BGM + 25 SFX / 2 启动屏 / 4 图标）",
+      "ok": true,
+      "detail": "entries=49"
+    },
+    {
+      "id": "sw",
+      "name": "Service Worker 注册成功并接管页面",
+      "ok": true,
+      "detail": "{\"active\":true,\"controller\":true,\"scope\":\"http://127.0.0.1:56750/\"}"
+    },
+    {
+      "id": "sw",
+      "name": "Cache Storage 预缓存完整（缓存名 escape-room-v<ver>、条目 ≥ 49、关键资产在缓存内）",
+      "ok": true,
+      "detail": "{\"key\":\"escape-room-v0.19.0\",\"count\":56,\"probe\":{\"icons/icon-192.png\":true,\"assets/models/room-study.glb\":true,\"assets/textures/tex-escape-lab-wall.jpg\":true,\"assets/audio/bgm-cabin.mp3\":true,\"assets/audio/sfx-ui-tap.mp3\":true,\"assets/ui/splash-portrait.webp\":true}}"
+    },
+    {
+      "id": "sw",
+      "name": "manifest 自检通过（dataset.manifestOk=1）",
+      "ok": true,
+      "detail": "manifestOk=1"
+    },
+    {
+      "id": "online",
+      "name": "联网首开主菜单正常（三房 GLB / 6 张贴图绑定 / 取景 ok）、零应用错误",
+      "ok": true,
+      "detail": "tris=36459 calls=99 tex=27 vfit=ok errors=0"
+    },
+    {
+      "id": "offline",
+      "name": "断网 reload：Service Worker 接管下仍能启动（主菜单就绪、三房取景 ok、无 i18n 泄漏）",
+      "ok": true,
+      "detail": "loadMs=357 tris=34879 calls=98 controller=true vfit=ok leak=false"
+    },
+    {
+      "id": "offline",
+      "name": "断网游玩：真实点击章节逃脱 → 选 study-1 进房（11 热点光环可见 / 房间合批 / 取景 ok）",
+      "ok": true,
+      "detail": "rings=11 merged=296 calls=134 tris=44155"
+    },
+    {
+      "id": "offline",
+      "name": "离线自动解谜通关：结算弹层弹出、成绩与星数写入本地最佳、ultra 后处理生效",
+      "ok": true,
+      "detail": "steps=10 score=996 stars=3 best={\"timeMs\":1075,\"stars\":3,\"score\":996,\"plays\":1} quality=ultra"
+    },
+    {
+      "id": "offline",
+      "name": "离线全程零应用错误、取景 ok",
+      "ok": true,
+      "detail": "{\"appErrors\":[],\"exceptions\":[],\"vfit\":\"ok\"}"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零资源加载失败（离线预期内网络错误除外）",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"loadingFailed\":[],\"logErrors\":[]}"
+    }
+  ]
+}

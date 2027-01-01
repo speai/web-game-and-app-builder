@@ -1,0 +1,76 @@
+{
+  "note": "cube-turn（方块转面 / Cube Turn）ComfyUI 出图任务清单。模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，Apache-2.0 等宽松许可，输出无使用限制（见 docs/data/model-licenses.csv approved）。",
+  "workflow": "assets-src/cube-turn/comfy/workflows/z-image-cube-turn.json",
+  "jobs": [
+    {
+      "id": "tex-cube-gold",
+      "out": "apps/cube-turn/public/assets/textures/tex-cube-gold.png",
+      "seed": 4901,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/cube-turn/tex-gold",
+      "use": "金主题展台 / 装饰贴图（app 加载为金色拉丝浮雕贴图）",
+      "prompt": "正方形无缝平铺游戏材质贴图：拉丝古金色金属表面，细密优雅的几何回纹浮雕与柔和镜面高光，局部暖香槟色渐变，质感高级精致，光照均匀，无方向性阴影，四边可无缝拼接，旗舰 3D 游戏金属材质，无文字。"
+    },
+    {
+      "id": "tex-cube-wood",
+      "out": "apps/cube-turn/public/assets/textures/tex-cube-wood.png",
+      "seed": 4902,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/cube-turn/tex-wood",
+      "use": "木主题展台 / 装饰贴图（app 加载为胡桃木纹贴图）",
+      "prompt": "正方形无缝平铺游戏材质贴图：深胡桃木与暖栗色相间的细腻木纹，年轮与细长木纹温润清晰，带细小木节与柔和的蜂蜡清漆光泽，正交俯视平铺，光照均匀，无方向性阴影，四边可无缝拼接，旗舰 3D 游戏木质材质，无文字。"
+    },
+    {
+      "id": "tex-cube-crystal",
+      "out": "apps/cube-turn/public/assets/textures/tex-cube-crystal.png",
+      "seed": 4903,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/cube-turn/tex-crystal",
+      "use": "水晶主题展台 / 水晶簇贴图（app 加载为冰蓝水晶切面贴图）",
+      "prompt": "正方形无缝平铺游戏材质贴图：冰蓝与淡紫罗兰色的水晶矿切面，清晰的多边形折射棱面与细密冰裂纹，内部有柔和的冷白微光与星点闪光，通透干净，光照均匀，无方向性阴影，四边可无缝拼接，旗舰 3D 游戏水晶材质，无文字。"
+    },
+    {
+      "id": "tex-cube-sticker",
+      "out": "apps/cube-turn/public/assets/textures/tex-cube-sticker.png",
+      "seed": 4904,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/cube-turn/tex-sticker",
+      "use": "方块贴纸表面纹理（app 乘色到六色贴纸上，提供细腻斜纹磨砂质感）",
+      "prompt": "正方形无缝平铺游戏材质贴图：纯白至浅灰的细腻斜向拉丝磨砂质感，均匀细密的微细纹理与柔和哑光高光，干净无图案，光照均匀，无方向性阴影，四边可无缝拼接，旗舰 3D 游戏贴纸材质，无文字。"
+    },
+    {
+      "id": "icon-master",
+      "out": "assets-src/cube-turn/comfy/selected/icon-master.png",
+      "seed": 4911,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/cube-turn/icon-master",
+      "use": "应用图标母图（Pillow 裁剪派生 512/192/180/maskable）",
+      "prompt": "手机游戏应用图标，居中构图：一颗圆润精致的 3×3 立体魔方，方块带倒角与高级质感，九宫格贴纸为白黄绿蓝红橙色，金属边与水晶高光交错，悬浮在深蓝紫渐变背景中央，周围有柔和金色光晕与细小星点，3D 渲染质感，圆润可爱，高完成度，无文字。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "assets-src/cube-turn/comfy/selected/splash-portrait.png",
+      "seed": 4912,
+      "width": 768,
+      "height": 1664,
+      "prefix": "games3d/cube-turn/splash-portrait",
+      "use": "竖版启动屏母图（Pillow 缩放到 1170×2532 WebP）",
+      "prompt": "竖版手机游戏启动屏插画：深蓝紫星幕下的巨大 3D 立体魔方，居中悬浮，方块有精致倒角，贴纸为白黄绿蓝红橙色，金色展台微光与星尘粒子环绕，水晶与金属质感交错，画面下方留出暗色渐变空间，电影级布光，高完成度，无文字。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "assets-src/cube-turn/comfy/selected/splash-landscape.png",
+      "seed": 4913,
+      "width": 1664,
+      "height": 768,
+      "prefix": "games3d/cube-turn/splash-landscape",
+      "use": "横版启动屏母图（Pillow 缩放到 2532×1170 WebP）",
+      "prompt": "横版手机游戏启动屏插画：深蓝紫星幕下的巨大 3D 立体魔方居中悬浮，方块精致倒角，贴纸为白黄绿蓝红橙色，两侧有金色展台、水晶簇与星尘粒子环绕，水晶与金属质感交错，电影级布光，四周留出暗色渐变空间，高完成度，无文字。"
+    }
+  ]
+}

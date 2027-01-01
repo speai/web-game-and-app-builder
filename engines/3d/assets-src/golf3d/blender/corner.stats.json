@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\blender\\corner.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\models\\corner.glb",
+  "bytes": 25320,
+  "elapsedMs": 510.6,
+  "scene": "Scene",
+  "objectCount": 3,
+  "objectsByType": {
+    "MESH": 3
+  },
+  "meshes": [
+    {
+      "name": "CornerBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRail"
+      ]
+    },
+    {
+      "name": "CornerCap",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRailCap"
+      ]
+    },
+    {
+      "name": "CornerFinial",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GolfRailCap"
+      ]
+    }
+  ],
+  "totalVertices": 258,
+  "totalTriangles": 504,
+  "materials": [
+    "GolfRail",
+    "GolfRailCap"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

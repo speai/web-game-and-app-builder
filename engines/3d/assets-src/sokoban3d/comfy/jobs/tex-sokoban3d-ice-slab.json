@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "ded7849a-975c-46c0-a2d5-ef7914e2f9b4",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3607,
+  "promptText": "正方形无缝平铺游戏材质贴图：浅冰蓝色半透明冰块拼成的地板，内部有细腻冰裂纹与白色霜花气泡，边缘泛白光，清澈通透，正交俯视平铺，光照均匀，四边可无缝拼接，高级极地 3D 游戏材质，无文字。",
+  "overrides": {
+    "5": {
+      "text": "正方形无缝平铺游戏材质贴图：浅冰蓝色半透明冰块拼成的地板，内部有细腻冰裂纹与白色霜花气泡，边缘泛白光，清澈通透，正交俯视平铺，光照均匀，四边可无缝拼接，高级极地 3D 游戏材质，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3607
+    },
+    "10": {
+      "filename_prefix": "games3d/sokoban3d/tex-ice-slab"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-ice-slab_00002_.png",
+    "subfolder": "games3d\\sokoban3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\textures\\tex-sokoban3d-ice-slab.png",
+  "bytes": 1707556,
+  "queueWaitAndRunMs": 4099,
+  "polls": 5,
+  "totalMs": 4147,
+  "wallMs": 4207,
+  "statsFile": null
+}

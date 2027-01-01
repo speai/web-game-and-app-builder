@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "abfb8681-055d-44c2-ac03-6174aa3a5bdc",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 7262,
+  "promptText": "横屏宽幅手机游戏主视觉插画：黄金时刻欧式庄园花园迷你高尔夫球场全景，蜿蜒的翡翠绿果岭球道串联白色风车障碍、小石桥与红色小旗，四周是盛放的花坛与绿篱，左侧远处有喷泉，右侧玻璃花房与庄园建筑在金色逆光中，一颗白色高尔夫球停在发球台等待推杆，金色夕阳光束与体积光，广角电影级构图，写实 3D 渲染，高细节，高端旗舰手游质感，无文字。",
+  "overrides": {
+    "5": {
+      "text": "横屏宽幅手机游戏主视觉插画：黄金时刻欧式庄园花园迷你高尔夫球场全景，蜿蜒的翡翠绿果岭球道串联白色风车障碍、小石桥与红色小旗，四周是盛放的花坛与绿篱，左侧远处有喷泉，右侧玻璃花房与庄园建筑在金色逆光中，一颗白色高尔夫球停在发球台等待推杆，金色夕阳光束与体积光，广角电影级构图，写实 3D 渲染，高细节，高端旗舰手游质感，无文字。"
+    },
+    "7": {
+      "width": 1664,
+      "height": 768
+    },
+    "8": {
+      "seed": 7262
+    },
+    "10": {
+      "filename_prefix": "games3d/golf3d/splash-landscape"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-landscape_00001_.png",
+    "subfolder": "games3d\\golf3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\selected\\splash-landscape.png",
+  "bytes": 2040140,
+  "queueWaitAndRunMs": 5124,
+  "polls": 6,
+  "totalMs": 5198,
+  "wallMs": 5268,
+  "statsFile": null
+}

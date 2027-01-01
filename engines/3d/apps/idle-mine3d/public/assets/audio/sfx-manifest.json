@@ -1,0 +1,152 @@
+{
+  "bgm": {
+    "bgm-crystal-cavern": {
+      "file": "bgm-crystal-cavern.mp3",
+      "bytes": 668777,
+      "seconds": 41.739,
+      "rms": 0.142,
+      "peak": 0.88,
+      "bpm": 92,
+      "bars": 16,
+      "notes": 80
+    },
+    "bgm-gold-gulch": {
+      "file": "bgm-gold-gulch.mp3",
+      "bytes": 570139,
+      "seconds": 35.556,
+      "rms": 0.0879,
+      "peak": 0.88,
+      "bpm": 108,
+      "bars": 16,
+      "notes": 96
+    },
+    "bgm-magma-deep": {
+      "file": "bgm-magma-deep.mp3",
+      "bytes": 732307,
+      "seconds": 45.714,
+      "rms": 0.0858,
+      "peak": 0.88,
+      "bpm": 84,
+      "bars": 16,
+      "notes": 48
+    }
+  },
+  "sfx": {
+    "tap": {
+      "file": "sfx-tap.mp3",
+      "bytes": 3334,
+      "seconds": 0.16,
+      "rms": 0.0995,
+      "peak": 0.88
+    },
+    "crit": {
+      "file": "sfx-crit.mp3",
+      "bytes": 6992,
+      "seconds": 0.42,
+      "rms": 0.1383,
+      "peak": 0.88
+    },
+    "break": {
+      "file": "sfx-break.mp3",
+      "bytes": 8820,
+      "seconds": 0.55,
+      "rms": 0.1424,
+      "peak": 0.88
+    },
+    "layer": {
+      "file": "sfx-layer.mp3",
+      "bytes": 16500,
+      "seconds": 1.1,
+      "rms": 0.1896,
+      "peak": 0.88
+    },
+    "buy": {
+      "file": "sfx-buy.mp3",
+      "bytes": 8820,
+      "seconds": 0.55,
+      "rms": 0.2059,
+      "peak": 0.88
+    },
+    "deny": {
+      "file": "sfx-deny.mp3",
+      "bytes": 5894,
+      "seconds": 0.34,
+      "rms": 0.307,
+      "peak": 0.88
+    },
+    "cart": {
+      "file": "sfx-cart.mp3",
+      "bytes": 11014,
+      "seconds": 0.72,
+      "rms": 0.1058,
+      "peak": 0.88
+    },
+    "gem": {
+      "file": "sfx-gem.mp3",
+      "bytes": 9186,
+      "seconds": 0.6,
+      "rms": 0.1713,
+      "peak": 0.88
+    },
+    "offline": {
+      "file": "sfx-offline.mp3",
+      "bytes": 15037,
+      "seconds": 1.0,
+      "rms": 0.1899,
+      "peak": 0.88
+    },
+    "timeup": {
+      "file": "sfx-timeup.mp3",
+      "bytes": 13574,
+      "seconds": 0.9,
+      "rms": 0.313,
+      "peak": 0.88
+    },
+    "win": {
+      "file": "sfx-win.mp3",
+      "bytes": 31860,
+      "seconds": 2.2,
+      "rms": 0.1472,
+      "peak": 0.88
+    },
+    "lose": {
+      "file": "sfx-lose.mp3",
+      "bytes": 24912,
+      "seconds": 1.7,
+      "rms": 0.2446,
+      "peak": 0.88
+    },
+    "ui-tap": {
+      "file": "sfx-ui-tap.mp3",
+      "bytes": 2237,
+      "seconds": 0.08,
+      "rms": 0.2608,
+      "peak": 0.88
+    },
+    "ui-confirm": {
+      "file": "sfx-ui-confirm.mp3",
+      "bytes": 3334,
+      "seconds": 0.16,
+      "rms": 0.2793,
+      "peak": 0.88
+    },
+    "ui-cancel": {
+      "file": "sfx-ui-cancel.mp3",
+      "bytes": 3334,
+      "seconds": 0.16,
+      "rms": 0.2687,
+      "peak": 0.88
+    },
+    "star": {
+      "file": "sfx-star.mp3",
+      "bytes": 8089,
+      "seconds": 0.5,
+      "rms": 0.2047,
+      "peak": 0.88
+    }
+  },
+  "source": "procedural synthesis (numpy additive / FM / filtered noise), self-authored original music & sfx, no ML model used",
+  "license": "CC0-1.0",
+  "sampleRate": 44100,
+  "totalBytes": 2144160
+}

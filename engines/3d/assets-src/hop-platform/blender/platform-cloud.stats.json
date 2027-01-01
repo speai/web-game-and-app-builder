@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\blender\\platform-cloud.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hop-platform\\public\\assets\\models\\platform-cloud.glb",
+  "bytes": 293136,
+  "elapsedMs": 350.3,
+  "scene": "hop_platform-cloud",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "PlatformMesh",
+      "vertices": 1086,
+      "triangles": 2122,
+      "materials": [
+        "DeckCloud",
+        "PlatformCloud",
+        "PlatformMarble",
+        "PlatformCrystal",
+        "PlatformAura"
+      ]
+    }
+  ],
+  "totalVertices": 1086,
+  "totalTriangles": 2122,
+  "materials": [
+    "DeckCloud",
+    "PlatformAura",
+    "PlatformCloud",
+    "PlatformCrystal",
+    "PlatformMarble"
+  ],
+  "images": [
+    "tex-hop-platform-cloud-normal.jpg",
+    "tex-hop-platform-cloud.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

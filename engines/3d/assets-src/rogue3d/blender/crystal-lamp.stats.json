@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\crystal-lamp.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\crystal-lamp.glb",
+  "bytes": 53252,
+  "elapsedMs": 381.1,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "crystal-lamp",
+      "vertices": 844,
+      "triangles": 1648,
+      "materials": [
+        "R_IceDeep",
+        "R_Steel",
+        "R_GlowCyan",
+        "R_IceWhite",
+        "R_GlowBlue"
+      ]
+    }
+  ],
+  "totalVertices": 844,
+  "totalTriangles": 1648,
+  "materials": [
+    "R_GlowBlue",
+    "R_GlowCyan",
+    "R_IceDeep",
+    "R_IceWhite",
+    "R_Steel"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

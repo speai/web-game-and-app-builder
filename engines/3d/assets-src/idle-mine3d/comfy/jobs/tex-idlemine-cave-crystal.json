@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "3b7598c3-2b26-4e57-b746-fe022fdbe3c6",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9301,
+  "promptText": "地下水晶洞窟全景壁画，巨大紫蓝色发光水晶簇从岩壁生长，冰蓝色矿灯点缀，深色潮湿岩壁与洞顶钟乳石，幽蓝与紫罗兰冷光，电影级光影，深邃空间感，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+  "overrides": {
+    "5": {
+      "text": "地下水晶洞窟全景壁画，巨大紫蓝色发光水晶簇从岩壁生长，冰蓝色矿灯点缀，深色潮湿岩壁与洞顶钟乳石，幽蓝与紫罗兰冷光，电影级光影，深邃空间感，游戏场景背景，横幅构图，高细节，无文字，无人物。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 512
+    },
+    "8": {
+      "seed": 9301
+    },
+    "10": {
+      "filename_prefix": "games3d/idlemine/cave-crystal"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "cave-crystal_00001_.png",
+    "subfolder": "games3d\\idlemine",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\textures\\tex-idlemine-cave-crystal.png",
+  "bytes": 917093,
+  "queueWaitAndRunMs": 2421,
+  "polls": 3,
+  "totalMs": 2487,
+  "wallMs": 2580,
+  "statsFile": null
+}

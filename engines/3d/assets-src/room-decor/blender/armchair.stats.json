@@ -1,0 +1,112 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\armchair.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\armchair.glb",
+  "bytes": 57008,
+  "elapsedMs": 387.3,
+  "scene": "Scene",
+  "objectCount": 10,
+  "objectsByType": {
+    "MESH": 10
+  },
+  "meshes": [
+    {
+      "name": "Seat",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "Back",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "Arm-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "LegF-1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "LegB-1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Arm1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "LegF1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "LegB1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Cushion",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "Pillow",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Fabric"
+      ]
+    }
+  ],
+  "totalVertices": 416,
+  "totalTriangles": 792,
+  "materials": [
+    "Fabric",
+    "Palette",
+    "Wood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

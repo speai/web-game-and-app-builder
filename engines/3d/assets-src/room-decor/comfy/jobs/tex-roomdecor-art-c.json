@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "2983cd5a-c88c-47da-a24b-32602c4abcf0",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9181,
+  "promptText": "正方形古典静物油画画面：陶罐里插着一束暖粉与奶白色野花，摆在木桌上，背景是柔和的暖棕色暗调，细腻的油画笔触与窗边侧光，画布铺满整个画面不留白边，无画框无文字无签名，高级画廊油画质感。",
+  "overrides": {
+    "5": {
+      "text": "正方形古典静物油画画面：陶罐里插着一束暖粉与奶白色野花，摆在木桌上，背景是柔和的暖棕色暗调，细腻的油画笔触与窗边侧光，画布铺满整个画面不留白边，无画框无文字无签名，高级画廊油画质感。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 9181
+    },
+    "10": {
+      "filename_prefix": "games3d/roomdecor/art-c"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "art-c_00001_.png",
+    "subfolder": "games3d\\roomdecor",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\textures\\tex-roomdecor-art-c.png",
+  "bytes": 1631458,
+  "queueWaitAndRunMs": 4103,
+  "polls": 5,
+  "totalMs": 4146,
+  "wallMs": 4207,
+  "statsFile": null
+}

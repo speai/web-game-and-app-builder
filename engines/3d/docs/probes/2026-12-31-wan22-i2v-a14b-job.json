@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-lane-intro.json",
+  "models": [
+    "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+    "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+    "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "wan_2.1_vae.safetensors",
+    "clip_vision_h.safetensors"
+  ],
+  "promptId": "c27f1983-9bfb-44c6-9695-caa7bf56eb51",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": null,
+  "promptText": null,
+  "overrides": {},
+  "image": {
+    "nodeId": "17",
+    "filename": "lane-intro-i2v-a14b-832x384_00001_.mp4",
+    "subfolder": "g3d-video-pilot",
+    "type": "output"
+  },
+  "output": "D:\\ComfyUI\\output\\g3d-video-pilot\\lane-intro-i2v-a14b-832x384_00001_.mp4",
+  "bytes": 1173862,
+  "queueWaitAndRunMs": 185400,
+  "polls": 38,
+  "totalMs": 185477
+}

@@ -1,0 +1,59 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\blender\\char-bolt.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\whack3d\\public\\assets\\models\\char-bolt.glb",
+  "bytes": 439360,
+  "elapsedMs": 400.4,
+  "scene": "WK_char-bolt",
+  "objectCount": 2,
+  "objectsByType": {
+    "ARMATURE": 1,
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "BodyMesh",
+      "vertices": 3922,
+      "triangles": 7700,
+      "materials": [
+        "boltBody",
+        "boltBelly",
+        "EyeBlack",
+        "EyeShine",
+        "CheekPink",
+        "NosePink",
+        "FaceDark",
+        "SteelBlue",
+        "GearBrass",
+        "GlowAmber",
+        "GlowBlue"
+      ]
+    }
+  ],
+  "totalVertices": 3922,
+  "totalTriangles": 7700,
+  "materials": [
+    "boltBelly",
+    "boltBody",
+    "CheekPink",
+    "EyeBlack",
+    "EyeShine",
+    "FaceDark",
+    "GearBrass",
+    "GlowAmber",
+    "GlowBlue",
+    "NosePink",
+    "SteelBlue"
+  ],
+  "images": [],
+  "actions": 3,
+  "keepCameras": false,
+  "keepLights": false
+}

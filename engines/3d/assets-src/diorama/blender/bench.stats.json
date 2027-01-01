@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\bench.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\bench.glb",
+  "bytes": 116752,
+  "elapsedMs": 337.3,
+  "scene": "dio_bench",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "BenchMesh",
+      "vertices": 840,
+      "triangles": 1620,
+      "materials": [
+        "BenchWood",
+        "BenchWoodDark",
+        "BenchIron"
+      ]
+    }
+  ],
+  "totalVertices": 840,
+  "totalTriangles": 1620,
+  "materials": [
+    "BenchIron",
+    "BenchWood",
+    "BenchWoodDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

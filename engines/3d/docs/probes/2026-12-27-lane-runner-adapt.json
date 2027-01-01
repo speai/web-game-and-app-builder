@@ -1,0 +1,6231 @@
+{
+  "suite": "lane-runner-adapt",
+  "version": "0.4.0",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T11:57:16.487Z",
+  "durationMs": 107379,
+  "browser": "Edg/159.0.4402.78",
+  "navigations": 45,
+  "summary": {
+    "checks": 24,
+    "passed": 24,
+    "failed": 0,
+    "flagged": [],
+    "viewports": 23,
+    "viewportsOk": 23,
+    "safeProfiles": 3,
+    "safeProfilesOk": 3,
+    "probes": 5,
+    "probesOk": 5,
+    "appFeel": 14,
+    "appFeelOk": 14,
+    "exceptions": 0,
+    "consoleErrors": 0
+  },
+  "checks": [
+    {
+      "group": "matrix",
+      "id": "23 视口 × lane-runner（菜单 + 游玩 + 首帧 + 取景 + 触控）",
+      "ok": true,
+      "detail": "flagged=0/23"
+    },
+    {
+      "group": "safe-area",
+      "id": "safe-notch-390x844",
+      "ok": true,
+      "detail": "menuCtrls=8 playCtrls=5"
+    },
+    {
+      "group": "safe-area",
+      "id": "safe-notch-844x390-land",
+      "ok": true,
+      "detail": "menuCtrls=8 playCtrls=5"
+    },
+    {
+      "group": "safe-area",
+      "id": "safe-ipad-820x1180",
+      "ok": true,
+      "detail": "menuCtrls=8 playCtrls=5"
+    },
+    {
+      "group": "3d",
+      "id": "probe-1 vframe（8 角投影落在 FrameBox 内，探针独立复算）",
+      "ok": true,
+      "detail": "checked=26 failed=—"
+    },
+    {
+      "group": "3d",
+      "id": "probe-2 quality（ultra/high/smooth 三档 + DPR 上限 + smooth 可玩）",
+      "ok": true,
+      "detail": "dpr=2/1.5/1 flags={\"ssao\":true,\"bloom\":true,\"smaa\":true}/{\"ssao\":false,\"bloom\":false,\"smaa\":false}"
+    },
+    {
+      "group": "3d",
+      "id": "probe-3 contextlost（丢上下文 → 自动暂停 → 恢复 → 续玩得分）",
+      "ok": true,
+      "detail": "score 6→15, tris=69386"
+    },
+    {
+      "group": "3d",
+      "id": "probe-4 dispose（进出 20 次，geometries/textures/programs 计数不涨）",
+      "ok": true,
+      "detail": "geo 77→77, tex 26→26, prog 24→24, loop=6330ms"
+    },
+    {
+      "group": "3d",
+      "id": "probe-5 first-frame（启动屏首绘即现 + 首帧非纯黑/单色 + 首屏 ≤3s）",
+      "ok": true,
+      "detail": "bootAt=67ms load=189ms sd=45.3 buckets=77"
+    },
+    {
+      "group": "app-feel",
+      "id": "01-manifest manifest 字段齐全 + 快捷方式可直达",
+      "ok": true,
+      "detail": "icons=4 shortcuts=2 192/512/maskable/180 齐"
+    },
+    {
+      "group": "app-feel",
+      "id": "02-standalone display-mode: standalone 检测（PWA 启动无地址栏）",
+      "ok": true,
+      "detail": "standalone=1 in PWA mode (matchMedia shim), 0 in browser tab"
+    },
+    {
+      "group": "app-feel",
+      "id": "03-fullscreen 全屏按钮接线（进入/退出与 dataset 同步）",
+      "ok": true,
+      "detail": "entered=true afterExit=false（无头环境 requestFullscreen 行为以实测为准）"
+    },
+    {
+      "group": "app-feel",
+      "id": "04-no-scroll 全屏后不可滚动（23 视口菜单 + 游玩）",
+      "ok": true,
+      "detail": "23/23 scrollW/H ≤ viewport"
+    },
+    {
+      "group": "app-feel",
+      "id": "05-no-zoom-no-select 禁双击缩放 / 长按选中 / 右键菜单 / 双指手势",
+      "ok": true,
+      "detail": "viewport-fit=cover + user-scalable=no + user-select:none + touch-action + contextmenu/gesturestart prevented"
+    },
+    {
+      "group": "app-feel",
+      "id": "06-safe-area 安全区（刘海/圆角/手势条/横屏双耳）HUD 与控件内缩 + FrameBox 内缩",
+      "ok": true,
+      "detail": "3/3 profiles ok"
+    },
+    {
+      "group": "app-feel",
+      "id": "07-back-pause 返回键/返回手势：游玩中 → 暂停，再按 → 继续，不离开页面",
+      "ok": true,
+      "detail": "history 40→40, phase playing→paused→playing"
+    },
+    {
+      "group": "app-feel",
+      "id": "08-visibility-pause 切后台/切标签自动暂停且时间冻结，回前台不自动续玩",
+      "ok": true,
+      "detail": "score 5 冻结 5→5, 手动 resume 后续玩"
+    },
+    {
+      "group": "app-feel",
+      "id": "09-wakelock-haptics 游玩时申请屏幕常亮(Wake Lock)、暂停释放；震动随设置开关",
+      "ok": true,
+      "detail": "wakeLock req=2 rel=1; haptic log 1→2（关震动后保持 2）"
+    },
+    {
+      "group": "app-feel",
+      "id": "10-offline-pwa SW 预缓存 + 断网 reload 仍可启动 3D 场景（更强：关服务器实测见 smoke:lane-runner:pwa）",
+      "ok": true,
+      "detail": "offlineReload=231ms tris=75666 controller=true"
+    },
+    {
+      "group": "app-feel",
+      "id": "11-touch-targets 可点击控件 ≥48px 且在视口内（菜单 / 游玩触控键 / HUD 暂停 / 设置抽屉）",
+      "ok": true,
+      "detail": "23 视口菜单 + 游玩，5 视口设置抽屉（23/23/23/23/23 控件）"
+    },
+    {
+      "group": "app-feel",
+      "id": "12-splash-load 启动屏（品牌 + 图标 + 进度条）首绘即现、就绪后移除、首屏 ≤3.0s",
+      "ok": true,
+      "detail": "bootAt=67ms load=189ms bootGone=true"
+    },
+    {
+      "group": "app-feel",
+      "id": "13-reduced-motion prefers-reduced-motion: reduce 生效且仍可正常游玩",
+      "ok": true,
+      "detail": "reducedMotion=true, score=7"
+    },
+    {
+      "group": "app-feel",
+      "id": "14-fullscreen-run-e2e 全屏一局 e2e：全屏 → 模式卡 → 游玩 → 暂停/继续 → 结算 → 再来一局 → 主菜单",
+      "ok": true,
+      "detail": "fullscreen=true score=8 steps=fullscreen→mode-card→pause→resume→result→again→to-menu"
+    },
+    {
+      "group": "runtime",
+      "id": "零未捕获异常 / 零控制台错误",
+      "ok": true,
+      "detail": "exceptions=0 consoleErrors=0 allowed=0"
+    }
+  ],
+  "viewports": [
+    {
+      "name": "iphone-se-320x568",
+      "w": 320,
+      "h": 568,
+      "dpr": 2,
+      "loadMs": 771,
+      "menu": {
+        "scroll": [
+          320,
+          568
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 320,
+          "h": 568,
+          "r": 320,
+          "b": 568
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 84,
+            "y": 23,
+            "w": 52,
+            "h": 48,
+            "r": 136,
+            "b": 71
+          },
+          {
+            "n": "声音",
+            "x": 144,
+            "y": 23,
+            "w": 48,
+            "h": 48,
+            "r": 192,
+            "b": 71
+          },
+          {
+            "n": "全屏",
+            "x": 200,
+            "y": 23,
+            "w": 48,
+            "h": 48,
+            "r": 248,
+            "b": 71
+          },
+          {
+            "n": "settings",
+            "x": 256,
+            "y": 23,
+            "w": 48,
+            "h": 48,
+            "r": 304,
+            "b": 71
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 16,
+            "y": 257,
+            "w": 288,
+            "h": 75,
+            "r": 304,
+            "b": 332
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 16,
+            "y": 339,
+            "w": 288,
+            "h": 75,
+            "r": 304,
+            "b": 414
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 16,
+            "y": 421,
+            "w": 288,
+            "h": 75,
+            "r": 304,
+            "b": 496
+          },
+          {
+            "n": "玩法",
+            "x": 16,
+            "y": 506,
+            "w": 65,
+            "h": 48,
+            "r": 81,
+            "b": 554
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,320,568",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 8,
+        "dist": 16,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 484,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 552
+          },
+          {
+            "cmd": "slide",
+            "x": 129,
+            "y": 396,
+            "w": 62,
+            "h": 62,
+            "r": 191,
+            "b": 458
+          },
+          {
+            "cmd": "jump",
+            "x": 119,
+            "y": 470,
+            "w": 82,
+            "h": 82,
+            "r": 201,
+            "b": 552
+          },
+          {
+            "cmd": "lane-right",
+            "x": 234,
+            "y": 484,
+            "w": 68,
+            "h": 68,
+            "r": 302,
+            "b": 552
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 296,
+          "h": 58,
+          "r": 308,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 17,
+          "w": 174,
+          "h": 45,
+          "r": 248,
+          "b": 62
+        },
+        "hudBest": {
+          "x": 258,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 308,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 67.11,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 99,
+          "sd": 57.1,
+          "buckets": 75,
+          "nonBlack": 1,
+          "cw": 640,
+          "ch": 1136
+        },
+        "play": {
+          "ok": true,
+          "mean": 94.3,
+          "sd": 53,
+          "buckets": 83,
+          "nonBlack": 1,
+          "cw": 640,
+          "ch": 1136
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "android-360x640",
+      "w": 360,
+      "h": 640,
+      "dpr": 2,
+      "loadMs": 212,
+      "menu": {
+        "scroll": [
+          360,
+          640
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 640,
+          "r": 360,
+          "b": 640
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 124,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 176,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 184,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 232,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 240,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 288,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 296,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 344,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 16,
+            "y": 228,
+            "w": 328,
+            "h": 109,
+            "r": 344,
+            "b": 336
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 16,
+            "y": 343,
+            "w": 328,
+            "h": 109,
+            "r": 344,
+            "b": 452
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 16,
+            "y": 459,
+            "w": 328,
+            "h": 109,
+            "r": 344,
+            "b": 568
+          },
+          {
+            "n": "玩法",
+            "x": 16,
+            "y": 578,
+            "w": 65,
+            "h": 48,
+            "r": 81,
+            "b": 626
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,360,640",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 556,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 624
+          },
+          {
+            "cmd": "slide",
+            "x": 149,
+            "y": 468,
+            "w": 62,
+            "h": 62,
+            "r": 211,
+            "b": 530
+          },
+          {
+            "cmd": "jump",
+            "x": 139,
+            "y": 542,
+            "w": 82,
+            "h": 82,
+            "r": 221,
+            "b": 624
+          },
+          {
+            "cmd": "lane-right",
+            "x": 274,
+            "y": 556,
+            "w": 68,
+            "h": 68,
+            "r": 342,
+            "b": 624
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 336,
+          "h": 58,
+          "r": 348,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 17,
+          "w": 214,
+          "h": 45,
+          "r": 288,
+          "b": 62
+        },
+        "hudBest": {
+          "x": 298,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 348,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 67.11,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 640
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 95.2,
+          "sd": 55.5,
+          "buckets": 72,
+          "nonBlack": 1,
+          "cw": 720,
+          "ch": 1280
+        },
+        "play": {
+          "ok": true,
+          "mean": 94.8,
+          "sd": 53.9,
+          "buckets": 85,
+          "nonBlack": 1,
+          "cw": 720,
+          "ch": 1280
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "iphone-15-390x844",
+      "w": 390,
+      "h": 844,
+      "dpr": 2,
+      "loadMs": 200,
+      "menu": {
+        "scroll": [
+          390,
+          844
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 844,
+          "r": 390,
+          "b": 844
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 154,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 206,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 214,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 262,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 270,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 318,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 326,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 374,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 16,
+            "y": 378,
+            "w": 358,
+            "h": 123,
+            "r": 374,
+            "b": 502
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 16,
+            "y": 512,
+            "w": 358,
+            "h": 123,
+            "r": 374,
+            "b": 635
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 16,
+            "y": 645,
+            "w": 358,
+            "h": 123,
+            "r": 374,
+            "b": 768
+          },
+          {
+            "n": "玩法",
+            "x": 16,
+            "y": 782,
+            "w": 65,
+            "h": 48,
+            "r": 81,
+            "b": 830
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,390,844",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 760,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 828
+          },
+          {
+            "cmd": "slide",
+            "x": 164,
+            "y": 672,
+            "w": 62,
+            "h": 62,
+            "r": 226,
+            "b": 734
+          },
+          {
+            "cmd": "jump",
+            "x": 154,
+            "y": 746,
+            "w": 82,
+            "h": 82,
+            "r": 236,
+            "b": 828
+          },
+          {
+            "cmd": "lane-right",
+            "x": 304,
+            "y": 760,
+            "w": 68,
+            "h": 68,
+            "r": 372,
+            "b": 828
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 366,
+          "h": 58,
+          "r": 378,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 16,
+          "w": 244,
+          "h": 46,
+          "r": 318,
+          "b": 62
+        },
+        "hudBest": {
+          "x": 328,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 378,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 67.11,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 95.8,
+          "sd": 55.2,
+          "buckets": 76,
+          "nonBlack": 1,
+          "cw": 780,
+          "ch": 1688
+        },
+        "play": {
+          "ok": true,
+          "mean": 99.3,
+          "sd": 55.8,
+          "buckets": 82,
+          "nonBlack": 1,
+          "cw": 780,
+          "ch": 1688
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "promax-430x932",
+      "w": 430,
+      "h": 932,
+      "dpr": 2,
+      "loadMs": 215,
+      "menu": {
+        "scroll": [
+          430,
+          932
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 430,
+          "h": 932,
+          "r": 430,
+          "b": 932
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 194,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 246,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 254,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 302,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 310,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 358,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 366,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 414,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 16,
+            "y": 466,
+            "w": 398,
+            "h": 123,
+            "r": 414,
+            "b": 590
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 16,
+            "y": 600,
+            "w": 398,
+            "h": 123,
+            "r": 414,
+            "b": 723
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 16,
+            "y": 733,
+            "w": 398,
+            "h": 123,
+            "r": 414,
+            "b": 856
+          },
+          {
+            "n": "玩法",
+            "x": 16,
+            "y": 870,
+            "w": 65,
+            "h": 48,
+            "r": 81,
+            "b": 918
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,430,932",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 848,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 916
+          },
+          {
+            "cmd": "slide",
+            "x": 184,
+            "y": 760,
+            "w": 62,
+            "h": 62,
+            "r": 246,
+            "b": 822
+          },
+          {
+            "cmd": "jump",
+            "x": 174,
+            "y": 834,
+            "w": 82,
+            "h": 82,
+            "r": 256,
+            "b": 916
+          },
+          {
+            "cmd": "lane-right",
+            "x": 344,
+            "y": 848,
+            "w": 68,
+            "h": 68,
+            "r": 412,
+            "b": 916
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 406,
+          "h": 58,
+          "r": 418,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 14,
+          "w": 284,
+          "h": 50,
+          "r": 358,
+          "b": 64
+        },
+        "hudBest": {
+          "x": 368,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 418,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 67.11,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 932
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 95.6,
+          "sd": 55.6,
+          "buckets": 73,
+          "nonBlack": 1,
+          "cw": 860,
+          "ch": 1864
+        },
+        "play": {
+          "ok": true,
+          "mean": 94.8,
+          "sd": 55.6,
+          "buckets": 57,
+          "nonBlack": 1,
+          "cw": 860,
+          "ch": 1864
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "fold-cover-344x882",
+      "w": 344,
+      "h": 882,
+      "dpr": 2,
+      "loadMs": 215,
+      "menu": {
+        "scroll": [
+          344,
+          882
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 344,
+          "h": 882,
+          "r": 344,
+          "b": 882
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 108,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 160,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 168,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 216,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 224,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 272,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 280,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 328,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 16,
+            "y": 416,
+            "w": 312,
+            "h": 123,
+            "r": 328,
+            "b": 540
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 16,
+            "y": 550,
+            "w": 312,
+            "h": 123,
+            "r": 328,
+            "b": 673
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 16,
+            "y": 683,
+            "w": 312,
+            "h": 123,
+            "r": 328,
+            "b": 806
+          },
+          {
+            "n": "玩法",
+            "x": 16,
+            "y": 820,
+            "w": 65,
+            "h": 48,
+            "r": 81,
+            "b": 868
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,344,882",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 798,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 866
+          },
+          {
+            "cmd": "slide",
+            "x": 141,
+            "y": 710,
+            "w": 62,
+            "h": 62,
+            "r": 203,
+            "b": 772
+          },
+          {
+            "cmd": "jump",
+            "x": 131,
+            "y": 784,
+            "w": 82,
+            "h": 82,
+            "r": 213,
+            "b": 866
+          },
+          {
+            "cmd": "lane-right",
+            "x": 258,
+            "y": 798,
+            "w": 68,
+            "h": 68,
+            "r": 326,
+            "b": 866
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 320,
+          "h": 58,
+          "r": 332,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 17,
+          "w": 198,
+          "h": 45,
+          "r": 272,
+          "b": 62
+        },
+        "hudBest": {
+          "x": 282,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 332,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 77.3,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 344,
+          "height": 882
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 99.4,
+          "sd": 56.5,
+          "buckets": 78,
+          "nonBlack": 1,
+          "cw": 688,
+          "ch": 1764
+        },
+        "play": {
+          "ok": true,
+          "mean": 95.4,
+          "sd": 54.6,
+          "buckets": 85,
+          "nonBlack": 1,
+          "cw": 688,
+          "ch": 1764
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "fold-inner-673x841",
+      "w": 673,
+      "h": 841,
+      "dpr": 2,
+      "loadMs": 222,
+      "menu": {
+        "scroll": [
+          673,
+          841
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 673,
+          "h": 841,
+          "r": 673,
+          "b": 841
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 437,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 489,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 497,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 545,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 553,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 601,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 609,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 657,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 57,
+            "y": 375,
+            "w": 560,
+            "h": 123,
+            "r": 617,
+            "b": 499
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 57,
+            "y": 509,
+            "w": 560,
+            "h": 123,
+            "r": 617,
+            "b": 632
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 57,
+            "y": 642,
+            "w": 560,
+            "h": 123,
+            "r": 617,
+            "b": 765
+          },
+          {
+            "n": "玩法",
+            "x": 16,
+            "y": 779,
+            "w": 65,
+            "h": 48,
+            "r": 81,
+            "b": 827
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,673,841",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 757,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 825
+          },
+          {
+            "cmd": "slide",
+            "x": 306,
+            "y": 669,
+            "w": 62,
+            "h": 62,
+            "r": 368,
+            "b": 731
+          },
+          {
+            "cmd": "jump",
+            "x": 296,
+            "y": 743,
+            "w": 82,
+            "h": 82,
+            "r": 378,
+            "b": 825
+          },
+          {
+            "cmd": "lane-right",
+            "x": 587,
+            "y": 757,
+            "w": 68,
+            "h": 68,
+            "r": 655,
+            "b": 825
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 649,
+          "h": 58,
+          "r": 661,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 11,
+          "w": 527,
+          "h": 57,
+          "r": 601,
+          "b": 68
+        },
+        "hudBest": {
+          "x": 611,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 661,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 62.16,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 673,
+          "height": 841
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 73.7,
+          "sd": 49.6,
+          "buckets": 70,
+          "nonBlack": 0.999,
+          "cw": 1346,
+          "ch": 1682
+        },
+        "play": {
+          "ok": true,
+          "mean": 104.2,
+          "sd": 58.9,
+          "buckets": 71,
+          "nonBlack": 1,
+          "cw": 1346,
+          "ch": 1682
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "fold-inner-841x673-land",
+      "w": 841,
+      "h": 673,
+      "dpr": 2,
+      "loadMs": 277,
+      "menu": {
+        "scroll": [
+          841,
+          673
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 841,
+          "h": 673,
+          "r": 841,
+          "b": 673
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 593,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 645,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 653,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 701,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 709,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 757,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 765,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 813,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 28,
+            "y": 448,
+            "w": 252,
+            "h": 149,
+            "r": 280,
+            "b": 597
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 294,
+            "y": 448,
+            "w": 252,
+            "h": 149,
+            "r": 547,
+            "b": 597
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 561,
+            "y": 448,
+            "w": 252,
+            "h": 149,
+            "r": 813,
+            "b": 597
+          },
+          {
+            "n": "玩法",
+            "x": 28,
+            "y": 611,
+            "w": 65,
+            "h": 48,
+            "r": 93,
+            "b": 659
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,841,673",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 8,
+        "dist": 16,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 589,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 657
+          },
+          {
+            "cmd": "slide",
+            "x": 390,
+            "y": 501,
+            "w": 62,
+            "h": 62,
+            "r": 452,
+            "b": 563
+          },
+          {
+            "cmd": "jump",
+            "x": 380,
+            "y": 575,
+            "w": 82,
+            "h": 82,
+            "r": 462,
+            "b": 657
+          },
+          {
+            "cmd": "lane-right",
+            "x": 755,
+            "y": 589,
+            "w": 68,
+            "h": 68,
+            "r": 823,
+            "b": 657
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 817,
+          "h": 58,
+          "r": 829,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 11,
+          "w": 695,
+          "h": 57,
+          "r": 769,
+          "b": 68
+        },
+        "hudBest": {
+          "x": 779,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 829,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 62.16,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 841,
+          "height": 673
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 68.1,
+          "sd": 50.7,
+          "buckets": 79,
+          "nonBlack": 0.998,
+          "cw": 1682,
+          "ch": 1346
+        },
+        "play": {
+          "ok": true,
+          "mean": 98.4,
+          "sd": 52.4,
+          "buckets": 108,
+          "nonBlack": 1,
+          "cw": 1682,
+          "ch": 1346
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "phone-land-844x390",
+      "w": 844,
+      "h": 390,
+      "dpr": 2,
+      "loadMs": 276,
+      "menu": {
+        "scroll": [
+          844,
+          390
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 844,
+          "h": 390,
+          "r": 844,
+          "b": 390
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 596,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 648,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 656,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 704,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 712,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 760,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 768,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 816,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 28,
+            "y": 210,
+            "w": 253,
+            "h": 110,
+            "r": 281,
+            "b": 320
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 295,
+            "y": 210,
+            "w": 253,
+            "h": 110,
+            "r": 549,
+            "b": 320
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 563,
+            "y": 210,
+            "w": 253,
+            "h": 110,
+            "r": 816,
+            "b": 320
+          },
+          {
+            "n": "玩法",
+            "x": 28,
+            "y": 328,
+            "w": 65,
+            "h": 48,
+            "r": 93,
+            "b": 376
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,844,390",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "grid",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 322,
+            "w": 60,
+            "h": 60,
+            "r": 78,
+            "b": 382
+          },
+          {
+            "cmd": "slide",
+            "x": 22,
+            "y": 258,
+            "w": 56,
+            "h": 56,
+            "r": 78,
+            "b": 314
+          },
+          {
+            "cmd": "jump",
+            "x": 752,
+            "y": 242,
+            "w": 72,
+            "h": 72,
+            "r": 824,
+            "b": 314
+          },
+          {
+            "cmd": "lane-right",
+            "x": 766,
+            "y": 322,
+            "w": 60,
+            "h": 60,
+            "r": 826,
+            "b": 382
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 6,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 54
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 6,
+          "w": 820,
+          "h": 48,
+          "r": 832,
+          "b": 54
+        },
+        "hudScore": {
+          "x": 70,
+          "y": 15,
+          "w": 53,
+          "h": 30,
+          "r": 123,
+          "b": 45
+        },
+        "hudBest": {
+          "x": 766,
+          "y": 10,
+          "w": 66,
+          "h": 41,
+          "r": 832,
+          "b": 51
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 62.15,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 844,
+          "height": 390
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 58.5,
+          "sd": 47.8,
+          "buckets": 83,
+          "nonBlack": 1,
+          "cw": 1688,
+          "ch": 780
+        },
+        "play": {
+          "ok": true,
+          "mean": 145.4,
+          "sd": 62.4,
+          "buckets": 70,
+          "nonBlack": 1,
+          "cw": 1688,
+          "ch": 780
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "legacy-land-480x320",
+      "w": 480,
+      "h": 320,
+      "dpr": 2,
+      "loadMs": 214,
+      "menu": {
+        "scroll": [
+          480,
+          320
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 480,
+          "h": 320,
+          "r": 480,
+          "b": 320
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 244,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 296,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 304,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 352,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 360,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 408,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 416,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 464,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 16,
+            "y": 169,
+            "w": 143,
+            "h": 86,
+            "r": 159,
+            "b": 255
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 169,
+            "y": 169,
+            "w": 143,
+            "h": 86,
+            "r": 311,
+            "b": 255
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 321,
+            "y": 169,
+            "w": 143,
+            "h": 86,
+            "r": 464,
+            "b": 255
+          },
+          {
+            "n": "玩法",
+            "x": 16,
+            "y": 263,
+            "w": 65,
+            "h": 48,
+            "r": 81,
+            "b": 311
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,480,320",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "grid",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 252,
+            "w": 60,
+            "h": 60,
+            "r": 78,
+            "b": 312
+          },
+          {
+            "cmd": "slide",
+            "x": 22,
+            "y": 188,
+            "w": 56,
+            "h": 56,
+            "r": 78,
+            "b": 244
+          },
+          {
+            "cmd": "jump",
+            "x": 388,
+            "y": 172,
+            "w": 72,
+            "h": 72,
+            "r": 460,
+            "b": 244
+          },
+          {
+            "cmd": "lane-right",
+            "x": 402,
+            "y": 252,
+            "w": 60,
+            "h": 60,
+            "r": 462,
+            "b": 312
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 6,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 54
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 6,
+          "w": 456,
+          "h": 48,
+          "r": 468,
+          "b": 54
+        },
+        "hudScore": {
+          "x": 70,
+          "y": 15,
+          "w": 53,
+          "h": 30,
+          "r": 123,
+          "b": 45
+        },
+        "hudBest": {
+          "x": 402,
+          "y": 10,
+          "w": 66,
+          "h": 41,
+          "r": 468,
+          "b": 51
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 62.15,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 480,
+          "height": 320
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 65.7,
+          "sd": 49.5,
+          "buckets": 84,
+          "nonBlack": 1,
+          "cw": 960,
+          "ch": 640
+        },
+        "play": {
+          "ok": true,
+          "mean": 102,
+          "sd": 49.8,
+          "buckets": 91,
+          "nonBlack": 1,
+          "cw": 960,
+          "ch": 640
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "iphone-se-land-568x320",
+      "w": 568,
+      "h": 320,
+      "dpr": 2,
+      "loadMs": 196,
+      "menu": {
+        "scroll": [
+          568,
+          320
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 568,
+          "h": 320,
+          "r": 568,
+          "b": 320
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 332,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 384,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 392,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 440,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 448,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 496,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 504,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 552,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 16,
+            "y": 169,
+            "w": 172,
+            "h": 86,
+            "r": 188,
+            "b": 255
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 198,
+            "y": 169,
+            "w": 172,
+            "h": 86,
+            "r": 370,
+            "b": 255
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 380,
+            "y": 169,
+            "w": 172,
+            "h": 86,
+            "r": 552,
+            "b": 255
+          },
+          {
+            "n": "玩法",
+            "x": 16,
+            "y": 263,
+            "w": 65,
+            "h": 48,
+            "r": 81,
+            "b": 311
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,568,320",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "grid",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 252,
+            "w": 60,
+            "h": 60,
+            "r": 78,
+            "b": 312
+          },
+          {
+            "cmd": "slide",
+            "x": 22,
+            "y": 188,
+            "w": 56,
+            "h": 56,
+            "r": 78,
+            "b": 244
+          },
+          {
+            "cmd": "jump",
+            "x": 476,
+            "y": 172,
+            "w": 72,
+            "h": 72,
+            "r": 548,
+            "b": 244
+          },
+          {
+            "cmd": "lane-right",
+            "x": 490,
+            "y": 252,
+            "w": 60,
+            "h": 60,
+            "r": 550,
+            "b": 312
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 6,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 54
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 6,
+          "w": 544,
+          "h": 48,
+          "r": 556,
+          "b": 54
+        },
+        "hudScore": {
+          "x": 70,
+          "y": 15,
+          "w": 53,
+          "h": 30,
+          "r": 123,
+          "b": 45
+        },
+        "hudBest": {
+          "x": 490,
+          "y": 10,
+          "w": 66,
+          "h": 41,
+          "r": 556,
+          "b": 51
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 62.15,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 568,
+          "height": 320
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 60,
+          "sd": 46.6,
+          "buckets": 75,
+          "nonBlack": 1,
+          "cw": 1136,
+          "ch": 640
+        },
+        "play": {
+          "ok": true,
+          "mean": 109.4,
+          "sd": 51.9,
+          "buckets": 92,
+          "nonBlack": 1,
+          "cw": 1136,
+          "ch": 640
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "iphone-8-land-667x375",
+      "w": 667,
+      "h": 375,
+      "dpr": 2,
+      "loadMs": 184,
+      "menu": {
+        "scroll": [
+          667,
+          375
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 667,
+          "h": 375,
+          "r": 667,
+          "b": 375
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 431,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 483,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 491,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 539,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 547,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 595,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 603,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 651,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 16,
+            "y": 195,
+            "w": 205,
+            "h": 110,
+            "r": 221,
+            "b": 305
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 231,
+            "y": 195,
+            "w": 205,
+            "h": 110,
+            "r": 436,
+            "b": 305
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 446,
+            "y": 195,
+            "w": 205,
+            "h": 110,
+            "r": 651,
+            "b": 305
+          },
+          {
+            "n": "玩法",
+            "x": 16,
+            "y": 313,
+            "w": 65,
+            "h": 48,
+            "r": 81,
+            "b": 361
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,667,375",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "grid",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 307,
+            "w": 60,
+            "h": 60,
+            "r": 78,
+            "b": 367
+          },
+          {
+            "cmd": "slide",
+            "x": 22,
+            "y": 243,
+            "w": 56,
+            "h": 56,
+            "r": 78,
+            "b": 299
+          },
+          {
+            "cmd": "jump",
+            "x": 575,
+            "y": 227,
+            "w": 72,
+            "h": 72,
+            "r": 647,
+            "b": 299
+          },
+          {
+            "cmd": "lane-right",
+            "x": 589,
+            "y": 307,
+            "w": 60,
+            "h": 60,
+            "r": 649,
+            "b": 367
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 6,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 54
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 6,
+          "w": 643,
+          "h": 48,
+          "r": 655,
+          "b": 54
+        },
+        "hudScore": {
+          "x": 70,
+          "y": 15,
+          "w": 53,
+          "h": 30,
+          "r": 123,
+          "b": 45
+        },
+        "hudBest": {
+          "x": 589,
+          "y": 10,
+          "w": 66,
+          "h": 41,
+          "r": 655,
+          "b": 51
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 62.15,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 667,
+          "height": 375
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 59.9,
+          "sd": 46.5,
+          "buckets": 76,
+          "nonBlack": 1,
+          "cw": 1334,
+          "ch": 750
+        },
+        "play": {
+          "ok": true,
+          "mean": 68.3,
+          "sd": 50.7,
+          "buckets": 90,
+          "nonBlack": 1,
+          "cw": 1334,
+          "ch": 750
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "iphone-x-land-812x375",
+      "w": 812,
+      "h": 375,
+      "dpr": 2,
+      "loadMs": 189,
+      "menu": {
+        "scroll": [
+          812,
+          375
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 812,
+          "h": 375,
+          "r": 812,
+          "b": 375
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 564,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 616,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 624,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 672,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 680,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 728,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 736,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 784,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 28,
+            "y": 195,
+            "w": 243,
+            "h": 110,
+            "r": 271,
+            "b": 305
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 285,
+            "y": 195,
+            "w": 243,
+            "h": 110,
+            "r": 527,
+            "b": 305
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 541,
+            "y": 195,
+            "w": 243,
+            "h": 110,
+            "r": 784,
+            "b": 305
+          },
+          {
+            "n": "玩法",
+            "x": 28,
+            "y": 313,
+            "w": 65,
+            "h": 48,
+            "r": 93,
+            "b": 361
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,812,375",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "grid",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 307,
+            "w": 60,
+            "h": 60,
+            "r": 78,
+            "b": 367
+          },
+          {
+            "cmd": "slide",
+            "x": 22,
+            "y": 243,
+            "w": 56,
+            "h": 56,
+            "r": 78,
+            "b": 299
+          },
+          {
+            "cmd": "jump",
+            "x": 720,
+            "y": 227,
+            "w": 72,
+            "h": 72,
+            "r": 792,
+            "b": 299
+          },
+          {
+            "cmd": "lane-right",
+            "x": 734,
+            "y": 307,
+            "w": 60,
+            "h": 60,
+            "r": 794,
+            "b": 367
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 6,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 54
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 6,
+          "w": 788,
+          "h": 48,
+          "r": 800,
+          "b": 54
+        },
+        "hudScore": {
+          "x": 70,
+          "y": 15,
+          "w": 53,
+          "h": 30,
+          "r": 123,
+          "b": 45
+        },
+        "hudBest": {
+          "x": 734,
+          "y": 10,
+          "w": 66,
+          "h": 41,
+          "r": 800,
+          "b": 51
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 62.15,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 812,
+          "height": 375
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 58.4,
+          "sd": 47.3,
+          "buckets": 86,
+          "nonBlack": 1,
+          "cw": 1624,
+          "ch": 750
+        },
+        "play": {
+          "ok": true,
+          "mean": 64.8,
+          "sd": 52.7,
+          "buckets": 87,
+          "nonBlack": 1,
+          "cw": 1624,
+          "ch": 750
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "promax-land-932x430",
+      "w": 932,
+      "h": 430,
+      "dpr": 2,
+      "loadMs": 217,
+      "menu": {
+        "scroll": [
+          932,
+          430
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 932,
+          "h": 430,
+          "r": 932,
+          "b": 430
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 684,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 736,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 744,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 792,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 800,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 848,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 856,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 904,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 28,
+            "y": 250,
+            "w": 283,
+            "h": 110,
+            "r": 311,
+            "b": 360
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 325,
+            "y": 250,
+            "w": 283,
+            "h": 110,
+            "r": 607,
+            "b": 360
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 621,
+            "y": 250,
+            "w": 283,
+            "h": 110,
+            "r": 904,
+            "b": 360
+          },
+          {
+            "n": "玩法",
+            "x": 28,
+            "y": 368,
+            "w": 65,
+            "h": 48,
+            "r": 93,
+            "b": 416
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,932,430",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "grid",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 362,
+            "w": 60,
+            "h": 60,
+            "r": 78,
+            "b": 422
+          },
+          {
+            "cmd": "slide",
+            "x": 22,
+            "y": 298,
+            "w": 56,
+            "h": 56,
+            "r": 78,
+            "b": 354
+          },
+          {
+            "cmd": "jump",
+            "x": 840,
+            "y": 282,
+            "w": 72,
+            "h": 72,
+            "r": 912,
+            "b": 354
+          },
+          {
+            "cmd": "lane-right",
+            "x": 854,
+            "y": 362,
+            "w": 60,
+            "h": 60,
+            "r": 914,
+            "b": 422
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 6,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 54
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 6,
+          "w": 908,
+          "h": 48,
+          "r": 920,
+          "b": 54
+        },
+        "hudScore": {
+          "x": 70,
+          "y": 15,
+          "w": 53,
+          "h": 30,
+          "r": 123,
+          "b": 45
+        },
+        "hudBest": {
+          "x": 854,
+          "y": 10,
+          "w": 66,
+          "h": 41,
+          "r": 920,
+          "b": 51
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 62.16,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 932,
+          "height": 430
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 58,
+          "sd": 47.4,
+          "buckets": 86,
+          "nonBlack": 1,
+          "cw": 1864,
+          "ch": 860
+        },
+        "play": {
+          "ok": true,
+          "mean": 106.1,
+          "sd": 51.7,
+          "buckets": 93,
+          "nonBlack": 1,
+          "cw": 1864,
+          "ch": 860
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "fold-cover-land-882x344",
+      "w": 882,
+      "h": 344,
+      "dpr": 2,
+      "loadMs": 201,
+      "menu": {
+        "scroll": [
+          882,
+          344
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 882,
+          "h": 344,
+          "r": 882,
+          "b": 344
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 634,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 686,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 694,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 742,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 750,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 798,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 806,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 854,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 28,
+            "y": 173,
+            "w": 266,
+            "h": 110,
+            "r": 294,
+            "b": 283
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 308,
+            "y": 173,
+            "w": 266,
+            "h": 110,
+            "r": 574,
+            "b": 283
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 588,
+            "y": 173,
+            "w": 266,
+            "h": 110,
+            "r": 854,
+            "b": 283
+          },
+          {
+            "n": "玩法",
+            "x": 28,
+            "y": 291,
+            "w": 65,
+            "h": 48,
+            "r": 93,
+            "b": 339
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,882,344",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "grid",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 276,
+            "w": 60,
+            "h": 60,
+            "r": 78,
+            "b": 336
+          },
+          {
+            "cmd": "slide",
+            "x": 22,
+            "y": 212,
+            "w": 56,
+            "h": 56,
+            "r": 78,
+            "b": 268
+          },
+          {
+            "cmd": "jump",
+            "x": 790,
+            "y": 196,
+            "w": 72,
+            "h": 72,
+            "r": 862,
+            "b": 268
+          },
+          {
+            "cmd": "lane-right",
+            "x": 804,
+            "y": 276,
+            "w": 60,
+            "h": 60,
+            "r": 864,
+            "b": 336
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 6,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 54
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 6,
+          "w": 858,
+          "h": 48,
+          "r": 870,
+          "b": 54
+        },
+        "hudScore": {
+          "x": 70,
+          "y": 15,
+          "w": 53,
+          "h": 30,
+          "r": 123,
+          "b": 45
+        },
+        "hudBest": {
+          "x": 804,
+          "y": 10,
+          "w": 66,
+          "h": 41,
+          "r": 870,
+          "b": 51
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 62.15,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 882,
+          "height": 344
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 88.7,
+          "sd": 58.3,
+          "buckets": 84,
+          "nonBlack": 1,
+          "cw": 1764,
+          "ch": 688
+        },
+        "play": {
+          "ok": true,
+          "mean": 146.5,
+          "sd": 64,
+          "buckets": 66,
+          "nonBlack": 1,
+          "cw": 1764,
+          "ch": 688
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "ipad-mini-744x1133",
+      "w": 744,
+      "h": 1133,
+      "dpr": 2,
+      "loadMs": 220,
+      "menu": {
+        "scroll": [
+          744,
+          1133
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 744,
+          "h": 1133,
+          "r": 744,
+          "b": 1133
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 508,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 560,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 568,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 616,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 624,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 672,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 680,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 728,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 92,
+            "y": 667,
+            "w": 560,
+            "h": 123,
+            "r": 652,
+            "b": 791
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 92,
+            "y": 801,
+            "w": 560,
+            "h": 123,
+            "r": 652,
+            "b": 924
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 92,
+            "y": 934,
+            "w": 560,
+            "h": 123,
+            "r": 652,
+            "b": 1057
+          },
+          {
+            "n": "玩法",
+            "x": 16,
+            "y": 1071,
+            "w": 65,
+            "h": 48,
+            "r": 81,
+            "b": 1119
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,744,1133",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 8,
+        "dist": 16,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 1049,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 1117
+          },
+          {
+            "cmd": "slide",
+            "x": 341,
+            "y": 961,
+            "w": 62,
+            "h": 62,
+            "r": 403,
+            "b": 1023
+          },
+          {
+            "cmd": "jump",
+            "x": 331,
+            "y": 1035,
+            "w": 82,
+            "h": 82,
+            "r": 413,
+            "b": 1117
+          },
+          {
+            "cmd": "lane-right",
+            "x": 658,
+            "y": 1049,
+            "w": 68,
+            "h": 68,
+            "r": 726,
+            "b": 1117
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 720,
+          "h": 58,
+          "r": 732,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 11,
+          "w": 598,
+          "h": 57,
+          "r": 672,
+          "b": 68
+        },
+        "hudBest": {
+          "x": 682,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 732,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 67.11,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 744,
+          "height": 1133
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 90.2,
+          "sd": 58.4,
+          "buckets": 68,
+          "nonBlack": 1,
+          "cw": 1488,
+          "ch": 2266
+        },
+        "play": {
+          "ok": true,
+          "mean": 100.7,
+          "sd": 60.8,
+          "buckets": 60,
+          "nonBlack": 1,
+          "cw": 1488,
+          "ch": 2266
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "ipad-mini-land-1133x744",
+      "w": 1133,
+      "h": 744,
+      "dpr": 2,
+      "loadMs": 300,
+      "menu": {
+        "scroll": [
+          1133,
+          744
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 1133,
+          "h": 744,
+          "r": 1133,
+          "b": 744
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 885,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 937,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 945,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 993,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 1001,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 1049,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 1057,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 1105,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 77,
+            "y": 519,
+            "w": 317,
+            "h": 149,
+            "r": 394,
+            "b": 668
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 408,
+            "y": 519,
+            "w": 317,
+            "h": 149,
+            "r": 725,
+            "b": 668
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 739,
+            "y": 519,
+            "w": 317,
+            "h": 149,
+            "r": 1057,
+            "b": 668
+          },
+          {
+            "n": "玩法",
+            "x": 28,
+            "y": 682,
+            "w": 65,
+            "h": 48,
+            "r": 93,
+            "b": 730
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,1133,744",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 8,
+        "dist": 16,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 660,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 728
+          },
+          {
+            "cmd": "slide",
+            "x": 536,
+            "y": 572,
+            "w": 62,
+            "h": 62,
+            "r": 598,
+            "b": 634
+          },
+          {
+            "cmd": "jump",
+            "x": 526,
+            "y": 646,
+            "w": 82,
+            "h": 82,
+            "r": 608,
+            "b": 728
+          },
+          {
+            "cmd": "lane-right",
+            "x": 1047,
+            "y": 660,
+            "w": 68,
+            "h": 68,
+            "r": 1115,
+            "b": 728
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 1109,
+          "h": 58,
+          "r": 1121,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 11,
+          "w": 987,
+          "h": 57,
+          "r": 1061,
+          "b": 68
+        },
+        "hudBest": {
+          "x": 1071,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 1121,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 62.16,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 1133,
+          "height": 744
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 64,
+          "sd": 49.7,
+          "buckets": 82,
+          "nonBlack": 0.998,
+          "cw": 2266,
+          "ch": 1488
+        },
+        "play": {
+          "ok": true,
+          "mean": 97.2,
+          "sd": 53.3,
+          "buckets": 98,
+          "nonBlack": 1,
+          "cw": 2266,
+          "ch": 1488
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "ipad-768x1024",
+      "w": 768,
+      "h": 1024,
+      "dpr": 2,
+      "loadMs": 262,
+      "menu": {
+        "scroll": [
+          768,
+          1024
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 1024,
+          "r": 768,
+          "b": 1024
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 532,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 584,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 592,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 640,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 648,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 696,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 704,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 752,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 104,
+            "y": 558,
+            "w": 560,
+            "h": 123,
+            "r": 664,
+            "b": 682
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 104,
+            "y": 692,
+            "w": 560,
+            "h": 123,
+            "r": 664,
+            "b": 815
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 104,
+            "y": 825,
+            "w": 560,
+            "h": 123,
+            "r": 664,
+            "b": 948
+          },
+          {
+            "n": "玩法",
+            "x": 16,
+            "y": 962,
+            "w": 65,
+            "h": 48,
+            "r": 81,
+            "b": 1010
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,768,1024",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 8,
+        "dist": 16,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 940,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 1008
+          },
+          {
+            "cmd": "slide",
+            "x": 353,
+            "y": 852,
+            "w": 62,
+            "h": 62,
+            "r": 415,
+            "b": 914
+          },
+          {
+            "cmd": "jump",
+            "x": 343,
+            "y": 926,
+            "w": 82,
+            "h": 82,
+            "r": 425,
+            "b": 1008
+          },
+          {
+            "cmd": "lane-right",
+            "x": 682,
+            "y": 940,
+            "w": 68,
+            "h": 68,
+            "r": 750,
+            "b": 1008
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 744,
+          "h": 58,
+          "r": 756,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 11,
+          "w": 622,
+          "h": 57,
+          "r": 696,
+          "b": 68
+        },
+        "hudBest": {
+          "x": 706,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 756,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 67.11,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 89.1,
+          "sd": 58.4,
+          "buckets": 79,
+          "nonBlack": 1,
+          "cw": 1536,
+          "ch": 2048
+        },
+        "play": {
+          "ok": true,
+          "mean": 74.7,
+          "sd": 49.5,
+          "buckets": 79,
+          "nonBlack": 1,
+          "cw": 1536,
+          "ch": 2048
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "ipad-1024x768-land",
+      "w": 1024,
+      "h": 768,
+      "dpr": 2,
+      "loadMs": 311,
+      "menu": {
+        "scroll": [
+          1024,
+          768
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 1024,
+          "h": 768,
+          "r": 1024,
+          "b": 768
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 776,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 828,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 836,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 884,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 892,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 940,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 948,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 996,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 28,
+            "y": 543,
+            "w": 313,
+            "h": 149,
+            "r": 341,
+            "b": 692
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 355,
+            "y": 543,
+            "w": 313,
+            "h": 149,
+            "r": 669,
+            "b": 692
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 683,
+            "y": 543,
+            "w": 313,
+            "h": 149,
+            "r": 996,
+            "b": 692
+          },
+          {
+            "n": "玩法",
+            "x": 28,
+            "y": 706,
+            "w": 65,
+            "h": 48,
+            "r": 93,
+            "b": 754
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,1024,768",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 684,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 752
+          },
+          {
+            "cmd": "slide",
+            "x": 481,
+            "y": 596,
+            "w": 62,
+            "h": 62,
+            "r": 543,
+            "b": 658
+          },
+          {
+            "cmd": "jump",
+            "x": 471,
+            "y": 670,
+            "w": 82,
+            "h": 82,
+            "r": 553,
+            "b": 752
+          },
+          {
+            "cmd": "lane-right",
+            "x": 938,
+            "y": 684,
+            "w": 68,
+            "h": 68,
+            "r": 1006,
+            "b": 752
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 1000,
+          "h": 58,
+          "r": 1012,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 11,
+          "w": 878,
+          "h": 57,
+          "r": 952,
+          "b": 68
+        },
+        "hudBest": {
+          "x": 962,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 1012,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 62.16,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 768
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 67.3,
+          "sd": 50.9,
+          "buckets": 81,
+          "nonBlack": 0.999,
+          "cw": 2048,
+          "ch": 1536
+        },
+        "play": {
+          "ok": true,
+          "mean": 77.5,
+          "sd": 51.8,
+          "buckets": 90,
+          "nonBlack": 1,
+          "cw": 2048,
+          "ch": 1536
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "ipad-820x1180",
+      "w": 820,
+      "h": 1180,
+      "dpr": 2,
+      "loadMs": 207,
+      "menu": {
+        "scroll": [
+          820,
+          1180
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 820,
+          "h": 1180,
+          "r": 820,
+          "b": 1180
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 584,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 636,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 644,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 692,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 700,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 748,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 756,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 804,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 130,
+            "y": 714,
+            "w": 560,
+            "h": 123,
+            "r": 690,
+            "b": 838
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 130,
+            "y": 848,
+            "w": 560,
+            "h": 123,
+            "r": 690,
+            "b": 971
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 130,
+            "y": 981,
+            "w": 560,
+            "h": 123,
+            "r": 690,
+            "b": 1104
+          },
+          {
+            "n": "玩法",
+            "x": 16,
+            "y": 1118,
+            "w": 65,
+            "h": 48,
+            "r": 81,
+            "b": 1166
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,820,1180",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 8,
+        "dist": 16,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 1096,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 1164
+          },
+          {
+            "cmd": "slide",
+            "x": 379,
+            "y": 1008,
+            "w": 62,
+            "h": 62,
+            "r": 441,
+            "b": 1070
+          },
+          {
+            "cmd": "jump",
+            "x": 369,
+            "y": 1082,
+            "w": 82,
+            "h": 82,
+            "r": 451,
+            "b": 1164
+          },
+          {
+            "cmd": "lane-right",
+            "x": 734,
+            "y": 1096,
+            "w": 68,
+            "h": 68,
+            "r": 802,
+            "b": 1164
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 796,
+          "h": 58,
+          "r": 808,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 11,
+          "w": 674,
+          "h": 57,
+          "r": 748,
+          "b": 68
+        },
+        "hudBest": {
+          "x": 758,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 808,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 67.11,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 820,
+          "height": 1180
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 88.5,
+          "sd": 57.8,
+          "buckets": 71,
+          "nonBlack": 1,
+          "cw": 1640,
+          "ch": 2360
+        },
+        "play": {
+          "ok": true,
+          "mean": 75.4,
+          "sd": 49.5,
+          "buckets": 72,
+          "nonBlack": 1,
+          "cw": 1640,
+          "ch": 2360
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "ipad-1180x820-land",
+      "w": 1180,
+      "h": 820,
+      "dpr": 2,
+      "loadMs": 370,
+      "menu": {
+        "scroll": [
+          1180,
+          820
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 1180,
+          "h": 820,
+          "r": 1180,
+          "b": 820
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 932,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 984,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 992,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 1040,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 1048,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 1096,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 1104,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 1152,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 100,
+            "y": 595,
+            "w": 317,
+            "h": 149,
+            "r": 417,
+            "b": 744
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 431,
+            "y": 595,
+            "w": 317,
+            "h": 149,
+            "r": 749,
+            "b": 744
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 763,
+            "y": 595,
+            "w": 317,
+            "h": 149,
+            "r": 1080,
+            "b": 744
+          },
+          {
+            "n": "玩法",
+            "x": 28,
+            "y": 758,
+            "w": 65,
+            "h": 48,
+            "r": 93,
+            "b": 806
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,1180,820",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 8,
+        "dist": 16,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 736,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 804
+          },
+          {
+            "cmd": "slide",
+            "x": 559,
+            "y": 648,
+            "w": 62,
+            "h": 62,
+            "r": 621,
+            "b": 710
+          },
+          {
+            "cmd": "jump",
+            "x": 549,
+            "y": 722,
+            "w": 82,
+            "h": 82,
+            "r": 631,
+            "b": 804
+          },
+          {
+            "cmd": "lane-right",
+            "x": 1094,
+            "y": 736,
+            "w": 68,
+            "h": 68,
+            "r": 1162,
+            "b": 804
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 1156,
+          "h": 58,
+          "r": 1168,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 11,
+          "w": 1034,
+          "h": 57,
+          "r": 1108,
+          "b": 68
+        },
+        "hudBest": {
+          "x": 1118,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 1168,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 62.16,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 1180,
+          "height": 820
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 65.6,
+          "sd": 50.7,
+          "buckets": 76,
+          "nonBlack": 1,
+          "cw": 2360,
+          "ch": 1640
+        },
+        "play": {
+          "ok": true,
+          "mean": 97,
+          "sd": 53.3,
+          "buckets": 100,
+          "nonBlack": 1,
+          "cw": 2360,
+          "ch": 1640
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "ipad-pro11-834x1194",
+      "w": 834,
+      "h": 1194,
+      "dpr": 2,
+      "loadMs": 332,
+      "menu": {
+        "scroll": [
+          834,
+          1194
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 834,
+          "h": 1194,
+          "r": 834,
+          "b": 1194
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 598,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 650,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 658,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 706,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 714,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 762,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 770,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 818,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 137,
+            "y": 728,
+            "w": 560,
+            "h": 123,
+            "r": 697,
+            "b": 852
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 137,
+            "y": 862,
+            "w": 560,
+            "h": 123,
+            "r": 697,
+            "b": 985
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 137,
+            "y": 995,
+            "w": 560,
+            "h": 123,
+            "r": 697,
+            "b": 1118
+          },
+          {
+            "n": "玩法",
+            "x": 16,
+            "y": 1132,
+            "w": 65,
+            "h": 48,
+            "r": 81,
+            "b": 1180
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,834,1194",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 8,
+        "dist": 16,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 1110,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 1178
+          },
+          {
+            "cmd": "slide",
+            "x": 386,
+            "y": 1022,
+            "w": 62,
+            "h": 62,
+            "r": 448,
+            "b": 1084
+          },
+          {
+            "cmd": "jump",
+            "x": 376,
+            "y": 1096,
+            "w": 82,
+            "h": 82,
+            "r": 458,
+            "b": 1178
+          },
+          {
+            "cmd": "lane-right",
+            "x": 748,
+            "y": 1110,
+            "w": 68,
+            "h": 68,
+            "r": 816,
+            "b": 1178
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 810,
+          "h": 58,
+          "r": 822,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 11,
+          "w": 688,
+          "h": 57,
+          "r": 762,
+          "b": 68
+        },
+        "hudBest": {
+          "x": 772,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 822,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 67.11,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 834,
+          "height": 1194
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 88.3,
+          "sd": 57.8,
+          "buckets": 72,
+          "nonBlack": 1,
+          "cw": 1668,
+          "ch": 2388
+        },
+        "play": {
+          "ok": true,
+          "mean": 102.7,
+          "sd": 62.3,
+          "buckets": 63,
+          "nonBlack": 1,
+          "cw": 1668,
+          "ch": 2388
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "ipad-pro129-1024x1366",
+      "w": 1024,
+      "h": 1366,
+      "dpr": 2,
+      "loadMs": 385,
+      "menu": {
+        "scroll": [
+          1024,
+          1366
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 1024,
+          "h": 1366,
+          "r": 1024,
+          "b": 1366
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 788,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 840,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 848,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 896,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 904,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 952,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 960,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 1008,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 232,
+            "y": 900,
+            "w": 560,
+            "h": 123,
+            "r": 792,
+            "b": 1024
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 232,
+            "y": 1034,
+            "w": 560,
+            "h": 123,
+            "r": 792,
+            "b": 1157
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 232,
+            "y": 1167,
+            "w": 560,
+            "h": 123,
+            "r": 792,
+            "b": 1290
+          },
+          {
+            "n": "玩法",
+            "x": 16,
+            "y": 1304,
+            "w": 65,
+            "h": 48,
+            "r": 81,
+            "b": 1352
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,1024,1366",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 1282,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 1350
+          },
+          {
+            "cmd": "slide",
+            "x": 481,
+            "y": 1194,
+            "w": 62,
+            "h": 62,
+            "r": 543,
+            "b": 1256
+          },
+          {
+            "cmd": "jump",
+            "x": 471,
+            "y": 1268,
+            "w": 82,
+            "h": 82,
+            "r": 553,
+            "b": 1350
+          },
+          {
+            "cmd": "lane-right",
+            "x": 938,
+            "y": 1282,
+            "w": 68,
+            "h": 68,
+            "r": 1006,
+            "b": 1350
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 1000,
+          "h": 58,
+          "r": 1012,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 11,
+          "w": 878,
+          "h": 57,
+          "r": 952,
+          "b": 68
+        },
+        "hudBest": {
+          "x": 962,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 1012,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 67.11,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 1366
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 87.4,
+          "sd": 58.9,
+          "buckets": 79,
+          "nonBlack": 1,
+          "cw": 2048,
+          "ch": 2732
+        },
+        "play": {
+          "ok": true,
+          "mean": 93.3,
+          "sd": 52.2,
+          "buckets": 80,
+          "nonBlack": 1,
+          "cw": 2048,
+          "ch": 2732
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    },
+    {
+      "name": "ipad-pro129-land-1366x1024",
+      "w": 1366,
+      "h": 1024,
+      "dpr": 2,
+      "loadMs": 360,
+      "menu": {
+        "scroll": [
+          1366,
+          1024
+        ],
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 1366,
+          "h": 1024,
+          "r": 1366,
+          "b": 1024
+        },
+        "modes": 3,
+        "topbar": 4,
+        "ctrls": 8,
+        "ctrlRects": [
+          {
+            "n": "language",
+            "x": 1118,
+            "y": 15,
+            "w": 52,
+            "h": 48,
+            "r": 1170,
+            "b": 63
+          },
+          {
+            "n": "声音",
+            "x": 1178,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 1226,
+            "b": 63
+          },
+          {
+            "n": "全屏",
+            "x": 1234,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 1282,
+            "b": 63
+          },
+          {
+            "n": "settings",
+            "x": 1290,
+            "y": 15,
+            "w": 48,
+            "h": 48,
+            "r": 1338,
+            "b": 63
+          },
+          {
+            "n": "无尽疾跑最高分 0速度越跑越快，一路冲进霓虹尽头",
+            "x": 193,
+            "y": 799,
+            "w": 317,
+            "h": 149,
+            "r": 510,
+            "b": 948
+          },
+          {
+            "n": "每日挑战今日最佳 0每天同一个种子，所有人同一条",
+            "x": 524,
+            "y": 799,
+            "w": 317,
+            "h": 149,
+            "r": 842,
+            "b": 948
+          },
+          {
+            "n": "计时冲刺最高分 0限时狂飙，金币可以买时间60 ",
+            "x": 856,
+            "y": 799,
+            "w": 317,
+            "h": 149,
+            "r": 1173,
+            "b": 948
+          },
+          {
+            "n": "玩法",
+            "x": 28,
+            "y": 962,
+            "w": 65,
+            "h": 48,
+            "r": 93,
+            "b": 1010
+          }
+        ],
+        "small": [],
+        "outside": [],
+        "overlaps": [],
+        "vfit": "ok",
+        "vframe": "0,0,1366,1024",
+        "quality": "ultra",
+        "version": "0.4.0",
+        "bootGone": true
+      },
+      "play": {
+        "phase": "playing",
+        "score": 7,
+        "dist": 15,
+        "hudVisible": true,
+        "touchDisplay": "flex",
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 940,
+            "w": 68,
+            "h": 68,
+            "r": 86,
+            "b": 1008
+          },
+          {
+            "cmd": "slide",
+            "x": 652,
+            "y": 852,
+            "w": 62,
+            "h": 62,
+            "r": 714,
+            "b": 914
+          },
+          {
+            "cmd": "jump",
+            "x": 642,
+            "y": 926,
+            "w": 82,
+            "h": 82,
+            "r": 724,
+            "b": 1008
+          },
+          {
+            "cmd": "lane-right",
+            "x": 1280,
+            "y": 940,
+            "w": 68,
+            "h": 68,
+            "r": 1348,
+            "b": 1008
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48,
+          "r": 60,
+          "b": 63
+        },
+        "hudTop": {
+          "x": 12,
+          "y": 10,
+          "w": 1342,
+          "h": 58,
+          "r": 1354,
+          "b": 68
+        },
+        "hudScore": {
+          "x": 74,
+          "y": 11,
+          "w": 1220,
+          "h": 57,
+          "r": 1294,
+          "b": 68
+        },
+        "hudBest": {
+          "x": 1304,
+          "y": 10,
+          "w": 50,
+          "h": 58,
+          "r": 1354,
+          "b": 68
+        }
+      },
+      "frame": {
+        "ok": true,
+        "bad": 0,
+        "badCorners": [],
+        "fov": 62.16,
+        "safe": {
+          "x": 0,
+          "y": 0,
+          "width": 1366,
+          "height": 1024
+        }
+      },
+      "canvas": {
+        "menu": {
+          "ok": true,
+          "mean": 66.7,
+          "sd": 50.8,
+          "buckets": 78,
+          "nonBlack": 0.998,
+          "cw": 2732,
+          "ch": 2048
+        },
+        "play": {
+          "ok": true,
+          "mean": 96.5,
+          "sd": 53.8,
+          "buckets": 101,
+          "nonBlack": 1,
+          "cw": 2732,
+          "ch": 2048
+        }
+      },
+      "shell": {
+        "viewportMeta": true,
+        "themeColor": true,
+        "iosMeta": true,
+        "htmlLocked": true,
+        "appFixed": true,
+        "noSelect": true,
+        "touchNone": true,
+        "touchManip": true
+      },
+      "contextMenuBlocked": true,
+      "gestureBlocked": true,
+      "issues": []
+    }
+  ],
+  "safeAreas": [
+    {
+      "name": "safe-notch-390x844",
+      "w": 390,
+      "h": 844,
+      "insets": {
+        "top": 47,
+        "right": 0,
+        "bottom": 34,
+        "left": 0
+      },
+      "expected": {
+        "x": 0,
+        "y": 47,
+        "w": 390,
+        "h": 763
+      },
+      "menu": {
+        "safe": {
+          "top": 47,
+          "right": 0,
+          "bottom": 34,
+          "left": 0
+        },
+        "vframe": "0,47,390,763",
+        "vfit": "ok",
+        "total": 8,
+        "badCount": 0,
+        "badSample": []
+      },
+      "play": {
+        "safe": {
+          "top": 47,
+          "right": 0,
+          "bottom": 34,
+          "left": 0
+        },
+        "frameSafe": {
+          "x": 0,
+          "y": 47,
+          "w": 390,
+          "h": 763
+        },
+        "frameOk": true,
+        "vfit": "ok",
+        "total": 5,
+        "badCount": 0,
+        "badSample": [],
+        "phase": "playing"
+      },
+      "issues": []
+    },
+    {
+      "name": "safe-notch-844x390-land",
+      "w": 844,
+      "h": 390,
+      "insets": {
+        "top": 0,
+        "right": 47,
+        "bottom": 21,
+        "left": 47
+      },
+      "expected": {
+        "x": 47,
+        "y": 0,
+        "w": 750,
+        "h": 369
+      },
+      "menu": {
+        "safe": {
+          "top": 0,
+          "right": 47,
+          "bottom": 21,
+          "left": 47
+        },
+        "vframe": "47,0,750,369",
+        "vfit": "ok",
+        "total": 8,
+        "badCount": 0,
+        "badSample": []
+      },
+      "play": {
+        "safe": {
+          "top": 0,
+          "right": 47,
+          "bottom": 21,
+          "left": 47
+        },
+        "frameSafe": {
+          "x": 47,
+          "y": 0,
+          "w": 750,
+          "h": 369
+        },
+        "frameOk": true,
+        "vfit": "ok",
+        "total": 5,
+        "badCount": 0,
+        "badSample": [],
+        "phase": "playing"
+      },
+      "issues": []
+    },
+    {
+      "name": "safe-ipad-820x1180",
+      "w": 820,
+      "h": 1180,
+      "insets": {
+        "top": 24,
+        "right": 0,
+        "bottom": 20,
+        "left": 0
+      },
+      "expected": {
+        "x": 0,
+        "y": 24,
+        "w": 820,
+        "h": 1136
+      },
+      "menu": {
+        "safe": {
+          "top": 24,
+          "right": 0,
+          "bottom": 20,
+          "left": 0
+        },
+        "vframe": "0,24,820,1136",
+        "vfit": "ok",
+        "total": 8,
+        "badCount": 0,
+        "badSample": []
+      },
+      "play": {
+        "safe": {
+          "top": 24,
+          "right": 0,
+          "bottom": 20,
+          "left": 0
+        },
+        "frameSafe": {
+          "x": 0,
+          "y": 24,
+          "w": 820,
+          "h": 1136
+        },
+        "frameOk": true,
+        "vfit": "ok",
+        "total": 5,
+        "badCount": 0,
+        "badSample": [],
+        "phase": "playing"
+      },
+      "issues": []
+    }
+  ],
+  "probes": {
+    "vframe": {
+      "ok": true,
+      "viewports": 26,
+      "failed": [],
+      "sample": [
+        {
+          "name": "iphone-se-320x568",
+          "fov": 67.11,
+          "safe": {
+            "x": 0,
+            "y": 0,
+            "width": 320,
+            "height": 568
+          }
+        },
+        {
+          "name": "android-360x640",
+          "fov": 67.11,
+          "safe": {
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 640
+          }
+        },
+        {
+          "name": "iphone-15-390x844",
+          "fov": 67.11,
+          "safe": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          }
+        },
+        {
+          "name": "promax-430x932",
+          "fov": 67.11,
+          "safe": {
+            "x": 0,
+            "y": 0,
+            "width": 430,
+            "height": 932
+          }
+        },
+        {
+          "name": "fold-cover-344x882",
+          "fov": 77.3,
+          "safe": {
+            "x": 0,
+            "y": 0,
+            "width": 344,
+            "height": 882
+          }
+        },
+        {
+          "name": "fold-inner-673x841",
+          "fov": 62.16,
+          "safe": {
+            "x": 0,
+            "y": 0,
+            "width": 673,
+            "height": 841
+          }
+        }
+      ]
+    },
+    "quality": {
+      "ok": true,
+      "ultra": {
+        "phase": "menu",
+        "score": 0,
+        "sheet": false,
+        "fullscreen": false,
+        "standalone": false,
+        "fps": 120,
+        "quality": "ultra",
+        "dpr": 2,
+        "flags": {
+          "ssao": true,
+          "bloom": true,
+          "smaa": true
+        },
+        "postfx": true,
+        "calls": 83,
+        "triangles": 75666,
+        "points": 360,
+        "datasetQuality": "ultra",
+        "vfit": "ok",
+        "vframe": "0,0,390,844",
+        "datasetFullscreen": null,
+        "datasetStandalone": "0",
+        "audio": {
+          "unlocked": false,
+          "muted": false,
+          "music": "bgm-menu",
+          "decoded": 0,
+          "stats": {
+            "decodeOk": 0,
+            "decodeFail": 0,
+            "cuesPlayed": 0,
+            "cuesSynth": 0,
+            "musicStarts": 0
+          }
+        }
+      },
+      "high": {
+        "phase": "menu",
+        "score": 0,
+        "sheet": false,
+        "fullscreen": false,
+        "standalone": false,
+        "fps": 120,
+        "quality": "high",
+        "dpr": 1.5,
+        "flags": {
+          "ssao": false,
+          "bloom": true,
+          "smaa": true
+        },
+        "postfx": true,
+        "calls": 82,
+        "triangles": 75665,
+        "points": 200,
+        "datasetQuality": "high",
+        "vfit": "ok",
+        "vframe": "0,0,390,844",
+        "datasetFullscreen": null,
+        "datasetStandalone": "0",
+        "audio": {
+          "unlocked": false,
+          "muted": false,
+          "music": "bgm-menu",
+          "decoded": 0,
+          "stats": {
+            "decodeOk": 0,
+            "decodeFail": 0,
+            "cuesPlayed": 0,
+            "cuesSynth": 0,
+            "musicStarts": 0
+          }
+        }
+      },
+      "smooth": {
+        "phase": "menu",
+        "score": 0,
+        "sheet": false,
+        "fullscreen": false,
+        "standalone": false,
+        "fps": 120,
+        "quality": "smooth",
+        "dpr": 1,
+        "flags": {
+          "ssao": false,
+          "bloom": false,
+          "smaa": false
+        },
+        "postfx": false,
+        "calls": 55,
+        "triangles": 49500,
+        "points": 96,
+        "datasetQuality": "smooth",
+        "vfit": "ok",
+        "vframe": "0,0,390,844",
+        "datasetFullscreen": null,
+        "datasetStandalone": "0",
+        "audio": {
+          "unlocked": false,
+          "muted": false,
+          "music": "bgm-menu",
+          "decoded": 0,
+          "stats": {
+            "decodeOk": 0,
+            "decodeFail": 0,
+            "cuesPlayed": 0,
+            "cuesSynth": 0,
+            "musicStarts": 0
+          }
+        }
+      },
+      "smoothPlay": {
+        "phase": "playing",
+        "score": 8,
+        "sheet": false,
+        "fullscreen": false,
+        "standalone": false,
+        "fps": 120,
+        "quality": "smooth",
+        "dpr": 1,
+        "flags": {
+          "ssao": false,
+          "bloom": false,
+          "smaa": false
+        },
+        "postfx": false,
+        "calls": 55,
+        "triangles": 47920,
+        "points": 96,
+        "datasetQuality": "smooth",
+        "vfit": "ok",
+        "vframe": "0,0,390,844",
+        "datasetFullscreen": null,
+        "datasetStandalone": "0",
+        "audio": {
+          "unlocked": true,
+          "muted": false,
+          "music": "bgm-lane-2",
+          "decoded": 26,
+          "stats": {
+            "decodeOk": 26,
+            "decodeFail": 0,
+            "cuesPlayed": 0,
+            "cuesSynth": 0,
+            "musicStarts": 1
+          }
+        }
+      },
+      "back": {
+        "phase": "menu",
+        "score": 0,
+        "sheet": false,
+        "fullscreen": false,
+        "standalone": false,
+        "fps": 120,
+        "quality": "ultra",
+        "dpr": 2,
+        "flags": {
+          "ssao": true,
+          "bloom": true,
+          "smaa": true
+        },
+        "postfx": true,
+        "calls": 83,
+        "triangles": 75666,
+        "points": 360,
+        "datasetQuality": "ultra",
+        "vfit": "ok",
+        "vframe": "0,0,390,844",
+        "datasetFullscreen": null,
+        "datasetStandalone": "0",
+        "audio": {
+          "unlocked": true,
+          "muted": false,
+          "music": "bgm-menu",
+          "decoded": 26,
+          "stats": {
+            "decodeOk": 26,
+            "decodeFail": 0,
+            "cuesPlayed": 0,
+            "cuesSynth": 0,
+            "musicStarts": 2
+          }
+        }
+      },
+      "issues": []
+    },
+    "contextlost": {
+      "ok": true,
+      "lost": {
+        "ok": true,
+        "renderer": null
+      },
+      "during": {
+        "phase": "paused",
+        "info": {
+          "geometries": 64,
+          "textures": 26,
+          "programs": 24,
+          "contextLost": true,
+          "disposed": false
+        },
+        "pauseVisible": true
+      },
+      "restored": {
+        "phase": "paused",
+        "info": {
+          "geometries": 0,
+          "textures": 2,
+          "programs": 0,
+          "contextLost": false,
+          "disposed": false
+        },
+        "stats": {
+          "quality": "ultra",
+          "width": 390,
+          "height": 844,
+          "dpr": 2,
+          "postfx": true,
+          "postfxState": {
+            "active": true,
+            "flags": {
+              "ssao": true,
+              "bloom": true,
+              "smaa": true
+            },
+            "passes": 5,
+            "bloom": {
+              "strength": 0.2,
+              "radius": 0.4,
+              "threshold": 1.6
+            }
+          },
+          "calls": 80,
+          "triangles": 69386,
+          "points": 360,
+          "geometries": 64,
+          "textures": 26,
+          "programs": 24,
+          "frameMs": 0.5,
+          "tracked": {
+            "geometry": 91,
+            "material": 69,
+            "texture": 2,
+            "renderTarget": 1,
+            "total": 163
+          },
+          "contextLost": false
+        }
+      },
+      "afterPhase": "playing",
+      "score": {
+        "before": 6,
+        "after": 15
+      },
+      "excDelta": 0,
+      "issues": []
+    },
+    "dispose": {
+      "ok": true,
+      "loops": 20,
+      "loopMs": 6330,
+      "warmups": [
+        54,
+        54,
+        67,
+        77,
+        77,
+        77
+      ],
+      "base": {
+        "geometries": 77,
+        "textures": 26,
+        "programs": 24,
+        "contextLost": false,
+        "disposed": false
+      },
+      "samples": [
+        {
+          "i": 1,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 2,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 3,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 4,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 5,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 6,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 7,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 8,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 9,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 10,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 11,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 12,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 13,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 14,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 15,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 16,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 17,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 18,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 19,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        },
+        {
+          "i": 20,
+          "g": 77,
+          "t": 26,
+          "p": 24
+        }
+      ],
+      "baseGeoN": 88,
+      "loop1GeoN": 88,
+      "newGeos": [],
+      "end": {
+        "geometries": 77,
+        "textures": 26,
+        "programs": 24,
+        "contextLost": false,
+        "disposed": false
+      },
+      "menuTriangles": 75666,
+      "replayPhase": "playing",
+      "replayScore": 6,
+      "excDelta": 0,
+      "issues": []
+    },
+    "first-frame": {
+      "ok": true,
+      "loadMs": 189,
+      "bootObs": {
+        "hasBoot": true,
+        "brand": "LANE DASH",
+        "sub": "车道疾跑 · v0.4.0",
+        "icon": true,
+        "bar": true,
+        "styled": true,
+        "atMs": 67
+      },
+      "bootGone": true,
+      "firstFrame": {
+        "ok": true,
+        "mean": 76.4,
+        "sd": 45.3,
+        "buckets": 77,
+        "nonBlack": 1,
+        "cw": 780,
+        "ch": 1688
+      },
+      "stats": {
+        "quality": "ultra",
+        "dpr": 2,
+        "calls": 83,
+        "triangles": 75666,
+        "points": 360,
+        "programs": 24,
+        "textures": 26
+      },
+      "issues": []
+    }
+  },
+  "appFeel": [
+    {
+      "id": "01-manifest",
+      "name": "manifest 字段齐全 + 快捷方式可直达",
+      "ok": true,
+      "detail": "icons=4 shortcuts=2 192/512/maskable/180 齐"
+    },
+    {
+      "id": "02-standalone",
+      "name": "display-mode: standalone 检测（PWA 启动无地址栏）",
+      "ok": true,
+      "detail": "standalone=1 in PWA mode (matchMedia shim), 0 in browser tab"
+    },
+    {
+      "id": "03-fullscreen",
+      "name": "全屏按钮接线（进入/退出与 dataset 同步）",
+      "ok": true,
+      "detail": "entered=true afterExit=false（无头环境 requestFullscreen 行为以实测为准）"
+    },
+    {
+      "id": "04-no-scroll",
+      "name": "全屏后不可滚动（23 视口菜单 + 游玩）",
+      "ok": true,
+      "detail": "23/23 scrollW/H ≤ viewport"
+    },
+    {
+      "id": "05-no-zoom-no-select",
+      "name": "禁双击缩放 / 长按选中 / 右键菜单 / 双指手势",
+      "ok": true,
+      "detail": "viewport-fit=cover + user-scalable=no + user-select:none + touch-action + contextmenu/gesturestart prevented"
+    },
+    {
+      "id": "06-safe-area",
+      "name": "安全区（刘海/圆角/手势条/横屏双耳）HUD 与控件内缩 + FrameBox 内缩",
+      "ok": true,
+      "detail": "3/3 profiles ok"
+    },
+    {
+      "id": "07-back-pause",
+      "name": "返回键/返回手势：游玩中 → 暂停，再按 → 继续，不离开页面",
+      "ok": true,
+      "detail": "history 40→40, phase playing→paused→playing"
+    },
+    {
+      "id": "08-visibility-pause",
+      "name": "切后台/切标签自动暂停且时间冻结，回前台不自动续玩",
+      "ok": true,
+      "detail": "score 5 冻结 5→5, 手动 resume 后续玩"
+    },
+    {
+      "id": "09-wakelock-haptics",
+      "name": "游玩时申请屏幕常亮(Wake Lock)、暂停释放；震动随设置开关",
+      "ok": true,
+      "detail": "wakeLock req=2 rel=1; haptic log 1→2（关震动后保持 2）"
+    },
+    {
+      "id": "10-offline-pwa",
+      "name": "SW 预缓存 + 断网 reload 仍可启动 3D 场景（更强：关服务器实测见 smoke:lane-runner:pwa）",
+      "ok": true,
+      "detail": "offlineReload=231ms tris=75666 controller=true"
+    },
+    {
+      "id": "11-touch-targets",
+      "name": "可点击控件 ≥48px 且在视口内（菜单 / 游玩触控键 / HUD 暂停 / 设置抽屉）",
+      "ok": true,
+      "detail": "23 视口菜单 + 游玩，5 视口设置抽屉（23/23/23/23/23 控件）"
+    },
+    {
+      "id": "12-splash-load",
+      "name": "启动屏（品牌 + 图标 + 进度条）首绘即现、就绪后移除、首屏 ≤3.0s",
+      "ok": true,
+      "detail": "bootAt=67ms load=189ms bootGone=true"
+    },
+    {
+      "id": "13-reduced-motion",
+      "name": "prefers-reduced-motion: reduce 生效且仍可正常游玩",
+      "ok": true,
+      "detail": "reducedMotion=true, score=7"
+    },
+    {
+      "id": "14-fullscreen-run-e2e",
+      "name": "全屏一局 e2e：全屏 → 模式卡 → 游玩 → 暂停/继续 → 结算 → 再来一局 → 主菜单",
+      "ok": true,
+      "detail": "fullscreen=true score=8 steps=fullscreen→mode-card→pause→resume→result→again→to-menu",
+      "steps": [
+        {
+          "step": "fullscreen",
+          "clicked": true,
+          "fullscreen": true,
+          "element": {
+            "el": "app",
+            "w": 390,
+            "h": 844,
+            "vw": 390,
+            "vh": 844
+          }
+        },
+        {
+          "step": "mode-card",
+          "clicked": true,
+          "phase": "starting"
+        },
+        {
+          "step": "pause",
+          "btn": {
+            "w": 48,
+            "h": 48,
+            "disabled": false
+          },
+          "clicked": true,
+          "phase": "paused",
+          "pauseVisible": true
+        },
+        {
+          "step": "resume",
+          "clicked": true,
+          "phase": "playing"
+        },
+        {
+          "step": "result",
+          "phase": "result",
+          "resultVisible": true
+        },
+        {
+          "step": "again",
+          "clicked": true,
+          "phase": "playing"
+        },
+        {
+          "step": "to-menu",
+          "phase": "menu"
+        }
+      ]
+    }
+  ],
+  "errors": {
+    "exceptions": [],
+    "consoleErrors": [],
+    "consoleErrorsAllowed": []
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "4a13a1e6-56f0-4f1b-b1bb-2b0fbc1e37c7",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9351,
+  "promptText": "可平铺无缝黑曜石岩壁纹理，深黑色玻璃质火山岩裂纹，裂纹深处透出暗红与橙黄熔岩微光，炽热火星点缀，均匀受光，粗糙与玻璃质感并存，PBR 基色贴图，正方形，无文字，无边框。",
+  "overrides": {
+    "5": {
+      "text": "可平铺无缝黑曜石岩壁纹理，深黑色玻璃质火山岩裂纹，裂纹深处透出暗红与橙黄熔岩微光，炽热火星点缀，均匀受光，粗糙与玻璃质感并存，PBR 基色贴图，正方形，无文字，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 9351
+    },
+    "10": {
+      "filename_prefix": "games3d/idlemine/wall-lava"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "wall-lava_00001_.png",
+    "subfolder": "games3d\\idlemine",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\textures\\tex-idlemine-wall-lava.png",
+  "bytes": 1932469,
+  "queueWaitAndRunMs": 4109,
+  "polls": 5,
+  "totalMs": 4158,
+  "wallMs": 4223,
+  "statsFile": null
+}

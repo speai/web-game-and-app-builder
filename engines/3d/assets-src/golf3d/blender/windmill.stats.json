@@ -1,0 +1,105 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\blender\\windmill.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\models\\windmill.glb",
+  "bytes": 73504,
+  "elapsedMs": 541.5,
+  "scene": "Scene",
+  "objectCount": 9,
+  "objectsByType": {
+    "MESH": 9
+  },
+  "meshes": [
+    {
+      "name": "WindmillBase",
+      "vertices": 144,
+      "triangles": 284,
+      "materials": [
+        "GolfRail"
+      ]
+    },
+    {
+      "name": "WindmillShaft",
+      "vertices": 108,
+      "triangles": 212,
+      "materials": [
+        "GolfRail"
+      ]
+    },
+    {
+      "name": "WindmillCollar",
+      "vertices": 144,
+      "triangles": 284,
+      "materials": [
+        "GolfRailCap"
+      ]
+    },
+    {
+      "name": "WindmillRing",
+      "vertices": 192,
+      "triangles": 384,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "WindmillCap",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GolfRailCap"
+      ]
+    },
+    {
+      "name": "WindmillRotor",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRailCap"
+      ]
+    },
+    {
+      "name": "RotorStripeA",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRail"
+      ]
+    },
+    {
+      "name": "RotorStripeB",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRail"
+      ]
+    },
+    {
+      "name": "RotorHub",
+      "vertices": 144,
+      "triangles": 284,
+      "materials": [
+        "GolfAccent"
+      ]
+    }
+  ],
+  "totalVertices": 1046,
+  "totalTriangles": 2060,
+  "materials": [
+    "GolfAccent",
+    "GolfGlow",
+    "GolfRail",
+    "GolfRailCap"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

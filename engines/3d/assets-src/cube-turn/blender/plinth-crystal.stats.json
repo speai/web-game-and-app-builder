@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\cube-turn\\blender\\plinth-crystal.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\cube-turn\\public\\assets\\models\\plinth-crystal.glb",
+  "bytes": 383516,
+  "elapsedMs": 354.5,
+  "scene": "ct_plinth-crystal",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "PlinthCrystalMesh",
+      "vertices": 720,
+      "triangles": 1360,
+      "materials": [
+        "IceDeep",
+        "CrystalFacet",
+        "IceBright"
+      ]
+    }
+  ],
+  "totalVertices": 720,
+  "totalTriangles": 1360,
+  "materials": [
+    "CrystalFacet",
+    "IceBright",
+    "IceDeep"
+  ],
+  "images": [
+    "tex-cube-crystal-normal.jpg",
+    "tex-cube-crystal.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

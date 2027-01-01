@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\workflows\\z-image-td3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "99ce508b-dfdb-4a66-a4d2-bc7879e95d9e",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6122,
+  "promptText": "横屏宽幅手机游戏主视觉插画：云海之上三座奇幻微缩沙盘浮岛横向铺开——左侧阳光翠绿草原浮岛配蓝水晶箭塔与石板路，中央冰封雪原浮岛配冰晶塔，右侧熔岩火山浮岛配烈焰炮台与黑曜石路；圆滚滚的卡通史莱姆、举盾卫士、飞行小精灵与远古石泰坦沿路进攻，魔法飞弹与闪电划出弧线；广角电影级构图，3D 卡通渲染，体积光，高细节，史诗塔防氛围，无文字。",
+  "overrides": {
+    "5": {
+      "text": "横屏宽幅手机游戏主视觉插画：云海之上三座奇幻微缩沙盘浮岛横向铺开——左侧阳光翠绿草原浮岛配蓝水晶箭塔与石板路，中央冰封雪原浮岛配冰晶塔，右侧熔岩火山浮岛配烈焰炮台与黑曜石路；圆滚滚的卡通史莱姆、举盾卫士、飞行小精灵与远古石泰坦沿路进攻，魔法飞弹与闪电划出弧线；广角电影级构图，3D 卡通渲染，体积光，高细节，史诗塔防氛围，无文字。"
+    },
+    "7": {
+      "width": 1664,
+      "height": 768
+    },
+    "8": {
+      "seed": 6122
+    },
+    "10": {
+      "filename_prefix": "games3d/td3d/splash-landscape"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-landscape_00001_.png",
+    "subfolder": "games3d\\td3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\comfy\\selected\\splash-landscape.png",
+  "bytes": 1813787,
+  "queueWaitAndRunMs": 5099,
+  "polls": 6,
+  "totalMs": 5156,
+  "wallMs": 5217,
+  "statsFile": null
+}

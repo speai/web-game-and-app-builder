@@ -1,0 +1,244 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\blender\\enemy-shield.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\models\\enemy-shield.glb",
+  "bytes": 161248,
+  "elapsedMs": 404.2,
+  "scene": "Scene",
+  "objectCount": 27,
+  "objectsByType": {
+    "MESH": 26,
+    "EMPTY": 1
+  },
+  "meshes": [
+    {
+      "name": "Shield_Body",
+      "vertices": 114,
+      "triangles": 224,
+      "materials": [
+        "ShieldSteelDark"
+      ]
+    },
+    {
+      "name": "Shield_Shell",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "ShieldSteel"
+      ]
+    },
+    {
+      "name": "Shield_ShellBand0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShieldGold"
+      ]
+    },
+    {
+      "name": "Shield_ShellBand1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShieldGold"
+      ]
+    },
+    {
+      "name": "Shield_ShellBand2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShieldGold"
+      ]
+    },
+    {
+      "name": "Shield_Helm",
+      "vertices": 114,
+      "triangles": 224,
+      "materials": [
+        "ShieldSteel"
+      ]
+    },
+    {
+      "name": "Shield_HelmRidge",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShieldGold"
+      ]
+    },
+    {
+      "name": "Shield_Plume0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "ShieldPlume"
+      ]
+    },
+    {
+      "name": "Shield_Plume1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "ShieldPlume"
+      ]
+    },
+    {
+      "name": "Shield_Plume2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "ShieldPlume"
+      ]
+    },
+    {
+      "name": "Shield_eyeW0",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "ShieldSteelDark"
+      ]
+    },
+    {
+      "name": "Shield_eyeP0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "ShieldEyeGlint"
+      ]
+    },
+    {
+      "name": "Shield_eyeG0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "ShieldEyeGlint"
+      ]
+    },
+    {
+      "name": "Shield_eyeW1",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "ShieldSteelDark"
+      ]
+    },
+    {
+      "name": "Shield_eyeP1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "ShieldEyeGlint"
+      ]
+    },
+    {
+      "name": "Shield_eyeG1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "ShieldEyeGlint"
+      ]
+    },
+    {
+      "name": "Shield_ShieldFace",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShieldSteel"
+      ]
+    },
+    {
+      "name": "Shield_ShieldBoss",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShieldGold"
+      ]
+    },
+    {
+      "name": "Shield_ShieldCrossV",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShieldGold"
+      ]
+    },
+    {
+      "name": "Shield_ShieldCrossH",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShieldGold"
+      ]
+    },
+    {
+      "name": "Shield_ShieldTrimT",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShieldSteelDark"
+      ]
+    },
+    {
+      "name": "Shield_Sword",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShieldSteel"
+      ]
+    },
+    {
+      "name": "Shield_SwordHilt",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShieldGold"
+      ]
+    },
+    {
+      "name": "Shield_Foot0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShieldSteelDark"
+      ]
+    },
+    {
+      "name": "Shield_Foot1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShieldSteelDark"
+      ]
+    },
+    {
+      "name": "Shield_Cape",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "ShieldCloth"
+      ]
+    }
+  ],
+  "totalVertices": 1544,
+  "totalTriangles": 2984,
+  "materials": [
+    "ShieldCloth",
+    "ShieldEyeGlint",
+    "ShieldGold",
+    "ShieldPlume",
+    "ShieldSteel",
+    "ShieldSteelDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

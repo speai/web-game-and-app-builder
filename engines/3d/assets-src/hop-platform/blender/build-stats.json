@@ -1,0 +1,215 @@
+{
+  "ok": true,
+  "blender": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+  "models": [
+    {
+      "name": "player",
+      "glb": "apps/hop-platform/public/assets/models/player.glb",
+      "bytes": 429712,
+      "triangles": 8252,
+      "vertices": 4186,
+      "objects": 2,
+      "materials": [
+        "PlayerCheek",
+        "PlayerCream",
+        "PlayerEye",
+        "PlayerGlow",
+        "PlayerGold",
+        "PlayerScarf",
+        "PlayerSkin",
+        "PlayerSuit",
+        "PlayerSuitDeep",
+        "PlayerWhite"
+      ],
+      "nodes": [
+        "armL",
+        "armR",
+        "earL",
+        "earR",
+        "head",
+        "body",
+        "legL",
+        "legR",
+        "root",
+        "BodyMesh",
+        "Rig"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "platform-garden",
+      "glb": "apps/hop-platform/public/assets/models/platform-garden.glb",
+      "bytes": 678320,
+      "triangles": 4494,
+      "vertices": 2288,
+      "objects": 1,
+      "materials": [
+        "DeckGarden",
+        "PlatformBloom",
+        "PlatformMoss",
+        "PlatformPollen",
+        "PlatformStone"
+      ],
+      "nodes": [
+        "PlatformMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "platform-cloud",
+      "glb": "apps/hop-platform/public/assets/models/platform-cloud.glb",
+      "bytes": 293136,
+      "triangles": 2122,
+      "vertices": 1086,
+      "objects": 1,
+      "materials": [
+        "DeckCloud",
+        "PlatformAura",
+        "PlatformCloud",
+        "PlatformCrystal",
+        "PlatformMarble"
+      ],
+      "nodes": [
+        "PlatformMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "platform-night",
+      "glb": "apps/hop-platform/public/assets/models/platform-night.glb",
+      "bytes": 456116,
+      "triangles": 1594,
+      "vertices": 824,
+      "objects": 1,
+      "materials": [
+        "DeckNight",
+        "PlatformGold",
+        "PlatformNebula",
+        "PlatformObsidian",
+        "PlatformStarGlow"
+      ],
+      "nodes": [
+        "PlatformMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "spring",
+      "glb": "apps/hop-platform/public/assets/models/spring.glb",
+      "bytes": 57808,
+      "triangles": 2032,
+      "vertices": 1020,
+      "objects": 1,
+      "materials": [
+        "SpringBase",
+        "SpringCoil",
+        "SpringPad",
+        "SpringRim"
+      ],
+      "nodes": [
+        "SpringMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "star",
+      "glb": "apps/hop-platform/public/assets/models/star.glb",
+      "bytes": 17208,
+      "triangles": 456,
+      "vertices": 232,
+      "objects": 1,
+      "materials": [
+        "PickupStarCore",
+        "PickupStarGold",
+        "PickupStarHalo"
+      ],
+      "nodes": [
+        "StarMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "goal",
+      "glb": "apps/hop-platform/public/assets/models/goal.glb",
+      "bytes": 130724,
+      "triangles": 4364,
+      "vertices": 2214,
+      "objects": 1,
+      "materials": [
+        "GoalGlow",
+        "GoalGold",
+        "GoalPearl",
+        "GoalViolet"
+      ],
+      "nodes": [
+        "GoalMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "env-garden",
+      "glb": "apps/hop-platform/public/assets/models/env-garden.glb",
+      "bytes": 244756,
+      "triangles": 8052,
+      "vertices": 4144,
+      "objects": 1,
+      "materials": [
+        "EnvBloom",
+        "EnvIslandGrass",
+        "EnvIslandRock",
+        "EnvSun",
+        "EnvTreeLeaf",
+        "EnvTreeLeafLight",
+        "EnvTreeTrunk",
+        "EnvWater"
+      ],
+      "nodes": [
+        "EnvMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "env-cloud",
+      "glb": "apps/hop-platform/public/assets/models/env-cloud.glb",
+      "bytes": 155932,
+      "triangles": 4116,
+      "vertices": 2192,
+      "objects": 1,
+      "materials": [
+        "EnvBalloon",
+        "EnvCloud",
+        "EnvCloudCrystal",
+        "EnvCloudGold",
+        "EnvCloudShade",
+        "EnvMarble",
+        "EnvRainbow"
+      ],
+      "nodes": [
+        "EnvMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "env-night",
+      "glb": "apps/hop-platform/public/assets/models/env-night.glb",
+      "bytes": 336496,
+      "triangles": 6812,
+      "vertices": 3570,
+      "objects": 1,
+      "materials": [
+        "EnvAuroraCyan",
+        "EnvAuroraPink",
+        "EnvMoon",
+        "EnvNightEdge",
+        "EnvNightGold",
+        "EnvNightStone",
+        "EnvStarWhite"
+      ],
+      "nodes": [
+        "EnvMesh"
+      ],
+      "exportMs": null
+    }
+  ],
+  "builtAt": "2026-12-29T00:42:21.372Z"
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#123c52" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="小岛沙盘（Tiny Isle 3D）— 旗舰级 3D 小岛沙盘：24 件原创模型（建筑 / 植被 / 装饰）自由摆放，昼夜自动流转，晴朗 / 细雨 / 飘雪 / 薄雾四种天气，12 个每日主题挑战、移轴景深拍照与分享码，支持全屏与离线安装。" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="小岛沙盘" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>小岛沙盘 · Tiny Isle 3D</title>
+    <script src="/game-config.js"></script>
+    <style>
+      html, body { margin: 0; height: 100%; background: #123c52; color: #fff8ec; overflow: hidden; overscroll-behavior: none; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; font-family: 'PingFang SC', 'HarmonyOS Sans SC', 'Noto Sans SC', 'Microsoft YaHei UI', system-ui, -apple-system, sans-serif; }
+      #boot { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: #123c52 center / cover no-repeat; background-image: url('./assets/ui/splash-landscape.webp'); transition: opacity 0.45s ease, visibility 0.45s ease; }
+      @media (orientation: portrait) { #boot { background-image: url('./assets/ui/splash-portrait.webp'); } }
+      #boot::before { content: ''; position: absolute; inset: 0; background: radial-gradient(90% 60% at 50% 55%, rgba(18, 60, 82, 0.04) 0%, rgba(8, 30, 44, 0.74) 100%); }
+      #boot.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
+      #boot .boot-card { position: relative; display: grid; justify-items: center; gap: 14px; width: min(78vw, 340px); text-align: center; }
+      #boot .boot-icon { width: 92px; height: 92px; border-radius: 24px; box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.14); }
+      #boot .boot-brand { font-size: 30px; font-weight: 900; letter-spacing: 0.1em; color: #fff8ec; text-shadow: 0 0 24px rgba(255, 168, 110, 0.75); }
+      #boot .boot-sub { font-size: 14px; letter-spacing: 0.2em; color: rgba(255, 244, 226, 0.92); }
+      #boot .boot-bar { width: 100%; height: 6px; border-radius: 999px; background: rgba(255, 255, 255, 0.18); overflow: hidden; }
+      #boot .boot-bar > span { display: block; width: 0%; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #ff8a5c, #ffe08a 55%, #34d6c0); transition: width 0.18s ease; }
+      #boot .boot-status { font-size: 13px; color: rgba(255, 244, 226, 0.92); min-height: 1.4em; }
+    </style>
+  </head>
+  <body>
+    <div id="app" class="game-root" data-phase="boot">
+      <canvas id="gl" class="game-canvas" aria-label="小岛沙盘 3D 画面"></canvas>
+      <div id="stage" class="hp-stage" data-scheme="both"></div>
+      <div id="ui" class="hp-ui"></div>
+    </div>
+
+    <div id="boot" role="status" aria-live="polite">
+      <div class="boot-card">
+        <img class="boot-icon" src="./icons/icon-192.png" alt="" width="92" height="92" />
+        <div class="boot-brand">TINY ISLE 3D</div>
+        <div class="boot-sub">小岛沙盘 · v1.1.0</div>
+        <div class="boot-bar"><span id="boot-bar"></span></div>
+        <div class="boot-status" id="boot-status">正在吹起海风，唤醒小岛…</div>
+      </div>
+    </div>
+
+    <noscript>需要启用 JavaScript 才能运行「小岛沙盘」。</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

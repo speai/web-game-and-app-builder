@@ -1,0 +1,114 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\cabinet-round.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\cabinet-round.glb",
+  "bytes": 50784,
+  "elapsedMs": 360.0,
+  "scene": "Scene",
+  "objectCount": 10,
+  "objectsByType": {
+    "MESH": 10
+  },
+  "meshes": [
+    {
+      "name": "Body",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "Top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "DoorDisc",
+      "vertices": 144,
+      "triangles": 284,
+      "materials": [
+        "Fabric"
+      ]
+    },
+    {
+      "name": "DoorKnob",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "LegF-1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "LegB-1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "LegF1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "LegB1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Vase",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "BookClay"
+      ]
+    },
+    {
+      "name": "VaseNeck",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "BookClay"
+      ]
+    }
+  ],
+  "totalVertices": 558,
+  "totalTriangles": 1076,
+  "materials": [
+    "BookClay",
+    "Fabric",
+    "Metal",
+    "Palette",
+    "Wood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

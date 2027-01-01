@@ -1,0 +1,112 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\blender\\rack.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\pool3d\\public\\assets\\models\\rack.glb",
+  "bytes": 64672,
+  "elapsedMs": 360.6,
+  "scene": "Scene",
+  "objectCount": 10,
+  "objectsByType": {
+    "MESH": 10
+  },
+  "meshes": [
+    {
+      "name": "RackBack",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "PoolRackWood"
+      ]
+    },
+    {
+      "name": "RackSide-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "PoolRackWood"
+      ]
+    },
+    {
+      "name": "RackSide1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "PoolRackWood"
+      ]
+    },
+    {
+      "name": "RackCorner0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "PoolBrass"
+      ]
+    },
+    {
+      "name": "RackCornerStud0",
+      "vertices": 74,
+      "triangles": 144,
+      "materials": [
+        "PoolBrass"
+      ]
+    },
+    {
+      "name": "RackCorner1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "PoolBrass"
+      ]
+    },
+    {
+      "name": "RackCornerStud1",
+      "vertices": 74,
+      "triangles": 144,
+      "materials": [
+        "PoolBrass"
+      ]
+    },
+    {
+      "name": "RackCorner2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "PoolBrass"
+      ]
+    },
+    {
+      "name": "RackCornerStud2",
+      "vertices": 74,
+      "triangles": 144,
+      "materials": [
+        "PoolBrass"
+      ]
+    },
+    {
+      "name": "RackPadBack",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "PoolRubber"
+      ]
+    }
+  ],
+  "totalVertices": 566,
+  "totalTriangles": 1092,
+  "materials": [
+    "PoolBrass",
+    "PoolRackWood",
+    "PoolRubber"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

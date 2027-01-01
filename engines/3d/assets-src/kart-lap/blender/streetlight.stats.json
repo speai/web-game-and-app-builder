@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\blender\\streetlight.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\models\\streetlight.glb",
+  "bytes": 8564,
+  "elapsedMs": 357.9,
+  "scene": "Scene",
+  "objectCount": 4,
+  "objectsByType": {
+    "MESH": 4
+  },
+  "meshes": [
+    {
+      "name": "Pole",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "MetalDark"
+      ]
+    },
+    {
+      "name": "Arm",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "MetalDark"
+      ]
+    },
+    {
+      "name": "Lamp",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "Glow"
+      ]
+    },
+    {
+      "name": "Base",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Dark"
+      ]
+    }
+  ],
+  "totalVertices": 56,
+  "totalTriangles": 96,
+  "materials": [
+    "Dark",
+    "Glow",
+    "MetalDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\hero.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\hero.glb",
+  "bytes": 246836,
+  "elapsedMs": 437.1,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "hero",
+      "vertices": 1988,
+      "triangles": 3848,
+      "materials": [
+        "R_ClothBlue",
+        "R_Steel",
+        "R_Leather",
+        "R_Gold",
+        "R_Black",
+        "R_GlowCyan",
+        "R_ClothRed"
+      ]
+    }
+  ],
+  "totalVertices": 1988,
+  "totalTriangles": 3848,
+  "materials": [
+    "R_Black",
+    "R_ClothBlue",
+    "R_ClothRed",
+    "R_GlowCyan",
+    "R_Gold",
+    "R_Leather",
+    "R_Steel"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

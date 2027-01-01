@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "615b32fa-b151-4971-b61b-8f203e680088",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9271,
+  "promptText": "宽幅赛博朋克赛车赛事横幅平面设计：深蓝底色，青色与品红色霓虹发光几何线条，斜向速度条纹和圆形光晕徽章，左右黑白方格旗，扁平矢量插画风格，高对比度，无任何文字无字母无数字，正面平视。",
+  "overrides": {
+    "5": {
+      "text": "宽幅赛博朋克赛车赛事横幅平面设计：深蓝底色，青色与品红色霓虹发光几何线条，斜向速度条纹和圆形光晕徽章，左右黑白方格旗，扁平矢量插画风格，高对比度，无任何文字无字母无数字，正面平视。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 512
+    },
+    "8": {
+      "seed": 9271
+    },
+    "10": {
+      "filename_prefix": "games3d/kartlap/banner-neon"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "banner-neon_00001_.png",
+    "subfolder": "games3d\\kartlap",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\textures\\tex-kartlap-banner-neon.png",
+  "bytes": 393332,
+  "queueWaitAndRunMs": 2050,
+  "polls": 3,
+  "totalMs": 2111,
+  "wallMs": 2178,
+  "statsFile": null
+}

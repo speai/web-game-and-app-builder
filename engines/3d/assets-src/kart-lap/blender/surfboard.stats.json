@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\blender\\surfboard.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\models\\surfboard.glb",
+  "bytes": 10876,
+  "elapsedMs": 358.7,
+  "scene": "Scene",
+  "objectCount": 2,
+  "objectsByType": {
+    "MESH": 2
+  },
+  "meshes": [
+    {
+      "name": "Board",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Paint"
+      ]
+    },
+    {
+      "name": "Stripe",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "White"
+      ]
+    }
+  ],
+  "totalVertices": 154,
+  "totalTriangles": 300,
+  "materials": [
+    "Paint",
+    "White"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

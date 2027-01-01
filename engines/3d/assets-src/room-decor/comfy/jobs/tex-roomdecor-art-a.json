@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\comfy\\workflows\\z-image-roomdecor.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "3f10a3c4-5266-4e1d-9763-ad93215e51e3",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9161,
+  "promptText": "正方形印象派油画画面：金色麦田在温暖夕阳下起伏，远处一间红顶小农舍与柔和远山，厚涂笔触与温暖的橙金色光线，画布铺满整个画面不留白边，无画框无文字无签名，高级画廊油画质感。",
+  "overrides": {
+    "5": {
+      "text": "正方形印象派油画画面：金色麦田在温暖夕阳下起伏，远处一间红顶小农舍与柔和远山，厚涂笔触与温暖的橙金色光线，画布铺满整个画面不留白边，无画框无文字无签名，高级画廊油画质感。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 9161
+    },
+    "10": {
+      "filename_prefix": "games3d/roomdecor/art-a"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "art-a_00001_.png",
+    "subfolder": "games3d\\roomdecor",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\textures\\tex-roomdecor-art-a.png",
+  "bytes": 1435984,
+  "queueWaitAndRunMs": 4080,
+  "polls": 5,
+  "totalMs": 4123,
+  "wallMs": 4191,
+  "statsFile": null
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "7cc07904-0a52-49fa-a73a-c2b6b262f7dc",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3912,
+  "promptText": "竖版手机游戏启动屏插画：可爱 3D 皮克斯风格的微缩立体海上小岛沙盘，居中浮在清澈的绿松石色海面上，岛上有红白条纹灯塔、奶油墙珊瑚顶小屋、风车、松树与樱花树、木栈桥与小帆船，远处有柔和晨雾与金色阳光，移轴微缩摄影质感，画面上方留出大片干净的天空渐变柔光空间，无文字，高级 3D 沙盘游戏启动页，竖构图。",
+  "overrides": {
+    "5": {
+      "text": "竖版手机游戏启动屏插画：可爱 3D 皮克斯风格的微缩立体海上小岛沙盘，居中浮在清澈的绿松石色海面上，岛上有红白条纹灯塔、奶油墙珊瑚顶小屋、风车、松树与樱花树、木栈桥与小帆船，远处有柔和晨雾与金色阳光，移轴微缩摄影质感，画面上方留出大片干净的天空渐变柔光空间，无文字，高级 3D 沙盘游戏启动页，竖构图。"
+    },
+    "7": {
+      "width": 768,
+      "height": 1664
+    },
+    "8": {
+      "seed": 3912
+    },
+    "10": {
+      "filename_prefix": "games3d/diorama/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "games3d\\diorama",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\selected\\splash-portrait.png",
+  "bytes": 1281561,
+  "queueWaitAndRunMs": 5155,
+  "polls": 6,
+  "totalMs": 5213,
+  "wallMs": 5274,
+  "statsFile": null
+}

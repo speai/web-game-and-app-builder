@@ -1,0 +1,536 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\blender\\env-cosmic.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\models\\env-cosmic.glb",
+  "bytes": 364796,
+  "elapsedMs": 414.0,
+  "scene": "Scene",
+  "objectCount": 62,
+  "objectsByType": {
+    "MESH": 62
+  },
+  "meshes": [
+    {
+      "name": "EnvFloor",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmEnvFloor"
+      ]
+    },
+    {
+      "name": "StarGate0",
+      "vertices": 384,
+      "triangles": 768,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "StarGate1",
+      "vertices": 384,
+      "triangles": 768,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "StarGate2",
+      "vertices": 384,
+      "triangles": 768,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "GateNode0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "GateNode1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "GateNode2",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "GateNode3",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "GateNode4",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "GateNode5",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "GateNode6",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "GateNode7",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "GateNode8",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "GateNode9",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "GateNode10",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "GateNode11",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "PlanetMajor",
+      "vertices": 610,
+      "triangles": 1216,
+      "materials": [
+        "RhythmPlanet"
+      ]
+    },
+    {
+      "name": "PlanetRing",
+      "vertices": 384,
+      "triangles": 768,
+      "materials": [
+        "RhythmPlanetRing"
+      ]
+    },
+    {
+      "name": "PlanetMinor",
+      "vertices": 314,
+      "triangles": 624,
+      "materials": [
+        "RhythmPlanetB"
+      ]
+    },
+    {
+      "name": "PlanetMinorRing",
+      "vertices": 216,
+      "triangles": 432,
+      "materials": [
+        "RhythmPlanetRing"
+      ]
+    },
+    {
+      "name": "StationRing",
+      "vertices": 288,
+      "triangles": 576,
+      "materials": [
+        "RhythmStation"
+      ]
+    },
+    {
+      "name": "StationSpoke0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmStation"
+      ]
+    },
+    {
+      "name": "StationSpoke1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmStation"
+      ]
+    },
+    {
+      "name": "StationSpoke2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmStation"
+      ]
+    },
+    {
+      "name": "StationSpoke3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmStation"
+      ]
+    },
+    {
+      "name": "StationHub",
+      "vertices": 128,
+      "triangles": 252,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "Crystal0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmCrystal"
+      ]
+    },
+    {
+      "name": "CrystalHalo0",
+      "vertices": 132,
+      "triangles": 264,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "Crystal1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "CrystalHalo1",
+      "vertices": 132,
+      "triangles": 264,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "Crystal2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmCrystal"
+      ]
+    },
+    {
+      "name": "CrystalHalo2",
+      "vertices": 132,
+      "triangles": 264,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "Crystal3",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "CrystalHalo3",
+      "vertices": 132,
+      "triangles": 264,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "Crystal4",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmCrystal"
+      ]
+    },
+    {
+      "name": "CrystalHalo4",
+      "vertices": 132,
+      "triangles": 264,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "Crystal5",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "CrystalHalo5",
+      "vertices": 132,
+      "triangles": 264,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "Crystal6",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmCrystal"
+      ]
+    },
+    {
+      "name": "CrystalHalo6",
+      "vertices": 132,
+      "triangles": 264,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "Crystal7",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmNeon2"
+      ]
+    },
+    {
+      "name": "CrystalHalo7",
+      "vertices": 132,
+      "triangles": 264,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "Asteroid0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmRock"
+      ]
+    },
+    {
+      "name": "Asteroid1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmRock"
+      ]
+    },
+    {
+      "name": "Asteroid2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmRock"
+      ]
+    },
+    {
+      "name": "Asteroid3",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmRock"
+      ]
+    },
+    {
+      "name": "Asteroid4",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmRock"
+      ]
+    },
+    {
+      "name": "Asteroid5",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmRock"
+      ]
+    },
+    {
+      "name": "Asteroid6",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmRock"
+      ]
+    },
+    {
+      "name": "Asteroid7",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmRock"
+      ]
+    },
+    {
+      "name": "EnergyPylon0",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "RhythmStation"
+      ]
+    },
+    {
+      "name": "EnergyOrb0",
+      "vertices": 128,
+      "triangles": 252,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "EnergyRing0",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "EnergyPylon1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "RhythmStation"
+      ]
+    },
+    {
+      "name": "EnergyOrb1",
+      "vertices": 128,
+      "triangles": 252,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "EnergyRing1",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "EnergyPylon2",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "RhythmStation"
+      ]
+    },
+    {
+      "name": "EnergyOrb2",
+      "vertices": 128,
+      "triangles": 252,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "EnergyRing2",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "EnergyPylon3",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "RhythmStation"
+      ]
+    },
+    {
+      "name": "EnergyOrb3",
+      "vertices": 128,
+      "triangles": 252,
+      "materials": [
+        "RhythmNeon"
+      ]
+    },
+    {
+      "name": "EnergyRing3",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "RhythmGold"
+      ]
+    }
+  ],
+  "totalVertices": 6284,
+  "totalTriangles": 12392,
+  "materials": [
+    "RhythmCrystal",
+    "RhythmCyan",
+    "RhythmEnvFloor",
+    "RhythmGold",
+    "RhythmNeon",
+    "RhythmNeon2",
+    "RhythmPlanet",
+    "RhythmPlanetB",
+    "RhythmPlanetRing",
+    "RhythmRock",
+    "RhythmStation"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

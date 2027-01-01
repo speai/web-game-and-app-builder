@@ -1,0 +1,115 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\blender\\chest.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\models\\chest.glb",
+  "bytes": 75880,
+  "elapsedMs": 359.3,
+  "scene": "Scene",
+  "objectCount": 10,
+  "objectsByType": {
+    "MESH": 10
+  },
+  "meshes": [
+    {
+      "name": "Body",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Lid",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "Mahogany"
+      ]
+    },
+    {
+      "name": "Band-0.36",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Brass"
+      ]
+    },
+    {
+      "name": "Band0.36",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Brass"
+      ]
+    },
+    {
+      "name": "Lock",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Keyhole",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Black"
+      ]
+    },
+    {
+      "name": "Foot-0.44_-0.28",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "WoodDark"
+      ]
+    },
+    {
+      "name": "Foot-0.44_0.28",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "WoodDark"
+      ]
+    },
+    {
+      "name": "Foot0.44_-0.28",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "WoodDark"
+      ]
+    },
+    {
+      "name": "Foot0.44_0.28",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "WoodDark"
+      ]
+    }
+  ],
+  "totalVertices": 634,
+  "totalTriangles": 1228,
+  "materials": [
+    "Black",
+    "Brass",
+    "Gold",
+    "Mahogany",
+    "Wood",
+    "WoodDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

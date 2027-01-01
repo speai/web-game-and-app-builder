@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\blender\\note.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\models\\note.glb",
+  "bytes": 50472,
+  "elapsedMs": 344.1,
+  "scene": "Scene",
+  "objectCount": 6,
+  "objectsByType": {
+    "MESH": 6
+  },
+  "meshes": [
+    {
+      "name": "NoteShade",
+      "vertices": 144,
+      "triangles": 284,
+      "materials": [
+        "RhythmNoteTrim"
+      ]
+    },
+    {
+      "name": "NoteShell",
+      "vertices": 84,
+      "triangles": 164,
+      "materials": [
+        "RhythmNoteCore"
+      ]
+    },
+    {
+      "name": "NoteGlowRing",
+      "vertices": 192,
+      "triangles": 384,
+      "materials": [
+        "RhythmNoteGlow"
+      ]
+    },
+    {
+      "name": "NoteGem",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmNoteGem"
+      ]
+    },
+    {
+      "name": "NoteWing-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmNoteGlow"
+      ]
+    },
+    {
+      "name": "NoteWing1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmNoteGlow"
+      ]
+    }
+  ],
+  "totalVertices": 544,
+  "totalTriangles": 1068,
+  "materials": [
+    "RhythmNoteCore",
+    "RhythmNoteGem",
+    "RhythmNoteGlow",
+    "RhythmNoteTrim"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

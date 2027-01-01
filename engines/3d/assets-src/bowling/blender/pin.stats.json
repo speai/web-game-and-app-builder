@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\bowling\\blender\\pin.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\bowling\\public\\assets\\models\\pin.glb",
+  "bytes": 31640,
+  "elapsedMs": 356.4,
+  "scene": "bl_pin",
+  "objectCount": 4,
+  "objectsByType": {
+    "MESH": 4
+  },
+  "meshes": [
+    {
+      "name": "PinBody",
+      "vertices": 384,
+      "triangles": 720,
+      "materials": [
+        "PinIvory"
+      ]
+    },
+    {
+      "name": "PinBand0.263",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "PinStripe"
+      ]
+    },
+    {
+      "name": "PinBand0.289",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "PinStripe"
+      ]
+    },
+    {
+      "name": "PinFootRing",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "PinStripe"
+      ]
+    }
+  ],
+  "totalVertices": 624,
+  "totalTriangles": 1192,
+  "materials": [
+    "PinIvory",
+    "PinStripe"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

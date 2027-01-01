@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\workflows\\z-image-escape-room.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "a76c40bd-45b6-4b04-9fd4-a636b57041ed",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 4101,
+  "promptText": "正方形四方连续平铺材质贴图：维多利亚风格深酒红与墨绿色大马士革花纹壁纸，暗金色古典卷草纹样对称重复，细腻纸张纤维与轻微年代磨损，色调深沉典雅，平面正交，光照均匀，无高光无阴影，四边可无缝拼接，高清游戏材质贴图，无文字，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：维多利亚风格深酒红与墨绿色大马士革花纹壁纸，暗金色古典卷草纹样对称重复，细腻纸张纤维与轻微年代磨损，色调深沉典雅，平面正交，光照均匀，无高光无阴影，四边可无缝拼接，高清游戏材质贴图，无文字，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 4101
+    },
+    "10": {
+      "filename_prefix": "games3d/escape-room/tex-study-wall"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-study-wall_00001_.png",
+    "subfolder": "games3d\\escape-room",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\escape-room\\public\\assets\\textures\\tex-escape-study-wall.png",
+  "bytes": 2021756,
+  "queueWaitAndRunMs": 4085,
+  "polls": 5,
+  "totalMs": 4142,
+  "wallMs": 4206,
+  "statsFile": null
+}

@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\blender\\env-ice.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\match3-3d\\public\\assets\\models\\env-ice.glb",
+  "bytes": 131720,
+  "elapsedMs": 343.9,
+  "scene": "m3_env-ice",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "EnvMesh",
+      "vertices": 2068,
+      "triangles": 3904,
+      "materials": [
+        "EnvGlow",
+        "EnvIce",
+        "EnvSnow",
+        "EnvDeep",
+        "EnvGold"
+      ]
+    }
+  ],
+  "totalVertices": 2068,
+  "totalTriangles": 3904,
+  "materials": [
+    "EnvDeep",
+    "EnvGlow",
+    "EnvGold",
+    "EnvIce",
+    "EnvSnow"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

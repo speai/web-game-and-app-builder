@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\comfy\\workflows\\z-image-idlemine.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "fe3957c4-ec74-459d-af98-f13556744a22",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9391,
+  "promptText": "手机游戏应用图标：Q版卡通矿工戴着黄色安全帽和发光矿灯，微笑，手持矿镐，背景是紫蓝色发光水晶矿洞，色彩鲜明饱和，3D渲染质感，主体居中，圆角方形构图，极致精致，无文字。",
+  "overrides": {
+    "5": {
+      "text": "手机游戏应用图标：Q版卡通矿工戴着黄色安全帽和发光矿灯，微笑，手持矿镐，背景是紫蓝色发光水晶矿洞，色彩鲜明饱和，3D渲染质感，主体居中，圆角方形构图，极致精致，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 9391
+    },
+    "10": {
+      "filename_prefix": "games3d/idlemine/icon"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "icon_00001_.png",
+    "subfolder": "games3d\\idlemine",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\textures\\icon-master.png",
+  "bytes": 1098687,
+  "queueWaitAndRunMs": 4114,
+  "polls": 5,
+  "totalMs": 4162,
+  "wallMs": 4228,
+  "statsFile": null
+}

@@ -1,0 +1,106 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\blender\\judge-line.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\models\\judge-line.glb",
+  "bytes": 61084,
+  "elapsedMs": 356.3,
+  "scene": "Scene",
+  "objectCount": 9,
+  "objectsByType": {
+    "MESH": 9
+  },
+  "meshes": [
+    {
+      "name": "JudgeBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmJudgeBase"
+      ]
+    },
+    {
+      "name": "JudgeBar",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmJudgeGlow"
+      ]
+    },
+    {
+      "name": "JudgeHot",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmJudgeHot"
+      ]
+    },
+    {
+      "name": "JudgeTrimL",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "JudgeTrimR",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "JudgeOrb-1",
+      "vertices": 128,
+      "triangles": 252,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "JudgeHalo-1",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "JudgeOrb1",
+      "vertices": 128,
+      "triangles": 252,
+      "materials": [
+        "RhythmCyan"
+      ]
+    },
+    {
+      "name": "JudgeHalo1",
+      "vertices": 108,
+      "triangles": 216,
+      "materials": [
+        "RhythmTrim"
+      ]
+    }
+  ],
+  "totalVertices": 704,
+  "totalTriangles": 1380,
+  "materials": [
+    "RhythmCyan",
+    "RhythmJudgeBase",
+    "RhythmJudgeGlow",
+    "RhythmJudgeHot",
+    "RhythmTrim"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

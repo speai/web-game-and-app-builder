@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\comfy\\workflows\\z-image-tilt-maze.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "0ebc7eb1-4eab-4e12-a564-2faed9d987b8",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 2201,
+  "promptText": "正方形无缝平铺材质贴图：温润的浅苔绿色抛光玉石地面，细密的天然石纹与柔和的金色细脉，表面带细微的露珠光泽，漫射光均匀，平面正交俯视，无阴影方向，无接缝，高清材质球贴图质感，无文字。",
+  "overrides": {
+    "5": {
+      "text": "正方形无缝平铺材质贴图：温润的浅苔绿色抛光玉石地面，细密的天然石纹与柔和的金色细脉，表面带细微的露珠光泽，漫射光均匀，平面正交俯视，无阴影方向，无接缝，高清材质球贴图质感，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 2201
+    },
+    "10": {
+      "filename_prefix": "games3d/tilt-maze/tex-garden-stone"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-garden-stone_00002_.png",
+    "subfolder": "games3d\\tilt-maze",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\tilt-maze\\public\\assets\\textures\\tex-garden-stone.png",
+  "bytes": 1418264,
+  "queueWaitAndRunMs": 4089,
+  "polls": 5,
+  "totalMs": 4137,
+  "wallMs": 4199,
+  "statsFile": null
+}

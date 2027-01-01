@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\wall-ice.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\wall-ice.glb",
+  "bytes": 42832,
+  "elapsedMs": 356.9,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "wall-ice",
+      "vertices": 368,
+      "triangles": 696,
+      "materials": [
+        "R_IceDeep",
+        "R_IceTile",
+        "R_IceWhite",
+        "R_GlowCyan"
+      ]
+    }
+  ],
+  "totalVertices": 368,
+  "totalTriangles": 696,
+  "materials": [
+    "R_GlowCyan",
+    "R_IceDeep",
+    "R_IceTile",
+    "R_IceWhite"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

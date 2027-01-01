@@ -1,0 +1,133 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\blender\\wand.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\models\\wand.glb",
+  "bytes": 36896,
+  "elapsedMs": 360.5,
+  "scene": "Scene",
+  "objectCount": 12,
+  "objectsByType": {
+    "MESH": 12
+  },
+  "meshes": [
+    {
+      "name": "Shaft",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "WoodDark"
+      ]
+    },
+    {
+      "name": "Wrap0",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Wrap1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Wrap2",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Purple"
+      ]
+    },
+    {
+      "name": "Wrap3",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Star",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GlowPink"
+      ]
+    },
+    {
+      "name": "StarCore",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "White"
+      ]
+    },
+    {
+      "name": "TipGlow",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GlowViolet"
+      ]
+    },
+    {
+      "name": "Spark0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GlowCyan"
+      ]
+    },
+    {
+      "name": "Spark1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GlowCyan"
+      ]
+    },
+    {
+      "name": "Spark2",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "GlowCyan"
+      ]
+    },
+    {
+      "name": "Pedestal",
+      "vertices": 108,
+      "triangles": 212,
+      "materials": [
+        "Mahogany"
+      ]
+    }
+  ],
+  "totalVertices": 284,
+  "totalTriangles": 520,
+  "materials": [
+    "GlowCyan",
+    "GlowPink",
+    "GlowViolet",
+    "Gold",
+    "Mahogany",
+    "Purple",
+    "White",
+    "WoodDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

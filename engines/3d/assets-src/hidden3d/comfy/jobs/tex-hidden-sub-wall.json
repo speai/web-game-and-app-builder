@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "4710400d-67cb-498c-af9f-7caa881836ee",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 10351,
+  "promptText": "可平铺无缝深海军蓝铆钉金属舱壁板纹理，整齐的矩形钢板拼缝与圆形铆钉，做旧船漆与细微划痕，钢蓝色调带冷色金属光泽，均匀受光，正交 PBR 基色贴图，正方形，无文字，无边框。",
+  "overrides": {
+    "5": {
+      "text": "可平铺无缝深海军蓝铆钉金属舱壁板纹理，整齐的矩形钢板拼缝与圆形铆钉，做旧船漆与细微划痕，钢蓝色调带冷色金属光泽，均匀受光，正交 PBR 基色贴图，正方形，无文字，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 10351
+    },
+    "10": {
+      "filename_prefix": "hidden3d/sub-wall"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "sub-wall_00001_.png",
+    "subfolder": "hidden3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\textures\\tex-hidden-sub-wall.png",
+  "bytes": 1454803,
+  "queueWaitAndRunMs": 4117,
+  "polls": 5,
+  "totalMs": 4175,
+  "wallMs": 4240,
+  "statsFile": null
+}

@@ -1,0 +1,4190 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-31T17:54:21.108Z",
+  "startedAt": "2026-12-31T17:54:17.948Z",
+  "generatedBy": "scripts/probe-2d-exports.ts（npm run probe:2d）",
+  "engine": "2d",
+  "engineVersion": "0.34.0",
+  "templates": 123,
+  "modes": [
+    "standard",
+    "rich",
+    "light",
+    "none"
+  ],
+  "thresholds": {
+    "note": "建议门限（docs/03 待拍板项的建议值，本探针按此核验）：standard 软 2.5 MB / 硬 4 MB；rich 软 2.6 MB / 硬 4.2 MB；light 0.8 MB；none 0.75 MB；PWA standard 软 2.2 MB；PWA rich 软 2.3 MB；PWA 硬 3 MB",
+    "singleStandardSoft": 2621440,
+    "singleStandardHard": 4194304,
+    "singleRichSoft": 2726297.6,
+    "singleRichHard": 4404019.2,
+    "singleLightMax": 838860.8,
+    "singleNoneMax": 786432,
+    "pwaStandardSoft": 2306867.2,
+    "pwaRichSoft": 2411724.8,
+    "pwaHard": 3145728
+  },
+  "summary": {
+    "single": {
+      "standard": {
+        "n": 123,
+        "min": 1335971,
+        "median": 1593226,
+        "max": 2138006,
+        "mean": 1597883,
+        "total": 196539604,
+        "minKB": 1304.7,
+        "medianKB": 1555.9,
+        "maxKB": 2087.9,
+        "meanKB": 1560.4,
+        "totalMB": 187.43
+      },
+      "rich": {
+        "n": 123,
+        "min": 1355463,
+        "median": 1601415,
+        "max": 2144994,
+        "mean": 1605966,
+        "total": 197533822,
+        "minKB": 1323.7,
+        "medianKB": 1563.9,
+        "maxKB": 2094.7,
+        "meanKB": 1568.3,
+        "totalMB": 188.38
+      },
+      "light": {
+        "n": 123,
+        "min": 65946,
+        "median": 85897,
+        "max": 649951,
+        "mean": 91607,
+        "total": 11267678,
+        "minKB": 64.4,
+        "medianKB": 83.9,
+        "maxKB": 634.7,
+        "meanKB": 89.5,
+        "totalMB": 10.75
+      },
+      "none": {
+        "n": 123,
+        "min": 58804,
+        "median": 75964,
+        "max": 646109,
+        "mean": 82444,
+        "total": 10140664,
+        "minKB": 57.4,
+        "medianKB": 74.2,
+        "maxKB": 631,
+        "meanKB": 80.5,
+        "totalMB": 9.67
+      }
+    },
+    "pwa": {
+      "standard": {
+        "n": 123,
+        "min": 1034761,
+        "median": 1230781,
+        "max": 1778383,
+        "mean": 1232362,
+        "total": 151580494,
+        "minKB": 1010.5,
+        "medianKB": 1201.9,
+        "maxKB": 1736.7,
+        "meanKB": 1203.5,
+        "totalMB": 144.56
+      },
+      "rich": {
+        "n": 89,
+        "min": 1050045,
+        "median": 1241101,
+        "max": 1784272,
+        "mean": 1255258,
+        "total": 111717930,
+        "minKB": 1025.4,
+        "medianKB": 1212,
+        "maxKB": 1742.5,
+        "meanKB": 1225.8,
+        "totalMB": 106.54
+      },
+      "zipFileBytes": {
+        "keyart": {
+          "n": 123,
+          "min": 6602,
+          "median": 45466,
+          "max": 76328,
+          "mean": 38370,
+          "total": 4719562,
+          "minKB": 6.4,
+          "medianKB": 44.4,
+          "maxKB": 74.5,
+          "meanKB": 37.5,
+          "totalMB": 4.5
+        },
+        "bgm": {
+          "n": 123,
+          "min": 882348,
+          "median": 1085316,
+          "max": 1215052,
+          "mean": 1094478,
+          "total": 134620755,
+          "minKB": 861.7,
+          "medianKB": 1059.9,
+          "maxKB": 1186.6,
+          "meanKB": 1068.8,
+          "totalMB": 128.38
+        },
+        "texture": {
+          "n": 89,
+          "min": 2944,
+          "median": 7070,
+          "max": 21234,
+          "mean": 7867,
+          "total": 700194,
+          "minKB": 2.9,
+          "medianKB": 6.9,
+          "maxKB": 20.7,
+          "meanKB": 7.7,
+          "totalMB": 0.67
+        },
+        "indexHtml": {
+          "n": 123,
+          "min": 66094,
+          "median": 82590,
+          "max": 653593,
+          "mean": 88929,
+          "total": 10938227,
+          "minKB": 64.5,
+          "medianKB": 80.7,
+          "maxKB": 638.3,
+          "meanKB": 86.8,
+          "totalMB": 10.43
+        }
+      }
+    }
+  },
+  "checks": {
+    "totalTemplates": 123,
+    "singleExports": 492,
+    "pwaExports": 212,
+    "failures": 0
+  },
+  "failures": [],
+  "perTemplate": [
+    {
+      "slug": "2048",
+      "category": "merge",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 2138006,
+        "kb": 2087.9
+      },
+      "rich": {
+        "bytes": 2144994,
+        "kb": 2094.7
+      },
+      "light": {
+        "bytes": 649951,
+        "kb": 634.7
+      },
+      "none": {
+        "bytes": 646109,
+        "kb": 631
+      },
+      "pwaStandard": {
+        "bytes": 1778383,
+        "kb": 1736.7,
+        "files": 8,
+        "keyartBytes": 11954,
+        "bgmBytes": 1103092,
+        "htmlBytes": 653593
+      },
+      "pwaRich": {
+        "bytes": 1784272,
+        "kb": 1742.5,
+        "files": 9
+      }
+    },
+    {
+      "slug": "whack",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1705539,
+        "kb": 1665.6
+      },
+      "rich": {
+        "bytes": 1717841,
+        "kb": 1677.6
+      },
+      "light": {
+        "bytes": 88007,
+        "kb": 85.9
+      },
+      "none": {
+        "bytes": 72483,
+        "kb": 70.8
+      },
+      "pwaStandard": {
+        "bytes": 1310303,
+        "kb": 1279.6,
+        "files": 8,
+        "keyartBytes": 59930,
+        "bgmBytes": 1161413,
+        "htmlBytes": 79694
+      },
+      "pwaRich": {
+        "bytes": 1320181,
+        "kb": 1289.2,
+        "files": 9
+      }
+    },
+    {
+      "slug": "2248",
+      "category": "merge",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1634670,
+        "kb": 1596.4
+      },
+      "rich": {
+        "bytes": 1639266,
+        "kb": 1600.8
+      },
+      "light": {
+        "bytes": 69371,
+        "kb": 67.7
+      },
+      "none": {
+        "bytes": 65745,
+        "kb": 64.2
+      },
+      "pwaStandard": {
+        "bytes": 1255480,
+        "kb": 1226.1,
+        "files": 8,
+        "keyartBytes": 11860,
+        "bgmBytes": 1161415,
+        "htmlBytes": 72903
+      },
+      "pwaRich": {
+        "bytes": 1259575,
+        "kb": 1230.1,
+        "files": 9
+      }
+    },
+    {
+      "slug": "water",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1631919,
+        "kb": 1593.7
+      },
+      "rich": {
+        "bytes": 1631915,
+        "kb": 1593.7
+      },
+      "light": {
+        "bytes": 68038,
+        "kb": 66.4
+      },
+      "none": {
+        "bytes": 64826,
+        "kb": 63.3
+      },
+      "pwaStandard": {
+        "bytes": 1253171,
+        "kb": 1223.8,
+        "files": 8,
+        "keyartBytes": 10492,
+        "bgmBytes": 1161410,
+        "htmlBytes": 71952
+      }
+    },
+    {
+      "slug": "sudoku",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1450093,
+        "kb": 1416.1
+      },
+      "rich": {
+        "bytes": 1450089,
+        "kb": 1416.1
+      },
+      "light": {
+        "bytes": 78890,
+        "kb": 77
+      },
+      "none": {
+        "bytes": 75964,
+        "kb": 74.2
+      },
+      "pwaStandard": {
+        "bytes": 1119925,
+        "kb": 1093.7,
+        "files": 8,
+        "keyartBytes": 7624,
+        "bgmBytes": 1019092,
+        "htmlBytes": 83190
+      }
+    },
+    {
+      "slug": "mines",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1629444,
+        "kb": 1591.3
+      },
+      "rich": {
+        "bytes": 1629440,
+        "kb": 1591.3
+      },
+      "light": {
+        "bytes": 68088,
+        "kb": 66.5
+      },
+      "none": {
+        "bytes": 65388,
+        "kb": 63.9
+      },
+      "pwaStandard": {
+        "bytes": 1251439,
+        "kb": 1222.1,
+        "files": 8,
+        "keyartBytes": 8212,
+        "bgmBytes": 1161413,
+        "htmlBytes": 72516
+      }
+    },
+    {
+      "slug": "memory",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1515277,
+        "kb": 1479.8
+      },
+      "rich": {
+        "bytes": 1515273,
+        "kb": 1479.8
+      },
+      "light": {
+        "bytes": 65946,
+        "kb": 64.4
+      },
+      "none": {
+        "bytes": 62100,
+        "kb": 60.6
+      },
+      "pwaStandard": {
+        "bytes": 1165370,
+        "kb": 1138.1,
+        "files": 8,
+        "keyartBytes": 11732,
+        "bgmBytes": 1074284,
+        "htmlBytes": 69467
+      }
+    },
+    {
+      "slug": "snake",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1666916,
+        "kb": 1627.8
+      },
+      "rich": {
+        "bytes": 1677014,
+        "kb": 1637.7
+      },
+      "light": {
+        "bytes": 80962,
+        "kb": 79.1
+      },
+      "none": {
+        "bytes": 67682,
+        "kb": 66.1
+      },
+      "pwaStandard": {
+        "bytes": 1280141,
+        "kb": 1250.1,
+        "files": 8,
+        "keyartBytes": 51058,
+        "bgmBytes": 1144940,
+        "htmlBytes": 74531
+      },
+      "pwaRich": {
+        "bytes": 1288365,
+        "kb": 1258.2,
+        "files": 9
+      }
+    },
+    {
+      "slug": "dodge",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1576137,
+        "kb": 1539.2
+      },
+      "rich": {
+        "bytes": 1585175,
+        "kb": 1548
+      },
+      "light": {
+        "bytes": 88340,
+        "kb": 86.3
+      },
+      "none": {
+        "bytes": 71404,
+        "kb": 69.7
+      },
+      "pwaStandard": {
+        "bytes": 1213362,
+        "kb": 1184.9,
+        "files": 8,
+        "keyartBytes": 66624,
+        "bgmBytes": 1058020,
+        "htmlBytes": 78882
+      },
+      "pwaRich": {
+        "bytes": 1220792,
+        "kb": 1192.2,
+        "files": 9
+      }
+    },
+    {
+      "slug": "box-push",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1423022,
+        "kb": 1389.7
+      },
+      "rich": {
+        "bytes": 1423018,
+        "kb": 1389.7
+      },
+      "light": {
+        "bytes": 73347,
+        "kb": 71.6
+      },
+      "none": {
+        "bytes": 70961,
+        "kb": 69.3
+      },
+      "pwaStandard": {
+        "bytes": 1098399,
+        "kb": 1072.7,
+        "files": 8,
+        "keyartBytes": 6912,
+        "bgmBytes": 1003252,
+        "htmlBytes": 78329
+      }
+    },
+    {
+      "slug": "pipe",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1630974,
+        "kb": 1592.7
+      },
+      "rich": {
+        "bytes": 1630970,
+        "kb": 1592.7
+      },
+      "light": {
+        "bytes": 66905,
+        "kb": 65.3
+      },
+      "none": {
+        "bytes": 63639,
+        "kb": 62.1
+      },
+      "pwaStandard": {
+        "bytes": 1252168,
+        "kb": 1222.8,
+        "files": 8,
+        "keyartBytes": 10676,
+        "bgmBytes": 1161410,
+        "htmlBytes": 70726
+      }
+    },
+    {
+      "slug": "block",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1629825,
+        "kb": 1591.6
+      },
+      "rich": {
+        "bytes": 1629821,
+        "kb": 1591.6
+      },
+      "light": {
+        "bytes": 70178,
+        "kb": 68.5
+      },
+      "none": {
+        "bytes": 67662,
+        "kb": 66.1
+      },
+      "pwaStandard": {
+        "bytes": 1252331,
+        "kb": 1223,
+        "files": 8,
+        "keyartBytes": 6810,
+        "bgmBytes": 1161408,
+        "htmlBytes": 74708
+      }
+    },
+    {
+      "slug": "gomoku",
+      "category": "board",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1665060,
+        "kb": 1626
+      },
+      "rich": {
+        "bytes": 1674828,
+        "kb": 1635.6
+      },
+      "light": {
+        "bytes": 72745,
+        "kb": 71
+      },
+      "none": {
+        "bytes": 65211,
+        "kb": 63.7
+      },
+      "pwaStandard": {
+        "bytes": 1278136,
+        "kb": 1248.2,
+        "files": 8,
+        "keyartBytes": 35072,
+        "bgmBytes": 1161408,
+        "htmlBytes": 72214
+      },
+      "pwaRich": {
+        "bytes": 1286113,
+        "kb": 1256,
+        "files": 9
+      }
+    },
+    {
+      "slug": "idiom",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1553076,
+        "kb": 1516.7
+      },
+      "rich": {
+        "bytes": 1573618,
+        "kb": 1536.7
+      },
+      "light": {
+        "bytes": 79586,
+        "kb": 77.7
+      },
+      "none": {
+        "bytes": 69474,
+        "kb": 67.8
+      },
+      "pwaStandard": {
+        "bytes": 1195600,
+        "kb": 1167.6,
+        "files": 8,
+        "keyartBytes": 46418,
+        "bgmBytes": 1062364,
+        "htmlBytes": 74591
+      },
+      "pwaRich": {
+        "bytes": 1211659,
+        "kb": 1183.3,
+        "files": 9
+      }
+    },
+    {
+      "slug": "link",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1560513,
+        "kb": 1523.9
+      },
+      "rich": {
+        "bytes": 1560509,
+        "kb": 1523.9
+      },
+      "light": {
+        "bytes": 77014,
+        "kb": 75.2
+      },
+      "none": {
+        "bytes": 74284,
+        "kb": 72.5
+      },
+      "pwaStandard": {
+        "bytes": 1202337,
+        "kb": 1174.2,
+        "files": 8,
+        "keyartBytes": 7702,
+        "bgmBytes": 1103092,
+        "htmlBytes": 81263
+      }
+    },
+    {
+      "slug": "trivia",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1690276,
+        "kb": 1650.7
+      },
+      "rich": {
+        "bytes": 1697776,
+        "kb": 1658
+      },
+      "light": {
+        "bytes": 95464,
+        "kb": 93.2
+      },
+      "none": {
+        "bytes": 85870,
+        "kb": 83.9
+      },
+      "pwaStandard": {
+        "bytes": 1302241,
+        "kb": 1271.7,
+        "files": 8,
+        "keyartBytes": 38474,
+        "bgmBytes": 1161413,
+        "htmlBytes": 87255
+      },
+      "pwaRich": {
+        "bytes": 1308518,
+        "kb": 1277.8,
+        "files": 9
+      }
+    },
+    {
+      "slug": "solitaire",
+      "category": "board",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1574037,
+        "kb": 1537.1
+      },
+      "rich": {
+        "bytes": 1583051,
+        "kb": 1545.9
+      },
+      "light": {
+        "bytes": 88047,
+        "kb": 86
+      },
+      "none": {
+        "bytes": 79659,
+        "kb": 77.8
+      },
+      "pwaStandard": {
+        "bytes": 1213899,
+        "kb": 1185.4,
+        "files": 8,
+        "keyartBytes": 41538,
+        "bgmBytes": 1075320,
+        "htmlBytes": 86659
+      },
+      "pwaRich": {
+        "bytes": 1221317,
+        "kb": 1192.7,
+        "files": 9
+      }
+    },
+    {
+      "slug": "idle",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1496646,
+        "kb": 1461.6
+      },
+      "rich": {
+        "bytes": 1506458,
+        "kb": 1471.2
+      },
+      "light": {
+        "bytes": 80554,
+        "kb": 78.7
+      },
+      "none": {
+        "bytes": 72256,
+        "kb": 70.6
+      },
+      "pwaStandard": {
+        "bytes": 1153945,
+        "kb": 1126.9,
+        "files": 8,
+        "keyartBytes": 38144,
+        "bgmBytes": 1026284,
+        "htmlBytes": 79114
+      },
+      "pwaRich": {
+        "bytes": 1161952,
+        "kb": 1134.7,
+        "files": 9
+      }
+    },
+    {
+      "slug": "word-guess",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1621266,
+        "kb": 1583.3
+      },
+      "rich": {
+        "bytes": 1629042,
+        "kb": 1590.9
+      },
+      "light": {
+        "bytes": 89490,
+        "kb": 87.4
+      },
+      "none": {
+        "bytes": 79948,
+        "kb": 78.1
+      },
+      "pwaStandard": {
+        "bytes": 1249337,
+        "kb": 1220.1,
+        "files": 8,
+        "keyartBytes": 46134,
+        "bgmBytes": 1105972,
+        "htmlBytes": 86517
+      },
+      "pwaRich": {
+        "bytes": 1255828,
+        "kb": 1226.4,
+        "files": 9
+      }
+    },
+    {
+      "slug": "breakout",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1586671,
+        "kb": 1549.5
+      },
+      "rich": {
+        "bytes": 1594351,
+        "kb": 1557
+      },
+      "light": {
+        "bytes": 91663,
+        "kb": 89.5
+      },
+      "none": {
+        "bytes": 77637,
+        "kb": 75.8
+      },
+      "pwaStandard": {
+        "bytes": 1222842,
+        "kb": 1194.2,
+        "files": 8,
+        "keyartBytes": 53536,
+        "bgmBytes": 1074332,
+        "htmlBytes": 85018
+      },
+      "pwaRich": {
+        "bytes": 1229257,
+        "kb": 1200.4,
+        "files": 9
+      }
+    },
+    {
+      "slug": "shooter",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1585604,
+        "kb": 1548.4
+      },
+      "rich": {
+        "bytes": 1594822,
+        "kb": 1557.4
+      },
+      "light": {
+        "bytes": 95577,
+        "kb": 93.3
+      },
+      "none": {
+        "bytes": 79441,
+        "kb": 77.6
+      },
+      "pwaStandard": {
+        "bytes": 1222484,
+        "kb": 1193.8,
+        "files": 8,
+        "keyartBytes": 68664,
+        "bgmBytes": 1057052,
+        "htmlBytes": 86835
+      },
+      "pwaRich": {
+        "bytes": 1230050,
+        "kb": 1201.2,
+        "files": 9
+      }
+    },
+    {
+      "slug": "bubble",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1629449,
+        "kb": 1591.3
+      },
+      "rich": {
+        "bytes": 1638069,
+        "kb": 1599.7
+      },
+      "light": {
+        "bytes": 91006,
+        "kb": 88.9
+      },
+      "none": {
+        "bytes": 76508,
+        "kb": 74.7
+      },
+      "pwaStandard": {
+        "bytes": 1254607,
+        "kb": 1225.2,
+        "files": 8,
+        "keyartBytes": 57734,
+        "bgmBytes": 1103092,
+        "htmlBytes": 83862
+      },
+      "pwaRich": {
+        "bytes": 1261724,
+        "kb": 1232.2,
+        "files": 9
+      }
+    },
+    {
+      "slug": "match3",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1477190,
+        "kb": 1442.6
+      },
+      "rich": {
+        "bytes": 1477186,
+        "kb": 1442.6
+      },
+      "light": {
+        "bytes": 77934,
+        "kb": 76.1
+      },
+      "none": {
+        "bytes": 74812,
+        "kb": 73.1
+      },
+      "pwaStandard": {
+        "bytes": 1140008,
+        "kb": 1113.3,
+        "files": 8,
+        "keyartBytes": 9648,
+        "bgmBytes": 1038276,
+        "htmlBytes": 81799
+      }
+    },
+    {
+      "slug": "fruit-merge",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1633062,
+        "kb": 1594.8
+      },
+      "rich": {
+        "bytes": 1640696,
+        "kb": 1602.2
+      },
+      "light": {
+        "bytes": 91063,
+        "kb": 88.9
+      },
+      "none": {
+        "bytes": 79123,
+        "kb": 77.3
+      },
+      "pwaStandard": {
+        "bytes": 1258011,
+        "kb": 1228.5,
+        "files": 8,
+        "keyartBytes": 58474,
+        "bgmBytes": 1103092,
+        "htmlBytes": 86347
+      },
+      "pwaRich": {
+        "bytes": 1264395,
+        "kb": 1234.8,
+        "files": 9
+      }
+    },
+    {
+      "slug": "runner",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1653624,
+        "kb": 1614.9
+      },
+      "rich": {
+        "bytes": 1662012,
+        "kb": 1623.1
+      },
+      "light": {
+        "bytes": 101142,
+        "kb": 98.8
+      },
+      "none": {
+        "bytes": 84664,
+        "kb": 82.7
+      },
+      "pwaStandard": {
+        "bytes": 1274816,
+        "kb": 1244.9,
+        "files": 8,
+        "keyartBytes": 62496,
+        "bgmBytes": 1110328,
+        "htmlBytes": 91851
+      },
+      "pwaRich": {
+        "bytes": 1281759,
+        "kb": 1251.7,
+        "files": 9
+      }
+    },
+    {
+      "slug": "grid-nonogram",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1553847,
+        "kb": 1517.4
+      },
+      "rich": {
+        "bytes": 1553843,
+        "kb": 1517.4
+      },
+      "light": {
+        "bytes": 66307,
+        "kb": 64.8
+      },
+      "none": {
+        "bytes": 63627,
+        "kb": 62.1
+      },
+      "pwaStandard": {
+        "bytes": 1194696,
+        "kb": 1166.7,
+        "files": 8,
+        "keyartBytes": 7806,
+        "bgmBytes": 1105972,
+        "htmlBytes": 71035
+      }
+    },
+    {
+      "slug": "grid-slide",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1631873,
+        "kb": 1593.6
+      },
+      "rich": {
+        "bytes": 1631869,
+        "kb": 1593.6
+      },
+      "light": {
+        "bytes": 70254,
+        "kb": 68.6
+      },
+      "none": {
+        "bytes": 67820,
+        "kb": 66.2
+      },
+      "pwaStandard": {
+        "bytes": 1253913,
+        "kb": 1224.5,
+        "files": 8,
+        "keyartBytes": 8218,
+        "bgmBytes": 1161408,
+        "htmlBytes": 74734
+      }
+    },
+    {
+      "slug": "physics-slingshot",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1599570,
+        "kb": 1562.1
+      },
+      "rich": {
+        "bytes": 1611040,
+        "kb": 1573.3
+      },
+      "light": {
+        "bytes": 90034,
+        "kb": 87.9
+      },
+      "none": {
+        "bytes": 76542,
+        "kb": 74.7
+      },
+      "pwaStandard": {
+        "bytes": 1232226,
+        "kb": 1203.3,
+        "files": 8,
+        "keyartBytes": 51156,
+        "bgmBytes": 1087232,
+        "htmlBytes": 83921
+      },
+      "pwaRich": {
+        "bytes": 1241496,
+        "kb": 1212.4,
+        "files": 9
+      }
+    },
+    {
+      "slug": "arcade-slice",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1600705,
+        "kb": 1563.2
+      },
+      "rich": {
+        "bytes": 1612181,
+        "kb": 1574.4
+      },
+      "light": {
+        "bytes": 93133,
+        "kb": 91
+      },
+      "none": {
+        "bytes": 76923,
+        "kb": 75.1
+      },
+      "pwaStandard": {
+        "bytes": 1233189,
+        "kb": 1204.3,
+        "files": 8,
+        "keyartBytes": 64572,
+        "bgmBytes": 1074348,
+        "htmlBytes": 84248
+      },
+      "pwaRich": {
+        "bytes": 1242456,
+        "kb": 1213.3,
+        "files": 9
+      }
+    },
+    {
+      "slug": "tower-defense",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1605291,
+        "kb": 1567.7
+      },
+      "rich": {
+        "bytes": 1618477,
+        "kb": 1580.5
+      },
+      "light": {
+        "bytes": 78511,
+        "kb": 76.7
+      },
+      "none": {
+        "bytes": 67059,
+        "kb": 65.5
+      },
+      "pwaStandard": {
+        "bytes": 1234107,
+        "kb": 1205.2,
+        "files": 8,
+        "keyartBytes": 62564,
+        "bgmBytes": 1087232,
+        "htmlBytes": 74224
+      },
+      "pwaRich": {
+        "bytes": 1244659,
+        "kb": 1215.5,
+        "files": 9
+      }
+    },
+    {
+      "slug": "cards-roguelike",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1490746,
+        "kb": 1455.8
+      },
+      "rich": {
+        "bytes": 1500916,
+        "kb": 1465.7
+      },
+      "light": {
+        "bytes": 80733,
+        "kb": 78.8
+      },
+      "none": {
+        "bytes": 73289,
+        "kb": 71.6
+      },
+      "pwaStandard": {
+        "bytes": 1149835,
+        "kb": 1122.9,
+        "files": 8,
+        "keyartBytes": 28016,
+        "bgmBytes": 1031148,
+        "htmlBytes": 80258
+      },
+      "pwaRich": {
+        "bytes": 1158127,
+        "kb": 1131,
+        "files": 9
+      }
+    },
+    {
+      "slug": "idle-miner",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1603530,
+        "kb": 1565.9
+      },
+      "rich": {
+        "bytes": 1613494,
+        "kb": 1575.7
+      },
+      "light": {
+        "bytes": 68466,
+        "kb": 66.9
+      },
+      "none": {
+        "bytes": 58804,
+        "kb": 57.4
+      },
+      "pwaStandard": {
+        "bytes": 1230781,
+        "kb": 1201.9,
+        "files": 8,
+        "keyartBytes": 47168,
+        "bgmBytes": 1107460,
+        "htmlBytes": 66094
+      },
+      "pwaRich": {
+        "bytes": 1238912,
+        "kb": 1209.9,
+        "files": 9
+      }
+    },
+    {
+      "slug": "sim-farm",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1517381,
+        "kb": 1481.8
+      },
+      "rich": {
+        "bytes": 1528185,
+        "kb": 1492.4
+      },
+      "light": {
+        "bytes": 71754,
+        "kb": 70.1
+      },
+      "none": {
+        "bytes": 60824,
+        "kb": 59.4
+      },
+      "pwaStandard": {
+        "bytes": 1166666,
+        "kb": 1139.3,
+        "files": 8,
+        "keyartBytes": 55494,
+        "bgmBytes": 1033032,
+        "htmlBytes": 68028
+      },
+      "pwaRich": {
+        "bytes": 1175425,
+        "kb": 1147.9,
+        "files": 9
+      }
+    },
+    {
+      "slug": "gadget-hidden",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1601419,
+        "kb": 1563.9
+      },
+      "rich": {
+        "bytes": 1601415,
+        "kb": 1563.9
+      },
+      "light": {
+        "bytes": 67965,
+        "kb": 66.4
+      },
+      "none": {
+        "bytes": 65409,
+        "kb": 63.9
+      },
+      "pwaStandard": {
+        "bytes": 1230876,
+        "kb": 1202,
+        "files": 8,
+        "keyartBytes": 7960,
+        "bgmBytes": 1140120,
+        "htmlBytes": 72642
+      }
+    },
+    {
+      "slug": "roguelike-grid",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1457747,
+        "kb": 1423.6
+      },
+      "rich": {
+        "bytes": 1457743,
+        "kb": 1423.6
+      },
+      "light": {
+        "bytes": 69518,
+        "kb": 67.9
+      },
+      "none": {
+        "bytes": 66664,
+        "kb": 65.1
+      },
+      "pwaStandard": {
+        "bytes": 1123432,
+        "kb": 1097.1,
+        "files": 8,
+        "keyartBytes": 8238,
+        "bgmBytes": 1031148,
+        "htmlBytes": 73895
+      }
+    },
+    {
+      "slug": "arcade-jump",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1699321,
+        "kb": 1659.5
+      },
+      "rich": {
+        "bytes": 1714523,
+        "kb": 1674.3
+      },
+      "light": {
+        "bytes": 85338,
+        "kb": 83.3
+      },
+      "none": {
+        "bytes": 69778,
+        "kb": 68.1
+      },
+      "pwaStandard": {
+        "bytes": 1304989,
+        "kb": 1274.4,
+        "files": 8,
+        "keyartBytes": 57314,
+        "bgmBytes": 1161415,
+        "htmlBytes": 76746
+      },
+      "pwaRich": {
+        "bytes": 1317050,
+        "kb": 1286.2,
+        "files": 9
+      }
+    },
+    {
+      "slug": "arcade-pong",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1581081,
+        "kb": 1544
+      },
+      "rich": {
+        "bytes": 1591471,
+        "kb": 1554.2
+      },
+      "light": {
+        "bytes": 85897,
+        "kb": 83.9
+      },
+      "none": {
+        "bytes": 72001,
+        "kb": 70.3
+      },
+      "pwaStandard": {
+        "bytes": 1217233,
+        "kb": 1188.7,
+        "files": 8,
+        "keyartBytes": 53566,
+        "bgmBytes": 1074332,
+        "htmlBytes": 79414
+      },
+      "pwaRich": {
+        "bytes": 1225685,
+        "kb": 1197,
+        "files": 9
+      }
+    },
+    {
+      "slug": "physics-hoop",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1700756,
+        "kb": 1660.9
+      },
+      "rich": {
+        "bytes": 1718272,
+        "kb": 1678
+      },
+      "light": {
+        "bytes": 88204,
+        "kb": 86.1
+      },
+      "none": {
+        "bytes": 73530,
+        "kb": 71.8
+      },
+      "pwaStandard": {
+        "bytes": 1307000,
+        "kb": 1276.4,
+        "files": 8,
+        "keyartBytes": 55568,
+        "bgmBytes": 1161407,
+        "htmlBytes": 80609
+      },
+      "pwaRich": {
+        "bytes": 1320800,
+        "kb": 1289.8,
+        "files": 9
+      }
+    },
+    {
+      "slug": "rhythm-memory",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1764509,
+        "kb": 1723.2
+      },
+      "rich": {
+        "bytes": 1772195,
+        "kb": 1730.7
+      },
+      "light": {
+        "bytes": 74627,
+        "kb": 72.9
+      },
+      "none": {
+        "bytes": 63199,
+        "kb": 61.7
+      },
+      "pwaStandard": {
+        "bytes": 1352250,
+        "kb": 1320.6,
+        "files": 8,
+        "keyartBytes": 57470,
+        "bgmBytes": 1215052,
+        "htmlBytes": 70008
+      },
+      "pwaRich": {
+        "bytes": 1358678,
+        "kb": 1326.8,
+        "files": 9
+      }
+    },
+    {
+      "slug": "story-choices",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1532364,
+        "kb": 1496.4
+      },
+      "rich": {
+        "bytes": 1544162,
+        "kb": 1508
+      },
+      "light": {
+        "bytes": 83259,
+        "kb": 81.3
+      },
+      "none": {
+        "bytes": 72191,
+        "kb": 70.5
+      },
+      "pwaStandard": {
+        "bytes": 1180746,
+        "kb": 1153.1,
+        "files": 8,
+        "keyartBytes": 51062,
+        "bgmBytes": 1040196,
+        "htmlBytes": 77053
+      },
+      "pwaRich": {
+        "bytes": 1190258,
+        "kb": 1162.4,
+        "files": 9
+      }
+    },
+    {
+      "slug": "story-chat",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1635578,
+        "kb": 1597.2
+      },
+      "rich": {
+        "bytes": 1635574,
+        "kb": 1597.2
+      },
+      "light": {
+        "bytes": 75218,
+        "kb": 73.5
+      },
+      "none": {
+        "bytes": 72596,
+        "kb": 70.9
+      },
+      "pwaStandard": {
+        "bytes": 1257908,
+        "kb": 1228.4,
+        "files": 8,
+        "keyartBytes": 7400,
+        "bgmBytes": 1161413,
+        "htmlBytes": 77156
+      }
+    },
+    {
+      "slug": "gadget-spot",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1472673,
+        "kb": 1438.2
+      },
+      "rich": {
+        "bytes": 1472669,
+        "kb": 1438.2
+      },
+      "light": {
+        "bytes": 75157,
+        "kb": 73.4
+      },
+      "none": {
+        "bytes": 72393,
+        "kb": 70.7
+      },
+      "pwaStandard": {
+        "bytes": 1136017,
+        "kb": 1109.4,
+        "files": 8,
+        "keyartBytes": 8066,
+        "bgmBytes": 1038276,
+        "htmlBytes": 79614
+      }
+    },
+    {
+      "slug": "sim-cafe",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1578548,
+        "kb": 1541.6
+      },
+      "rich": {
+        "bytes": 1587308,
+        "kb": 1550.1
+      },
+      "light": {
+        "bytes": 86130,
+        "kb": 84.1
+      },
+      "none": {
+        "bytes": 75616,
+        "kb": 73.8
+      },
+      "pwaStandard": {
+        "bytes": 1216276,
+        "kb": 1187.8,
+        "files": 8,
+        "keyartBytes": 47954,
+        "bgmBytes": 1075320,
+        "htmlBytes": 82590
+      },
+      "pwaRich": {
+        "bytes": 1223501,
+        "kb": 1194.8,
+        "files": 9
+      }
+    },
+    {
+      "slug": "board-reversi",
+      "category": "board",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1563438,
+        "kb": 1526.8
+      },
+      "rich": {
+        "bytes": 1571476,
+        "kb": 1534.6
+      },
+      "light": {
+        "bytes": 75307,
+        "kb": 73.5
+      },
+      "none": {
+        "bytes": 66403,
+        "kb": 64.8
+      },
+      "pwaStandard": {
+        "bytes": 1202663,
+        "kb": 1174.5,
+        "files": 8,
+        "keyartBytes": 44614,
+        "bgmBytes": 1074284,
+        "htmlBytes": 73522
+      },
+      "pwaRich": {
+        "bytes": 1209353,
+        "kb": 1181,
+        "files": 9
+      }
+    },
+    {
+      "slug": "board-battleship",
+      "category": "board",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1555648,
+        "kb": 1519.2
+      },
+      "rich": {
+        "bytes": 1563748,
+        "kb": 1527.1
+      },
+      "light": {
+        "bytes": 78139,
+        "kb": 76.3
+      },
+      "none": {
+        "bytes": 70313,
+        "kb": 68.7
+      },
+      "pwaStandard": {
+        "bytes": 1197798,
+        "kb": 1169.7,
+        "files": 8,
+        "keyartBytes": 37730,
+        "bgmBytes": 1072376,
+        "htmlBytes": 77373
+      },
+      "pwaRich": {
+        "bytes": 1204539,
+        "kb": 1176.3,
+        "files": 9
+      }
+    },
+    {
+      "slug": "grid-maze",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1444378,
+        "kb": 1410.5
+      },
+      "rich": {
+        "bytes": 1444374,
+        "kb": 1410.5
+      },
+      "light": {
+        "bytes": 72917,
+        "kb": 71.2
+      },
+      "none": {
+        "bytes": 69981,
+        "kb": 68.3
+      },
+      "pwaStandard": {
+        "bytes": 1114298,
+        "kb": 1088.2,
+        "files": 8,
+        "keyartBytes": 8694,
+        "bgmBytes": 1018188,
+        "htmlBytes": 77071
+      }
+    },
+    {
+      "slug": "grid-peg",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1516432,
+        "kb": 1480.9
+      },
+      "rich": {
+        "bytes": 1516428,
+        "kb": 1480.9
+      },
+      "light": {
+        "bytes": 69349,
+        "kb": 67.7
+      },
+      "none": {
+        "bytes": 66395,
+        "kb": 64.8
+      },
+      "pwaStandard": {
+        "bytes": 1167408,
+        "kb": 1140,
+        "files": 8,
+        "keyartBytes": 9374,
+        "bgmBytes": 1074284,
+        "htmlBytes": 73340
+      }
+    },
+    {
+      "slug": "board-checkers",
+      "category": "board",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1678878,
+        "kb": 1639.5
+      },
+      "rich": {
+        "bytes": 1695762,
+        "kb": 1656
+      },
+      "light": {
+        "bytes": 78763,
+        "kb": 76.9
+      },
+      "none": {
+        "bytes": 69865,
+        "kb": 68.2
+      },
+      "pwaStandard": {
+        "bytes": 1289789,
+        "kb": 1259.6,
+        "files": 8,
+        "keyartBytes": 41932,
+        "bgmBytes": 1161408,
+        "htmlBytes": 76491
+      },
+      "pwaRich": {
+        "bytes": 1303117,
+        "kb": 1272.6,
+        "files": 9
+      }
+    },
+    {
+      "slug": "grid-path",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1634113,
+        "kb": 1595.8
+      },
+      "rich": {
+        "bytes": 1634109,
+        "kb": 1595.8
+      },
+      "light": {
+        "bytes": 72537,
+        "kb": 70.8
+      },
+      "none": {
+        "bytes": 69789,
+        "kb": 68.2
+      },
+      "pwaStandard": {
+        "bytes": 1256175,
+        "kb": 1226.7,
+        "files": 8,
+        "keyartBytes": 8422,
+        "bgmBytes": 1161404,
+        "htmlBytes": 76459
+      }
+    },
+    {
+      "slug": "grid-laser",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1516807,
+        "kb": 1481.3
+      },
+      "rich": {
+        "bytes": 1516803,
+        "kb": 1481.3
+      },
+      "light": {
+        "bytes": 71121,
+        "kb": 69.5
+      },
+      "none": {
+        "bytes": 68603,
+        "kb": 67
+      },
+      "pwaStandard": {
+        "bytes": 1168230,
+        "kb": 1140.8,
+        "files": 8,
+        "keyartBytes": 7998,
+        "bgmBytes": 1074284,
+        "htmlBytes": 75590
+      }
+    },
+    {
+      "slug": "board-dice",
+      "category": "board",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1461543,
+        "kb": 1427.3
+      },
+      "rich": {
+        "bytes": 1490535,
+        "kb": 1455.6
+      },
+      "light": {
+        "bytes": 81069,
+        "kb": 79.2
+      },
+      "none": {
+        "bytes": 71211,
+        "kb": 69.5
+      },
+      "pwaStandard": {
+        "bytes": 1127471,
+        "kb": 1101,
+        "files": 8,
+        "keyartBytes": 45710,
+        "bgmBytes": 993160,
+        "htmlBytes": 77919
+      },
+      "pwaRich": {
+        "bytes": 1149875,
+        "kb": 1122.9,
+        "files": 9
+      }
+    },
+    {
+      "slug": "grid-fall",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1483411,
+        "kb": 1448.6
+      },
+      "rich": {
+        "bytes": 1483407,
+        "kb": 1448.6
+      },
+      "light": {
+        "bytes": 82991,
+        "kb": 81
+      },
+      "none": {
+        "bytes": 80119,
+        "kb": 78.2
+      },
+      "pwaStandard": {
+        "bytes": 1146113,
+        "kb": 1119.3,
+        "files": 8,
+        "keyartBytes": 10328,
+        "bgmBytes": 1038276,
+        "htmlBytes": 87018
+      }
+    },
+    {
+      "slug": "grid-arrow",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1515116,
+        "kb": 1479.6
+      },
+      "rich": {
+        "bytes": 1515112,
+        "kb": 1479.6
+      },
+      "light": {
+        "bytes": 70099,
+        "kb": 68.5
+      },
+      "none": {
+        "bytes": 67577,
+        "kb": 66
+      },
+      "pwaStandard": {
+        "bytes": 1166791,
+        "kb": 1139.4,
+        "files": 8,
+        "keyartBytes": 8410,
+        "bgmBytes": 1073348,
+        "htmlBytes": 74578
+      }
+    },
+    {
+      "slug": "grid-pop",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1556463,
+        "kb": 1520
+      },
+      "rich": {
+        "bytes": 1556459,
+        "kb": 1520
+      },
+      "light": {
+        "bytes": 71204,
+        "kb": 69.5
+      },
+      "none": {
+        "bytes": 68022,
+        "kb": 66.4
+      },
+      "pwaStandard": {
+        "bytes": 1197850,
+        "kb": 1169.8,
+        "files": 8,
+        "keyartBytes": 9356,
+        "bgmBytes": 1103092,
+        "htmlBytes": 74941
+      }
+    },
+    {
+      "slug": "arcade-stack",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1571338,
+        "kb": 1534.5
+      },
+      "rich": {
+        "bytes": 1584030,
+        "kb": 1546.9
+      },
+      "light": {
+        "bytes": 81953,
+        "kb": 80
+      },
+      "none": {
+        "bytes": 68891,
+        "kb": 67.3
+      },
+      "pwaStandard": {
+        "bytes": 1209282,
+        "kb": 1180.9,
+        "files": 8,
+        "keyartBytes": 49590,
+        "bgmBytes": 1073348,
+        "htmlBytes": 75888
+      },
+      "pwaRich": {
+        "bytes": 1219461,
+        "kb": 1190.9,
+        "files": 9
+      }
+    },
+    {
+      "slug": "physics-pool",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1583223,
+        "kb": 1546.1
+      },
+      "rich": {
+        "bytes": 1605051,
+        "kb": 1567.4
+      },
+      "light": {
+        "bytes": 91894,
+        "kb": 89.7
+      },
+      "none": {
+        "bytes": 78372,
+        "kb": 76.5
+      },
+      "pwaStandard": {
+        "bytes": 1220438,
+        "kb": 1191.8,
+        "files": 8,
+        "keyartBytes": 52372,
+        "bgmBytes": 1072376,
+        "htmlBytes": 85622
+      },
+      "pwaRich": {
+        "bytes": 1237470,
+        "kb": 1208.5,
+        "files": 9
+      }
+    },
+    {
+      "slug": "physics-golf",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1711725,
+        "kb": 1671.6
+      },
+      "rich": {
+        "bytes": 1717705,
+        "kb": 1677.4
+      },
+      "light": {
+        "bytes": 96773,
+        "kb": 94.5
+      },
+      "none": {
+        "bytes": 82059,
+        "kb": 80.1
+      },
+      "pwaStandard": {
+        "bytes": 1317405,
+        "kb": 1286.5,
+        "files": 8,
+        "keyartBytes": 57424,
+        "bgmBytes": 1161404,
+        "htmlBytes": 88892
+      },
+      "pwaRich": {
+        "bytes": 1322550,
+        "kb": 1291.6,
+        "files": 9
+      }
+    },
+    {
+      "slug": "physics-soccer",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1706736,
+        "kb": 1666.7
+      },
+      "rich": {
+        "bytes": 1730152,
+        "kb": 1689.6
+      },
+      "light": {
+        "bytes": 94398,
+        "kb": 92.2
+      },
+      "none": {
+        "bytes": 79328,
+        "kb": 77.5
+      },
+      "pwaStandard": {
+        "bytes": 1313027,
+        "kb": 1282.3,
+        "files": 8,
+        "keyartBytes": 55688,
+        "bgmBytes": 1161409,
+        "htmlBytes": 86231
+      },
+      "pwaRich": {
+        "bytes": 1331255,
+        "kb": 1300.1,
+        "files": 9
+      }
+    },
+    {
+      "slug": "physics-darts",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1485533,
+        "kb": 1450.7
+      },
+      "rich": {
+        "bytes": 1493811,
+        "kb": 1458.8
+      },
+      "light": {
+        "bytes": 90995,
+        "kb": 88.9
+      },
+      "none": {
+        "bytes": 77687,
+        "kb": 75.9
+      },
+      "pwaStandard": {
+        "bytes": 1147053,
+        "kb": 1120.2,
+        "files": 8,
+        "keyartBytes": 51564,
+        "bgmBytes": 1000412,
+        "htmlBytes": 84922
+      },
+      "pwaRich": {
+        "bytes": 1153923,
+        "kb": 1126.9,
+        "files": 9
+      }
+    },
+    {
+      "slug": "casual-flip",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1691127,
+        "kb": 1651.5
+      },
+      "rich": {
+        "bytes": 1697153,
+        "kb": 1657.4
+      },
+      "light": {
+        "bytes": 85659,
+        "kb": 83.7
+      },
+      "none": {
+        "bytes": 76335,
+        "kb": 74.5
+      },
+      "pwaStandard": {
+        "bytes": 1300548,
+        "kb": 1270.1,
+        "files": 8,
+        "keyartBytes": 46224,
+        "bgmBytes": 1161413,
+        "htmlBytes": 83249
+      },
+      "pwaRich": {
+        "bytes": 1305726,
+        "kb": 1275.1,
+        "files": 9
+      }
+    },
+    {
+      "slug": "casual-skip",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1710412,
+        "kb": 1670.3
+      },
+      "rich": {
+        "bytes": 1723390,
+        "kb": 1683
+      },
+      "light": {
+        "bytes": 94400,
+        "kb": 92.2
+      },
+      "none": {
+        "bytes": 79652,
+        "kb": 77.8
+      },
+      "pwaStandard": {
+        "bytes": 1315831,
+        "kb": 1285,
+        "files": 8,
+        "keyartBytes": 58248,
+        "bgmBytes": 1161404,
+        "htmlBytes": 86361
+      },
+      "pwaRich": {
+        "bytes": 1326223,
+        "kb": 1295.1,
+        "files": 9
+      }
+    },
+    {
+      "slug": "sim-fishing",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1534784,
+        "kb": 1498.8
+      },
+      "rich": {
+        "bytes": 1545174,
+        "kb": 1509
+      },
+      "light": {
+        "bytes": 99564,
+        "kb": 97.2
+      },
+      "none": {
+        "bytes": 90988,
+        "kb": 88.9
+      },
+      "pwaStandard": {
+        "bytes": 1187322,
+        "kb": 1159.5,
+        "files": 8,
+        "keyartBytes": 31462,
+        "bgmBytes": 1047464,
+        "htmlBytes": 97848
+      },
+      "pwaRich": {
+        "bytes": 1195774,
+        "kb": 1167.7,
+        "files": 9
+      }
+    },
+    {
+      "slug": "rhythm-piano",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1780539,
+        "kb": 1738.8
+      },
+      "rich": {
+        "bytes": 1795143,
+        "kb": 1753.1
+      },
+      "light": {
+        "bytes": 94113,
+        "kb": 91.9
+      },
+      "none": {
+        "bytes": 79151,
+        "kb": 77.3
+      },
+      "pwaStandard": {
+        "bytes": 1368332,
+        "kb": 1336.3,
+        "files": 8,
+        "keyartBytes": 57530,
+        "bgmBytes": 1215052,
+        "htmlBytes": 85630
+      },
+      "pwaRich": {
+        "bytes": 1379946,
+        "kb": 1347.6,
+        "files": 9
+      }
+    },
+    {
+      "slug": "grid-color",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1495736,
+        "kb": 1460.7
+      },
+      "rich": {
+        "bytes": 1504528,
+        "kb": 1469.3
+      },
+      "light": {
+        "bytes": 85068,
+        "kb": 83.1
+      },
+      "none": {
+        "bytes": 74734,
+        "kb": 73
+      },
+      "pwaStandard": {
+        "bytes": 1153979,
+        "kb": 1126.9,
+        "files": 8,
+        "keyartBytes": 52770,
+        "bgmBytes": 1009064,
+        "htmlBytes": 81992
+      },
+      "pwaRich": {
+        "bytes": 1161230,
+        "kb": 1134,
+        "files": 9
+      }
+    },
+    {
+      "slug": "gadget-scratch",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1714308,
+        "kb": 1674.1
+      },
+      "rich": {
+        "bytes": 1720684,
+        "kb": 1680.4
+      },
+      "light": {
+        "bytes": 95605,
+        "kb": 93.4
+      },
+      "none": {
+        "bytes": 84599,
+        "kb": 82.6
+      },
+      "pwaStandard": {
+        "bytes": 1319991,
+        "kb": 1289.1,
+        "files": 8,
+        "keyartBytes": 57454,
+        "bgmBytes": 1161408,
+        "htmlBytes": 91507
+      },
+      "pwaRich": {
+        "bytes": 1325436,
+        "kb": 1294.4,
+        "files": 9
+      }
+    },
+    {
+      "slug": "gadget-fidget",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1685049,
+        "kb": 1645.6
+      },
+      "rich": {
+        "bytes": 1691783,
+        "kb": 1652.1
+      },
+      "light": {
+        "bytes": 84066,
+        "kb": 82.1
+      },
+      "none": {
+        "bytes": 75654,
+        "kb": 73.9
+      },
+      "pwaStandard": {
+        "bytes": 1295837,
+        "kb": 1265.5,
+        "files": 8,
+        "keyartBytes": 42150,
+        "bgmBytes": 1161422,
+        "htmlBytes": 82588
+      },
+      "pwaRich": {
+        "bytes": 1301549,
+        "kb": 1271,
+        "files": 9
+      }
+    },
+    {
+      "slug": "sim-organize",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1496093,
+        "kb": 1461
+      },
+      "rich": {
+        "bytes": 1505157,
+        "kb": 1469.9
+      },
+      "light": {
+        "bytes": 82754,
+        "kb": 80.8
+      },
+      "none": {
+        "bytes": 70416,
+        "kb": 68.8
+      },
+      "pwaStandard": {
+        "bytes": 1153132,
+        "kb": 1126.1,
+        "files": 8,
+        "keyartBytes": 62116,
+        "bgmBytes": 1003252,
+        "htmlBytes": 77351
+      },
+      "pwaRich": {
+        "bytes": 1160591,
+        "kb": 1133.4,
+        "files": 9
+      }
+    },
+    {
+      "slug": "arcade-jet",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1538132,
+        "kb": 1502.1
+      },
+      "rich": {
+        "bytes": 1545764,
+        "kb": 1509.5
+      },
+      "light": {
+        "bytes": 94686,
+        "kb": 92.5
+      },
+      "none": {
+        "bytes": 80916,
+        "kb": 79
+      },
+      "pwaStandard": {
+        "bytes": 1187276,
+        "kb": 1159.4,
+        "files": 8,
+        "keyartBytes": 53634,
+        "bgmBytes": 1035400,
+        "htmlBytes": 87977
+      },
+      "pwaRich": {
+        "bytes": 1193659,
+        "kb": 1165.7,
+        "files": 9
+      }
+    },
+    {
+      "slug": "arcade-gravity",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1335971,
+        "kb": 1304.7
+      },
+      "rich": {
+        "bytes": 1355463,
+        "kb": 1323.7
+      },
+      "light": {
+        "bytes": 92176,
+        "kb": 90
+      },
+      "none": {
+        "bytes": 77202,
+        "kb": 75.4
+      },
+      "pwaStandard": {
+        "bytes": 1034761,
+        "kb": 1010.5,
+        "files": 8,
+        "keyartBytes": 57810,
+        "bgmBytes": 882348,
+        "htmlBytes": 84384
+      },
+      "pwaRich": {
+        "bytes": 1050045,
+        "kb": 1025.4,
+        "files": 9
+      }
+    },
+    {
+      "slug": "arcade-glider",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1717276,
+        "kb": 1677
+      },
+      "rich": {
+        "bytes": 1724846,
+        "kb": 1684.4
+      },
+      "light": {
+        "bytes": 95641,
+        "kb": 93.4
+      },
+      "none": {
+        "bytes": 79325,
+        "kb": 77.5
+      },
+      "pwaStandard": {
+        "bytes": 1320920,
+        "kb": 1290,
+        "files": 8,
+        "keyartBytes": 63616,
+        "bgmBytes": 1161415,
+        "htmlBytes": 86114
+      },
+      "pwaRich": {
+        "bytes": 1327260,
+        "kb": 1296.2,
+        "files": 9
+      }
+    },
+    {
+      "slug": "arcade-tower",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1706781,
+        "kb": 1666.8
+      },
+      "rich": {
+        "bytes": 1725273,
+        "kb": 1684.8
+      },
+      "light": {
+        "bytes": 95294,
+        "kb": 93.1
+      },
+      "none": {
+        "bytes": 81172,
+        "kb": 79.3
+      },
+      "pwaStandard": {
+        "bytes": 1313481,
+        "kb": 1282.7,
+        "files": 8,
+        "keyartBytes": 54384,
+        "bgmBytes": 1161408,
+        "htmlBytes": 87844
+      },
+      "pwaRich": {
+        "bytes": 1328011,
+        "kb": 1296.9,
+        "files": 9
+      }
+    },
+    {
+      "slug": "sim-cook",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1599886,
+        "kb": 1562.4
+      },
+      "rich": {
+        "bytes": 1608578,
+        "kb": 1570.9
+      },
+      "light": {
+        "bytes": 90254,
+        "kb": 88.1
+      },
+      "none": {
+        "bytes": 77560,
+        "kb": 75.7
+      },
+      "pwaStandard": {
+        "bytes": 1232768,
+        "kb": 1203.9,
+        "files": 8,
+        "keyartBytes": 63486,
+        "bgmBytes": 1074348,
+        "htmlBytes": 84413
+      },
+      "pwaRich": {
+        "bytes": 1239943,
+        "kb": 1210.9,
+        "files": 9
+      }
+    },
+    {
+      "slug": "sim-fix",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1710103,
+        "kb": 1670
+      },
+      "rich": {
+        "bytes": 1719441,
+        "kb": 1679.1
+      },
+      "light": {
+        "bytes": 91149,
+        "kb": 89
+      },
+      "none": {
+        "bytes": 79493,
+        "kb": 77.6
+      },
+      "pwaStandard": {
+        "bytes": 1315580,
+        "kb": 1284.7,
+        "files": 8,
+        "keyartBytes": 58080,
+        "bgmBytes": 1161415,
+        "htmlBytes": 86082
+      },
+      "pwaRich": {
+        "bytes": 1323236,
+        "kb": 1292.2,
+        "files": 9
+      }
+    },
+    {
+      "slug": "sim-flower",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1555422,
+        "kb": 1519
+      },
+      "rich": {
+        "bytes": 1562370,
+        "kb": 1525.8
+      },
+      "light": {
+        "bytes": 85826,
+        "kb": 83.8
+      },
+      "none": {
+        "bytes": 74460,
+        "kb": 72.7
+      },
+      "pwaStandard": {
+        "bytes": 1198676,
+        "kb": 1170.6,
+        "files": 8,
+        "keyartBytes": 59338,
+        "bgmBytes": 1047464,
+        "htmlBytes": 81473
+      },
+      "pwaRich": {
+        "bytes": 1204545,
+        "kb": 1176.3,
+        "files": 9
+      }
+    },
+    {
+      "slug": "sim-dressup",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1507176,
+        "kb": 1471.9
+      },
+      "rich": {
+        "bytes": 1517878,
+        "kb": 1482.3
+      },
+      "light": {
+        "bytes": 93992,
+        "kb": 91.8
+      },
+      "none": {
+        "bytes": 82208,
+        "kb": 80.3
+      },
+      "pwaStandard": {
+        "bytes": 1164433,
+        "kb": 1137.1,
+        "files": 8,
+        "keyartBytes": 55742,
+        "bgmBytes": 1009064,
+        "htmlBytes": 88493
+      },
+      "pwaRich": {
+        "bytes": 1173119,
+        "kb": 1145.6,
+        "files": 9
+      }
+    },
+    {
+      "slug": "grid-columns",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1524736,
+        "kb": 1489
+      },
+      "rich": {
+        "bytes": 1524732,
+        "kb": 1489
+      },
+      "light": {
+        "bytes": 81055,
+        "kb": 79.2
+      },
+      "none": {
+        "bytes": 78101,
+        "kb": 76.3
+      },
+      "pwaStandard": {
+        "bytes": 1176577,
+        "kb": 1149,
+        "files": 8,
+        "keyartBytes": 7730,
+        "bgmBytes": 1073348,
+        "htmlBytes": 85219
+      }
+    },
+    {
+      "slug": "grid-triple",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1556821,
+        "kb": 1520.3
+      },
+      "rich": {
+        "bytes": 1556817,
+        "kb": 1520.3
+      },
+      "light": {
+        "bytes": 71826,
+        "kb": 70.1
+      },
+      "none": {
+        "bytes": 68994,
+        "kb": 67.4
+      },
+      "pwaStandard": {
+        "bytes": 1198348,
+        "kb": 1170.3,
+        "files": 8,
+        "keyartBytes": 8890,
+        "bgmBytes": 1103092,
+        "htmlBytes": 75941
+      }
+    },
+    {
+      "slug": "grid-lines",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1633193,
+        "kb": 1594.9
+      },
+      "rich": {
+        "bytes": 1633189,
+        "kb": 1594.9
+      },
+      "light": {
+        "bytes": 71812,
+        "kb": 70.1
+      },
+      "none": {
+        "bytes": 68690,
+        "kb": 67.1
+      },
+      "pwaStandard": {
+        "bytes": 1255217,
+        "kb": 1225.8,
+        "files": 8,
+        "keyartBytes": 8542,
+        "bgmBytes": 1161410,
+        "htmlBytes": 75249
+      }
+    },
+    {
+      "slug": "merge-orders",
+      "category": "merge",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1528219,
+        "kb": 1492.4
+      },
+      "rich": {
+        "bytes": 1533823,
+        "kb": 1497.9
+      },
+      "light": {
+        "bytes": 80991,
+        "kb": 79.1
+      },
+      "none": {
+        "bytes": 77901,
+        "kb": 76.1
+      },
+      "pwaStandard": {
+        "bytes": 1179166,
+        "kb": 1151.5,
+        "files": 8,
+        "keyartBytes": 9474,
+        "bgmBytes": 1074348,
+        "htmlBytes": 84642
+      },
+      "pwaRich": {
+        "bytes": 1184029,
+        "kb": 1156.3,
+        "files": 9
+      }
+    },
+    {
+      "slug": "grid-hex-block",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1520868,
+        "kb": 1485.2
+      },
+      "rich": {
+        "bytes": 1520864,
+        "kb": 1485.2
+      },
+      "light": {
+        "bytes": 75055,
+        "kb": 73.3
+      },
+      "none": {
+        "bytes": 71981,
+        "kb": 70.3
+      },
+      "pwaStandard": {
+        "bytes": 1172150,
+        "kb": 1144.7,
+        "files": 8,
+        "keyartBytes": 9416,
+        "bgmBytes": 1073348,
+        "htmlBytes": 78656
+      }
+    },
+    {
+      "slug": "grid-tangram",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1639834,
+        "kb": 1601.4
+      },
+      "rich": {
+        "bytes": 1639830,
+        "kb": 1601.4
+      },
+      "light": {
+        "bytes": 75511,
+        "kb": 73.7
+      },
+      "none": {
+        "bytes": 72277,
+        "kb": 70.6
+      },
+      "pwaStandard": {
+        "bytes": 1261085,
+        "kb": 1231.5,
+        "files": 8,
+        "keyartBytes": 10844,
+        "bgmBytes": 1161408,
+        "htmlBytes": 78611
+      }
+    },
+    {
+      "slug": "grid-dots",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1639389,
+        "kb": 1601
+      },
+      "rich": {
+        "bytes": 1639385,
+        "kb": 1601
+      },
+      "light": {
+        "bytes": 74804,
+        "kb": 73.1
+      },
+      "none": {
+        "bytes": 71636,
+        "kb": 70
+      },
+      "pwaStandard": {
+        "bytes": 1260554,
+        "kb": 1231,
+        "files": 8,
+        "keyartBytes": 10982,
+        "bgmBytes": 1161410,
+        "htmlBytes": 78184
+      }
+    },
+    {
+      "slug": "grid-loop",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1517967,
+        "kb": 1482.4
+      },
+      "rich": {
+        "bytes": 1517963,
+        "kb": 1482.4
+      },
+      "light": {
+        "bytes": 73400,
+        "kb": 71.7
+      },
+      "none": {
+        "bytes": 71116,
+        "kb": 69.4
+      },
+      "pwaStandard": {
+        "bytes": 1169707,
+        "kb": 1142.3,
+        "files": 8,
+        "keyartBytes": 6982,
+        "bgmBytes": 1074284,
+        "htmlBytes": 77894
+      }
+    },
+    {
+      "slug": "quiz-math",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1559191,
+        "kb": 1522.6
+      },
+      "rich": {
+        "bytes": 1565161,
+        "kb": 1528.5
+      },
+      "light": {
+        "bytes": 79586,
+        "kb": 77.7
+      },
+      "none": {
+        "bytes": 70190,
+        "kb": 68.5
+      },
+      "pwaStandard": {
+        "bytes": 1200484,
+        "kb": 1172.3,
+        "files": 8,
+        "keyartBytes": 39508,
+        "bgmBytes": 1073348,
+        "htmlBytes": 77015
+      },
+      "pwaRich": {
+        "bytes": 1205618,
+        "kb": 1177.4,
+        "files": 9
+      }
+    },
+    {
+      "slug": "cards-24",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1640327,
+        "kb": 1601.9
+      },
+      "rich": {
+        "bytes": 1640323,
+        "kb": 1601.9
+      },
+      "light": {
+        "bytes": 79243,
+        "kb": 77.4
+      },
+      "none": {
+        "bytes": 76865,
+        "kb": 75.1
+      },
+      "pwaStandard": {
+        "bytes": 1262599,
+        "kb": 1233,
+        "files": 8,
+        "keyartBytes": 7764,
+        "bgmBytes": 1161413,
+        "htmlBytes": 83202
+      }
+    },
+    {
+      "slug": "quiz-cards",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1668877,
+        "kb": 1629.8
+      },
+      "rich": {
+        "bytes": 1682965,
+        "kb": 1643.5
+      },
+      "light": {
+        "bytes": 88267,
+        "kb": 86.2
+      },
+      "none": {
+        "bytes": 78013,
+        "kb": 76.2
+      },
+      "pwaStandard": {
+        "bytes": 1284753,
+        "kb": 1254.6,
+        "files": 8,
+        "keyartBytes": 49106,
+        "bgmBytes": 1140120,
+        "htmlBytes": 82506
+      },
+      "pwaRich": {
+        "bytes": 1295979,
+        "kb": 1265.6,
+        "files": 9
+      }
+    },
+    {
+      "slug": "quiz-typing",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1659744,
+        "kb": 1620.8
+      },
+      "rich": {
+        "bytes": 1676694,
+        "kb": 1637.4
+      },
+      "light": {
+        "bytes": 78946,
+        "kb": 77.1
+      },
+      "none": {
+        "bytes": 69538,
+        "kb": 67.9
+      },
+      "pwaStandard": {
+        "bytes": 1275389,
+        "kb": 1245.5,
+        "files": 8,
+        "keyartBytes": 44278,
+        "bgmBytes": 1144940,
+        "htmlBytes": 75419
+      },
+      "pwaRich": {
+        "bytes": 1288762,
+        "kb": 1258.6,
+        "files": 9
+      }
+    },
+    {
+      "slug": "quiz-chain",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1561712,
+        "kb": 1525.1
+      },
+      "rich": {
+        "bytes": 1574160,
+        "kb": 1537.3
+      },
+      "light": {
+        "bytes": 80930,
+        "kb": 79
+      },
+      "none": {
+        "bytes": 70168,
+        "kb": 68.5
+      },
+      "pwaStandard": {
+        "bytes": 1202335,
+        "kb": 1174.2,
+        "files": 8,
+        "keyartBytes": 52368,
+        "bgmBytes": 1062364,
+        "htmlBytes": 76814
+      },
+      "pwaRich": {
+        "bytes": 1212330,
+        "kb": 1183.9,
+        "files": 9
+      }
+    },
+    {
+      "slug": "word-search",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1660226,
+        "kb": 1621.3
+      },
+      "rich": {
+        "bytes": 1671976,
+        "kb": 1632.8
+      },
+      "light": {
+        "bytes": 85188,
+        "kb": 83.2
+      },
+      "none": {
+        "bytes": 75300,
+        "kb": 73.5
+      },
+      "pwaStandard": {
+        "bytes": 1277514,
+        "kb": 1247.6,
+        "files": 8,
+        "keyartBytes": 44652,
+        "bgmBytes": 1140120,
+        "htmlBytes": 81760
+      },
+      "pwaRich": {
+        "bytes": 1286986,
+        "kb": 1256.8,
+        "files": 9
+      }
+    },
+    {
+      "slug": "word-cross",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1694030,
+        "kb": 1654.3
+      },
+      "rich": {
+        "bytes": 1704550,
+        "kb": 1664.6
+      },
+      "light": {
+        "bytes": 91930,
+        "kb": 89.8
+      },
+      "none": {
+        "bytes": 82164,
+        "kb": 80.2
+      },
+      "pwaStandard": {
+        "bytes": 1304219,
+        "kb": 1273.7,
+        "files": 8,
+        "keyartBytes": 44064,
+        "bgmBytes": 1161413,
+        "htmlBytes": 88037
+      },
+      "pwaRich": {
+        "bytes": 1312768,
+        "kb": 1282,
+        "files": 9
+      }
+    },
+    {
+      "slug": "quiz-hanzi",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1682890,
+        "kb": 1643.4
+      },
+      "rich": {
+        "bytes": 1690666,
+        "kb": 1651
+      },
+      "light": {
+        "bytes": 82684,
+        "kb": 80.7
+      },
+      "none": {
+        "bytes": 73254,
+        "kb": 71.5
+      },
+      "pwaStandard": {
+        "bytes": 1293648,
+        "kb": 1263.3,
+        "files": 8,
+        "keyartBytes": 42370,
+        "bgmBytes": 1161412,
+        "htmlBytes": 79174
+      },
+      "pwaRich": {
+        "bytes": 1300139,
+        "kb": 1269.7,
+        "files": 9
+      }
+    },
+    {
+      "slug": "board-bingo",
+      "category": "board",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1682028,
+        "kb": 1642.6
+      },
+      "rich": {
+        "bytes": 1687982,
+        "kb": 1648.4
+      },
+      "light": {
+        "bytes": 81302,
+        "kb": 79.4
+      },
+      "none": {
+        "bytes": 72142,
+        "kb": 70.5
+      },
+      "pwaStandard": {
+        "bytes": 1292708,
+        "kb": 1262.4,
+        "files": 8,
+        "keyartBytes": 42552,
+        "bgmBytes": 1161409,
+        "htmlBytes": 78571
+      },
+      "pwaRich": {
+        "bytes": 1297832,
+        "kb": 1267.4,
+        "files": 9
+      }
+    },
+    {
+      "slug": "grid-sort",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1687300,
+        "kb": 1647.8
+      },
+      "rich": {
+        "bytes": 1698234,
+        "kb": 1658.4
+      },
+      "light": {
+        "bytes": 81807,
+        "kb": 79.9
+      },
+      "none": {
+        "bytes": 72267,
+        "kb": 70.6
+      },
+      "pwaStandard": {
+        "bytes": 1296696,
+        "kb": 1266.3,
+        "files": 8,
+        "keyartBytes": 46442,
+        "bgmBytes": 1161410,
+        "htmlBytes": 78687
+      },
+      "pwaRich": {
+        "bytes": 1305554,
+        "kb": 1275,
+        "files": 9
+      }
+    },
+    {
+      "slug": "idle-pet",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1506760,
+        "kb": 1471.4
+      },
+      "rich": {
+        "bytes": 1519132,
+        "kb": 1483.5
+      },
+      "light": {
+        "bytes": 85552,
+        "kb": 83.5
+      },
+      "none": {
+        "bytes": 76430,
+        "kb": 74.6
+      },
+      "pwaStandard": {
+        "bytes": 1162668,
+        "kb": 1135.4,
+        "files": 8,
+        "keyartBytes": 42592,
+        "bgmBytes": 1026284,
+        "htmlBytes": 82837
+      },
+      "pwaRich": {
+        "bytes": 1172601,
+        "kb": 1145.1,
+        "files": 9
+      }
+    },
+    {
+      "slug": "quiz-duo",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1689060,
+        "kb": 1649.5
+      },
+      "rich": {
+        "bytes": 1705992,
+        "kb": 1666
+      },
+      "light": {
+        "bytes": 88978,
+        "kb": 86.9
+      },
+      "none": {
+        "bytes": 79436,
+        "kb": 77.6
+      },
+      "pwaStandard": {
+        "bytes": 1299813,
+        "kb": 1269.3,
+        "files": 8,
+        "keyartBytes": 42358,
+        "bgmBytes": 1161409,
+        "htmlBytes": 83071
+      },
+      "pwaRich": {
+        "bytes": 1313169,
+        "kb": 1282.4,
+        "files": 9
+      }
+    },
+    {
+      "slug": "arcade-grow",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1539651,
+        "kb": 1503.6
+      },
+      "rich": {
+        "bytes": 1552161,
+        "kb": 1515.8
+      },
+      "light": {
+        "bytes": 92238,
+        "kb": 90.1
+      },
+      "none": {
+        "bytes": 77022,
+        "kb": 75.2
+      },
+      "pwaStandard": {
+        "bytes": 1187531,
+        "kb": 1159.7,
+        "files": 8,
+        "keyartBytes": 60042,
+        "bgmBytes": 1033032,
+        "htmlBytes": 84090
+      },
+      "pwaRich": {
+        "bytes": 1197573,
+        "kb": 1169.5,
+        "files": 9
+      }
+    },
+    {
+      "slug": "arcade-gates",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1370872,
+        "kb": 1338.7
+      },
+      "rich": {
+        "bytes": 1384132,
+        "kb": 1351.7
+      },
+      "light": {
+        "bytes": 90278,
+        "kb": 88.2
+      },
+      "none": {
+        "bytes": 75020,
+        "kb": 73.3
+      },
+      "pwaStandard": {
+        "bytes": 1060480,
+        "kb": 1035.6,
+        "files": 8,
+        "keyartBytes": 60678,
+        "bgmBytes": 907296,
+        "htmlBytes": 82113
+      },
+      "pwaRich": {
+        "bytes": 1071085,
+        "kb": 1046,
+        "files": 9
+      }
+    },
+    {
+      "slug": "idle-hatch",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1603212,
+        "kb": 1565.6
+      },
+      "rich": {
+        "bytes": 1610596,
+        "kb": 1572.8
+      },
+      "light": {
+        "bytes": 86574,
+        "kb": 84.5
+      },
+      "none": {
+        "bytes": 75776,
+        "kb": 74
+      },
+      "pwaStandard": {
+        "bytes": 1234904,
+        "kb": 1206,
+        "files": 8,
+        "keyartBytes": 56386,
+        "bgmBytes": 1085316,
+        "htmlBytes": 82442
+      },
+      "pwaRich": {
+        "bytes": 1241101,
+        "kb": 1212,
+        "files": 9
+      }
+    },
+    {
+      "slug": "kids-math",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1689234,
+        "kb": 1649.6
+      },
+      "rich": {
+        "bytes": 1698080,
+        "kb": 1658.3
+      },
+      "light": {
+        "bytes": 87322,
+        "kb": 85.3
+      },
+      "none": {
+        "bytes": 77182,
+        "kb": 75.4
+      },
+      "pwaStandard": {
+        "bytes": 1299395,
+        "kb": 1268.9,
+        "files": 8,
+        "keyartBytes": 44172,
+        "bgmBytes": 1161413,
+        "htmlBytes": 83527
+      },
+      "pwaRich": {
+        "bytes": 1306685,
+        "kb": 1276.1,
+        "files": 9
+      }
+    },
+    {
+      "slug": "rhythm-tap",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1750756,
+        "kb": 1709.7
+      },
+      "rich": {
+        "bytes": 1763756,
+        "kb": 1722.4
+      },
+      "light": {
+        "bytes": 107846,
+        "kb": 105.3
+      },
+      "none": {
+        "bytes": 93768,
+        "kb": 91.6
+      },
+      "pwaStandard": {
+        "bytes": 1349700,
+        "kb": 1318.1,
+        "files": 8,
+        "keyartBytes": 55476,
+        "bgmBytes": 1183828,
+        "htmlBytes": 100012
+      },
+      "pwaRich": {
+        "bytes": 1360107,
+        "kb": 1328.2,
+        "files": 9
+      }
+    },
+    {
+      "slug": "arcade-boxer",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1726881,
+        "kb": 1686.4
+      },
+      "rich": {
+        "bytes": 1735893,
+        "kb": 1695.2
+      },
+      "light": {
+        "bytes": 112325,
+        "kb": 109.7
+      },
+      "none": {
+        "bytes": 97235,
+        "kb": 95
+      },
+      "pwaStandard": {
+        "bytes": 1332632,
+        "kb": 1301.4,
+        "files": 8,
+        "keyartBytes": 57384,
+        "bgmBytes": 1161407,
+        "htmlBytes": 103633
+      },
+      "pwaRich": {
+        "bytes": 1340053,
+        "kb": 1308.6,
+        "files": 9
+      }
+    },
+    {
+      "slug": "arcade-claw",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1707191,
+        "kb": 1667.2
+      },
+      "rich": {
+        "bytes": 1723969,
+        "kb": 1683.6
+      },
+      "light": {
+        "bytes": 111785,
+        "kb": 109.2
+      },
+      "none": {
+        "bytes": 103985,
+        "kb": 101.5
+      },
+      "pwaStandard": {
+        "bytes": 1319550,
+        "kb": 1288.6,
+        "files": 8,
+        "keyartBytes": 37542,
+        "bgmBytes": 1161409,
+        "htmlBytes": 110483
+      },
+      "pwaRich": {
+        "bytes": 1332793,
+        "kb": 1301.6,
+        "files": 9
+      }
+    },
+    {
+      "slug": "quiz-daily",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1548918,
+        "kb": 1512.6
+      },
+      "rich": {
+        "bytes": 1561162,
+        "kb": 1524.6
+      },
+      "light": {
+        "bytes": 122890,
+        "kb": 120
+      },
+      "none": {
+        "bytes": 112936,
+        "kb": 110.3
+      },
+      "pwaStandard": {
+        "bytes": 1203392,
+        "kb": 1175.2,
+        "files": 8,
+        "keyartBytes": 46830,
+        "bgmBytes": 1026284,
+        "htmlBytes": 108430
+      },
+      "pwaRich": {
+        "bytes": 1213233,
+        "kb": 1184.8,
+        "files": 9
+      }
+    },
+    {
+      "slug": "merge-board",
+      "category": "merge",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1452961,
+        "kb": 1418.9
+      },
+      "rich": {
+        "bytes": 1461291,
+        "kb": 1427
+      },
+      "light": {
+        "bytes": 97434,
+        "kb": 95.2
+      },
+      "none": {
+        "bytes": 93658,
+        "kb": 91.5
+      },
+      "pwaStandard": {
+        "bytes": 1126582,
+        "kb": 1100.2,
+        "files": 8,
+        "keyartBytes": 12338,
+        "bgmBytes": 1003252,
+        "htmlBytes": 100465
+      },
+      "pwaRich": {
+        "bytes": 1133488,
+        "kb": 1106.9,
+        "files": 9
+      }
+    },
+    {
+      "slug": "merge-rush",
+      "category": "merge",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1492008,
+        "kb": 1457
+      },
+      "rich": {
+        "bytes": 1497556,
+        "kb": 1462.5
+      },
+      "light": {
+        "bytes": 97925,
+        "kb": 95.6
+      },
+      "none": {
+        "bytes": 94579,
+        "kb": 92.4
+      },
+      "pwaStandard": {
+        "bytes": 1156102,
+        "kb": 1129,
+        "files": 8,
+        "keyartBytes": 11144,
+        "bgmBytes": 1033032,
+        "htmlBytes": 101481
+      },
+      "pwaRich": {
+        "bytes": 1160921,
+        "kb": 1133.7,
+        "files": 9
+      }
+    },
+    {
+      "slug": "physics-balance",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1553868,
+        "kb": 1517.4
+      },
+      "rich": {
+        "bytes": 1570134,
+        "kb": 1533.3
+      },
+      "light": {
+        "bytes": 105322,
+        "kb": 102.9
+      },
+      "none": {
+        "bytes": 90798,
+        "kb": 88.7
+      },
+      "pwaStandard": {
+        "bytes": 1201568,
+        "kb": 1173.4,
+        "files": 8,
+        "keyartBytes": 58016,
+        "bgmBytes": 1035400,
+        "htmlBytes": 97765
+      },
+      "pwaRich": {
+        "bytes": 1214433,
+        "kb": 1186,
+        "files": 9
+      }
+    },
+    {
+      "slug": "arcade-pinball",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1618816,
+        "kb": 1580.9
+      },
+      "rich": {
+        "bytes": 1636704,
+        "kb": 1598.3
+      },
+      "light": {
+        "bytes": 104680,
+        "kb": 102.2
+      },
+      "none": {
+        "bytes": 87218,
+        "kb": 85.2
+      },
+      "pwaStandard": {
+        "bytes": 1249390,
+        "kb": 1220.1,
+        "files": 8,
+        "keyartBytes": 70452,
+        "bgmBytes": 1074332,
+        "htmlBytes": 94380
+      },
+      "pwaRich": {
+        "bytes": 1263470,
+        "kb": 1233.9,
+        "files": 9
+      }
+    },
+    {
+      "slug": "quiz-language",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1540793,
+        "kb": 1504.7
+      },
+      "rich": {
+        "bytes": 1547327,
+        "kb": 1511.1
+      },
+      "light": {
+        "bytes": 96333,
+        "kb": 94.1
+      },
+      "none": {
+        "bytes": 86625,
+        "kb": 84.6
+      },
+      "pwaStandard": {
+        "bytes": 1190726,
+        "kb": 1162.8,
+        "files": 8,
+        "keyartBytes": 39238,
+        "bgmBytes": 1047464,
+        "htmlBytes": 92691
+      },
+      "pwaRich": {
+        "bytes": 1196290,
+        "kb": 1168.3,
+        "files": 9
+      }
+    },
+    {
+      "slug": "arcade-racer",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1649711,
+        "kb": 1611
+      },
+      "rich": {
+        "bytes": 1662011,
+        "kb": 1623.1
+      },
+      "light": {
+        "bytes": 105729,
+        "kb": 103.3
+      },
+      "none": {
+        "bytes": 91583,
+        "kb": 89.4
+      },
+      "pwaStandard": {
+        "bytes": 1273635,
+        "kb": 1243.8,
+        "files": 8,
+        "keyartBytes": 54362,
+        "bgmBytes": 1110328,
+        "htmlBytes": 98607
+      },
+      "pwaRich": {
+        "bytes": 1283522,
+        "kb": 1253.4,
+        "files": 9
+      }
+    },
+    {
+      "slug": "arcade-platformer",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1559404,
+        "kb": 1522.9
+      },
+      "rich": {
+        "bytes": 1572482,
+        "kb": 1535.6
+      },
+      "light": {
+        "bytes": 114261,
+        "kb": 111.6
+      },
+      "none": {
+        "bytes": 98993,
+        "kb": 96.7
+      },
+      "pwaStandard": {
+        "bytes": 1207762,
+        "kb": 1179.5,
+        "files": 8,
+        "keyartBytes": 58370,
+        "bgmBytes": 1033032,
+        "htmlBytes": 105687
+      },
+      "pwaRich": {
+        "bytes": 1218240,
+        "kb": 1189.7,
+        "files": 9
+      }
+    },
+    {
+      "slug": "physics-pin",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1448836,
+        "kb": 1414.9
+      },
+      "rich": {
+        "bytes": 1448832,
+        "kb": 1414.9
+      },
+      "light": {
+        "bytes": 99345,
+        "kb": 97
+      },
+      "none": {
+        "bytes": 97181,
+        "kb": 94.9
+      },
+      "pwaStandard": {
+        "bytes": 1124371,
+        "kb": 1098,
+        "files": 8,
+        "keyartBytes": 6602,
+        "bgmBytes": 1003252,
+        "htmlBytes": 103796
+      }
+    },
+    {
+      "slug": "physics-draw",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1664291,
+        "kb": 1625.3
+      },
+      "rich": {
+        "bytes": 1664287,
+        "kb": 1625.3
+      },
+      "light": {
+        "bytes": 103487,
+        "kb": 101.1
+      },
+      "none": {
+        "bytes": 100549,
+        "kb": 98.2
+      },
+      "pwaStandard": {
+        "bytes": 1286439,
+        "kb": 1256.3,
+        "files": 8,
+        "keyartBytes": 7982,
+        "bgmBytes": 1161404,
+        "htmlBytes": 105966
+      }
+    },
+    {
+      "slug": "physics-screw",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1663959,
+        "kb": 1625
+      },
+      "rich": {
+        "bytes": 1663955,
+        "kb": 1625
+      },
+      "light": {
+        "bytes": 102036,
+        "kb": 99.6
+      },
+      "none": {
+        "bytes": 99564,
+        "kb": 97.2
+      },
+      "pwaStandard": {
+        "bytes": 1285965,
+        "kb": 1255.8,
+        "files": 8,
+        "keyartBytes": 8472,
+        "bgmBytes": 1161408,
+        "htmlBytes": 104861
+      }
+    },
+    {
+      "slug": "rhythm-tiles",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1805043,
+        "kb": 1762.7
+      },
+      "rich": {
+        "bytes": 1826871,
+        "kb": 1784.1
+      },
+      "light": {
+        "bytes": 114337,
+        "kb": 111.7
+      },
+      "none": {
+        "bytes": 98387,
+        "kb": 96.1
+      },
+      "pwaStandard": {
+        "bytes": 1391492,
+        "kb": 1358.9,
+        "files": 8,
+        "keyartBytes": 61480,
+        "bgmBytes": 1215052,
+        "htmlBytes": 104705
+      },
+      "pwaRich": {
+        "bytes": 1408524,
+        "kb": 1375.5,
+        "files": 9
+      }
+    },
+    {
+      "slug": "arcade-bike",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1588419,
+        "kb": 1551.2
+      },
+      "rich": {
+        "bytes": 1597437,
+        "kb": 1560
+      },
+      "light": {
+        "bytes": 114602,
+        "kb": 111.9
+      },
+      "none": {
+        "bytes": 95682,
+        "kb": 93.4
+      },
+      "pwaStandard": {
+        "bytes": 1228719,
+        "kb": 1199.9,
+        "files": 8,
+        "keyartBytes": 76328,
+        "bgmBytes": 1039304,
+        "htmlBytes": 102403
+      },
+      "pwaRich": {
+        "bytes": 1236141,
+        "kb": 1207.2,
+        "files": 9
+      }
+    },
+    {
+      "slug": "tower-maze",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1554158,
+        "kb": 1517.7
+      },
+      "rich": {
+        "bytes": 1567134,
+        "kb": 1530.4
+      },
+      "light": {
+        "bytes": 102841,
+        "kb": 100.4
+      },
+      "none": {
+        "bytes": 87799,
+        "kb": 85.7
+      },
+      "pwaStandard": {
+        "bytes": 1201022,
+        "kb": 1172.9,
+        "files": 8,
+        "keyartBytes": 58598,
+        "bgmBytes": 1037304,
+        "htmlBytes": 94283
+      },
+      "pwaRich": {
+        "bytes": 1211411,
+        "kb": 1183,
+        "files": 9
+      }
+    },
+    {
+      "slug": "cards-dungeon",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1552868,
+        "kb": 1516.5
+      },
+      "rich": {
+        "bytes": 1560898,
+        "kb": 1524.3
+      },
+      "light": {
+        "bytes": 103343,
+        "kb": 100.9
+      },
+      "none": {
+        "bytes": 91255,
+        "kb": 89.1
+      },
+      "pwaStandard": {
+        "bytes": 1200968,
+        "kb": 1172.8,
+        "files": 8,
+        "keyartBytes": 61136,
+        "bgmBytes": 1031148,
+        "htmlBytes": 96981
+      },
+      "pwaRich": {
+        "bytes": 1207652,
+        "kb": 1179.3,
+        "files": 9
+      }
+    },
+    {
+      "slug": "gadget-room",
+      "category": "puzzle",
+      "hasTexture": false,
+      "standard": {
+        "bytes": 1369627,
+        "kb": 1337.5
+      },
+      "rich": {
+        "bytes": 1369623,
+        "kb": 1337.5
+      },
+      "light": {
+        "bytes": 100469,
+        "kb": 98.1
+      },
+      "none": {
+        "bytes": 97661,
+        "kb": 95.4
+      },
+      "pwaStandard": {
+        "bytes": 1065109,
+        "kb": 1040.1,
+        "files": 8,
+        "keyartBytes": 9706,
+        "bgmBytes": 940380,
+        "htmlBytes": 98536
+      }
+    },
+    {
+      "slug": "roguelike-archer",
+      "category": "arcade",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1626126,
+        "kb": 1588
+      },
+      "rich": {
+        "bytes": 1638186,
+        "kb": 1599.8
+      },
+      "light": {
+        "bytes": 113270,
+        "kb": 110.6
+      },
+      "none": {
+        "bytes": 99288,
+        "kb": 97
+      },
+      "pwaStandard": {
+        "bytes": 1257906,
+        "kb": 1228.4,
+        "files": 8,
+        "keyartBytes": 54014,
+        "bgmBytes": 1087232,
+        "htmlBytes": 105909
+      },
+      "pwaRich": {
+        "bytes": 1267617,
+        "kb": 1237.9,
+        "files": 9
+      }
+    },
+    {
+      "slug": "quiz-media",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1541984,
+        "kb": 1505.8
+      },
+      "rich": {
+        "bytes": 1553108,
+        "kb": 1516.7
+      },
+      "light": {
+        "bytes": 114231,
+        "kb": 111.6
+      },
+      "none": {
+        "bytes": 104949,
+        "kb": 102.5
+      },
+      "pwaStandard": {
+        "bytes": 1196251,
+        "kb": 1168.2,
+        "files": 8,
+        "keyartBytes": 40846,
+        "bgmBytes": 1033032,
+        "htmlBytes": 109311
+      },
+      "pwaRich": {
+        "bytes": 1205252,
+        "kb": 1177,
+        "files": 9
+      }
+    },
+    {
+      "slug": "gadget-brain",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1591782,
+        "kb": 1554.5
+      },
+      "rich": {
+        "bytes": 1599706,
+        "kb": 1562.2
+      },
+      "light": {
+        "bytes": 100800,
+        "kb": 98.4
+      },
+      "none": {
+        "bytes": 90414,
+        "kb": 88.3
+      },
+      "pwaStandard": {
+        "bytes": 1229946,
+        "kb": 1201.1,
+        "files": 8,
+        "keyartBytes": 47868,
+        "bgmBytes": 1074284,
+        "htmlBytes": 91982
+      },
+      "pwaRich": {
+        "bytes": 1236551,
+        "kb": 1207.6,
+        "files": 9
+      }
+    },
+    {
+      "slug": "kids-literacy",
+      "category": "quiz",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1593226,
+        "kb": 1555.9
+      },
+      "rich": {
+        "bytes": 1599560,
+        "kb": 1562.1
+      },
+      "light": {
+        "bytes": 104726,
+        "kb": 102.3
+      },
+      "none": {
+        "bytes": 94914,
+        "kb": 92.7
+      },
+      "pwaStandard": {
+        "bytes": 1232179,
+        "kb": 1203.3,
+        "files": 8,
+        "keyartBytes": 45466,
+        "bgmBytes": 1074348,
+        "htmlBytes": 100413
+      },
+      "pwaRich": {
+        "bytes": 1237593,
+        "kb": 1208.6,
+        "files": 9
+      }
+    },
+    {
+      "slug": "kids-puzzle",
+      "category": "casual",
+      "hasTexture": true,
+      "standard": {
+        "bytes": 1733025,
+        "kb": 1692.4
+      },
+      "rich": {
+        "bytes": 1748375,
+        "kb": 1707.4
+      },
+      "light": {
+        "bytes": 102813,
+        "kb": 100.4
+      },
+      "none": {
+        "bytes": 90585,
+        "kb": 88.5
+      },
+      "pwaStandard": {
+        "bytes": 1335615,
+        "kb": 1304.3,
+        "files": 8,
+        "keyartBytes": 66960,
+        "bgmBytes": 1161413,
+        "htmlBytes": 96538
+      },
+      "pwaRich": {
+        "bytes": 1347788,
+        "kb": 1316.2,
+        "files": 9
+      }
+    }
+  ],
+  "related": {
+    "bgmQc": "docs/probes/2026-12-31-2d-bgm-qc.json",
+    "imageQc": "docs/probes/2026-12-31-2d-image-qc.json"
+  }
+}

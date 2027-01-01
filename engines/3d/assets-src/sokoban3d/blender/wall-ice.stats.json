@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\wall-ice.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\wall-ice.glb",
+  "bytes": 26888,
+  "elapsedMs": 340.9,
+  "scene": "s3_wall-ice",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "WallIceMesh",
+      "vertices": 192,
+      "triangles": 364,
+      "materials": [
+        "WallIceDeep",
+        "WallIce",
+        "WallIceSnow"
+      ]
+    }
+  ],
+  "totalVertices": 192,
+  "totalTriangles": 364,
+  "materials": [
+    "WallIce",
+    "WallIceDeep",
+    "WallIceSnow"
+  ],
+  "images": [
+    "tex-sokoban3d-ice-block-normal.jpg",
+    "tex-sokoban3d-ice-block.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

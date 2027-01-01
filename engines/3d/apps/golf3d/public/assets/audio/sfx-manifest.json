@@ -1,0 +1,111 @@
+{
+  "bgm": {
+    "bgm-garden": {
+      "file": "bgm-garden.mp3",
+      "bytes": 601382,
+      "seconds": 30.0,
+      "rms": 0.1528,
+      "peak": 0.85
+    },
+    "bgm-island": {
+      "file": "bgm-island.mp3",
+      "bytes": 601382,
+      "seconds": 30.0,
+      "rms": 0.1264,
+      "peak": 0.85
+    },
+    "bgm-space": {
+      "file": "bgm-space.mp3",
+      "bytes": 687064,
+      "seconds": 34.29,
+      "rms": 0.1474,
+      "peak": 0.85
+    }
+  },
+  "sfx": {
+    "ui.tap": {
+      "file": "sfx-ui-tap.mp3",
+      "bytes": 2132,
+      "seconds": 0.07
+    },
+    "ui.confirm": {
+      "file": "sfx-ui-confirm.mp3",
+      "bytes": 5058,
+      "seconds": 0.24
+    },
+    "ui.cancel": {
+      "file": "sfx-ui-cancel.mp3",
+      "bytes": 4640,
+      "seconds": 0.22
+    },
+    "ui.toggle": {
+      "file": "sfx-ui-toggle.mp3",
+      "bytes": 2132,
+      "seconds": 0.07
+    },
+    "ui.error": {
+      "file": "sfx-ui-error.mp3",
+      "bytes": 5058,
+      "seconds": 0.26
+    },
+    "putt": {
+      "file": "sfx-putt.mp3",
+      "bytes": 5058,
+      "seconds": 0.26
+    },
+    "wall": {
+      "file": "sfx-wall.mp3",
+      "bytes": 3804,
+      "seconds": 0.18
+    },
+    "bumper": {
+      "file": "sfx-bumper.mp3",
+      "bytes": 6730,
+      "seconds": 0.34
+    },
+    "sand": {
+      "file": "sfx-sand.mp3",
+      "bytes": 7148,
+      "seconds": 0.38
+    },
+    "water": {
+      "file": "sfx-water.mp3",
+      "bytes": 10074,
+      "seconds": 0.55
+    },
+    "boost": {
+      "file": "sfx-boost.mp3",
+      "bytes": 7566,
+      "seconds": 0.4
+    },
+    "cup": {
+      "file": "sfx-cup.mp3",
+      "bytes": 11537,
+      "seconds": 0.5
+    },
+    "ace": {
+      "file": "sfx-ace.mp3",
+      "bytes": 23554,
+      "seconds": 1.1
+    },
+    "birdie": {
+      "file": "sfx-birdie.mp3",
+      "bytes": 11537,
+      "seconds": 0.5
+    },
+    "win": {
+      "file": "sfx-win.mp3",
+      "bytes": 45497,
+      "seconds": 2.2
+    },
+    "lose": {
+      "file": "sfx-lose.mp3",
+      "bytes": 35570,
+      "seconds": 1.7
+    }
+  },
+  "source": "procedural synthesis (numpy), self-authored original audio, no ML model used",
+  "license": "CC0-1.0",
+  "sampleRate": 44100,
+  "totalBytes": 2076923
+}

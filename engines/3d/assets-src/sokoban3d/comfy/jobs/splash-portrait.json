@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "4ce36a0f-1f2e-4f44-8f3d-8e8e4836e6df",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3621,
+  "promptText": "竖版手机游戏启动屏插画：可爱 3D 皮克斯风格的微缩房间剖面，画面下方是暖光橡木地板房间，奶白木头发条机器人「小推」戴青绿针织帽与橘色围巾，推着一只带金色包角的木箱走向发光的金色圆形目标垫，房间角落有石砌壁炉和提灯，画面上方留出大片干净的深棕到暖橙渐变柔光空间，无文字，高级 3D 休闲解谜游戏启动页，竖构图。",
+  "overrides": {
+    "5": {
+      "text": "竖版手机游戏启动屏插画：可爱 3D 皮克斯风格的微缩房间剖面，画面下方是暖光橡木地板房间，奶白木头发条机器人「小推」戴青绿针织帽与橘色围巾，推着一只带金色包角的木箱走向发光的金色圆形目标垫，房间角落有石砌壁炉和提灯，画面上方留出大片干净的深棕到暖橙渐变柔光空间，无文字，高级 3D 休闲解谜游戏启动页，竖构图。"
+    },
+    "7": {
+      "width": 768,
+      "height": 1664
+    },
+    "8": {
+      "seed": 3621
+    },
+    "10": {
+      "filename_prefix": "games3d/sokoban3d/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "games3d\\sokoban3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\selected\\splash-portrait.png",
+  "bytes": 1215284,
+  "queueWaitAndRunMs": 5124,
+  "polls": 6,
+  "totalMs": 5176,
+  "wallMs": 5238,
+  "statsFile": null
+}

@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\blender\\pickup-magnet.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\lane-runner\\public\\assets\\models\\pickup-magnet.glb",
+  "bytes": 61328,
+  "elapsedMs": 656.1,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "PickupMagnet",
+      "vertices": 512,
+      "triangles": 996,
+      "materials": [
+        "MagnetPink",
+        "MagnetTip",
+        "MagnetDark"
+      ]
+    }
+  ],
+  "totalVertices": 512,
+  "totalTriangles": 996,
+  "materials": [
+    "MagnetDark",
+    "MagnetPink",
+    "MagnetTip"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,148 @@
+{
+  "suite": "td3d-smoke",
+  "generatedAt": "2026-12-29T12:44:26.970Z",
+  "appVersion": "0.20.0",
+  "browser": "Edg/159.0.4402.78",
+  "loadMs": 517,
+  "vfit": "ok",
+  "stage": {
+    "calls": 57,
+    "triangles": 24095,
+    "geometries": 131,
+    "textures": 33,
+    "quality": "ultra",
+    "dpr": 2,
+    "postfx": true,
+    "theme": "grass"
+  },
+  "checks": [
+    {
+      "id": "boot",
+      "name": "启动就绪进入主菜单（版本 0.20.0 / 默认原生品牌 / 16 GLB + 12 主题贴图绑定 / 取景 ok / 零错误）",
+      "ok": true,
+      "detail": "loadMs=517 tris=24053 calls=56 tex=25 bound=12"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单：三主题 chips + 三模式卡（战役 / 无尽 / 每日）尺寸达标",
+      "ok": true,
+      "detail": "{\"chips\":[{\"val\":\"grass\",\"on\":true,\"w\":90,\"h\":44},{\"val\":\"snow\",\"on\":false,\"w\":90,\"h\":44},{\"val\":\"lava\",\"on\":false,\"w\":90,\"h\":44}],\"cards\":[{\"act\":\"menu-campaign\",\"w\":358,\"h\":62},{\"act\":\"menu-endless\",\"w\":358,\"h\":62},{\"act\":\"menu-daily\",\"w\":358,\"h\":62}]}"
+    },
+    {
+      "id": "ultra",
+      "name": "主菜单默认画质 ultra：SSAO + Bloom + SMAA 后处理链生效",
+      "ok": true,
+      "detail": "{\"ssao\":true,\"bloom\":true,\"smaa\":true}"
+    },
+    {
+      "id": "themes",
+      "name": "真实点击切换三主题浮岛：草原 / 雪原 / 火山场景与 dataset 同步、取景 ok、零错误",
+      "ok": true,
+      "detail": "[\"snow:snow\",\"lava:lava\",\"grass:grass\"]"
+    },
+    {
+      "id": "sheets",
+      "name": "玩法与设置弹层真实打开 / 关闭，关闭后遮罩清理干净",
+      "ok": true,
+      "detail": "{\"howtoOpen\":true,\"settingsOpen\":true,\"sheetsGone\":true}"
+    },
+    {
+      "id": "campaign",
+      "name": "真实点击战役模式 → 关卡选择（12 关，grass-1 已解锁）→ 进入 grass-1：HUD / 商店 5 塔 / 初始金币与生命正确",
+      "ok": true,
+      "detail": "{\"cards\":12,\"gold\":230,\"lives\":20,\"shop\":[\"arrow:68\",\"cannon:68\",\"frost:68\",\"tesla:68\",\"flame:68\"]}"
+    },
+    {
+      "id": "build-tap",
+      "name": "真实点击商店选穿云箭塔 → 真实鼠标点击 3D 格子射线拾取建塔成功：塔数 1 / 金币 230→170 / 事件入场景",
+      "ok": true,
+      "detail": "{\"towers\":1,\"gold\":170,\"t0\":{\"id\":1,\"type\":\"arrow\",\"level\":1,\"col\":5,\"row\":4}}"
+    },
+    {
+      "id": "upgrade-sell",
+      "name": "点塔弹出详情面板 → 真实点击升级到 Lv2（金币 170→125）→ 真实点击出售（金币 125→198，面板收起）",
+      "ok": true,
+      "detail": "{\"open\":true,\"lv\":2,\"goldAfterUp\":125,\"goldAfterSell\":198,\"left\":0}"
+    },
+    {
+      "id": "wave-fight",
+      "name": "提前开波 + 3× 速度 + 实时托管：波次开始、敌人被击杀、得分 > 0、商店自动补塔、HUD 速度同步",
+      "ok": true,
+      "detail": "{\"wavePhase\":\"clearing\",\"kills\":1,\"score\":1020,\"gold\":24,\"towers\":3,\"enemies\":4,\"ss\":\"3\",\"calls\":97,\"errors\":[],\"particles\":13}"
+    },
+    {
+      "id": "pause",
+      "name": "HUD 暂停按钮真实点击：暂停弹层打开 / 继续后回到游玩",
+      "ok": true,
+      "detail": "{\"paused\":true,\"resumed\":true}"
+    },
+    {
+      "id": "result",
+      "name": "胜利结算：弹出结算面板（星级 / 得分 / 新纪录）、最佳成绩落盘、grass-2 解锁、出现「下一关」按钮",
+      "ok": true,
+      "detail": "{\"appPhase\":\"result\",\"stars\":3,\"score\":1750,\"best\":{\"stars\":3,\"score\":1750,\"plays\":1},\"unlockedG2\":true}"
+    },
+    {
+      "id": "next-level",
+      "name": "真实点击「下一关」进入 grass-2 并重置战场（塔 0 / 波次 1 / 金币 240 / 新主题章节）",
+      "ok": true,
+      "detail": "{\"level\":\"grass-2\",\"towers\":0,\"gold\":240}"
+    },
+    {
+      "id": "endless",
+      "name": "无尽挑战 · 熔心火山：开局即自动波次、快速建塔并托管击杀（波次 / 敌人 / 场景切换 lava）",
+      "ok": true,
+      "detail": "{\"mode\":\"endless\",\"theme\":\"lava\",\"wave\":2,\"wavePhase\":\"clearing\",\"towers\":4,\"enemies\":3,\"kills\":16,\"sceneTheme\":\"lava\",\"errors\":0}"
+    },
+    {
+      "id": "daily",
+      "name": "每日挑战：同日期确定性生成（dateKey=2026-12-29 → 模式 daily / 关卡 daily-2026-12-29 / 12 波）",
+      "ok": true,
+      "detail": "{\"mode\":\"daily\",\"dailyKey\":\"2026-12-29\",\"levelId\":\"daily-2026-12-29\",\"theme\":\"grass\",\"lives\":20,\"gold\":260}"
+    },
+    {
+      "id": "quality",
+      "name": "画质三档切换：smooth 关闭后处理 / high 生效 / ultra 开启 SSAO+Bloom+SMAA",
+      "ok": true,
+      "detail": "{\"smooth\":{\"postfx\":false,\"q\":\"smooth\",\"ds\":\"smooth\"},\"high\":{\"postfx\":true,\"q\":\"high\",\"ds\":\"high\"},\"ultra\":{\"postfx\":true,\"q\":\"ultra\",\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"ds\":\"ultra\"}}"
+    },
+    {
+      "id": "stats",
+      "name": "阶段统计与预算：draw calls ≤ 260 / 三角面 > 20000 / 贴图 ≥ 25 / 取景 ok",
+      "ok": true,
+      "detail": "{\"errors\":[],\"vfit\":\"ok\",\"calls\":57,\"triangles\":24095,\"geometries\":131,\"textures\":33,\"sw\":null,\"manifest\":\"1\"}"
+    },
+    {
+      "id": "manifest",
+      "name": "Web App Manifest 校验通过（离线安装能力见 npm run smoke:td3d:pwa）",
+      "ok": true,
+      "detail": "manifestOk=1 sw=null"
+    },
+    {
+      "id": "errors",
+      "name": "页面零未捕获异常、零 console error、零失败请求、零 4xx/5xx",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"logErrors\":[],\"loadingFailed\":[],\"httpErrors\":[]}"
+    }
+  ],
+  "stats": {
+    "calls": 57,
+    "triangles": 24095,
+    "geometries": 131,
+    "textures": 33
+  },
+  "shots": [
+    "docs/probes/2026-12-29-td3d-smoke-01-menu.png",
+    "docs/probes/2026-12-29-td3d-smoke-02-howto.png",
+    "docs/probes/2026-12-29-td3d-smoke-03-settings.png",
+    "docs/probes/2026-12-29-td3d-smoke-04-levels.png",
+    "docs/probes/2026-12-29-td3d-smoke-05-play-start.png",
+    "docs/probes/2026-12-29-td3d-smoke-06-built.png",
+    "docs/probes/2026-12-29-td3d-smoke-07-wave.png",
+    "docs/probes/2026-12-29-td3d-smoke-08-fight.png",
+    "docs/probes/2026-12-29-td3d-smoke-09-pause.png",
+    "docs/probes/2026-12-29-td3d-smoke-10-result.png",
+    "docs/probes/2026-12-29-td3d-smoke-11-endless-lava.png",
+    "docs/probes/2026-12-29-td3d-smoke-12-daily.png"
+  ]
+}

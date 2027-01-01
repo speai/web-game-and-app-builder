@@ -1,0 +1,145 @@
+{
+  "app": "hop-platform",
+  "version": "0.11.0",
+  "date": "2026-12-28",
+  "loadMs": 306,
+  "ok": true,
+  "passed": 16,
+  "total": 16,
+  "checks": [
+    {
+      "id": "boot",
+      "name": "启动就绪：ready / phase=menu / 版本 0.11.0 / errors 为空",
+      "ok": true,
+      "detail": "version=0.11.0 loadMs=306 manifestOk=1 quality=ultra"
+    },
+    {
+      "id": "boot",
+      "name": "启动屏移除 / 10 个 GLB 加载 / 角色骨骼动画 idle 可用 / 菜单场景可见",
+      "ok": true,
+      "detail": "anim=idle,jump,land platforms=9 stars=4 calls=80 tris=51990"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单 UI：标题 + 标语 + 3 张模式卡 + 12 关按钮 + 无 i18n 键泄漏",
+      "ok": true,
+      "detail": "title=\"高空跳台\" modes=3 levels=12 leak=false"
+    },
+    {
+      "id": "menu",
+      "name": "窄屏取景：vfit=ok + 窄屏 FOV 提升 + 自动演示内核在跑",
+      "ok": true,
+      "detail": "vfit=ok fov=60.3 attract={\"phase\":\"playing\",\"levelIndex\":2,\"world\":0,\"score\":0,\"elapsedMs\":1199.9999999999998,\"playerY\":1.52}"
+    },
+    {
+      "id": "sheet",
+      "name": "设置面板：从主菜单按钮打开、有 4 档画质与 2 条音量滑杆、高度合理",
+      "ok": true,
+      "detail": "{\"open\":true,\"h\":733,\"segs\":4,\"sliders\":2}"
+    },
+    {
+      "id": "sheet",
+      "name": "玩法面板：7 条说明可读",
+      "ok": true,
+      "detail": "{\"open\":true,\"items\":7}"
+    },
+    {
+      "id": "level",
+      "name": "真实点击「关卡冒险」：进入倒计时（phase=countdown + 倒计时数字可见）",
+      "ok": true,
+      "detail": "{\"phase\":\"countdown\",\"countdown\":true,\"num\":\"3\"}"
+    },
+    {
+      "id": "level",
+      "name": "第 1 关进行中：自动托管在跳跃（高度 / maxRow / 计时推进）+ 角色投影在视口内 + vfit=ok",
+      "ok": true,
+      "detail": "{\"phase\":\"playing\",\"y\":1.52,\"maxRow\":1,\"elapsed\":1533.3333333333346,\"anim\":\"idle\",\"vfit\":\"ok\",\"calls\":82,\"proj\":{\"x\":241.70411758200643,\"y\":323.6494295315576,\"visible\":true}}"
+    },
+    {
+      "id": "level",
+      "name": "第 1 关自动托管通关：result=clear、结算面板打开、评价 / 星星 / 得分入账",
+      "ok": true,
+      "detail": "score=2530 stars=3/3 rating=3 time=5517ms title=\"登顶成功！\""
+    },
+    {
+      "id": "flow",
+      "name": "「下一关」进入第 2 关倒计时；HUD 暂停键打开暂停面板",
+      "ok": true,
+      "detail": "next=countdown paused={\"phase\":\"paused\",\"sheet\":\"pause\",\"open\":true}"
+    },
+    {
+      "id": "flow",
+      "name": "继续 → 再暂停 → 重开（回到倒计时）→ 返回主菜单",
+      "ok": true,
+      "detail": "resume=playing restart=countdown menu=menu"
+    },
+    {
+      "id": "endless",
+      "name": "无尽爬塔：3 命开局、自动托管向上推进、最高高度增长、HUD 生命条可见",
+      "ok": true,
+      "detail": "{\"mode\":\"endless\",\"lives\":3,\"maxRow\":4,\"maxHeightM\":6.383333333333334,\"elapsed\":2599.9999999999986,\"world\":0,\"hudLive\":true}"
+    },
+    {
+      "id": "endless",
+      "name": "无尽爬塔强制结算：phase=result / mode=endless / result=lives",
+      "ok": true,
+      "detail": "{\"result\":\"lives\",\"mode\":\"endless\",\"score\":200,\"phase\":\"result\"}"
+    },
+    {
+      "id": "daily",
+      "name": "每日挑战：60 秒限时 / 3 命 / 同一天种子一致 / 换一天种子不同",
+      "ok": true,
+      "detail": "{\"timeLimit\":60000,\"seedA\":3709109341,\"seedB\":3709109341,\"seedC\":3692331722,\"lives\":3,\"sameDaySameSeed\":true,\"diffDayDiffSeed\":true,\"phase\":\"playing\"}"
+    },
+    {
+      "id": "quality",
+      "name": "三档画质切换：ultra / high / smooth 依次生效，ultra 开后处理、smooth 关后处理，菜单 draw calls 在预算内（≤140）",
+      "ok": true,
+      "detail": "ultra=82/52316 high=81 smooth=62 postfx=true/false"
+    },
+    {
+      "id": "errors",
+      "name": "零运行时报错 / 零控制台错误 / 零网络失败",
+      "ok": true,
+      "detail": "H.errors=0 pageErrors=0"
+    }
+  ],
+  "shots": [
+    "docs/probes/2026-12-28-hop-platform-smoke-menu.png",
+    "docs/probes/2026-12-28-hop-platform-smoke-play-level1.png",
+    "docs/probes/2026-12-28-hop-platform-smoke-result-level1.png",
+    "docs/probes/2026-12-28-hop-platform-smoke-play-endless.png"
+  ],
+  "quality": {
+    "ultra": {
+      "key": "ultra",
+      "calls": 82,
+      "tris": 52316,
+      "postfx": true,
+      "vfit": "ok",
+      "q": "ultra"
+    },
+    "high": {
+      "key": "high",
+      "calls": 81,
+      "tris": 52315,
+      "postfx": true,
+      "vfit": "ok",
+      "q": "high"
+    },
+    "smooth": {
+      "key": "smooth",
+      "calls": 62,
+      "tris": 52260,
+      "postfx": false,
+      "vfit": "ok",
+      "q": "smooth"
+    }
+  },
+  "stage": {
+    "calls": 82,
+    "triangles": 52316,
+    "postfx": true,
+    "preset": "ultra"
+  }
+}

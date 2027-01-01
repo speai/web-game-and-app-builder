@@ -1,0 +1,126 @@
+{
+  "note": "diorama（小岛沙盘 / Tiny Isle）ComfyUI 出图任务清单。模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，Apache-2.0 等宽松许可，输出无使用限制（见 docs/data/model-licenses.csv approved）。",
+  "workflow": "assets-src/diorama/comfy/workflows/z-image-diorama.json",
+  "jobs": [
+    {
+      "id": "tex-diorama-grass",
+      "out": "apps/diorama/public/assets/textures/tex-diorama-grass.png",
+      "seed": 3901,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/diorama/tex-grass",
+      "use": "草地地形砖顶面贴图（嵌入 tile-grass.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：葱郁的微缩风格草地俯视图，嫩绿与草绿交错的短草，点缀零星三叶草与小草花，柔和自然光，光照均匀，无方向性阴影，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-diorama-sand",
+      "out": "apps/diorama/public/assets/textures/tex-diorama-sand.png",
+      "seed": 3902,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/diorama/tex-sand",
+      "use": "沙滩地形砖顶面贴图（嵌入 tile-sand.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：温暖奶油金色的细沙滩俯视图，有柔和的风吹沙纹与少量细小贝壳碎粒，颗粒细腻，柔和暖光，光照均匀，无方向性阴影，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-diorama-water",
+      "out": "apps/diorama/public/assets/textures/tex-diorama-water.png",
+      "seed": 3903,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/diorama/tex-water",
+      "use": "海水地形砖顶面贴图（嵌入 tile-water.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：清澈的绿松石色浅海湾水面俯视图，柔和的水波涟漪与细腻网纹焦散，边缘泛淡淡青白光，色彩通透干净，光照均匀，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-diorama-rock",
+      "out": "apps/diorama/public/assets/textures/tex-diorama-rock.png",
+      "seed": 3904,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/diorama/tex-rock",
+      "use": "岩石地形砖顶面贴图（嵌入 tile-rock.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：暖灰色花岗岩山岩俯视图，岩石块面有自然裂纹与浅色石英脉，缝隙间点缀少量嫩绿青苔，粗粝立体质感，柔和自然光，光照均匀，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-diorama-path",
+      "out": "apps/diorama/public/assets/textures/tex-diorama-path.png",
+      "seed": 3905,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/diorama/tex-path",
+      "use": "小路地形砖顶面贴图（嵌入 tile-path.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：奶油米色与浅暖灰的小块鹅卵石步道俯视图，石块圆润、缝隙间有细草与小石子，柔和自然光，光照均匀，无方向性阴影，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-diorama-plaster",
+      "out": "apps/diorama/public/assets/textures/tex-diorama-plaster.png",
+      "seed": 3906,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/diorama/tex-plaster",
+      "use": "奶油灰泥墙面贴图（嵌入 house-cottage / cafe / chapel 等建筑）",
+      "prompt": "正方形无缝平铺游戏材质贴图：温暖奶油白的细腻灰泥墙面，带轻微手工批刮纹理与柔和斑点，干净整洁，柔和暖光，无方向性阴影，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-diorama-roof",
+      "out": "apps/diorama/public/assets/textures/tex-diorama-roof.png",
+      "seed": 3907,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/diorama/tex-roof",
+      "use": "珊瑚陶瓦屋顶贴图（嵌入 house-cottage / chapel / cafe 等建筑）",
+      "prompt": "正方形无缝平铺游戏材质贴图：珊瑚橘红色陶土瓦片屋顶俯视图，一排排圆润弧形瓦片整齐叠压，瓦面有细腻陶土颗粒与柔和色差，边缝清晰，柔和自然光，光照均匀，无方向性阴影，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-diorama-wood",
+      "out": "apps/diorama/public/assets/textures/tex-diorama-wood.png",
+      "seed": 3908,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/diorama/tex-wood",
+      "use": "暖木贴图（嵌入 base-island / dock / bench / house-cabin / windmill 等）",
+      "prompt": "正方形无缝平铺游戏材质贴图：蜂蜜色与浅焦糖色相间的细长橡木板条，木纹温润清晰、有细小木节，板缝深棕细致，柔和清漆光泽，正交俯视平铺，光照均匀，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-diorama-stone",
+      "out": "apps/diorama/public/assets/textures/tex-diorama-stone.png",
+      "seed": 3909,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/diorama/tex-stone",
+      "use": "浅色石砖贴图（嵌入 tower-stone / chapel / well / lighthouse 等）",
+      "prompt": "正方形无缝平铺游戏材质贴图：浅暖灰与米色的规整石砖砌墙面，砖块带圆润倒角与细腻石质颗粒，砖缝深灰清晰，柔和暖光，无方向性阴影，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "icon-master",
+      "out": "assets-src/diorama/comfy/selected/icon-master.png",
+      "seed": 3911,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/diorama/icon-master",
+      "use": "应用图标母版（process_comfy.py 派生 4 个尺寸）",
+      "prompt": "手机游戏应用图标，居中构图：一座圆润可爱的微缩立体海上小岛，绿草覆盖的岛上有红白条纹灯塔、奶油墙珊瑚顶的小屋、松树与樱花树、木栈桥与小帆船，四周是清澈的绿松石色海水，柔和金色阳光与淡淡光晕，移轴微缩摄影质感，圆润 3D 皮克斯风格渲染，干净无文字，高级 3D 沙盘游戏图标，纯白外底尽量少。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "assets-src/diorama/comfy/selected/splash-portrait.png",
+      "seed": 3912,
+      "width": 768,
+      "height": 1664,
+      "prefix": "games3d/diorama/splash-portrait",
+      "use": "竖屏启动屏（导出 WebP 1170×2532）",
+      "prompt": "竖版手机游戏启动屏插画：可爱 3D 皮克斯风格的微缩立体海上小岛沙盘，居中浮在清澈的绿松石色海面上，岛上有红白条纹灯塔、奶油墙珊瑚顶小屋、风车、松树与樱花树、木栈桥与小帆船，远处有柔和晨雾与金色阳光，移轴微缩摄影质感，画面上方留出大片干净的天空渐变柔光空间，无文字，高级 3D 沙盘游戏启动页，竖构图。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "assets-src/diorama/comfy/selected/splash-landscape.png",
+      "seed": 3913,
+      "width": 1664,
+      "height": 768,
+      "prefix": "games3d/diorama/splash-landscape",
+      "use": "横屏启动屏（导出 WebP 2532×1170）",
+      "prompt": "横版手机游戏启动屏插画：可爱 3D 皮克斯风格的微缩立体海上小岛沙盘，居中浮在清澈的绿松石色海面上，岛上有红白条纹灯塔、奶油墙珊瑚顶小屋、风车、松树与樱花树、木栈桥与小帆船，远处有柔和晨雾与金色阳光，移轴微缩摄影质感，左右两侧留出干净的海天渐变柔光空间，无文字，高级 3D 沙盘游戏启动页，横构图。"
+    }
+  ]
+}

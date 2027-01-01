@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "010f5bcc-ae42-4da6-af86-010262ec6696",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 20351,
+  "promptText": "可无缝平铺游戏纹理：魔法图书馆的深色胡桃木雕花护墙板，规则矩形木镶板与黄铜符文嵌条，木纹清晰带轻微做旧，暖金色柔光，正视平面构图，四方连续无缝，高细节，无文字。",
+  "overrides": {
+    "5": {
+      "text": "可无缝平铺游戏纹理：魔法图书馆的深色胡桃木雕花护墙板，规则矩形木镶板与黄铜符文嵌条，木纹清晰带轻微做旧，暖金色柔光，正视平面构图，四方连续无缝，高细节，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 20351
+    },
+    "10": {
+      "filename_prefix": "rogue3d/library-wall"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "library-wall_00001_.png",
+    "subfolder": "rogue3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\textures\\tex-rogue-library-wall.png",
+  "bytes": 1611578,
+  "queueWaitAndRunMs": 4111,
+  "polls": 5,
+  "totalMs": 4177,
+  "wallMs": 4256,
+  "statsFile": null
+}

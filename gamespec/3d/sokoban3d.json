@@ -1,0 +1,1547 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:sokoban3d",
+  "engine": "3d",
+  "slug": "sokoban3d",
+  "title": "立体推箱",
+  "titleEn": "Box Push 3D",
+  "category": {
+    "id": "puzzle",
+    "label": "益智推箱",
+    "labelEn": "Sokoban Puzzle"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:25.931Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "在 3D 微缩房间里把所有木箱推到发光目标垫上：炉火木屋 / 苔石庭院 / 极光冰屋三主题 24 关（每关带 BFS 可解性证明），撤销、提示、每日一关与限步挑战，Blender 25 件原创模型 + ComfyUI 主题贴图 + 3 首原创 BGM。",
+  "stats": {
+    "nodes": 25,
+    "verified": 25,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 11,
+    "gatesPassed": 10,
+    "gatesFailed": 0,
+    "assets": 76,
+    "assetsBytes": 13450365
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；三主题房间贴图 / 图标 / 启动屏由本地 ComfyUI 生成",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:sokoban3d:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/sokoban3d/art-bible.md",
+          "bytes": 9340,
+          "sha256": "d5aed4118a8c89e2d937d0676b821faf2e609cb09b1869f4c77bb675a9fe8f4d"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/sokoban3d/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-sokoban3d/package.json",
+          "bytes": 284,
+          "sha256": "44c84da7a40fae3c7d395523cce1d828c448660c2f3d90159ea4a02979616541"
+        },
+        {
+          "path": "engines/3d/examples/sokoban3d/sokoban3d-1.1.0-single.json",
+          "bytes": 10665,
+          "sha256": "dc69c39ed2d507ec3c4c2a117adcff6f747802e73b37032343626f4e069a3f32"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（关卡模式 / 每日一关 / 限步挑战）· 内核包 kernel-sokoban3d",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-sokoban3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-sokoban3d",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-sokoban3d/src/board.ts",
+          "bytes": 4769,
+          "sha256": "fe99c514e9858614895790107f093694faa4ef356292ba2290f09fcef79621ba"
+        },
+        {
+          "path": "engines/3d/packages/kernel-sokoban3d/src/daily.ts",
+          "bytes": 4596,
+          "sha256": "b212a1d42de60b1a93c5754f13fcc8ae234d3082b3b13f176e8a6650131a7b19"
+        },
+        {
+          "path": "engines/3d/packages/kernel-sokoban3d/src/generator.ts",
+          "bytes": 6718,
+          "sha256": "012154afb2b090e0870bf5eeb94fdd1c9f4842712f6706ffb94f41059da01ab8"
+        },
+        {
+          "path": "engines/3d/packages/kernel-sokoban3d/src/index.ts",
+          "bytes": 10565,
+          "sha256": "f80f4b10f3f35837310ca9b1454932c87b68933a90092ead1aadc4f3441913dc"
+        },
+        {
+          "path": "engines/3d/packages/kernel-sokoban3d/src/levels.ts",
+          "bytes": 9291,
+          "sha256": "ccb6f94df8214a1bfc8d7e3fa4aa6345749fc68816ceb85407d658eb0fb37b93"
+        },
+        {
+          "path": "engines/3d/packages/kernel-sokoban3d/src/solver.ts",
+          "bytes": 14901,
+          "sha256": "6eb2d8faeea5d03a6c2a02614eb1d0dd190442e20c2e77da199c84a74911242d"
+        },
+        {
+          "path": "engines/3d/packages/kernel-sokoban3d/src/types.ts",
+          "bytes": 3844,
+          "sha256": "7fd3b3adf1da9c7d8979647a7f1e970071af33169f0370246316bb83f0e673dd"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "7 个源文件 · 单测 1 个文件 / 594 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-sokoban3d/test/kernel-sokoban3d.test.ts"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（25 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/hero.glb",
+          "bytes": 172180,
+          "sha256": "745b6509fb489d5964d68e162151a5da8d00b995a009422339848deb72819c55",
+          "label": "hero"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/crate.glb",
+          "bytes": 230904,
+          "sha256": "4d8f6280aa1aabafeb0318ece9e73838eef03db72252df58303f4986d21a63dc",
+          "label": "crate"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/crate-gold.glb",
+          "bytes": 196608,
+          "sha256": "9bc3be85d4f1958dfe70e6f61d23c3e1d6a9031516e0dc709a25dab78c72c392",
+          "label": "crate-gold"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/goal-pad.glb",
+          "bytes": 50960,
+          "sha256": "f549f9d6caefb7090865ea402ab7bd21b1865aa63015d6767e276be9f9a80e18",
+          "label": "goal-pad"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/arrow-tile.glb",
+          "bytes": 41172,
+          "sha256": "d0fdfd07531259d9e98afc5b03b1911b438ad09e5555873e8df1a7c2db771d8a",
+          "label": "arrow-tile"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/plinth.glb",
+          "bytes": 8864,
+          "sha256": "e26859086c5d3853f7706393365d703016ba67e54845aaaf23c2b531b1422253",
+          "label": "plinth"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/floor-cabin.glb",
+          "bytes": 16616,
+          "sha256": "88006114963c3d49391c72c7a53ea870b3dc38d8ac484cfea0148919b7e72420",
+          "label": "floor-cabin"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/wall-cabin.glb",
+          "bytes": 32020,
+          "sha256": "34ea8c19cd44619b17a3bf32b8bcf6db4969d9f5ca13fda26830fda6c0b3863c",
+          "label": "wall-cabin"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/fireplace.glb",
+          "bytes": 152956,
+          "sha256": "7f2af861919d6f4992f00cfb716cdd3cd54e15069075902efa2ca66120cfa8cf",
+          "label": "fireplace"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/bookshelf.glb",
+          "bytes": 385528,
+          "sha256": "63c3ee28fa8a223162256eee2fbda6c733d3c978b18a2aaf222f97bee18bacf3",
+          "label": "bookshelf"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/armchair.glb",
+          "bytes": 60416,
+          "sha256": "4483dc53885f380e292aecb22e7d13f4216f6ecfd6f016d8f3473b436ebb5cac",
+          "label": "armchair"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/lantern.glb",
+          "bytes": 62048,
+          "sha256": "4633b8c546494a279e68bb7ce131e48b984ef40dc3d70540137f447fdf0be036",
+          "label": "lantern"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/rug.glb",
+          "bytes": 154368,
+          "sha256": "4efe17d69b56aa54edff785444aa2be60bc6ae0dcab20c1896933f67c20d2695",
+          "label": "rug"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/floor-garden.glb",
+          "bytes": 19184,
+          "sha256": "e153400c3f1b057a58be5c4980c910db3e2c6d68194a88a6b0b07162bf2b5767",
+          "label": "floor-garden"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/wall-garden.glb",
+          "bytes": 35604,
+          "sha256": "122d711493cb7c9807334971c7fd94028971cd9398a55ffa5ab20037570a03aa",
+          "label": "wall-garden"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/fountain.glb",
+          "bytes": 82968,
+          "sha256": "3728e992faccbb5cdfbbbc74e787c996467a9a0f497a150dccc704755265751a",
+          "label": "fountain"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/bench.glb",
+          "bytes": 131764,
+          "sha256": "8b1791d76a3858d77f212e8880c9fdaffa2f3c4fa3803a479782e1df050cd00e",
+          "label": "bench"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/lantern-post.glb",
+          "bytes": 65400,
+          "sha256": "980f36e59faae588676acb716246941a79678822cdfe64bd304eb977d90c4176",
+          "label": "lantern-post"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/planter.glb",
+          "bytes": 105464,
+          "sha256": "72f079677de6c5725ebe27a41f7342d4c8a84d14ed247042ef4881d0643ac7db",
+          "label": "planter"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/floor-ice.glb",
+          "bytes": 16792,
+          "sha256": "9b9eec0cc3873d2bf31a2c81472fe433a0685c2aee379d9240b5f275bf770eaa",
+          "label": "floor-ice"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/wall-ice.glb",
+          "bytes": 26888,
+          "sha256": "fc739e9e81fe952120cbb138bf3a1614fdb88c1c41cae766c77584352d8ad579",
+          "label": "wall-ice"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/ice-crystal.glb",
+          "bytes": 13704,
+          "sha256": "6329b161c30ee0e4fe7e93a0c58537bcb480933e49de83e860210108bfe441cd",
+          "label": "ice-crystal"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/snow-pile.glb",
+          "bytes": 28204,
+          "sha256": "7e1c7ad7e7aa81fc826c9feaccba455ce78f61f64c76b5a4e2a7439bec0e076a",
+          "label": "snow-pile"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/ice-lantern.glb",
+          "bytes": 51676,
+          "sha256": "f5d13838b345b0abe7c24d2c5abf34ecd09116f9ba503ea2c8b7166660fc933a",
+          "label": "ice-lantern"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/models/igloo-dome.glb",
+          "bytes": 74848,
+          "sha256": "f061c6da11f1296307fdb2c67385eb8ed1b23181d8ccac846669c454552829ba",
+          "label": "igloo-dome"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/sokoban3d/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/sokoban3d/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:comfy:tex-sokoban3d-wood-planks",
+      "stage": "texture",
+      "title": "炉火木屋 1x1 地板砖贴图（同时嵌入 floor-cabin.glb 与 bookshelf.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：蜂蜜色与浅焦糖色交替的长条橡木地板，细腻的木纹与年轮节疤，板缝深棕色清晰，表面柔和清漆光泽，正交俯视平铺，光照均匀，无方向性阴影，四边可无缝拼接，高级微缩房间 3D 游戏材质，无文字。",
+      "seed": 3601,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-wood-planks.jpg",
+          "bytes": 268026,
+          "sha256": "bf3edb116b6902144e2c8fe28b411d87062eb41b0abf99a358b198473307d580",
+          "label": "tex-sokoban3d-wood-planks"
+        }
+      ],
+      "durationMs": 4226,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-sokoban3d-wood-planks · 1024×1024 · 服务端 4166 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json · 母版出图（apps/sokoban3d/public/assets/textures/tex-sokoban3d-wood-planks.png）未入库，此处指向由母版派生的发布文件：tex-sokoban3d-wood-planks",
+      "evidence": [
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-wood-planks.json",
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:comfy:tex-sokoban3d-wood-crate",
+      "stage": "texture",
+      "title": "木箱正反面贴图（同时嵌入 crate.glb 与 crate-gold.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形游戏材质贴图：浅松木条横向拼接的箱板正面，每条木板有清晰木纹、圆铜钉和轻微磨损的边角，板间深色缝隙，暖色柔光，正交平面，光照均匀，高级手绘 PBR 材质，无文字。",
+      "seed": 3602,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-wood-crate.jpg",
+          "bytes": 147995,
+          "sha256": "c12d03f5f4ae00d14a47993d75e7709caad936b410829d0853d5287ce6098101",
+          "label": "tex-sokoban3d-wood-crate"
+        }
+      ],
+      "durationMs": 4214,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-sokoban3d-wood-crate · 1024×1024 · 服务端 4150 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json · 母版出图（apps/sokoban3d/public/assets/textures/tex-sokoban3d-wood-crate.png）未入库，此处指向由母版派生的发布文件：tex-sokoban3d-wood-crate",
+      "evidence": [
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-wood-crate.json",
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:comfy:tex-sokoban3d-cabin-wall",
+      "stage": "texture",
+      "title": "炉火木屋墙块贴图（嵌入 wall-cabin.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形游戏材质贴图：暖米色粗灰泥墙面被深棕色橡木横梁与斜撑十字框分隔，灰泥有细腻批刮纹理，木梁有木纹与铆钉，暖调复古，正交平面，光照均匀，无方向性阴影，高级微缩房间 3D 游戏材质，无文字。",
+      "seed": 3603,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-cabin-wall.jpg",
+          "bytes": 211129,
+          "sha256": "980d4ddcd0961f0d0753983bcedbc594e3b7d524e997520af62510fccc4da42c",
+          "label": "tex-sokoban3d-cabin-wall"
+        }
+      ],
+      "durationMs": 4199,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-sokoban3d-cabin-wall · 1024×1024 · 服务端 4137 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json · 母版出图（apps/sokoban3d/public/assets/textures/tex-sokoban3d-cabin-wall.png）未入库，此处指向由母版派生的发布文件：tex-sokoban3d-cabin-wall",
+      "evidence": [
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-cabin-wall.json",
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:comfy:tex-sokoban3d-stone-hearth",
+      "stage": "texture",
+      "title": "壁炉石砌面贴图（嵌入 fireplace.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形游戏材质贴图：暖灰色与浅褐色不规则石块砌成的壁炉墙面，石块带圆润倒角与粗粝质感，深色灰缝，带一点烟熏暖色，正交平面，光照均匀，高级 3D 游戏材质，无文字。",
+      "seed": 3604,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-stone-hearth.jpg",
+          "bytes": 367929,
+          "sha256": "0afede45d16ff7dfb0c99500dc08e72c5889fc9c522db2f27ca80b483804152c",
+          "label": "tex-sokoban3d-stone-hearth"
+        }
+      ],
+      "durationMs": 4196,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-sokoban3d-stone-hearth · 1024×1024 · 服务端 4133 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json · 母版出图（apps/sokoban3d/public/assets/textures/tex-sokoban3d-stone-hearth.png）未入库，此处指向由母版派生的发布文件：tex-sokoban3d-stone-hearth",
+      "evidence": [
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-stone-hearth.json",
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:comfy:tex-sokoban3d-stone-cobble",
+      "stage": "texture",
+      "title": "苔石庭院 1x1 地板砖贴图（同时嵌入 floor-garden.glb 与 fountain.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：大小不一的暖灰色青石板拼铺地面，石板缝里长着鲜嫩青苔与三叶草小芽，石板表面有细腻颗粒与轻微高光，正交俯视平铺，光照均匀，四边可无缝拼接，高级微缩庭院 3D 游戏材质，无文字。",
+      "seed": 3605,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-stone-cobble.jpg",
+          "bytes": 390048,
+          "sha256": "ba0fa674a891196d401adcc764b080b4788dc382b2ecbbcc4bd185ac2614da29",
+          "label": "tex-sokoban3d-stone-cobble"
+        }
+      ],
+      "durationMs": 4213,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-sokoban3d-stone-cobble · 1024×1024 · 服务端 4150 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json · 母版出图（apps/sokoban3d/public/assets/textures/tex-sokoban3d-stone-cobble.png）未入库，此处指向由母版派生的发布文件：tex-sokoban3d-stone-cobble",
+      "evidence": [
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-stone-cobble.json",
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:comfy:tex-sokoban3d-hedge-leaf",
+      "stage": "texture",
+      "title": "苔石庭院树篱墙块贴图（嵌入 wall-garden.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：修剪整齐的深绿黄杨树篱叶片表面，密实的椭圆小叶片层层叠叠，顶端嫩芽偏黄绿，底部深绿阴影，柔和自然光，正交平面，四边可无缝拼接，高级 3D 游戏材质，无文字。",
+      "seed": 3606,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-hedge-leaf.jpg",
+          "bytes": 465465,
+          "sha256": "657b0cf647bb35d4dc69ff906811c024c1ef05b250a487deea7941fd202ea46a",
+          "label": "tex-sokoban3d-hedge-leaf"
+        }
+      ],
+      "durationMs": 4240,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-sokoban3d-hedge-leaf · 1024×1024 · 服务端 4177 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json · 母版出图（apps/sokoban3d/public/assets/textures/tex-sokoban3d-hedge-leaf.png）未入库，此处指向由母版派生的发布文件：tex-sokoban3d-hedge-leaf",
+      "evidence": [
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-hedge-leaf.json",
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:comfy:tex-sokoban3d-ice-slab",
+      "stage": "texture",
+      "title": "极光冰屋 1x1 地板砖贴图（嵌入 floor-ice.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺游戏材质贴图：浅冰蓝色半透明冰块拼成的地板，内部有细腻冰裂纹与白色霜花气泡，边缘泛白光，清澈通透，正交俯视平铺，光照均匀，四边可无缝拼接，高级极地 3D 游戏材质，无文字。",
+      "seed": 3607,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-ice-slab.jpg",
+          "bytes": 276977,
+          "sha256": "d79c03702404b727ed00997fb0f143799163f02369cf41dae2fdeb89a1fbd9ba",
+          "label": "tex-sokoban3d-ice-slab"
+        }
+      ],
+      "durationMs": 4207,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-sokoban3d-ice-slab · 1024×1024 · 服务端 4147 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json · 母版出图（apps/sokoban3d/public/assets/textures/tex-sokoban3d-ice-slab.png）未入库，此处指向由母版派生的发布文件：tex-sokoban3d-ice-slab",
+      "evidence": [
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-ice-slab.json",
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:comfy:tex-sokoban3d-ice-block",
+      "stage": "texture",
+      "title": "极光冰屋冰砖墙块贴图（嵌入 wall-ice.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形游戏材质贴图：蓝白色积雪覆盖的冰砖层层砌起，砖块半透明带霜纹与淡青色寒气，砖缝有白色冰霜，冷调清透，正交平面，光照均匀，高级极地 3D 游戏材质，无文字。",
+      "seed": 3608,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-ice-block.jpg",
+          "bytes": 271686,
+          "sha256": "c2409100e1f8e1af6a31d6f113c8d7a4359f98921641e19d1c92b8faf49ec4c3",
+          "label": "tex-sokoban3d-ice-block"
+        }
+      ],
+      "durationMs": 4197,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-sokoban3d-ice-block · 1024×1024 · 服务端 4135 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json · 母版出图（apps/sokoban3d/public/assets/textures/tex-sokoban3d-ice-block.png）未入库，此处指向由母版派生的发布文件：tex-sokoban3d-ice-block",
+      "evidence": [
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-ice-block.json",
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:comfy:tex-sokoban3d-rug-weave",
+      "stage": "texture",
+      "title": "炉火木屋编织地毯贴图（嵌入 rug.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形游戏材质贴图：暖红、琥珀金与奶油白的北欧风几何编织地毯纹样，粗麻编织纹理清晰，菱形与条纹对称图案，边缘流苏收边，正交俯视，光照均匀，高级 3D 游戏材质，无文字。",
+      "seed": 3609,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-rug-weave.jpg",
+          "bytes": 529387,
+          "sha256": "6ea9da59399745770b9a866bded59f0f93e92d4dd609a89cab676d7986177864",
+          "label": "tex-sokoban3d-rug-weave"
+        }
+      ],
+      "durationMs": 4220,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-sokoban3d-rug-weave · 1024×1024 · 服务端 4160 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json · 母版出图（apps/sokoban3d/public/assets/textures/tex-sokoban3d-rug-weave.png）未入库，此处指向由母版派生的发布文件：tex-sokoban3d-rug-weave",
+      "evidence": [
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-rug-weave.json",
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版（process_comfy.py 派生 4 个尺寸）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标，居中构图：一只圆润可爱的奶白木头发条机器人，戴青绿针织帽、系橘色围巾、两只发光的青色圆眼，正把一只带金色包角的木箱推上一块发光的金色圆形目标垫，脚下是暖木地板，背景是温暖的炉火木屋微缩房间，柔和暖光与金色光粒，圆润 3D 皮克斯风格渲染，干净无文字，高级 3D 休闲解谜游戏图标，纯白外底尽量少。",
+      "seed": 3611,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/sokoban3d/comfy/selected/icon-master.png",
+          "bytes": 887040,
+          "sha256": "4c9a527261c41a5d08f92d3dfba01f4ccfc6926c576a5902ae7a7787b2de0f73"
+        }
+      ],
+      "durationMs": 4205,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4146 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json",
+      "evidence": [
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "竖屏启动屏（导出 WebP 1170×2532）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖版手机游戏启动屏插画：可爱 3D 皮克斯风格的微缩房间剖面，画面下方是暖光橡木地板房间，奶白木头发条机器人「小推」戴青绿针织帽与橘色围巾，推着一只带金色包角的木箱走向发光的金色圆形目标垫，房间角落有石砌壁炉和提灯，画面上方留出大片干净的深棕到暖橙渐变柔光空间，无文字，高级 3D 休闲解谜游戏启动页，竖构图。",
+      "seed": 3621,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/sokoban3d/comfy/selected/splash-portrait.png",
+          "bytes": 1215284,
+          "sha256": "c65a773d295a9dc80fb67d0737de87449167ea0b97d93adccb6a3309c00864f3"
+        }
+      ],
+      "durationMs": 5238,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 768×1664 · 服务端 5176 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json",
+      "evidence": [
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "横屏启动屏（导出 WebP 2532×1170）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横版手机游戏启动屏插画：可爱 3D 皮克斯风格的微缩房间剖面，画面中央偏下是暖光橡木地板房间，奶白木头发条机器人「小推」戴青绿针织帽与橘色围巾，推着一只带金色包角的木箱走向发光的金色圆形目标垫，房间角落有石砌壁炉和提灯，左右两侧留出干净的深棕到暖橙渐变柔光空间，无文字，高级 3D 休闲解谜游戏启动页，横构图。",
+      "seed": 3622,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/sokoban3d/comfy/selected/splash-landscape.png",
+          "bytes": 1282099,
+          "sha256": "b085a7050044baf954b5f71b28fb8efda46f2be60b4851e40bd416a73d9dee8a"
+        }
+      ],
+      "durationMs": 5536,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1664×768 · 服务端 5473 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json",
+      "evidence": [
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/sokoban3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 15 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-wood-planks.jpg",
+          "bytes": 268026,
+          "sha256": "bf3edb116b6902144e2c8fe28b411d87062eb41b0abf99a358b198473307d580",
+          "label": "tex-sokoban3d-wood-planks"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-wood-crate.jpg",
+          "bytes": 147995,
+          "sha256": "c12d03f5f4ae00d14a47993d75e7709caad936b410829d0853d5287ce6098101",
+          "label": "tex-sokoban3d-wood-crate"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-cabin-wall.jpg",
+          "bytes": 211129,
+          "sha256": "980d4ddcd0961f0d0753983bcedbc594e3b7d524e997520af62510fccc4da42c",
+          "label": "tex-sokoban3d-cabin-wall"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-stone-hearth.jpg",
+          "bytes": 367929,
+          "sha256": "0afede45d16ff7dfb0c99500dc08e72c5889fc9c522db2f27ca80b483804152c",
+          "label": "tex-sokoban3d-stone-hearth"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-stone-cobble.jpg",
+          "bytes": 390048,
+          "sha256": "ba0fa674a891196d401adcc764b080b4788dc382b2ecbbcc4bd185ac2614da29",
+          "label": "tex-sokoban3d-stone-cobble"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-hedge-leaf.jpg",
+          "bytes": 465465,
+          "sha256": "657b0cf647bb35d4dc69ff906811c024c1ef05b250a487deea7941fd202ea46a",
+          "label": "tex-sokoban3d-hedge-leaf"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-ice-slab.jpg",
+          "bytes": 276977,
+          "sha256": "d79c03702404b727ed00997fb0f143799163f02369cf41dae2fdeb89a1fbd9ba",
+          "label": "tex-sokoban3d-ice-slab"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-ice-block.jpg",
+          "bytes": 271686,
+          "sha256": "c2409100e1f8e1af6a31d6f113c8d7a4359f98921641e19d1c92b8faf49ec4c3",
+          "label": "tex-sokoban3d-ice-block"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/textures/tex-sokoban3d-rug-weave.jpg",
+          "bytes": 529387,
+          "sha256": "6ea9da59399745770b9a866bded59f0f93e92d4dd609a89cab676d7986177864",
+          "label": "tex-sokoban3d-rug-weave"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 70904,
+          "sha256": "29397798f31c88be385538f41474ca0ce11b7729a7c56bddde018c46fade733e",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 67006,
+          "sha256": "5b5351b7fd4bedacb35b26d816a3f4e0aa716f93b20a7889d23461267c7ce250",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/icons/icon-512.png",
+          "bytes": 375261,
+          "sha256": "d2b78d4767ff4ebdac4e785acd907271aa3a1a25d7627b7271b0f10abc1b0a3f",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/icons/icon-192.png",
+          "bytes": 69938,
+          "sha256": "2ef97b60dfaf24129cf56afc5fc7f4de1f29f010ec23050ccb429bfa5c85be1f",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/icons/icon-maskable-512.png",
+          "bytes": 227382,
+          "sha256": "2eda6a07c7b4206d5b35c8a1db03a7262f01e1d49f4ff870eead5c1b05ee1ae5",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/icons/apple-touch-icon.png",
+          "bytes": 53467,
+          "sha256": "8e81e69c4743aeee6aa86008ad40eafdaf7b92e7c438b92f8855329898ea337b",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:bgm:bgm-cabin",
+      "stage": "audio",
+      "title": "BGM · bgm-cabin",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Cozy wooden cabin puzzle music, warm acoustic guitar, soft piano melody, upright bass, gentle brushed percussion, calm thoughtful fireside mood, natural intimate mix, seamless loop.",
+      "seed": 2026123142,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/bgm/bgm-cabin.mp3",
+          "bytes": 1161409,
+          "sha256": "db7d2135c05e52d2da2264f9c1671d41a5e18bf619532a15d79c5cfdd5928268",
+          "label": "bgm-cabin"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "92 BPM · G major · 母带 58s 无缝循环 · -16.45 LUFS · TP -2.64 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:50.223Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:bgm:bgm-garden",
+      "stage": "audio",
+      "title": "BGM · bgm-garden",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Peaceful garden puzzle music, marimba melody, harp arpeggios, warm strings, light shaker, sunlit friendly thoughtful mood, balanced airy mix, seamless loop.",
+      "seed": 2026123143,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/bgm/bgm-garden.mp3",
+          "bytes": 1161410,
+          "sha256": "9a0d57b3010910fa3b66c3a9883ff93b4ed68d80402a95a43e785b414e8444cc",
+          "label": "bgm-garden"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "96 BPM · C major · 母带 58s 无缝循环 · -16.53 LUFS · TP -1.77 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:54.073Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:bgm:bgm-igloo",
+      "stage": "audio",
+      "title": "BGM · bgm-igloo",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Gentle winter igloo puzzle music, celesta melody, airy soft pads, delicate bells, warm bass, cozy snowbound calm mood, crystalline clean mix, seamless loop.",
+      "seed": 2026123144,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/bgm/bgm-igloo.mp3",
+          "bytes": 1161409,
+          "sha256": "92b9516baa57c85019f77d81981590c0c4bd1276e11e80d92610a3c3f8756b00",
+          "label": "bgm-igloo"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "86 BPM · D major · 母带 58s 无缝循环 · -16.45 LUFS · TP -1.6 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:07:57.156Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（20 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/step.mp3",
+          "bytes": 2550,
+          "sha256": "79492cbee60d1be4cb307dd9eb57a2fc49a21830c063e446d662e60286d1d3d1",
+          "label": "sfx-step"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/push.mp3",
+          "bytes": 5894,
+          "sha256": "b1e0661107320091ef26dc50c8329b7199d85171716fbaa3389327501393f1f5",
+          "label": "sfx-push"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/blocked.mp3",
+          "bytes": 3804,
+          "sha256": "4e82b3bbda01e1a3565f06f5bbf9a7c3dd6c5349ea261a0756b1b4aac6af98ac",
+          "label": "sfx-blocked"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/place.mp3",
+          "bytes": 16343,
+          "sha256": "2d05d3f456650ad032a9015e0d91a366482826bf722bb0a88c83df3e647fc5b4",
+          "label": "sfx-place"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/undo.mp3",
+          "bytes": 15507,
+          "sha256": "5569d7e881cbdbdb00a0c1e35f5c9da3c66983fa43b39d0a36a30a4a39d2665a",
+          "label": "sfx-undo"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/reset.mp3",
+          "bytes": 16761,
+          "sha256": "8a62c02addf447cb0a48ff075edf2afb0833c2871bc6a2b93c0f88535230e90d",
+          "label": "sfx-reset"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/hint.mp3",
+          "bytes": 15507,
+          "sha256": "b061894645e14415034bb13dcd60c83d36eae0a491aad1f997be76b8bdc0e7f9",
+          "label": "sfx-hint"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/click.mp3",
+          "bytes": 2132,
+          "sha256": "9e1cb5a98f6ef363427b5436d7f46de4acbeb6250978772758b450984495d358",
+          "label": "sfx-click"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/confirm.mp3",
+          "bytes": 15925,
+          "sha256": "1056904a1740bb21d78fa9b8d1caa34bf3fb8e6715a211d2e6ab83f6c54e731f",
+          "label": "sfx-confirm"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/back.mp3",
+          "bytes": 16343,
+          "sha256": "574c2e218020f97469b845e550765aad84da430f2006d3e9daa62bc3ed42deae",
+          "label": "sfx-back"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/pause.mp3",
+          "bytes": 16343,
+          "sha256": "bc6c814ffabbee1962a340a51b9ed5ea5002b7de4bfbc57411938f80d91603c3",
+          "label": "sfx-pause"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/countdown.mp3",
+          "bytes": 3804,
+          "sha256": "30018c67ef36e64b25c6f49183020aac94c4cc3ab954254f1c9a3a7457656b89",
+          "label": "sfx-countdown"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/go.mp3",
+          "bytes": 16761,
+          "sha256": "0027b9b155f3e879226023539dad3216542198cf50089d55b9bb9e90d1f7d1b2",
+          "label": "sfx-go"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/levelClear.mp3",
+          "bytes": 28464,
+          "sha256": "be4a5d8b34deb2261d68b067ee15a7743760d232d58169faed19645a69906412",
+          "label": "sfx-levelClear"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/levelFail.mp3",
+          "bytes": 24284,
+          "sha256": "ba5628cf707bd2eff7616e3838c9ddb9c7a9b7df0af8b115ecee2942fe5053be",
+          "label": "sfx-levelFail"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/movesWarn.mp3",
+          "bytes": 16761,
+          "sha256": "7c89fd37dd37d968abed64ba3b4fd0fe6d68be34625894c5a34936a3a88aa870",
+          "label": "sfx-movesWarn"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/movesOut.mp3",
+          "bytes": 20105,
+          "sha256": "d40e4bcf85bb52dbab31f2eb0bd7deab55602657279083cbf6ed4329c1a7cd8b",
+          "label": "sfx-movesOut"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/dailyDone.mp3",
+          "bytes": 19687,
+          "sha256": "046e2f008d81db2505d142a505f6b8c78c0ffbbe408858366520950810a60ba6",
+          "label": "sfx-dailyDone"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/chapterShift.mp3",
+          "bytes": 20523,
+          "sha256": "d6f6d9644495c78fc1afa4e3f500470b6b078465452ec7b7363f466c6c4ea8f2",
+          "label": "sfx-chapterShift"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/audio/sfx/newRecord.mp3",
+          "bytes": 23448,
+          "sha256": "bbfc24d2effe3f3df12a456dd4db8cd008963da122fc6179cbfdd1ddb51aac51",
+          "label": "sfx-newRecord"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/sokoban3d/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/sokoban3d/audio/sfx-manifest.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/package.json",
+          "bytes": 318,
+          "sha256": "3bdf508325015cbbe81132976024d24fa3146748354f3526a0f3e48097c08fb0"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/index.html",
+          "bytes": 4086,
+          "sha256": "51e18c1812b4747ffdc874fe3aed4c8f641b080a516966971895a40ba7b65bd2"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "39980ddff058759d050183263eea38a6526e439dc81a4d211962a14f5aaa4482"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/src/audio.ts",
+          "bytes": 3258,
+          "sha256": "c474ee74126c130465ebf6e98e7193de5c8acab7ad4c1b9bae118cfeb8df4088"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/src/i18n.ts",
+          "bytes": 10589,
+          "sha256": "f70ab12139d34877fbafd3205615fce327cb206618d659fe9411c51c718d7983"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/src/main.ts",
+          "bytes": 58000,
+          "sha256": "ac72a4fd06fa97d2f5ebd7a255bb2f4f604966dd50eb990738ed0f4e29898eed"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/src/options.ts",
+          "bytes": 11815,
+          "sha256": "483ba3b7c649b7c8a05a983eb30817918e86fee2780d3178309d1bc0faa8a1e3"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/src/scene.ts",
+          "bytes": 38137,
+          "sha256": "c06305df0fd521261954607ef48ee71eb7da72aa360ddeefbbacd6eee8cd5875"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/src/style.css",
+          "bytes": 58967,
+          "sha256": "e87f31f7451e11238fc749ee1c83ab871230106d520fccf6c06c94ec90dcc7eb"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/src/ui.ts",
+          "bytes": 25719,
+          "sha256": "ba07c5c9ffa747965c85ddaaf88d282bfffe4d672bf9c0c17a21312c4096de31"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/sokoban3d-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/sokoban3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/sokoban3d/manifest.json",
+          "bytes": 7287,
+          "sha256": "7c08e3ffa6f9942a784b73736036bf749da6cf6cef05c23b9d0ef0a1076cad30"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/sokoban3d/app.js",
+          "bytes": 1187179,
+          "sha256": "f2adbba1433f7d1a929e5120ddee3b417faa3fbd26fb1a1ee23c2cc4a74689d9"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/sokoban3d/app.css",
+          "bytes": 43814,
+          "sha256": "c5a0ebb70f1c178fe0ef3049ebd8d2cc0b0b50a33ecb9810a0bb50c9aa980eb8"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/dist/index.html",
+          "bytes": 4265,
+          "sha256": "6647d94317ffad42ea1fe4d4596486b4831819bac4b935922e7eaf686fb9bab2"
+        }
+      ],
+      "durationMs": 755,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:54.607Z · dist 84 文件 / 11.79 MB · app.js 1,187,179 B · app.css 43,814 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/sokoban3d/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/sokoban3d/sokoban3d-1.1.0-single.html",
+          "bytes": 12249576,
+          "sha256": "2dc91bc910ccf1e3ed5237ec86ce981aba0c825ab5578825d7ea77997681290e"
+        },
+        {
+          "path": "engines/3d/examples/sokoban3d/sokoban3d-1.1.0-web.zip",
+          "bytes": 9280424,
+          "sha256": "c9e77cc05016c94b58476c4a603bf1974396adc297d42b3a15f4f1b75f1e6a7c"
+        }
+      ],
+      "durationMs": 1320,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 11.68 MB（软 15 / 硬 20 MB）· 内联 67 文件（26 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 1078 ms / 首屏 1143 ms） · Web ZIP 86 条目",
+      "evidence": [
+        "engines/3d/examples/sokoban3d/sokoban3d-1.1.0-single.json",
+        "engines/3d/examples/sokoban3d/sokoban3d-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:sokoban3d:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头缓慢推向暖光木屋剖面，小探险家推着木箱在发光圆环上移动，壁炉火光轻轻摇曳，吊灯暖光流动，空气尘埃缓缓漂浮，温馨微缩模型质感，画面稳定连贯，无文字",
+      "seed": 20261238,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 67006,
+          "sha256": "5b5351b7fd4bedacb35b26d816a3f4e0aa716f93b20a7889d23461267c7ce250",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/video/intro.mp4",
+          "bytes": 454781,
+          "sha256": "f1ef7ce9f3401b0081da6dfc6204ccaac5edccf9e1faa36a0f78bf1108d8db6a",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/video/intro-master.mp4",
+          "bytes": 988417,
+          "sha256": "968537e769ce29600e84677275fd4157ad1d0af453ff03b363b6e44736d192ac",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/video/outro.mp4",
+          "bytes": 400579,
+          "sha256": "fd764b857a1f7ef980029aa10b3a16b6dda9b2ebf10c9713d1d87b74a5ad3968",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/sokoban3d/public/assets/video/transition.mp4",
+          "bytes": 1091890,
+          "sha256": "1c652c5ec423f95b015be5ca8731153e8ad091920e01da61788da8c5ee347d6c",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1693773,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 0.43 MB · SSIM 0.941 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 0.94 MB · SSIM 0.953 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 0.38 MB · SSIM 0.943 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.062s · 1.04 MB · SSIM 0.942 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/sokoban3d/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/sokoban3d-intro-fast-20261231T074812.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/sokoban3d-strip.jpg",
+        "engines/3d/apps/sokoban3d/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/sokoban3d-intro-master-20261231T104906.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/sokoban3d-master-strip.jpg",
+        "engines/3d/apps/sokoban3d/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/sokoban3d-outro-fast-20261231T152258.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/sokoban3d-outro-strip.jpg",
+        "engines/3d/apps/sokoban3d/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/sokoban3d-transition-fast-20261231T162905.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/sokoban3d-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.941（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.953（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.943（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.062s · 首帧 SSIM 0.942（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "19/19 项通过 · app v0.17.1 · 载入 855 ms",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-sokoban3d-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "11/11 项通过 · app v0.17.1",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-sokoban3d-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 23/23 · 矩阵 1/1 · safe-area 3/3 · 3d 4/4 · app-feel 14/14 · 运行时 1/1",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-sokoban3d-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 1 · 待补 0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-sokoban3d-budget.json"
+    },
+    {
+      "id": "levels-verify",
+      "name": "关卡可解性校验",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "关卡 24 关 · 每日 30 天 · 失败 0",
+      "date": "2026-12-28",
+      "evidence": "engines/3d/docs/probes/2026-12-28-sokoban3d-levels-verify.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 1078 ms / 首屏 1143 ms · 内联 67 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/sokoban3d/sokoban3d-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 594 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-sokoban3d/test/kernel-sokoban3d.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/sokoban3d/assets.manifest.json",
+      "role": "manifest",
+      "note": "76 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/sokoban3d/sokoban3d-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-sokoban3d/test/kernel-sokoban3d.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "12 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-wood-planks.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\comfy\\workflows\\z-image-sokoban3d.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-wood-crate.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-cabin-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-stone-hearth.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-stone-cobble.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-hedge-leaf.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-ice-slab.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-ice-block.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/comfy/jobs/tex-sokoban3d-rug-weave.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/assets-src/sokoban3d/audio/sfx-manifest.json",
+      "role": "manifest"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/sokoban3d/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 84 文件"
+    },
+    {
+      "path": "engines/3d/examples/sokoban3d/sokoban3d-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 86 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-sokoban3d-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-sokoban3d-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-sokoban3d-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-sokoban3d-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-28-sokoban3d-levels-verify.json",
+      "role": "probe",
+      "note": "关卡校验报告"
+    }
+  ]
+}

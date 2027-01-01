@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\blender\\tile-wall.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\tilt-maze\\public\\assets\\models\\tile-wall.glb",
+  "bytes": 29800,
+  "elapsedMs": 342.0,
+  "scene": "TM_tile-wall",
+  "objectCount": 3,
+  "objectsByType": {
+    "MESH": 3
+  },
+  "meshes": [
+    {
+      "name": "WallBody",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "WallBody"
+      ]
+    },
+    {
+      "name": "WallCap",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "WallCap"
+      ]
+    },
+    {
+      "name": "AccentGold_grp",
+      "vertices": 48,
+      "triangles": 80,
+      "materials": [
+        "AccentGold"
+      ]
+    }
+  ],
+  "totalVertices": 160,
+  "totalTriangles": 296,
+  "materials": [
+    "AccentGold",
+    "WallBody",
+    "WallCap"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

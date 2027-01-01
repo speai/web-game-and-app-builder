@@ -1,0 +1,167 @@
+{
+  "generatedAt": "2026-12-29T04:08:30.551Z",
+  "app": "cube-turn",
+  "suite": "cube-turn-smoke",
+  "version": "0.17.1",
+  "date": "2026-12-29",
+  "loadMs": 576,
+  "ok": true,
+  "passed": 23,
+  "total": 23,
+  "quality": "ultra",
+  "stage": {
+    "calls": 107,
+    "triangles": 21647,
+    "postfx": true,
+    "preset": "ultra",
+    "theme": "gold",
+    "geometries": 30,
+    "textures": 36
+  },
+  "shots": [
+    "docs/probes/2026-12-29-cube-turn-smoke-01-howto.png",
+    "docs/probes/2026-12-29-cube-turn-smoke-02-result-timed.png",
+    "docs/probes/2026-12-29-cube-turn-smoke-03-result-timeout.png",
+    "docs/probes/2026-12-29-cube-turn-smoke-04-moves.png"
+  ],
+  "checks": [
+    {
+      "id": "boot",
+      "name": "应用就绪进入主菜单（3D 魔方 26 颗方块 / 54 张贴纸已加载渲染，取景 vfit=ok，零错误）",
+      "ok": true,
+      "detail": "loadMs=576 cubies=26 stickers=54 calls=107 tris=21647 vfit=ok"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单：三模式卡（timed / moves / daily，含最佳成绩）+ 三展台主题（金 / 木 / 水晶），卡片尺寸达标",
+      "ok": true,
+      "detail": "{\"cards\":[{\"mode\":\"timed\",\"w\":358,\"h\":58},{\"mode\":\"moves\",\"w\":358,\"h\":58},{\"mode\":\"daily\",\"w\":358,\"h\":58}],\"themes\":[{\"id\":\"gold\",\"on\":true},{\"id\":\"wood\",\"on\":false},{\"id\":\"crystal\",\"on\":false}]}"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单自动演示：相机持续缓慢摆动（az 变化）且停在主菜单（无对局）、无动画卡死",
+      "ok": true,
+      "detail": "az 46→50 calls=107"
+    },
+    {
+      "id": "menu",
+      "name": "主题真实点击切换：水晶 / 胡桃木 / 鎏金依次生效（场景 + dataset + 选项 + 选中态 + 取景 ok）",
+      "ok": true,
+      "detail": "[\"crystal→crystal/crystal/crystal\",\"wood→wood/wood/wood\",\"gold→gold/gold/gold\"]"
+    },
+    {
+      "id": "menu",
+      "name": "玩法面板：真实点「怎么玩」打开、内容非空、点 ✕ 关闭",
+      "ok": true,
+      "detail": "{\"kind\":\"howto\",\"visible\":true,\"rows\":2,\"text\":269}"
+    },
+    {
+      "id": "menu",
+      "name": "设置面板：真实点开，画质 smooth↔ultra 生效（选项 + dataset + 渲染档位），触感 开→关→开，语言 EN↔中文切换并回写，点 ✕ 关闭",
+      "ok": true,
+      "detail": "{\"set0\":{\"kind\":\"settings\",\"visible\":true,\"quality\":\"auto\",\"lang\":\"zh\",\"haptics\":true},\"setSmooth\":{\"q\":\"smooth\",\"ds\":\"smooth\",\"infoQ\":\"smooth\",\"on\":\"smooth\"},\"setUltra\":{\"q\":\"ultra\",\"ds\":\"ultra\",\"infoQ\":\"ultra\"},\"setHap1\":false,\"setHap2\":true,\"setEn\":{\"lang\":\"en\",\"title\":\"CUBE TURN 3D\",\"sheetTitle\":\"Settings\"},\"setZh\":\"zh\"}"
+    },
+    {
+      "id": "timed",
+      "name": "限时复原：真实点模式卡开局进入 3-2-1 倒计时（倒计时层可见）",
+      "ok": true,
+      "detail": "{\"phase\":\"countdown\",\"countVisible\":true,\"mode\":\"timed\",\"dir\":false}"
+    },
+    {
+      "id": "timed",
+      "name": "跳过倒计时 → 打乱动画逐层播放并完成（12 步打乱收尾：scrambleLeft=0、进入可操作态、6 面未复原）",
+      "ok": true,
+      "detail": "{\"phase\":\"playing\",\"scramble\":[\"L'\",\"D'\",\"U'\",\"F'\",\"L'\",\"D\",\"R'\",\"D\",\"R'\",\"B\",\"F\",\"B'\"],\"left\":0,\"moves\":0,\"faces\":0,\"planLen\":12}"
+    },
+    {
+      "id": "timed",
+      "name": "真实点 Dock 面键「右」：触发转层动画（isAnimating=true）→ 落定后步数 0→1、历史记录 R",
+      "ok": true,
+      "detail": "animMid=true moves=1 history=[\"R\"] popups=1"
+    },
+    {
+      "id": "timed",
+      "name": "转向切换：点 Dock 转向键切为逆时针（aria-pressed=true + is-prime）→ 点「上」记录 U' → 再点回顺时针",
+      "ok": true,
+      "detail": "{\"dir1\":{\"dir\":true,\"pressed\":\"true\",\"cls\":true},\"last\":\"U'\",\"dir2\":false}"
+    },
+    {
+      "id": "timed",
+      "name": "提示：真实点提示键 → 魔方亮环（hintFace 非空）+ 横幅给出下一步走法；按提示走一步后提示清除、步数 +1",
+      "ok": true,
+      "detail": "{\"hintFace\":\"U\",\"banner\":\"提示：上 ↻\",\"mv\":\"U\",\"moves\":3,\"after\":null}"
+    },
+    {
+      "id": "timed",
+      "name": "键盘：D 转「下」一层、Shift+D 反向（历史追加 D 与 D'），步数 3→5",
+      "ok": true,
+      "detail": "[\"D\",\"D'\"]"
+    },
+    {
+      "id": "timed",
+      "name": "射线拾取：点击魔方「前」面中心贴纸 → 命中 F → 真实转层成功（步数 5→6）",
+      "ok": true,
+      "detail": "{\"pf\":{\"x\":121,\"y\":399,\"pick\":\"F\"},\"moves\":6,\"last\":\"F\"}"
+    },
+    {
+      "id": "timed",
+      "name": "OrbitCam 拖拽环绕：在魔方上拖动 70px → 相机方位角变化（不误触转层，步数不变）",
+      "ok": true,
+      "detail": "az 39→4 elev 29→36"
+    },
+    {
+      "id": "timed",
+      "name": "自动托管真实通关：真实内核转层 + 3D 动画 → 结算（cleared、3 星评价、得分 ≥ 1000、新纪录写入最佳）",
+      "ok": true,
+      "detail": "{\"score\":2484,\"rating\":3,\"moves\":20,\"timeMs\":7632,\"best\":2484,\"sheet\":\"result\"}"
+    },
+    {
+      "id": "timed",
+      "name": "通关预算：结算画面 draw calls ≤ 140、取景 vfit=ok、零错误",
+      "ok": true,
+      "detail": "calls=107 tris=21647 vfit=ok"
+    },
+    {
+      "id": "timed",
+      "name": "再来一局：结算页点「再来一局」→ 新一局倒计时 → 跳过并完成打乱；点 HUD 暂停键 → paused + 暂停面板；点「继续」恢复 playing",
+      "ok": true,
+      "detail": "{\"re1\":\"countdown\",\"paused\":{\"phase\":\"paused\",\"sheet\":\"pause\",\"ds\":\"paused\"},\"resumed\":\"playing\"}"
+    },
+    {
+      "id": "timed",
+      "name": "超时结算：forceFail(timeout) → 结算面板（未通关 / 原因 timeout / 不覆盖更高最佳纪录）",
+      "ok": true,
+      "detail": "{\"dsResult\":\"timeout\",\"cleared\":false,\"reason\":\"timeout\",\"best\":2484}"
+    },
+    {
+      "id": "timed",
+      "name": "结算页点「返回主菜单」：回到主菜单（menu 可见、vfit=ok、自动演示恢复）",
+      "ok": true,
+      "detail": "{\"phase\":\"menu\",\"dsPhase\":\"menu\",\"vfit\":\"ok\",\"menuVisible\":true}"
+    },
+    {
+      "id": "moves",
+      "name": "步数挑战：真实点模式卡开局（预算 28 步、HUD 剩余步数胶囊显示 28）→ 真实点「左」转一层后剩余步数 28→27",
+      "ok": true,
+      "detail": "{\"moveLimit\":28,\"before\":{\"hidden\":false,\"label\":\"剩余步数\",\"v\":\"28\"},\"afterLeft\":27}"
+    },
+    {
+      "id": "moves",
+      "name": "步数耗尽结算：结算面板显示未通关（原因 moves），dataset.result=moves",
+      "ok": true,
+      "detail": "{\"dsResult\":\"moves\",\"reason\":\"moves\"}"
+    },
+    {
+      "id": "daily",
+      "name": "每日打乱：同一天两次开局题面完全一致（dayKey + seed + 打乱序列相同），通关写入每日最佳",
+      "ok": true,
+      "detail": "{\"dayKey\":\"20261229\",\"seed\":492297680,\"planLen\":14,\"samePlan\":true,\"dailySolved\":true,\"score\":2940,\"best\":2940}"
+    },
+    {
+      "id": "runtime",
+      "name": "收尾：回主菜单取景 ok、draw calls ≤ 140、全程零应用错误 / 零控制台错误 / 零网络失败",
+      "ok": true,
+      "detail": "calls=107 tris=21647 vfit=ok pageErrors=0"
+    }
+  ]
+}

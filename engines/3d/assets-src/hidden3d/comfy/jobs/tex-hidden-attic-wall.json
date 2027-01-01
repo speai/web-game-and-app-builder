@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "ce2767e1-1596-41ef-885f-dd8914877e86",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 10331,
+  "promptText": "可平铺无缝做旧深棕色实木木板墙纹理，竖向拼接的旧橡木护墙板，细腻木纹、节疤与岁月磨损，温暖胡桃木色调，均匀受光无强阴影，俯视正交 PBR 基色贴图，正方形，无文字，无边框。",
+  "overrides": {
+    "5": {
+      "text": "可平铺无缝做旧深棕色实木木板墙纹理，竖向拼接的旧橡木护墙板，细腻木纹、节疤与岁月磨损，温暖胡桃木色调，均匀受光无强阴影，俯视正交 PBR 基色贴图，正方形，无文字，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 10331
+    },
+    "10": {
+      "filename_prefix": "hidden3d/attic-wall"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "attic-wall_00001_.png",
+    "subfolder": "hidden3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\textures\\tex-hidden-attic-wall.png",
+  "bytes": 1504975,
+  "queueWaitAndRunMs": 4089,
+  "polls": 5,
+  "totalMs": 4131,
+  "wallMs": 4196,
+  "statsFile": null
+}

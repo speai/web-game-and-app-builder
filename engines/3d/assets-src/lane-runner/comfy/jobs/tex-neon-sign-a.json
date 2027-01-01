@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "d85c750d-61ca-497f-b3d2-6abcc1ebc179",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 1211,
+  "promptText": "一块正方形霓虹灯牌特写：深蓝黑色金属底板上，由青色与洋红色的发光霓虹灯管组成的抽象几何图案——向前的双箭头、三道速度线与六边形环，灯管边缘有柔和光晕，玻璃灯管质感，对称居中构图，平面正视设计图，极简，无文字无字母。",
+  "overrides": {
+    "5": {
+      "text": "一块正方形霓虹灯牌特写：深蓝黑色金属底板上，由青色与洋红色的发光霓虹灯管组成的抽象几何图案——向前的双箭头、三道速度线与六边形环，灯管边缘有柔和光晕，玻璃灯管质感，对称居中构图，平面正视设计图，极简，无文字无字母。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 1211
+    },
+    "10": {
+      "filename_prefix": "games3d/lane-runner/tex-neon-sign-a"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-neon-sign-a_00002_.png",
+    "subfolder": "games3d\\lane-runner",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\lane-runner\\public\\assets\\textures\\tex-neon-sign-a.png",
+  "bytes": 1091080,
+  "queueWaitAndRunMs": 4090,
+  "polls": 5,
+  "totalMs": 4142,
+  "wallMs": 4205,
+  "statsFile": null
+}

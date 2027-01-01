@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\floor-ice.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\floor-ice.glb",
+  "bytes": 68300,
+  "elapsedMs": 349.6,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "floor-ice",
+      "vertices": 696,
+      "triangles": 1344,
+      "materials": [
+        "R_IceTile",
+        "R_StoneDark",
+        "R_IceDeep",
+        "R_IceWhite"
+      ]
+    }
+  ],
+  "totalVertices": 696,
+  "totalTriangles": 1344,
+  "materials": [
+    "R_IceDeep",
+    "R_IceTile",
+    "R_IceWhite",
+    "R_StoneDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

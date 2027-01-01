@@ -1,0 +1,125 @@
+{
+  "generatedAt": "2026-12-30T00:33:53.818Z",
+  "suite": "golf3d-pwa",
+  "version": "0.22.0",
+  "swVersion": "golf3d-v0.22.0",
+  "cache": {
+    "key": "golf3d-v0.22.0",
+    "entries": 74,
+    "assets": 67
+  },
+  "offlineLoadMs": 459,
+  "offlinePlay": {
+    "play": {
+      "mode": "tour",
+      "world": "garden",
+      "holeId": "garden-1",
+      "holesTotal": 18,
+      "strokes": 0,
+      "merged": 38,
+      "holeObjects": 9,
+      "calls": 163,
+      "triangles": 61705,
+      "texturesBound": 25,
+      "vfit": "ok",
+      "errors": []
+    },
+    "shotSettled": {
+      "shotsFired": 1,
+      "strokes": 1,
+      "holeNumber": 1,
+      "phase": "holed",
+      "errors": 0
+    },
+    "result": {
+      "score": 9000,
+      "stars": 3,
+      "result": "win"
+    },
+    "calls": 197,
+    "triangles": 50761
+  },
+  "shots": [
+    "docs/probes/2026-12-30-golf3d-pwa-offline-menu.png",
+    "docs/probes/2026-12-30-golf3d-pwa-offline-play.png",
+    "docs/probes/2026-12-30-golf3d-pwa-offline-after-shot.png",
+    "docs/probes/2026-12-30-golf3d-pwa-offline-result.png"
+  ],
+  "ok": true,
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw.js VERSION 与版本一致（golf3d-v<ver>）",
+      "ok": true,
+      "detail": "swVersion=golf3d-v0.22.0"
+    },
+    {
+      "id": "dist",
+      "name": "sw-assets.json 非空且含关键资产（14 GLB / 25 张世界贴图 + 球法线 / 3 BGM + 16 SFX / 启动屏 / 图标）",
+      "ok": true,
+      "detail": "entries=67"
+    },
+    {
+      "id": "sw",
+      "name": "Service Worker 注册成功并接管页面",
+      "ok": true,
+      "detail": "{\"active\":true,\"controller\":true,\"scope\":\"http://127.0.0.1:63688/\"}"
+    },
+    {
+      "id": "sw",
+      "name": "Cache Storage 预缓存完整（缓存名 golf3d-v<ver>、条目 ≥ 72，含壳层 + 构建产物 + 67 项原创资产）",
+      "ok": true,
+      "detail": "{\"key\":\"golf3d-v0.22.0\",\"count\":74,\"probe\":{\"icons/icon-192.png\":true,\"assets/models/green.glb\":true,\"assets/models/env-garden.glb\":true,\"assets/textures/tex-golf3d-garden-fairway.jpg\":true,\"assets/textures/golf-ball-normal.jpg\":true,\"assets/audio/bgm-garden.mp3\":true,\"assets/audio/sfx-putt.mp3\":true,\"assets/ui/splash-portrait.webp\":true}}"
+    },
+    {
+      "id": "sw",
+      "name": "manifest 自检通过（dataset.manifestOk=1）",
+      "ok": true,
+      "detail": "manifestOk=1"
+    },
+    {
+      "id": "online",
+      "name": "联网首开主菜单正常（14 GLB / 25 张贴图绑定 / 取景 ok）、零应用错误",
+      "ok": true,
+      "detail": "tris=60037 calls=145 tex=30 bound=25 vfit=ok errors=0"
+    },
+    {
+      "id": "offline",
+      "name": "断网 reload：Service Worker 接管下仍能启动（主菜单就绪、球道取景 ok、无 i18n 泄漏）",
+      "ok": true,
+      "detail": "loadMs=459 tris=60037 calls=145 controller=true vfit=ok leak=false"
+    },
+    {
+      "id": "offline",
+      "name": "断网游玩：真实点击「18 洞巡回」进入花园第 1 洞（25 贴图绑定 / 静景合批 / 球道对象重建 / 取景 ok）",
+      "ok": true,
+      "detail": "hole=garden-1 merged=38 holeObjects=9 bound=25 calls=163 tris=61705"
+    },
+    {
+      "id": "offline",
+      "name": "离线拖动瞄准 + 提示 + 出杆：指针拖动改变瞄准角，提示给出球路并写入力度，出杆消耗杆数并完成物理结算",
+      "ok": true,
+      "detail": "{\"aimed\":0.813,\"previewLen\":89,\"shotStarted\":{\"shotsFired\":1,\"strokes\":1,\"disabled\":true},\"shotSettled\":{\"shotsFired\":1,\"strokes\":1,\"holeNumber\":1,\"phase\":\"holed\",\"errors\":0}}"
+    },
+    {
+      "id": "offline",
+      "name": "离线巡回结算：结算弹层弹出（星级 / 得分 / 再来一局）、ultra 后处理生效",
+      "ok": true,
+      "detail": "score=9000 stars=3 result=win quality=ultra"
+    },
+    {
+      "id": "offline",
+      "name": "离线全程零应用错误、取景 ok",
+      "ok": true,
+      "detail": "{\"appErrors\":[],\"exceptions\":[],\"vfit\":\"ok\"}"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零资源加载失败（离线预期内网络错误除外）",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"loadingFailed\":[],\"logErrors\":[]}"
+    }
+  ]
+}

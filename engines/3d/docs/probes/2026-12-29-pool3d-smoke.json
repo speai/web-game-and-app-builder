@@ -1,0 +1,161 @@
+{
+  "suite": "pool3d-smoke",
+  "generatedAt": "2026-12-29T15:33:52.023Z",
+  "appVersion": "0.21.0",
+  "browser": "Edg/159.0.4402.78",
+  "loadMs": 775,
+  "vfit": "ok",
+  "stage": {
+    "calls": 134,
+    "triangles": 171811,
+    "geometries": 154,
+    "textures": 66,
+    "quality": "ultra",
+    "dpr": 2,
+    "postfx": true,
+    "theme": "classic"
+  },
+  "checks": [
+    {
+      "id": "boot",
+      "name": "启动就绪进入主菜单（0.21.0 / 原生品牌「台球清台」/ 默认英伦球房 / 8 GLB + 43 贴图绑定 / 取景 ok / 零错误）",
+      "ok": true,
+      "detail": "loadMs=775 tris=185559 calls=142 tex=48 bound=43"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单：三主题 chips + 三模式 CTA（开始清台 / 限时挑战 / 每日球局）触控 ≥44px",
+      "ok": true,
+      "detail": "{\"chips\":[{\"val\":\"classic\",\"on\":true,\"w\":108,\"h\":46},{\"val\":\"neon\",\"on\":false,\"w\":108,\"h\":46},{\"val\":\"royal\",\"on\":false,\"w\":108,\"h\":46}],\"ctas\":[{\"act\":\"start\",\"val\":\"clear\",\"w\":336,\"h\":73},{\"act\":\"start\",\"val\":\"timed\",\"w\":164,\"h\":64},{\"act\":\"start\",\"val\":\"daily\",\"w\":164,\"h\":64}]}"
+    },
+    {
+      "id": "ultra",
+      "name": "主菜单默认画质 ultra：SSAO + Bloom + SMAA 后处理链生效",
+      "ok": true,
+      "detail": "{\"ssao\":true,\"bloom\":true,\"smaa\":true}"
+    },
+    {
+      "id": "themes",
+      "name": "真实点击切换三主题球房：赛博霓虹 / 皇室酒红 / 英伦球房场景与 dataset 同步、贴图重绑、取景 ok、零错误",
+      "ok": true,
+      "detail": "[\"neon:neon\",\"royal:royal\",\"classic:classic\"]"
+    },
+    {
+      "id": "modals",
+      "name": "玩法与设置弹层真实打开 / 关闭，关闭后弹层清理干净",
+      "ok": true,
+      "detail": "{\"howtoOpen\":true,\"settingsOpen\":true,\"sheetsGone\":true}"
+    },
+    {
+      "id": "start-clear",
+      "name": "真实点击「开始清台」进入游玩：clear / classic / 24 杆 / 15 目标球 / 击球按钮可用 / 提示·击球·托管 ≥44px / 音频解锁",
+      "ok": true,
+      "detail": "{\"shots\":24,\"shoot\":{\"x\":131,\"y\":761,\"w\":128,\"h\":58},\"audio\":{\"music\":null,\"sfx\":null},\"power\":0.62}"
+    },
+    {
+      "id": "aim-drag",
+      "name": "真实指针按住台面拖动瞄准：aimAngle 改变 / 非托管状态 / 虚线辅助线可见且预览含落点",
+      "ok": true,
+      "detail": "{\"before\":0,\"after\":-1.244,\"guide\":true}"
+    },
+    {
+      "id": "shoot",
+      "name": "力度条 input 生效（86%）→ 真实点击「击球」：杆数 24→23 消耗、物理推进到静止、HUD 同步、零错误",
+      "ok": true,
+      "detail": "{\"powerSet\":0.86,\"afterShoot\":{\"shotsLeft\":23,\"phase\":\"playing\"},\"settled\":{\"phase\":\"playing\",\"shotCount\":1,\"shotsLeft\":23,\"score\":0,\"pocketed\":0,\"scratch\":1,\"hudShots\":\"23\",\"hudScore\":\"0\",\"errors\":[]}}"
+    },
+    {
+      "id": "hint",
+      "name": "真实点击「提示」：suggestShot 给出目标球/切角/力度，瞄准角与力度写入当前杆",
+      "ok": true,
+      "detail": "{\"targetBallId\":1,\"pocket\":-1,\"cut\":1,\"power\":0.55}"
+    },
+    {
+      "id": "pause",
+      "name": "HUD 暂停按钮真实点击：暂停弹层打开 / 继续后回到游玩",
+      "ok": true,
+      "detail": "{\"paused\":true,\"resumed\":true}"
+    },
+    {
+      "id": "auto",
+      "name": "真实点击「托管」：按钮进入开启态并自动完成至少 1 杆（杆数推进 / 物理结算），可再次点击关闭",
+      "ok": true,
+      "detail": "{\"before\":1,\"after\":{\"autoMode\":true,\"shotCount\":2,\"pocketed\":0,\"score\":0,\"errors\":[]}}"
+    },
+    {
+      "id": "result",
+      "name": "清台结算：弹出结算面板（星级 / 得分 / 进球数 / 新纪录落盘）且出现「再来一局」",
+      "ok": true,
+      "detail": "{\"won\":true,\"stars\":1,\"score\":1880,\"pocketed\":15,\"best\":{\"stars\":1,\"score\":1880,\"plays\":1}}"
+    },
+    {
+      "id": "restart",
+      "name": "真实点击「再来一局」：清台模式重置（24 杆 / 0 杆 / 0 分 / 16 球全复位）",
+      "ok": true,
+      "detail": "{\"phase\":\"playing\",\"shotsLeft\":24,\"maxShots\":24,\"shotCount\":0,\"score\":0,\"pocketed\":0,\"activeBalls\":16}"
+    },
+    {
+      "id": "timed",
+      "name": "真实点击切换霓虹主题 + 限时挑战：HUD 主计时 01:30 倒计时递减、不限杆数",
+      "ok": true,
+      "detail": "{\"hud\":\"1:30\",\"before\":89.5,\"after\":88.2}"
+    },
+    {
+      "id": "timed-result",
+      "name": "限时结算：时间到强制结算、弹出可重开结算面板并落盘到 progress.timed",
+      "ok": true,
+      "detail": "{\"phase\":\"result\",\"modal\":true,\"reason\":\"time\",\"plays\":1}"
+    },
+    {
+      "id": "daily",
+      "name": "每日球局 · 皇室酒红：以今日日期确定性开局，日期键与进度一致",
+      "ok": true,
+      "detail": "{\"mode\":\"daily\",\"theme\":\"royal\",\"sceneTheme\":\"royal\",\"dailyKey\":\"2026-12-29\",\"maxShots\":24,\"dateKeyProgress\":\"\"}"
+    },
+    {
+      "id": "quality",
+      "name": "画质三档切换：smooth 关闭后处理 / high 生效 / ultra 开启 SSAO+Bloom+SMAA",
+      "ok": true,
+      "detail": "{\"smooth\":{\"postfx\":false,\"q\":\"smooth\",\"ds\":\"smooth\"},\"high\":{\"postfx\":true,\"q\":\"high\",\"ds\":\"high\"},\"ultra\":{\"postfx\":true,\"q\":\"ultra\",\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"ds\":\"ultra\"}}"
+    },
+    {
+      "id": "stats",
+      "name": "阶段统计与预算：draw calls ≤ 260 / 三角面 > 100000 / 贴图 ≥ 44 / 取景 ok",
+      "ok": true,
+      "detail": "{\"errors\":[],\"vfit\":\"ok\",\"calls\":134,\"triangles\":171811,\"geometries\":154,\"textures\":66,\"sw\":null,\"manifest\":\"1\"}"
+    },
+    {
+      "id": "manifest",
+      "name": "Web App Manifest 校验通过（离线安装能力见 npm run smoke:pool3d:pwa）",
+      "ok": true,
+      "detail": "manifestOk=1 sw=null"
+    },
+    {
+      "id": "errors",
+      "name": "页面零未捕获异常、零 console error、零失败请求、零 4xx/5xx",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"logErrors\":[],\"loadingFailed\":[],\"httpErrors\":[]}"
+    }
+  ],
+  "stats": {
+    "calls": 134,
+    "triangles": 171811,
+    "geometries": 154,
+    "textures": 66
+  },
+  "shots": [
+    "docs/probes/2026-12-29-pool3d-smoke-01-menu.png",
+    "docs/probes/2026-12-29-pool3d-smoke-02-howto.png",
+    "docs/probes/2026-12-29-pool3d-smoke-03-settings.png",
+    "docs/probes/2026-12-29-pool3d-smoke-04-play-start.png",
+    "docs/probes/2026-12-29-pool3d-smoke-05-aim-drag.png",
+    "docs/probes/2026-12-29-pool3d-smoke-06-break-shot.png",
+    "docs/probes/2026-12-29-pool3d-smoke-07-after-shot.png",
+    "docs/probes/2026-12-29-pool3d-smoke-08-hint.png",
+    "docs/probes/2026-12-29-pool3d-smoke-09-pause.png",
+    "docs/probes/2026-12-29-pool3d-smoke-10-auto.png",
+    "docs/probes/2026-12-29-pool3d-smoke-11-result.png",
+    "docs/probes/2026-12-29-pool3d-smoke-12-timed-neon.png",
+    "docs/probes/2026-12-29-pool3d-smoke-13-daily-royal.png"
+  ]
+}

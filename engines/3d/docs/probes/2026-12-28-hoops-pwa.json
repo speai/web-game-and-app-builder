@@ -1,0 +1,92 @@
+{
+  "generatedAt": "2026-12-28T02:50:34.537Z",
+  "suite": "hoops-pwa",
+  "version": "0.9.0",
+  "swVersion": "hoops-v0.9.0",
+  "cache": {
+    "key": "hoops-v0.9.0",
+    "entries": 45,
+    "assets": 38
+  },
+  "offlineLoadMs": 268,
+  "offlinePlay": {
+    "phase": "playing",
+    "score": 13,
+    "hits": 3
+  },
+  "shots": [
+    "docs/probes/2026-12-28-hoops-pwa-offline-menu.png",
+    "docs/probes/2026-12-28-hoops-pwa-offline-play.png"
+  ],
+  "ok": true,
+  "passed": 11,
+  "total": 11,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw.js VERSION 与版本一致（hoops-v<ver>）",
+      "ok": true,
+      "detail": "swVersion=hoops-v0.9.0"
+    },
+    {
+      "id": "dist",
+      "name": "sw-assets.json 非空且含关键资产（7 个 GLB / 音频 / 贴图 / 图标）",
+      "ok": true,
+      "detail": "entries=38"
+    },
+    {
+      "id": "sw",
+      "name": "Service Worker 注册成功并接管页面",
+      "ok": true,
+      "detail": "{\"active\":true,\"controller\":true,\"scope\":\"http://127.0.0.1:52960/\"}"
+    },
+    {
+      "id": "sw",
+      "name": "Cache Storage 预缓存完整（缓存名 hoops-v<ver>、条目 ≥ 38、关键资产在缓存内）",
+      "ok": true,
+      "detail": "{\"key\":\"hoops-v0.9.0\",\"count\":45,\"probe\":{\"icons/icon-192.png\":true,\"assets/models/ball.glb\":true,\"assets/models/hoop.glb\":true,\"assets/models/env-park.glb\":true,\"assets/audio/bgm-street-neon.mp3\":true,\"assets/textures/tex-hoops-beach-boardwalk.jpg\":true}}"
+    },
+    {
+      "id": "sw",
+      "name": "manifest 自检通过（dataset.manifestOk=1）",
+      "ok": true,
+      "detail": "manifestOk=1"
+    },
+    {
+      "id": "online",
+      "name": "联网首开主菜单正常（自动演示运行、3D 场景已渲染）、零应用错误",
+      "ok": true,
+      "detail": "tris=20728 calls=46 envs=1 errors=0"
+    },
+    {
+      "id": "offline",
+      "name": "断网 reload：Service Worker 接管下仍能启动（主菜单、三场景 / 篮筐 / 篮球 GLB 就绪、取景 ok、无 i18n 泄漏）",
+      "ok": true,
+      "detail": "loadMs=268 tris=20728 calls=46 controller=true vfit=ok"
+    },
+    {
+      "id": "offline",
+      "name": "断网游玩：自动托管空心命中得分（离线缓存 GLB / 音频可用、BGM 播放）",
+      "ok": true,
+      "detail": "phase=playing score=13 hits=3 bgm=bgm-street-neon"
+    },
+    {
+      "id": "offline",
+      "name": "离线游玩 ultra 后处理生效且取景 vfit=ok",
+      "ok": true,
+      "detail": "quality=ultra calls=46 tris=20728 vfit=ok"
+    },
+    {
+      "id": "offline",
+      "name": "离线全程零应用错误",
+      "ok": true,
+      "detail": "{\"appErrors\":[],\"exceptions\":[]}"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零资源加载失败（离线预期内网络错误除外）",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"loadingFailed\":[],\"logErrors\":[]}"
+    }
+  ]
+}

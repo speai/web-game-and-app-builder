@@ -1,0 +1,197 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\blender\\enemy-splitter.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\models\\enemy-splitter.glb",
+  "bytes": 93776,
+  "elapsedMs": 387.0,
+  "scene": "Scene",
+  "objectCount": 20,
+  "objectsByType": {
+    "MESH": 20
+  },
+  "meshes": [
+    {
+      "name": "Splitter_Body",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "SplitterJelly"
+      ]
+    },
+    {
+      "name": "Splitter_LobeL",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "SplitterJelly"
+      ]
+    },
+    {
+      "name": "Splitter_LobeR",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "SplitterJelly"
+      ]
+    },
+    {
+      "name": "Splitter_LobeTop",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "SplitterJellyLight"
+      ]
+    },
+    {
+      "name": "Splitter_Belly",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "SplitterJellyLight"
+      ]
+    },
+    {
+      "name": "Splitter_NucleusA",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "SplitterNucleus"
+      ]
+    },
+    {
+      "name": "Splitter_NucleusB",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "SplitterNucleus"
+      ]
+    },
+    {
+      "name": "Splitter_eyeW0",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "SplitterEyeWhite"
+      ]
+    },
+    {
+      "name": "Splitter_eyeP0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "SplitterEyePupil"
+      ]
+    },
+    {
+      "name": "Splitter_eyeG0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "SplitterEyeGlint"
+      ]
+    },
+    {
+      "name": "Splitter_eyeW1",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "SplitterEyeWhite"
+      ]
+    },
+    {
+      "name": "Splitter_eyeP1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "SplitterEyePupil"
+      ]
+    },
+    {
+      "name": "Splitter_eyeG1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "SplitterEyeGlint"
+      ]
+    },
+    {
+      "name": "Splitter_Mouth",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "SplitterJellyDark"
+      ]
+    },
+    {
+      "name": "Splitter_Bubble0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "SplitterJellyLight"
+      ]
+    },
+    {
+      "name": "Splitter_Bubble1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "SplitterJellyLight"
+      ]
+    },
+    {
+      "name": "Splitter_Bubble2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "SplitterJellyLight"
+      ]
+    },
+    {
+      "name": "Splitter_Bubble3",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "SplitterJellyLight"
+      ]
+    },
+    {
+      "name": "Splitter_BlushL",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "SplitterBlush"
+      ]
+    },
+    {
+      "name": "Splitter_BlushR",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "SplitterBlush"
+      ]
+    }
+  ],
+  "totalVertices": 1272,
+  "totalTriangles": 2464,
+  "materials": [
+    "SplitterBlush",
+    "SplitterEyeGlint",
+    "SplitterEyePupil",
+    "SplitterEyeWhite",
+    "SplitterJelly",
+    "SplitterJellyDark",
+    "SplitterJellyLight",
+    "SplitterNucleus"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

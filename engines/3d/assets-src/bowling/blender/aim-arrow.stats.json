@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\bowling\\blender\\aim-arrow.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\bowling\\public\\assets\\models\\aim-arrow.glb",
+  "bytes": 11440,
+  "elapsedMs": 356.9,
+  "scene": "bl_aim-arrow",
+  "objectCount": 2,
+  "objectsByType": {
+    "MESH": 2
+  },
+  "meshes": [
+    {
+      "name": "AimTip",
+      "vertices": 21,
+      "triangles": 38,
+      "materials": [
+        "AimCyan"
+      ]
+    },
+    {
+      "name": "AimShaft",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "AimCyan"
+      ]
+    }
+  ],
+  "totalVertices": 77,
+  "totalTriangles": 146,
+  "materials": [
+    "AimCyan"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

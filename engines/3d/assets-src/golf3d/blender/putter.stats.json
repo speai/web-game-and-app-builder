@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\blender\\putter.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\models\\putter.glb",
+  "bytes": 43216,
+  "elapsedMs": 544.5,
+  "scene": "Scene",
+  "objectCount": 7,
+  "objectsByType": {
+    "MESH": 7
+  },
+  "meshes": [
+    {
+      "name": "PutterHead",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "PutterHead"
+      ]
+    },
+    {
+      "name": "PutterFace",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "PutterFace"
+      ]
+    },
+    {
+      "name": "PutterSole",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfAccent"
+      ]
+    },
+    {
+      "name": "PutterHosel",
+      "vertices": 84,
+      "triangles": 164,
+      "materials": [
+        "PutterShaft"
+      ]
+    },
+    {
+      "name": "PutterShaft",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "PutterShaft"
+      ]
+    },
+    {
+      "name": "PutterGrip",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "PutterGrip"
+      ]
+    },
+    {
+      "name": "PutterGripRing",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "GolfAccent"
+      ]
+    }
+  ],
+  "totalVertices": 408,
+  "totalTriangles": 788,
+  "materials": [
+    "GolfAccent",
+    "PutterFace",
+    "PutterGrip",
+    "PutterHead",
+    "PutterShaft"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

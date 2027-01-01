@@ -1,0 +1,89 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\blender\\floor-lamp.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\models\\floor-lamp.glb",
+  "bytes": 42568,
+  "elapsedMs": 363.1,
+  "scene": "Scene",
+  "objectCount": 7,
+  "objectsByType": {
+    "MESH": 7
+  },
+  "meshes": [
+    {
+      "name": "Base",
+      "vertices": 120,
+      "triangles": 236,
+      "materials": [
+        "Brass"
+      ]
+    },
+    {
+      "name": "Pole",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Brass"
+      ]
+    },
+    {
+      "name": "Joint",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Shade",
+      "vertices": 44,
+      "triangles": 84,
+      "materials": [
+        "Cream"
+      ]
+    },
+    {
+      "name": "ShadeRim",
+      "vertices": 132,
+      "triangles": 264,
+      "materials": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Bulb",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "GlowWarm"
+      ]
+    },
+    {
+      "name": "Finial",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Gold"
+      ]
+    }
+  ],
+  "totalVertices": 632,
+  "totalTriangles": 1240,
+  "materials": [
+    "Brass",
+    "Cream",
+    "GlowWarm",
+    "Gold"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

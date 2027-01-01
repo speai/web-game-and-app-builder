@@ -1,0 +1,186 @@
+{
+  "note": "golf3d 迷你高尔夫 ComfyUI 出图任务清单（三世界 × 果岭草皮 / 围栏饰面 / 环境地面 / 沙坑 / 主题主视觉 = 15 张 1024² + 图标母版 + 2 张启动屏 = 18 张）。所有任务共用 z-image-golf3d.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/golf3d/comfy/workflows/z-image-golf3d.json",
+  "jobs": [
+    {
+      "id": "tex-golf3d-garden-fairway",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-garden-fairway.png",
+      "seed": 7201,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/tex-garden-fairway",
+      "use": "garden 庄园花园果岭草皮基色（球道顶面）",
+      "prompt": "正方形四方连续平铺材质贴图：欧式庄园迷你高尔夫果岭的顶级修剪短绒草坪，饱满清透的翡翠绿色，极细密均匀的草叶纤维质感，带一点点黄金时刻暖阳浸润的通透感，完全素色无图案无条纹无文字，平面正交微距正俯拍，光照均匀柔和，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-golf3d-island-fairway",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-island-fairway.png",
+      "seed": 7302,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/tex-island-fairway",
+      "use": "island 热带海岛果岭草皮基色（球道顶面）",
+      "prompt": "正方形四方连续平铺材质贴图：热带海岛度假村迷你高尔夫球道的鲜亮纯草坪，均匀柔和的黄绿色短草，草叶细密整齐，阳光通透清爽，完全纯色草皮，没有任何花朵、杂草、落叶、图案与文字，平面正交微距正俯拍，光照均匀柔和，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-golf3d-space-fairway",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-space-fairway.png",
+      "seed": 7203,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/tex-space-fairway",
+      "use": "space 太空站果岭合成球道基色（球道顶面）",
+      "prompt": "正方形四方连续平铺材质贴图：未来太空站零重力迷你高尔夫球道的深空蓝黑色合成草皮材质，表面有极细密的抗氧化纤维纹理与隐约的六边形微网格压纹，深蓝底色中透出克制的青蓝色冷光微辉，哑光细腻不反光，无文字无标志，平面正交微距正俯拍，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-golf3d-garden-rail",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-garden-rail.png",
+      "seed": 7211,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/tex-garden-rail",
+      "use": "garden 庄园白漆木栏与石质围边基色（围栏）",
+      "prompt": "正方形四方连续平铺材质贴图：欧式庄园花园围栏的象牙白手工刷漆实木饰面，细腻温润的漆面与极淡的天然木纹，边缘略微做旧的典雅质感，干净高级无污渍无文字，平面正交微距拍摄，光照均匀柔和，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-golf3d-island-rail",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-island-rail.png",
+      "seed": 7212,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/tex-island-rail",
+      "use": "island 海岛风化硬木与藤编围栏基色（围栏）",
+      "prompt": "正方形四方连续平铺材质贴图：热带海岛码头与度假球场的风化暖棕色硬木与细密藤编饰面，天然木纹清晰，阳光晒白的柔和质感，带着海风岁月痕迹，干净整洁无文字，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-golf3d-space-rail",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-space-rail.png",
+      "seed": 7213,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/tex-space-rail",
+      "use": "space 太空站碳纤金属护栏基色（围栏）",
+      "prompt": "正方形四方连续平铺材质贴图：未来太空站护栏的哑光黑碳纤维编织面板与深枪灰阳极氧化铝金属饰面，规则细密的碳纤维斜纹，接缝处有极细的冷青色发光线条若隐若现，无文字无标志，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-golf3d-garden-ground",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-garden-ground.png",
+      "seed": 7221,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/tex-garden-ground",
+      "use": "garden 花园小径石板与苔藓地面基色（球场外环境地面）",
+      "prompt": "正方形四方连续平铺材质贴图：欧式庄园花园的浅暖米色天然石板小径与石缝间细碎苔藓、细砾石，石板纹理自然古朴，阳光柔和的黄金时刻暖调，干净高级无文字，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-golf3d-island-ground",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-island-ground.png",
+      "seed": 7222,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/tex-island-ground",
+      "use": "island 海岛白沙与浅水贝壳地面基色（球场外环境地面）",
+      "prompt": "正方形四方连续平铺材质贴图：热带海岛的珊瑚白沙浅滩，细软洁白的沙粒带着浅浅的湿沙水痕与零星微小贝壳碎屑，清澈见底的碧绿海水边缘微微透亮，阳光明媚清透，无文字，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-golf3d-space-ground",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-space-ground.png",
+      "seed": 7223,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/tex-space-ground",
+      "use": "space 太空站甲板与星尘地面基色（球场外环境地面）",
+      "prompt": "正方形四方连续平铺材质贴图：未来太空站或月球基地的银灰色金属甲板地面，细密的防滑微纹理与极细的装甲拼接缝，缝隙中透出微弱的冷蓝色能量光晕，表面散布细微星尘质感，冷峻高级无文字无标志，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-golf3d-garden-sand",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-garden-sand.png",
+      "seed": 7341,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/tex-garden-sand",
+      "use": "garden 暖金沙坑基色",
+      "prompt": "正方形四方连续平铺材质贴图，纯沙地特写：极其平整均匀的暖金色高尔夫沙坑细沙，颗粒细腻如糖粉，表面光滑平顺只有非常浅的细小风纹，没有任何脚印、坑洞、凹槽、石块或杂物，黄金时刻暖阳，干净无文字，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-golf3d-island-sand",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-island-sand.png",
+      "seed": 7232,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/tex-island-sand",
+      "use": "island 珊瑚白沙坑基色",
+      "prompt": "正方形四方连续平铺材质贴图：热带海岛的珊瑚白细沙，洁白细腻的沙粒中夹杂极细小的粉白珊瑚碎屑与贝壳微粒，阳光明媚清透，干净无文字，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-golf3d-space-sand",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-space-sand.png",
+      "seed": 7343,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/tex-space-sand",
+      "use": "space 银河月尘沙坑基色",
+      "prompt": "正方形四方连续平铺材质贴图，纯沙地特写：外星星球的银灰色月尘细沙，极其细腻均匀的细沙颗粒表面，像干燥的细盐与火山灰混合的平顺质地，有非常柔和的细小沙纹，灰银色基调中点缀极细碎的淡蓝色微光晶粒，没有任何大坑、凹洞、石块或图案，冷冽干净，无文字，平面正交正俯拍，光照均匀，四边可无缝拼接，高端写实科幻 PBR 材质贴图，无边框。"
+    },
+    {
+      "id": "tex-golf3d-art-garden",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-art-garden.png",
+      "seed": 7241,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/art-garden",
+      "use": "garden 世界主题主视觉（菜单/世界选择画）",
+      "prompt": "正方形唯美写实 3D 渲染插画：黄金时刻的欧式庄园花园迷你高尔夫球场，精致修剪的翡翠绿十八洞果岭蜿蜒在花坛与绿篱之间，白色木风车障碍与红色三角小旗，一架白色石桥横跨清澈小溪，远处暖光中的庄园玻璃花房与喷泉，郁金香与绣球花盛放，金色夕阳光束与柔美体积光，电影级构图，色彩浓郁通透，高端旗舰手游主视觉质感，无文字，无画框。"
+    },
+    {
+      "id": "tex-golf3d-art-island",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-art-island.png",
+      "seed": 7242,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/art-island",
+      "use": "island 世界主题主视觉（菜单/世界选择画）",
+      "prompt": "正方形夏日唯美写实 3D 渲染插画：碧蓝清澈的热带海岛迷你高尔夫球场，翡翠绿果岭沿着木栈道延伸在绿松石色潟湖之上，高高的椰子树与茅草遮阳亭，木质风车与彩色小旗，珊瑚礁与白色沙滩，远处海平线与洁白积云，明亮通透的夏日阳光，水面波光粼粼，电影级构图，高端旗舰手游主视觉质感，无文字，无画框。"
+    },
+    {
+      "id": "tex-golf3d-art-space",
+      "out": "apps/golf3d/public/assets/textures/tex-golf3d-art-space.png",
+      "seed": 7243,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/art-space",
+      "use": "space 世界主题主视觉（菜单/世界选择画）",
+      "prompt": "正方形史诗科幻写实 3D 渲染插画：未来轨道太空站上的迷你高尔夫球场，发光青蓝与紫色能量球道悬浮在透明穹顶之下，金属甲板与全息风车障碍，霓虹小旗，穹顶外是壮丽的环形星云与巨大的蔚蓝行星，星际战舰剪影与点点星尘，冷蓝紫色调与高光霓虹对比，电影级广角构图，高端旗舰科幻手游主视觉质感，无文字，无画框。"
+    },
+    {
+      "id": "icon-master",
+      "out": "assets-src/golf3d/comfy/selected/icon-master.png",
+      "seed": 7251,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/golf3d/icon-master",
+      "use": "应用图标母版（再由 Pillow 派生 512 / 192 / maskable / apple-touch）",
+      "prompt": "手机游戏应用图标设计：近距离特写一块精致鲜亮的翡翠绿迷你高尔夫果岭，一个精致球洞中插着红白相间的旗杆与小三角旗，洞边一颗洁白光亮的高尔夫球正滚向球洞，后方一座可爱的白色木风车障碍，翠绿草坪环绕着白色木围栏，背景是黄金时刻的金色阳光与虚化的花园花丛，3D 写实渲染旗舰手游图标质感，中心构图，色彩饱满鲜亮，立体光影，干净醒目，无文字。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "assets-src/golf3d/comfy/selected/splash-portrait.png",
+      "seed": 7261,
+      "width": 768,
+      "height": 1664,
+      "prefix": "games3d/golf3d/splash-portrait",
+      "use": "竖屏启动屏主视觉（转 WebP 1170×2532）",
+      "prompt": "竖屏手机游戏主视觉插画：黄金时刻的欧式庄园花园迷你高尔夫球场全景，画面中下方是蜿蜒的翡翠绿果岭球道，白色木风车障碍与红色小旗林立，一颗白色高尔夫球在球道上滚动，四周盛开郁金香与绣球花，远处是带玻璃花房的典雅庄园与喷泉，金色夕阳穿过树梢洒下温暖体积光，画面顶部留出大面积柔和暖金色渐变天空用于标题，电影级写实 3D 渲染，浅景深，高细节，高端旗舰手游质感，无文字。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "assets-src/golf3d/comfy/selected/splash-landscape.png",
+      "seed": 7262,
+      "width": 1664,
+      "height": 768,
+      "prefix": "games3d/golf3d/splash-landscape",
+      "use": "横屏启动屏主视觉（转 WebP 2532×1170）",
+      "prompt": "横屏宽幅手机游戏主视觉插画：黄金时刻欧式庄园花园迷你高尔夫球场全景，蜿蜒的翡翠绿果岭球道串联白色风车障碍、小石桥与红色小旗，四周是盛放的花坛与绿篱，左侧远处有喷泉，右侧玻璃花房与庄园建筑在金色逆光中，一颗白色高尔夫球停在发球台等待推杆，金色夕阳光束与体积光，广角电影级构图，写实 3D 渲染，高细节，高端旗舰手游质感，无文字。"
+    }
+  ]
+}

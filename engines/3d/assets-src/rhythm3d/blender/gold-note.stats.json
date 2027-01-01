@@ -1,0 +1,104 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\blender\\gold-note.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\models\\gold-note.glb",
+  "bytes": 56552,
+  "elapsedMs": 354.9,
+  "scene": "Scene",
+  "objectCount": 9,
+  "objectsByType": {
+    "MESH": 9
+  },
+  "meshes": [
+    {
+      "name": "GoldBase",
+      "vertices": 144,
+      "triangles": 284,
+      "materials": [
+        "RhythmGoldBase"
+      ]
+    },
+    {
+      "name": "GoldCrown",
+      "vertices": 84,
+      "triangles": 164,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "GoldGem",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RhythmGoldGlow"
+      ]
+    },
+    {
+      "name": "GoldHaloA",
+      "vertices": 192,
+      "triangles": 384,
+      "materials": [
+        "RhythmGold"
+      ]
+    },
+    {
+      "name": "GoldHaloB",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "RhythmGoldGlow"
+      ]
+    },
+    {
+      "name": "GoldStar0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmGoldGlow"
+      ]
+    },
+    {
+      "name": "GoldStar1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmGoldGlow"
+      ]
+    },
+    {
+      "name": "GoldStar2",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmGoldGlow"
+      ]
+    },
+    {
+      "name": "GoldStar3",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RhythmGoldGlow"
+      ]
+    }
+  ],
+  "totalVertices": 760,
+  "totalTriangles": 1492,
+  "materials": [
+    "RhythmGold",
+    "RhythmGoldBase",
+    "RhythmGoldGlow"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

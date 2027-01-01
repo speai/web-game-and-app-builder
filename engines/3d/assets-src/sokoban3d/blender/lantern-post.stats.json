@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\lantern-post.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\lantern-post.glb",
+  "bytes": 65400,
+  "elapsedMs": 343.8,
+  "scene": "s3_lantern-post",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "LanternPostMesh",
+      "vertices": 518,
+      "triangles": 992,
+      "materials": [
+        "PostStoneDark",
+        "PostStone",
+        "PostGlow",
+        "PostHot"
+      ]
+    }
+  ],
+  "totalVertices": 518,
+  "totalTriangles": 992,
+  "materials": [
+    "PostGlow",
+    "PostHot",
+    "PostStone",
+    "PostStoneDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

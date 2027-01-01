@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\rug-round.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\rug-round.glb",
+  "bytes": 47748,
+  "elapsedMs": 346.7,
+  "scene": "Scene",
+  "objectCount": 4,
+  "objectsByType": {
+    "MESH": 4
+  },
+  "meshes": [
+    {
+      "name": "RugBase",
+      "vertices": 288,
+      "triangles": 572,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "RugMid",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "Fabric"
+      ]
+    },
+    {
+      "name": "RugCenter",
+      "vertices": 80,
+      "triangles": 156,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "RugRing",
+      "vertices": 288,
+      "triangles": 576,
+      "materials": [
+        "Fabric"
+      ]
+    }
+  ],
+  "totalVertices": 752,
+  "totalTriangles": 1492,
+  "materials": [
+    "Fabric",
+    "Palette"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

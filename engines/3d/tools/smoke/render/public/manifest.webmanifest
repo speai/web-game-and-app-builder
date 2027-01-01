@@ -1,0 +1,18 @@
+{
+  "id": "games3d-smoke",
+  "name": "3D 旗舰底座冒烟",
+  "short_name": "3D 冒烟",
+  "description": "0.2.0 渲染 / UI / 平台冒烟页 PWA manifest",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070b18",
+  "theme_color": "#070b18",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

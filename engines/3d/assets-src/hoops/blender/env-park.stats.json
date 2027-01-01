@@ -1,0 +1,280 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\blender\\env-park.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hoops\\public\\assets\\models\\env-park.glb",
+  "bytes": 1008668,
+  "elapsedMs": 399.8,
+  "scene": "HP_env-park",
+  "objectCount": 29,
+  "objectsByType": {
+    "MESH": 28,
+    "EMPTY": 1
+  },
+  "meshes": [
+    {
+      "name": "FloorPark",
+      "vertices": 4,
+      "triangles": 2,
+      "materials": [
+        "ParkConfetti"
+      ]
+    },
+    {
+      "name": "FloorSlab",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "ParkEdge"
+      ]
+    },
+    {
+      "name": "ParkBackGround",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "ParkGround"
+      ]
+    },
+    {
+      "name": "HillA",
+      "vertices": 164,
+      "triangles": 324,
+      "materials": [
+        "HillGreen"
+      ]
+    },
+    {
+      "name": "HillB",
+      "vertices": 164,
+      "triangles": 324,
+      "materials": [
+        "HillDeep"
+      ]
+    },
+    {
+      "name": "LinePaintPark_grp",
+      "vertices": 872,
+      "triangles": 1728,
+      "materials": [
+        "LinePaintPark"
+      ]
+    },
+    {
+      "name": "WheelMesh_WheelSteel",
+      "vertices": 1128,
+      "triangles": 2152,
+      "materials": [
+        "WheelSteel"
+      ]
+    },
+    {
+      "name": "WheelMesh_GondolaCoral",
+      "vertices": 324,
+      "triangles": 632,
+      "materials": [
+        "GondolaCoral"
+      ]
+    },
+    {
+      "name": "WheelMesh_CreamWhite",
+      "vertices": 448,
+      "triangles": 864,
+      "materials": [
+        "CreamWhite"
+      ]
+    },
+    {
+      "name": "WheelMesh_WindowGlow",
+      "vertices": 448,
+      "triangles": 864,
+      "materials": [
+        "WindowGlow"
+      ]
+    },
+    {
+      "name": "WheelMesh_GondolaGold",
+      "vertices": 288,
+      "triangles": 564,
+      "materials": [
+        "GondolaGold"
+      ]
+    },
+    {
+      "name": "WheelMesh_GondolaTeal",
+      "vertices": 192,
+      "triangles": 376,
+      "materials": [
+        "GondolaTeal"
+      ]
+    },
+    {
+      "name": "WheelMesh_WheelBulb",
+      "vertices": 832,
+      "triangles": 1600,
+      "materials": [
+        "WheelBulb"
+      ]
+    },
+    {
+      "name": "WheelSteelDark_grp",
+      "vertices": 224,
+      "triangles": 416,
+      "materials": [
+        "WheelSteelDark"
+      ]
+    },
+    {
+      "name": "CandyCoral_grp",
+      "vertices": 280,
+      "triangles": 528,
+      "materials": [
+        "CandyCoral"
+      ]
+    },
+    {
+      "name": "CreamWhite_grp",
+      "vertices": 544,
+      "triangles": 996,
+      "materials": [
+        "CreamWhite"
+      ]
+    },
+    {
+      "name": "WheelBulb_grp",
+      "vertices": 200,
+      "triangles": 392,
+      "materials": [
+        "WheelBulb"
+      ]
+    },
+    {
+      "name": "ParkDark_grp",
+      "vertices": 232,
+      "triangles": 348,
+      "materials": [
+        "ParkDark"
+      ]
+    },
+    {
+      "name": "GondolaGold_grp",
+      "vertices": 250,
+      "triangles": 444,
+      "materials": [
+        "GondolaGold"
+      ]
+    },
+    {
+      "name": "GondolaTeal_grp",
+      "vertices": 56,
+      "triangles": 84,
+      "materials": [
+        "GondolaTeal"
+      ]
+    },
+    {
+      "name": "GondolaCoral_grp",
+      "vertices": 216,
+      "triangles": 396,
+      "materials": [
+        "GondolaCoral"
+      ]
+    },
+    {
+      "name": "BulbWarm_grp",
+      "vertices": 1144,
+      "triangles": 2200,
+      "materials": [
+        "BulbWarm"
+      ]
+    },
+    {
+      "name": "BoothWood_grp",
+      "vertices": 112,
+      "triangles": 216,
+      "materials": [
+        "BoothWood"
+      ]
+    },
+    {
+      "name": "TentStripe_grp",
+      "vertices": 72,
+      "triangles": 136,
+      "materials": [
+        "TentStripe"
+      ]
+    },
+    {
+      "name": "BalloonCoral_grp",
+      "vertices": 502,
+      "triangles": 992,
+      "materials": [
+        "BalloonCoral"
+      ]
+    },
+    {
+      "name": "BalloonGold_grp",
+      "vertices": 324,
+      "triangles": 640,
+      "materials": [
+        "BalloonGold"
+      ]
+    },
+    {
+      "name": "BalloonTeal_grp",
+      "vertices": 324,
+      "triangles": 640,
+      "materials": [
+        "BalloonTeal"
+      ]
+    },
+    {
+      "name": "TentCounter",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TentTeal"
+      ]
+    }
+  ],
+  "totalVertices": 9416,
+  "totalTriangles": 17990,
+  "materials": [
+    "BalloonCoral",
+    "BalloonGold",
+    "BalloonTeal",
+    "BoothWood",
+    "BulbWarm",
+    "CandyCoral",
+    "CreamWhite",
+    "GondolaCoral",
+    "GondolaGold",
+    "GondolaTeal",
+    "HillDeep",
+    "HillGreen",
+    "LinePaintPark",
+    "ParkConfetti",
+    "ParkDark",
+    "ParkEdge",
+    "ParkGround",
+    "TentStripe",
+    "TentTeal",
+    "WheelBulb",
+    "WheelSteel",
+    "WheelSteelDark",
+    "WindowGlow"
+  ],
+  "images": [
+    "tex-hoops-park-confetti-normal.jpg",
+    "tex-hoops-park-confetti.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

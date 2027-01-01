@@ -1,0 +1,120 @@
+{
+  "bgm": {
+    "bgm-dungeon-march": {
+      "file": "bgm-dungeon-march.mp3",
+      "bytes": 591873,
+      "seconds": 36.923,
+      "rms": 0.1294,
+      "peak": 0.88,
+      "bpm": 104,
+      "bars": 16,
+      "notes": 128
+    },
+    "bgm-ice-chimes": {
+      "file": "bgm-ice-chimes.mp3",
+      "bytes": 699288,
+      "seconds": 43.636,
+      "rms": 0.1405,
+      "peak": 0.88,
+      "bpm": 88,
+      "bars": 16,
+      "notes": 64
+    },
+    "bgm-library-secrets": {
+      "file": "bgm-library-secrets.mp3",
+      "bytes": 641192,
+      "seconds": 40.0,
+      "rms": 0.1478,
+      "peak": 0.88,
+      "bpm": 96,
+      "bars": 16,
+      "notes": 96
+    }
+  },
+  "sfx": {
+    "step": {
+      "file": "sfx-step.mp3",
+      "bytes": 3386,
+      "seconds": 0.14
+    },
+    "hit": {
+      "file": "sfx-hit.mp3",
+      "bytes": 5058,
+      "seconds": 0.26
+    },
+    "crit": {
+      "file": "sfx-crit.mp3",
+      "bytes": 7984,
+      "seconds": 0.42
+    },
+    "hurt": {
+      "file": "sfx-hurt.mp3",
+      "bytes": 6730,
+      "seconds": 0.36
+    },
+    "shield": {
+      "file": "sfx-shield.mp3",
+      "bytes": 10492,
+      "seconds": 0.6
+    },
+    "nova": {
+      "file": "sfx-nova.mp3",
+      "bytes": 15507,
+      "seconds": 0.9
+    },
+    "whirl": {
+      "file": "sfx-whirl.mp3",
+      "bytes": 8820,
+      "seconds": 0.48
+    },
+    "guard": {
+      "file": "sfx-guard.mp3",
+      "bytes": 14671,
+      "seconds": 0.85
+    },
+    "kill": {
+      "file": "sfx-kill.mp3",
+      "bytes": 8402,
+      "seconds": 0.45
+    },
+    "coin": {
+      "file": "sfx-coin.mp3",
+      "bytes": 6730,
+      "seconds": 0.36
+    },
+    "clear": {
+      "file": "sfx-clear.mp3",
+      "bytes": 17179,
+      "seconds": 1.0
+    },
+    "portal": {
+      "file": "sfx-portal.mp3",
+      "bytes": 18851,
+      "seconds": 1.1
+    },
+    "blessing": {
+      "file": "sfx-blessing.mp3",
+      "bytes": 18851,
+      "seconds": 1.1
+    },
+    "select": {
+      "file": "sfx-select.mp3",
+      "bytes": 2968,
+      "seconds": 0.12
+    },
+    "win": {
+      "file": "sfx-win.mp3",
+      "bytes": 36405,
+      "seconds": 2.2
+    },
+    "lose": {
+      "file": "sfx-lose.mp3",
+      "bytes": 28464,
+      "seconds": 1.7
+    }
+  },
+  "source": "procedural synthesis (numpy additive / FM / filtered noise), self-authored original music & sfx, no ML model used",
+  "license": "CC0-1.0",
+  "sampleRate": 44100,
+  "totalBytes": 2142851
+}

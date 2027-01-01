@@ -1,0 +1,131 @@
+{
+  "source": "assets-src/sokoban3d/audio/synth_audio.py (numpy 合成 + ffmpeg libmp3lame 128k)",
+  "license": "CC0-1.0",
+  "sampleRate": 44100,
+  "bgm": {
+    "bgm-cabin": {
+      "file": "assets/audio/bgm/bgm-cabin.mp3",
+      "bytes": 384983,
+      "seconds": 24.0,
+      "rms": 0.1393,
+      "peak": 0.681
+    },
+    "bgm-garden": {
+      "file": "assets/audio/bgm/bgm-garden.mp3",
+      "bytes": 384983,
+      "seconds": 24.0,
+      "rms": 0.1263,
+      "peak": 0.677
+    },
+    "bgm-igloo": {
+      "file": "assets/audio/bgm/bgm-igloo.mp3",
+      "bytes": 417166,
+      "seconds": 26.0,
+      "rms": 0.1621,
+      "peak": 0.658
+    }
+  },
+  "sfx": {
+    "step": {
+      "file": "assets/audio/sfx/step.mp3",
+      "bytes": 2550,
+      "seconds": 0.08
+    },
+    "push": {
+      "file": "assets/audio/sfx/push.mp3",
+      "bytes": 5894,
+      "seconds": 0.3
+    },
+    "blocked": {
+      "file": "assets/audio/sfx/blocked.mp3",
+      "bytes": 3804,
+      "seconds": 0.18
+    },
+    "place": {
+      "file": "assets/audio/sfx/place.mp3",
+      "bytes": 16343,
+      "seconds": 0.95
+    },
+    "undo": {
+      "file": "assets/audio/sfx/undo.mp3",
+      "bytes": 15507,
+      "seconds": 0.91
+    },
+    "reset": {
+      "file": "assets/audio/sfx/reset.mp3",
+      "bytes": 16761,
+      "seconds": 0.98
+    },
+    "hint": {
+      "file": "assets/audio/sfx/hint.mp3",
+      "bytes": 15507,
+      "seconds": 0.9
+    },
+    "click": {
+      "file": "assets/audio/sfx/click.mp3",
+      "bytes": 2132,
+      "seconds": 0.07
+    },
+    "confirm": {
+      "file": "assets/audio/sfx/confirm.mp3",
+      "bytes": 15925,
+      "seconds": 0.94
+    },
+    "back": {
+      "file": "assets/audio/sfx/back.mp3",
+      "bytes": 16343,
+      "seconds": 0.96
+    },
+    "pause": {
+      "file": "assets/audio/sfx/pause.mp3",
+      "bytes": 16343,
+      "seconds": 0.96
+    },
+    "countdown": {
+      "file": "assets/audio/sfx/countdown.mp3",
+      "bytes": 3804,
+      "seconds": 0.16
+    },
+    "go": {
+      "file": "assets/audio/sfx/go.mp3",
+      "bytes": 16761,
+      "seconds": 0.98
+    },
+    "levelClear": {
+      "file": "assets/audio/sfx/levelClear.mp3",
+      "bytes": 28464,
+      "seconds": 1.7
+    },
+    "levelFail": {
+      "file": "assets/audio/sfx/levelFail.mp3",
+      "bytes": 24284,
+      "seconds": 1.44
+    },
+    "movesWarn": {
+      "file": "assets/audio/sfx/movesWarn.mp3",
+      "bytes": 16761,
+      "seconds": 0.98
+    },
+    "movesOut": {
+      "file": "assets/audio/sfx/movesOut.mp3",
+      "bytes": 20105,
+      "seconds": 1.2
+    },
+    "dailyDone": {
+      "file": "assets/audio/sfx/dailyDone.mp3",
+      "bytes": 19687,
+      "seconds": 1.15
+    },
+    "chapterShift": {
+      "file": "assets/audio/sfx/chapterShift.mp3",
+      "bytes": 20523,
+      "seconds": 1.22
+    },
+    "newRecord": {
+      "file": "assets/audio/sfx/newRecord.mp3",
+      "bytes": 23448,
+      "seconds": 1.39
+    }
+  },
+  "totalBytes": 1488078
+}

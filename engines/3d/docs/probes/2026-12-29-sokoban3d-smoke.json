@@ -1,0 +1,176 @@
+{
+  "app": "sokoban3d",
+  "version": "0.17.1",
+  "date": "2026-12-29",
+  "loadMs": 855,
+  "ok": true,
+  "passed": 19,
+  "total": 19,
+  "checks": [
+    {
+      "id": "boot",
+      "name": "启动就绪：ready / phase=menu / 版本 0.17.1 / errors 为空",
+      "ok": true,
+      "detail": "version=0.17.1 loadMs=855 manifestOk=1 quality=ultra"
+    },
+    {
+      "id": "boot",
+      "name": "启动屏移除 / 主菜单演示房间：炉火木屋 3D 场景在跑（木箱 ≥ 2、draw calls > 10、三角面 > 8000）",
+      "ok": true,
+      "detail": "boxes=2 theme=0 calls=82 tris=48305 w=6 h=6"
+    },
+    {
+      "id": "menu",
+      "name": "主菜单 UI：标题 + 标语 + 3 张模式卡 + 3 章 24 关按钮 + 未解锁关卡带锁 + 无 i18n 键泄漏",
+      "ok": true,
+      "detail": "title=\"立体推箱\" modes=3 levels=24 locked=23 leak=false"
+    },
+    {
+      "id": "menu",
+      "name": "窄屏取景：vfit=ok + 竖屏 FOV 30 + 自动演示内核在跑",
+      "ok": true,
+      "detail": "vfit=ok safe={\"x\":30,\"y\":275,\"width\":319,\"height\":261} fov=30 attract={\"phase\":\"playing\",\"level\":3,\"chapter\":0,\"moves\":5,\"boxesOnGoal\":0}"
+    },
+    {
+      "id": "sheet",
+      "name": "设置面板：从主菜单按钮打开、有 4 档画质与 2 条音量滑杆、高度合理",
+      "ok": true,
+      "detail": "{\"open\":true,\"h\":737,\"segs\":4,\"sliders\":2}"
+    },
+    {
+      "id": "sheet",
+      "name": "玩法面板：8 条说明可读",
+      "ok": true,
+      "detail": "{\"open\":true,\"items\":8}"
+    },
+    {
+      "id": "level",
+      "name": "真实点击「关卡模式」：进入倒计时（phase=countdown + 倒计时数字可见）",
+      "ok": true,
+      "detail": "{\"phase\":\"countdown\",\"countdown\":true,\"num\":\"3\"}"
+    },
+    {
+      "id": "level",
+      "name": "第 1 关进行中：按提示走一步（moves=1）→ 撤销（moves=0）→ 再走一步（moves=1）/ 主角位置前进 / 出生格投影在视口内",
+      "ok": true,
+      "detail": "{\"hint\":{\"dir\":0,\"steps\":5,\"method\":\"push\"},\"ok\":true,\"moves1\":1,\"undone\":true,\"movesBack\":0,\"moves2\":1,\"proj\":{\"x\":175.61766863378475,\"y\":455.15796380399115,\"visible\":true}}"
+    },
+    {
+      "id": "level",
+      "name": "第 1 关自动托管通关：result=clear、结算面板打开、三星入账、第 2 关解锁",
+      "ok": true,
+      "detail": "score=1000 rating=3 moves=5 par=5 pushes=3 bests={\"score\":1000,\"stars\":3,\"rating\":3,\"bestMoves\":5,\"bestPushes\":3} title=\"通关！\" stars=\"★★★\""
+    },
+    {
+      "id": "flow",
+      "name": "「下一关」进入第 2 关倒计时；HUD 标题 / 步数 / 标准步数 / 归位进度可见；D-pad 与四键 Dock 可见；HUD 暂停键打开暂停面板",
+      "ok": true,
+      "detail": "next=countdown level=1 hud={\"title\":\"第 2 关 · 门厅转角\",\"moves\":\"0\",\"par\":\"6\",\"goal\":\"0 / 1\",\"dpadVisible\":true,\"dockVisible\":true,\"dockBtns\":4} paused={\"phase\":\"paused\",\"sheet\":\"pause\",\"open\":true}"
+    },
+    {
+      "id": "flow",
+      "name": "继续 → 再暂停 → 重开（回到倒计时）→ 返回主菜单",
+      "ok": true,
+      "detail": "resume=playing restart=countdown menu=menu"
+    },
+    {
+      "id": "daily",
+      "name": "每日一关：今日日期键生成棋盘（mode=daily / 不限步 / 带最优解 / HUD 显示日期）",
+      "ok": true,
+      "detail": "{\"mode\":\"daily\",\"dayKey\":\"2026-12-29\",\"budget\":0,\"boxes\":3,\"par\":20,\"optimal\":20,\"title\":\"每日一关 · 2026-12-29\",\"phase\":\"playing\"}"
+    },
+    {
+      "id": "daily",
+      "name": "每日一关自动求解通关：result=clear、连续打卡写入（streak=1 / done=1 / lastDay=今天）、结算显示连续天数",
+      "ok": true,
+      "detail": "score=1000 moves=20 par=20 daily={\"lastDay\":\"2026-12-29\",\"streak\":1,\"bestStreak\":1,\"done\":1,\"bestScore\":1000} streak=\"连续打卡 1 天\""
+    },
+    {
+      "id": "moves",
+      "name": "限步挑战：预算 = par + max(3, ceil(par×0.25))；HUD 显示「剩余」步数与标准步数",
+      "ok": true,
+      "detail": "{\"mode\":\"moves\",\"budget\":8,\"par\":5,\"movesLabel\":\"剩余\",\"movesShown\":\"8\",\"parPill\":\"标准5\"}"
+    },
+    {
+      "id": "moves",
+      "name": "限步挑战通关：result=clear、在预算内完成、纪录写入 completed=1",
+      "ok": true,
+      "detail": "score=1000 rating=3 moves=5/8 rec={\"completed\":1,\"bestScore\":1000}"
+    },
+    {
+      "id": "moves",
+      "name": "限步挑战失败结算：phase=result / result=moves / cleared=false / 不计星",
+      "ok": true,
+      "detail": "{\"result\":\"moves\",\"cleared\":false,\"rating\":0,\"head\":\"hop-result-head hop-result-fail\"}"
+    },
+    {
+      "id": "themes",
+      "name": "三章主题场景：1-8 炉火木屋 0 / 9-16 苔石庭院 1 / 17-24 极光冰屋 2，第 24 关仍为极光冰屋章",
+      "ok": true,
+      "detail": "{\"menu\":0,\"cabin\":0,\"garden\":1,\"igloo\":2,\"last\":{\"level\":23,\"theme\":2,\"chapter\":\"2\"}}"
+    },
+    {
+      "id": "quality",
+      "name": "三档画质切换：ultra / high / smooth 依次生效，ultra 开后处理、smooth 关后处理，菜单 draw calls 在预算内（≤160）",
+      "ok": true,
+      "detail": "ultra=82/48305 high=81 smooth=68 postfx=true/false"
+    },
+    {
+      "id": "errors",
+      "name": "零运行时报错 / 零控制台错误 / 零网络失败",
+      "ok": true,
+      "detail": "H.errors=0 pageErrors=0"
+    }
+  ],
+  "shots": [
+    "docs/probes/2026-12-29-sokoban3d-smoke-menu.png",
+    "docs/probes/2026-12-29-sokoban3d-smoke-settings.png",
+    "docs/probes/2026-12-29-sokoban3d-smoke-play-level1.png",
+    "docs/probes/2026-12-29-sokoban3d-smoke-result-level1.png",
+    "docs/probes/2026-12-29-sokoban3d-smoke-pause.png",
+    "docs/probes/2026-12-29-sokoban3d-smoke-play-daily.png",
+    "docs/probes/2026-12-29-sokoban3d-smoke-result-daily.png",
+    "docs/probes/2026-12-29-sokoban3d-smoke-play-moves.png",
+    "docs/probes/2026-12-29-sokoban3d-smoke-result-moves.png"
+  ],
+  "quality": {
+    "ultra": {
+      "key": "ultra",
+      "calls": 82,
+      "tris": 48305,
+      "geos": 90,
+      "texs": 42,
+      "postfx": true,
+      "vfit": "ok",
+      "q": "ultra"
+    },
+    "high": {
+      "key": "high",
+      "calls": 81,
+      "tris": 48304,
+      "geos": 90,
+      "texs": 42,
+      "postfx": true,
+      "vfit": "ok",
+      "q": "high"
+    },
+    "smooth": {
+      "key": "smooth",
+      "calls": 68,
+      "tris": 47626,
+      "geos": 89,
+      "texs": 21,
+      "postfx": false,
+      "vfit": "ok",
+      "q": "smooth"
+    }
+  },
+  "stage": {
+    "calls": 82,
+    "triangles": 48305,
+    "postfx": true,
+    "preset": "ultra",
+    "textures": 42,
+    "geometries": 90
+  }
+}

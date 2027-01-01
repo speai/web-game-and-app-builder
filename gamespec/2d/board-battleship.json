@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:board-battleship",
+  "engine": "2d",
+  "slug": "board-battleship",
+  "title": "海战棋",
+  "titleEn": "Fleet Grid",
+  "category": {
+    "id": "board",
+    "label": "棋类对弈"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.329Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "在 8×8 双棋盘上排兵布阵、轮流开火，三档 AI 与两种舰队规模等你挑战。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 1204689
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:pool3d:bgm-classic（ACE-Step 1.5 XL Turbo，MIT，对外 CC BY 4.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:board-battleship:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id board-battleship · 内核 kernel-battleship · 2 项可调玩法 · 特性：8×8 双棋盘 · 轻型 / 完整舰队 / 三档 AI：随机搜索 → 猎杀追击 → 奇偶网格 / 换阵与视角切换 · 命中 / 击沉反馈 · 胜场记录",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:board-battleship:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/board-battleship/game.config.json",
+          "bytes": 561,
+          "sha256": "191e4529f7cbe598f79267cf68520836642acefa376fa2beb69c98ca84ebaee4"
+        },
+        {
+          "path": "engines/2d/apps/board-battleship/package.json",
+          "bytes": 404,
+          "sha256": "3c2e5cedd0f02d75656b1a447af83cbac3f4f1fbb7892758709136ea50aa529e"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 board-battleship · 默认主题 midnight · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/board-battleship/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:board-battleship:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-battleship",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-battleship/src/index.ts",
+          "bytes": 13581,
+          "sha256": "25995c5eac9e99a3628bb45629850aee7b9115ccfc6fb29dfbe3eef02eeae05b"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 302 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-battleship/test/kernel-battleship.test.ts"
+      ]
+    },
+    {
+      "id": "2d:board-battleship:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/board-battleship/index.html",
+          "bytes": 978,
+          "sha256": "d83e13cac30612260c540d1fb162a95d5e8fae728c347253e23edaae44da1e52"
+        },
+        {
+          "path": "engines/2d/apps/board-battleship/src/boot.ts",
+          "bytes": 12098,
+          "sha256": "f7e3cccc0d07ac17a34b48be2e2f4cc0c5576647ce864835ee2119274b6bd57b"
+        },
+        {
+          "path": "engines/2d/apps/board-battleship/src/css.d.ts",
+          "bytes": 77,
+          "sha256": "5b3c0a1e150d5841aa573333ac232247747479b471f12ed7f626b06ed1f415d8"
+        },
+        {
+          "path": "engines/2d/apps/board-battleship/src/main.ts",
+          "bytes": 613,
+          "sha256": "1d950ee1ec7dc1eae137e1eaf4883f63509e1ffd22be0a3433477d28c3f99b69"
+        },
+        {
+          "path": "engines/2d/apps/board-battleship/src/runtime.ts",
+          "bytes": 2379,
+          "sha256": "bc509dd3d56863178f3e95c7a030749af68af644b922493e1a90deca7753114c"
+        },
+        {
+          "path": "engines/2d/apps/board-battleship/src/shell.ts",
+          "bytes": 2656,
+          "sha256": "90ac822288f5f40a24206712d80127bb3dfc04cbe5993d742d4e70d456826e29"
+        },
+        {
+          "path": "engines/2d/apps/board-battleship/src/style.css",
+          "bytes": 3866,
+          "sha256": "f496b8943d016bc8e0650742d66111853dd7cfb025c15b0081089a8d2e167f4c"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/board-battleship@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/board-battleship/package.json"
+      ]
+    },
+    {
+      "id": "2d:board-battleship:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/board-battleship.js",
+          "bytes": 68212,
+          "sha256": "0e9dfdc0ff5cde32a562cd3c291f94d5305ca6f80bbb3792c02be4625fbbbe96"
+        },
+        {
+          "path": "engines/2d/examples/board-battleship-midnight-hard-light.html",
+          "bytes": 70344,
+          "sha256": "7b375adcdc2bceb269ba40a9015d86640f8fb0e92a72f4f2dfd481caa9228013"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 66.6 KB · 示例 68.7 KB（board-battleship-midnight-hard-light.html）",
+      "evidence": [
+        "engines/2d/examples/board-battleship-midnight-hard-light.html"
+      ]
+    },
+    {
+      "id": "2d:board-battleship:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：精致东方棋盘美学，木纹与玉石质感，温润光影，典雅安静。画面元素：木纹、玉石棋子与细腻织物纹理的抽象静物，暖光斜照，典雅安静，景深虚化。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20261979,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/board-battleship/keyart.webp",
+          "bytes": 37730,
+          "sha256": "aad2272e1ee9ca7ab158e05127077d2a5c6452ccc9f0e9301b2d9df3b19d56dc"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（36.8 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/board-battleship/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:board-battleship:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:pool3d:bgm-classic）→ compose 运行时内联（standard 档位）",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "British billiard club lounge jazz， walking upright bass， relaxed jazz piano comping， brushed drums， warm tenor sax phrases， elegant intimate billiards hall mood， rich analog studio mix， seamless loop. BPM 100. Key Bb major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming.",
+      "seed": 2026123136,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/pool3d/public/assets/audio/bgm-classic.mp3",
+          "bytes": 1161405,
+          "sha256": "b077cede4f08c74783760a56dd9a78a76e0e38e0fa1a460b4531cf5a8a775fb1"
+        },
+        {
+          "path": "library/2d/bgm-loops/pool3d__bgm-classic.mp3",
+          "bytes": 1072376,
+          "sha256": "db5e85214acb08150ba7d76ef55b6df31bf7430d96ea5d4c4db0b01220d7e36f",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.45s–55.45s，1.5s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT → CC BY 4.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:pool3d:bgm-classic（1134.2 KB，ACE-Step 1.5 XL Turbo 生成 · MIT · 对外 CC BY 4.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.45s–55.45s + 1.5s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1047.2 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/pool3d/public/assets/audio/bgm-classic.mp3",
+        "library/2d/bgm-loops/pool3d__bgm-classic.mp3"
+      ]
+    },
+    {
+      "id": "2d:board-battleship:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：温润木质纹理与玉石细纹叠加的典雅底纹，胡桃木与暖米色，细腻织物感，低对比度。细木纹与规则菱形暗纹平铺，玉石微光点缀，四边连续，整体均匀。低对比度、柔和均匀、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20311978,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/board-battleship/texture.webp",
+          "bytes": 5554,
+          "sha256": "475c8cf8b72c7d3462e489425ce905378f984b80be5eda462747e13b8b1e15ca"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（5.4 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/board-battleship/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 302 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-battleship/test/kernel-battleship.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "board-battleship-midnight-hard-light.html 存在 · 70,344 B · sha256 7b375adcdc2b…",
+      "evidence": "engines/2d/examples/board-battleship-midnight-hard-light.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=board-battleship 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/board-battleship/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-battleship/test/kernel-battleship.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/board-battleship.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/board-battleship-midnight-hard-light.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

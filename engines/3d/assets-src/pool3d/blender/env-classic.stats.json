@@ -1,0 +1,3679 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\blender\\env-classic.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\pool3d\\public\\assets\\models\\env-classic.glb",
+  "bytes": 2634212,
+  "elapsedMs": 731.9,
+  "scene": "Scene",
+  "objectCount": 452,
+  "objectsByType": {
+    "MESH": 452
+  },
+  "meshes": [
+    {
+      "name": "EnvFloorSlab",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvFloor"
+      ]
+    },
+    {
+      "name": "EnvWallBack",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvWall"
+      ]
+    },
+    {
+      "name": "EnvWallFront",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvWall"
+      ]
+    },
+    {
+      "name": "EnvWallLeft",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvWall"
+      ]
+    },
+    {
+      "name": "EnvWallRight",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvWall"
+      ]
+    },
+    {
+      "name": "EnvWainscotB",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "EnvChairRailB",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvBaseboardB",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvCrownB",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileB0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileB1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileB2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileB3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileB4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileB5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileB6",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileB7",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileB8",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileB9",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileB10",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWainscotF",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "EnvChairRailF",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvBaseboardF",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvCrownF",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileF0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileF1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileF2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileF3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileF4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileF5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileF6",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileF7",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileF8",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileF9",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileF10",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWainscotL",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "EnvChairRailL",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvBaseboardL",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvCrownL",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileL0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileL1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileL2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileL3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileL4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileL5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileL6",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileL7",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWainscotR",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "EnvChairRailR",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvBaseboardR",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvCrownR",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileR0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileR1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileR2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileR3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileR4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileR5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileR6",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "EnvWStileR7",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvTrim"
+      ]
+    },
+    {
+      "name": "LampClassic0_rod",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "LampClassic0_canopy",
+      "vertices": 108,
+      "triangles": 212,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "LampClassic0_ringTop",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "LampClassic0_shade",
+      "vertices": 168,
+      "triangles": 332,
+      "materials": [
+        "EnvLampShade"
+      ]
+    },
+    {
+      "name": "LampClassic0_innerGlow",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "LampClassic0_bulb",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "LampClassic0_finial",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "LampClassic1_rod",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "LampClassic1_canopy",
+      "vertices": 108,
+      "triangles": 212,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "LampClassic1_ringTop",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "LampClassic1_shade",
+      "vertices": 168,
+      "triangles": 332,
+      "materials": [
+        "EnvLampShade"
+      ]
+    },
+    {
+      "name": "LampClassic1_innerGlow",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "LampClassic1_bulb",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "LampClassic1_finial",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "LampClassic2_rod",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "LampClassic2_canopy",
+      "vertices": 108,
+      "triangles": 212,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "LampClassic2_ringTop",
+      "vertices": 120,
+      "triangles": 240,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "LampClassic2_shade",
+      "vertices": 168,
+      "triangles": 332,
+      "materials": [
+        "EnvLampShade"
+      ]
+    },
+    {
+      "name": "LampClassic2_innerGlow",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "LampClassic2_bulb",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "LampClassic2_finial",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "RugBody",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvRug"
+      ]
+    },
+    {
+      "name": "RugTrimX-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugTrimX1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugTrimZ-1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugTrimZ1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugMotif0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugMotif1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugMotif2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugMotif3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugMotif4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugMotif5",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugMotif6",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugMotif7",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugMotif8",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugMotif9",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugMotif10",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "RugMotif11",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvRugTrim"
+      ]
+    },
+    {
+      "name": "BookcaseBody",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "BookcaseBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "BookcaseCornice",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "BookcaseBack",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "BookShelf0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "BookShelf1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "BookShelf2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "BookShelf3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "Book0_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book0_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book0_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book0_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book0_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book0_5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book0_6",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book0_7",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book0_8",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book0_9",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book0_10",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book0_11",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book0_12",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book0_13",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book0_14",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book0_15",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book0_16",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book0_17",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book0_18",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book0_19",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book0_20",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book0_21",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book0_22",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book0_23",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book0_24",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book0_25",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book0_26",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book0_27",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book0_28",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book0_29",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book0_30",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book0_31",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book0_32",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book0_33",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book0_34",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book0_35",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book0_36",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book0_37",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book0_38",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book0_39",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book1_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book1_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book1_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book1_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book1_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book1_5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book1_6",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book1_7",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book1_8",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book1_9",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book1_10",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book1_11",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book1_12",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book1_13",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book1_14",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book1_15",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book1_16",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book1_17",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book1_18",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book1_19",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book1_20",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book1_21",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book1_22",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book1_23",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book1_24",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book1_25",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book1_26",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book1_27",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book1_28",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book1_29",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book1_30",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book1_31",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book1_32",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book1_33",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book1_34",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book1_35",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book1_36",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book2_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book2_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book2_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book2_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book2_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book2_5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book2_6",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book2_7",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book2_8",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book2_9",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book2_10",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book2_11",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book2_12",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book2_13",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book2_14",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book2_15",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book2_16",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book2_17",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book2_18",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book2_19",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book2_20",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book2_21",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Book2_22",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book2_23",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book2_24",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookD"
+      ]
+    },
+    {
+      "name": "Book2_25",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book2_26",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book2_27",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book2_28",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book2_29",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book2_30",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book2_31",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book2_32",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book2_33",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book2_34",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookB"
+      ]
+    },
+    {
+      "name": "Book2_35",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookF"
+      ]
+    },
+    {
+      "name": "Book2_36",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookA"
+      ]
+    },
+    {
+      "name": "Book2_37",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookC"
+      ]
+    },
+    {
+      "name": "Book2_38",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvBookE"
+      ]
+    },
+    {
+      "name": "Globe",
+      "vertices": 222,
+      "triangles": 440,
+      "materials": [
+        "EnvGlobe"
+      ]
+    },
+    {
+      "name": "GlobeRing",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "GlobeStand",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "VaseA",
+      "vertices": 120,
+      "triangles": 236,
+      "materials": [
+        "EnvCeramic"
+      ]
+    },
+    {
+      "name": "PaintingClassicA_art",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvArt1"
+      ]
+    },
+    {
+      "name": "PaintingClassicA_t",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicA_b",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicA_l",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicA_r",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicA_it",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicA_ib",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicB_art",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvArt2"
+      ]
+    },
+    {
+      "name": "PaintingClassicB_t",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicB_b",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicB_l",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicB_r",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicB_it",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicB_ib",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicC_art",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvArt3"
+      ]
+    },
+    {
+      "name": "PaintingClassicC_t",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicC_b",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicC_l",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicC_r",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicC_it",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicC_ib",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicD_art",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvArt2"
+      ]
+    },
+    {
+      "name": "PaintingClassicD_t",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicD_b",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicD_l",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicD_r",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicD_it",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicD_ib",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "SofaClassic_base",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_back",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_backRoll",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_arm-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_armRoll-1",
+      "vertices": 36,
+      "triangles": 68,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_arm1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_armRoll1",
+      "vertices": 36,
+      "triangles": 68,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_seat0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "SofaClassic_backCush0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn000",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn001",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn010",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn011",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn020",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn021",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_seat1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "SofaClassic_backCush1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn100",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn101",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn110",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn111",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn120",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn121",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_seat2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "SofaClassic_backCush2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn200",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn201",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn210",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn211",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn220",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_btn221",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaClassic_leg-1-1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "SofaClassic_leg-11",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "SofaClassic_leg1-1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "SofaClassic_leg11",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "SideTableClassic_leg-1-1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "SideTableClassic_leg-11",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "SideTableClassic_leg1-1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "SideTableClassic_leg11",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "SideTableClassic_top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "SideTableClassic_shelf",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "SideTableClassic_trim",
+      "vertices": 24,
+      "triangles": 48,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "Decanter",
+      "vertices": 108,
+      "triangles": 212,
+      "materials": [
+        "EnvGlass"
+      ]
+    },
+    {
+      "name": "DecanterWhisky",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "EnvWhisky"
+      ]
+    },
+    {
+      "name": "Glass-0.13",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "EnvGlass"
+      ]
+    },
+    {
+      "name": "Glass0.11",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "EnvGlass"
+      ]
+    },
+    {
+      "name": "CupGold",
+      "vertices": 140,
+      "triangles": 276,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_base",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_back",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_backRoll",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_arm-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_armRoll-1",
+      "vertices": 36,
+      "triangles": 68,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_arm1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_armRoll1",
+      "vertices": 36,
+      "triangles": 68,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_seat0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_backCush0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn000",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn001",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn010",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn011",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn020",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn021",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_seat1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_backCush1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn100",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn101",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn110",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn111",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn120",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn121",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_seat2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_backCush2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn200",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn201",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn210",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn211",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn220",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_btn221",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_leg-1-1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_leg-11",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_leg1-1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "ArmchairClassic_leg11",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "FloorLampPole",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "FloorLampBase",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "FloorLampShade",
+      "vertices": 60,
+      "triangles": 116,
+      "materials": [
+        "EnvLampShade"
+      ]
+    },
+    {
+      "name": "FloorLampBulb",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "PlantClassic_pot",
+      "vertices": 90,
+      "triangles": 176,
+      "materials": [
+        "EnvPot"
+      ]
+    },
+    {
+      "name": "PlantClassic_stem",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvLeaf2"
+      ]
+    },
+    {
+      "name": "PlantClassic_leaf0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeaf"
+      ]
+    },
+    {
+      "name": "PlantClassic_leaf1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeaf2"
+      ]
+    },
+    {
+      "name": "PlantClassic_leaf2",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeaf"
+      ]
+    },
+    {
+      "name": "PlantClassic_leaf3",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeaf2"
+      ]
+    },
+    {
+      "name": "PlantClassic_leaf4",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeaf"
+      ]
+    },
+    {
+      "name": "PlantClassic_leaf5",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeaf2"
+      ]
+    },
+    {
+      "name": "PlantClassic_leaf6",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeaf"
+      ]
+    },
+    {
+      "name": "PlantClassic_leaf7",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeaf2"
+      ]
+    },
+    {
+      "name": "PlantClassic_leaf8",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeaf"
+      ]
+    },
+    {
+      "name": "CueRackBoardClassic",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "CueRackTopClassic",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "CueRackBottomClassic",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "CuePropClassic0",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "PoolCueWood"
+      ]
+    },
+    {
+      "name": "CuePropTipClassic0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "PoolCueTip"
+      ]
+    },
+    {
+      "name": "CuePropClassic1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "CuePropTipClassic1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "PoolCueTip"
+      ]
+    },
+    {
+      "name": "CuePropClassic2",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "PoolCueWood"
+      ]
+    },
+    {
+      "name": "CuePropTipClassic2",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "PoolCueTip"
+      ]
+    },
+    {
+      "name": "CuePropClassic3",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "CuePropTipClassic3",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "PoolCueTip"
+      ]
+    },
+    {
+      "name": "CuePropClassic4",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "PoolCueWood"
+      ]
+    },
+    {
+      "name": "CuePropTipClassic4",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "PoolCueTip"
+      ]
+    },
+    {
+      "name": "CuePropClassic5",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "CuePropTipClassic5",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "PoolCueTip"
+      ]
+    },
+    {
+      "name": "MirrorFrameClassic",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "MirrorGlassClassic",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvMirror"
+      ]
+    },
+    {
+      "name": "SconceArm0-1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceGlobe0-1",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "SconceBack0-1",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceArm01",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceGlobe01",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "SconceBack01",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceArm1-1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceGlobe1-1",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "SconceBack1-1",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceArm11",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceGlobe11",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "SconceBack11",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceArm2-1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceGlobe2-1",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "SconceBack2-1",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceArm21",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceGlobe21",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "SconceBack21",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceArm3-1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceGlobe3-1",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "SconceBack3-1",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceArm31",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "SconceGlobe31",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "EnvLampGlow"
+      ]
+    },
+    {
+      "name": "SconceBack31",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "EnvBrass"
+      ]
+    },
+    {
+      "name": "PaintingClassicE_art",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvArt1"
+      ]
+    },
+    {
+      "name": "PaintingClassicE_t",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicE_b",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicE_l",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicE_r",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicE_it",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicE_ib",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicF_art",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvArt3"
+      ]
+    },
+    {
+      "name": "PaintingClassicF_t",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicF_b",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicF_l",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicF_r",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicF_it",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "PaintingClassicF_ib",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "WallClockRim",
+      "vertices": 168,
+      "triangles": 332,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "WallClockFace",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvClockFace"
+      ]
+    },
+    {
+      "name": "WallClockHandH",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "WallClockHandM",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "ConsoleClassic_leg-1-1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "ConsoleClassic_leg-11",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "ConsoleClassic_leg1-1",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "ConsoleClassic_leg11",
+      "vertices": 72,
+      "triangles": 140,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "ConsoleClassic_top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "ConsoleClassic_shelf",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvWoodDark"
+      ]
+    },
+    {
+      "name": "ConsoleClassic_trim",
+      "vertices": 24,
+      "triangles": 48,
+      "materials": [
+        "EnvGold"
+      ]
+    },
+    {
+      "name": "ConsoleVase",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "EnvCeramic2"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_base",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_back",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_backRoll",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_arm-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_armRoll-1",
+      "vertices": 36,
+      "triangles": 68,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_arm1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_armRoll1",
+      "vertices": 36,
+      "triangles": 68,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_seat0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_backCush0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn000",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn001",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn010",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn011",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn020",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn021",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_seat1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_backCush1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn100",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn101",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn110",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn111",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn120",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn121",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_seat2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_backCush2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "EnvCushion"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn200",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn201",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn210",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn211",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn220",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_btn221",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "EnvLeather"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_leg-1-1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_leg-11",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_leg1-1",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "EnvWood"
+      ]
+    },
+    {
+      "name": "SofaFrontClassic_leg11",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "EnvWood"
+      ]
+    }
+  ],
+  "totalVertices": 24062,
+  "totalTriangles": 46340,
+  "materials": [
+    "EnvArt1",
+    "EnvArt2",
+    "EnvArt3",
+    "EnvBookA",
+    "EnvBookB",
+    "EnvBookC",
+    "EnvBookD",
+    "EnvBookE",
+    "EnvBookF",
+    "EnvBrass",
+    "EnvCeramic",
+    "EnvCeramic2",
+    "EnvClockFace",
+    "EnvCushion",
+    "EnvFloor",
+    "EnvGlass",
+    "EnvGlobe",
+    "EnvGold",
+    "EnvLampGlow",
+    "EnvLampShade",
+    "EnvLeaf",
+    "EnvLeaf2",
+    "EnvLeather",
+    "EnvMirror",
+    "EnvPot",
+    "EnvRug",
+    "EnvRugTrim",
+    "EnvTrim",
+    "EnvWall",
+    "EnvWhisky",
+    "EnvWood",
+    "EnvWoodDark",
+    "PoolCueTip",
+    "PoolCueWood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

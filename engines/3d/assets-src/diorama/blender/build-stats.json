@@ -1,0 +1,620 @@
+{
+  "ok": true,
+  "blender": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+  "models": [
+    {
+      "name": "base-island",
+      "glb": "apps/diorama/public/assets/models/base-island.glb",
+      "bytes": 20740,
+      "triangles": 296,
+      "vertices": 160,
+      "objects": 1,
+      "materials": [
+        "PedestalBrass",
+        "PedestalTrim",
+        "PedestalWood"
+      ],
+      "nodes": [
+        "BaseIslandMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tile-grass",
+      "glb": "apps/diorama/public/assets/models/tile-grass.glb",
+      "bytes": 47756,
+      "triangles": 648,
+      "vertices": 336,
+      "objects": 1,
+      "materials": [
+        "GrassLip",
+        "GrassSoil",
+        "GrassTop"
+      ],
+      "nodes": [
+        "TileGrassMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tile-sand",
+      "glb": "apps/diorama/public/assets/models/tile-sand.glb",
+      "bytes": 16576,
+      "triangles": 216,
+      "vertices": 112,
+      "objects": 1,
+      "materials": [
+        "SandRock",
+        "SandTop"
+      ],
+      "nodes": [
+        "TileSandMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tile-water",
+      "glb": "apps/diorama/public/assets/models/tile-water.glb",
+      "bytes": 47900,
+      "triangles": 648,
+      "vertices": 336,
+      "objects": 1,
+      "materials": [
+        "WaterDeep",
+        "WaterFoam",
+        "WaterTop"
+      ],
+      "nodes": [
+        "TileWaterMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tile-rock",
+      "glb": "apps/diorama/public/assets/models/tile-rock.glb",
+      "bytes": 23384,
+      "triangles": 336,
+      "vertices": 184,
+      "objects": 1,
+      "materials": [
+        "RockBump",
+        "RockMoss",
+        "RockSide",
+        "RockTop"
+      ],
+      "nodes": [
+        "TileRockMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tile-path",
+      "glb": "apps/diorama/public/assets/models/tile-path.glb",
+      "bytes": 16572,
+      "triangles": 216,
+      "vertices": 112,
+      "objects": 1,
+      "materials": [
+        "PathSoil",
+        "PathTop"
+      ],
+      "nodes": [
+        "TilePathMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "house-cottage",
+      "glb": "apps/diorama/public/assets/models/house-cottage.glb",
+      "bytes": 124732,
+      "triangles": 1720,
+      "vertices": 912,
+      "objects": 1,
+      "materials": [
+        "BlossomPink",
+        "BlossomYellow",
+        "Brass",
+        "GlassWarm",
+        "Plaster",
+        "RoofTiles",
+        "StoneBrick",
+        "StoneDark",
+        "TrimWhite",
+        "WoodDark"
+      ],
+      "nodes": [
+        "HouseCottageMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "house-cabin",
+      "glb": "apps/diorama/public/assets/models/house-cabin.glb",
+      "bytes": 77696,
+      "triangles": 1092,
+      "vertices": 580,
+      "objects": 1,
+      "materials": [
+        "Brass",
+        "GlassWarm",
+        "IronDark",
+        "Plaster",
+        "TrimWhite",
+        "WoodDark",
+        "WoodPlank"
+      ],
+      "nodes": [
+        "HouseCabinMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "windmill",
+      "glb": "apps/diorama/public/assets/models/windmill.glb",
+      "bytes": 162152,
+      "triangles": 2804,
+      "vertices": 1448,
+      "objects": 2,
+      "materials": [
+        "Brass",
+        "Coral",
+        "GlassWarm",
+        "Plaster",
+        "RoofTiles",
+        "StoneBrick",
+        "TrimWhite",
+        "WoodDark"
+      ],
+      "nodes": [
+        "Blades",
+        "WindmillTowerMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "lighthouse",
+      "glb": "apps/diorama/public/assets/models/lighthouse.glb",
+      "bytes": 96796,
+      "triangles": 2128,
+      "vertices": 1116,
+      "objects": 1,
+      "materials": [
+        "Brass",
+        "GlassWarm",
+        "IronDark",
+        "LampRoom",
+        "LightRed",
+        "LightWhite",
+        "StoneBrick",
+        "StoneDark",
+        "WoodDark"
+      ],
+      "nodes": [
+        "LighthouseMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tower-stone",
+      "glb": "apps/diorama/public/assets/models/tower-stone.glb",
+      "bytes": 144456,
+      "triangles": 2552,
+      "vertices": 1316,
+      "objects": 1,
+      "materials": [
+        "Brass",
+        "Coral",
+        "GlassWarm",
+        "IronDark",
+        "NavyDark",
+        "StoneBrick",
+        "StoneDark",
+        "TowerStone",
+        "WoodDark"
+      ],
+      "nodes": [
+        "TowerStoneMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "chapel",
+      "glb": "apps/diorama/public/assets/models/chapel.glb",
+      "bytes": 203052,
+      "triangles": 2988,
+      "vertices": 1556,
+      "objects": 1,
+      "materials": [
+        "Brass",
+        "GlassSoft",
+        "GlassWarm",
+        "NavyDark",
+        "Plaster",
+        "RoofTiles",
+        "StoneDark",
+        "TrimWhite",
+        "WoodDark"
+      ],
+      "nodes": [
+        "ChapelMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "cafe",
+      "glb": "apps/diorama/public/assets/models/cafe.glb",
+      "bytes": 242880,
+      "triangles": 3704,
+      "vertices": 1936,
+      "objects": 1,
+      "materials": [
+        "Brass",
+        "Coral",
+        "CoralDark",
+        "GlassSoft",
+        "GlassWarm",
+        "IronDark",
+        "LeafMid",
+        "NavyDark",
+        "Plaster",
+        "StoneBrick",
+        "StoneDark",
+        "Teal",
+        "TrimWhite",
+        "WoodDark"
+      ],
+      "nodes": [
+        "CafeMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "barn",
+      "glb": "apps/diorama/public/assets/models/barn.glb",
+      "bytes": 170904,
+      "triangles": 2884,
+      "vertices": 1488,
+      "objects": 1,
+      "materials": [
+        "BarnRed",
+        "BarnRoof",
+        "BlossomYellow",
+        "Brass",
+        "Coral",
+        "GlassWarm",
+        "NavyDark",
+        "StoneBrick",
+        "StoneDark",
+        "TrimWhite"
+      ],
+      "nodes": [
+        "BarnMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tree-pine",
+      "glb": "apps/diorama/public/assets/models/tree-pine.glb",
+      "bytes": 29024,
+      "triangles": 776,
+      "vertices": 404,
+      "objects": 1,
+      "materials": [
+        "PineCone0",
+        "PineCone1",
+        "PineCone2",
+        "PineDeep",
+        "PineGreen",
+        "PineLight",
+        "PineTrunk"
+      ],
+      "nodes": [
+        "TreePineMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tree-oak",
+      "glb": "apps/diorama/public/assets/models/tree-oak.glb",
+      "bytes": 26656,
+      "triangles": 636,
+      "vertices": 344,
+      "objects": 1,
+      "materials": [
+        "OakApple",
+        "OakLeaf",
+        "OakLeafDark",
+        "OakLeafLight",
+        "OakTrunk"
+      ],
+      "nodes": [
+        "TreeOakMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tree-sakura",
+      "glb": "apps/diorama/public/assets/models/tree-sakura.glb",
+      "bytes": 35504,
+      "triangles": 912,
+      "vertices": 496,
+      "objects": 1,
+      "materials": [
+        "SakuraDeep",
+        "SakuraLight",
+        "SakuraPink",
+        "SakuraTrunk"
+      ],
+      "nodes": [
+        "TreeSakuraMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tree-palm",
+      "glb": "apps/diorama/public/assets/models/tree-palm.glb",
+      "bytes": 68932,
+      "triangles": 2244,
+      "vertices": 1154,
+      "objects": 1,
+      "materials": [
+        "Coconut",
+        "PalmLeaf",
+        "PalmLeafLight",
+        "PalmTrunk",
+        "PalmTrunkDark"
+      ],
+      "nodes": [
+        "TreePalmMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "tree-birch",
+      "glb": "apps/diorama/public/assets/models/tree-birch.glb",
+      "bytes": 37532,
+      "triangles": 952,
+      "vertices": 512,
+      "objects": 1,
+      "materials": [
+        "BirchBark",
+        "BirchLeaf",
+        "BirchLeafDark",
+        "BirchLeafLight",
+        "BirchMark"
+      ],
+      "nodes": [
+        "TreeBirchMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "bush",
+      "glb": "apps/diorama/public/assets/models/bush.glb",
+      "bytes": 18508,
+      "triangles": 420,
+      "vertices": 228,
+      "objects": 1,
+      "materials": [
+        "BushBlossom",
+        "BushBud",
+        "BushLeaf",
+        "BushLeafDark",
+        "BushLeafLight"
+      ],
+      "nodes": [
+        "BushMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "flowers",
+      "glb": "apps/diorama/public/assets/models/flowers.glb",
+      "bytes": 84940,
+      "triangles": 1972,
+      "vertices": 1108,
+      "objects": 1,
+      "materials": [
+        "Bloom0",
+        "Bloom1",
+        "Bloom2",
+        "Bloom3",
+        "Bloom4",
+        "Bloom5",
+        "Bloom6",
+        "BloomC0",
+        "BloomC1",
+        "BloomC2",
+        "BloomC3",
+        "BloomC4",
+        "BloomC5",
+        "BloomC6",
+        "BudCol0",
+        "BudCol1",
+        "FlowerLeaf",
+        "FlowerLeafLight",
+        "FlowerSoil",
+        "FlowerStem"
+      ],
+      "nodes": [
+        "FlowersMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "reeds",
+      "glb": "apps/diorama/public/assets/models/reeds.glb",
+      "bytes": 68064,
+      "triangles": 2016,
+      "vertices": 1048,
+      "objects": 1,
+      "materials": [
+        "Cattail",
+        "ReedFoam",
+        "ReedLeaf",
+        "ReedLeafLight",
+        "ReedStem"
+      ],
+      "nodes": [
+        "ReedsMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "dock",
+      "glb": "apps/diorama/public/assets/models/dock.glb",
+      "bytes": 125032,
+      "triangles": 2864,
+      "vertices": 1472,
+      "objects": 1,
+      "materials": [
+        "DockFloat",
+        "DockPost",
+        "DockRope",
+        "DockWhite",
+        "DockWood"
+      ],
+      "nodes": [
+        "DockMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "boat",
+      "glb": "apps/diorama/public/assets/models/boat.glb",
+      "bytes": 91052,
+      "triangles": 1624,
+      "vertices": 840,
+      "objects": 1,
+      "materials": [
+        "BoatBrass",
+        "BoatLamp",
+        "BoatMast",
+        "BoatWood",
+        "CabinGlass",
+        "HullCoral",
+        "HullWhite",
+        "SailCloth",
+        "SailStripe"
+      ],
+      "nodes": [
+        "BoatMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "rock-s",
+      "glb": "apps/diorama/public/assets/models/rock-s.glb",
+      "bytes": 16844,
+      "triangles": 460,
+      "vertices": 240,
+      "objects": 1,
+      "materials": [
+        "ReefFoam",
+        "ReefRock",
+        "ReefRockLight"
+      ],
+      "nodes": [
+        "RockSmallMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "rock-l",
+      "glb": "apps/diorama/public/assets/models/rock-l.glb",
+      "bytes": 16744,
+      "triangles": 360,
+      "vertices": 198,
+      "objects": 1,
+      "materials": [
+        "BoulderDark",
+        "BoulderFlower",
+        "BoulderGrey",
+        "BoulderLight",
+        "BoulderMoss"
+      ],
+      "nodes": [
+        "RockLargeMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "fence",
+      "glb": "apps/diorama/public/assets/models/fence.glb",
+      "bytes": 93176,
+      "triangles": 1300,
+      "vertices": 688,
+      "objects": 1,
+      "materials": [
+        "FenceBase",
+        "FenceCream",
+        "FenceWhite"
+      ],
+      "nodes": [
+        "FenceMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "bench",
+      "glb": "apps/diorama/public/assets/models/bench.glb",
+      "bytes": 116752,
+      "triangles": 1620,
+      "vertices": 840,
+      "objects": 1,
+      "materials": [
+        "BenchIron",
+        "BenchWood",
+        "BenchWoodDark"
+      ],
+      "nodes": [
+        "BenchMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "lamp",
+      "glb": "apps/diorama/public/assets/models/lamp.glb",
+      "bytes": 82448,
+      "triangles": 1652,
+      "vertices": 848,
+      "objects": 1,
+      "materials": [
+        "LampBrass",
+        "LampGlass",
+        "LampIron",
+        "LampIronLight"
+      ],
+      "nodes": [
+        "LampMesh"
+      ],
+      "exportMs": null
+    },
+    {
+      "name": "well",
+      "glb": "apps/diorama/public/assets/models/well.glb",
+      "bytes": 85336,
+      "triangles": 1908,
+      "vertices": 988,
+      "objects": 1,
+      "materials": [
+        "BlossomPink",
+        "BlossomWhite",
+        "BlossomYellow",
+        "RoofTiles",
+        "WellCrank",
+        "WellRim",
+        "WellRope",
+        "WellStone",
+        "WellWater",
+        "WellWood",
+        "WellWoodDark"
+      ],
+      "nodes": [
+        "WellMesh"
+      ],
+      "exportMs": null
+    }
+  ],
+  "builtAt": "2026-12-29T00:48:22.533Z"
+}

@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-31T17:16:52.918Z",
+  "tier": "fast",
+  "slot": "transition",
+  "ffmpegVersion": "ffmpeg version 9.0.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "thresholds": {
+    "ssimFirstFrameMin": 0.55,
+    "freezeMinSec": 0.4,
+    "blackMinSec": 0.15
+  },
+  "summary": {
+    "total": 20,
+    "ok": 20,
+    "failed": 0,
+    "allOk": true
+  },
+  "items": [
+    {
+      "id": "lane-runner-transition/fast",
+      "app": "lane-runner",
+      "title": "午夜霓虹赛道 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/lane-runner-transition-fast.mp4",
+      "job": "lane-runner-transition-fast-20261231T161122.json",
+      "bytes": 1407934,
+      "sha256": "7ad105467f6f0a1b8aab8894e891485ed64e69bb6b99d424b59d7e73f188ac84",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1407934,
+        "bitrate": 3677868
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.883608
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/lane-runner-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "tilt-maze-transition/fast",
+      "app": "tilt-maze",
+      "title": "云海浮岛迷宫 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/tilt-maze-transition-fast.mp4",
+      "job": "tilt-maze-transition-fast-20261231T161418.json",
+      "bytes": 1669501,
+      "sha256": "b447b4a73d34a491f224ded372ce641c74580a0d7b37ac41bf7fcd4aee8285e1",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1669501,
+        "bitrate": 4361145
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.883768
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/tilt-maze-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "whack3d-transition/fast",
+      "app": "whack3d",
+      "title": "童话牧场地鼠 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/whack3d-transition-fast.mp4",
+      "job": "whack3d-transition-fast-20261231T161713.json",
+      "bytes": 1695260,
+      "sha256": "76a9661755c3eff25649da080367164c4a688b396658995bbf8034dcb90c2284",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1695260,
+        "bitrate": 4428434
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.838995
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/whack3d-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "hoops-transition/fast",
+      "app": "hoops",
+      "title": "日落海滨球场 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/hoops-transition-fast.mp4",
+      "job": "hoops-transition-fast-20261231T162024.json",
+      "bytes": 1784239,
+      "sha256": "2220a7f140ad6e481413ed0b8fc38644331d2663743848e8de92aa6fdd10864e",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1784239,
+        "bitrate": 4660869
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.878324
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/hoops-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "hop-platform-transition/fast",
+      "app": "hop-platform",
+      "title": "彩虹浮空岛 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/hop-platform-transition-fast.mp4",
+      "job": "hop-platform-transition-fast-20261231T162319.json",
+      "bytes": 1518670,
+      "sha256": "24224f8c675127d4274e6e9a3ed65d640515a58dc6bea942672d90198a2675c3",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1518670,
+        "bitrate": 3967137
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.86357
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/hop-platform-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "match3-3d-transition/fast",
+      "app": "match3-3d",
+      "title": "宝石托盘 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/match3-3d-transition-fast.mp4",
+      "job": "match3-3d-transition-fast-20261231T162610.json",
+      "bytes": 1110226,
+      "sha256": "4a9c14cead47319fa143fd943014a89e794b9ba7da6fc83942db6a55cfd35c71",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1110226,
+        "bitrate": 2900182
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.938759
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/match3-3d-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "sokoban3d-transition/fast",
+      "app": "sokoban3d",
+      "title": "暖灯木屋推箱 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/sokoban3d-transition-fast.mp4",
+      "job": "sokoban3d-transition-fast-20261231T162905.json",
+      "bytes": 1091890,
+      "sha256": "1c652c5ec423f95b015be5ca8731153e8ad091920e01da61788da8c5ee347d6c",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.062,
+        "sizeBytes": 1091890,
+        "bitrate": 2852738
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.941548
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/sokoban3d-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "diorama-transition/fast",
+      "app": "diorama",
+      "title": "碧海小岛沙盘 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/diorama-transition-fast.mp4",
+      "job": "diorama-transition-fast-20261231T163221.json",
+      "bytes": 783410,
+      "sha256": "c029cd863d9acab03ad7bc0ef2a0bc94bf6347e3853d751476dc5984ee58f35f",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 783410,
+        "bitrate": 2046458
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.918831
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/diorama-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "cube-turn-transition/fast",
+      "app": "cube-turn",
+      "title": "黄金展台魔方 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/cube-turn-transition-fast.mp4",
+      "job": "cube-turn-transition-fast-20261231T163516.json",
+      "bytes": 1287436,
+      "sha256": "7c71e0d153981a8192dc7105c2dcb65efac4d4178193a10f7bfa99d0725d4ada",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1287436,
+        "bitrate": 3363098
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.935537
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/cube-turn-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "bowling-transition/fast",
+      "app": "bowling",
+      "title": "霓虹球道 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/bowling-transition-fast.mp4",
+      "job": "bowling-transition-fast-20261231T163812.json",
+      "bytes": 1427439,
+      "sha256": "fda855b5744f0f4350ea6a52d866abddf7a990f5621f79a7dc044f931cac13b3",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1427439,
+        "bitrate": 3728820
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.960919
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/bowling-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "escape-room-transition/fast",
+      "app": "escape-room",
+      "title": "翡翠谜室 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/escape-room-transition-fast.mp4",
+      "job": "escape-room-transition-fast-20261231T164103.json",
+      "bytes": 1732461,
+      "sha256": "fe828b64d0f5a2e4f2f1a5705d93326794f8b7cdb5b60b57184a8269b680b75c",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1732461,
+        "bitrate": 4525612
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.870736
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/escape-room-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "td3d-transition/fast",
+      "app": "td3d",
+      "title": "三界浮空战场 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/td3d-transition-fast.mp4",
+      "job": "td3d-transition-fast-20261231T164408.json",
+      "bytes": 1595244,
+      "sha256": "2805581035ccda9d074fe5425a62b8886c1e741f9bffcc37cbf1c43eb62131ed",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1595244,
+        "bitrate": 4167168
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.840543
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/td3d-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "pool3d-transition/fast",
+      "app": "pool3d",
+      "title": "古典台球厅 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/pool3d-transition-fast.mp4",
+      "job": "pool3d-transition-fast-20261231T164659.json",
+      "bytes": 1133141,
+      "sha256": "220fa85d60ff2727b19234f73a93639b169979ad6053947752cd180b240ceeff",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1133141,
+        "bitrate": 2960041
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.861089
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/pool3d-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "golf3d-transition/fast",
+      "app": "golf3d",
+      "title": "庄园迷你高尔夫 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/golf3d-transition-fast.mp4",
+      "job": "golf3d-transition-fast-20261231T164955.json",
+      "bytes": 1741839,
+      "sha256": "5e88b9384f57e5858aa2c782cac455ac9f8d3c948f3f61e39adff384f88d5dfa",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1741839,
+        "bitrate": 4550110
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.792555
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/golf3d-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "rhythm3d-transition/fast",
+      "app": "rhythm3d",
+      "title": "霓虹音轨舞台 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/rhythm3d-transition-fast.mp4",
+      "job": "rhythm3d-transition-fast-20261231T165245.json",
+      "bytes": 1842745,
+      "sha256": "6796fdeb2ee90ae982179382ffb8e0c2c3de717cc9f80641c4c49bf10d31eeb1",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1842745,
+        "bitrate": 4813701
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.853609
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/rhythm3d-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "room-decor-transition/fast",
+      "app": "room-decor",
+      "title": "晨光客厅 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/room-decor-transition-fast.mp4",
+      "job": "room-decor-transition-fast-20261231T165556.json",
+      "bytes": 681763,
+      "sha256": "6b4c0f205e567dfbfb36fa4a0f827f4edee2fe92dc860b5ce0ffb5e58dae73e9",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 681763,
+        "bitrate": 1780931
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.90755
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/room-decor-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "kart-lap-transition/fast",
+      "app": "kart-lap",
+      "title": "海岸落日卡丁 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/kart-lap-transition-fast.mp4",
+      "job": "kart-lap-transition-fast-20261231T165847.json",
+      "bytes": 1652371,
+      "sha256": "04bcad667bdda44d55dd2eca27d955ae64e441363d45a2dae854dc099b29f8d9",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1652371,
+        "bitrate": 4316397
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.922876
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/kart-lap-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "idle-mine3d-transition/fast",
+      "app": "idle-mine3d",
+      "title": "水晶矿洞 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/idle-mine3d-transition-fast.mp4",
+      "job": "idle-mine3d-transition-fast-20261231T170147.json",
+      "bytes": 1893091,
+      "sha256": "79d94c01a1bc5179003e3eb9b1223132ef18504525b34670d310c832546b5955",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1893091,
+        "bitrate": 4945217
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.831891
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/idle-mine3d-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "hidden3d-transition/fast",
+      "app": "hidden3d",
+      "title": "三联微缩房间 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/hidden3d-transition-fast.mp4",
+      "job": "hidden3d-transition-fast-20261231T170438.json",
+      "bytes": 1386332,
+      "sha256": "9417a7a157e9a1279db86276192046ebe16ae2c20684dfd3df550e2d0af6779d",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1386332,
+        "bitrate": 3621438
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.881018
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/hidden3d-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "rogue3d-transition/fast",
+      "app": "rogue3d",
+      "title": "地牢方块战场 · 开局转场镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/rogue3d-transition-fast.mp4",
+      "job": "rogue3d-transition-fast-20261231T170743.json",
+      "bytes": 2012643,
+      "sha256": "93952430d837fc3db849502de1f66bf7e56f94e591fbcdc5afcb50e77bb4fec0",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 2012643,
+        "bitrate": 5257516
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.831764
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/rogue3d-transition-strip.jpg",
+      "ok": true,
+      "reasons": []
+    }
+  ]
+}

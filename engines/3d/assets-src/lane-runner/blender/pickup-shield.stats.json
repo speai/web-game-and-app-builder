@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\blender\\pickup-shield.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\lane-runner\\public\\assets\\models\\pickup-shield.glb",
+  "bytes": 25208,
+  "elapsedMs": 670.2,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "PickupShield",
+      "vertices": 172,
+      "triangles": 324,
+      "materials": [
+        "ShieldDark",
+        "ShieldGreen",
+        "ShieldMint"
+      ]
+    }
+  ],
+  "totalVertices": 172,
+  "totalTriangles": 324,
+  "materials": [
+    "ShieldDark",
+    "ShieldGreen",
+    "ShieldMint"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

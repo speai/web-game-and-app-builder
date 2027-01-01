@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\blender\\obstacle-hurdle.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\lane-runner\\public\\assets\\models\\obstacle-hurdle.glb",
+  "bytes": 91680,
+  "elapsedMs": 546.0,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "ObstacleHurdle",
+      "vertices": 672,
+      "triangles": 1296,
+      "materials": [
+        "HurdleMetal",
+        "HurdleDark",
+        "HurdleCyan",
+        "HurdleCream"
+      ]
+    }
+  ],
+  "totalVertices": 672,
+  "totalTriangles": 1296,
+  "materials": [
+    "HurdleCream",
+    "HurdleCyan",
+    "HurdleDark",
+    "HurdleMetal"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

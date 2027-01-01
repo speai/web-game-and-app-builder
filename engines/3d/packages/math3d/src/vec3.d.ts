@@ -1,0 +1,43 @@
+export type Vec3 = readonly [number, number, number];
+export declare const ZERO: Vec3;
+export declare function vec3(x: number, y: number, z: number): Vec3;
+export declare function add(a: Vec3, b: Vec3): Vec3;
+export declare function sub(a: Vec3, b: Vec3): Vec3;
+export declare function scale(a: Vec3, s: number): Vec3;
+export declare function addScaled(a: Vec3, b: Vec3, s: number): Vec3;
+export declare function negate(a: Vec3): Vec3;
+export declare function dot(a: Vec3, b: Vec3): number;
+export declare function cross(a: Vec3, b: Vec3): Vec3;
+export declare function lengthSq(a: Vec3): number;
+export declare function length(a: Vec3): number;
+export declare function distanceSq(a: Vec3, b: Vec3): number;
+export declare function distance(a: Vec3, b: Vec3): number;
+/** 零向量归一化返回 ZERO（不产生 NaN） */
+export declare function normalize(a: Vec3): Vec3;
+export declare function lerp(a: Vec3, b: Vec3, t: number): Vec3;
+export declare function min(a: Vec3, b: Vec3): Vec3;
+export declare function max(a: Vec3, b: Vec3): Vec3;
+/** 超过 maxLength 时截断到 maxLength，否则原样返回 */
+export declare function clampLength(a: Vec3, maxLength: number): Vec3;
+export declare function approxEqual(a: Vec3, b: Vec3, eps?: number): boolean;
+export declare const v3: {
+    readonly zero: Vec3;
+    readonly vec3: typeof vec3;
+    readonly add: typeof add;
+    readonly sub: typeof sub;
+    readonly scale: typeof scale;
+    readonly addScaled: typeof addScaled;
+    readonly negate: typeof negate;
+    readonly dot: typeof dot;
+    readonly cross: typeof cross;
+    readonly lengthSq: typeof lengthSq;
+    readonly length: typeof length;
+    readonly distanceSq: typeof distanceSq;
+    readonly distance: typeof distance;
+    readonly normalize: typeof normalize;
+    readonly lerp: typeof lerp;
+    readonly min: typeof min;
+    readonly max: typeof max;
+    readonly clampLength: typeof clampLength;
+    readonly approxEqual: typeof approxEqual;
+};

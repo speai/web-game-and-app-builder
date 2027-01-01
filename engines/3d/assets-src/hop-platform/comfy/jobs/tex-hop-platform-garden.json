@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\comfy\\workflows\\z-image-hop-platform.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "82634329-521e-40ed-a1e7-b3b7ac5d90e0",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3401,
+  "promptText": "正方形无缝平铺游戏材质贴图：阳光花园里的苔藓石板小径，温润的浅灰米色石板间嵌着翠绿苔藓与三叶草，点缀几朵很小的粉色与奶白色野花，清爽明亮的春季配色，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高清手绘风格 3D 游戏贴图，无文字。",
+  "overrides": {
+    "5": {
+      "text": "正方形无缝平铺游戏材质贴图：阳光花园里的苔藓石板小径，温润的浅灰米色石板间嵌着翠绿苔藓与三叶草，点缀几朵很小的粉色与奶白色野花，清爽明亮的春季配色，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高清手绘风格 3D 游戏贴图，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3401
+    },
+    "10": {
+      "filename_prefix": "games3d/hop-platform/tex-garden"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-garden_00002_.png",
+    "subfolder": "games3d\\hop-platform",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hop-platform\\public\\assets\\textures\\tex-hop-platform-garden.png",
+  "bytes": 2219488,
+  "queueWaitAndRunMs": 4104,
+  "polls": 5,
+  "totalMs": 4154,
+  "wallMs": 4215,
+  "statsFile": null
+}

@@ -1,0 +1,274 @@
+{
+  "generatedAt": "2026-12-30T09:58:57.855Z",
+  "ok": true,
+  "softWarnings": 4,
+  "pending": 0,
+  "checks": [
+    {
+      "name": "JS gzip（入口 chunk 合计）",
+      "actual": 373515,
+      "soft": 1258291.2,
+      "hard": 1677721.6,
+      "status": "pass",
+      "detail": "index+three gzip=0.36 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）",
+      "unit": "bytes",
+      "display": {
+        "name": "JS gzip（入口 chunk 合计）",
+        "status": "PASS",
+        "actual": "0.36 MB",
+        "soft": "1.20 MB",
+        "hard": "1.60 MB",
+        "detail": "index+three gzip=0.36 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）"
+      }
+    },
+    {
+      "name": "首包（html+css+入口 js，gzip）",
+      "actual": 382272,
+      "soft": 2621440,
+      "hard": 3145728,
+      "status": "pass",
+      "detail": "html 2024B + css 6733B + js 373515B",
+      "unit": "bytes",
+      "display": {
+        "name": "首包（html+css+入口 js，gzip）",
+        "status": "PASS",
+        "actual": "0.36 MB",
+        "soft": "2.50 MB",
+        "hard": "3.00 MB",
+        "detail": "html 2024B + css 6733B + js 373515B"
+      }
+    },
+    {
+      "name": "GLB 模型合计",
+      "actual": 4748840,
+      "soft": 3670016,
+      "hard": 7340032,
+      "status": "warn",
+      "detail": "39 个 GLB",
+      "unit": "bytes",
+      "display": {
+        "name": "GLB 模型合计",
+        "status": "WARN",
+        "actual": "4.53 MB",
+        "soft": "3.50 MB",
+        "hard": "7.00 MB",
+        "detail": "39 个 GLB"
+      }
+    },
+    {
+      "name": "贴图合计",
+      "actual": 1652261,
+      "soft": 1572864,
+      "hard": 6291456,
+      "status": "warn",
+      "detail": "12 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）",
+      "unit": "bytes",
+      "display": {
+        "name": "贴图合计",
+        "status": "WARN",
+        "actual": "1.58 MB",
+        "soft": "1.50 MB",
+        "hard": "6.00 MB",
+        "detail": "12 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）"
+      }
+    },
+    {
+      "name": "音频合计",
+      "actual": 2132875,
+      "soft": 2097152,
+      "hard": 3145728,
+      "status": "warn",
+      "detail": "3 首 BGM + 16 个 SFX（程序化合成 mp3）",
+      "unit": "bytes",
+      "display": {
+        "name": "音频合计",
+        "status": "WARN",
+        "actual": "2.03 MB",
+        "soft": "2.00 MB",
+        "hard": "3.00 MB",
+        "detail": "3 首 BGM + 16 个 SFX（程序化合成 mp3）"
+      }
+    },
+    {
+      "name": "UI 图合计（启动屏 + 图标）",
+      "actual": 926495,
+      "soft": 1048576,
+      "hard": 1572864,
+      "status": "pass",
+      "detail": "splash ×2 + icons ×4",
+      "unit": "bytes",
+      "display": {
+        "name": "UI 图合计（启动屏 + 图标）",
+        "status": "PASS",
+        "actual": "0.88 MB",
+        "soft": "1.00 MB",
+        "hard": "1.50 MB",
+        "detail": "splash ×2 + icons ×4"
+      }
+    },
+    {
+      "name": "资产总计",
+      "actual": 9460471,
+      "soft": 10485760,
+      "hard": 15728640,
+      "status": "pass",
+      "detail": "manifest 76 项",
+      "unit": "bytes",
+      "display": {
+        "name": "资产总计",
+        "status": "PASS",
+        "actual": "9.02 MB",
+        "soft": "10.00 MB",
+        "hard": "15.00 MB",
+        "detail": "manifest 76 项"
+      }
+    },
+    {
+      "name": "PWA 套件 zip",
+      "actual": 6121537,
+      "soft": 13631488,
+      "hard": 16777216,
+      "status": "pass",
+      "detail": "examples/hidden3d/hidden3d-0.27.0-web.zip",
+      "unit": "bytes",
+      "display": {
+        "name": "PWA 套件 zip",
+        "status": "PASS",
+        "actual": "5.84 MB",
+        "soft": "13.00 MB",
+        "hard": "16.00 MB",
+        "detail": "examples/hidden3d/hidden3d-0.27.0-web.zip"
+      }
+    },
+    {
+      "name": "单文件 HTML",
+      "actual": 13163899,
+      "soft": 15728640,
+      "hard": 20971520,
+      "status": "pass",
+      "detail": "examples/hidden3d/hidden3d-0.27.0-single.html",
+      "unit": "bytes",
+      "display": {
+        "name": "单文件 HTML",
+        "status": "PASS",
+        "actual": "12.55 MB",
+        "soft": "15.00 MB",
+        "hard": "20.00 MB",
+        "detail": "examples/hidden3d/hidden3d-0.27.0-single.html"
+      }
+    },
+    {
+      "name": "draw calls 峰值",
+      "actual": 1694,
+      "soft": 140,
+      "hard": null,
+      "status": "warn",
+      "detail": "探针：docs/probes/2026-12-30-hidden3d-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "draw calls 峰值",
+        "status": "WARN",
+        "actual": "1,694",
+        "soft": "140",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-30-hidden3d-smoke.json"
+      }
+    },
+    {
+      "name": "三角面峰值",
+      "actual": 274031,
+      "soft": 320000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-30-hidden3d-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "三角面峰值",
+        "status": "PASS",
+        "actual": "274,031",
+        "soft": "320,000",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-30-hidden3d-smoke.json"
+      }
+    },
+    {
+      "name": "显存占用（估算）",
+      "actual": 65,
+      "soft": 256,
+      "hard": null,
+      "status": "pass",
+      "detail": "textures=26 geometries=undefined（粗估 2.5MB/贴图 + 0.35MB/几何）",
+      "unit": "MB-est",
+      "display": {
+        "name": "显存占用（估算）",
+        "status": "PASS",
+        "actual": "65 MB(est)",
+        "soft": "256",
+        "hard": "n/a",
+        "detail": "textures=26 geometries=undefined（粗估 2.5MB/贴图 + 0.35MB/几何）"
+      }
+    },
+    {
+      "name": "加载耗时（navigate → ready）",
+      "actual": 418,
+      "soft": 5000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-30-hidden3d-smoke.json",
+      "unit": "ms",
+      "display": {
+        "name": "加载耗时（navigate → ready）",
+        "status": "PASS",
+        "actual": "418 ms",
+        "soft": "5000 ms",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-30-hidden3d-smoke.json"
+      }
+    }
+  ],
+  "build": {
+    "entryJs": [
+      {
+        "file": "assets/index-C18pOdD4.js",
+        "bytes": 559855,
+        "gzip": 221277
+      },
+      {
+        "file": "assets/three-eOZbWApj.js",
+        "bytes": 601654,
+        "gzip": 150564
+      },
+      {
+        "file": "game-config.js",
+        "bytes": 226,
+        "gzip": 242
+      },
+      {
+        "file": "sw.js",
+        "bytes": 3292,
+        "gzip": 1432
+      }
+    ],
+    "lazyJs": [
+      {
+        "file": "assets/basis_transcoder-o4Hde_L7.js",
+        "bytes": 57529,
+        "gzip": 15169
+      }
+    ],
+    "cssBytes": 31514,
+    "cssGzip": 6733,
+    "htmlBytes": 4874,
+    "htmlGzip": 2024,
+    "distTotalBytes": 11254493,
+    "pwaZip": {
+      "file": "examples/hidden3d/hidden3d-0.27.0-web.zip",
+      "bytes": 6121537
+    },
+    "singleHtml": {
+      "file": "examples/hidden3d/hidden3d-0.27.0-single.html",
+      "bytes": 13163899
+    }
+  },
+  "probe": "docs/probes/2026-12-30-hidden3d-smoke.json"
+}

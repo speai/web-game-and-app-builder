@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-31T17:16:36.947Z",
+  "tier": "fast",
+  "slot": "outro",
+  "ffmpegVersion": "ffmpeg version 9.0.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "thresholds": {
+    "ssimFirstFrameMin": 0.55,
+    "freezeMinSec": 0.4,
+    "blackMinSec": 0.15
+  },
+  "summary": {
+    "total": 20,
+    "ok": 20,
+    "failed": 0,
+    "allOk": true
+  },
+  "items": [
+    {
+      "id": "lane-runner-outro/fast",
+      "app": "lane-runner",
+      "title": "午夜霓虹赛道 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/lane-runner-outro-fast.mp4",
+      "job": "lane-runner-outro-fast-20261231T150506.json",
+      "bytes": 1160256,
+      "sha256": "797ffc4fd37efbe58d501c2a29be6f18be967d35efab89993a3a0dae62ca2081",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1160256,
+        "bitrate": 3030872
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.883376
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/lane-runner-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "tilt-maze-outro/fast",
+      "app": "tilt-maze",
+      "title": "云海浮岛迷宫 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/tilt-maze-outro-fast.mp4",
+      "job": "tilt-maze-outro-fast-20261231T150821.json",
+      "bytes": 861578,
+      "sha256": "9c37d4264c3b831e0fce7121c712385ab1c7f538d819f108ea9ef80ea037146e",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 861578,
+        "bitrate": 2250652
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.882541
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/tilt-maze-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "whack3d-outro/fast",
+      "app": "whack3d",
+      "title": "童话牧场地鼠 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/whack3d-outro-fast.mp4",
+      "job": "whack3d-outro-fast-20261231T151117.json",
+      "bytes": 1302093,
+      "sha256": "ce226a21a0c11cacef7550ba1f4f294a8687cb42c0600f3a7ccfddb84844f03a",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1302093,
+        "bitrate": 3401385
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.842295
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/whack3d-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "hoops-outro/fast",
+      "app": "hoops",
+      "title": "日落海滨球场 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/hoops-outro-fast.mp4",
+      "job": "hoops-outro-fast-20261231T171624.json",
+      "bytes": 713191,
+      "sha256": "e0029f9c0516b9229ffe11294b5ad1ed28d3441023a3c2779b78afbe880881bd",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 713191,
+        "bitrate": 1863029
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.87961
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/hoops-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "hop-platform-outro/fast",
+      "app": "hop-platform",
+      "title": "彩虹浮空岛 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/hop-platform-outro-fast.mp4",
+      "job": "hop-platform-outro-fast-20261231T151707.json",
+      "bytes": 1006339,
+      "sha256": "a3cbf13abeb3ea47073af332ca6fbf0fe42043349fbe905fb84bdd2c6f185f7c",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1006339,
+        "bitrate": 2628803
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.864119
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/hop-platform-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "match3-3d-outro/fast",
+      "app": "match3-3d",
+      "title": "宝石托盘 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/match3-3d-outro-fast.mp4",
+      "job": "match3-3d-outro-fast-20261231T152003.json",
+      "bytes": 545661,
+      "sha256": "6c9b7aebba0bbcafd9e2e27dd98be422f27ede8516c7581f88ae8d3214f59452",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 545661,
+        "bitrate": 1425400
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.938126
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/match3-3d-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "sokoban3d-outro/fast",
+      "app": "sokoban3d",
+      "title": "暖灯木屋推箱 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/sokoban3d-outro-fast.mp4",
+      "job": "sokoban3d-outro-fast-20261231T152258.json",
+      "bytes": 400579,
+      "sha256": "fd764b857a1f7ef980029aa10b3a16b6dda9b2ebf10c9713d1d87b74a5ad3968",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 400579,
+        "bitrate": 1046410
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.943265
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/sokoban3d-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "diorama-outro/fast",
+      "app": "diorama",
+      "title": "碧海小岛沙盘 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/diorama-outro-fast.mp4",
+      "job": "diorama-outro-fast-20261231T152614.json",
+      "bytes": 611304,
+      "sha256": "70e4443e3d9ee4f589e035b6a6698a3092b178cfd46cde8b96b27c91f435162a",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 611304,
+        "bitrate": 1596875
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.918172
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/diorama-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "cube-turn-outro/fast",
+      "app": "cube-turn",
+      "title": "黄金展台魔方 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/cube-turn-outro-fast.mp4",
+      "job": "cube-turn-outro-fast-20261231T152909.json",
+      "bytes": 801898,
+      "sha256": "4c840b83e29e1b6ccaa21db953c9820c1de3ce78da58e408db87236b5129c0d0",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.062,
+        "sizeBytes": 801898,
+        "bitrate": 2095087
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.93567
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/cube-turn-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "bowling-outro/fast",
+      "app": "bowling",
+      "title": "霓虹球道 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/bowling-outro-fast.mp4",
+      "job": "bowling-outro-fast-20261231T153240.json",
+      "bytes": 620043,
+      "sha256": "fe4cb2abc43d5ce1eec4a2872f121e0e4e56b90a79b368056b47983fde680e4e",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 620043,
+        "bitrate": 1619704
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.95961
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/bowling-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "escape-room-outro/fast",
+      "app": "escape-room",
+      "title": "翡翠谜室 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/escape-room-outro-fast.mp4",
+      "job": "escape-room-outro-fast-20261231T154006.json",
+      "bytes": 610727,
+      "sha256": "0b1f15ee3da78e1d50057aa2fbc072753d319a9b959520d50bedb6cfefc9a269",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 610727,
+        "bitrate": 1595368
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.869582
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/escape-room-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "td3d-outro/fast",
+      "app": "td3d",
+      "title": "三界浮空战场 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/td3d-outro-fast.mp4",
+      "job": "td3d-outro-fast-20261231T154322.json",
+      "bytes": 955073,
+      "sha256": "72e3131e7b0d74bdf3cf9b3223e7ddbc53148b93d7de9c8f8d5e8f8a4fff32b1",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 955073,
+        "bitrate": 2494884
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.8406
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/td3d-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "pool3d-outro/fast",
+      "app": "pool3d",
+      "title": "古典台球厅 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/pool3d-outro-fast.mp4",
+      "job": "pool3d-outro-fast-20261231T154617.json",
+      "bytes": 646885,
+      "sha256": "2fc9dd085492751f1e1e31b9521bd1771c3f9f1cef48496c3c2c49b6038c58e6",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 646885,
+        "bitrate": 1689822
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.864206
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/pool3d-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "golf3d-outro/fast",
+      "app": "golf3d",
+      "title": "庄园迷你高尔夫 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/golf3d-outro-fast.mp4",
+      "job": "golf3d-outro-fast-20261231T154948.json",
+      "bytes": 2138970,
+      "sha256": "4a4042a36d7e9b5af9ee179a3340eb32ccd693346261cd86005db2ce4826b0f9",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 2138970,
+        "bitrate": 5587513
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.793625
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/golf3d-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "rhythm3d-outro/fast",
+      "app": "rhythm3d",
+      "title": "霓虹音轨舞台 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/rhythm3d-outro-fast.mp4",
+      "job": "rhythm3d-outro-fast-20261231T155243.json",
+      "bytes": 1183382,
+      "sha256": "d9445c6dd7585f01f929ef6db062ca94349d86cd1b2f4c43737a58bba5d64a5f",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1183382,
+        "bitrate": 3091283
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.855308
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/rhythm3d-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "room-decor-outro/fast",
+      "app": "room-decor",
+      "title": "晨光客厅 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/room-decor-outro-fast.mp4",
+      "job": "room-decor-outro-fast-20261231T155614.json",
+      "bytes": 572423,
+      "sha256": "4bfa0580b28e2173eed375e595a9690bced52fd3779df4b6c0e6ee835dd154fd",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.062,
+        "sizeBytes": 572423,
+        "bitrate": 1495547
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.906551
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/room-decor-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "kart-lap-outro/fast",
+      "app": "kart-lap",
+      "title": "海岸落日卡丁 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/kart-lap-outro-fast.mp4",
+      "job": "kart-lap-outro-fast-20261231T155905.json",
+      "bytes": 769690,
+      "sha256": "0db3b4b65848165d57a92be1d59da45d9a39d42f681dae4f53353b2d9893e55a",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 769690,
+        "bitrate": 2010618
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.922226
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/kart-lap-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "idle-mine3d-outro/fast",
+      "app": "idle-mine3d",
+      "title": "水晶矿洞 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/idle-mine3d-outro-fast.mp4",
+      "job": "idle-mine3d-outro-fast-20261231T160235.json",
+      "bytes": 1479762,
+      "sha256": "a222cb461aefdb73dae7d000c8ded0ae756baf3a27d5e1ee6063b6c23021d7f4",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1479762,
+        "bitrate": 3865500
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.830327
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/idle-mine3d-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "hidden3d-outro/fast",
+      "app": "hidden3d",
+      "title": "三联微缩房间 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/hidden3d-outro-fast.mp4",
+      "job": "hidden3d-outro-fast-20261231T160526.json",
+      "bytes": 663523,
+      "sha256": "96b51000e106b696aabeb6f45f3c089f33ad928ae9de6f88aef5053888cc21f4",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 663523,
+        "bitrate": 1733284
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.882518
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/hidden3d-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "id": "rogue3d-outro/fast",
+      "app": "rogue3d",
+      "title": "地牢方块战场 · 片尾收束镜头",
+      "tier": "fast",
+      "file": "D:/ComfyUI/output/g3d-video/rogue3d-outro-fast.mp4",
+      "job": "rogue3d-outro-fast-20261231T160826.json",
+      "bytes": 1405686,
+      "sha256": "494b3c89e417b10c52e6bbc852d7fc8bdaca17b0f7e9fc89c1ef400b4e8eed66",
+      "probe": {
+        "codec": "h264",
+        "width": 832,
+        "height": 384,
+        "pixFmt": "yuv420p",
+        "rFrameRate": "16/1",
+        "avgFrameRate": "16/1",
+        "frames": 49,
+        "durationSec": 3.0625,
+        "sizeBytes": 1405686,
+        "bitrate": 3671996
+      },
+      "metrics": {
+        "freezeCount": 0,
+        "maxFreezeSec": 0,
+        "blackCount": 0,
+        "ssimFirstFrame": 0.834288
+      },
+      "strip": "docs/probes/2026-12-31-video-qc/rogue3d-outro-strip.jpg",
+      "ok": true,
+      "reasons": []
+    }
+  ]
+}

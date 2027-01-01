@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\blender\\env-garden.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\tilt-maze\\public\\assets\\models\\env-garden.glb",
+  "bytes": 428232,
+  "elapsedMs": 359.1,
+  "scene": "TM_env-garden",
+  "objectCount": 5,
+  "objectsByType": {
+    "MESH": 5
+  },
+  "meshes": [
+    {
+      "name": "GardenPedestal",
+      "vertices": 112,
+      "triangles": 220,
+      "materials": [
+        "GardenPedestalTex"
+      ]
+    },
+    {
+      "name": "GardenRim",
+      "vertices": 720,
+      "triangles": 1440,
+      "materials": [
+        "GardenGold"
+      ]
+    },
+    {
+      "name": "GardenStone_grp",
+      "vertices": 592,
+      "triangles": 1120,
+      "materials": [
+        "GardenStone"
+      ]
+    },
+    {
+      "name": "GardenGlow_grp",
+      "vertices": 168,
+      "triangles": 320,
+      "materials": [
+        "GardenGlow"
+      ]
+    },
+    {
+      "name": "GardenLeaf_grp",
+      "vertices": 80,
+      "triangles": 144,
+      "materials": [
+        "GardenLeaf"
+      ]
+    }
+  ],
+  "totalVertices": 1672,
+  "totalTriangles": 3244,
+  "materials": [
+    "GardenGlow",
+    "GardenGold",
+    "GardenLeaf",
+    "GardenPedestalTex",
+    "GardenStone"
+  ],
+  "images": [
+    "tex-garden-stone-normal.jpg",
+    "tex-garden-stone.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

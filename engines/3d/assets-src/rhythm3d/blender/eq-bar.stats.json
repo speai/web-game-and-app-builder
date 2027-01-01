@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\blender\\eq-bar.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\models\\eq-bar.glb",
+  "bytes": 29528,
+  "elapsedMs": 348.8,
+  "scene": "Scene",
+  "objectCount": 6,
+  "objectsByType": {
+    "MESH": 6
+  },
+  "meshes": [
+    {
+      "name": "EqBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmTrim"
+      ]
+    },
+    {
+      "name": "EqColumn",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmEqGlow"
+      ]
+    },
+    {
+      "name": "EqSegA",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmStageBody"
+      ]
+    },
+    {
+      "name": "EqSegB",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmStageBody"
+      ]
+    },
+    {
+      "name": "EqSegC",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "RhythmStageBody"
+      ]
+    },
+    {
+      "name": "EqCap",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RhythmCyan"
+      ]
+    }
+  ],
+  "totalVertices": 192,
+  "totalTriangles": 360,
+  "materials": [
+    "RhythmCyan",
+    "RhythmEqGlow",
+    "RhythmStageBody",
+    "RhythmTrim"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

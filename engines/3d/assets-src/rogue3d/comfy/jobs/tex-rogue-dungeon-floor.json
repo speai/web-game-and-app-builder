@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "e4d667d0-55d4-478c-9b56-4ae0cd5d27ab",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 20361,
+  "promptText": "可无缝平铺游戏纹理：地牢方形石质铺地，灰蓝色大块石板拼接，边缘倒角与深色接缝，石面磨损、细裂纹与零星暗绿苔藓，俯视正投影构图，光照均匀，四方连续无缝，高细节，无文字。",
+  "overrides": {
+    "5": {
+      "text": "可无缝平铺游戏纹理：地牢方形石质铺地，灰蓝色大块石板拼接，边缘倒角与深色接缝，石面磨损、细裂纹与零星暗绿苔藓，俯视正投影构图，光照均匀，四方连续无缝，高细节，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 20361
+    },
+    "10": {
+      "filename_prefix": "rogue3d/dungeon-floor"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "dungeon-floor_00001_.png",
+    "subfolder": "rogue3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\textures\\tex-rogue-dungeon-floor.png",
+  "bytes": 1603443,
+  "queueWaitAndRunMs": 4097,
+  "polls": 5,
+  "totalMs": 4145,
+  "wallMs": 4210,
+  "statsFile": null
+}

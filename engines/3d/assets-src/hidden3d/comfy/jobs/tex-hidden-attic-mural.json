@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hidden3d\\comfy\\workflows\\z-image-hidden3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "e330e94f-bb65-44c3-816b-5f049420d185",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 10301,
+  "promptText": "魔法阁楼的微缩立体场景全景壁画：月光透过圆形阁楼窗洒进旧木屋，粗木横梁，堆叠的古书、发光水晶球、猫头鹰摆件、魔药瓶、黄铜烛台与悬浮的紫金色星尘，暖色烛光与冷色月光交织，电影级光影，3D渲染质感，游戏场景背景，横幅构图，高细节，无文字，无人物。",
+  "overrides": {
+    "5": {
+      "text": "魔法阁楼的微缩立体场景全景壁画：月光透过圆形阁楼窗洒进旧木屋，粗木横梁，堆叠的古书、发光水晶球、猫头鹰摆件、魔药瓶、黄铜烛台与悬浮的紫金色星尘，暖色烛光与冷色月光交织，电影级光影，3D渲染质感，游戏场景背景，横幅构图，高细节，无文字，无人物。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 512
+    },
+    "8": {
+      "seed": 10301
+    },
+    "10": {
+      "filename_prefix": "hidden3d/attic-mural"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "attic-mural_00001_.png",
+    "subfolder": "hidden3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\hidden3d\\public\\assets\\textures\\tex-hidden-attic-mural.png",
+  "bytes": 761271,
+  "queueWaitAndRunMs": 2426,
+  "polls": 3,
+  "totalMs": 2496,
+  "wallMs": 2559,
+  "statsFile": null
+}

@@ -1,0 +1,1173 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:hoops",
+  "engine": "3d",
+  "slug": "hoops",
+  "title": "投篮机",
+  "titleEn": "Hoop Shot 3D",
+  "category": {
+    "id": "sports",
+    "label": "体育",
+    "labelEn": "Sports"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:25.759Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "真实抛体弹道 + 拖拽瞄准 + 12 枚引导光点的 3D 投篮机：三场馆节拍切场、动态篮筐、金球与连中倍率。",
+  "stats": {
+    "nodes": 19,
+    "verified": 19,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 46,
+    "assetsBytes": 13965904
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；贴图 / 图标 / 启动屏由本地 ComfyUI 生成",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:hoops:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/hoops/art-bible.md",
+          "bytes": 13769,
+          "sha256": "33ac6d5d254426cfec5f8f3f88816cafebc621b16d2f20ad64cf02d606a6a075"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/hoops/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:hoops:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-hoops/package.json",
+          "bytes": 280,
+          "sha256": "5cececf29ef8fa51f0f3f72b28f00b41ee219833c1326ab45cb6882cf806d5c2"
+        },
+        {
+          "path": "engines/3d/examples/hoops/hoops-1.1.0-single.json",
+          "bytes": 7220,
+          "sha256": "c70e1a09098bccddaef511ea0007a583cbdea96023acac20e98f0ec6e0421f2b"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 4 项 · 模式 3 个（经典 60 秒 / 连中挑战 / 每日挑战）· 内核包 kernel-hoops",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-hoops/package.json"
+      ]
+    },
+    {
+      "id": "3d:hoops:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-hoops",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-hoops/src/index.ts",
+          "bytes": 23620,
+          "sha256": "bf3ca89a0ada3d6eeff39aac2263e9934ae668d077ad119e1a217b99a9dddd69"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 503 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-hoops/test/kernel-hoops.test.ts"
+      ]
+    },
+    {
+      "id": "3d:hoops:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（7 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hoops/public/assets/models/ball.glb",
+          "bytes": 85432,
+          "sha256": "74a12fb5fb3bbee9d74e8e6fd99975eec9aebc0965a7fa46b43191a432fe684d",
+          "label": "ball"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/models/guide-dot.glb",
+          "bytes": 9068,
+          "sha256": "25b55442ad6af1aae10edb9a6a0feffdb28369962bbfb02271277b857ba045d4",
+          "label": "guide-dot"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/models/target-ring.glb",
+          "bytes": 39044,
+          "sha256": "85f06aa7f740c82c3486df9217526eac7daf27cd8ef1b2dc8e9c58d911c43f5d",
+          "label": "target-ring"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/models/hoop.glb",
+          "bytes": 374748,
+          "sha256": "45aed722fc73881a812f5337287997f68d283b160ddd398850da121229544b37",
+          "label": "hoop"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/models/env-street.glb",
+          "bytes": 946660,
+          "sha256": "40730e4c1ec10603ad7f40860274f10c44e3956b8b48f486a895ca15e81ae276",
+          "label": "env-street"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/models/env-park.glb",
+          "bytes": 1008668,
+          "sha256": "8c9960418057f4580dd13c1231267a381e34caaf29116073d4ef81f7e0bbd048",
+          "label": "env-park"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/models/env-beach.glb",
+          "bytes": 796212,
+          "sha256": "c503299789c1619461426094307ef8f866cc21cd51235ce501dd3aebbe61f70e",
+          "label": "env-beach"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/hoops/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/hoops/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:hoops:comfy:tex-hoops-street-asphalt",
+      "stage": "texture",
+      "title": "env-street 街头球场柏油地面贴图（同时嵌入 env-street.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形四方连续平铺材质贴图：画面完全被均匀的深炭灰色柏油沥青路面填满，没有边框、没有砖块、没有球场线条、没有边缘装饰；细密的沥青颗粒与零星细小修补裂纹均匀分布，质感写实细腻，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高清游戏材质贴图，无文字。",
+      "seed": 3301,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hoops/public/assets/textures/tex-hoops-street-asphalt.jpg",
+          "bytes": 262875,
+          "sha256": "0eef679cc93702fb4e3d764f51e8928d052285993021cc9b189855fa2d07f797",
+          "label": "tex-hoops-street-asphalt"
+        }
+      ],
+      "durationMs": 4207,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hoops-street-asphalt · 1024×1024 · 服务端 4145 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\comfy\\workflows\\z-image-hoops.json · 母版出图（apps/hoops/public/assets/textures/tex-hoops-street-asphalt.png）未入库，此处指向由母版派生的发布文件：tex-hoops-street-asphalt",
+      "evidence": [
+        "engines/3d/assets-src/hoops/comfy/jobs/tex-hoops-street-asphalt.json",
+        "engines/3d/assets-src/hoops/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hoops:comfy:tex-hoops-park-confetti",
+      "stage": "texture",
+      "title": "env-park 游乐园嘉年华彩绘木板地面贴图（同时嵌入 env-park.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺材质贴图：游乐园嘉年华摊位的彩绘木板地面，奶油白、珊瑚红与青绿色相间的竖条木板，板面上散落彩色纸屑圆点与金色小星星，漆面温润有光泽，平面正交俯视，光照均匀，无接缝，高清游戏材质贴图，无文字。",
+      "seed": 3302,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hoops/public/assets/textures/tex-hoops-park-confetti.jpg",
+          "bytes": 182554,
+          "sha256": "185beea5b778901fc4574af3c8526ff9701369229f7bccb025257e1e0e725cb8",
+          "label": "tex-hoops-park-confetti"
+        }
+      ],
+      "durationMs": 4212,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hoops-park-confetti · 1024×1024 · 服务端 4150 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\comfy\\workflows\\z-image-hoops.json · 母版出图（apps/hoops/public/assets/textures/tex-hoops-park-confetti.png）未入库，此处指向由母版派生的发布文件：tex-hoops-park-confetti",
+      "evidence": [
+        "engines/3d/assets-src/hoops/comfy/jobs/tex-hoops-park-confetti.json",
+        "engines/3d/assets-src/hoops/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hoops:comfy:tex-hoops-beach-boardwalk",
+      "stage": "texture",
+      "title": "env-beach 海滩栈道木板贴图（同时嵌入 env-beach.glb）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "正方形无缝平铺材质贴图：海边黄昏的旧木质栈道地板，风化灰褐色木板并排铺陈，木纹与木节清晰，板缝间有细沙，被夕阳染成暖金色，平面正交俯视，光照均匀，无接缝，高清写实游戏材质贴图，无文字。",
+      "seed": 3303,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hoops/public/assets/textures/tex-hoops-beach-boardwalk.jpg",
+          "bytes": 277766,
+          "sha256": "c20c74e43520e57721256ca2daa87ca635716c6cf0fd55b529bcc45e8b10306d",
+          "label": "tex-hoops-beach-boardwalk"
+        }
+      ],
+      "durationMs": 4203,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-hoops-beach-boardwalk · 1024×1024 · 服务端 4142 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\comfy\\workflows\\z-image-hoops.json · 母版出图（apps/hoops/public/assets/textures/tex-hoops-beach-boardwalk.png）未入库，此处指向由母版派生的发布文件：tex-hoops-beach-boardwalk",
+      "evidence": [
+        "engines/3d/assets-src/hoops/comfy/jobs/tex-hoops-beach-boardwalk.json",
+        "engines/3d/assets-src/hoops/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hoops:comfy:icon-master",
+      "stage": "texture",
+      "title": "应用图标母版（再由 PIL 派生 512 / 192 / maskable / apple-touch）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标设计：落日渐变的橙紫天空与霓虹光环背景，一颗鲜艳橙色带黑色纹路的篮球正穿过发光的金色篮筐，白色篮网如火焰般飞扬，周围有金色星星与白色速度光线，底部是发光球场线条，色彩明亮饱和，柔和的顶光与轮廓光，3D卡通渲染的高级图标质感，中心构图，干净醒目，无文字。",
+      "seed": 3311,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/hoops/comfy/selected/icon-master.png",
+          "bytes": 1010226,
+          "sha256": "dd1e063ea44655ee8daf2f6c4c0dae45775ba37cfb44434296f45d38c7f91288"
+        }
+      ],
+      "durationMs": 4217,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4155 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\comfy\\workflows\\z-image-hoops.json",
+      "evidence": [
+        "engines/3d/assets-src/hoops/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/hoops/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hoops:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "启动屏主视觉（竖屏，转 WebP 1170×2532）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖屏手机游戏主视觉插画：黄昏时分的三个梦幻篮球场拼接场景——左侧霓虹暖光的街头球场、中间彩灯闪烁的游乐园嘉年华、右侧金色落日下的海滩栈道；画面中央一座发光的篮筐，一颗橙色篮球拖着金色光尾飞向篮筐，篮网飘扬，周围有金色星星、彩带与光斑；上方留出大面积干净渐变天空，电影级3D卡通渲染，柔和体积光，高细节，温暖热血，无文字。",
+      "seed": 3321,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/hoops/comfy/selected/splash-portrait.png",
+          "bytes": 1307661,
+          "sha256": "e18c21fb159365a18ec82aed7ca9c3758b624f16bc8192e386c91063b492d6f8"
+        }
+      ],
+      "durationMs": 5247,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 768×1664 · 服务端 5189 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\comfy\\workflows\\z-image-hoops.json",
+      "evidence": [
+        "engines/3d/assets-src/hoops/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/hoops/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hoops:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "启动屏主视觉（横屏，转 WebP 2532×1170）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横屏宽幅手机游戏主视觉插画：黄昏时分的三个梦幻篮球场左右铺开——左侧霓虹暖光的街头球场、中间彩灯闪烁的游乐园嘉年华、右侧金色落日下的海滩栈道；画面中央一座发光的篮筐，一颗橙色篮球拖着金色光尾飞向篮筐，篮网飘扬，周围有金色星星、彩带与光斑；超宽电影级构图，柔和体积光，高细节，温暖热血，无文字。",
+      "seed": 3322,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/hoops/comfy/selected/splash-landscape.png",
+          "bytes": 1471625,
+          "sha256": "31d622a6797d56d080a78d45ac8d5d50876028a120d1e74680a9a588fd1fc8e6"
+        }
+      ],
+      "durationMs": 5460,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1664×768 · 服务端 5398 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\comfy\\workflows\\z-image-hoops.json",
+      "evidence": [
+        "engines/3d/assets-src/hoops/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/hoops/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:hoops:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 9 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hoops/public/assets/textures/tex-hoops-street-asphalt.jpg",
+          "bytes": 262875,
+          "sha256": "0eef679cc93702fb4e3d764f51e8928d052285993021cc9b189855fa2d07f797",
+          "label": "tex-hoops-street-asphalt"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/textures/tex-hoops-park-confetti.jpg",
+          "bytes": 182554,
+          "sha256": "185beea5b778901fc4574af3c8526ff9701369229f7bccb025257e1e0e725cb8",
+          "label": "tex-hoops-park-confetti"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/textures/tex-hoops-beach-boardwalk.jpg",
+          "bytes": 277766,
+          "sha256": "c20c74e43520e57721256ca2daa87ca635716c6cf0fd55b529bcc45e8b10306d",
+          "label": "tex-hoops-beach-boardwalk"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/ui/splash-portrait.webp",
+          "bytes": 90170,
+          "sha256": "f19eb20e7f115e0f26b6500e1999b47b3c8b2af426420844b174ceee1eddd544",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/ui/splash-landscape.webp",
+          "bytes": 126930,
+          "sha256": "b17fceb9ab8a97fa56c5cac58e532c5a54384af383dcb7a048c60407708c2285",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/icons/icon-512.png",
+          "bytes": 326701,
+          "sha256": "8428135232b07de3b6539cac4b4c96e01528bbd2b32fd9eef272754747b6f74e",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/icons/icon-192.png",
+          "bytes": 59905,
+          "sha256": "0aa7430c65e36c6d93d6ecaa56eba4f85b71d768d8c5a95512f174439ace41a8",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/icons/icon-maskable-512.png",
+          "bytes": 196138,
+          "sha256": "9191cdf4852fdcf9dd1da644c713413920aea4f817f16abba943d7dcd3df8962",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/icons/apple-touch-icon.png",
+          "bytes": 45789,
+          "sha256": "d23276870819797a30a824301ac57aafa787f68815812d0743f918fc3c833056",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:hoops:bgm:bgm-street-neon",
+      "stage": "audio",
+      "title": "BGM · bgm-street-neon",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Upbeat streetball boom-bap hip-hop beat, punchy kick and snare, funky syncopated bass, filtered electric piano chords, vinyl-style swing, confident neon city court mood, full low end, clean punchy mix, seamless loop.",
+      "seed": 2026123119,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/bgm-street-neon.mp3",
+          "bytes": 1161407,
+          "sha256": "cdfe0c983522427a5bdb5523d0de4507db0d8c6fe4d889828ac684a6fcb55c98",
+          "label": "bgm-street-neon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "96 BPM · E minor · 母带 58s 无缝循环 · -16.44 LUFS · TP -2.94 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:40.020Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:hoops:bgm:bgm-park-carnival",
+      "stage": "audio",
+      "title": "BGM · bgm-park-carnival",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Lively park carnival groove, bright brass stabs, marimba melody, handclaps, bouncy bass, upbeat drums, sunny celebration atmosphere, festive street court fun, crisp stereo mix, seamless loop.",
+      "seed": 2026123120,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/bgm-park-carnival.mp3",
+          "bytes": 1161409,
+          "sha256": "530598a1cea49923466d013764da190afd4fffa0cc6f6691dffdb5c07bfa10b7",
+          "label": "bgm-park-carnival"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "116 BPM · Bb major · 母带 58s 无缝循环 · -16.52 LUFS · TP -4.05 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:43.073Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:hoops:bgm:bgm-beach-sunset",
+      "stage": "audio",
+      "title": "BGM · bgm-beach-sunset",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Laid-back beach sunset groove, mellow clean guitar chords, smooth bass, soft claps and shaker, warm Rhodes electric piano, relaxed golden-hour basketball mood, warm analog mix, seamless loop.",
+      "seed": 2026123121,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/bgm-beach-sunset.mp3",
+          "bytes": 1161408,
+          "sha256": "1e012797c4505cec0bdd0e3e5ee7a99275ba0d1ab02dd44ac05354e1097eeeeb",
+          "label": "bgm-beach-sunset"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "94 BPM · A major · 母带 58s 无缝循环 · -16.43 LUFS · TP -3.67 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:06:46.064Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:hoops:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（19 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-ui-tap.mp3",
+          "bytes": 1087,
+          "sha256": "b52247df53a99101d94351b19bc183b890271f2f9d785ee325ae5635b3ab6fca",
+          "label": "sfx-ui.tap"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-ui-confirm.mp3",
+          "bytes": 1923,
+          "sha256": "a92265c4dc5b0aa876f4f2fc7e539f7565a26fbf2a1deca52b722f028abc9810",
+          "label": "sfx-ui.confirm"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-ui-cancel.mp3",
+          "bytes": 1505,
+          "sha256": "c736b3e2b279ea2e482057ec93751c3f50b0ad4b61c8d24fb6c5c38980332576",
+          "label": "sfx-ui.cancel"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-ui-toggle.mp3",
+          "bytes": 878,
+          "sha256": "b2fd92f5a54f93d7ca4165be61d86bb21dcc54186b3ed8b6c3d3519350a6a47d",
+          "label": "sfx-ui.toggle"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-ui-error.mp3",
+          "bytes": 1923,
+          "sha256": "056f02c513227cc68edaf2f5918ce1558d9f39a4207d841b14e71b6da6b3a6d1",
+          "label": "sfx-ui.error"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-ui-countdown.mp3",
+          "bytes": 1923,
+          "sha256": "bc6c43e226ae26b2f9b8170bcf1aca3d81a9e41089e5296c08ec2bc3965a5933",
+          "label": "sfx-ui.countdown"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-ui-go.mp3",
+          "bytes": 3386,
+          "sha256": "59218dbbfb602b85106378e2ba8bc7a27fc2e14c7c70a2bb0c1bbaba71ca0a6d",
+          "label": "sfx-ui.go"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-ui-win.mp3",
+          "bytes": 9447,
+          "sha256": "c34cbac02211c2920f99480fad06f1d74b88d18e87c0314e1a9a708c332de305",
+          "label": "sfx-ui.win"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-ui-lose.mp3",
+          "bytes": 6521,
+          "sha256": "8f07dc141b5073c5104b7b618a204d383212335e7a83f65a9f84957a2b23032e",
+          "label": "sfx-ui.lose"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-game-bounce.mp3",
+          "bytes": 1923,
+          "sha256": "e32d5ea78c740cf4ceff439dff1963b31950468f0a7fbd843185ddb20f7d0519",
+          "label": "sfx-game.bounce"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-game-shoot.mp3",
+          "bytes": 2550,
+          "sha256": "b65140597440f33adf24159aa76278a08a46de9466af021b2a82301a44cbfbf8",
+          "label": "sfx-game.shoot"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-game-swish.mp3",
+          "bytes": 4222,
+          "sha256": "d923268decc1c33adc1a7abc32d729557cb5e9efd6f704a6d42e01e72e85183b",
+          "label": "sfx-game.swish"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-game-backboard.mp3",
+          "bytes": 2132,
+          "sha256": "668714e47dc8c7817f5ca072dd6d5f73bc768dc0dfd26fbf60f9b4769afab1ef",
+          "label": "sfx-game.backboard"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-game-rim.mp3",
+          "bytes": 3386,
+          "sha256": "e6fba5856d0dd05c9aedc9aa88115707994a500bc4c850cee37f5a34a650be04",
+          "label": "sfx-game.rim"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-game-miss.mp3",
+          "bytes": 3177,
+          "sha256": "64b99b0ad9de03e991f0b3324e955989045cfe0366bd75802a3572098976ad35",
+          "label": "sfx-game.miss"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-game-combo.mp3",
+          "bytes": 2759,
+          "sha256": "477277fd9e646947a15ff9985f415c0bebe512e7c717cfcd75d92ff71c948ba4",
+          "label": "sfx-game.combo"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-game-golden.mp3",
+          "bytes": 6312,
+          "sha256": "576ed8339d319a2c0cb8faa546a6d0bf0d1d5c9c561e34e740b94d850b2d2779",
+          "label": "sfx-game.golden"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-game-timeup.mp3",
+          "bytes": 8193,
+          "sha256": "ff0af678cdc4edfa0579f269b37bcfe3e90ee4f9b28d97b89bb8cff0616ac08d",
+          "label": "sfx-game.timeup"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/audio/sfx-game-level-clear.mp3",
+          "bytes": 9865,
+          "sha256": "c313322379d13aaa6b3383df4c840a921c1714d3591c80341a42d72d8d8a2345",
+          "label": "sfx-game.level-clear"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/hoops/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/hoops/audio/sfx-manifest.json"
+      ]
+    },
+    {
+      "id": "3d:hoops:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hoops/package.json",
+          "bytes": 307,
+          "sha256": "690466c90917d23af7dba6d02df4bae1474d5e38688463faecf11d4ba6ff22f8"
+        },
+        {
+          "path": "engines/3d/apps/hoops/index.html",
+          "bytes": 4759,
+          "sha256": "79dbee14d639507bb353d3c0498f271b348065b640a12ecff81b458ae192c030"
+        },
+        {
+          "path": "engines/3d/apps/hoops/vite.config.ts",
+          "bytes": 1513,
+          "sha256": "39980ddff058759d050183263eea38a6526e439dc81a4d211962a14f5aaa4482"
+        },
+        {
+          "path": "engines/3d/apps/hoops/src/audio.ts",
+          "bytes": 4035,
+          "sha256": "8e5cb12bbaf0b1c00e83cc1e24f67764dec7df7e554a0558810b9d59467dea52"
+        },
+        {
+          "path": "engines/3d/apps/hoops/src/i18n.ts",
+          "bytes": 9150,
+          "sha256": "873bcb56f02293a8a87aa1c2e516cb820709eecf48bb5b3aba6bf8f759786d9b"
+        },
+        {
+          "path": "engines/3d/apps/hoops/src/main.ts",
+          "bytes": 49807,
+          "sha256": "857987a38c8ce99ddc6d5b1525cea8e496b3792c77bf7b9756a59d228d318be4"
+        },
+        {
+          "path": "engines/3d/apps/hoops/src/options.ts",
+          "bytes": 7381,
+          "sha256": "c2a1eb1b1513f190d684c77ba57e11b92764fe153dd18cc99185a4f54835b397"
+        },
+        {
+          "path": "engines/3d/apps/hoops/src/scene.ts",
+          "bytes": 36240,
+          "sha256": "d3d54a515064bf839ec970bc98da48432d133e47426ef344f48d8e607a207387"
+        },
+        {
+          "path": "engines/3d/apps/hoops/src/style.css",
+          "bytes": 31131,
+          "sha256": "ba8e96dbc85488f38e3470c908c1755b33b22be156495c004f97904248388334"
+        },
+        {
+          "path": "engines/3d/apps/hoops/src/ui.ts",
+          "bytes": 29812,
+          "sha256": "ea9fedd38fd01b6669266cb398024ee5713fff42cb145b34cd01690bb11eebd4"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 @games3d/hoops-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/hoops/package.json"
+      ]
+    },
+    {
+      "id": "3d:hoops:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/hoops/manifest.json",
+          "bytes": 4642,
+          "sha256": "69f8706de6d7a69d46b8357dfc95c9019895bca0b88e08a8fbb075e4e86dc853"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/hoops/app.js",
+          "bytes": 1163567,
+          "sha256": "e33a8082ea2f3dc34b3e4e559add237774eeb6228633cc76976274d6be559db5"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/hoops/app.css",
+          "bytes": 22761,
+          "sha256": "7a65376db8125a89e36b21d423ed6880a5ff20010640354885252a4c55039b76"
+        },
+        {
+          "path": "engines/3d/apps/hoops/dist/index.html",
+          "bytes": 4938,
+          "sha256": "dc4098a82dfb19e4092876087c7648d61c7553cb70c6887ef6f2fe2e115227b2"
+        }
+      ],
+      "durationMs": 777,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:52.307Z · dist 53 文件 / 10.07 MB · app.js 1,163,567 B · app.css 22,761 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/hoops/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:hoops:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/hoops/hoops-1.1.0-single.html",
+          "bytes": 10124608,
+          "sha256": "26adea19d1ace4d74319ee283014d7b42523b60b28eb7218d9721e622c05a7dc"
+        },
+        {
+          "path": "engines/3d/examples/hoops/hoops-1.1.0-web.zip",
+          "bytes": 7789890,
+          "sha256": "fb0f0361f2a27bd765e5511ae06aa22acd9722e284d05df25dc2c57e80e6ff43"
+        }
+      ],
+      "durationMs": 1324,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 9.66 MB（软 15 / 硬 20 MB）· 内联 36 文件（7 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 974 ms / 首屏 954 ms） · Web ZIP 55 条目",
+      "evidence": [
+        "engines/3d/examples/hoops/hoops-1.1.0-single.json",
+        "engines/3d/examples/hoops/hoops-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:hoops:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头缓慢推向街球场，篮球在空中划出弧线落入篮筐，球网轻轻摆动，棕榈叶随风摇曳，远处摩天轮灯光闪耀，夕阳余晖与海面波光流动，电影级运镜，画面稳定连贯，无文字",
+      "seed": 20261235,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/hoops/public/assets/ui/splash-landscape.webp",
+          "bytes": 126930,
+          "sha256": "b17fceb9ab8a97fa56c5cac58e532c5a54384af383dcb7a048c60407708c2285",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/hoops/public/assets/video/intro.mp4",
+          "bytes": 833009,
+          "sha256": "70db88211954a77810b8866f0a312b0d30c1ed11259808f85d04aa7007f57b4f",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/video/intro-master.mp4",
+          "bytes": 1874567,
+          "sha256": "0d2fc6fcaa9f456117e32c4dc2d1b738fce6c1bd235924f7ac99304c61db91b7",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/video/outro.mp4",
+          "bytes": 713191,
+          "sha256": "e0029f9c0516b9229ffe11294b5ad1ed28d3441023a3c2779b78afbe880881bd",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/hoops/public/assets/video/transition.mp4",
+          "bytes": 1784239,
+          "sha256": "2220a7f140ad6e481413ed0b8fc38644331d2663743848e8de92aa6fdd10864e",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1694018,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.0625s · 0.79 MB · SSIM 0.878 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 1.79 MB · SSIM 0.913 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 0.68 MB · SSIM 0.880 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.70 MB · SSIM 0.878 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/hoops/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/hoops-intro-fast-20261231T072738.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/hoops-strip.jpg",
+        "engines/3d/apps/hoops/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/hoops-intro-master-20261231T095114.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/hoops-master-strip.jpg",
+        "engines/3d/apps/hoops/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/hoops-outro-fast-20261231T171624.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/hoops-outro-strip.jpg",
+        "engines/3d/apps/hoops/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/hoops-transition-fast-20261231T162024.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/hoops-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.878（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.913（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.880（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.878（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "33/33 项通过 · app v0.17.1 · 载入 527 ms",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-hoops-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "11/11 项通过 · app v0.9.0",
+      "date": "2026-12-28",
+      "evidence": "engines/3d/docs/probes/2026-12-28-hoops-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 23/23 · 矩阵 1/1 · safe-area 3/3 · 3d 4/4 · app-feel 14/14 · 运行时 1/1",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-hoops-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 0 · 待补 0",
+      "date": "2026-12-29",
+      "evidence": "engines/3d/docs/probes/2026-12-29-hoops-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 974 ms / 首屏 954 ms · 内联 36 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/hoops/hoops-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 503 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-hoops/test/kernel-hoops.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/hoops/assets.manifest.json",
+      "role": "manifest",
+      "note": "46 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/hoops/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/hoops/hoops-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-hoops/test/kernel-hoops.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/hoops/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/hoops/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "6 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/hoops/comfy/jobs/tex-hoops-street-asphalt.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hoops\\comfy\\workflows\\z-image-hoops.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/hoops/comfy/jobs/tex-hoops-park-confetti.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hoops/comfy/jobs/tex-hoops-beach-boardwalk.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hoops/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hoops/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/hoops/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/assets-src/hoops/audio/sfx-manifest.json",
+      "role": "manifest"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/hoops/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 53 文件"
+    },
+    {
+      "path": "engines/3d/examples/hoops/hoops-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 55 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-hoops-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-28-hoops-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-hoops-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-29-hoops-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

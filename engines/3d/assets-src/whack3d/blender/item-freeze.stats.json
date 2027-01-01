@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\blender\\item-freeze.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\whack3d\\public\\assets\\models\\item-freeze.glb",
+  "bytes": 21328,
+  "elapsedMs": 336.9,
+  "scene": "WK_item-freeze",
+  "objectCount": 2,
+  "objectsByType": {
+    "MESH": 2
+  },
+  "meshes": [
+    {
+      "name": "IceCore_grp",
+      "vertices": 48,
+      "triangles": 72,
+      "materials": [
+        "IceCore"
+      ]
+    },
+    {
+      "name": "IceRing_grp",
+      "vertices": 266,
+      "triangles": 528,
+      "materials": [
+        "IceRing"
+      ]
+    }
+  ],
+  "totalVertices": 314,
+  "totalTriangles": 600,
+  "materials": [
+    "IceCore",
+    "IceRing"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

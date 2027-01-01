@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\lantern.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\lantern.glb",
+  "bytes": 62048,
+  "elapsedMs": 341.3,
+  "scene": "s3_lantern",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "LanternMesh",
+      "vertices": 698,
+      "triangles": 1348,
+      "materials": [
+        "LanternIron",
+        "LanternGlow",
+        "LanternHot"
+      ]
+    }
+  ],
+  "totalVertices": 698,
+  "totalTriangles": 1348,
+  "materials": [
+    "LanternGlow",
+    "LanternHot",
+    "LanternIron"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

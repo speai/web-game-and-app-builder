@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\bowling\\blender\\guide-dot.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\bowling\\public\\assets\\models\\guide-dot.glb",
+  "bytes": 6852,
+  "elapsedMs": 347.7,
+  "scene": "bl_guide-dot",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "GuideDot",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "GuideGlow"
+      ]
+    }
+  ],
+  "totalVertices": 100,
+  "totalTriangles": 196,
+  "materials": [
+    "GuideGlow"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

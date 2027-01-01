@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\floor-ice.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\floor-ice.glb",
+  "bytes": 16792,
+  "elapsedMs": 337.9,
+  "scene": "s3_floor-ice",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "FloorIceMesh",
+      "vertices": 112,
+      "triangles": 216,
+      "materials": [
+        "FloorIce",
+        "FloorIceEdge"
+      ]
+    }
+  ],
+  "totalVertices": 112,
+  "totalTriangles": 216,
+  "materials": [
+    "FloorIce",
+    "FloorIceEdge"
+  ],
+  "images": [
+    "tex-sokoban3d-ice-slab-normal.jpg",
+    "tex-sokoban3d-ice-slab.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

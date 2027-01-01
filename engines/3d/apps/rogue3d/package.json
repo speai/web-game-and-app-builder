@@ -1,0 +1,18 @@
+{
+  "name": "rogue3d",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@games3d/kernel-rogue3d": "1.1.0",
+    "@games3d/math3d": "0.12.0",
+    "@games3d/platform": "0.12.0",
+    "@games3d/render": "0.12.0",
+    "three": "^0.170.0"
+  }
+}

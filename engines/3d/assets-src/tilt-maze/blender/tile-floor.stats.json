@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\blender\\tile-floor.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\tilt-maze\\public\\assets\\models\\tile-floor.glb",
+  "bytes": 20584,
+  "elapsedMs": 337.5,
+  "scene": "TM_tile-floor",
+  "objectCount": 2,
+  "objectsByType": {
+    "MESH": 2
+  },
+  "meshes": [
+    {
+      "name": "FloorSlab",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "FloorStone"
+      ]
+    },
+    {
+      "name": "FloorInlayPlate",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "FloorInlay"
+      ]
+    }
+  ],
+  "totalVertices": 112,
+  "totalTriangles": 216,
+  "materials": [
+    "FloorInlay",
+    "FloorStone"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

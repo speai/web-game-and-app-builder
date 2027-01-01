@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\ice-crystal.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\ice-crystal.glb",
+  "bytes": 35668,
+  "elapsedMs": 359.6,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "ice-crystal",
+      "vertices": 510,
+      "triangles": 984,
+      "materials": [
+        "R_StoneDark",
+        "R_GlowCyan",
+        "R_IceTile",
+        "R_IceWhite"
+      ]
+    }
+  ],
+  "totalVertices": 510,
+  "totalTriangles": 984,
+  "materials": [
+    "R_GlowCyan",
+    "R_IceTile",
+    "R_IceWhite",
+    "R_StoneDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

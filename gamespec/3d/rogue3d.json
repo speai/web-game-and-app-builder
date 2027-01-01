@@ -1,0 +1,1554 @@
+{
+  "schemaVersion": "1.0",
+  "id": "3d:rogue3d",
+  "engine": "3d",
+  "slug": "rogue3d",
+  "title": "迷你肉鸽",
+  "titleEn": "Rogue Cubes",
+  "category": {
+    "id": "arcade",
+    "label": "动作肉鸽",
+    "labelEn": "Action Roguelike"
+  },
+  "version": "1.1.0",
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-31T17:50:26.712Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "三主题方块地牢：自动普攻、回合走位、三技能、12 祝福与 14 种 Build；冒险十层 / 每日 ×1.2 / 无尽冲层。",
+  "stats": {
+    "nodes": 25,
+    "verified": 25,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 10,
+    "gatesPassed": 9,
+    "gatesFailed": 0,
+    "assets": 73,
+    "assetsBytes": 17276771
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "原创资产，随仓库以 MIT 授权分发；贴图 / 图标 / 启动屏由本地 ComfyUI 生成（模型全部 Apache-2.0），模型由 Blender 5.3 原创建模，音频为程序化合成；32 个原创 GLB、三主题贴图、3 BGM / 16 SFX 由 Blender 与 ComfyUI 生成（CC0-1.0）",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "acestep_v1.5_xl_turbo_bf16.safetensors",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ace_1.5_vae.safetensors",
+        "name": "ACE-Step 1.5 Oobleck VAE",
+        "license": "MIT",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_0.6b_ace15.safetensors",
+        "name": "Qwen3-Embedding-0.6B (ACE-Step 1.5 text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_4b_ace15.safetensors",
+        "name": "Qwen3-4B (ACE-Step 1.5 XL text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B high-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+        "name": "Wan2.2 I2V-A14B low-noise nvfp4",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "name": "UMT5-XXL fp8 scaled (Wan text encoder)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "wan_2.1_vae.safetensors",
+        "name": "Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "clip_vision_h.safetensors",
+        "name": "CLIP ViT-H/14 vision encoder (Wan I2V)",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+  },
+  "nodes": [
+    {
+      "id": "3d:rogue3d:brief",
+      "stage": "brief",
+      "title": "美术设定（Art Bible）",
+      "tool": "人工 + AI 辅助起草的设定文档",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/assets-src/rogue3d/art-bible.md",
+          "bytes": 6568,
+          "sha256": "2c81fe3bfb3d7ee10d0ab57b6c0e45921896fd2584d5dec1f3ea5d2c82f983ae"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": null,
+      "note": "美术方向、配色、资产清单与参考图的设定来源。",
+      "evidence": [
+        "engines/3d/assets-src/rogue3d/art-bible.md"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:spec",
+      "stage": "spec",
+      "title": "模板规格与默认配置",
+      "tool": "SpecForge 统一目录 + `@games3d/studio-core` 模板元数据",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-rogue3d/package.json",
+          "bytes": 326,
+          "sha256": "6054abf02acd9142cab06e93cc6b06e899bab32eee5feecad3161a998f667227"
+        },
+        {
+          "path": "engines/3d/examples/rogue3d/rogue3d-1.1.0-single.json",
+          "bytes": 11096,
+          "sha256": "c427efa436fd09adeebbc14a3410e23dcbe3e6233b64c8ff56b4a50afc63f21e"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "玩法选项 5 项 · 模式 3 个（冒险模式 / 每日挑战 / 无尽模式）· 内核包 kernel-rogue3d",
+      "evidence": [
+        "catalog/catalog.json",
+        "engines/3d/packages/kernel-rogue3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-rogue3d",
+      "tool": "TypeScript 内核包（纯逻辑，不依赖渲染）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/packages/kernel-rogue3d/src/index.ts",
+          "bytes": 133,
+          "sha256": "69dd1abbad722a76522b10c49802919617cf6c235db767f7bf9109a2fdf737d8"
+        },
+        {
+          "path": "engines/3d/packages/kernel-rogue3d/src/rogue.ts",
+          "bytes": 41517,
+          "sha256": "50ca12cc7cee4a9b4cc93be4f63e9372b191524ddad7bd76c82e9abaf6d9b147"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "2 个源文件 · 单测 1 个文件 / 431 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/3d/packages/kernel-rogue3d/test/kernel-rogue3d.test.ts"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:model-blender",
+      "stage": "model",
+      "title": "Blender 原创建模（32 件）",
+      "tool": "Blender 5.3.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/hero.glb",
+          "bytes": 246836,
+          "sha256": "a551b606072bb4c868be6d04fbc6555c7ab0487bb6254c8cefdcc13d3068965a",
+          "label": "hero"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/slime.glb",
+          "bytes": 94148,
+          "sha256": "f17067bdc39c9a5ca3c1dd19152cb740880d813edcb9647ede451d9cdc6437f2",
+          "label": "slime"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/bat.glb",
+          "bytes": 129840,
+          "sha256": "cdc03bd27c6ffec0055c76d96a2fd69282810fcea6c9da985172b3348bbd8244",
+          "label": "bat"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/skeleton.glb",
+          "bytes": 207376,
+          "sha256": "bbe9398a3ba3aff4dad6542a683490ffd1590e332a43fb43491f463d06dc006a",
+          "label": "skeleton"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/imp.glb",
+          "bytes": 149504,
+          "sha256": "e70bf5d5c48ba3b07b50b12b9ed135ea83464c31fc335bea6eed02403972a003",
+          "label": "imp"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/golem.glb",
+          "bytes": 197188,
+          "sha256": "2093aafa7ea87b7f1b80d6e63f4bb7cc3c2b6edd6b52abc836cfb92c00953b90",
+          "label": "golem"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/wraith.glb",
+          "bytes": 103240,
+          "sha256": "9b686a89b80d7356da3974db34752356a2f096907e51aa1d09f806ea035f0d1c",
+          "label": "wraith"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/mage.glb",
+          "bytes": 86856,
+          "sha256": "e75d97b5465b6404ed247f158a0a7900e3dd72c9aa778128adf3098354f13fc2",
+          "label": "mage"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/boss-cube.glb",
+          "bytes": 198816,
+          "sha256": "99223e5bbbacdbd8e7db1cd9f2f2bdf33b46691e82c9b5615326fd6c34cc7d07",
+          "label": "boss-cube"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/floor-dungeon.glb",
+          "bytes": 54924,
+          "sha256": "4fa7d835e01ef3b0b21448cebaf551df762c77707fef20a97565a1c657e13d64",
+          "label": "floor-dungeon"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/floor-ice.glb",
+          "bytes": 68300,
+          "sha256": "4ec2e573b5fb6d75090f6949389268948dc466e82909cbc8553e9e3dc57aae7a",
+          "label": "floor-ice"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/floor-library.glb",
+          "bytes": 85968,
+          "sha256": "54c7debf6f371657b1000399eb229c455cdfc49cc79adfc8cf79fa4b3388a300",
+          "label": "floor-library"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/wall-stone.glb",
+          "bytes": 91480,
+          "sha256": "5bb71a5035e220067f1c02965adac1ee46361eb30e1274b9c439f349ba6567a0",
+          "label": "wall-stone"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/wall-ice.glb",
+          "bytes": 42832,
+          "sha256": "1b347688f6441864e4f76e630108a999e666891a2f932f25808a90ce80baeed6",
+          "label": "wall-ice"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/wall-bookcase.glb",
+          "bytes": 141368,
+          "sha256": "0d3602d36cab5852417e0a1467dbf5f720a083cd2d0d904e62a080bd31a8a732",
+          "label": "wall-bookcase"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/pillar.glb",
+          "bytes": 49288,
+          "sha256": "5244606c16fac5e3228cdfbc1d30df73c82e999fcf8632987b262412c6ee9a32",
+          "label": "pillar"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/torch.glb",
+          "bytes": 56168,
+          "sha256": "6be31914d896a25a673a09d11e16e6e27d08be926732fbd222214a1f55e1273c",
+          "label": "torch"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/brazier.glb",
+          "bytes": 61340,
+          "sha256": "a2808ade94e533eaacb312e489e01fadf76dc92fa55d039e2128c5b4e40cef85",
+          "label": "brazier"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/crystal-lamp.glb",
+          "bytes": 53252,
+          "sha256": "d4638576d58a7bcac3950ff8e4aa8ae83bab213b7e76064cdb8b154872101ae6",
+          "label": "crystal-lamp"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/candles.glb",
+          "bytes": 78272,
+          "sha256": "a3b7fd329827f7ba417bd0ff30d42f52cabbf7df3a2b50345b6046c511219f44",
+          "label": "candles"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/portal.glb",
+          "bytes": 105968,
+          "sha256": "fc2f773f142ecdc6482d082cccf227dc4857140ef7f4bd62222a9192eef4e2fe",
+          "label": "portal"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/chest.glb",
+          "bytes": 90188,
+          "sha256": "f226f4118b13df6dbd1bbaf71300b6857c7388002816c1e206f4f19f29e84ad9",
+          "label": "chest"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/altar.glb",
+          "bytes": 73824,
+          "sha256": "737f95d83cb1cb88610348db988fbe89dc14b48aaeed49a776abf23e626f28a2",
+          "label": "altar"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/spike-trap.glb",
+          "bytes": 57736,
+          "sha256": "1083d90386ea84845583f215c0eeae47ba6b6dca831cd776bc295b7c08923ad5",
+          "label": "spike-trap"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/banner.glb",
+          "bytes": 58884,
+          "sha256": "378176afffd8b289e3ce27dd0324d69db230f88cba3c6b291269d0842d1214cc",
+          "label": "banner"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/barrel.glb",
+          "bytes": 39264,
+          "sha256": "2c9edac83eb4345ff1ace0d640829ac366de14341394f50e10d3305c0557148e",
+          "label": "barrel"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/crate.glb",
+          "bytes": 86272,
+          "sha256": "0178801c7c32b84226d651aff31bcc928e95b84393a757fd27fe8427ce54942b",
+          "label": "crate"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/bones.glb",
+          "bytes": 90700,
+          "sha256": "2c0a815f29d646e49acca7a6d3c849d9570887b6eaa9a3d9693c09760c89fa8b",
+          "label": "bones"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/ice-crystal.glb",
+          "bytes": 35668,
+          "sha256": "f01ae10ace34c4615f3f807311afab05b1db976685ca47ca10157fe4ba3d00bf",
+          "label": "ice-crystal"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/statue.glb",
+          "bytes": 103596,
+          "sha256": "025c6fda83e6fb3d3b09cf719f3856a28f08ec46a17f05c33de6b213cc628114",
+          "label": "statue"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/cauldron.glb",
+          "bytes": 92264,
+          "sha256": "c27db4b5b2c5820d54c0a269bdedc0d1493e75152f86698dc090977055dd077b",
+          "label": "cauldron"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/models/books.glb",
+          "bytes": 67160,
+          "sha256": "cc2b0caa586165c17bb96af1fc9afcade4966d723ec62f962fbb3ad1446f7e75",
+          "label": "books"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "脚本化建模 + 手工精修，导出 glTF（meshopt 压缩）；.blend 源文件在 assets-src/rogue3d/blender/。Blender 是工具（GPL），产出为原创 CC0-1.0。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/rogue3d/blender/build-stats.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:comfy:tex-rogue-dungeon-mural",
+      "stage": "texture",
+      "title": "dungeon 菜单 / 结算背景壁画",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "微缩立体桌游地牢房间全景壁画：俯视等距视角，四方石砖地牢密室，四周是带倒角的灰色石墙、燃烧的火把与铁质火盆、石柱与符文旗幡，地面摆着骨堆、木桶与宝箱，中央一扇散发紫蓝旋涡光芒的传送门，暖橙火光与冷蓝传送门光芒交织，精致可爱的方块风格，电影级光影，3D渲染质感，横幅构图，高细节，无文字，无人物。",
+      "seed": 20301,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-dungeon-mural.jpg",
+          "bytes": 131795,
+          "sha256": "f9a81cc01b097f851c1d779b4c152bea0863d9c536659d860ec57a4b98631ac1",
+          "label": "tex-rogue-dungeon-mural"
+        }
+      ],
+      "durationMs": 2389,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rogue-dungeon-mural · 1024×512 · 服务端 2320 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json · 母版出图（apps/rogue3d/public/assets/textures/tex-rogue-dungeon-mural.png）未入库，此处指向由母版派生的发布文件：tex-rogue-dungeon-mural",
+      "evidence": [
+        "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-dungeon-mural.json",
+        "engines/3d/assets-src/rogue3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:comfy:tex-rogue-ice-mural",
+      "stage": "texture",
+      "title": "ice 菜单 / 结算背景壁画",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "微缩立体桌游冰窖房间全景壁画：俯视等距视角，幽蓝冰晶砌成的霜冻地窖密室，墙壁与地面嵌着半透明冰砖与冰锥，发光冰晶灯与霜雾弥漫，冰封的木桶与宝箱散落角落，中央一扇紫蓝旋涡传送门映在冰面上，冷青色与紫色辉光，精致可爱的方块风格，电影级光影，3D渲染质感，横幅构图，高细节，无文字，无人物。",
+      "seed": 20311,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-ice-mural.jpg",
+          "bytes": 166456,
+          "sha256": "5c8e6be3b3a214784d061cdc09e27efb5d1ff307c877170e08ff73e13c3e9464",
+          "label": "tex-rogue-ice-mural"
+        }
+      ],
+      "durationMs": 2192,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rogue-ice-mural · 1024×512 · 服务端 2127 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json · 母版出图（apps/rogue3d/public/assets/textures/tex-rogue-ice-mural.png）未入库，此处指向由母版派生的发布文件：tex-rogue-ice-mural",
+      "evidence": [
+        "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-ice-mural.json",
+        "engines/3d/assets-src/rogue3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:comfy:tex-rogue-library-mural",
+      "stage": "texture",
+      "title": "library 菜单 / 结算背景壁画",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "微缩立体桌游秘典图书馆全景壁画：俯视等距视角，高耸深色木书架围成的魔法阅览密室，书架上塞满红蓝紫绿封皮古籍，黄铜符文镶边与悬浮烛火，中央石质祝福祭坛悬浮发光紫水晶魔方，散落书堆与冒绿泡的炼金坩埚，暖金烛光与神秘紫光交织，精致可爱的方块风格，电影级光影，3D渲染质感，横幅构图，高细节，无文字，无人物。",
+      "seed": 20321,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-library-mural.jpg",
+          "bytes": 151415,
+          "sha256": "a9f70c3de96eef00a8ee5b1bc0c24ccd1cfbd88dd115a55773e4297c17a972dd",
+          "label": "tex-rogue-library-mural"
+        }
+      ],
+      "durationMs": 2209,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rogue-library-mural · 1024×512 · 服务端 2144 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json · 母版出图（apps/rogue3d/public/assets/textures/tex-rogue-library-mural.png）未入库，此处指向由母版派生的发布文件：tex-rogue-library-mural",
+      "evidence": [
+        "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-library-mural.json",
+        "engines/3d/assets-src/rogue3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:comfy:tex-rogue-dungeon-wall",
+      "stage": "texture",
+      "title": "dungeon 墙面 PBR 基色贴图（派生法线）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可无缝平铺游戏纹理：地牢灰蓝色石砖墙面，大小错落的倒角方形石块与深色灰缝，砖面有细微裂纹与斑驳苔藓，暖色火把余光从上方斜照，手绘质感与写实材质结合，正视平面构图，光照均匀，四方连续无缝，高细节，无文字。",
+      "seed": 20331,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-dungeon-wall.jpg",
+          "bytes": 215155,
+          "sha256": "bfa1d4c5b6afd70bae68449adae40c088f254ce5bf39d08e90e52343cd5a953e",
+          "label": "tex-rogue-dungeon-wall"
+        }
+      ],
+      "durationMs": 4233,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rogue-dungeon-wall · 1024×1024 · 服务端 4165 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json · 母版出图（apps/rogue3d/public/assets/textures/tex-rogue-dungeon-wall.png）未入库，此处指向由母版派生的发布文件：tex-rogue-dungeon-wall",
+      "evidence": [
+        "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-dungeon-wall.json",
+        "engines/3d/assets-src/rogue3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:comfy:tex-rogue-ice-wall",
+      "stage": "texture",
+      "title": "ice 墙面 PBR 基色贴图（派生法线）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可无缝平铺游戏纹理：霜冻冰窖的冰晶砖墙，深蓝与青白色半透明冰砖交错砌成，砖面内封着细碎冰裂纹与发光霜花，冷青色内透微光，正视平面构图，四方连续无缝，高细节，无文字。",
+      "seed": 20341,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-ice-wall.jpg",
+          "bytes": 384557,
+          "sha256": "13ffadba19add73ed37b927b32109d7f68010ca6267bbae3a248f0be75dc1d5c",
+          "label": "tex-rogue-ice-wall"
+        }
+      ],
+      "durationMs": 4212,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rogue-ice-wall · 1024×1024 · 服务端 4148 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json · 母版出图（apps/rogue3d/public/assets/textures/tex-rogue-ice-wall.png）未入库，此处指向由母版派生的发布文件：tex-rogue-ice-wall",
+      "evidence": [
+        "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-ice-wall.json",
+        "engines/3d/assets-src/rogue3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:comfy:tex-rogue-library-wall",
+      "stage": "texture",
+      "title": "library 墙面 PBR 基色贴图（派生法线）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可无缝平铺游戏纹理：魔法图书馆的深色胡桃木雕花护墙板，规则矩形木镶板与黄铜符文嵌条，木纹清晰带轻微做旧，暖金色柔光，正视平面构图，四方连续无缝，高细节，无文字。",
+      "seed": 20351,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-library-wall.jpg",
+          "bytes": 237425,
+          "sha256": "26a9d62847547cf75d29eaf101d50f8e9cd3f46b7a75769f1230eb4c1836d278",
+          "label": "tex-rogue-library-wall"
+        }
+      ],
+      "durationMs": 4256,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rogue-library-wall · 1024×1024 · 服务端 4177 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json · 母版出图（apps/rogue3d/public/assets/textures/tex-rogue-library-wall.png）未入库，此处指向由母版派生的发布文件：tex-rogue-library-wall",
+      "evidence": [
+        "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-library-wall.json",
+        "engines/3d/assets-src/rogue3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:comfy:tex-rogue-dungeon-floor",
+      "stage": "texture",
+      "title": "dungeon 地面 PBR 贴图",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可无缝平铺游戏纹理：地牢方形石质铺地，灰蓝色大块石板拼接，边缘倒角与深色接缝，石面磨损、细裂纹与零星暗绿苔藓，俯视正投影构图，光照均匀，四方连续无缝，高细节，无文字。",
+      "seed": 20361,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-dungeon-floor.jpg",
+          "bytes": 183527,
+          "sha256": "9046296cea593454e59ac32240ecc273027ae3b518297c4e56bfd5550e4b01f6",
+          "label": "tex-rogue-dungeon-floor"
+        }
+      ],
+      "durationMs": 4210,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rogue-dungeon-floor · 1024×1024 · 服务端 4145 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json · 母版出图（apps/rogue3d/public/assets/textures/tex-rogue-dungeon-floor.png）未入库，此处指向由母版派生的发布文件：tex-rogue-dungeon-floor",
+      "evidence": [
+        "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-dungeon-floor.json",
+        "engines/3d/assets-src/rogue3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:comfy:tex-rogue-ice-floor",
+      "stage": "texture",
+      "title": "ice 地面 PBR 贴图",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可无缝平铺游戏纹理：霜冻冰窖的冰砖地面，浅蓝与青白半透明方形冰砖拼接，砖内冰裂纹与细腻霜花，冷色内透微光，俯视正投影构图，光照均匀，四方连续无缝，高细节，无文字。",
+      "seed": 20371,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-ice-floor.jpg",
+          "bytes": 260478,
+          "sha256": "e8f9b6f3256a6d726aba8f19c6012437b37da9455f94d753e39e49c7dd243086",
+          "label": "tex-rogue-ice-floor"
+        }
+      ],
+      "durationMs": 4206,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rogue-ice-floor · 1024×1024 · 服务端 4143 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json · 母版出图（apps/rogue3d/public/assets/textures/tex-rogue-ice-floor.png）未入库，此处指向由母版派生的发布文件：tex-rogue-ice-floor",
+      "evidence": [
+        "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-ice-floor.json",
+        "engines/3d/assets-src/rogue3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:comfy:tex-rogue-library-floor",
+      "stage": "texture",
+      "title": "library 地面 PBR 贴图",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "可无缝平铺游戏纹理：魔法图书馆的深棕实木拼花地板，长方形木板交错铺设，木纹细腻带光泽，黄铜细条嵌边，暖色柔光，俯视正投影构图，四方连续无缝，高细节，无文字。",
+      "seed": 20381,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-library-floor.jpg",
+          "bytes": 179912,
+          "sha256": "94152c5f9ec745fc6dbc23929e526cbc02ccbb9f376a6c9a248e25863cda04c6",
+          "label": "tex-rogue-library-floor"
+        }
+      ],
+      "durationMs": 4196,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job tex-rogue-library-floor · 1024×1024 · 服务端 4132 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json · 母版出图（apps/rogue3d/public/assets/textures/tex-rogue-library-floor.png）未入库，此处指向由母版派生的发布文件：tex-rogue-library-floor",
+      "evidence": [
+        "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-library-floor.json",
+        "engines/3d/assets-src/rogue3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:comfy:icon-master",
+      "stage": "texture",
+      "title": "PWA 图标母版（派生 icon-512/192/maskable/apple-touch）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "手机游戏应用图标：一个精致可爱的方块骑士主角，蓝金铠甲与红色羽饰，手持发光长剑和鸢盾，站在紫蓝色旋涡传送门前，周围环绕小史莱姆、骷髅与冰晶，背景是暗色地牢与金色星芒，饱和鲜明，3D渲染质感，主体居中，圆角方形构图，极致精致，无文字。",
+      "seed": 20391,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/icons/icon-512.png",
+          "bytes": 354990,
+          "sha256": "d1581445e1b028419b377815b1fb65e88c5894a8064ad8e2b509ce1451aa615e",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/icons/icon-192.png",
+          "bytes": 65761,
+          "sha256": "2d01031b07ec63c1023dd254f0f3ee1f1a94218aeb1371bca062132c508c1da5",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/icons/icon-maskable-512.png",
+          "bytes": 213082,
+          "sha256": "59ce3230b1dde0f60c4fee9f173b6b04b06ed376a9546c9c6629b51102cbeb18",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/icons/apple-touch-icon.png",
+          "bytes": 50568,
+          "sha256": "e38c48573f0d8a891eb8c115d815c262bd4d51d8737f2af2728b1d95f21c69cc",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": 4232,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job icon-master · 1024×1024 · 服务端 4165 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json · 母版出图（apps/rogue3d/public/assets/textures/icon-master.png）未入库，此处指向由母版派生的发布文件：icon-512、icon-192、icon-maskable-512、apple-touch-icon",
+      "evidence": [
+        "engines/3d/assets-src/rogue3d/comfy/jobs/icon-master.json",
+        "engines/3d/assets-src/rogue3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:comfy:splash-portrait",
+      "stage": "texture",
+      "title": "竖屏启动屏（1170×2532 WebP）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "竖屏游戏启动画面：俯视等距视角的立体微缩桌游地牢房间，蓝色铠甲方块骑士举剑站在房间下方，前方是紫蓝旋涡传送门，周围有史莱姆、骷髅、符文石像与冰晶，远处隐约可见冰窖与图书馆的拱门，火把暖光与传送门冷光交织，电影级光影，3D渲染质感，竖构图，高细节，高完成度，无文字，无人物。",
+      "seed": 20401,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 127082,
+          "sha256": "fa9e904a52e4608611e94535e247f898ef7f011f7649d49427127a03464cb5b4",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 165066,
+          "sha256": "9f089aba072951b584fb225114e1de2a902e17abe0ec4f404f793fa3d189afeb",
+          "label": "splash-landscape"
+        }
+      ],
+      "durationMs": 6369,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-portrait · 1024×1536 · 服务端 6301 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json · 母版出图（apps/rogue3d/public/assets/textures/splash-portrait.png）未入库，此处指向由母版派生的发布文件：splash-portrait、splash-landscape",
+      "evidence": [
+        "engines/3d/assets-src/rogue3d/comfy/jobs/splash-portrait.json",
+        "engines/3d/assets-src/rogue3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:comfy:splash-landscape",
+      "stage": "texture",
+      "title": "横屏启动屏（2532×1170 WebP）",
+      "tool": "ComfyUI 0.50.0",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": "横屏游戏启动画面：三座精致的立体微缩桌游地牢房间并排陈列在深色展台上——左侧火把石砖地牢、中间幽蓝冰晶冰窖、右侧魔法图书馆，蓝色铠甲方块骑士与怪物在房间中对峙，中央悬浮紫蓝旋涡传送门，金色星尘飞舞，电影级光影，3D渲染质感，宽银幕构图，高细节，高完成度，无文字，无人物。",
+      "seed": 20411,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 127082,
+          "sha256": "fa9e904a52e4608611e94535e247f898ef7f011f7649d49427127a03464cb5b4",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 165066,
+          "sha256": "9f089aba072951b584fb225114e1de2a902e17abe0ec4f404f793fa3d189afeb",
+          "label": "splash-landscape"
+        }
+      ],
+      "durationMs": 6286,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Z-Image Turbo 系列，Apache-2.0；生成输出无使用限制）",
+      "note": "job splash-landscape · 1536×1024 · 服务端 6218 ms · 工作流 C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json · 母版出图（apps/rogue3d/public/assets/textures/splash-landscape.png）未入库，此处指向由母版派生的发布文件：splash-portrait、splash-landscape",
+      "evidence": [
+        "engines/3d/assets-src/rogue3d/comfy/jobs/splash-landscape.json",
+        "engines/3d/assets-src/rogue3d/comfy/jobs/jobs.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:assets-image",
+      "stage": "texture",
+      "title": "发布图像素材（贴图 / 图标 / 启动屏 · 15 件）",
+      "tool": "ComfyUI 0.50.0 + Pillow 派生发布",
+      "model": "Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE",
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-dungeon-mural.jpg",
+          "bytes": 131795,
+          "sha256": "f9a81cc01b097f851c1d779b4c152bea0863d9c536659d860ec57a4b98631ac1",
+          "label": "tex-rogue-dungeon-mural"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-ice-mural.jpg",
+          "bytes": 166456,
+          "sha256": "5c8e6be3b3a214784d061cdc09e27efb5d1ff307c877170e08ff73e13c3e9464",
+          "label": "tex-rogue-ice-mural"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-library-mural.jpg",
+          "bytes": 151415,
+          "sha256": "a9f70c3de96eef00a8ee5b1bc0c24ccd1cfbd88dd115a55773e4297c17a972dd",
+          "label": "tex-rogue-library-mural"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-dungeon-wall.jpg",
+          "bytes": 215155,
+          "sha256": "bfa1d4c5b6afd70bae68449adae40c088f254ce5bf39d08e90e52343cd5a953e",
+          "label": "tex-rogue-dungeon-wall"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-ice-wall.jpg",
+          "bytes": 384557,
+          "sha256": "13ffadba19add73ed37b927b32109d7f68010ca6267bbae3a248f0be75dc1d5c",
+          "label": "tex-rogue-ice-wall"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-library-wall.jpg",
+          "bytes": 237425,
+          "sha256": "26a9d62847547cf75d29eaf101d50f8e9cd3f46b7a75769f1230eb4c1836d278",
+          "label": "tex-rogue-library-wall"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-dungeon-floor.jpg",
+          "bytes": 183527,
+          "sha256": "9046296cea593454e59ac32240ecc273027ae3b518297c4e56bfd5550e4b01f6",
+          "label": "tex-rogue-dungeon-floor"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-ice-floor.jpg",
+          "bytes": 260478,
+          "sha256": "e8f9b6f3256a6d726aba8f19c6012437b37da9455f94d753e39e49c7dd243086",
+          "label": "tex-rogue-ice-floor"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/textures/tex-rogue-library-floor.jpg",
+          "bytes": 179912,
+          "sha256": "94152c5f9ec745fc6dbc23929e526cbc02ccbb9f376a6c9a248e25863cda04c6",
+          "label": "tex-rogue-library-floor"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/ui/splash-portrait.webp",
+          "bytes": 127082,
+          "sha256": "fa9e904a52e4608611e94535e247f898ef7f011f7649d49427127a03464cb5b4",
+          "label": "splash-portrait"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 165066,
+          "sha256": "9f089aba072951b584fb225114e1de2a902e17abe0ec4f404f793fa3d189afeb",
+          "label": "splash-landscape"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/icons/icon-512.png",
+          "bytes": 354990,
+          "sha256": "d1581445e1b028419b377815b1fb65e88c5894a8064ad8e2b509ce1451aa615e",
+          "label": "icon-512"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/icons/icon-192.png",
+          "bytes": 65761,
+          "sha256": "2d01031b07ec63c1023dd254f0f3ee1f1a94218aeb1371bca062132c508c1da5",
+          "label": "icon-192"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/icons/icon-maskable-512.png",
+          "bytes": 213082,
+          "sha256": "59ce3230b1dde0f60c4fee9f173b6b04b06ed376a9546c9c6629b51102cbeb18",
+          "label": "icon-maskable-512"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/icons/apple-touch-icon.png",
+          "bytes": 50568,
+          "sha256": "e38c48573f0d8a891eb8c115d815c262bd4d51d8737f2af2728b1d95f21c69cc",
+          "label": "apple-touch-icon"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:bgm:bgm-dungeon-march",
+      "stage": "audio",
+      "title": "BGM · bgm-dungeon-march",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Dark fantasy dungeon adventure march, bold low brass melody, war drums, low string ostinato, ominous choir-free pads, heroic rogue quest momentum, cinematic powerful mix, seamless loop.",
+      "seed": 2026123153,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/bgm-dungeon-march.mp3",
+          "bytes": 1161413,
+          "sha256": "3093e3c557d31882cbff1a3d508570b7826cdaabf990b5af33504695a5f91d39",
+          "label": "bgm-dungeon-march"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "104 BPM · D minor · 母带 58s 无缝循环 · -16.45 LUFS · TP -4.37 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:08:24.455Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:bgm:bgm-ice-chimes",
+      "stage": "audio",
+      "title": "BGM · bgm-ice-chimes",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Frozen crystal cavern ambience, icy bell arpeggios, glass wind chimes, cool shimmering pads, soft distant drums, mysterious frosty exploration, crystalline spacious mix, seamless loop.",
+      "seed": 2026123154,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/bgm-ice-chimes.mp3",
+          "bytes": 1161410,
+          "sha256": "f8a52e56637f34656ebda73424ac0492ed0891566cde598f94efd24d7020494e",
+          "label": "bgm-ice-chimes"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "88 BPM · A minor · 母带 58s 无缝循环 · -16.45 LUFS · TP -2.42 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:08:27.455Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:bgm:bgm-library-secrets",
+      "stage": "audio",
+      "title": "BGM · bgm-library-secrets",
+      "tool": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "model": "acestep_v1.5_xl_turbo_bf16.safetensors + ace_1.5_vae.safetensors + qwen_0.6b_ace15.safetensors + qwen_4b_ace15.safetensors",
+      "prompt": "Arcane library mystery, plucked harpsichord, pizzicato upright bass, mysterious celesta and glockenspiel, soft ticking percussion, curious stealthy dungeon exploration, detailed intimate mix, seamless loop.",
+      "seed": 2026123155,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/bgm-library-secrets.mp3",
+          "bytes": 1161415,
+          "sha256": "e0f3090bf196c46988915b2ecc911cd6e3d3db43fffbdd6c1027bec8250c54dc",
+          "label": "bgm-library-secrets"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT（ACE-Step 1.5 XL Turbo，Copyright (c) 2026 ACEStep）",
+      "note": "96 BPM · E minor · 母带 58s 无缝循环 · -16.44 LUFS · TP -4.22 dBTP · mp3 160 kbps 48000 Hz 2ch · AI 客观 QC 通过 · 未做人工听审（AI 客观声学 QC 通过；主观听感待用户试听确认） · 母带时间 2026-12-31T01:08:30.487Z",
+      "evidence": [
+        "engines/3d/assets-src/audio/bgm-briefs.json",
+        "engines/3d/assets-src/audio/bgm-master.json",
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:audio-procedural",
+      "stage": "audio",
+      "title": "程序化音效 / 原创合成（16 条）",
+      "tool": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-step.mp3",
+          "bytes": 3386,
+          "sha256": "ae457882358e9f4ee67e7dd26bb7953303d3399e65b35e1ebbdd58370f737a14",
+          "label": "sfx-step"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-hit.mp3",
+          "bytes": 5058,
+          "sha256": "1b83e9b04207c3d1702ef7bcaf1e6abae9e37b5a48b22ba07b1dbe1a3103f0c4",
+          "label": "sfx-hit"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-crit.mp3",
+          "bytes": 7984,
+          "sha256": "ddc9f6ce6c90b0f457dfd13733152e456d04feeaee30ff7331f7e323367150ac",
+          "label": "sfx-crit"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-hurt.mp3",
+          "bytes": 6730,
+          "sha256": "98296e9064f60f7dd6a1f355331e442f3da5748071ebb41fde9fcc28dbf2b3b6",
+          "label": "sfx-hurt"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-shield.mp3",
+          "bytes": 10492,
+          "sha256": "d49ac6b0c0070245a0ee1dd455736a621c8b481961ea2b6dbe6f06a9f785716e",
+          "label": "sfx-shield"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-nova.mp3",
+          "bytes": 15507,
+          "sha256": "d8509f7971a4993f519777b58b6ec6b1dcffda2cfaf1025c8999a01e7b43d6f6",
+          "label": "sfx-nova"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-whirl.mp3",
+          "bytes": 8820,
+          "sha256": "04c52541ec9263607ba6a5d783b24214795444fad96d56039639f22b99c9793f",
+          "label": "sfx-whirl"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-guard.mp3",
+          "bytes": 14671,
+          "sha256": "3c65a2adcf82145149a33fe19946470251c9608db7c878574303a1dd48dd095f",
+          "label": "sfx-guard"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-kill.mp3",
+          "bytes": 8402,
+          "sha256": "9ec32e7aea325692c92715394b850f235e5bac21ea3082325a0cc85b9005acb5",
+          "label": "sfx-kill"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-coin.mp3",
+          "bytes": 6730,
+          "sha256": "3ff399811f69dfa34af83fb7f320b88947ae9bcde9d18421eaf8dbf41e49d643",
+          "label": "sfx-coin"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-clear.mp3",
+          "bytes": 17179,
+          "sha256": "2cc33951b3f3096d89fcce1972e160657870bb03f37b78566178e20213e607ff",
+          "label": "sfx-clear"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-portal.mp3",
+          "bytes": 18851,
+          "sha256": "ecdc9ad22c02e2b10295454922f77517ed216d2eb4e0c9b8430d81eaf8960cac",
+          "label": "sfx-portal"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-blessing.mp3",
+          "bytes": 18851,
+          "sha256": "27bd66b514b5bedba3b60e865580a079944840399ffd248b2cb9c656de999230",
+          "label": "sfx-blessing"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-select.mp3",
+          "bytes": 2968,
+          "sha256": "c9498d1c2d10b30bea133f3f86cfbb2ff5949f8ceee6af4c27938ee28a224788",
+          "label": "sfx-select"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-win.mp3",
+          "bytes": 36405,
+          "sha256": "b7c8a9038883b6337d335c135fbe777e0e2d95a64fb2bb696ead6275e544d024",
+          "label": "sfx-win"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/audio/sfx-lose.mp3",
+          "bytes": 28464,
+          "sha256": "798bb3586409fc33dca2db98b8e8e8fe74c6d0644366a6e4e01849d51519acec",
+          "label": "sfx-lose"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/rogue3d/audio/ 与 scripts/。",
+      "evidence": [
+        "engines/3d/docs/assets-ledger.csv"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与白标接入",
+      "tool": "TypeScript + Three.js + Vite（@games3d/studio-core 白标配置）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/package.json",
+          "bytes": 371,
+          "sha256": "35a472da25bd3a979aba6e698ad14ad8ed29cd717b0cf3995abd51cb1e160bc5"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/index.html",
+          "bytes": 4713,
+          "sha256": "691c1e8e841b0b94af9559873fe84007c42d27ba06d227ba8d8bee44f6f17568"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/vite.config.ts",
+          "bytes": 1515,
+          "sha256": "89105711357122e799934db4a1b95a9901a54ed3caed35da4d6a2ae3e21d4343"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/src/audio.ts",
+          "bytes": 5674,
+          "sha256": "5a696f7cdb752c53d867d98f6eff23ec0453a96cc4a53f2da7f703f8b6fdc3ad"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/src/i18n.ts",
+          "bytes": 12034,
+          "sha256": "1e66756a6780c24b0a99d688f4bd5f42ec886a1b407dc8754c73c59e128f612d"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/src/main.ts",
+          "bytes": 46749,
+          "sha256": "10d55ec8b65fbf30f748e1ebba9bae13f5047a8c6bad446ea1341da6a32f278f"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/src/options.ts",
+          "bytes": 11083,
+          "sha256": "81df689a6ee041ade3c91e1c60948b1e2b407c3f471b3dc10d69c647ebbc0f0b"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/src/scene.ts",
+          "bytes": 46732,
+          "sha256": "02ef773a324d6a78fc5a1e9d1f278b52e1aa287b0d882de3e3cac98d7ff9a833"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/src/style.css",
+          "bytes": 47694,
+          "sha256": "b023e2b190b734537c77f0327e14479b08cb8f5f2169ca9f2106850cfa23d592"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/src/ui.ts",
+          "bytes": 35370,
+          "sha256": "61c2254ea124e04b9210a69f47120ec8edb1114d9981502d1bb24207f2130114"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用包 rogue3d@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
+      "evidence": [
+        "engines/3d/apps/rogue3d/package.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:build-bundle",
+      "stage": "export",
+      "title": "Studio 打包（bundle + dist）",
+      "tool": "scripts/studio-bundles.mjs（app.js 内联全部 dist 资产）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/.studio-bundles/rogue3d/manifest.json",
+          "bytes": 6800,
+          "sha256": "f0823ef77610a54748b9da636e89ec15a7a7576e6097c57a3e0400d7a9ce7bb4"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/rogue3d/app.js",
+          "bytes": 1304786,
+          "sha256": "dd90d02beeb382dd9199b8092ab6cc7d0246201e24f5daa6081a8246e6595761"
+        },
+        {
+          "path": "engines/3d/.studio-bundles/rogue3d/app.css",
+          "bytes": 35518,
+          "sha256": "d299b7759cf9f7c24737b5c8fc0df8d26c5c0bb177d95e4fe27f6b48d03a1c82"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/dist/index.html",
+          "bytes": 4891,
+          "sha256": "486191635d14628132797966219721162d114af8c658a231a3e55faa3bbe6d32"
+        }
+      ],
+      "durationMs": 980,
+      "status": "verified",
+      "license": "MIT",
+      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:50:05.157Z · dist 81 文件 / 11.38 MB · app.js 1,304,786 B · app.css 35,518 B",
+      "evidence": [
+        "engines/3d/.studio-bundles/rogue3d/manifest.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:export-example",
+      "stage": "export",
+      "title": "官方示例导出（v1.1.0 单文件 + Web ZIP）",
+      "tool": "scripts/single-file.mjs / scripts/examples.mjs",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/examples/rogue3d/rogue3d-1.1.0-single.html",
+          "bytes": 10724017,
+          "sha256": "d5376b204504d9d109ae43016f093794eb1862f9ad52befa819ae93cca9927c3"
+        },
+        {
+          "path": "engines/3d/examples/rogue3d/rogue3d-1.1.0-web.zip",
+          "bytes": 8225182,
+          "sha256": "d0202c24ed3673af787675e7e3d523b5e5307a7deeba73b664f85752f03c6d44"
+        }
+      ],
+      "durationMs": 1285,
+      "status": "verified",
+      "license": "MIT",
+      "note": "单文件 10.23 MB（软 15 / 硬 20 MB）· 内联 64 文件（33 个 gzip）· 导出校验 通过（file:// · Edg/159.0.4402.78 · 载入 1016 ms / 首屏 999 ms） · Web ZIP 83 条目",
+      "evidence": [
+        "engines/3d/examples/rogue3d/rogue3d-1.1.0-single.json",
+        "engines/3d/examples/rogue3d/rogue3d-1.1.0-web.json"
+      ]
+    },
+    {
+      "id": "3d:rogue3d:video",
+      "stage": "video",
+      "title": "过场视频四槽位（片头 fast + master / 片尾 / 开局转场 · Wan2.2 I2V-A14B）",
+      "tool": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "model": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors + wan2.2_i2v_low_noise_14B_nvfp4.safetensors + umt5_xxl_fp8_e4m3fn_scaled.safetensors + wan_2.1_vae.safetensors + clip_vision_h.safetensors",
+      "prompt": "镜头缓慢推进地下城战场，方块小骑士与蓝色史莱姆在石砖房间中准备战斗，上方紫色魔法传送门旋转发光，火把火焰摇曳，魔法粒子漂浮，电影级运镜，画面稳定连贯，无文字",
+      "seed": 20261251,
+      "inputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/ui/splash-landscape.webp",
+          "bytes": 165066,
+          "sha256": "9f089aba072951b584fb225114e1de2a902e17abe0ec4f404f793fa3d189afeb",
+          "label": "首帧（横屏启动屏）"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/video/intro.mp4",
+          "bytes": 1413356,
+          "sha256": "f91400d1aca1cf00581f8a7ebca6c90ae5a7a4cc59c472b984171eb4f28d1aab",
+          "label": "intro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/video/intro-master.mp4",
+          "bytes": 2464928,
+          "sha256": "e3c58c726f4d8c546fc09fec11e519e79c57078a4ae4b9a2f81e732dcdecbba6",
+          "label": "intro-master.mp4"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/video/outro.mp4",
+          "bytes": 1405686,
+          "sha256": "494b3c89e417b10c52e6bbc852d7fc8bdaca17b0f7e9fc89c1ef400b4e8eed66",
+          "label": "outro.mp4"
+        },
+        {
+          "path": "engines/3d/apps/rogue3d/public/assets/video/transition.mp4",
+          "bytes": 2012643,
+          "sha256": "93952430d837fc3db849502de1f66bf7e56f94e591fbcdc5afcb50e77bb4fec0",
+          "label": "transition.mp4"
+        }
+      ],
+      "durationMs": 1709093,
+      "status": "verified",
+      "license": "Apache-2.0（上游 Wan2.2 I2V-A14B，Apache-2.0 零附加条件）· 对外 CC BY 4.0",
+      "note": "过场视频四槽位全部入库：片头（fast 轻量档） 832×384 · 49 帧 @16fps · 3.062s · 1.35 MB · SSIM 0.834 · 冻帧 0 · 黑场 0；片头（master 高清母版档） 1280×592 · 65 帧 @16fps · 4.0625s · 2.35 MB · SSIM 0.879 · 冻帧 0 · 黑场 0；片尾 832×384 · 49 帧 @16fps · 3.0625s · 1.34 MB · SSIM 0.834 · 冻帧 0 · 黑场 0；开局转场 832×384 · 49 帧 @16fps · 3.0625s · 1.92 MB · SSIM 0.832 · 冻帧 0 · 黑场 0。片头首帧 = 横屏启动屏（I2V 锚定），均无音轨；Wan2.2 I2V-A14B nvfp4 五模型全部零附加条件（Apache-2.0，无营收门槛 / 无地域排除 / 无输出限制），对外 CC BY 4.0；AI 客观质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）与 5 帧拼版 AI 目检均通过；Studio 素材库已开放「片头（轻量 / 高清）/ 片尾 / 开局转场 / 主题底纹 / 3D 摆件」外观槽位，导出时注入片头开场层、开局转场层、结算片尾层、主题底纹层与 3D 摆件徽章；未做人工审美评审。",
+      "evidence": [
+        "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+        "engines/3d/docs/assets-ledger.csv",
+        "engines/3d/assets-src/video/briefs.json",
+        "engines/3d/apps/rogue3d/public/assets/video/intro.mp4",
+        "engines/3d/assets-src/video/jobs/rogue3d-intro-fast-20261231T083129.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/rogue3d-strip.jpg",
+        "engines/3d/apps/rogue3d/public/assets/video/intro-master.mp4",
+        "engines/3d/assets-src/video/jobs/rogue3d-intro-master-20261231T150147.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/rogue3d-master-strip.jpg",
+        "engines/3d/apps/rogue3d/public/assets/video/outro.mp4",
+        "engines/3d/assets-src/video/jobs/rogue3d-outro-fast-20261231T160826.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/rogue3d-outro-strip.jpg",
+        "engines/3d/apps/rogue3d/public/assets/video/transition.mp4",
+        "engines/3d/assets-src/video/jobs/rogue3d-transition-fast-20261231T170743.json",
+        "engines/3d/docs/probes/2026-12-31-video-qc/rogue3d-transition-strip.jpg"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "video-qc",
+      "name": "片头视频（fast 轻量档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.062s · 首帧 SSIM 0.834（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+    },
+    {
+      "id": "video-qc-master",
+      "name": "片头视频母版（master 高清档）自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.879（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+    },
+    {
+      "id": "video-qc-outro",
+      "name": "片尾视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.834（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+    },
+    {
+      "id": "video-qc-transition",
+      "name": "开局转场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.832（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+    },
+    {
+      "id": "smoke",
+      "name": "冒烟（无头浏览器加载 + 游玩）",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "13/13 项通过 · app v1.0.0 · 载入 1055 ms",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-rogue3d-smoke.json"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA 离线与安装检查",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "12/12 项通过 · app v1.0.0",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-rogue3d-pwa.json"
+    },
+    {
+      "id": "adapt",
+      "name": "多视口适配 + 安全区 + AppFeel 审计",
+      "kind": "probe",
+      "status": "pass",
+      "detail": "检查 71/71 · AppFeel 9/9 · 矩阵 46/46 · 探针 9/9 · 安全区 6/6 · 运行时 1/1",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-rogue3d-adapt.json"
+    },
+    {
+      "id": "budget",
+      "name": "体积预算检查",
+      "kind": "budget",
+      "status": "pass",
+      "detail": "13 项预算 · 软警告 3 · 待补 0",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/docs/probes/2026-12-31-rogue3d-budget.json"
+    },
+    {
+      "id": "single-verify",
+      "name": "单文件导出校验（浏览器 file:// 实跑）",
+      "kind": "example",
+      "status": "pass",
+      "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 1016 ms / 首屏 999 ms · 内联 64 文件",
+      "date": "2026-12-31",
+      "evidence": "engines/3d/examples/rogue3d/rogue3d-1.1.0-single.json"
+    },
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 431 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
+      "evidence": "engines/3d/packages/kernel-rogue3d/test/kernel-rogue3d.test.ts"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测：现有探测为桌面无头 Edge 的视口 / 安全区 / AppFeel 模拟",
+    "真机硬件帧率与发热未测",
+    "本模板 3 首 AI BGM 仅做 AI 客观声学 QC，未人工听审",
+    "过场视频四槽位（片头 832×384 fast 轻量档 + 1280×592 master 高清母版档、片尾 / 开局转场 832×384）均通过 AI 客观质检与抽帧拼版目检，未做人工审美评审与真机音频 / 自动播放实测"
+  ],
+  "sources": [
+    {
+      "path": "engines/3d/apps/rogue3d/assets.manifest.json",
+      "role": "manifest",
+      "note": "73 条素材记录"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "素材账本（全站 1,243 条）"
+    },
+    {
+      "path": "engines/3d/docs/data/model-licenses.csv",
+      "role": "ledger",
+      "note": "上游模型许可登记"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/art-bible.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/examples/rogue3d/rogue3d-1.1.0-single.json",
+      "role": "example"
+    },
+    {
+      "path": "engines/3d/packages/kernel-rogue3d/test/kernel-rogue3d.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/blender/build-stats.json",
+      "role": "job",
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/comfy/jobs/jobs.json",
+      "role": "job",
+      "note": "12 个 ComfyUI 出图任务"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-dungeon-mural.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\comfy\\workflows\\z-image-rogue3d.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-ice-mural.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-library-mural.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-dungeon-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-ice-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-library-wall.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-dungeon-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-ice-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/comfy/jobs/tex-rogue-library-floor.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/comfy/jobs/icon-master.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/comfy/jobs/splash-portrait.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/rogue3d/comfy/jobs/splash-landscape.json",
+      "role": "job"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-briefs.json",
+      "role": "brief",
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+    },
+    {
+      "path": "engines/3d/assets-src/audio/bgm-master.json",
+      "role": "master",
+      "note": "55 首 AI BGM 的母带 QC 记录"
+    },
+    {
+      "path": "engines/3d/.studio-bundles/rogue3d/manifest.json",
+      "role": "bundle",
+      "note": "bundle v1.1.0 · dist 81 文件"
+    },
+    {
+      "path": "engines/3d/examples/rogue3d/rogue3d-1.1.0-web.json",
+      "role": "example",
+      "note": "Web ZIP 83 条目"
+    },
+    {
+      "path": "engines/3d/assets-src/video/briefs.json",
+      "role": "brief",
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+    },
+    {
+      "path": "engines/3d/scripts/video-qc.mjs",
+      "role": "script",
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
+      "role": "doc"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "role": "probe",
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "role": "probe",
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "role": "probe",
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "role": "probe",
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-rogue3d-smoke.json",
+      "role": "probe",
+      "note": "冒烟报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-rogue3d-pwa.json",
+      "role": "probe",
+      "note": "PWA 报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-rogue3d-adapt.json",
+      "role": "probe",
+      "note": "多视口适配报告"
+    },
+    {
+      "path": "engines/3d/docs/probes/2026-12-31-rogue3d-budget.json",
+      "role": "probe",
+      "note": "体积预算报告"
+    }
+  ]
+}

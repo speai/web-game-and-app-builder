@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "4d2e42a9-3284-46d1-bbca-afd2fa7411a6",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9211,
+  "promptText": "超宽幅全景夜空插画：深蓝紫色未来都市夜空，青蓝与品红霓虹光晕染出的云层，远处摩天楼天际线剪影带着点点灯光，星光稀疏，赛博朋克动画电影级背景，无文字无人物，横向构图。",
+  "overrides": {
+    "5": {
+      "text": "超宽幅全景夜空插画：深蓝紫色未来都市夜空，青蓝与品红霓虹光晕染出的云层，远处摩天楼天际线剪影带着点点灯光，星光稀疏，赛博朋克动画电影级背景，无文字无人物，横向构图。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 512
+    },
+    "8": {
+      "seed": 9211
+    },
+    "10": {
+      "filename_prefix": "games3d/kartlap/sky-neon"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "sky-neon_00001_.png",
+    "subfolder": "games3d\\kartlap",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\textures\\tex-kartlap-sky-neon.png",
+  "bytes": 540651,
+  "queueWaitAndRunMs": 2053,
+  "polls": 3,
+  "totalMs": 2112,
+  "wallMs": 2176,
+  "statsFile": null
+}

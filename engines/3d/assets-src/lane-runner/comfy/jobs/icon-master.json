@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "11d967f5-f528-4f85-9c6c-6d6bca624ec7",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 1221,
+  "promptText": "手机游戏应用图标设计：深靛蓝色圆角方形底，中央是一个向前冲刺的未来感跑者剪影（戴发光护目镜、背发光能量背包），脚下是三条向远处汇聚的青色发光车道线，背景有一轮暖橙色落日和洋红色速度光线，霓虹渐变，强烈的中心构图，扁平与微立体结合的高级图标质感，干净、醒目、高对比，无文字。",
+  "overrides": {
+    "5": {
+      "text": "手机游戏应用图标设计：深靛蓝色圆角方形底，中央是一个向前冲刺的未来感跑者剪影（戴发光护目镜、背发光能量背包），脚下是三条向远处汇聚的青色发光车道线，背景有一轮暖橙色落日和洋红色速度光线，霓虹渐变，强烈的中心构图，扁平与微立体结合的高级图标质感，干净、醒目、高对比，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 1221
+    },
+    "10": {
+      "filename_prefix": "games3d/lane-runner/icon-master"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "icon-master_00001_.png",
+    "subfolder": "games3d\\lane-runner",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\selected\\icon-master.png",
+  "bytes": 843130,
+  "queueWaitAndRunMs": 4133,
+  "polls": 5,
+  "totalMs": 4217,
+  "wallMs": 4276,
+  "statsFile": null
+}

@@ -1,0 +1,396 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2d:rhythm-tiles",
+  "engine": "2d",
+  "slug": "rhythm-tiles",
+  "title": "下落音游",
+  "titleEn": "Falling Tiles",
+  "category": {
+    "id": "arcade",
+    "label": "街机反应"
+  },
+  "version": "0.34.0",
+  "engineVersion": "0.34.0",
+  "generatedAt": "2026-12-31T17:50:25.475Z",
+  "generatedBy": "scripts/build-gamespec.mjs",
+  "summary": "四轨下落式节奏游戏：极光漫游、脉冲街区、火箭跑道三首原创曲目，舒缓 / 标准 / 疾速三档流速，练习 / 挑战两种模式。支持长条长按与双押同时按键，完整结算准确率与 S–C 评级。",
+  "stats": {
+    "nodes": 8,
+    "verified": 8,
+    "unverified": 0,
+    "missing": 0,
+    "gates": 3,
+    "gatesPassed": 2,
+    "gatesFailed": 0,
+    "assets": 3,
+    "assetsBytes": 980693
+  },
+  "licenseSummary": {
+    "code": "MIT",
+    "assets": "玩法元素与音效：程序化原创（Canvas / DOM 代码绘制 + WebAudio 合成，CC0-1.0）；L0 主视觉：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0（署名 SpecForge Contributors）；L2 装饰底纹：AI 生成（Z-Image-Turbo，Apache-2.0），对外 CC BY 4.0；L1 循环 BGM：跨引擎复用 3d:rhythm3d:bgm-starlight-rush（程序化原创，CC0 1.0）。",
+    "models": [
+      {
+        "token": "z_image_turbo_int8_convrot.safetensors",
+        "name": "Z-Image-Turbo int8",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "qwen_3_4b.safetensors",
+        "name": "Qwen3-4B",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      },
+      {
+        "token": "ae.safetensors",
+        "name": "FLUX.1 schnell VAE / Z-Image VAE",
+        "license": "Apache-2.0",
+        "decision": "approved",
+        "commercialUse": "allowed",
+        "outputTerms": "no-restrictions",
+        "source": "engines/3d/docs/data/model-licenses.csv"
+      }
+    ],
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+  },
+  "nodes": [
+    {
+      "id": "2d:rhythm-tiles:brief",
+      "stage": "brief",
+      "title": "模板规格（Studio 目录条目）",
+      "tool": "SpecForge 统一目录 ← engines/2d/apps/studio/src/catalog.ts",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [
+        "catalog/catalog.json"
+      ],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/src/catalog.ts",
+          "bytes": 220055,
+          "sha256": "2a00847f2bc9d25c5d2f51796e010e194d480dca72666cc60fdb8811eedc05ef"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "模板 id rhythm-tiles · 内核 kernel-rhythm-tiles · 3 项可调玩法 · 特性：三首原创曲目（88 / 112 / 132 BPM）× 三档流速 × 练习 / 挑战两模式 / D F J K 与方向键、触屏多指 · 长条长按 + 双押和弦 + 判定环 / 完美 / 很好 / 还行 / 漏接四档判定 + 准确率与 S–C 评级 · 最佳成绩保存",
+      "evidence": [
+        "engines/2d/apps/studio/src/catalog.ts",
+        "catalog/catalog.json"
+      ]
+    },
+    {
+      "id": "2d:rhythm-tiles:spec",
+      "stage": "spec",
+      "title": "默认配置（game.config.json）",
+      "tool": "2D 应用配置（品牌 / 皮肤配色 / 存储前缀）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/rhythm-tiles/game.config.json",
+          "bytes": 740,
+          "sha256": "8b028ce63799bcf795b79c3cd14704bcb35e14196afc66cc1a6f7e161af254a1"
+        },
+        {
+          "path": "engines/2d/apps/rhythm-tiles/package.json",
+          "bytes": 426,
+          "sha256": "77144aa32d7acb85b913a86297689bc5cfc659a0b4f37ee43e16feeffe39bc33"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "应用 rhythm-tiles · 默认主题 midnight · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
+      "evidence": [
+        "engines/2d/apps/rhythm-tiles/game.config.json"
+      ]
+    },
+    {
+      "id": "2d:rhythm-tiles:kernel",
+      "stage": "kernel",
+      "title": "玩法内核 · kernel-rhythm-tiles",
+      "tool": "TypeScript 内核包（纯逻辑，无渲染依赖）",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/packages/kernel-rhythm-tiles/src/index.ts",
+          "bytes": 19078,
+          "sha256": "a40af2bd6a7ba0f86870a5b4674b9068a1f90d930d84be2c55ff71c08c9fa805"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "1 个源文件 · 单测 1 个文件 / 150 行（测试文件存在，本轮未逐模板重放）",
+      "evidence": [
+        "engines/2d/packages/kernel-rhythm-tiles/test/rhythm-tiles.test.ts"
+      ]
+    },
+    {
+      "id": "2d:rhythm-tiles:assembly",
+      "stage": "assembly",
+      "title": "玩法应用与渲染界面",
+      "tool": "TypeScript + Canvas / DOM + Vite",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/rhythm-tiles/index.html",
+          "bytes": 972,
+          "sha256": "1d5d08acd1556d6d83691402962fc7c44feb709622fd06b628cf61ee935a62e3"
+        },
+        {
+          "path": "engines/2d/apps/rhythm-tiles/src/boot.ts",
+          "bytes": 47698,
+          "sha256": "ce8f9b04fb0e239a7fd7047ff3ae75b79d3b5428c59ac4235974ab659aa2f332"
+        },
+        {
+          "path": "engines/2d/apps/rhythm-tiles/src/css.d.ts",
+          "bytes": 76,
+          "sha256": "65d6f1f8a38b07f9415f392b71dcb432491bcedd92f3de1d6e6543b5f6cbbf4a"
+        },
+        {
+          "path": "engines/2d/apps/rhythm-tiles/src/main.ts",
+          "bytes": 620,
+          "sha256": "52a4b367af0aa445b6cdbe8ebb698e7eeb755681f7355df4165d8dd737a04714"
+        },
+        {
+          "path": "engines/2d/apps/rhythm-tiles/src/runtime.ts",
+          "bytes": 2681,
+          "sha256": "f688de8357af55ca4a685e9045a814148eb9f810e9d5a79b66cbaf4bd93d0fd1"
+        },
+        {
+          "path": "engines/2d/apps/rhythm-tiles/src/shell.ts",
+          "bytes": 2999,
+          "sha256": "02a51fd76c5e77a790dbaa62c41b4c70b813359054fa3991a2d7744f731a86be"
+        },
+        {
+          "path": "engines/2d/apps/rhythm-tiles/src/style.css",
+          "bytes": 3032,
+          "sha256": "91f14125d134c03ae4d3e57dee05e5ba28ba5f1a5e4395149896409772517d95"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "6 个源文件（@games/rhythm-tiles@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
+      "evidence": [
+        "engines/2d/apps/rhythm-tiles/package.json"
+      ]
+    },
+    {
+      "id": "2d:rhythm-tiles:export",
+      "stage": "export",
+      "title": "运行时构建与单文件示例",
+      "tool": "scripts/build-runtimes.mjs → 单文件 runtime；Studio compose.ts 组装白名单 HTML",
+      "model": null,
+      "prompt": null,
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/2d/apps/studio/public/runtimes/rhythm-tiles.js",
+          "bytes": 96300,
+          "sha256": "25ea096def6c288540f30d29d20b9a2dbf7f778c0e86e7b91a659a3f59566bf8"
+        },
+        {
+          "path": "engines/2d/examples/rhythm-tiles-midnight-rocket-turbo-challenge.html",
+          "bytes": 98395,
+          "sha256": "70b93b69214fad983f6af3a50166d7268cd6e4ac42bcc568c11c050cabce8d67"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "MIT",
+      "note": "runtime 94.0 KB · 示例 96.1 KB（rhythm-tiles-midnight-rocket-turbo-challenge.html）",
+      "evidence": [
+        "engines/2d/examples/rhythm-tiles-midnight-rocket-turbo-challenge.html"
+      ]
+    },
+    {
+      "id": "2d:rhythm-tiles:ai-assets",
+      "stage": "texture",
+      "title": "AI 素材层 · L0 主视觉 key art",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q82 1024×1024 → compose 运行时背景注入",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形装饰抽象背景插画，用作游戏开始页底图：高饱和霓虹街机插画，动感光效与速度线，赛博都市与复古街机氛围，冲击力强。画面元素：霓虹灯带、速度光线与几何光轨在夜色中交错，青色与粉红霓虹光晕，远处城市剪影虚化，镜头光斑。构图饱满、主体偏虚、四周透气留白、柔和景深、细腻质感、高级配色、高完成度。纯装饰插画；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20263152,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/rhythm-tiles/keyart.webp",
+          "bytes": 61480,
+          "sha256": "cacb59333e934b93515e1418aaae9838f0e00448879da3aab5dc524fbffdebb1"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L0 主视觉 1024×1024 WebP（60.0 KB，单件预算 ≤ 260,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE（全 Apache-2.0，零附加条件）· 对外 CC BY 4.0（署名 SpecForge Contributors）· 作为开始页 / 舞台背景层，不参与玩法判定；另有 256×256 轻量派生图 keyart-sm.webp 供 light 档位；L1 循环 BGM 见 audio-bgm 节点（跨引擎复用）。",
+      "evidence": [
+        "library/2d/ledger.csv",
+        "library/2d/rhythm-tiles/keyart.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    },
+    {
+      "id": "2d:rhythm-tiles:audio-bgm",
+      "stage": "audio",
+      "title": "L1 循环 BGM · 跨引擎复用 3D 已入库曲目",
+      "tool": "复用 3D 已入库 BGM（3d:rhythm3d:bgm-starlight-rush）→ compose 运行时内联（standard 档位）",
+      "model": "",
+      "prompt": "",
+      "seed": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-starlight-rush.mp3",
+          "bytes": 903357,
+          "sha256": "36ff4d91fa3afd42b87969c4cca3fe205c9aa3c2344906c7b964b7a885b97b62"
+        },
+        {
+          "path": "library/2d/bgm-loops/rhythm3d__bgm-starlight-rush.mp3",
+          "bytes": 1215052,
+          "sha256": "7b5ebd093297c219154ebaa93a48b8827dbcee6f8575bc06d940d6a80362faf4",
+          "label": "2D 无缝循环母带",
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.75s–63.15s，1.75s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "CC0-1.0",
+      "note": "L1 循环 BGM 跨引擎复用 3d:rhythm3d:bgm-starlight-rush（882.2 KB，程序化原创 · CC0 1.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.75s–63.15s + 1.75s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1186.6 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "evidence": [
+        "library/2d/bgm-map.json",
+        "assetforge/catalog.json",
+        "docs/03-2D全面AI化方案.md",
+        "library/2d/bgm-loop-manifest.json",
+        "engines/3d/apps/rhythm3d/public/assets/audio/bgm-starlight-rush.mp3",
+        "library/2d/bgm-loops/rhythm3d__bgm-starlight-rush.mp3"
+      ]
+    },
+    {
+      "id": "2d:rhythm-tiles:ai-texture",
+      "stage": "texture",
+      "title": "L2 装饰底纹 · 512×512 低对比平铺暗纹",
+      "tool": "Z-Image-Turbo（ComfyUI 0.50.0）→ WebP q78 512×512 → compose rich 档位背景叠层",
+      "model": "z_image_turbo_int8_convrot.safetensors + qwen_3_4b.safetensors + ae.safetensors",
+      "prompt": "正方形无缝平铺装饰底纹，用作游戏界面背景的底层暗纹：深色赛博霓虹底纹，暗蓝紫底色上青色与粉红光轨、细网格与速度线重复排布，色彩鲜明不抢主体。细密等距网格上叠淡淡霓虹光斑与斜向光束，四边图案连续可无缝衔接，整体均匀。低对比度、柔和均匀、纹理细腻、四边可连续平铺、没有明显中心主体或具象人物。纯装饰底纹；绝对不出现任何文字、汉字、字母、数字、符号、标志、棋盘格、屏幕、手机、电子设备、界面、按钮或水印。",
+      "seed": 20300229,
+      "inputs": [],
+      "outputs": [
+        {
+          "path": "library/2d/rhythm-tiles/texture.webp",
+          "bytes": 15856,
+          "sha256": "59037d378e658de5c21d623e7bbf7d33ba9b187a97ddc3673d17de250d293e00"
+        }
+      ],
+      "durationMs": null,
+      "status": "verified",
+      "license": "Apache-2.0",
+      "note": "L2 装饰底纹 512×512 WebP（15.5 KB，单件预算 ≤ 80,000 B，已达标）· 上游 Z-Image-Turbo int8 / Qwen3-4B / AE（Apache-2.0，零附加条件）· 对外 CC BY 4.0 · 仅在 rich 档位叠在主视觉下方作平铺暗纹，不参与玩法判定；puzzle（网格拼图）品类按 L2 计划不加底纹。",
+      "evidence": [
+        "library/2d/ledger-textures.csv",
+        "library/2d/rhythm-tiles/texture.webp",
+        "docs/03-2D全面AI化方案.md"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "unit",
+      "name": "内核单测文件",
+      "kind": "unit",
+      "status": "unknown",
+      "detail": "1 个测试文件 / 150 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
+      "evidence": "engines/2d/packages/kernel-rhythm-tiles/test/rhythm-tiles.test.ts"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "统一目录同步",
+      "kind": "audit",
+      "status": "pass",
+      "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
+      "evidence": "catalog/catalog.json"
+    },
+    {
+      "id": "example",
+      "name": "单文件示例文件",
+      "kind": "example",
+      "status": "pass",
+      "detail": "rhythm-tiles-midnight-rocket-turbo-challenge.html 存在 · 98,395 B · sha256 70b93b69214f…",
+      "evidence": "engines/2d/examples/rhythm-tiles-midnight-rocket-turbo-challenge.html"
+    }
+  ],
+  "unverified": [
+    "真机（iOS Safari / Android Chrome / PWA standalone）未实测",
+    "2D 全面 AI 化 L0 主视觉已接入（开始页 / 舞台背景层）；L1 循环 BGM 已通过跨引擎复用 3D 已入库曲目接入（非 2D 专属新生成，未人工听审）；L2 装饰底纹已生成并接入 rich 档位（512×512 平铺暗纹，仅装饰）",
+    "2D AI 素材的导出体积 / PWA 离线走查由 AI 侧自动探针 + 无头浏览器核验，真机未测；AI 主视觉 / 底纹由 AI 视觉抽检与客观图像统计核验，未做人工审美评审；BGM 由 AI 客观声学 QC 核验，未人工听审",
+    "内核单测为阶段 A 搬入后全量实测（1800/1800），本档案未按模板逐条重放"
+  ],
+  "sources": [
+    {
+      "path": "engines/2d/apps/studio/src/catalog.ts",
+      "role": "source",
+      "note": "TEMPLATES 中 id=rhythm-tiles 的条目"
+    },
+    {
+      "path": "catalog/catalog.json",
+      "role": "catalog"
+    },
+    {
+      "path": "engines/2d/apps/rhythm-tiles/game.config.json",
+      "role": "config"
+    },
+    {
+      "path": "engines/2d/packages/kernel-rhythm-tiles/test/rhythm-tiles.test.ts",
+      "role": "test"
+    },
+    {
+      "path": "engines/2d/apps/studio/public/runtimes/rhythm-tiles.js",
+      "role": "source",
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+    },
+    {
+      "path": "engines/2d/examples/rhythm-tiles-midnight-rocket-turbo-challenge.html",
+      "role": "example",
+      "note": "单文件示例"
+    },
+    {
+      "path": "library/2d/ledger.csv",
+      "role": "ledger",
+      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+    },
+    {
+      "path": "engines/3d/docs/assets-ledger.csv",
+      "role": "ledger",
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+    },
+    {
+      "path": "library/2d/bgm-map.json",
+      "role": "map",
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+    },
+    {
+      "path": "library/2d/ledger-textures.csv",
+      "role": "ledger",
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+    }
+  ]
+}

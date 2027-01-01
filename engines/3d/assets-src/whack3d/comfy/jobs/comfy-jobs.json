@@ -1,0 +1,66 @@
+{
+  "note": "whack3d ComfyUI 出图任务清单。所有任务共用 z-image-whack3d.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/whack3d/comfy/workflows/z-image-whack3d.json",
+  "jobs": [
+    {
+      "id": "tex-garden-meadow",
+      "out": "apps/whack3d/public/assets/textures/tex-garden-meadow.png",
+      "seed": 3201,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/whack3d/tex-garden-meadow",
+      "use": "env-garden 草坪圆盘顶面贴图（同时嵌入 env-garden.glb）",
+      "prompt": "正方形无缝平铺材质贴图：明亮清新的春季草坪，细密柔软的嫩绿草叶与零星白色小雏菊花瓣，阳光均匀洒落，柔和自然，俯视平面，无阴影方向，无接缝，高清游戏材质贴图质感，色彩明快，无文字。"
+    },
+    {
+      "id": "tex-kitchen-tile",
+      "out": "apps/whack3d/public/assets/textures/tex-kitchen-tile.png",
+      "seed": 3202,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/whack3d/tex-kitchen-tile",
+      "use": "env-kitchen 厨房台面拼花贴图（同时嵌入 env-kitchen.glb）",
+      "prompt": "正方形无缝平铺材质贴图：奶油白与暖橙色相间的复古厨房陶砖拼花台面，圆润的陶土釉面，细腻的勾缝线条，轻微高光与温润质感，平面正交俯视，光照均匀，无接缝，精致游戏材质贴图，无文字。"
+    },
+    {
+      "id": "tex-workshop-wood",
+      "out": "apps/whack3d/public/assets/textures/tex-workshop-wood.png",
+      "seed": 3203,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/whack3d/tex-workshop-wood",
+      "use": "env-workshop 工坊木工台面贴图（同时嵌入 env-workshop.glb）",
+      "prompt": "正方形无缝平铺材质贴图：暖棕色实木工坊台面木板，清晰自然的木纹纹理与细腻木节，表面有轻微使用痕迹和温润清漆光泽，平面正交俯视，光照均匀，无接缝，高清游戏材质贴图，无文字。"
+    },
+    {
+      "id": "icon-master",
+      "out": "assets-src/whack3d/comfy/selected/icon-master.png",
+      "seed": 3211,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/whack3d/icon-master",
+      "use": "应用图标母版（再由 PIL 派生 512 / 192 / maskable / apple-touch）",
+      "prompt": "手机游戏应用图标设计：暖橙色圆角方形底，中央是一只圆滚滚的Q版棕色小地鼠从草绿色圆洞里探出头，眼睛又大又亮，头顶一片嫩绿小叶子，旁边一把红白配色的小木锤正要敲下，周围有金色星星和白色速度线，明亮饱和的色彩，柔和的顶光与轮廓光，3D卡通渲染的高级图标质感，中心构图，干净醒目，无文字。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "assets-src/whack3d/comfy/selected/splash-portrait.png",
+      "seed": 3221,
+      "width": 768,
+      "height": 1664,
+      "prefix": "games3d/whack3d/splash-portrait",
+      "use": "启动屏主视觉（竖屏，转 WebP 1170×2532）",
+      "prompt": "竖屏手机游戏主视觉插画：黄昏金色光线下的梦幻3D卡通花园，画面中下方是一块圆润的草地游乐台，台上整齐排布九个彩虹色圆洞，几只圆滚滚的Q版小地鼠、奶黄包仔、辣椒仔和小机器人从洞里欢快地探出头来，一把红白配色的小木锤高高扬起，金色星星与闪光在空中飞舞；远处是微缩的温馨厨房与摆满齿轮的木工坊剪影，天空从暖橙渐变到淡紫，上方留出大面积干净的天空；电影级游戏主视觉，柔和体积光，高细节，温暖治愈，无文字。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "assets-src/whack3d/comfy/selected/splash-landscape.png",
+      "seed": 3222,
+      "width": 1664,
+      "height": 768,
+      "prefix": "games3d/whack3d/splash-landscape",
+      "use": "启动屏主视觉（横屏，转 WebP 2532×1170）",
+      "prompt": "横屏宽幅手机游戏主视觉插画：黄昏金色光线下的梦幻3D卡通花园，画面中央是一块圆润的草地游乐台，台上整齐排布九个彩虹色圆洞，几只圆滚滚的Q版小地鼠、奶黄包仔、辣椒仔和小机器人从洞里欢快地探出头来，一把红白配色的小木锤高高扬起，金色星星与闪光在空中飞舞；两侧是微缩的温馨厨房与摆满齿轮的木工坊，天空从暖橙渐变到淡紫，超宽电影级构图，柔和体积光，高细节，温暖治愈，无文字。"
+    }
+  ]
+}

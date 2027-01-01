@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\comfy\\workflows\\z-image-tilt-maze.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "eea6a9fd-7b49-4791-8fa5-7f129b11e3ec",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 2221,
+  "promptText": "竖屏手机游戏主视觉插画：一座悬浮在暮色云海之上的立体倾斜迷宫，由温润的苔绿色玉石方砖、金色镶边与发光的星星组成，迷宫在画面中下方，一条蜿蜒路径通向发光的金色拱门终点；画面中央一颗抛光翡翠色玻璃弹珠带着金色尾迹沿着迷宫滚动；四周是薄雾、发光的萤火、远处悬浮的星象环与暖金色落日余晖，天空从墨绿渐变到琥珀金，上方留出大面积干净天空；电影级游戏主视觉，高细节，通透，无文字。",
+  "overrides": {
+    "5": {
+      "text": "竖屏手机游戏主视觉插画：一座悬浮在暮色云海之上的立体倾斜迷宫，由温润的苔绿色玉石方砖、金色镶边与发光的星星组成，迷宫在画面中下方，一条蜿蜒路径通向发光的金色拱门终点；画面中央一颗抛光翡翠色玻璃弹珠带着金色尾迹沿着迷宫滚动；四周是薄雾、发光的萤火、远处悬浮的星象环与暖金色落日余晖，天空从墨绿渐变到琥珀金，上方留出大面积干净天空；电影级游戏主视觉，高细节，通透，无文字。"
+    },
+    "7": {
+      "width": 768,
+      "height": 1664
+    },
+    "8": {
+      "seed": 2221
+    },
+    "10": {
+      "filename_prefix": "games3d/tilt-maze/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "games3d\\tilt-maze",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\tilt-maze\\comfy\\selected\\splash-portrait.png",
+  "bytes": 1482312,
+  "queueWaitAndRunMs": 5117,
+  "polls": 6,
+  "totalMs": 5167,
+  "wallMs": 5229,
+  "statsFile": null
+}

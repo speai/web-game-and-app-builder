@@ -1,0 +1,250 @@
+{
+  "generatedAt": "2026-12-28T02:39:56.774Z",
+  "suite": "native-prepare",
+  "version": "0.9.0",
+  "environment": {
+    "node": "v22.23.2",
+    "os": "win32",
+    "capacitor": {
+      "@capacitor/core": "8.7.2",
+      "@capacitor/cli": "8.7.2",
+      "@capacitor/android": "8.7.2",
+      "@capacitor/ios": "8.7.2",
+      "@capacitor/app": "8.1.3",
+      "@capacitor/haptics": "8.0.3",
+      "@capacitor/splash-screen": "8.0.3",
+      "@capacitor/status-bar": "8.0.5"
+    },
+    "toolchain": {
+      "java": false,
+      "adb": false,
+      "xcodebuild": false,
+      "pod": false,
+      "androidSdk": false
+    },
+    "compiled": false,
+    "signed": false,
+    "published": false,
+    "deviceTested": false
+  },
+  "templateShell": {
+    "root": "platforms/capacitor",
+    "copy": {
+      "generatedAt": "2026-12-28T02:38:58.981Z",
+      "generator": "scripts/native-prepare.mjs",
+      "template": "hoops",
+      "dist": {
+        "dir": "apps/hoops/dist",
+        "files": 48,
+        "bytes": 5724788
+      },
+      "themeColor": "#101528",
+      "backgroundColor": "#101528",
+      "copy": {
+        "mode": "template",
+        "www": "platforms/capacitor/www",
+        "wwwFiles": 48,
+        "wwwBytes": 5724788,
+        "config": "platforms/capacitor/capacitor.config.json",
+        "appId": "com.games3d.shell",
+        "appName": "投篮机",
+        "statusBarStyle": "DARK",
+        "darkText": false,
+        "warnings": []
+      }
+    },
+    "capAdd": {
+      "android": {
+        "ok": true,
+        "files": 62,
+        "output": "android/"
+      },
+      "ios": {
+        "ok": true,
+        "files": 25,
+        "output": "ios/（Swift Package Manager，未调用 CocoaPods）"
+      }
+    },
+    "capSync": {
+      "android": {
+        "ok": true,
+        "copiedWebAssets": 48,
+        "plugins": [
+          "@capacitor/app@8.1.3",
+          "@capacitor/haptics@8.0.3",
+          "@capacitor/splash-screen@8.0.3",
+          "@capacitor/status-bar@8.0.5"
+        ]
+      },
+      "ios": {
+        "ok": true,
+        "copiedWebAssets": 48,
+        "plugins": [
+          "@capacitor/app@8.1.3",
+          "@capacitor/haptics@8.0.3",
+          "@capacitor/splash-screen@8.0.3",
+          "@capacitor/status-bar@8.0.5"
+        ],
+        "note": "Package.swift (SPM) 重写"
+      }
+    },
+    "postCheck": "还原：www 仅保留 .gitkeep，capacitor.config.json 恢复中性模板（com.games3d.shell / 3D Game Shell / #070b18）；android/ios 同步产物与被忽略目录不入库"
+  },
+  "standaloneProjects": [
+    {
+      "generatedAt": "2026-12-28T02:38:59.080Z",
+      "generator": "scripts/native-prepare.mjs",
+      "template": "lane-runner",
+      "dist": {
+        "dir": "apps/lane-runner/dist",
+        "files": 54,
+        "bytes": 5474181
+      },
+      "themeColor": "#070b18",
+      "backgroundColor": "#070b18",
+      "out": {
+        "mode": "standalone",
+        "dir": "platforms/capacitor/generated/lane-runner",
+        "appId": "com.games3d.lanerunner",
+        "appName": "车道疾跑",
+        "statusBarStyle": "DARK",
+        "darkText": false,
+        "www": {
+          "files": 54,
+          "bytes": 5474181
+        },
+        "icon": "resources/icon.png",
+        "files": [
+          "README.md",
+          "capacitor.config.json",
+          "package.json",
+          "resources",
+          "www"
+        ]
+      }
+    },
+    {
+      "generatedAt": "2026-12-28T02:38:59.174Z",
+      "generator": "scripts/native-prepare.mjs",
+      "template": "tilt-maze",
+      "dist": {
+        "dir": "apps/tilt-maze/dist",
+        "files": 50,
+        "bytes": 4686916
+      },
+      "themeColor": "#0c1f1b",
+      "backgroundColor": "#0c1f1b",
+      "out": {
+        "mode": "standalone",
+        "dir": "platforms/capacitor/generated/tilt-maze",
+        "appId": "com.games3d.tiltmaze",
+        "appName": "倾斜迷宫",
+        "statusBarStyle": "DARK",
+        "darkText": false,
+        "www": {
+          "files": 50,
+          "bytes": 4686916
+        },
+        "icon": "resources/icon.png",
+        "files": [
+          "README.md",
+          "capacitor.config.json",
+          "package.json",
+          "resources",
+          "www"
+        ]
+      }
+    },
+    {
+      "generatedAt": "2026-12-28T02:38:59.266Z",
+      "generator": "scripts/native-prepare.mjs",
+      "template": "whack3d",
+      "dist": {
+        "dir": "apps/whack3d/dist",
+        "files": 56,
+        "bytes": 6555472
+      },
+      "themeColor": "#1a1020",
+      "backgroundColor": "#1a1020",
+      "out": {
+        "mode": "standalone",
+        "dir": "platforms/capacitor/generated/whack3d",
+        "appId": "com.games3d.whack3d",
+        "appName": "地鼠三洞",
+        "statusBarStyle": "DARK",
+        "darkText": false,
+        "www": {
+          "files": 56,
+          "bytes": 6555472
+        },
+        "icon": "resources/icon.png",
+        "files": [
+          "README.md",
+          "capacitor.config.json",
+          "package.json",
+          "resources",
+          "www"
+        ]
+      }
+    },
+    {
+      "generatedAt": "2026-12-28T02:38:59.360Z",
+      "generator": "scripts/native-prepare.mjs",
+      "template": "hoops",
+      "dist": {
+        "dir": "apps/hoops/dist",
+        "files": 48,
+        "bytes": 5724788
+      },
+      "themeColor": "#101528",
+      "backgroundColor": "#101528",
+      "out": {
+        "mode": "standalone",
+        "dir": "platforms/capacitor/generated/hoops",
+        "appId": "com.games3d.hoops",
+        "appName": "投篮机",
+        "statusBarStyle": "DARK",
+        "darkText": false,
+        "www": {
+          "files": 48,
+          "bytes": 5724788
+        },
+        "icon": "resources/icon.png",
+        "files": [
+          "README.md",
+          "capacitor.config.json",
+          "package.json",
+          "resources",
+          "www"
+        ]
+      }
+    }
+  ],
+  "licenses": {
+    "shellInstalledPackages": 97,
+    "summary": {
+      "MIT": 75,
+      "ISC": 9,
+      "BlueOak-1.0.0": 8,
+      "Apache-2.0": 2,
+      "Unlicense": 2,
+      "0BSD": 1
+    },
+    "allPermissive": true
+  },
+  "results": {
+    "templateShellCopy": true,
+    "capAddAndroid": true,
+    "capAddIos": true,
+    "capSyncAndroid": true,
+    "capSyncIos": true,
+    "standaloneProjectsGenerated": 4,
+    "compiled": false,
+    "notes": [
+      "能生成工程并跑 native:prepare / cap add / cap sync —— 已在 Windows + Node 22 实测。",
+      "本机无 java / adb / Android SDK / Xcode：未执行 Gradle 编译、未生成 APK/AAB、未签名、未上架、未真机或模拟器运行。",
+      "原生桥行为（StatusBar / SplashScreen / App.backButton / App.appStateChange / Haptics）由 scripts/app-feel2.mjs 注入 window.Capacitor mock 在无头 Edge 中验证（docs/probes/2026-12-28-app-feel2.json）。",
+      "独立工程目录（platforms/capacitor/generated/*）为 gitignored 产物，未在其中重复 npm install / cap add。"
+    ]
+  }
+}

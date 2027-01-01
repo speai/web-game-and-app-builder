@@ -1,0 +1,137 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\blender\\green.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\models\\green.glb",
+  "bytes": 94188,
+  "elapsedMs": 1721.1,
+  "scene": "Scene",
+  "objectCount": 13,
+  "objectsByType": {
+    "MESH": 13
+  },
+  "meshes": [
+    {
+      "name": "GreenTurf",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfFairway"
+      ]
+    },
+    {
+      "name": "GreenTrim",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRailTrim"
+      ]
+    },
+    {
+      "name": "GreenBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGround"
+      ]
+    },
+    {
+      "name": "GreenCornerCap-1-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfAccent"
+      ]
+    },
+    {
+      "name": "GreenFoot-1-1",
+      "vertices": 108,
+      "triangles": 212,
+      "materials": [
+        "GolfRailTrim"
+      ]
+    },
+    {
+      "name": "GreenCornerCap-11",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfAccent"
+      ]
+    },
+    {
+      "name": "GreenFoot-11",
+      "vertices": 108,
+      "triangles": 212,
+      "materials": [
+        "GolfRailTrim"
+      ]
+    },
+    {
+      "name": "GreenCornerCap1-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfAccent"
+      ]
+    },
+    {
+      "name": "GreenFoot1-1",
+      "vertices": 108,
+      "triangles": 212,
+      "materials": [
+        "GolfRailTrim"
+      ]
+    },
+    {
+      "name": "GreenCornerCap11",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfAccent"
+      ]
+    },
+    {
+      "name": "GreenFoot11",
+      "vertices": 108,
+      "triangles": 212,
+      "materials": [
+        "GolfRailTrim"
+      ]
+    },
+    {
+      "name": "GreenStud-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfAccent"
+      ]
+    },
+    {
+      "name": "GreenStud1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfAccent"
+      ]
+    }
+  ],
+  "totalVertices": 936,
+  "totalTriangles": 1820,
+  "materials": [
+    "GolfAccent",
+    "GolfFairway",
+    "GolfGround",
+    "GolfRailTrim"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

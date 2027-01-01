@@ -1,0 +1,252 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\td3d\\blender\\enemy-runner.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\td3d\\public\\assets\\models\\enemy-runner.glb",
+  "bytes": 103480,
+  "elapsedMs": 393.9,
+  "scene": "Scene",
+  "objectCount": 27,
+  "objectsByType": {
+    "MESH": 27
+  },
+  "meshes": [
+    {
+      "name": "Runner_Body",
+      "vertices": 114,
+      "triangles": 224,
+      "materials": [
+        "RunnerFur"
+      ]
+    },
+    {
+      "name": "Runner_Chest",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "RunnerBelly"
+      ]
+    },
+    {
+      "name": "Runner_Head",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "RunnerFur"
+      ]
+    },
+    {
+      "name": "Runner_Snout",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "RunnerBelly"
+      ]
+    },
+    {
+      "name": "Runner_Nose",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "RunnerEyePupil"
+      ]
+    },
+    {
+      "name": "Runner_Ear0",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RunnerFurDark"
+      ]
+    },
+    {
+      "name": "Runner_EarIn0",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "RunnerGlow"
+      ]
+    },
+    {
+      "name": "Runner_Ear1",
+      "vertices": 12,
+      "triangles": 20,
+      "materials": [
+        "RunnerFur"
+      ]
+    },
+    {
+      "name": "Runner_EarIn1",
+      "vertices": 10,
+      "triangles": 16,
+      "materials": [
+        "RunnerGlow"
+      ]
+    },
+    {
+      "name": "Runner_Leg0",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "RunnerFur"
+      ]
+    },
+    {
+      "name": "Runner_Paw0",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "RunnerBelly"
+      ]
+    },
+    {
+      "name": "Runner_Leg1",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "RunnerFur"
+      ]
+    },
+    {
+      "name": "Runner_Paw1",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "RunnerBelly"
+      ]
+    },
+    {
+      "name": "Runner_Leg2",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "RunnerFurDark"
+      ]
+    },
+    {
+      "name": "Runner_Paw2",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "RunnerBelly"
+      ]
+    },
+    {
+      "name": "Runner_Leg3",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "RunnerFurDark"
+      ]
+    },
+    {
+      "name": "Runner_Paw3",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [
+        "RunnerBelly"
+      ]
+    },
+    {
+      "name": "Runner_TailA",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "RunnerFur"
+      ]
+    },
+    {
+      "name": "Runner_TailTip",
+      "vertices": 62,
+      "triangles": 120,
+      "materials": [
+        "RunnerBelly"
+      ]
+    },
+    {
+      "name": "Runner_eyeW0",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "RunnerEyeWhite"
+      ]
+    },
+    {
+      "name": "Runner_eyeP0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RunnerGlow"
+      ]
+    },
+    {
+      "name": "Runner_eyeG0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "RunnerEyeGlint"
+      ]
+    },
+    {
+      "name": "Runner_eyeW1",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "RunnerEyeWhite"
+      ]
+    },
+    {
+      "name": "Runner_eyeP1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "RunnerGlow"
+      ]
+    },
+    {
+      "name": "Runner_eyeG1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "RunnerEyeGlint"
+      ]
+    },
+    {
+      "name": "Runner_Brow",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "RunnerFurDark"
+      ]
+    },
+    {
+      "name": "Runner_Collar",
+      "vertices": 96,
+      "triangles": 192,
+      "materials": [
+        "RunnerFurDark"
+      ]
+    }
+  ],
+  "totalVertices": 1316,
+  "totalTriangles": 2528,
+  "materials": [
+    "RunnerBelly",
+    "RunnerEyeGlint",
+    "RunnerEyePupil",
+    "RunnerEyeWhite",
+    "RunnerFur",
+    "RunnerFurDark",
+    "RunnerGlow"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

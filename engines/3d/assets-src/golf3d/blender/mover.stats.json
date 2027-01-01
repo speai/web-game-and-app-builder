@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\blender\\mover.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\models\\mover.glb",
+  "bytes": 47740,
+  "elapsedMs": 448.9,
+  "scene": "Scene",
+  "objectCount": 6,
+  "objectsByType": {
+    "MESH": 6
+  },
+  "meshes": [
+    {
+      "name": "MoverFrame",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRail"
+      ]
+    },
+    {
+      "name": "MoverGlow",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfGlow"
+      ]
+    },
+    {
+      "name": "MoverCap-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRailCap"
+      ]
+    },
+    {
+      "name": "MoverBase-1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRailCap"
+      ]
+    },
+    {
+      "name": "MoverCap1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRailCap"
+      ]
+    },
+    {
+      "name": "MoverBase1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "GolfRailCap"
+      ]
+    }
+  ],
+  "totalVertices": 336,
+  "totalTriangles": 648,
+  "materials": [
+    "GolfGlow",
+    "GolfRail",
+    "GolfRailCap"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

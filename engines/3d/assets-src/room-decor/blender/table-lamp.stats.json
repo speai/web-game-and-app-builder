@@ -1,0 +1,88 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\room-decor\\blender\\table-lamp.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\room-decor\\public\\assets\\models\\table-lamp.glb",
+  "bytes": 44432,
+  "elapsedMs": 350.4,
+  "scene": "Scene",
+  "objectCount": 7,
+  "objectsByType": {
+    "MESH": 7
+  },
+  "meshes": [
+    {
+      "name": "Base",
+      "vertices": 120,
+      "triangles": 236,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Stem",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "Metal"
+      ]
+    },
+    {
+      "name": "Bulb",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "Glow"
+      ]
+    },
+    {
+      "name": "Shade",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "ShadeCap",
+      "vertices": 182,
+      "triangles": 360,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "ShadeRim",
+      "vertices": 144,
+      "triangles": 288,
+      "materials": [
+        "Palette"
+      ]
+    },
+    {
+      "name": "Knob",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "Metal"
+      ]
+    }
+  ],
+  "totalVertices": 670,
+  "totalTriangles": 1316,
+  "materials": [
+    "Glow",
+    "Metal",
+    "Palette"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

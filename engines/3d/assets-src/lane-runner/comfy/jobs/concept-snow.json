@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "2a3c694f-5d67-438c-912b-5133a66d9d10",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 1203,
+  "promptText": "游戏概念美术：极光雪原之夜，一条三车道冰封公路笔直伸向远方，路面泛着冷蓝色反光，路缘嵌着青绿色发光灯带；画面下方中央是一个背着发光能量背包的跑者背影正向前奔跑；两侧是覆雪的松树、蓝白色冰晶岩柱与半透明的冰拱门，路旁飘着极光色的旗幡，天空中绿色与紫色的极光带舞动，远处是雪山轮廓，细雪飘落；电影级游戏概念设计，冷峻通透的蓝绿配色，干净利落的构图，无文字。",
+  "overrides": {
+    "5": {
+      "text": "游戏概念美术：极光雪原之夜，一条三车道冰封公路笔直伸向远方，路面泛着冷蓝色反光，路缘嵌着青绿色发光灯带；画面下方中央是一个背着发光能量背包的跑者背影正向前奔跑；两侧是覆雪的松树、蓝白色冰晶岩柱与半透明的冰拱门，路旁飘着极光色的旗幡，天空中绿色与紫色的极光带舞动，远处是雪山轮廓，细雪飘落；电影级游戏概念设计，冷峻通透的蓝绿配色，干净利落的构图，无文字。"
+    },
+    "7": {
+      "width": 768,
+      "height": 1344
+    },
+    "8": {
+      "seed": 1203
+    },
+    "10": {
+      "filename_prefix": "games3d/lane-runner/concept-snow"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "concept-snow_00001_.png",
+    "subfolder": "games3d\\lane-runner",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\selected\\concept-snow.png",
+  "bytes": 1541460,
+  "queueWaitAndRunMs": 4092,
+  "polls": 5,
+  "totalMs": 4151,
+  "wallMs": 4216,
+  "statsFile": null
+}

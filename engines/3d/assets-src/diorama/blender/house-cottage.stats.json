@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\house-cottage.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\house-cottage.glb",
+  "bytes": 124732,
+  "elapsedMs": 347.6,
+  "scene": "dio_house-cottage",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "HouseCottageMesh",
+      "vertices": 912,
+      "triangles": 1720,
+      "materials": [
+        "Plaster",
+        "RoofTiles",
+        "Brass",
+        "StoneBrick",
+        "StoneDark",
+        "WoodDark",
+        "TrimWhite",
+        "GlassWarm",
+        "BlossomPink",
+        "BlossomYellow"
+      ]
+    }
+  ],
+  "totalVertices": 912,
+  "totalTriangles": 1720,
+  "materials": [
+    "BlossomPink",
+    "BlossomYellow",
+    "Brass",
+    "GlassWarm",
+    "Plaster",
+    "RoofTiles",
+    "StoneBrick",
+    "StoneDark",
+    "TrimWhite",
+    "WoodDark"
+  ],
+  "images": [
+    "tex-diorama-plaster-normal.jpg",
+    "tex-diorama-plaster.jpg",
+    "tex-diorama-roof-normal.jpg",
+    "tex-diorama-roof.jpg",
+    "tex-diorama-stone-normal.jpg",
+    "tex-diorama-stone.jpg",
+    "tex-diorama-wood-normal.jpg",
+    "tex-diorama-wood.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

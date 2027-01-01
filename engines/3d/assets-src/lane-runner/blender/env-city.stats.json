@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\blender\\env-city.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\lane-runner\\public\\assets\\models\\env-city.glb",
+  "bytes": 371984,
+  "elapsedMs": 620.3,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "EnvCity",
+      "vertices": 2112,
+      "triangles": 3704,
+      "materials": [
+        "CityRoad",
+        "CityGround",
+        "CityCurb",
+        "CityStrip",
+        "CityDash",
+        "CityBuildingDark",
+        "CityNeonCyan",
+        "CityWindow",
+        "CityBuilding",
+        "CityNeonPink",
+        "CityNeonOrange",
+        "CitySignA",
+        "CitySignB"
+      ]
+    }
+  ],
+  "totalVertices": 2112,
+  "totalTriangles": 3704,
+  "materials": [
+    "CityBuilding",
+    "CityBuildingDark",
+    "CityCurb",
+    "CityDash",
+    "CityGround",
+    "CityNeonCyan",
+    "CityNeonOrange",
+    "CityNeonPink",
+    "CityRoad",
+    "CitySignA",
+    "CitySignB",
+    "CityStrip",
+    "CityWindow"
+  ],
+  "images": [
+    "tex-neon-sign-a.jpg",
+    "tex-neon-sign-b.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

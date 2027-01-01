@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\comfy\\workflows\\z-image-hop-platform.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "d00d62e5-d44a-4dbc-a6a7-d16516754d49",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3421,
+  "promptText": "竖屏手机游戏主视觉插画：三座浮空世界由下向上层叠——底部是鲜花盛开的苔藓浮岛花园，中部是云海中的白玉天宫与水晶，高处方尖是深蓝星夜与弯月极光；一条由发光浮空平台与金色星星构成的阶梯蜿蜒通向顶端星门，戴蓝色兜帽红围巾的可爱 Q 版小男孩正腾空跃起，围巾飘扬；上方留出大面积干净渐变天空，电影级 3D 卡通渲染，柔和体积光，梦幻明亮，高细节，无文字。",
+  "overrides": {
+    "5": {
+      "text": "竖屏手机游戏主视觉插画：三座浮空世界由下向上层叠——底部是鲜花盛开的苔藓浮岛花园，中部是云海中的白玉天宫与水晶，高处方尖是深蓝星夜与弯月极光；一条由发光浮空平台与金色星星构成的阶梯蜿蜒通向顶端星门，戴蓝色兜帽红围巾的可爱 Q 版小男孩正腾空跃起，围巾飘扬；上方留出大面积干净渐变天空，电影级 3D 卡通渲染，柔和体积光，梦幻明亮，高细节，无文字。"
+    },
+    "7": {
+      "width": 768,
+      "height": 1664
+    },
+    "8": {
+      "seed": 3421
+    },
+    "10": {
+      "filename_prefix": "games3d/hop-platform/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "games3d\\hop-platform",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\comfy\\selected\\splash-portrait.png",
+  "bytes": 1524048,
+  "queueWaitAndRunMs": 5117,
+  "polls": 6,
+  "totalMs": 5165,
+  "wallMs": 5225,
+  "statsFile": null
+}

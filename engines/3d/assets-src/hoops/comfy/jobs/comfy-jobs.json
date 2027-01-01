@@ -1,0 +1,66 @@
+{
+  "note": "hoops ComfyUI 出图任务清单。所有任务共用 z-image-hoops.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0 等宽松许可，输出无使用限制）。",
+  "workflow": "assets-src/hoops/comfy/workflows/z-image-hoops.json",
+  "jobs": [
+    {
+      "id": "tex-hoops-street-asphalt",
+      "out": "apps/hoops/public/assets/textures/tex-hoops-street-asphalt.png",
+      "seed": 3301,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/hoops/tex-hoops-street-asphalt",
+      "use": "env-street 街头球场柏油地面贴图（同时嵌入 env-street.glb）",
+      "prompt": "正方形四方连续平铺材质贴图：画面完全被均匀的深炭灰色柏油沥青路面填满，没有边框、没有砖块、没有球场线条、没有边缘装饰；细密的沥青颗粒与零星细小修补裂纹均匀分布，质感写实细腻，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高清游戏材质贴图，无文字。"
+    },
+    {
+      "id": "tex-hoops-park-confetti",
+      "out": "apps/hoops/public/assets/textures/tex-hoops-park-confetti.png",
+      "seed": 3302,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/hoops/tex-hoops-park-confetti",
+      "use": "env-park 游乐园嘉年华彩绘木板地面贴图（同时嵌入 env-park.glb）",
+      "prompt": "正方形无缝平铺材质贴图：游乐园嘉年华摊位的彩绘木板地面，奶油白、珊瑚红与青绿色相间的竖条木板，板面上散落彩色纸屑圆点与金色小星星，漆面温润有光泽，平面正交俯视，光照均匀，无接缝，高清游戏材质贴图，无文字。"
+    },
+    {
+      "id": "tex-hoops-beach-boardwalk",
+      "out": "apps/hoops/public/assets/textures/tex-hoops-beach-boardwalk.png",
+      "seed": 3303,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/hoops/tex-hoops-beach-boardwalk",
+      "use": "env-beach 海滩栈道木板贴图（同时嵌入 env-beach.glb）",
+      "prompt": "正方形无缝平铺材质贴图：海边黄昏的旧木质栈道地板，风化灰褐色木板并排铺陈，木纹与木节清晰，板缝间有细沙，被夕阳染成暖金色，平面正交俯视，光照均匀，无接缝，高清写实游戏材质贴图，无文字。"
+    },
+    {
+      "id": "icon-master",
+      "out": "assets-src/hoops/comfy/selected/icon-master.png",
+      "seed": 3311,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/hoops/icon-master",
+      "use": "应用图标母版（再由 PIL 派生 512 / 192 / maskable / apple-touch）",
+      "prompt": "手机游戏应用图标设计：落日渐变的橙紫天空与霓虹光环背景，一颗鲜艳橙色带黑色纹路的篮球正穿过发光的金色篮筐，白色篮网如火焰般飞扬，周围有金色星星与白色速度光线，底部是发光球场线条，色彩明亮饱和，柔和的顶光与轮廓光，3D卡通渲染的高级图标质感，中心构图，干净醒目，无文字。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "assets-src/hoops/comfy/selected/splash-portrait.png",
+      "seed": 3321,
+      "width": 768,
+      "height": 1664,
+      "prefix": "games3d/hoops/splash-portrait",
+      "use": "启动屏主视觉（竖屏，转 WebP 1170×2532）",
+      "prompt": "竖屏手机游戏主视觉插画：黄昏时分的三个梦幻篮球场拼接场景——左侧霓虹暖光的街头球场、中间彩灯闪烁的游乐园嘉年华、右侧金色落日下的海滩栈道；画面中央一座发光的篮筐，一颗橙色篮球拖着金色光尾飞向篮筐，篮网飘扬，周围有金色星星、彩带与光斑；上方留出大面积干净渐变天空，电影级3D卡通渲染，柔和体积光，高细节，温暖热血，无文字。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "assets-src/hoops/comfy/selected/splash-landscape.png",
+      "seed": 3322,
+      "width": 1664,
+      "height": 768,
+      "prefix": "games3d/hoops/splash-landscape",
+      "use": "启动屏主视觉（横屏，转 WebP 2532×1170）",
+      "prompt": "横屏宽幅手机游戏主视觉插画：黄昏时分的三个梦幻篮球场左右铺开——左侧霓虹暖光的街头球场、中间彩灯闪烁的游乐园嘉年华、右侧金色落日下的海滩栈道；画面中央一座发光的篮筐，一颗橙色篮球拖着金色光尾飞向篮筐，篮网飘扬，周围有金色星星、彩带与光斑；超宽电影级构图，柔和体积光，高细节，温暖热血，无文字。"
+    }
+  ]
+}

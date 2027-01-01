@@ -1,0 +1,4588 @@
+{
+  "schemaVersion": "1.0",
+  "note": "3D 模板过场视频 brief（60 条 = 20 片头 intro + 20 片尾 outro + 20 开局转场 transition）；intro 含 fast 轻量 + master 高清两档，outro/transition 为 fast 标准档 832×384 3s。素材库事实来源，入库走 ingest-intro-videos.mjs。",
+  "briefs": [
+    {
+      "id": "lane-runner-intro",
+      "app": "lane-runner",
+      "slot": "video:intro",
+      "title": "午夜霓虹赛道 · 片头推进镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-lane-runner.webp",
+        "sourceAsset": "engines/3d/apps/lane-runner/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 lane-runner 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-lane-runner.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头缓慢向前推进，雨夜霓虹赛博都市的三车道公路笔直伸向远方，湿润路面上的霓虹倒影随水波微微晃动，远处暖橙色落日余晖闪烁，跑者背影的发光能量背包呼吸灯明暗变化，两侧霓虹灯牌轻微闪烁，细雨飘落，电影级运镜，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261231,
+          "measuredMs": 185400,
+          "output": "D:/ComfyUI/output/g3d-video/lane-runner-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261232,
+          "measuredMs": 1162450,
+          "output": "D:/ComfyUI/output/g3d-video/lane-runner-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 1173857,
+          "sha256": "cbdbd9936a45e49cddea57bca6c2fecbf175f87fd1a44ba94c9b6fe89b1813f0",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/lane-runner-intro-fast.mp4",
+          "job": "assets-src/video/jobs/lane-runner-intro-fast-20261231T042957.json",
+          "generatedAt": "2026-12-31T04:29:57.439Z",
+          "wallMs": 180515,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/lane-runner-strip.jpg",
+            "ssimFirstFrame": 0.881997,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.882 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 2332969,
+          "sha256": "48cdac1b1282ec7cce0ce1aaf63b76ccd5ead85cd1380e56d1f8561e92881c08",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/lane-runner-intro-master.mp4",
+          "job": "assets-src/video/jobs/lane-runner-intro-master-20261231T042000.json",
+          "generatedAt": "2026-12-31T04:01:29.662Z",
+          "wallMs": 1162450,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/lane-runner-master-strip.jpg",
+            "ssimFirstFrame": 0.915627,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.916 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "tilt-maze-intro",
+      "app": "tilt-maze",
+      "slot": "video:intro",
+      "title": "云海浮岛迷宫 · 晨曦环绕镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-tilt-maze.webp",
+        "sourceAsset": "engines/3d/apps/tilt-maze/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 tilt-maze 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-tilt-maze.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头缓慢环绕并略微抬升，云海中发光的青苔石砖迷宫浮岛，金色拱门终点散发暖光，彩旗随风轻摆，流云缓缓流动，晨光在石面与水面闪烁，电影级运镜，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261233,
+          "output": "D:/ComfyUI/output/g3d-video/tilt-maze-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261234,
+          "output": "D:/ComfyUI/output/g3d-video/tilt-maze-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 1242343,
+          "sha256": "39415665b2790b22dad24a8d9bd12b3b9e313410ae7d71478d93ef6c3733c6db",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/tilt-maze-intro-fast.mp4",
+          "job": "assets-src/video/jobs/tilt-maze-intro-fast-20261231T072122.json",
+          "generatedAt": "2026-12-31T07:21:22.693Z",
+          "wallMs": 180540,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/tilt-maze-strip.jpg",
+            "ssimFirstFrame": 0.879234,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.879 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 1927675,
+          "sha256": "ad913a09c56d2e6710007a8ee3368ff37c7884006eb9065b6b6bc461fef89f52",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/tilt-maze-intro-master.mp4",
+          "job": "assets-src/video/jobs/tilt-maze-intro-master-20261231T091234.json",
+          "generatedAt": "2026-12-31T09:12:34.518Z",
+          "wallMs": 1187385,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/tilt-maze-master-strip.jpg",
+            "ssimFirstFrame": 0.912563,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.913 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "whack3d-intro",
+      "app": "whack3d",
+      "slot": "video:intro",
+      "title": "童话牧场地鼠 · 轻推镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-whack3d.webp",
+        "sourceAsset": "engines/3d/apps/whack3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 whack3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-whack3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头轻柔向前推进，童话糖果色牧场里的可爱小动物地鼠从洞口探头摇摆，草地野花随风晃动，木屋灯串闪烁，蝴蝶飞舞，暖色阳光流动，皮克斯风格动画，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261234,
+          "output": "D:/ComfyUI/output/g3d-video/whack3d-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261235,
+          "output": "D:/ComfyUI/output/g3d-video/whack3d-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 1590862,
+          "sha256": "55501594770ac9d3721adf37c349c19507dcf79dcc9ffd2b07893b716ec85b50",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/whack3d-intro-fast.mp4",
+          "job": "assets-src/video/jobs/whack3d-intro-fast-20261231T072442.json",
+          "generatedAt": "2026-12-31T07:24:42.826Z",
+          "wallMs": 185469,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/whack3d-strip.jpg",
+            "ssimFirstFrame": 0.840341,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.840 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 3106814,
+          "sha256": "1e36d025ade5fc972780c200d680a38ea40aea2dc9272ac84901ed8654cede63",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/whack3d-intro-master.mp4",
+          "job": "assets-src/video/jobs/whack3d-intro-master-20261231T093156.json",
+          "generatedAt": "2026-12-31T09:31:56.733Z",
+          "wallMs": 1162207,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/whack3d-master-strip.jpg",
+            "ssimFirstFrame": 0.874669,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.875 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "hoops-intro",
+      "app": "hoops",
+      "slot": "video:intro",
+      "title": "日落海滨球场 · 空心入网镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-hoops.webp",
+        "sourceAsset": "engines/3d/apps/hoops/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 hoops 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-hoops.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头缓慢推向街球场，篮球在空中划出弧线落入篮筐，球网轻轻摆动，棕榈叶随风摇曳，远处摩天轮灯光闪耀，夕阳余晖与海面波光流动，电影级运镜，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261235,
+          "output": "D:/ComfyUI/output/g3d-video/hoops-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261236,
+          "output": "D:/ComfyUI/output/g3d-video/hoops-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 833009,
+          "sha256": "70db88211954a77810b8866f0a312b0d30c1ed11259808f85d04aa7007f57b4f",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/hoops-intro-fast.mp4",
+          "job": "assets-src/video/jobs/hoops-intro-fast-20261231T072738.json",
+          "generatedAt": "2026-12-31T07:27:38.312Z",
+          "wallMs": 175483,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/hoops-strip.jpg",
+            "ssimFirstFrame": 0.877625,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.878 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 1874567,
+          "sha256": "0d2fc6fcaa9f456117e32c4dc2d1b738fce6c1bd235924f7ac99304c61db91b7",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/hoops-intro-master.mp4",
+          "job": "assets-src/video/jobs/hoops-intro-master-20261231T095114.json",
+          "generatedAt": "2026-12-31T09:51:14.095Z",
+          "wallMs": 1157348,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/hoops-master-strip.jpg",
+            "ssimFirstFrame": 0.912655,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.913 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "hop-platform-intro",
+      "app": "hop-platform",
+      "slot": "video:intro",
+      "title": "彩虹浮空岛 · 升降航拍镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-hop-platform.webp",
+        "sourceAsset": "engines/3d/apps/hop-platform/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 hop-platform 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-hop-platform.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头缓缓上升并向前推进，漂浮在云端的梦幻小岛，彩虹桥闪光，瀑布流动，圆滚滚的蓝色小英雄轻轻跳跃，云层漂移，星光闪烁，色彩明快，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261236,
+          "output": "D:/ComfyUI/output/g3d-video/hop-platform-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261237,
+          "output": "D:/ComfyUI/output/g3d-video/hop-platform-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 1183847,
+          "sha256": "621861f9d5634e03857f0bc7203c25a56e262191146d7eeb3fdbaca70e57b26c",
+          "durationSec": 3.062,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16.003,
+          "output": "D:/ComfyUI/output/g3d-video/hop-platform-intro-fast.mp4",
+          "job": "assets-src/video/jobs/hop-platform-intro-fast-20261231T073033.json",
+          "generatedAt": "2026-12-31T07:30:33.836Z",
+          "wallMs": 175523,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/hop-platform-strip.jpg",
+            "ssimFirstFrame": 0.862426,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.062s；首帧=横屏启动屏；AI 客观质检 SSIM 0.862 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 2324746,
+          "sha256": "a2539d915f9b4d25d001b968f56f367de0b20728e82f86b93258633b32c8c448",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/hop-platform-intro-master.mp4",
+          "job": "assets-src/video/jobs/hop-platform-intro-master-20261231T101031.json",
+          "generatedAt": "2026-12-31T10:10:31.623Z",
+          "wallMs": 1157526,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/hop-platform-master-strip.jpg",
+            "ssimFirstFrame": 0.900052,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.900 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "match3-3d-intro",
+      "app": "match3-3d",
+      "slot": "video:intro",
+      "title": "宝石托盘 · 流光环绕镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-match3-3d.webp",
+        "sourceAsset": "engines/3d/apps/match3-3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 match3-3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-match3-3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头缓慢俯拍环绕，粉紫色托盘上的红蓝绿紫宝石与星星宝石闪烁微光，光晕在宝石切面流动，星尘缓缓飘落，柔和霓虹灯光呼吸变化，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261237,
+          "output": "D:/ComfyUI/output/g3d-video/match3-3d-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261238,
+          "output": "D:/ComfyUI/output/g3d-video/match3-3d-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 517761,
+          "sha256": "d1235b86577c2c300b4ccc4ac9aee201a8c741433249cb1f265611e1c5c98b6e",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/match3-3d-intro-fast.mp4",
+          "job": "assets-src/video/jobs/match3-3d-intro-fast-20261231T073329.json",
+          "generatedAt": "2026-12-31T07:33:29.332Z",
+          "wallMs": 175495,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/match3-3d-strip.jpg",
+            "ssimFirstFrame": 0.935772,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.936 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 1023655,
+          "sha256": "12d01cd805174c521e9baff53b1519f637b778877b03700a3c65e20556dd8e81",
+          "durationSec": 4.062,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16.002,
+          "output": "D:/ComfyUI/output/g3d-video/match3-3d-intro-master.mp4",
+          "job": "assets-src/video/jobs/match3-3d-intro-master-20261231T102948.json",
+          "generatedAt": "2026-12-31T10:29:48.949Z",
+          "wallMs": 1157322,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/match3-3d-master-strip.jpg",
+            "ssimFirstFrame": 0.951496,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.062s；首帧=横屏启动屏；AI 客观质检 SSIM 0.951 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "sokoban3d-intro",
+      "app": "sokoban3d",
+      "slot": "video:intro",
+      "title": "暖灯木屋推箱 · 微缩推进镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-sokoban3d.webp",
+        "sourceAsset": "engines/3d/apps/sokoban3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 sokoban3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-sokoban3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头缓慢推向暖光木屋剖面，小探险家推着木箱在发光圆环上移动，壁炉火光轻轻摇曳，吊灯暖光流动，空气尘埃缓缓漂浮，温馨微缩模型质感，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261238,
+          "output": "D:/ComfyUI/output/g3d-video/sokoban3d-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261239,
+          "output": "D:/ComfyUI/output/g3d-video/sokoban3d-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 454781,
+          "sha256": "f1ef7ce9f3401b0081da6dfc6204ccaac5edccf9e1faa36a0f78bf1108d8db6a",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/sokoban3d-intro-fast.mp4",
+          "job": "assets-src/video/jobs/sokoban3d-intro-fast-20261231T074812.json",
+          "generatedAt": "2026-12-31T07:48:12.458Z",
+          "wallMs": 185534,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/sokoban3d-strip.jpg",
+            "ssimFirstFrame": 0.940901,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.941 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 988417,
+          "sha256": "968537e769ce29600e84677275fd4157ad1d0af453ff03b363b6e44736d192ac",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/sokoban3d-intro-master.mp4",
+          "job": "assets-src/video/jobs/sokoban3d-intro-master-20261231T104906.json",
+          "generatedAt": "2026-12-31T10:49:06.306Z",
+          "wallMs": 1157347,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/sokoban3d-master-strip.jpg",
+            "ssimFirstFrame": 0.953206,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.953 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "diorama-intro",
+      "app": "diorama",
+      "slot": "video:intro",
+      "title": "碧海小岛沙盘 · 环岛巡航镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-diorama.webp",
+        "sourceAsset": "engines/3d/apps/diorama/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 diorama 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-diorama.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头沿环岛缓慢巡航，碧蓝海面上的迷你小岛，红白灯塔与风车缓缓转动，小屋炊烟袅袅，帆船轻轻摇摆，海浪拍岸泛起白色浪花，白云漂移，阳光波光粼粼，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261239,
+          "output": "D:/ComfyUI/output/g3d-video/diorama-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261240,
+          "output": "D:/ComfyUI/output/g3d-video/diorama-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 548051,
+          "sha256": "a46f79598c2c543c28a45fde5887dc4a344270829323cf62f447f690b8e41908",
+          "durationSec": 3.062,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16.003,
+          "output": "D:/ComfyUI/output/g3d-video/diorama-intro-fast.mp4",
+          "job": "assets-src/video/jobs/diorama-intro-fast-20261231T075124.json",
+          "generatedAt": "2026-12-31T07:51:24.340Z",
+          "wallMs": 191875,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/diorama-strip.jpg",
+            "ssimFirstFrame": 0.91668,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.062s；首帧=横屏启动屏；AI 客观质检 SSIM 0.917 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 1282674,
+          "sha256": "68c33c84c3dcc2a248fd2155e8c0c33d5bfc45651f1057da6017e77716945070",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/diorama-intro-master.mp4",
+          "job": "assets-src/video/jobs/diorama-intro-master-20261231T110823.json",
+          "generatedAt": "2026-12-31T11:08:23.765Z",
+          "wallMs": 1157459,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/diorama-master-strip.jpg",
+            "ssimFirstFrame": 0.942307,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.942 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "cube-turn-intro",
+      "app": "cube-turn",
+      "slot": "video:intro",
+      "title": "黄金展台魔方 · 悬浮旋转镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-cube-turn.webp",
+        "sourceAsset": "engines/3d/apps/cube-turn/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 cube-turn 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-cube-turn.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头缓慢环绕悬浮的三阶魔方，魔方在金色展台上轻轻旋转，彩色贴纸反射流动高光，四周水晶与金色托盘微光闪烁，星点漂浮，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261240,
+          "output": "D:/ComfyUI/output/g3d-video/cube-turn-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261241,
+          "output": "D:/ComfyUI/output/g3d-video/cube-turn-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 705813,
+          "sha256": "2717aadce3342d2f8bc61595d9d119b7ba0d2f5354cf1d7a3c7efbc1ad71c982",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/cube-turn-intro-fast.mp4",
+          "job": "assets-src/video/jobs/cube-turn-intro-fast-20261231T075419.json",
+          "generatedAt": "2026-12-31T07:54:19.895Z",
+          "wallMs": 175547,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/cube-turn-strip.jpg",
+            "ssimFirstFrame": 0.935549,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.936 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 1460913,
+          "sha256": "9b71c451abc3d5538396c1ac7fcd1cafacc0675880997d52052677e05e076889",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/cube-turn-intro-master.mp4",
+          "job": "assets-src/video/jobs/cube-turn-intro-master-20261231T112741.json",
+          "generatedAt": "2026-12-31T11:27:41.021Z",
+          "wallMs": 1157246,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/cube-turn-master-strip.jpg",
+            "ssimFirstFrame": 0.953186,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.953 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "bowling-intro",
+      "app": "bowling",
+      "slot": "video:intro",
+      "title": "霓虹球道 · 跟球推进镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-bowling.webp",
+        "sourceAsset": "engines/3d/apps/bowling/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 bowling 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-bowling.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头跟随保龄球沿霓虹球道平稳向前推进，球体旋转反光，前方发光保龄球瓶轻微闪烁，紫蓝霓虹灯带呼吸变化，球道倒影流动，电影级运镜，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261241,
+          "output": "D:/ComfyUI/output/g3d-video/bowling-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261242,
+          "output": "D:/ComfyUI/output/g3d-video/bowling-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 466163,
+          "sha256": "54ffd1c76491f3df01447a9fa58bc4a6b4efddfdcf3abf05386442bd92d29f66",
+          "durationSec": 3.062,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16.003,
+          "output": "D:/ComfyUI/output/g3d-video/bowling-intro-fast.mp4",
+          "job": "assets-src/video/jobs/bowling-intro-fast-20261231T075715.json",
+          "generatedAt": "2026-12-31T07:57:15.896Z",
+          "wallMs": 175998,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/bowling-strip.jpg",
+            "ssimFirstFrame": 0.96014,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.062s；首帧=横屏启动屏；AI 客观质检 SSIM 0.960 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 1545151,
+          "sha256": "deec4760dfbfa55ae37da755d6c50db4a47ce9fb72a5f8c95a03616e3cd80384",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/bowling-intro-master.mp4",
+          "job": "assets-src/video/jobs/bowling-intro-master-20261231T114658.json",
+          "generatedAt": "2026-12-31T11:46:58.378Z",
+          "wallMs": 1157348,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/bowling-master-strip.jpg",
+            "ssimFirstFrame": 0.968883,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.969 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "escape-room-intro",
+      "app": "escape-room",
+      "slot": "video:intro",
+      "title": "翡翠谜室 · 推门镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-escape-room.webp",
+        "sourceAsset": "engines/3d/apps/escape-room/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 escape-room 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-escape-room.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头缓慢推向发着翡翠绿光的古旧木门，炼金玻璃器皿中液体微微流动，烛火摇曳，星盘与水晶散落微光，空气尘埃漂浮，神秘雾气缓缓流动，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261242,
+          "output": "D:/ComfyUI/output/g3d-video/escape-room-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261243,
+          "output": "D:/ComfyUI/output/g3d-video/escape-room-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 746526,
+          "sha256": "032eb993bc01be84ef4fb3704b0b3e755a8be99c0ce039f939273720169a5082",
+          "durationSec": 3.062,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16.003,
+          "output": "D:/ComfyUI/output/g3d-video/escape-room-intro-fast.mp4",
+          "job": "assets-src/video/jobs/escape-room-intro-fast-20261231T080011.json",
+          "generatedAt": "2026-12-31T08:00:11.353Z",
+          "wallMs": 175454,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/escape-room-strip.jpg",
+            "ssimFirstFrame": 0.872556,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.062s；首帧=横屏启动屏；AI 客观质检 SSIM 0.873 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 1582568,
+          "sha256": "911463996a6b71d817e9d9eca3f5a96f2199934d6db142b2f2816c79ce980867",
+          "durationSec": 4.062,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16.002,
+          "output": "D:/ComfyUI/output/g3d-video/escape-room-intro-master.mp4",
+          "job": "assets-src/video/jobs/escape-room-intro-master-20261231T120615.json",
+          "generatedAt": "2026-12-31T12:06:15.797Z",
+          "wallMs": 1157409,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/escape-room-master-strip.jpg",
+            "ssimFirstFrame": 0.904232,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.062s；首帧=横屏启动屏；AI 客观质检 SSIM 0.904 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "td3d-intro",
+      "app": "td3d",
+      "slot": "video:intro",
+      "title": "三界浮空战场 · 史诗环绕镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-td3d.webp",
+        "sourceAsset": "engines/3d/apps/td3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 td3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-td3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头史诗般缓慢环绕三座浮空战场岛屿，翠绿森林岛、冰晶城堡与熔岩火山，蓝色水晶塔与熔岩火光呼吸闪烁，飞龙在空中盘旋，云海翻涌，电影级运镜，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261243,
+          "output": "D:/ComfyUI/output/g3d-video/td3d-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261244,
+          "output": "D:/ComfyUI/output/g3d-video/td3d-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 1386962,
+          "sha256": "1a18d1f77cf90922af9224b925f90e40a00673a318094dd4542c9c70267c33df",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/td3d-intro-fast.mp4",
+          "job": "assets-src/video/jobs/td3d-intro-fast-20261231T080322.json",
+          "generatedAt": "2026-12-31T08:03:22.464Z",
+          "wallMs": 191103,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/td3d-strip.jpg",
+            "ssimFirstFrame": 0.839291,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.839 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 2691759,
+          "sha256": "94b3e8c0087cd01a1b60f609df2ca83c8a928b4848f96e2f27b8921d8061c829",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/td3d-intro-master.mp4",
+          "job": "assets-src/video/jobs/td3d-intro-master-20261231T122533.json",
+          "generatedAt": "2026-12-31T12:25:33.215Z",
+          "wallMs": 1157416,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/td3d-master-strip.jpg",
+            "ssimFirstFrame": 0.883213,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.883 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "pool3d-intro",
+      "app": "pool3d",
+      "slot": "video:intro",
+      "title": "古典台球厅 · 低空滑轨镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-pool3d.webp",
+        "sourceAsset": "engines/3d/apps/pool3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 pool3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-pool3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头低空缓慢滑过绿色台球桌，彩球表面高光流动，球杆静止待发，绿色吊灯暖光轻晃，烟雾般光束穿过窗户，尘埃漂浮，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261244,
+          "output": "D:/ComfyUI/output/g3d-video/pool3d-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261245,
+          "output": "D:/ComfyUI/output/g3d-video/pool3d-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 868748,
+          "sha256": "7bf3f818e0b94f844024fbb6b19add28e295c35b01e088cb0bceec5495250245",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/pool3d-intro-fast.mp4",
+          "job": "assets-src/video/jobs/pool3d-intro-fast-20261231T080617.json",
+          "generatedAt": "2026-12-31T08:06:17.986Z",
+          "wallMs": 175513,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/pool3d-strip.jpg",
+            "ssimFirstFrame": 0.860603,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.861 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 1820998,
+          "sha256": "3f997cad75b743267694a38207ad145757eb8e469a3a73b9619010bb856778f8",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/pool3d-intro-master.mp4",
+          "job": "assets-src/video/jobs/pool3d-intro-master-20261231T124450.json",
+          "generatedAt": "2026-12-31T12:44:50.655Z",
+          "wallMs": 1157437,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/pool3d-master-strip.jpg",
+            "ssimFirstFrame": 0.897369,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.897 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "golf3d-intro",
+      "app": "golf3d",
+      "slot": "video:intro",
+      "title": "庄园迷你高尔夫 · 绿地推进镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-golf3d.webp",
+        "sourceAsset": "engines/3d/apps/golf3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 golf3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-golf3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头沿果岭缓慢向前推进，迷你高尔夫球在草坪上滚动，红旗随风轻摆，风车缓缓转动，玻璃温室与庄园在晨光中闪耀，花朵摇曳，阳光温暖流动，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261245,
+          "output": "D:/ComfyUI/output/g3d-video/golf3d-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261246,
+          "output": "D:/ComfyUI/output/g3d-video/golf3d-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 1499945,
+          "sha256": "b57cb63ab66571ff27b30a3c81ca310a7aeddf41e9284f8730194278ec94618d",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/golf3d-intro-fast.mp4",
+          "job": "assets-src/video/jobs/golf3d-intro-fast-20261231T081350.json",
+          "generatedAt": "2026-12-31T08:13:50.186Z",
+          "wallMs": 190584,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/golf3d-strip.jpg",
+            "ssimFirstFrame": 0.792741,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.793 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 3660594,
+          "sha256": "747ae5519f4f8a80526b29a440c9a6c55f2858170006a2465b644252a4a70903",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/golf3d-intro-master.mp4",
+          "job": "assets-src/video/jobs/golf3d-intro-master-20261231T130403.json",
+          "generatedAt": "2026-12-31T13:04:03.010Z",
+          "wallMs": 1152346,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/golf3d-master-strip.jpg",
+            "ssimFirstFrame": 0.842841,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.843 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "rhythm3d-intro",
+      "app": "rhythm3d",
+      "slot": "video:intro",
+      "title": "霓虹音轨舞台 · 穿门推进镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-rhythm3d.webp",
+        "sourceAsset": "engines/3d/apps/rhythm3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 rhythm3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-rhythm3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头缓慢穿过霓虹音轨舞台，中央圆形传送门脉动发光，地面光轨与音符随节拍流动，两侧灯箱闪烁，粒子光点飘散，赛博霓虹色调，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261246,
+          "output": "D:/ComfyUI/output/g3d-video/rhythm3d-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261247,
+          "output": "D:/ComfyUI/output/g3d-video/rhythm3d-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 1413397,
+          "sha256": "15d9e8915960d775396503ad7b6f26a2637b63fb78af8ba5fac62ad9bfd55bde",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/rhythm3d-intro-fast.mp4",
+          "job": "assets-src/video/jobs/rhythm3d-intro-fast-20261231T081645.json",
+          "generatedAt": "2026-12-31T08:16:45.628Z",
+          "wallMs": 175435,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/rhythm3d-strip.jpg",
+            "ssimFirstFrame": 0.851273,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.851 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 3200904,
+          "sha256": "b32b80d95c7c82f548637cbd41a60b5b8613e9cb121d81167b7848a853395588",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/rhythm3d-intro-master.mp4",
+          "job": "assets-src/video/jobs/rhythm3d-intro-master-20261231T132325.json",
+          "generatedAt": "2026-12-31T13:23:25.421Z",
+          "wallMs": 1162402,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/rhythm3d-master-strip.jpg",
+            "ssimFirstFrame": 0.88702,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.887 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "room-decor-intro",
+      "app": "room-decor",
+      "slot": "video:intro",
+      "title": "晨光客厅 · 横移巡航镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-room-decor.webp",
+        "sourceAsset": "engines/3d/apps/room-decor/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 room-decor 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-room-decor.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头沿温馨客厅缓慢横移，白色窗帘随微风轻摆，绿植叶片晃动，暖阳透过窗户缓缓移动，尘埃光粒漂浮，台灯与装饰画泛着柔和光泽，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261247,
+          "output": "D:/ComfyUI/output/g3d-video/room-decor-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261248,
+          "output": "D:/ComfyUI/output/g3d-video/room-decor-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 590921,
+          "sha256": "580c4312e8ce3b3095ef425f22d1e1012035784c1370e64ddb50c54b826ed7a8",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/room-decor-intro-fast.mp4",
+          "job": "assets-src/video/jobs/room-decor-intro-fast-20261231T081941.json",
+          "generatedAt": "2026-12-31T08:19:41.096Z",
+          "wallMs": 175463,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/room-decor-strip.jpg",
+            "ssimFirstFrame": 0.908198,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.908 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 1416217,
+          "sha256": "45d65717e9b99b87ba64fdb398cf99bb6be6a71945ffedefbfb03561399b81ad",
+          "durationSec": 4.062,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16.002,
+          "output": "D:/ComfyUI/output/g3d-video/room-decor-intro-master.mp4",
+          "job": "assets-src/video/jobs/room-decor-intro-master-20261231T134358.json",
+          "generatedAt": "2026-12-31T13:43:58.037Z",
+          "wallMs": 1232613,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/room-decor-master-strip.jpg",
+            "ssimFirstFrame": 0.929485,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.062s；首帧=横屏启动屏；AI 客观质检 SSIM 0.929 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "kart-lap-intro",
+      "app": "kart-lap",
+      "slot": "video:intro",
+      "title": "海岸落日卡丁 · 低机位追尾镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-kart-lap.webp",
+        "sourceAsset": "engines/3d/apps/kart-lap/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 kart-lap 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-kart-lap.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头低机位跟随卡丁车在海岸公路飞驰，车轮扬起细尘，棕榈树向后掠过，海面波光粼粼，夕阳金色余晖闪烁，速度感强烈但画面稳定，电影级运镜，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261248,
+          "output": "D:/ComfyUI/output/g3d-video/kart-lap-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261249,
+          "output": "D:/ComfyUI/output/g3d-video/kart-lap-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 1204491,
+          "sha256": "6990f14be4cdc0595ff66400d86c7fdbf0d8cef8ab3f3fe01ee9583f37d21fe9",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/kart-lap-intro-fast.mp4",
+          "job": "assets-src/video/jobs/kart-lap-intro-fast-20261231T082242.json",
+          "generatedAt": "2026-12-31T08:22:42.883Z",
+          "wallMs": 180510,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/kart-lap-strip.jpg",
+            "ssimFirstFrame": 0.924177,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.924 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 2813388,
+          "sha256": "693cda6b621288fb1c7413936708cc0be4fe7296a7b47d60581a33d91e66438c",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/kart-lap-intro-master.mp4",
+          "job": "assets-src/video/jobs/kart-lap-intro-master-20261231T140325.json",
+          "generatedAt": "2026-12-31T14:03:25.517Z",
+          "wallMs": 1167477,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/kart-lap-master-strip.jpg",
+            "ssimFirstFrame": 0.945539,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.946 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "idle-mine3d-intro",
+      "app": "idle-mine3d",
+      "slot": "video:intro",
+      "title": "水晶矿洞 · 矿车推进镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-idle-mine3d.webp",
+        "sourceAsset": "engines/3d/apps/idle-mine3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 idle-mine3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-idle-mine3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头沿矿洞铁轨缓慢向前推进，水晶簇闪烁紫蓝光芒，矿车停在轨道上，小矿工头灯轻轻晃动，提灯暖光摇曳，尘埃与光粒漂浮，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261249,
+          "output": "D:/ComfyUI/output/g3d-video/idle-mine3d-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261250,
+          "output": "D:/ComfyUI/output/g3d-video/idle-mine3d-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 1300426,
+          "sha256": "1404deb133ba606090b45c4a97d91c749e8d960795b550d1ca9c75442683fa72",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/idle-mine3d-intro-fast.mp4",
+          "job": "assets-src/video/jobs/idle-mine3d-intro-fast-20261231T082538.json",
+          "generatedAt": "2026-12-31T08:25:38.303Z",
+          "wallMs": 175418,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/idle-mine3d-strip.jpg",
+            "ssimFirstFrame": 0.834296,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.834 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 2725550,
+          "sha256": "3ce236ab078c276b3b6372e26da770fa7f0e0739d7cabfa774a443e37952d9fd",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/idle-mine3d-intro-master.mp4",
+          "job": "assets-src/video/jobs/idle-mine3d-intro-master-20261231T142252.json",
+          "generatedAt": "2026-12-31T14:22:52.976Z",
+          "wallMs": 1167450,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/idle-mine3d-master-strip.jpg",
+            "ssimFirstFrame": 0.886982,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.887 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "hidden3d-intro",
+      "app": "hidden3d",
+      "slot": "video:intro",
+      "title": "三联微缩房间 · 横移寻物镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-hidden3d.webp",
+        "sourceAsset": "engines/3d/apps/hidden3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 hidden3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-hidden3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头缓慢横移扫过三间并排的微缩房间剖面：阁楼、厨房与水族箱，水族箱里小鱼游动，灯光柔和闪烁，各房间珍藏的小物件微微泛光，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261250,
+          "output": "D:/ComfyUI/output/g3d-video/hidden3d-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261251,
+          "output": "D:/ComfyUI/output/g3d-video/hidden3d-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 912989,
+          "sha256": "a679fb21fcd7ca75a0d1780a156b7f32139aaf9e550db52a3e428ba30f632615",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/hidden3d-intro-fast.mp4",
+          "job": "assets-src/video/jobs/hidden3d-intro-fast-20261231T082833.json",
+          "generatedAt": "2026-12-31T08:28:33.811Z",
+          "wallMs": 175505,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/hidden3d-strip.jpg",
+            "ssimFirstFrame": 0.880221,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.880 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 1461789,
+          "sha256": "bd24464166e90f7c453dc8626dbd2bca0c5c099dba991fdfe0735598e6b2f298",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/hidden3d-intro-master.mp4",
+          "job": "assets-src/video/jobs/hidden3d-intro-master-20261231T144220.json",
+          "generatedAt": "2026-12-31T14:42:20.445Z",
+          "wallMs": 1167459,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/hidden3d-master-strip.jpg",
+            "ssimFirstFrame": 0.916774,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.917 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "id": "rogue3d-intro",
+      "app": "rogue3d",
+      "slot": "video:intro",
+      "title": "地牢方块战场 · 传送门推进镜头",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-rogue3d.webp",
+        "sourceAsset": "engines/3d/apps/rogue3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 rogue3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-rogue3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "prompt": "镜头缓慢推进地下城战场，方块小骑士与蓝色史莱姆在石砖房间中准备战斗，上方紫色魔法传送门旋转发光，火把火焰摇曳，魔法粒子漂浮，电影级运镜，画面稳定连贯，无文字",
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261251,
+          "output": "D:/ComfyUI/output/g3d-video/rogue3d-intro-fast.mp4"
+        },
+        "master": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro-master.json",
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261252,
+          "output": "D:/ComfyUI/output/g3d-video/rogue3d-intro-master.mp4"
+        }
+      },
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "next": "1.2.0-rc：fast 轻量档 + master 高清母版档均已入 Studio 素材库（片头槽位）与 Asset Forge（CC BY 4.0），Studio 可在轻量/高清间切换",
+      "measured": {
+        "fast": {
+          "bytes": 1413356,
+          "sha256": "f91400d1aca1cf00581f8a7ebca6c90ae5a7a4cc59c472b984171eb4f28d1aab",
+          "durationSec": 3.062,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16.003,
+          "output": "D:/ComfyUI/output/g3d-video/rogue3d-intro-fast.mp4",
+          "job": "assets-src/video/jobs/rogue3d-intro-fast-20261231T083129.json",
+          "generatedAt": "2026-12-31T08:31:29.396Z",
+          "wallMs": 175552,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/rogue3d-strip.jpg",
+            "ssimFirstFrame": 0.833541,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.062s；首帧=横屏启动屏；AI 客观质检 SSIM 0.834 / 0 冻帧 / 0 黑场，抽帧拼版人工目检通过；fast 试片档"
+        },
+        "master": {
+          "bytes": 2464928,
+          "sha256": "e3c58c726f4d8c546fc09fec11e519e79c57078a4ae4b9a2f81e732dcdecbba6",
+          "durationSec": 4.0625,
+          "width": 1280,
+          "height": 592,
+          "frames": 65,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/rogue3d-intro-master.mp4",
+          "job": "assets-src/video/jobs/rogue3d-intro-master-20261231T150147.json",
+          "generatedAt": "2026-12-31T15:01:47.769Z",
+          "wallMs": 1167320,
+          "tier": "master",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-master-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/rogue3d-master-strip.jpg",
+            "ssimFirstFrame": 0.879395,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "1280×592 · 65f@16fps · 4.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.879 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；master 高清母版档"
+        }
+      }
+    },
+    {
+      "app": "lane-runner",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-lane-runner.webp",
+        "sourceAsset": "engines/3d/apps/lane-runner/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 lane-runner 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-lane-runner.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "lane-runner-outro",
+      "slot": "video:outro",
+      "title": "午夜霓虹赛道 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，雨夜霓虹赛博都市的三车道公路笔直伸向远方，湿润路面上的霓虹倒影随水波微微晃动，远处暖橙色落日余晖闪烁，跑者背影的发光能量背包呼吸灯明暗变化，两侧霓虹灯牌轻微闪烁，细雨飘落，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261301,
+          "output": "D:/ComfyUI/output/g3d-video/lane-runner-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1160256,
+          "sha256": "797ffc4fd37efbe58d501c2a29be6f18be967d35efab89993a3a0dae62ca2081",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/lane-runner-outro-fast.mp4",
+          "job": "assets-src/video/jobs/lane-runner-outro-fast-20261231T150506.json",
+          "generatedAt": "2026-12-31T15:05:06.084Z",
+          "wallMs": 175494,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/lane-runner-outro-strip.jpg",
+            "ssimFirstFrame": 0.883376,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.883 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "tilt-maze",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-tilt-maze.webp",
+        "sourceAsset": "engines/3d/apps/tilt-maze/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 tilt-maze 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-tilt-maze.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "tilt-maze-outro",
+      "slot": "video:outro",
+      "title": "云海浮岛迷宫 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，云海中发光的青苔石砖迷宫浮岛，金色拱门终点散发暖光，彩旗随风轻摆，流云缓缓流动，晨光在石面与水面闪烁，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261302,
+          "output": "D:/ComfyUI/output/g3d-video/tilt-maze-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 861578,
+          "sha256": "9c37d4264c3b831e0fce7121c712385ab1c7f538d819f108ea9ef80ea037146e",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/tilt-maze-outro-fast.mp4",
+          "job": "assets-src/video/jobs/tilt-maze-outro-fast-20261231T150821.json",
+          "generatedAt": "2026-12-31T15:08:21.617Z",
+          "wallMs": 195518,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/tilt-maze-outro-strip.jpg",
+            "ssimFirstFrame": 0.882541,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.883 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "whack3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-whack3d.webp",
+        "sourceAsset": "engines/3d/apps/whack3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 whack3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-whack3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "whack3d-outro",
+      "slot": "video:outro",
+      "title": "童话牧场地鼠 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，童话糖果色牧场里的可爱小动物地鼠从洞口探头摇摆，草地野花随风晃动，木屋灯串闪烁，蝴蝶飞舞，暖色阳光流动，皮克斯风格动画，画面稳定连贯，无文字，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261303,
+          "output": "D:/ComfyUI/output/g3d-video/whack3d-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1302093,
+          "sha256": "ce226a21a0c11cacef7550ba1f4f294a8687cb42c0600f3a7ccfddb84844f03a",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/whack3d-outro-fast.mp4",
+          "job": "assets-src/video/jobs/whack3d-outro-fast-20261231T151117.json",
+          "generatedAt": "2026-12-31T15:11:17.076Z",
+          "wallMs": 175446,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/whack3d-outro-strip.jpg",
+            "ssimFirstFrame": 0.842295,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.842 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "hoops",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-hoops.webp",
+        "sourceAsset": "engines/3d/apps/hoops/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 hoops 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-hoops.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "hoops-outro",
+      "slot": "video:outro",
+      "title": "日落海滨球场 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，篮球在空中划出弧线落入篮筐，球网轻轻摆动，棕榈叶随风摇曳，远处摩天轮灯光闪耀，夕阳余晖与海面波光流动，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261304,
+          "output": "D:/ComfyUI/output/g3d-video/hoops-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 713191,
+          "sha256": "e0029f9c0516b9229ffe11294b5ad1ed28d3441023a3c2779b78afbe880881bd",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/hoops-outro-fast.mp4",
+          "job": "assets-src/video/jobs/hoops-outro-fast-20261231T171624.json",
+          "generatedAt": "2026-12-31T17:16:24.490Z",
+          "wallMs": 170667,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/hoops-outro-strip.jpg",
+            "ssimFirstFrame": 0.87961,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.880 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "hop-platform",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-hop-platform.webp",
+        "sourceAsset": "engines/3d/apps/hop-platform/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 hop-platform 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-hop-platform.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "hop-platform-outro",
+      "slot": "video:outro",
+      "title": "彩虹浮空岛 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，漂浮在云端的梦幻小岛，彩虹桥闪光，瀑布流动，圆滚滚的蓝色小英雄轻轻跳跃，云层漂移，星光闪烁，色彩明快，画面稳定连贯，无文字，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261305,
+          "output": "D:/ComfyUI/output/g3d-video/hop-platform-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1006339,
+          "sha256": "a3cbf13abeb3ea47073af332ca6fbf0fe42043349fbe905fb84bdd2c6f185f7c",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/hop-platform-outro-fast.mp4",
+          "job": "assets-src/video/jobs/hop-platform-outro-fast-20261231T151707.json",
+          "generatedAt": "2026-12-31T15:17:07.931Z",
+          "wallMs": 175458,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/hop-platform-outro-strip.jpg",
+            "ssimFirstFrame": 0.864119,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.864 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "match3-3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-match3-3d.webp",
+        "sourceAsset": "engines/3d/apps/match3-3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 match3-3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-match3-3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "match3-3d-outro",
+      "slot": "video:outro",
+      "title": "宝石托盘 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，粉紫色托盘上的红蓝绿紫宝石与星星宝石闪烁微光，光晕在宝石切面流动，星尘缓缓飘落，柔和霓虹灯光呼吸变化，画面稳定连贯，无文字，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261306,
+          "output": "D:/ComfyUI/output/g3d-video/match3-3d-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 545661,
+          "sha256": "6c9b7aebba0bbcafd9e2e27dd98be422f27ede8516c7581f88ae8d3214f59452",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/match3-3d-outro-fast.mp4",
+          "job": "assets-src/video/jobs/match3-3d-outro-fast-20261231T152003.json",
+          "generatedAt": "2026-12-31T15:20:03.363Z",
+          "wallMs": 175423,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/match3-3d-outro-strip.jpg",
+            "ssimFirstFrame": 0.938126,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.938 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "sokoban3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-sokoban3d.webp",
+        "sourceAsset": "engines/3d/apps/sokoban3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 sokoban3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-sokoban3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "sokoban3d-outro",
+      "slot": "video:outro",
+      "title": "暖灯木屋推箱 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，小探险家推着木箱在发光圆环上移动，壁炉火光轻轻摇曳，吊灯暖光流动，空气尘埃缓缓漂浮，温馨微缩模型质感，画面稳定连贯，无文字，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261307,
+          "output": "D:/ComfyUI/output/g3d-video/sokoban3d-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 400579,
+          "sha256": "fd764b857a1f7ef980029aa10b3a16b6dda9b2ebf10c9713d1d87b74a5ad3968",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/sokoban3d-outro-fast.mp4",
+          "job": "assets-src/video/jobs/sokoban3d-outro-fast-20261231T152258.json",
+          "generatedAt": "2026-12-31T15:22:58.830Z",
+          "wallMs": 175464,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/sokoban3d-outro-strip.jpg",
+            "ssimFirstFrame": 0.943265,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.943 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "diorama",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-diorama.webp",
+        "sourceAsset": "engines/3d/apps/diorama/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 diorama 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-diorama.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "diorama-outro",
+      "slot": "video:outro",
+      "title": "碧海小岛沙盘 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，碧蓝海面上的迷你小岛，红白灯塔与风车缓缓转动，小屋炊烟袅袅，帆船轻轻摇摆，海浪拍岸泛起白色浪花，白云漂移，阳光波光粼粼，画面稳定连贯，无文字，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261308,
+          "output": "D:/ComfyUI/output/g3d-video/diorama-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 611304,
+          "sha256": "70e4443e3d9ee4f589e035b6a6698a3092b178cfd46cde8b96b27c91f435162a",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/diorama-outro-fast.mp4",
+          "job": "assets-src/video/jobs/diorama-outro-fast-20261231T152614.json",
+          "generatedAt": "2026-12-31T15:26:14.327Z",
+          "wallMs": 195487,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/diorama-outro-strip.jpg",
+            "ssimFirstFrame": 0.918172,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.918 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "cube-turn",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-cube-turn.webp",
+        "sourceAsset": "engines/3d/apps/cube-turn/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 cube-turn 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-cube-turn.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "cube-turn-outro",
+      "slot": "video:outro",
+      "title": "黄金展台魔方 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，魔方在金色展台上轻轻旋转，彩色贴纸反射流动高光，四周水晶与金色托盘微光闪烁，星点漂浮，画面稳定连贯，无文字，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261309,
+          "output": "D:/ComfyUI/output/g3d-video/cube-turn-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 801898,
+          "sha256": "4c840b83e29e1b6ccaa21db953c9820c1de3ce78da58e408db87236b5129c0d0",
+          "durationSec": 3.062,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16.003,
+          "output": "D:/ComfyUI/output/g3d-video/cube-turn-outro-fast.mp4",
+          "job": "assets-src/video/jobs/cube-turn-outro-fast-20261231T152909.json",
+          "generatedAt": "2026-12-31T15:29:09.810Z",
+          "wallMs": 175474,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/cube-turn-outro-strip.jpg",
+            "ssimFirstFrame": 0.93567,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.062s；首帧=横屏启动屏；AI 客观质检 SSIM 0.936 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "bowling",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-bowling.webp",
+        "sourceAsset": "engines/3d/apps/bowling/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 bowling 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-bowling.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "bowling-outro",
+      "slot": "video:outro",
+      "title": "霓虹球道 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，球体旋转反光，前方发光保龄球瓶轻微闪烁，紫蓝霓虹灯带呼吸变化，球道倒影流动，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261310,
+          "output": "D:/ComfyUI/output/g3d-video/bowling-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 620043,
+          "sha256": "fe4cb2abc43d5ce1eec4a2872f121e0e4e56b90a79b368056b47983fde680e4e",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/bowling-outro-fast.mp4",
+          "job": "assets-src/video/jobs/bowling-outro-fast-20261231T153240.json",
+          "generatedAt": "2026-12-31T15:32:40.331Z",
+          "wallMs": 210518,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/bowling-outro-strip.jpg",
+            "ssimFirstFrame": 0.95961,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.960 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "escape-room",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-escape-room.webp",
+        "sourceAsset": "engines/3d/apps/escape-room/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 escape-room 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-escape-room.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "escape-room-outro",
+      "slot": "video:outro",
+      "title": "翡翠谜室 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，炼金玻璃器皿中液体微微流动，烛火摇曳，星盘与水晶散落微光，空气尘埃漂浮，神秘雾气缓缓流动，画面稳定连贯，无文字，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261311,
+          "output": "D:/ComfyUI/output/g3d-video/escape-room-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 610727,
+          "sha256": "0b1f15ee3da78e1d50057aa2fbc072753d319a9b959520d50bedb6cfefc9a269",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/escape-room-outro-fast.mp4",
+          "job": "assets-src/video/jobs/escape-room-outro-fast-20261231T154006.json",
+          "generatedAt": "2026-12-31T15:40:06.557Z",
+          "wallMs": 446225,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/escape-room-outro-strip.jpg",
+            "ssimFirstFrame": 0.869582,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.870 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "td3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-td3d.webp",
+        "sourceAsset": "engines/3d/apps/td3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 td3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-td3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "td3d-outro",
+      "slot": "video:outro",
+      "title": "三界浮空战场 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，翠绿森林岛、冰晶城堡与熔岩火山，蓝色水晶塔与熔岩火光呼吸闪烁，飞龙在空中盘旋，云海翻涌，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261312,
+          "output": "D:/ComfyUI/output/g3d-video/td3d-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 955073,
+          "sha256": "72e3131e7b0d74bdf3cf9b3223e7ddbc53148b93d7de9c8f8d5e8f8a4fff32b1",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/td3d-outro-fast.mp4",
+          "job": "assets-src/video/jobs/td3d-outro-fast-20261231T154322.json",
+          "generatedAt": "2026-12-31T15:43:22.071Z",
+          "wallMs": 195500,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/td3d-outro-strip.jpg",
+            "ssimFirstFrame": 0.8406,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.841 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "pool3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-pool3d.webp",
+        "sourceAsset": "engines/3d/apps/pool3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 pool3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-pool3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "pool3d-outro",
+      "slot": "video:outro",
+      "title": "古典台球厅 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，彩球表面高光流动，球杆静止待发，绿色吊灯暖光轻晃，烟雾般光束穿过窗户，尘埃漂浮，画面稳定连贯，无文字，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261313,
+          "output": "D:/ComfyUI/output/g3d-video/pool3d-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 646885,
+          "sha256": "2fc9dd085492751f1e1e31b9521bd1771c3f9f1cef48496c3c2c49b6038c58e6",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/pool3d-outro-fast.mp4",
+          "job": "assets-src/video/jobs/pool3d-outro-fast-20261231T154617.json",
+          "generatedAt": "2026-12-31T15:46:17.581Z",
+          "wallMs": 175501,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/pool3d-outro-strip.jpg",
+            "ssimFirstFrame": 0.864206,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.864 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "golf3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-golf3d.webp",
+        "sourceAsset": "engines/3d/apps/golf3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 golf3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-golf3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "golf3d-outro",
+      "slot": "video:outro",
+      "title": "庄园迷你高尔夫 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，迷你高尔夫球在草坪上滚动，红旗随风轻摆，风车缓缓转动，玻璃温室与庄园在晨光中闪耀，花朵摇曳，阳光温暖流动，画面稳定连贯，无文字，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261314,
+          "output": "D:/ComfyUI/output/g3d-video/golf3d-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 2138970,
+          "sha256": "4a4042a36d7e9b5af9ee179a3340eb32ccd693346261cd86005db2ce4826b0f9",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/golf3d-outro-fast.mp4",
+          "job": "assets-src/video/jobs/golf3d-outro-fast-20261231T154948.json",
+          "generatedAt": "2026-12-31T15:49:48.250Z",
+          "wallMs": 210641,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/golf3d-outro-strip.jpg",
+            "ssimFirstFrame": 0.793625,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.794 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "rhythm3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-rhythm3d.webp",
+        "sourceAsset": "engines/3d/apps/rhythm3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 rhythm3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-rhythm3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "rhythm3d-outro",
+      "slot": "video:outro",
+      "title": "霓虹音轨舞台 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，中央圆形传送门脉动发光，地面光轨与音符随节拍流动，两侧灯箱闪烁，粒子光点飘散，赛博霓虹色调，画面稳定连贯，无文字，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261315,
+          "output": "D:/ComfyUI/output/g3d-video/rhythm3d-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1183382,
+          "sha256": "d9445c6dd7585f01f929ef6db062ca94349d86cd1b2f4c43737a58bba5d64a5f",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/rhythm3d-outro-fast.mp4",
+          "job": "assets-src/video/jobs/rhythm3d-outro-fast-20261231T155243.json",
+          "generatedAt": "2026-12-31T15:52:43.676Z",
+          "wallMs": 175415,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/rhythm3d-outro-strip.jpg",
+            "ssimFirstFrame": 0.855308,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.855 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "room-decor",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-room-decor.webp",
+        "sourceAsset": "engines/3d/apps/room-decor/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 room-decor 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-room-decor.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "room-decor-outro",
+      "slot": "video:outro",
+      "title": "晨光客厅 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，白色窗帘随微风轻摆，绿植叶片晃动，暖阳透过窗户缓缓移动，尘埃光粒漂浮，台灯与装饰画泛着柔和光泽，画面稳定连贯，无文字，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261316,
+          "output": "D:/ComfyUI/output/g3d-video/room-decor-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 572423,
+          "sha256": "4bfa0580b28e2173eed375e595a9690bced52fd3779df4b6c0e6ee835dd154fd",
+          "durationSec": 3.062,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16.003,
+          "output": "D:/ComfyUI/output/g3d-video/room-decor-outro-fast.mp4",
+          "job": "assets-src/video/jobs/room-decor-outro-fast-20261231T155614.json",
+          "generatedAt": "2026-12-31T15:56:14.255Z",
+          "wallMs": 210550,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/room-decor-outro-strip.jpg",
+            "ssimFirstFrame": 0.906551,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.062s；首帧=横屏启动屏；AI 客观质检 SSIM 0.907 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "kart-lap",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-kart-lap.webp",
+        "sourceAsset": "engines/3d/apps/kart-lap/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 kart-lap 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-kart-lap.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "kart-lap-outro",
+      "slot": "video:outro",
+      "title": "海岸落日卡丁 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，车轮扬起细尘，棕榈树向后掠过，海面波光粼粼，夕阳金色余晖闪烁，速度感强烈但画面稳定，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261317,
+          "output": "D:/ComfyUI/output/g3d-video/kart-lap-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 769690,
+          "sha256": "0db3b4b65848165d57a92be1d59da45d9a39d42f681dae4f53353b2d9893e55a",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/kart-lap-outro-fast.mp4",
+          "job": "assets-src/video/jobs/kart-lap-outro-fast-20261231T155905.json",
+          "generatedAt": "2026-12-31T15:59:05.034Z",
+          "wallMs": 170769,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/kart-lap-outro-strip.jpg",
+            "ssimFirstFrame": 0.922226,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.922 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "idle-mine3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-idle-mine3d.webp",
+        "sourceAsset": "engines/3d/apps/idle-mine3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 idle-mine3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-idle-mine3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "idle-mine3d-outro",
+      "slot": "video:outro",
+      "title": "水晶矿洞 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，水晶簇闪烁紫蓝光芒，矿车停在轨道上，小矿工头灯轻轻晃动，提灯暖光摇曳，尘埃与光粒漂浮，画面稳定连贯，无文字，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261318,
+          "output": "D:/ComfyUI/output/g3d-video/idle-mine3d-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1479762,
+          "sha256": "a222cb461aefdb73dae7d000c8ded0ae756baf3a27d5e1ee6063b6c23021d7f4",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/idle-mine3d-outro-fast.mp4",
+          "job": "assets-src/video/jobs/idle-mine3d-outro-fast-20261231T160235.json",
+          "generatedAt": "2026-12-31T16:02:35.764Z",
+          "wallMs": 210720,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/idle-mine3d-outro-strip.jpg",
+            "ssimFirstFrame": 0.830327,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.830 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "hidden3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-hidden3d.webp",
+        "sourceAsset": "engines/3d/apps/hidden3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 hidden3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-hidden3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "hidden3d-outro",
+      "slot": "video:outro",
+      "title": "三联微缩房间 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，水族箱里小鱼游动，灯光柔和闪烁，各房间珍藏的小物件微微泛光，画面稳定连贯，无文字，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261319,
+          "output": "D:/ComfyUI/output/g3d-video/hidden3d-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 663523,
+          "sha256": "96b51000e106b696aabeb6f45f3c089f33ad928ae9de6f88aef5053888cc21f4",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/hidden3d-outro-fast.mp4",
+          "job": "assets-src/video/jobs/hidden3d-outro-fast-20261231T160526.json",
+          "generatedAt": "2026-12-31T16:05:26.326Z",
+          "wallMs": 170552,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/hidden3d-outro-strip.jpg",
+            "ssimFirstFrame": 0.882518,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.883 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "rogue3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-rogue3d.webp",
+        "sourceAsset": "engines/3d/apps/rogue3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 rogue3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-rogue3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "rogue3d-outro",
+      "slot": "video:outro",
+      "title": "地牢方块战场 · 片尾收束镜头",
+      "prompt": "镜头缓缓拉远并略微抬升，方块小骑士与蓝色史莱姆在石砖房间中准备战斗，上方紫色魔法传送门旋转发光，火把火焰摇曳，魔法粒子漂浮，主体边缘泛起暖金色余晖，细碎光斑自下而上缓缓升腾，画面末尾渐暗收束成庄重的结算氛围，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261320,
+          "output": "D:/ComfyUI/output/g3d-video/rogue3d-outro-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：片尾视频（结算致谢）已入 Studio 素材库（outro 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1405686,
+          "sha256": "494b3c89e417b10c52e6bbc852d7fc8bdaca17b0f7e9fc89c1ef400b4e8eed66",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/rogue3d-outro-fast.mp4",
+          "job": "assets-src/video/jobs/rogue3d-outro-fast-20261231T160826.json",
+          "generatedAt": "2026-12-31T16:08:26.819Z",
+          "wallMs": 180483,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-outro-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/rogue3d-outro-strip.jpg",
+            "ssimFirstFrame": 0.834288,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.834 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "lane-runner",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-lane-runner.webp",
+        "sourceAsset": "engines/3d/apps/lane-runner/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 lane-runner 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-lane-runner.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "lane-runner-transition",
+      "slot": "video:transition",
+      "title": "午夜霓虹赛道 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，雨夜霓虹赛博都市的三车道公路笔直伸向远方，湿润路面上的霓虹倒影随水波微微晃动，远处暖橙色落日余晖闪烁，跑者背影的发光能量背包呼吸灯明暗变化，两侧霓虹灯牌轻微闪烁，细雨飘落，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261321,
+          "output": "D:/ComfyUI/output/g3d-video/lane-runner-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1407934,
+          "sha256": "7ad105467f6f0a1b8aab8894e891485ed64e69bb6b99d424b59d7e73f188ac84",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/lane-runner-transition-fast.mp4",
+          "job": "assets-src/video/jobs/lane-runner-transition-fast-20261231T161122.json",
+          "generatedAt": "2026-12-31T16:11:22.469Z",
+          "wallMs": 170482,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/lane-runner-transition-strip.jpg",
+            "ssimFirstFrame": 0.883608,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.884 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "tilt-maze",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-tilt-maze.webp",
+        "sourceAsset": "engines/3d/apps/tilt-maze/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 tilt-maze 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-tilt-maze.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "tilt-maze-transition",
+      "slot": "video:transition",
+      "title": "云海浮岛迷宫 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，云海中发光的青苔石砖迷宫浮岛，金色拱门终点散发暖光，彩旗随风轻摆，流云缓缓流动，晨光在石面与水面闪烁，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261322,
+          "output": "D:/ComfyUI/output/g3d-video/tilt-maze-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1669501,
+          "sha256": "b447b4a73d34a491f224ded372ce641c74580a0d7b37ac41bf7fcd4aee8285e1",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/tilt-maze-transition-fast.mp4",
+          "job": "assets-src/video/jobs/tilt-maze-transition-fast-20261231T161418.json",
+          "generatedAt": "2026-12-31T16:14:18.260Z",
+          "wallMs": 175671,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/tilt-maze-transition-strip.jpg",
+            "ssimFirstFrame": 0.883768,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.884 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "whack3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-whack3d.webp",
+        "sourceAsset": "engines/3d/apps/whack3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 whack3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-whack3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "whack3d-transition",
+      "slot": "video:transition",
+      "title": "童话牧场地鼠 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，童话糖果色牧场里的可爱小动物地鼠从洞口探头摇摆，草地野花随风晃动，木屋灯串闪烁，蝴蝶飞舞，暖色阳光流动，皮克斯风格动画，画面稳定连贯，无文字，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261323,
+          "output": "D:/ComfyUI/output/g3d-video/whack3d-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1695260,
+          "sha256": "76a9661755c3eff25649da080367164c4a688b396658995bbf8034dcb90c2284",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/whack3d-transition-fast.mp4",
+          "job": "assets-src/video/jobs/whack3d-transition-fast-20261231T161713.json",
+          "generatedAt": "2026-12-31T16:17:13.775Z",
+          "wallMs": 175484,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/whack3d-transition-strip.jpg",
+            "ssimFirstFrame": 0.838995,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.839 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "hoops",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-hoops.webp",
+        "sourceAsset": "engines/3d/apps/hoops/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 hoops 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-hoops.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "hoops-transition",
+      "slot": "video:transition",
+      "title": "日落海滨球场 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，篮球在空中划出弧线落入篮筐，球网轻轻摆动，棕榈叶随风摇曳，远处摩天轮灯光闪耀，夕阳余晖与海面波光流动，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261324,
+          "output": "D:/ComfyUI/output/g3d-video/hoops-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1784239,
+          "sha256": "2220a7f140ad6e481413ed0b8fc38644331d2663743848e8de92aa6fdd10864e",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/hoops-transition-fast.mp4",
+          "job": "assets-src/video/jobs/hoops-transition-fast-20261231T162024.json",
+          "generatedAt": "2026-12-31T16:20:24.325Z",
+          "wallMs": 190520,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/hoops-transition-strip.jpg",
+            "ssimFirstFrame": 0.878324,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.878 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "hop-platform",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-hop-platform.webp",
+        "sourceAsset": "engines/3d/apps/hop-platform/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 hop-platform 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-hop-platform.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "hop-platform-transition",
+      "slot": "video:transition",
+      "title": "彩虹浮空岛 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，漂浮在云端的梦幻小岛，彩虹桥闪光，瀑布流动，圆滚滚的蓝色小英雄轻轻跳跃，云层漂移，星光闪烁，色彩明快，画面稳定连贯，无文字，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261325,
+          "output": "D:/ComfyUI/output/g3d-video/hop-platform-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1518670,
+          "sha256": "24224f8c675127d4274e6e9a3ed65d640515a58dc6bea942672d90198a2675c3",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/hop-platform-transition-fast.mp4",
+          "job": "assets-src/video/jobs/hop-platform-transition-fast-20261231T162319.json",
+          "generatedAt": "2026-12-31T16:23:19.727Z",
+          "wallMs": 175392,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/hop-platform-transition-strip.jpg",
+            "ssimFirstFrame": 0.86357,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.864 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "match3-3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-match3-3d.webp",
+        "sourceAsset": "engines/3d/apps/match3-3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 match3-3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-match3-3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "match3-3d-transition",
+      "slot": "video:transition",
+      "title": "宝石托盘 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，粉紫色托盘上的红蓝绿紫宝石与星星宝石闪烁微光，光晕在宝石切面流动，星尘缓缓飘落，柔和霓虹灯光呼吸变化，画面稳定连贯，无文字，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261326,
+          "output": "D:/ComfyUI/output/g3d-video/match3-3d-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1110226,
+          "sha256": "4a9c14cead47319fa143fd943014a89e794b9ba7da6fc83942db6a55cfd35c71",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/match3-3d-transition-fast.mp4",
+          "job": "assets-src/video/jobs/match3-3d-transition-fast-20261231T162610.json",
+          "generatedAt": "2026-12-31T16:26:10.441Z",
+          "wallMs": 170684,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/match3-3d-transition-strip.jpg",
+            "ssimFirstFrame": 0.938759,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.939 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "sokoban3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-sokoban3d.webp",
+        "sourceAsset": "engines/3d/apps/sokoban3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 sokoban3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-sokoban3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "sokoban3d-transition",
+      "slot": "video:transition",
+      "title": "暖灯木屋推箱 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，小探险家推着木箱在发光圆环上移动，壁炉火光轻轻摇曳，吊灯暖光流动，空气尘埃缓缓漂浮，温馨微缩模型质感，画面稳定连贯，无文字，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261327,
+          "output": "D:/ComfyUI/output/g3d-video/sokoban3d-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1091890,
+          "sha256": "1c652c5ec423f95b015be5ca8731153e8ad091920e01da61788da8c5ee347d6c",
+          "durationSec": 3.062,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16.003,
+          "output": "D:/ComfyUI/output/g3d-video/sokoban3d-transition-fast.mp4",
+          "job": "assets-src/video/jobs/sokoban3d-transition-fast-20261231T162905.json",
+          "generatedAt": "2026-12-31T16:29:05.878Z",
+          "wallMs": 175428,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/sokoban3d-transition-strip.jpg",
+            "ssimFirstFrame": 0.941548,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.062s；首帧=横屏启动屏；AI 客观质检 SSIM 0.942 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "diorama",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-diorama.webp",
+        "sourceAsset": "engines/3d/apps/diorama/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 diorama 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-diorama.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "diorama-transition",
+      "slot": "video:transition",
+      "title": "碧海小岛沙盘 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，碧蓝海面上的迷你小岛，红白灯塔与风车缓缓转动，小屋炊烟袅袅，帆船轻轻摇摆，海浪拍岸泛起白色浪花，白云漂移，阳光波光粼粼，画面稳定连贯，无文字，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261328,
+          "output": "D:/ComfyUI/output/g3d-video/diorama-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 783410,
+          "sha256": "c029cd863d9acab03ad7bc0ef2a0bc94bf6347e3853d751476dc5984ee58f35f",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/diorama-transition-fast.mp4",
+          "job": "assets-src/video/jobs/diorama-transition-fast-20261231T163221.json",
+          "generatedAt": "2026-12-31T16:32:21.425Z",
+          "wallMs": 195537,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/diorama-transition-strip.jpg",
+            "ssimFirstFrame": 0.918831,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.919 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "cube-turn",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-cube-turn.webp",
+        "sourceAsset": "engines/3d/apps/cube-turn/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 cube-turn 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-cube-turn.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "cube-turn-transition",
+      "slot": "video:transition",
+      "title": "黄金展台魔方 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，魔方在金色展台上轻轻旋转，彩色贴纸反射流动高光，四周水晶与金色托盘微光闪烁，星点漂浮，画面稳定连贯，无文字，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261329,
+          "output": "D:/ComfyUI/output/g3d-video/cube-turn-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1287436,
+          "sha256": "7c71e0d153981a8192dc7105c2dcb65efac4d4178193a10f7bfa99d0725d4ada",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/cube-turn-transition-fast.mp4",
+          "job": "assets-src/video/jobs/cube-turn-transition-fast-20261231T163516.json",
+          "generatedAt": "2026-12-31T16:35:16.917Z",
+          "wallMs": 175463,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/cube-turn-transition-strip.jpg",
+            "ssimFirstFrame": 0.935537,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.936 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "bowling",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-bowling.webp",
+        "sourceAsset": "engines/3d/apps/bowling/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 bowling 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-bowling.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "bowling-transition",
+      "slot": "video:transition",
+      "title": "霓虹球道 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，球体旋转反光，前方发光保龄球瓶轻微闪烁，紫蓝霓虹灯带呼吸变化，球道倒影流动，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261330,
+          "output": "D:/ComfyUI/output/g3d-video/bowling-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1427439,
+          "sha256": "fda855b5744f0f4350ea6a52d866abddf7a990f5621f79a7dc044f931cac13b3",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/bowling-transition-fast.mp4",
+          "job": "assets-src/video/jobs/bowling-transition-fast-20261231T163812.json",
+          "generatedAt": "2026-12-31T16:38:12.425Z",
+          "wallMs": 175479,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/bowling-transition-strip.jpg",
+            "ssimFirstFrame": 0.960919,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.961 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "escape-room",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-escape-room.webp",
+        "sourceAsset": "engines/3d/apps/escape-room/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 escape-room 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-escape-room.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "escape-room-transition",
+      "slot": "video:transition",
+      "title": "翡翠谜室 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，炼金玻璃器皿中液体微微流动，烛火摇曳，星盘与水晶散落微光，空气尘埃漂浮，神秘雾气缓缓流动，画面稳定连贯，无文字，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261331,
+          "output": "D:/ComfyUI/output/g3d-video/escape-room-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1732461,
+          "sha256": "fe828b64d0f5a2e4f2f1a5705d93326794f8b7cdb5b60b57184a8269b680b75c",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/escape-room-transition-fast.mp4",
+          "job": "assets-src/video/jobs/escape-room-transition-fast-20261231T164103.json",
+          "generatedAt": "2026-12-31T16:41:03.204Z",
+          "wallMs": 170750,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/escape-room-transition-strip.jpg",
+            "ssimFirstFrame": 0.870736,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.871 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "td3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-td3d.webp",
+        "sourceAsset": "engines/3d/apps/td3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 td3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-td3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "td3d-transition",
+      "slot": "video:transition",
+      "title": "三界浮空战场 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，翠绿森林岛、冰晶城堡与熔岩火山，蓝色水晶塔与熔岩火光呼吸闪烁，飞龙在空中盘旋，云海翻涌，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261332,
+          "output": "D:/ComfyUI/output/g3d-video/td3d-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1595244,
+          "sha256": "2805581035ccda9d074fe5425a62b8886c1e741f9bffcc37cbf1c43eb62131ed",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/td3d-transition-fast.mp4",
+          "job": "assets-src/video/jobs/td3d-transition-fast-20261231T164408.json",
+          "generatedAt": "2026-12-31T16:44:08.697Z",
+          "wallMs": 185484,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/td3d-transition-strip.jpg",
+            "ssimFirstFrame": 0.840543,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.841 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "pool3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-pool3d.webp",
+        "sourceAsset": "engines/3d/apps/pool3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 pool3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-pool3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "pool3d-transition",
+      "slot": "video:transition",
+      "title": "古典台球厅 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，彩球表面高光流动，球杆静止待发，绿色吊灯暖光轻晃，烟雾般光束穿过窗户，尘埃漂浮，画面稳定连贯，无文字，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261333,
+          "output": "D:/ComfyUI/output/g3d-video/pool3d-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1133141,
+          "sha256": "220fa85d60ff2727b19234f73a93639b169979ad6053947752cd180b240ceeff",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/pool3d-transition-fast.mp4",
+          "job": "assets-src/video/jobs/pool3d-transition-fast-20261231T164659.json",
+          "generatedAt": "2026-12-31T16:46:59.708Z",
+          "wallMs": 171002,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/pool3d-transition-strip.jpg",
+            "ssimFirstFrame": 0.861089,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.861 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "golf3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-golf3d.webp",
+        "sourceAsset": "engines/3d/apps/golf3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 golf3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-golf3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "golf3d-transition",
+      "slot": "video:transition",
+      "title": "庄园迷你高尔夫 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，迷你高尔夫球在草坪上滚动，红旗随风轻摆，风车缓缓转动，玻璃温室与庄园在晨光中闪耀，花朵摇曳，阳光温暖流动，画面稳定连贯，无文字，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261334,
+          "output": "D:/ComfyUI/output/g3d-video/golf3d-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1741839,
+          "sha256": "5e88b9384f57e5858aa2c782cac455ac9f8d3c948f3f61e39adff384f88d5dfa",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/golf3d-transition-fast.mp4",
+          "job": "assets-src/video/jobs/golf3d-transition-fast-20261231T164955.json",
+          "generatedAt": "2026-12-31T16:49:55.164Z",
+          "wallMs": 175447,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/golf3d-transition-strip.jpg",
+            "ssimFirstFrame": 0.792555,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.793 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "rhythm3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-rhythm3d.webp",
+        "sourceAsset": "engines/3d/apps/rhythm3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 rhythm3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-rhythm3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "rhythm3d-transition",
+      "slot": "video:transition",
+      "title": "霓虹音轨舞台 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，中央圆形传送门脉动发光，地面光轨与音符随节拍流动，两侧灯箱闪烁，粒子光点飘散，赛博霓虹色调，画面稳定连贯，无文字，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261335,
+          "output": "D:/ComfyUI/output/g3d-video/rhythm3d-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1842745,
+          "sha256": "6796fdeb2ee90ae982179382ffb8e0c2c3de717cc9f80641c4c49bf10d31eeb1",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/rhythm3d-transition-fast.mp4",
+          "job": "assets-src/video/jobs/rhythm3d-transition-fast-20261231T165245.json",
+          "generatedAt": "2026-12-31T16:52:45.939Z",
+          "wallMs": 170764,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/rhythm3d-transition-strip.jpg",
+            "ssimFirstFrame": 0.853609,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.854 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "room-decor",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-room-decor.webp",
+        "sourceAsset": "engines/3d/apps/room-decor/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 room-decor 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-room-decor.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "room-decor-transition",
+      "slot": "video:transition",
+      "title": "晨光客厅 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，白色窗帘随微风轻摆，绿植叶片晃动，暖阳透过窗户缓缓移动，尘埃光粒漂浮，台灯与装饰画泛着柔和光泽，画面稳定连贯，无文字，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261336,
+          "output": "D:/ComfyUI/output/g3d-video/room-decor-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 681763,
+          "sha256": "6b4c0f205e567dfbfb36fa4a0f827f4edee2fe92dc860b5ce0ffb5e58dae73e9",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/room-decor-transition-fast.mp4",
+          "job": "assets-src/video/jobs/room-decor-transition-fast-20261231T165556.json",
+          "generatedAt": "2026-12-31T16:55:56.389Z",
+          "wallMs": 190440,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/room-decor-transition-strip.jpg",
+            "ssimFirstFrame": 0.90755,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.908 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "kart-lap",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-kart-lap.webp",
+        "sourceAsset": "engines/3d/apps/kart-lap/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 kart-lap 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-kart-lap.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "kart-lap-transition",
+      "slot": "video:transition",
+      "title": "海岸落日卡丁 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，车轮扬起细尘，棕榈树向后掠过，海面波光粼粼，夕阳金色余晖闪烁，速度感强烈但画面稳定，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261337,
+          "output": "D:/ComfyUI/output/g3d-video/kart-lap-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1652371,
+          "sha256": "04bcad667bdda44d55dd2eca27d955ae64e441363d45a2dae854dc099b29f8d9",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/kart-lap-transition-fast.mp4",
+          "job": "assets-src/video/jobs/kart-lap-transition-fast-20261231T165847.json",
+          "generatedAt": "2026-12-31T16:58:47.092Z",
+          "wallMs": 170674,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/kart-lap-transition-strip.jpg",
+            "ssimFirstFrame": 0.922876,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.923 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "idle-mine3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-idle-mine3d.webp",
+        "sourceAsset": "engines/3d/apps/idle-mine3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 idle-mine3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-idle-mine3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "idle-mine3d-transition",
+      "slot": "video:transition",
+      "title": "水晶矿洞 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，水晶簇闪烁紫蓝光芒，矿车停在轨道上，小矿工头灯轻轻晃动，提灯暖光摇曳，尘埃与光粒漂浮，画面稳定连贯，无文字，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261338,
+          "output": "D:/ComfyUI/output/g3d-video/idle-mine3d-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1893091,
+          "sha256": "79d94c01a1bc5179003e3eb9b1223132ef18504525b34670d310c832546b5955",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/idle-mine3d-transition-fast.mp4",
+          "job": "assets-src/video/jobs/idle-mine3d-transition-fast-20261231T170147.json",
+          "generatedAt": "2026-12-31T17:01:47.540Z",
+          "wallMs": 180438,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/idle-mine3d-transition-strip.jpg",
+            "ssimFirstFrame": 0.831891,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.832 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "hidden3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-hidden3d.webp",
+        "sourceAsset": "engines/3d/apps/hidden3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 hidden3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-hidden3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "hidden3d-transition",
+      "slot": "video:transition",
+      "title": "三联微缩房间 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，水族箱里小鱼游动，灯光柔和闪烁，各房间珍藏的小物件微微泛光，画面稳定连贯，无文字，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261339,
+          "output": "D:/ComfyUI/output/g3d-video/hidden3d-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 1386332,
+          "sha256": "9417a7a157e9a1279db86276192046ebe16ae2c20684dfd3df550e2d0af6779d",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/hidden3d-transition-fast.mp4",
+          "job": "assets-src/video/jobs/hidden3d-transition-fast-20261231T170438.json",
+          "generatedAt": "2026-12-31T17:04:38.036Z",
+          "wallMs": 170468,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/hidden3d-transition-strip.jpg",
+            "ssimFirstFrame": 0.881018,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.881 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    },
+    {
+      "app": "rogue3d",
+      "firstFrame": {
+        "comfyInputName": "g3d-intro-rogue3d.webp",
+        "sourceAsset": "engines/3d/apps/rogue3d/public/assets/ui/splash-landscape.webp",
+        "note": "首帧为 rogue3d 既有横屏主视觉；ComfyUI 侧需把该图复制为 input/g3d-intro-rogue3d.webp（仓库不含 ComfyUI input 目录）。"
+      },
+      "negativePrompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW",
+      "license": {
+        "workPublic": "Apache-2.0",
+        "models": [
+          "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+          "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+          "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "wan_2.1_vae.safetensors",
+          "clip_vision_h.safetensors"
+        ],
+        "outputTerms": "no-restrictions",
+        "plannedOutbound": "CC-BY-4.0"
+      },
+      "status": "in-library",
+      "id": "rogue3d-transition",
+      "slot": "video:transition",
+      "title": "地牢方块战场 · 开局转场镜头",
+      "prompt": "镜头快速推近并轻微旋转，方块小骑士与蓝色史莱姆在石砖房间中准备战斗，上方紫色魔法传送门旋转发光，火把火焰摇曳，魔法粒子漂浮，中心迸发环形光束与流光粒子向两侧扫开，形成利落的转场动势，节奏明快，电影级运镜，画面稳定连贯，无文字",
+      "tiers": {
+        "fast": {
+          "workflow": "assets-src/video/comfy/workflows/wan22-i2v-a14b-intro.json",
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "steps": 20,
+          "cfg": 3.5,
+          "shift": 5,
+          "defaultSeed": 20261340,
+          "output": "D:/ComfyUI/output/g3d-video/rogue3d-transition-fast.mp4"
+        }
+      },
+      "next": "1.2.0-rc：开局转场视频已入 Studio 素材库（transition 槽位）与 Asset Forge（CC BY 4.0）",
+      "measured": {
+        "fast": {
+          "bytes": 2012643,
+          "sha256": "93952430d837fc3db849502de1f66bf7e56f94e591fbcdc5afcb50e77bb4fec0",
+          "durationSec": 3.0625,
+          "width": 832,
+          "height": 384,
+          "frames": 49,
+          "fps": 16,
+          "output": "D:/ComfyUI/output/g3d-video/rogue3d-transition-fast.mp4",
+          "job": "assets-src/video/jobs/rogue3d-transition-fast-20261231T170743.json",
+          "generatedAt": "2026-12-31T17:07:43.776Z",
+          "wallMs": 185738,
+          "tier": "fast",
+          "qc": {
+            "report": "docs/probes/2026-12-31-video-qc-transition-report.json",
+            "strip": "docs/probes/2026-12-31-video-qc/rogue3d-transition-strip.jpg",
+            "ssimFirstFrame": 0.831764,
+            "freezeCount": 0,
+            "blackCount": 0
+          },
+          "note": "832×384 · 49f@16fps · 3.0625s；首帧=横屏启动屏；AI 客观质检 SSIM 0.832 / 0 冻帧 / 0 黑场，抽帧拼版 AI 目检通过；标准档"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "6353633d-c7da-405f-869a-6f379227c512",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9301,
+  "promptText": "竖版手机游戏启动屏插画：落日海滨赛道上，一辆珊瑚红卡通卡丁车飞驰而过带起金色光尘，远处棕榈树剪影、灯塔与橙粉晚霞，速度感线条，动画电影质感，画面上下留出干净天空与路面空间，中央主体，无文字无标志，高细节。",
+  "overrides": {
+    "5": {
+      "text": "竖版手机游戏启动屏插画：落日海滨赛道上，一辆珊瑚红卡通卡丁车飞驰而过带起金色光尘，远处棕榈树剪影、灯塔与橙粉晚霞，速度感线条，动画电影质感，画面上下留出干净天空与路面空间，中央主体，无文字无标志，高细节。"
+    },
+    "7": {
+      "width": 896,
+      "height": 1984
+    },
+    "8": {
+      "seed": 9301
+    },
+    "10": {
+      "filename_prefix": "games3d/kartlap/splash-portrait"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-portrait_00001_.png",
+    "subfolder": "games3d\\kartlap",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\ui\\splash-portrait.png",
+  "bytes": 1692576,
+  "queueWaitAndRunMs": 7186,
+  "polls": 8,
+  "totalMs": 7254,
+  "wallMs": 7320,
+  "statsFile": null
+}

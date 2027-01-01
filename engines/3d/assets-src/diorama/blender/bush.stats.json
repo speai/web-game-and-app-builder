@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\bush.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\bush.glb",
+  "bytes": 18508,
+  "elapsedMs": 340.7,
+  "scene": "dio_bush",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "BushMesh",
+      "vertices": 228,
+      "triangles": 420,
+      "materials": [
+        "BushLeaf",
+        "BushLeafDark",
+        "BushLeafLight",
+        "BushBlossom",
+        "BushBud"
+      ]
+    }
+  ],
+  "totalVertices": 228,
+  "totalTriangles": 420,
+  "materials": [
+    "BushBlossom",
+    "BushBud",
+    "BushLeaf",
+    "BushLeafDark",
+    "BushLeafLight"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

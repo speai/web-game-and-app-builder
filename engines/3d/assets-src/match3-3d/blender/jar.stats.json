@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\blender\\jar.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\match3-3d\\public\\assets\\models\\jar.glb",
+  "bytes": 47244,
+  "elapsedMs": 336.6,
+  "scene": "m3_jar",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "JarMesh",
+      "vertices": 762,
+      "triangles": 1500,
+      "materials": [
+        "JarGold",
+        "JarBody",
+        "JarCream",
+        "JarStar"
+      ]
+    }
+  ],
+  "totalVertices": 762,
+  "totalTriangles": 1500,
+  "materials": [
+    "JarBody",
+    "JarCream",
+    "JarGold",
+    "JarStar"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

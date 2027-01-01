@@ -1,0 +1,141 @@
+{
+  "source": "procedural synthesis (numpy), self-authored original audio, no ML model used",
+  "license": "CC0-1.0",
+  "sampleRate": 44100,
+  "bgm": {
+    "bgm-grass": {
+      "file": "bgm-grass.mp3",
+      "bytes": 178460,
+      "seconds": 17.78,
+      "rms": 0.1297,
+      "peak": 0.82
+    },
+    "bgm-snow": {
+      "file": "bgm-snow.mp3",
+      "bytes": 229138,
+      "seconds": 22.86,
+      "rms": 0.176,
+      "peak": 0.8
+    },
+    "bgm-lava": {
+      "file": "bgm-lava.mp3",
+      "bytes": 158085,
+      "seconds": 15.74,
+      "rms": 0.0845,
+      "peak": 0.86
+    }
+  },
+  "sfx": {
+    "ui.tap": {
+      "file": "sfx-ui-tap.mp3",
+      "bytes": 1505,
+      "seconds": 0.12
+    },
+    "ui.confirm": {
+      "file": "sfx-ui-confirm.mp3",
+      "bytes": 3386,
+      "seconds": 0.34
+    },
+    "ui.cancel": {
+      "file": "sfx-ui-cancel.mp3",
+      "bytes": 2968,
+      "seconds": 0.3
+    },
+    "ui.toggle": {
+      "file": "sfx-ui-toggle.mp3",
+      "bytes": 1296,
+      "seconds": 0.09
+    },
+    "ui.error": {
+      "file": "sfx-ui-error.mp3",
+      "bytes": 3386,
+      "seconds": 0.36
+    },
+    "wave.start": {
+      "file": "sfx-wave-start.mp3",
+      "bytes": 6521,
+      "seconds": 0.75
+    },
+    "wave.clear": {
+      "file": "sfx-wave-clear.mp3",
+      "bytes": 7357,
+      "seconds": 0.85
+    },
+    "wave.boss": {
+      "file": "sfx-wave-boss.mp3",
+      "bytes": 9029,
+      "seconds": 1.05
+    },
+    "build": {
+      "file": "sfx-build.mp3",
+      "bytes": 4013,
+      "seconds": 0.42
+    },
+    "upgrade": {
+      "file": "sfx-upgrade.mp3",
+      "bytes": 5476,
+      "seconds": 0.62
+    },
+    "sell": {
+      "file": "sfx-sell.mp3",
+      "bytes": 3386,
+      "seconds": 0.36
+    },
+    "gold": {
+      "file": "sfx-gold.mp3",
+      "bytes": 3386,
+      "seconds": 0.34
+    },
+    "arrow": {
+      "file": "sfx-arrow.mp3",
+      "bytes": 2132,
+      "seconds": 0.2
+    },
+    "cannon": {
+      "file": "sfx-cannon.mp3",
+      "bytes": 5267,
+      "seconds": 0.6
+    },
+    "frost": {
+      "file": "sfx-frost.mp3",
+      "bytes": 4013,
+      "seconds": 0.42
+    },
+    "tesla": {
+      "file": "sfx-tesla.mp3",
+      "bytes": 3386,
+      "seconds": 0.36
+    },
+    "flame": {
+      "file": "sfx-flame.mp3",
+      "bytes": 5058,
+      "seconds": 0.56
+    },
+    "hit": {
+      "file": "sfx-hit.mp3",
+      "bytes": 1505,
+      "seconds": 0.12
+    },
+    "enemy.die": {
+      "file": "sfx-enemy-die.mp3",
+      "bytes": 3386,
+      "seconds": 0.36
+    },
+    "leak": {
+      "file": "sfx-leak.mp3",
+      "bytes": 5476,
+      "seconds": 0.62
+    },
+    "victory": {
+      "file": "sfx-victory.mp3",
+      "bytes": 14880,
+      "seconds": 1.8
+    },
+    "defeat": {
+      "file": "sfx-defeat.mp3",
+      "bytes": 12999,
+      "seconds": 1.55
+    }
+  },
+  "totalBytes": 675494
+}

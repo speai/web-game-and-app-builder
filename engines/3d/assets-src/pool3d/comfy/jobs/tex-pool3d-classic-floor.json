@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "e4e7d454-f91f-48f1-a307-eaf67bb1a23e",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6221,
+  "promptText": "正方形四方连续平铺材质贴图：英式绅士俱乐部的暖棕色橡木人字拼花地板，每一块木板纹理清晰自然，拼接缝隙整齐，温润打蜡的柔和反光，无污渍无文字，平面正交俯视，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：英式绅士俱乐部的暖棕色橡木人字拼花地板，每一块木板纹理清晰自然，拼接缝隙整齐，温润打蜡的柔和反光，无污渍无文字，平面正交俯视，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 6221
+    },
+    "10": {
+      "filename_prefix": "games3d/pool3d/tex-classic-floor"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-classic-floor_00001_.png",
+    "subfolder": "games3d\\pool3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\pool3d\\public\\assets\\textures\\tex-pool3d-classic-floor.png",
+  "bytes": 1638199,
+  "queueWaitAndRunMs": 4088,
+  "polls": 5,
+  "totalMs": 4139,
+  "wallMs": 4206,
+  "statsFile": null
+}

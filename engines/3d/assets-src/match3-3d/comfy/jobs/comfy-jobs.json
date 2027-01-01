@@ -1,0 +1,66 @@
+{
+  "note": "match3-3d（立体三消）ComfyUI 出图任务清单。模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，Apache-2.0 等宽松许可，输出无使用限制（见 docs/data/model-licenses.csv approved）。",
+  "workflow": "assets-src/match3-3d/comfy/workflows/z-image-match3-3d.json",
+  "jobs": [
+    {
+      "id": "tex-match3-3d-candy",
+      "out": "apps/match3-3d/public/assets/textures/tex-match3-3d-candy.png",
+      "seed": 3501,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/match3-3d/gem-candy-tray",
+      "use": "三消棋盘糖果庭院托盘底纹（同时嵌入 tray-candy.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：糖果庭院的奶油粉色软糖大理石底纹，柔和的草莓粉与奶油白斜向条纹，撒着细小的彩色糖针与淡金色糖霜斑点，光泽柔和，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高级手绘质感 3D 消除游戏贴图，无文字。"
+    },
+    {
+      "id": "tex-match3-3d-ice",
+      "out": "apps/match3-3d/public/assets/textures/tex-match3-3d-ice.png",
+      "seed": 3502,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/match3-3d/gem-ice-tray",
+      "use": "三消棋盘冰霜工坊托盘底纹（同时嵌入 tray-ice.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：冰霜工坊的浅冰蓝磨砂水晶底纹，冰蓝与奶白交融的细腻冰裂纹理，点缀极小的雪花晶片与银白糖霜颗粒，清冷通透，平面正交俯视，光照均匀，无方向性阴影，四边可无缝拼接，高级 3D 消除游戏贴图，无文字。"
+    },
+    {
+      "id": "tex-match3-3d-night",
+      "out": "apps/match3-3d/public/assets/textures/tex-match3-3d-night.png",
+      "seed": 3503,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/match3-3d/gem-night-tray",
+      "use": "三消棋盘星夜甜品台托盘底纹（同时嵌入 tray-night.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：星夜甜品台的深靛紫星空釉面底纹，深蓝紫渐变中悬浮着淡粉与金色星云，细小的金色星点与流星划痕若隐若现，像抛光的夜空珐琅，平面正交俯视，光照均匀，四边可无缝拼接，高级 3D 消除游戏贴图，无文字。"
+    },
+    {
+      "id": "icon-master",
+      "out": "assets-src/match3-3d/comfy/selected/icon-master.png",
+      "seed": 3511,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/match3-3d/icon-master",
+      "use": "应用图标母版（process_comfy.py 派生 4 个尺寸）",
+      "prompt": "手机游戏应用图标，居中构图：三颗圆润闪亮的 3D 糖果宝石——红色八边形红宝石、绿色六边形祖母绿、蓝色五边形蓝宝石，呈品字形悬浮叠放，宝石带精致的切面、金色细边和果冻般的高光，背景是柔和的粉紫到天蓝渐变与细小星光，干净无文字，高级 3D 休闲消除游戏图标，纯白外底尽量少。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "assets-src/match3-3d/comfy/selected/splash-portrait.png",
+      "seed": 3521,
+      "width": 768,
+      "height": 1664,
+      "prefix": "games3d/match3-3d/splash-portrait",
+      "use": "竖屏启动屏（导出 WebP 1170×2532）",
+      "prompt": "竖版手机游戏启动屏插画：梦幻的糖果宝石工坊，画面下方是粉紫色果冻般的棋盘台面，上面散落着红宝石、绿祖母绿、蓝宝石、紫水晶、黄水晶、橙琥珀六种圆润可爱的 3D 糖果宝石，周围飘浮着金色星点与彩虹糖霜，画面上方留出大片干净的深紫到粉色渐变夜空与柔光，无文字，高级 3D 休闲消除游戏启动页，竖构图。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "assets-src/match3-3d/comfy/selected/splash-landscape.png",
+      "seed": 3522,
+      "width": 1664,
+      "height": 768,
+      "prefix": "games3d/match3-3d/splash-landscape",
+      "use": "横屏启动屏（导出 WebP 2532×1170）",
+      "prompt": "横版手机游戏启动屏插画：梦幻的糖果宝石工坊，画面中央偏下是粉紫色果冻般的棋盘台面，上面整齐散落着红宝石、绿祖母绿、蓝宝石、紫水晶、黄水晶、橙琥珀六种圆润可爱的 3D 糖果宝石，周围飘浮金色星点与彩虹糖霜，左右两侧留出干净的深紫到粉色渐变夜空与柔光，无文字，高级 3D 休闲消除游戏启动页，横构图。"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "039616d8-2e21-4373-a3dd-08b397737947",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9281,
+  "promptText": "宽幅冬季赛车赛事横幅平面设计：冰蓝色与纯白几何色块，雪山剪影、冰晶雪花图案和暖金色点缀，左右黑白方格旗，扁平矢量插画风格，清爽高级，无任何文字无字母无数字，正面平视。",
+  "overrides": {
+    "5": {
+      "text": "宽幅冬季赛车赛事横幅平面设计：冰蓝色与纯白几何色块，雪山剪影、冰晶雪花图案和暖金色点缀，左右黑白方格旗，扁平矢量插画风格，清爽高级，无任何文字无字母无数字，正面平视。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 512
+    },
+    "8": {
+      "seed": 9281
+    },
+    "10": {
+      "filename_prefix": "games3d/kartlap/banner-snow"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "banner-snow_00001_.png",
+    "subfolder": "games3d\\kartlap",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\textures\\tex-kartlap-banner-snow.png",
+  "bytes": 304486,
+  "queueWaitAndRunMs": 2189,
+  "polls": 3,
+  "totalMs": 2246,
+  "wallMs": 2321,
+  "statsFile": null
+}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "95ab5c63-a974-4d2e-9294-d832645dea18",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 9311,
+  "promptText": "横版手机游戏启动屏插画：落日海滨赛道，一辆珊瑚红卡通卡丁车与蓝色卡丁车并排竞速，金色光尘与速度感线条，远处棕榈树、灯塔和橙粉晚霞天空，动画电影质感，右侧与中央为视觉主体，左侧留出干净天空，无文字无标志，高细节。",
+  "overrides": {
+    "5": {
+      "text": "横版手机游戏启动屏插画：落日海滨赛道，一辆珊瑚红卡通卡丁车与蓝色卡丁车并排竞速，金色光尘与速度感线条，远处棕榈树、灯塔和橙粉晚霞天空，动画电影质感，右侧与中央为视觉主体，左侧留出干净天空，无文字无标志，高细节。"
+    },
+    "7": {
+      "width": 1984,
+      "height": 896
+    },
+    "8": {
+      "seed": 9311
+    },
+    "10": {
+      "filename_prefix": "games3d/kartlap/splash-landscape"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "splash-landscape_00001_.png",
+    "subfolder": "games3d\\kartlap",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\ui\\splash-landscape.png",
+  "bytes": 1847235,
+  "queueWaitAndRunMs": 7185,
+  "polls": 8,
+  "totalMs": 7247,
+  "wallMs": 7311,
+  "statsFile": null
+}

@@ -1,0 +1,71 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\windmill.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\windmill.glb",
+  "bytes": 162152,
+  "elapsedMs": 350.8,
+  "scene": "dio_windmill",
+  "objectCount": 2,
+  "objectsByType": {
+    "MESH": 2
+  },
+  "meshes": [
+    {
+      "name": "WindmillTowerMesh",
+      "vertices": 692,
+      "triangles": 1348,
+      "materials": [
+        "StoneBrick",
+        "Plaster",
+        "WoodDark",
+        "RoofTiles",
+        "Brass",
+        "TrimWhite",
+        "GlassWarm"
+      ]
+    },
+    {
+      "name": "Blades",
+      "vertices": 756,
+      "triangles": 1456,
+      "materials": [
+        "WoodDark",
+        "Brass",
+        "TrimWhite",
+        "Coral"
+      ]
+    }
+  ],
+  "totalVertices": 1448,
+  "totalTriangles": 2804,
+  "materials": [
+    "Brass",
+    "Coral",
+    "GlassWarm",
+    "Plaster",
+    "RoofTiles",
+    "StoneBrick",
+    "TrimWhite",
+    "WoodDark"
+  ],
+  "images": [
+    "tex-diorama-plaster-normal.jpg",
+    "tex-diorama-plaster.jpg",
+    "tex-diorama-roof-normal.jpg",
+    "tex-diorama-roof.jpg",
+    "tex-diorama-stone-normal.jpg",
+    "tex-diorama-stone.jpg",
+    "tex-diorama-wood-normal.jpg",
+    "tex-diorama-wood.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

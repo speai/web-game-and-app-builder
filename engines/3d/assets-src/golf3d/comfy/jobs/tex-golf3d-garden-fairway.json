@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\comfy\\workflows\\z-image-golf3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "0eb47c3d-1111-472f-b728-906c00f1036a",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 7201,
+  "promptText": "正方形四方连续平铺材质贴图：欧式庄园迷你高尔夫果岭的顶级修剪短绒草坪，饱满清透的翡翠绿色，极细密均匀的草叶纤维质感，带一点点黄金时刻暖阳浸润的通透感，完全素色无图案无条纹无文字，平面正交微距正俯拍，光照均匀柔和，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：欧式庄园迷你高尔夫果岭的顶级修剪短绒草坪，饱满清透的翡翠绿色，极细密均匀的草叶纤维质感，带一点点黄金时刻暖阳浸润的通透感，完全素色无图案无条纹无文字，平面正交微距正俯拍，光照均匀柔和，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 7201
+    },
+    "10": {
+      "filename_prefix": "games3d/golf3d/tex-garden-fairway"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-garden-fairway_00001_.png",
+    "subfolder": "games3d\\golf3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\textures\\tex-golf3d-garden-fairway.png",
+  "bytes": 2608990,
+  "queueWaitAndRunMs": 15405,
+  "polls": 16,
+  "totalMs": 15504,
+  "wallMs": 15576,
+  "statsFile": null
+}

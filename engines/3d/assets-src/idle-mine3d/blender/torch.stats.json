@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\idle-mine3d\\blender\\torch.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\idle-mine3d\\public\\assets\\models\\torch.glb",
+  "bytes": 43940,
+  "elapsedMs": 362.0,
+  "scene": "Scene",
+  "objectCount": 7,
+  "objectsByType": {
+    "MESH": 7
+  },
+  "meshes": [
+    {
+      "name": "Bracket",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "BracketLip",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "IronDark"
+      ]
+    },
+    {
+      "name": "Stick",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "Wood"
+      ]
+    },
+    {
+      "name": "Wrap",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "Rope"
+      ]
+    },
+    {
+      "name": "FlameOuter",
+      "vertices": 128,
+      "triangles": 252,
+      "materials": [
+        "Flame"
+      ]
+    },
+    {
+      "name": "FlameInner",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "FlameCore"
+      ]
+    },
+    {
+      "name": "Ember",
+      "vertices": 146,
+      "triangles": 288,
+      "materials": [
+        "FlameCore"
+      ]
+    }
+  ],
+  "totalVertices": 508,
+  "totalTriangles": 988,
+  "materials": [
+    "Flame",
+    "FlameCore",
+    "IronDark",
+    "Rope",
+    "Wood"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

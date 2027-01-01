@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "85e63e9a-05f0-4c3f-a9b4-c1b173daad1f",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 8211,
+  "promptText": "正方形四方连续平铺材质贴图：赛博朋克风格的深灰黑色碳纤维编织面板，细密清晰的斜纹碳纤维织理，边缘嵌有极细的暗金色金属箔线与微弱的橙色反光边，表面光滑高级，无文字无标志，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：赛博朋克风格的深灰黑色碳纤维编织面板，细密清晰的斜纹碳纤维织理，边缘嵌有极细的暗金色金属箔线与微弱的橙色反光边，表面光滑高级，无文字无标志，平面正交微距拍摄，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 8211
+    },
+    "10": {
+      "filename_prefix": "games3d/rhythm3d/tex-cyber-lane"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-cyber-lane_00001_.png",
+    "subfolder": "games3d\\rhythm3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rhythm3d\\public\\assets\\textures\\tex-rhythm3d-cyber-lane.png",
+  "bytes": 1542493,
+  "queueWaitAndRunMs": 4079,
+  "polls": 5,
+  "totalMs": 4125,
+  "wallMs": 4191,
+  "statsFile": null
+}

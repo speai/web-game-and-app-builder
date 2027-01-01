@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\whack3d\\blender\\hole.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\whack3d\\public\\assets\\models\\hole.glb",
+  "bytes": 69528,
+  "elapsedMs": 342.6,
+  "scene": "WK_hole",
+  "objectCount": 4,
+  "objectsByType": {
+    "MESH": 4
+  },
+  "meshes": [
+    {
+      "name": "HoleRim",
+      "vertices": 360,
+      "triangles": 720,
+      "materials": [
+        "HoleRim"
+      ]
+    },
+    {
+      "name": "HoleGold_grp",
+      "vertices": 360,
+      "triangles": 696,
+      "materials": [
+        "HoleGold"
+      ]
+    },
+    {
+      "name": "HolePit_grp",
+      "vertices": 120,
+      "triangles": 232,
+      "materials": [
+        "HolePit"
+      ]
+    },
+    {
+      "name": "GardenLeaf_grp",
+      "vertices": 208,
+      "triangles": 400,
+      "materials": [
+        "GardenLeaf"
+      ]
+    }
+  ],
+  "totalVertices": 1048,
+  "totalTriangles": 2048,
+  "materials": [
+    "GardenLeaf",
+    "HoleGold",
+    "HolePit",
+    "HoleRim"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

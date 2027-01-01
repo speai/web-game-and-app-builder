@@ -1,0 +1,2731 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\blender\\room-cabin.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\escape-room\\public\\assets\\models\\room-cabin.glb",
+  "bytes": 1652932,
+  "elapsedMs": 645.9,
+  "scene": "esc_room-cabin",
+  "objectCount": 335,
+  "objectsByType": {
+    "MESH": 335
+  },
+  "meshes": [
+    {
+      "name": "Shell_Floor",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinFloor"
+      ]
+    },
+    {
+      "name": "Shell_Ceiling",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Wall_Back",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWall"
+      ]
+    },
+    {
+      "name": "Wall_Left",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWall"
+      ]
+    },
+    {
+      "name": "Wall_Right",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWall"
+      ]
+    },
+    {
+      "name": "Env_Rib_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Rib_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Rib_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Rib_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Rib_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_Rib_5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Ceil_Beam_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Ceil_BeamTrim_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Ceil_Beam_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Ceil_BeamTrim_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Ceil_Beam_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Ceil_BeamTrim_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Ceil_Beam_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Ceil_BeamTrim_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Ceil_Beam_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Ceil_BeamTrim_4",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_SideRib_L_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_SideRib_L_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_SideRib_L_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_SideRib_L_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_SideRib_L_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_SideRail_L",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_SideRib_R_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_SideRib_R_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_SideRib_R_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_SideRib_R_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_SideRib_R_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_SideRail_R",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_Rivet_0_0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_0_1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_0_2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_0_3",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_0_4",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_0_5",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_0_6",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_0_7",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_0_8",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_0_9",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_0_10",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_0_11",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_0_12",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_1_0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_1_1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_1_2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_1_3",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_1_4",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_1_5",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_1_6",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_1_7",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_1_8",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_1_9",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_1_10",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_1_11",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_1_12",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_2_0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_2_1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_2_2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_2_3",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_2_4",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_2_5",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_2_6",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_2_7",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_2_8",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_2_9",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_2_10",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_2_11",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_2_12",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_3_0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_3_1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_3_2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_3_3",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_3_4",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_3_5",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_3_6",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_3_7",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_3_8",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_3_9",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_3_10",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_3_11",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_Rivet_3_12",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_BaseTrim",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_PortholeRing_0",
+      "vertices": 360,
+      "triangles": 720,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_PortholeBolt_0",
+      "vertices": 280,
+      "triangles": 560,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_0_0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_0_1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_0_2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_0_3",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_0_4",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_0_5",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_0_6",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_0_7",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeGlass_0",
+      "vertices": 64,
+      "triangles": 124,
+      "materials": [
+        "CabinGlassNight"
+      ]
+    },
+    {
+      "name": "Env_PortholeMoon_0",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "CabinMoon"
+      ]
+    },
+    {
+      "name": "Env_PortholeSea_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWater"
+      ]
+    },
+    {
+      "name": "Env_PortholeCloud_0_0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinSailCloth"
+      ]
+    },
+    {
+      "name": "Env_PortholeCloud_0_1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinSailCloth"
+      ]
+    },
+    {
+      "name": "Env_PortholeCloud_0_2",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinSailCloth"
+      ]
+    },
+    {
+      "name": "Env_PortholeBarV_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_PortholeBarH_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_PortholeRing_1",
+      "vertices": 360,
+      "triangles": 720,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_PortholeBolt_1",
+      "vertices": 280,
+      "triangles": 560,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_1_0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_1_1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_1_2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_1_3",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_1_4",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_1_5",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_1_6",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeRivet_1_7",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_PortholeGlass_1",
+      "vertices": 64,
+      "triangles": 124,
+      "materials": [
+        "CabinGlassNight"
+      ]
+    },
+    {
+      "name": "Env_PortholeMoon_1",
+      "vertices": 100,
+      "triangles": 196,
+      "materials": [
+        "CabinMoon"
+      ]
+    },
+    {
+      "name": "Env_PortholeSea_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWater"
+      ]
+    },
+    {
+      "name": "Env_PortholeCloud_1_0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinSailCloth"
+      ]
+    },
+    {
+      "name": "Env_PortholeCloud_1_1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinSailCloth"
+      ]
+    },
+    {
+      "name": "Env_PortholeCloud_1_2",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinSailCloth"
+      ]
+    },
+    {
+      "name": "Env_PortholeBarV_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_PortholeBarH_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_MapFrameTop",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_MapFrameBot",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_MapFrameL",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_MapFrameR",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_map__parchment",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinPaper"
+      ]
+    },
+    {
+      "name": "HS_map__land_0",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "CabinPaperAged"
+      ]
+    },
+    {
+      "name": "HS_map__land_1",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "CabinPaperAged"
+      ]
+    },
+    {
+      "name": "HS_map__land_2",
+      "vertices": 14,
+      "triangles": 24,
+      "materials": [
+        "CabinPaperAged"
+      ]
+    },
+    {
+      "name": "HS_map__route_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinRed"
+      ]
+    },
+    {
+      "name": "HS_map__route_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinRed"
+      ]
+    },
+    {
+      "name": "HS_map__route_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinRed"
+      ]
+    },
+    {
+      "name": "HS_map__route_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinRed"
+      ]
+    },
+    {
+      "name": "HS_map__rose",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_map__roseSpoke_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_map__roseSpoke_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_map__roseSpoke_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_map__roseSpoke_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "Env_MapPin_0",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "CabinRed"
+      ]
+    },
+    {
+      "name": "Env_MapPin_1",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "CabinRed"
+      ]
+    },
+    {
+      "name": "Env_MapPin_2",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "CabinRed"
+      ]
+    },
+    {
+      "name": "HS_map__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "CabinGlowWarm"
+      ]
+    },
+    {
+      "name": "DoorFrame_L",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "DoorFrame_R",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "DoorFrame_Top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_door__leaf",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "HS_door__panel_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_door__panel_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_door__panel_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_door__panel_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_door__ironBandTop",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "HS_door__ironBandBottom",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "HS_door__boltTop_0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_door__boltBot_0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_door__boltTop_1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_door__boltBot_1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_door__boltTop_2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_door__boltBot_2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_door__boltTop_3",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_door__boltBot_3",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_door__boltTop_4",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_door__boltBot_4",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_door__wheelHub",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_door__wheelRing",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_door__wheelSpoke_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_door__wheelTip_0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_door__wheelSpoke_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_door__wheelTip_1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_door__wheelSpoke_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_door__wheelTip_2",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_door__wheelSpoke_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_door__wheelTip_3",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_door__wheelSpoke_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_door__wheelTip_4",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_door__wheelSpoke_5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_door__wheelTip_5",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_door__portRing",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_door__portGlass",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "CabinGlassNight"
+      ]
+    },
+    {
+      "name": "HS_door__portMoon",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinMoon"
+      ]
+    },
+    {
+      "name": "HS_door__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "CabinGlowWarm"
+      ]
+    },
+    {
+      "name": "Env_AnchorShank",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_AnchorRing",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_AnchorArms",
+      "vertices": 200,
+      "triangles": 400,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_AnchorStock",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_CrankPlate",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_CrankBolt_0",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_CrankBolt_1",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_CrankBolt_2",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_CrankBolt_3",
+      "vertices": 34,
+      "triangles": 64,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_crank-slot__socket",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_crank-slot__hole",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_crank-slot__ring",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_crank-slot__slot",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_crank-slot__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "CabinGlowWarm"
+      ]
+    },
+    {
+      "name": "Env_PipeMain_0",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "CabinRust"
+      ]
+    },
+    {
+      "name": "Env_PipeMain_1",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "CabinRust"
+      ]
+    },
+    {
+      "name": "HS_valve-a__body",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "CabinRust"
+      ]
+    },
+    {
+      "name": "HS_valve-a__stem",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_valve-a__wheel",
+      "vertices": 240,
+      "triangles": 480,
+      "materials": [
+        "CabinRed"
+      ]
+    },
+    {
+      "name": "HS_valve-a__spoke_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_valve-a__spoke_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_valve-a__spoke_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_valve-a__hub",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_valve-a__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "CabinGlowTeal"
+      ]
+    },
+    {
+      "name": "HS_valve-b__body",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "CabinRust"
+      ]
+    },
+    {
+      "name": "HS_valve-b__stem",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_valve-b__wheel",
+      "vertices": 240,
+      "triangles": 480,
+      "materials": [
+        "CabinGlowTeal"
+      ]
+    },
+    {
+      "name": "HS_valve-b__spoke_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_valve-b__spoke_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_valve-b__spoke_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_valve-b__hub",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_valve-b__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "CabinGlowTeal"
+      ]
+    },
+    {
+      "name": "HS_valve-c__body",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "CabinRust"
+      ]
+    },
+    {
+      "name": "HS_valve-c__stem",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_valve-c__wheel",
+      "vertices": 240,
+      "triangles": 480,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_valve-c__spoke_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_valve-c__spoke_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_valve-c__spoke_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_valve-c__hub",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_valve-c__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "CabinGlowTeal"
+      ]
+    },
+    {
+      "name": "Table_Top",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Table_Inset",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodLight"
+      ]
+    },
+    {
+      "name": "Table_Apron",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Table_Leg_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Table_Leg_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Table_Leg_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Table_Leg_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_logbook__cover",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinRed"
+      ]
+    },
+    {
+      "name": "HS_logbook__pageL",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinPaper"
+      ]
+    },
+    {
+      "name": "HS_logbook__pageR",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinPaper"
+      ]
+    },
+    {
+      "name": "HS_logbook__lineL_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_logbook__lineR_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_logbook__lineL_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_logbook__lineR_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_logbook__lineL_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_logbook__lineR_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_logbook__lineL_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_logbook__lineR_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_logbook__ribbon",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinRed"
+      ]
+    },
+    {
+      "name": "HS_logbook__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "CabinGlowWarm"
+      ]
+    },
+    {
+      "name": "HS_compass__case",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_compass__face",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "CabinPaper"
+      ]
+    },
+    {
+      "name": "HS_compass__needleN",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinRed"
+      ]
+    },
+    {
+      "name": "HS_compass__needleS",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_compass__lid",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_compass__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "CabinGlowWarm"
+      ]
+    },
+    {
+      "name": "HS_radio__body",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_radio__panel",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "HS_radio__dial",
+      "vertices": 36,
+      "triangles": 68,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_radio__knob",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_radio__meter",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinGlowTeal"
+      ]
+    },
+    {
+      "name": "HS_radio__antenna",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "HS_radio__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "CabinGlowTeal"
+      ]
+    },
+    {
+      "name": "Env_BarrelBody",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_BarrelHoop_0",
+      "vertices": 240,
+      "triangles": 480,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_BarrelHoop_1",
+      "vertices": 240,
+      "triangles": 480,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_BarrelHoop_2",
+      "vertices": 240,
+      "triangles": 480,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "HS_barrel__take",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "HS_barrel__takeBand",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinGlowTeal"
+      ]
+    },
+    {
+      "name": "HS_barrel__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "CabinGlowWarm"
+      ]
+    },
+    {
+      "name": "Env_CrateA",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_CrateAStripe",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_CrateB",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodLight"
+      ]
+    },
+    {
+      "name": "Env_ShipWheel",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelInner",
+      "vertices": 240,
+      "triangles": 480,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelHub",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelSpoke_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelTip_0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelSpoke_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelTip_1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelSpoke_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelTip_2",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelSpoke_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelTip_3",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelSpoke_4",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelTip_4",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelSpoke_5",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelTip_5",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelSpoke_6",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelTip_6",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelSpoke_7",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_ShipWheelTip_7",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_LanternChain",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "HS_lantern__ring",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_lantern__cap",
+      "vertices": 32,
+      "triangles": 60,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_lantern__frameTop",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_lantern__frameBottom",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_lantern__post_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_lantern__post_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_lantern__post_2",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_lantern__post_3",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_lantern__glass",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinLanternGlass"
+      ]
+    },
+    {
+      "name": "HS_lantern__flame",
+      "vertices": 86,
+      "triangles": 168,
+      "materials": [
+        "CabinGlowWarm"
+      ]
+    },
+    {
+      "name": "HS_lantern__take",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_lantern__takeArm",
+      "vertices": 20,
+      "triangles": 36,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_lantern__takeBit",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinGold"
+      ]
+    },
+    {
+      "name": "HS_lantern__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "CabinGlowWarm"
+      ]
+    },
+    {
+      "name": "Env_StrongStandBase",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "Env_StrongStandStem",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_StrongStandTop",
+      "vertices": 48,
+      "triangles": 92,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_StrongStandRim",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_strongbox__body",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodDark"
+      ]
+    },
+    {
+      "name": "HS_strongbox__lid",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinRust"
+      ]
+    },
+    {
+      "name": "HS_strongbox__strap_0",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_strongbox__strap_1",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_strongbox__dialBg",
+      "vertices": 44,
+      "triangles": 84,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_strongbox__dialFace",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "CabinInk"
+      ]
+    },
+    {
+      "name": "HS_strongbox__dialKnob",
+      "vertices": 24,
+      "triangles": 44,
+      "materials": [
+        "CabinGold"
+      ]
+    },
+    {
+      "name": "HS_strongbox__latch",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "HS_strongbox__glow",
+      "vertices": 200,
+      "triangles": 396,
+      "materials": [
+        "CabinGlowWarm"
+      ]
+    },
+    {
+      "name": "Env_RopeCoil_0",
+      "vertices": 240,
+      "triangles": 480,
+      "materials": [
+        "CabinRope"
+      ]
+    },
+    {
+      "name": "Env_RopeCoil_1",
+      "vertices": 240,
+      "triangles": 480,
+      "materials": [
+        "CabinRope"
+      ]
+    },
+    {
+      "name": "Env_RopeCoil_2",
+      "vertices": 240,
+      "triangles": 480,
+      "materials": [
+        "CabinRope"
+      ]
+    },
+    {
+      "name": "Env_Sack",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinSailCloth"
+      ]
+    },
+    {
+      "name": "Env_LifeRing",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "CabinRed"
+      ]
+    },
+    {
+      "name": "Env_LifeRingBand_0",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinPaper"
+      ]
+    },
+    {
+      "name": "Env_LifeRingBand_1",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinPaper"
+      ]
+    },
+    {
+      "name": "Env_LifeRingBand_2",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinPaper"
+      ]
+    },
+    {
+      "name": "Env_LifeRingBand_3",
+      "vertices": 52,
+      "triangles": 100,
+      "materials": [
+        "CabinPaper"
+      ]
+    },
+    {
+      "name": "Env_Hatch",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinWoodMid"
+      ]
+    },
+    {
+      "name": "Env_HatchSlat_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWoodLight"
+      ]
+    },
+    {
+      "name": "Env_HatchSlat_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWoodLight"
+      ]
+    },
+    {
+      "name": "Env_HatchSlat_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWoodLight"
+      ]
+    },
+    {
+      "name": "Env_HatchSlat_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinWoodLight"
+      ]
+    },
+    {
+      "name": "Env_CeilingCloth",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "CabinSailCloth"
+      ]
+    },
+    {
+      "name": "Env_Bollard",
+      "vertices": 36,
+      "triangles": 68,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_BollardTop",
+      "vertices": 320,
+      "triangles": 640,
+      "materials": [
+        "CabinIronLight"
+      ]
+    },
+    {
+      "name": "Env_MainLampChain",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_MainLampShade",
+      "vertices": 40,
+      "triangles": 76,
+      "materials": [
+        "CabinBrass"
+      ]
+    },
+    {
+      "name": "Env_MainLampBulb",
+      "vertices": 128,
+      "triangles": 252,
+      "materials": [
+        "CabinGlowWarm"
+      ]
+    },
+    {
+      "name": "Env_MainLampBar_0",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_MainLampBar_1",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_MainLampBar_2",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinIron"
+      ]
+    },
+    {
+      "name": "Env_MainLampBar_3",
+      "vertices": 8,
+      "triangles": 12,
+      "materials": [
+        "CabinIron"
+      ]
+    }
+  ],
+  "totalVertices": 20960,
+  "totalTriangles": 40684,
+  "materials": [
+    "CabinBrass",
+    "CabinFloor",
+    "CabinGlassNight",
+    "CabinGlowTeal",
+    "CabinGlowWarm",
+    "CabinGold",
+    "CabinInk",
+    "CabinIron",
+    "CabinIronLight",
+    "CabinLanternGlass",
+    "CabinMoon",
+    "CabinPaper",
+    "CabinPaperAged",
+    "CabinRed",
+    "CabinRope",
+    "CabinRust",
+    "CabinSailCloth",
+    "CabinWall",
+    "CabinWater",
+    "CabinWoodDark",
+    "CabinWoodLight",
+    "CabinWoodMid"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

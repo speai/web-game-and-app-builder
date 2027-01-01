@@ -1,0 +1,111 @@
+{
+  "source": "assets-src/diorama/audio/synth_audio.py (numpy 合成 + ffmpeg libmp3lame 128k)",
+  "license": "CC0-1.0",
+  "sampleRate": 44100,
+  "bgm": {
+    "bgm-isle": {
+      "file": "assets/audio/bgm/bgm-isle.mp3",
+      "bytes": 384983,
+      "seconds": 24.0,
+      "rms": 0.1455,
+      "peak": 0.695
+    },
+    "bgm-dusk": {
+      "file": "assets/audio/bgm/bgm-dusk.mp3",
+      "bytes": 417166,
+      "seconds": 26.0,
+      "rms": 0.1233,
+      "peak": 0.666
+    },
+    "bgm-daily": {
+      "file": "assets/audio/bgm/bgm-daily.mp3",
+      "bytes": 384983,
+      "seconds": 24.0,
+      "rms": 0.1258,
+      "peak": 0.577
+    }
+  },
+  "sfx": {
+    "place": {
+      "file": "assets/audio/sfx/place.mp3",
+      "bytes": 15507,
+      "seconds": 0.89
+    },
+    "remove": {
+      "file": "assets/audio/sfx/remove.mp3",
+      "bytes": 15507,
+      "seconds": 0.9
+    },
+    "rotate": {
+      "file": "assets/audio/sfx/rotate.mp3",
+      "bytes": 14671,
+      "seconds": 0.86
+    },
+    "click": {
+      "file": "assets/audio/sfx/click.mp3",
+      "bytes": 2132,
+      "seconds": 0.07
+    },
+    "back": {
+      "file": "assets/audio/sfx/back.mp3",
+      "bytes": 16343,
+      "seconds": 0.95
+    },
+    "confirm": {
+      "file": "assets/audio/sfx/confirm.mp3",
+      "bytes": 15925,
+      "seconds": 0.94
+    },
+    "invalid": {
+      "file": "assets/audio/sfx/invalid.mp3",
+      "bytes": 3804,
+      "seconds": 0.17
+    },
+    "weather": {
+      "file": "assets/audio/sfx/weather.mp3",
+      "bytes": 14671,
+      "seconds": 0.85
+    },
+    "time": {
+      "file": "assets/audio/sfx/time.mp3",
+      "bytes": 15925,
+      "seconds": 0.92
+    },
+    "photo": {
+      "file": "assets/audio/sfx/photo.mp3",
+      "bytes": 2968,
+      "seconds": 0.11
+    },
+    "undo": {
+      "file": "assets/audio/sfx/undo.mp3",
+      "bytes": 15507,
+      "seconds": 0.91
+    },
+    "redo": {
+      "file": "assets/audio/sfx/redo.mp3",
+      "bytes": 15507,
+      "seconds": 0.91
+    },
+    "star": {
+      "file": "assets/audio/sfx/star.mp3",
+      "bytes": 15507,
+      "seconds": 0.91
+    },
+    "themeDone": {
+      "file": "assets/audio/sfx/themeDone.mp3",
+      "bytes": 23448,
+      "seconds": 1.39
+    },
+    "share": {
+      "file": "assets/audio/sfx/share.mp3",
+      "bytes": 15925,
+      "seconds": 0.92
+    },
+    "reset": {
+      "file": "assets/audio/sfx/reset.mp3",
+      "bytes": 16761,
+      "seconds": 0.98
+    }
+  },
+  "totalBytes": 1407240
+}

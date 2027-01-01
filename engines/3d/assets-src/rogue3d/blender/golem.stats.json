@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rogue3d\\blender\\golem.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\rogue3d\\public\\assets\\models\\golem.glb",
+  "bytes": 197188,
+  "elapsedMs": 354.6,
+  "scene": "Scene",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "golem",
+      "vertices": 1480,
+      "triangles": 2844,
+      "materials": [
+        "R_GolemGrey",
+        "R_StoneDark",
+        "R_Stone",
+        "R_GlowCyan"
+      ]
+    }
+  ],
+  "totalVertices": 1480,
+  "totalTriangles": 2844,
+  "materials": [
+    "R_GlowCyan",
+    "R_GolemGrey",
+    "R_Stone",
+    "R_StoneDark"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,1688 @@
+{
+  "schemaVersion": "1.0",
+  "generatedBy": "engines/3d/scripts/build-asset-library.mjs（npm run library:build）",
+  "source": "assets-src/library/catalog.json + assets-src/appearance/curated.json",
+  "counts": {
+    "iconSets": 20,
+    "splashPairs": 20,
+    "videos": 40,
+    "outros": 20,
+    "transitions": 20,
+    "themeTextures": 20,
+    "models": 20
+  },
+  "iconSets": [
+    {
+      "id": "3d:lane-runner:icon-512",
+      "app": "lane-runner",
+      "appTitle": "车道疾跑",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 574799
+    },
+    {
+      "id": "3d:tilt-maze:icon-512",
+      "app": "tilt-maze",
+      "appTitle": "倾斜迷宫",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 616277
+    },
+    {
+      "id": "3d:whack3d:icon-512",
+      "app": "whack3d",
+      "appTitle": "地鼠三洞",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 636873
+    },
+    {
+      "id": "3d:hoops:icon-512",
+      "app": "hoops",
+      "appTitle": "投篮机",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 628533
+    },
+    {
+      "id": "3d:hop-platform:icon-512",
+      "app": "hop-platform",
+      "appTitle": "高空跳台",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 705888
+    },
+    {
+      "id": "3d:match3-3d:icon-512",
+      "app": "match3-3d",
+      "appTitle": "宝石三消",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 604694
+    },
+    {
+      "id": "3d:sokoban3d:icon-512",
+      "app": "sokoban3d",
+      "appTitle": "立体推箱",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 726048
+    },
+    {
+      "id": "3d:diorama:icon-512",
+      "app": "diorama",
+      "appTitle": "小岛沙盘",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 700822
+    },
+    {
+      "id": "3d:cube-turn:icon-512",
+      "app": "cube-turn",
+      "appTitle": "方块转面",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 602560
+    },
+    {
+      "id": "3d:bowling:icon-512",
+      "app": "bowling",
+      "appTitle": "保龄球道",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 242499
+    },
+    {
+      "id": "3d:escape-room:icon-512",
+      "app": "escape-room",
+      "appTitle": "密室开门",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 649435
+    },
+    {
+      "id": "3d:td3d:icon-512",
+      "app": "td3d",
+      "appTitle": "立体塔防",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 728446
+    },
+    {
+      "id": "3d:pool3d:icon-512",
+      "app": "pool3d",
+      "appTitle": "台球清台",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 718755
+    },
+    {
+      "id": "3d:golf3d:icon-512",
+      "app": "golf3d",
+      "appTitle": "迷你高尔夫",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 908781
+    },
+    {
+      "id": "3d:rhythm3d:icon-512",
+      "app": "rhythm3d",
+      "appTitle": "立体音轨",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 532199
+    },
+    {
+      "id": "3d:room-decor:icon-512",
+      "app": "room-decor",
+      "appTitle": "房间装扮",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 532142
+    },
+    {
+      "id": "3d:kart-lap:icon-512",
+      "app": "kart-lap",
+      "appTitle": "迷你卡丁",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 645333
+    },
+    {
+      "id": "3d:idle-mine3d:icon-512",
+      "app": "idle-mine3d",
+      "appTitle": "放置小矿",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 706768
+    },
+    {
+      "id": "3d:hidden3d:icon-512",
+      "app": "hidden3d",
+      "appTitle": "找物房间",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 671511
+    },
+    {
+      "id": "3d:rogue3d:icon-512",
+      "app": "rogue3d",
+      "appTitle": "迷你肉鸽",
+      "preview": "icons/icon-192.png",
+      "files": {
+        "icon192": "icons/icon-192.png",
+        "icon512": "icons/icon-512.png",
+        "maskable512": "icons/icon-maskable-512.png",
+        "appleTouch": "icons/apple-touch-icon.png"
+      },
+      "bytes": 684401
+    }
+  ],
+  "splashPairs": [
+    {
+      "id": "3d:lane-runner:splash-landscape",
+      "app": "lane-runner",
+      "appTitle": "车道疾跑",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 230060
+    },
+    {
+      "id": "3d:tilt-maze:splash-landscape",
+      "app": "tilt-maze",
+      "appTitle": "倾斜迷宫",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 268010
+    },
+    {
+      "id": "3d:whack3d:splash-landscape",
+      "app": "whack3d",
+      "appTitle": "地鼠三洞",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 304638
+    },
+    {
+      "id": "3d:hoops:splash-landscape",
+      "app": "hoops",
+      "appTitle": "投篮机",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 217100
+    },
+    {
+      "id": "3d:hop-platform:splash-landscape",
+      "app": "hop-platform",
+      "appTitle": "高空跳台",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 297446
+    },
+    {
+      "id": "3d:match3-3d:splash-landscape",
+      "app": "match3-3d",
+      "appTitle": "宝石三消",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 142310
+    },
+    {
+      "id": "3d:sokoban3d:splash-landscape",
+      "app": "sokoban3d",
+      "appTitle": "立体推箱",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 137910
+    },
+    {
+      "id": "3d:diorama:splash-landscape",
+      "app": "diorama",
+      "appTitle": "小岛沙盘",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 180308
+    },
+    {
+      "id": "3d:cube-turn:splash-landscape",
+      "app": "cube-turn",
+      "appTitle": "方块转面",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 156480
+    },
+    {
+      "id": "3d:bowling:splash-landscape",
+      "app": "bowling",
+      "appTitle": "保龄球道",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 95728
+    },
+    {
+      "id": "3d:escape-room:splash-landscape",
+      "app": "escape-room",
+      "appTitle": "密室开门",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 256008
+    },
+    {
+      "id": "3d:td3d:splash-landscape",
+      "app": "td3d",
+      "appTitle": "立体塔防",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 380362
+    },
+    {
+      "id": "3d:pool3d:splash-landscape",
+      "app": "pool3d",
+      "appTitle": "台球清台",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 253918
+    },
+    {
+      "id": "3d:golf3d:splash-landscape",
+      "app": "golf3d",
+      "appTitle": "迷你高尔夫",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 422598
+    },
+    {
+      "id": "3d:rhythm3d:splash-landscape",
+      "app": "rhythm3d",
+      "appTitle": "立体音轨",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 263390
+    },
+    {
+      "id": "3d:room-decor:splash-landscape",
+      "app": "room-decor",
+      "appTitle": "房间装扮",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 202528
+    },
+    {
+      "id": "3d:kart-lap:splash-landscape",
+      "app": "kart-lap",
+      "appTitle": "迷你卡丁",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 145112
+    },
+    {
+      "id": "3d:idle-mine3d:splash-landscape",
+      "app": "idle-mine3d",
+      "appTitle": "放置小矿",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 299992
+    },
+    {
+      "id": "3d:hidden3d:splash-landscape",
+      "app": "hidden3d",
+      "appTitle": "找物房间",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 254984
+    },
+    {
+      "id": "3d:rogue3d:splash-landscape",
+      "app": "rogue3d",
+      "appTitle": "迷你肉鸽",
+      "landscape": "assets/ui/splash-landscape.webp",
+      "portrait": "assets/ui/splash-portrait.webp",
+      "bytes": 292148
+    }
+  ],
+  "videos": [
+    {
+      "id": "3d:lane-runner:intro",
+      "app": "lane-runner",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "车道疾跑",
+      "file": "assets/video/intro.mp4",
+      "bytes": 1173857,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:lane-runner:intro-master",
+      "app": "lane-runner",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "车道疾跑",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 2332969,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:tilt-maze:intro",
+      "app": "tilt-maze",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "倾斜迷宫",
+      "file": "assets/video/intro.mp4",
+      "bytes": 1242343,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:tilt-maze:intro-master",
+      "app": "tilt-maze",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "倾斜迷宫",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 1927675,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:whack3d:intro",
+      "app": "whack3d",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "地鼠三洞",
+      "file": "assets/video/intro.mp4",
+      "bytes": 1590862,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:whack3d:intro-master",
+      "app": "whack3d",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "地鼠三洞",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 3106814,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hoops:intro",
+      "app": "hoops",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "投篮机",
+      "file": "assets/video/intro.mp4",
+      "bytes": 833009,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hoops:intro-master",
+      "app": "hoops",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "投篮机",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 1874567,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hop-platform:intro",
+      "app": "hop-platform",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "高空跳台",
+      "file": "assets/video/intro.mp4",
+      "bytes": 1183847,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hop-platform:intro-master",
+      "app": "hop-platform",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "高空跳台",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 2324746,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:match3-3d:intro",
+      "app": "match3-3d",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "宝石三消",
+      "file": "assets/video/intro.mp4",
+      "bytes": 517761,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:match3-3d:intro-master",
+      "app": "match3-3d",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "宝石三消",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 1023655,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:sokoban3d:intro",
+      "app": "sokoban3d",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "立体推箱",
+      "file": "assets/video/intro.mp4",
+      "bytes": 454781,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:sokoban3d:intro-master",
+      "app": "sokoban3d",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "立体推箱",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 988417,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:diorama:intro",
+      "app": "diorama",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "小岛沙盘",
+      "file": "assets/video/intro.mp4",
+      "bytes": 548051,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:diorama:intro-master",
+      "app": "diorama",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "小岛沙盘",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 1282674,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:cube-turn:intro",
+      "app": "cube-turn",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "方块转面",
+      "file": "assets/video/intro.mp4",
+      "bytes": 705813,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:cube-turn:intro-master",
+      "app": "cube-turn",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "方块转面",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 1460913,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:bowling:intro",
+      "app": "bowling",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "保龄球道",
+      "file": "assets/video/intro.mp4",
+      "bytes": 466163,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:bowling:intro-master",
+      "app": "bowling",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "保龄球道",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 1545151,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:escape-room:intro",
+      "app": "escape-room",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "密室开门",
+      "file": "assets/video/intro.mp4",
+      "bytes": 746526,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:escape-room:intro-master",
+      "app": "escape-room",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "密室开门",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 1582568,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:td3d:intro",
+      "app": "td3d",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "立体塔防",
+      "file": "assets/video/intro.mp4",
+      "bytes": 1386962,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:td3d:intro-master",
+      "app": "td3d",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "立体塔防",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 2691759,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:pool3d:intro",
+      "app": "pool3d",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "台球清台",
+      "file": "assets/video/intro.mp4",
+      "bytes": 868748,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:pool3d:intro-master",
+      "app": "pool3d",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "台球清台",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 1820998,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:golf3d:intro",
+      "app": "golf3d",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "迷你高尔夫",
+      "file": "assets/video/intro.mp4",
+      "bytes": 1499945,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:golf3d:intro-master",
+      "app": "golf3d",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "迷你高尔夫",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 3660594,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:rhythm3d:intro",
+      "app": "rhythm3d",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "立体音轨",
+      "file": "assets/video/intro.mp4",
+      "bytes": 1413397,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:rhythm3d:intro-master",
+      "app": "rhythm3d",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "立体音轨",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 3200904,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:room-decor:intro",
+      "app": "room-decor",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "房间装扮",
+      "file": "assets/video/intro.mp4",
+      "bytes": 590921,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:room-decor:intro-master",
+      "app": "room-decor",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "房间装扮",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 1416217,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:kart-lap:intro",
+      "app": "kart-lap",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "迷你卡丁",
+      "file": "assets/video/intro.mp4",
+      "bytes": 1204491,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:kart-lap:intro-master",
+      "app": "kart-lap",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "迷你卡丁",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 2813388,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:idle-mine3d:intro",
+      "app": "idle-mine3d",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "放置小矿",
+      "file": "assets/video/intro.mp4",
+      "bytes": 1300426,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:idle-mine3d:intro-master",
+      "app": "idle-mine3d",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "放置小矿",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 2725550,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hidden3d:intro",
+      "app": "hidden3d",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "找物房间",
+      "file": "assets/video/intro.mp4",
+      "bytes": 912989,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hidden3d:intro-master",
+      "app": "hidden3d",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "找物房间",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 1461789,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:rogue3d:intro",
+      "app": "rogue3d",
+      "assetId": "intro",
+      "tier": "fast",
+      "appTitle": "迷你肉鸽",
+      "file": "assets/video/intro.mp4",
+      "bytes": 1413356,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:rogue3d:intro-master",
+      "app": "rogue3d",
+      "assetId": "intro-master",
+      "tier": "master",
+      "appTitle": "迷你肉鸽",
+      "file": "assets/video/intro-master.mp4",
+      "bytes": 2464928,
+      "license": "Apache-2.0"
+    }
+  ],
+  "outros": [
+    {
+      "id": "3d:lane-runner:outro",
+      "app": "lane-runner",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "车道疾跑",
+      "file": "assets/video/outro.mp4",
+      "bytes": 1160256,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:tilt-maze:outro",
+      "app": "tilt-maze",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "倾斜迷宫",
+      "file": "assets/video/outro.mp4",
+      "bytes": 861578,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:whack3d:outro",
+      "app": "whack3d",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "地鼠三洞",
+      "file": "assets/video/outro.mp4",
+      "bytes": 1302093,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hoops:outro",
+      "app": "hoops",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "投篮机",
+      "file": "assets/video/outro.mp4",
+      "bytes": 713191,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hop-platform:outro",
+      "app": "hop-platform",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "高空跳台",
+      "file": "assets/video/outro.mp4",
+      "bytes": 1006339,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:match3-3d:outro",
+      "app": "match3-3d",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "宝石三消",
+      "file": "assets/video/outro.mp4",
+      "bytes": 545661,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:sokoban3d:outro",
+      "app": "sokoban3d",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "立体推箱",
+      "file": "assets/video/outro.mp4",
+      "bytes": 400579,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:diorama:outro",
+      "app": "diorama",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "小岛沙盘",
+      "file": "assets/video/outro.mp4",
+      "bytes": 611304,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:cube-turn:outro",
+      "app": "cube-turn",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "方块转面",
+      "file": "assets/video/outro.mp4",
+      "bytes": 801898,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:bowling:outro",
+      "app": "bowling",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "保龄球道",
+      "file": "assets/video/outro.mp4",
+      "bytes": 620043,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:escape-room:outro",
+      "app": "escape-room",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "密室开门",
+      "file": "assets/video/outro.mp4",
+      "bytes": 610727,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:td3d:outro",
+      "app": "td3d",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "立体塔防",
+      "file": "assets/video/outro.mp4",
+      "bytes": 955073,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:pool3d:outro",
+      "app": "pool3d",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "台球清台",
+      "file": "assets/video/outro.mp4",
+      "bytes": 646885,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:golf3d:outro",
+      "app": "golf3d",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "迷你高尔夫",
+      "file": "assets/video/outro.mp4",
+      "bytes": 2138970,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:rhythm3d:outro",
+      "app": "rhythm3d",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "立体音轨",
+      "file": "assets/video/outro.mp4",
+      "bytes": 1183382,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:room-decor:outro",
+      "app": "room-decor",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "房间装扮",
+      "file": "assets/video/outro.mp4",
+      "bytes": 572423,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:kart-lap:outro",
+      "app": "kart-lap",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "迷你卡丁",
+      "file": "assets/video/outro.mp4",
+      "bytes": 769690,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:idle-mine3d:outro",
+      "app": "idle-mine3d",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "放置小矿",
+      "file": "assets/video/outro.mp4",
+      "bytes": 1479762,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hidden3d:outro",
+      "app": "hidden3d",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "找物房间",
+      "file": "assets/video/outro.mp4",
+      "bytes": 663523,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:rogue3d:outro",
+      "app": "rogue3d",
+      "assetId": "outro",
+      "tier": "outro",
+      "appTitle": "迷你肉鸽",
+      "file": "assets/video/outro.mp4",
+      "bytes": 1405686,
+      "license": "Apache-2.0"
+    }
+  ],
+  "transitions": [
+    {
+      "id": "3d:lane-runner:transition",
+      "app": "lane-runner",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "车道疾跑",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1407934,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:tilt-maze:transition",
+      "app": "tilt-maze",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "倾斜迷宫",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1669501,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:whack3d:transition",
+      "app": "whack3d",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "地鼠三洞",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1695260,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hoops:transition",
+      "app": "hoops",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "投篮机",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1784239,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hop-platform:transition",
+      "app": "hop-platform",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "高空跳台",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1518670,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:match3-3d:transition",
+      "app": "match3-3d",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "宝石三消",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1110226,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:sokoban3d:transition",
+      "app": "sokoban3d",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "立体推箱",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1091890,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:diorama:transition",
+      "app": "diorama",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "小岛沙盘",
+      "file": "assets/video/transition.mp4",
+      "bytes": 783410,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:cube-turn:transition",
+      "app": "cube-turn",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "方块转面",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1287436,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:bowling:transition",
+      "app": "bowling",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "保龄球道",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1427439,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:escape-room:transition",
+      "app": "escape-room",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "密室开门",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1732461,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:td3d:transition",
+      "app": "td3d",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "立体塔防",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1595244,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:pool3d:transition",
+      "app": "pool3d",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "台球清台",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1133141,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:golf3d:transition",
+      "app": "golf3d",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "迷你高尔夫",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1741839,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:rhythm3d:transition",
+      "app": "rhythm3d",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "立体音轨",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1842745,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:room-decor:transition",
+      "app": "room-decor",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "房间装扮",
+      "file": "assets/video/transition.mp4",
+      "bytes": 681763,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:kart-lap:transition",
+      "app": "kart-lap",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "迷你卡丁",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1652371,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:idle-mine3d:transition",
+      "app": "idle-mine3d",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "放置小矿",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1893091,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hidden3d:transition",
+      "app": "hidden3d",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "找物房间",
+      "file": "assets/video/transition.mp4",
+      "bytes": 1386332,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:rogue3d:transition",
+      "app": "rogue3d",
+      "assetId": "transition",
+      "tier": "transition",
+      "appTitle": "迷你肉鸽",
+      "file": "assets/video/transition.mp4",
+      "bytes": 2012643,
+      "license": "Apache-2.0"
+    }
+  ],
+  "themeTextures": [
+    {
+      "id": "3d:lane-runner:tex-neon-sign-a",
+      "app": "lane-runner",
+      "assetId": "tex-neon-sign-a",
+      "appTitle": "车道疾跑",
+      "label": "霓虹街招",
+      "file": "assets/textures/tex-neon-sign-a.jpg",
+      "bytes": 156932,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:tilt-maze:tex-celestial-marble",
+      "app": "tilt-maze",
+      "assetId": "tex-celestial-marble",
+      "appTitle": "倾斜迷宫",
+      "label": "星穹弹珠台",
+      "file": "assets/textures/tex-celestial-marble.jpg",
+      "bytes": 281094,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:whack3d:tex-garden-meadow",
+      "app": "whack3d",
+      "assetId": "tex-garden-meadow",
+      "appTitle": "地鼠三洞",
+      "label": "花园草地",
+      "file": "assets/textures/tex-garden-meadow.jpg",
+      "bytes": 565698,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hoops:tex-hoops-beach-boardwalk",
+      "app": "hoops",
+      "assetId": "tex-hoops-beach-boardwalk",
+      "appTitle": "投篮机",
+      "label": "海滩木栈道",
+      "file": "assets/textures/tex-hoops-beach-boardwalk.jpg",
+      "bytes": 277766,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hop-platform:tex-hop-platform-night",
+      "app": "hop-platform",
+      "assetId": "tex-hop-platform-night",
+      "appTitle": "高空跳台",
+      "label": "云夜跳台",
+      "file": "assets/textures/tex-hop-platform-night.jpg",
+      "bytes": 307862,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:match3-3d:tex-match3-3d-night",
+      "app": "match3-3d",
+      "assetId": "tex-match3-3d-night",
+      "appTitle": "宝石三消",
+      "label": "星夜甜品台",
+      "file": "assets/textures/tex-match3-3d-night.jpg",
+      "bytes": 215938,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:sokoban3d:tex-sokoban3d-wood-planks",
+      "app": "sokoban3d",
+      "assetId": "tex-sokoban3d-wood-planks",
+      "appTitle": "立体推箱",
+      "label": "木纹仓房",
+      "file": "assets/textures/tex-sokoban3d-wood-planks.jpg",
+      "bytes": 268026,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:diorama:tex-diorama-grass",
+      "app": "diorama",
+      "assetId": "tex-diorama-grass",
+      "appTitle": "小岛沙盘",
+      "label": "微缩草原",
+      "file": "assets/textures/tex-diorama-grass.jpg",
+      "bytes": 533930,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:cube-turn:tex-cube-crystal",
+      "app": "cube-turn",
+      "assetId": "tex-cube-crystal",
+      "appTitle": "方块转面",
+      "label": "晶石魔方",
+      "file": "assets/textures/tex-cube-crystal.jpg",
+      "bytes": 239475,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:bowling:tex-bowling-lane-neon",
+      "app": "bowling",
+      "assetId": "tex-bowling-lane-neon",
+      "appTitle": "保龄球道",
+      "label": "霓虹球道",
+      "file": "assets/textures/tex-bowling-lane-neon.jpg",
+      "bytes": 250715,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:escape-room:tex-escape-study-wall",
+      "app": "escape-room",
+      "assetId": "tex-escape-study-wall",
+      "appTitle": "密室开门",
+      "label": "书房胡桃墙",
+      "file": "assets/textures/tex-escape-study-wall.jpg",
+      "bytes": 334758,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:td3d:tex-td3d-lava-ground",
+      "app": "td3d",
+      "assetId": "tex-td3d-lava-ground",
+      "appTitle": "立体塔防",
+      "label": "熔岩玄武岩",
+      "file": "assets/textures/tex-td3d-lava-ground.jpg",
+      "bytes": 198158,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:pool3d:tex-pool3d-art-neon",
+      "app": "pool3d",
+      "assetId": "tex-pool3d-art-neon",
+      "appTitle": "台球清台",
+      "label": "霓虹球房挂画",
+      "file": "assets/textures/tex-pool3d-art-neon.jpg",
+      "bytes": 149930,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:golf3d:tex-golf3d-art-island",
+      "app": "golf3d",
+      "assetId": "tex-golf3d-art-island",
+      "appTitle": "迷你高尔夫",
+      "label": "海岛球道主视觉",
+      "file": "assets/textures/tex-golf3d-art-island.jpg",
+      "bytes": 283359,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:rhythm3d:tex-rhythm3d-art-neon",
+      "app": "rhythm3d",
+      "assetId": "tex-rhythm3d-art-neon",
+      "appTitle": "立体音轨",
+      "label": "霓虹舞台大屏",
+      "file": "assets/textures/tex-rhythm3d-art-neon.jpg",
+      "bytes": 185260,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:room-decor:tex-roomdecor-art-a",
+      "app": "room-decor",
+      "assetId": "tex-roomdecor-art-a",
+      "appTitle": "房间装扮",
+      "label": "麦田暖阳油画",
+      "file": "assets/textures/tex-roomdecor-art-a.jpg",
+      "bytes": 263485,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:kart-lap:tex-kartlap-sky-neon",
+      "app": "kart-lap",
+      "assetId": "tex-kartlap-sky-neon",
+      "appTitle": "迷你卡丁",
+      "label": "霓虹都市夜空",
+      "file": "assets/textures/tex-kartlap-sky-neon.jpg",
+      "bytes": 63723,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:idle-mine3d:tex-idlemine-cave-crystal",
+      "app": "idle-mine3d",
+      "assetId": "tex-idlemine-cave-crystal",
+      "appTitle": "放置小矿",
+      "label": "水晶洞窟壁画",
+      "file": "assets/textures/tex-idlemine-cave-crystal.jpg",
+      "bytes": 143739,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:hidden3d:tex-hidden-attic-mural",
+      "app": "hidden3d",
+      "assetId": "tex-hidden-attic-mural",
+      "appTitle": "找物房间",
+      "label": "魔法阁楼壁画",
+      "file": "assets/textures/tex-hidden-attic-mural.jpg",
+      "bytes": 106432,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "3d:rogue3d:tex-rogue-dungeon-mural",
+      "app": "rogue3d",
+      "assetId": "tex-rogue-dungeon-mural",
+      "appTitle": "迷你肉鸽",
+      "label": "沉眠地牢壁画",
+      "file": "assets/textures/tex-rogue-dungeon-mural.jpg",
+      "bytes": 131795,
+      "license": "Apache-2.0"
+    }
+  ],
+  "models": [
+    {
+      "id": "3d:lane-runner:char-runner",
+      "app": "lane-runner",
+      "assetId": "char-runner",
+      "appTitle": "车道疾跑",
+      "label": "疾跑机灵",
+      "file": "assets/models/char-runner.glb",
+      "preview": "assets/ui/model-char-runner.webp",
+      "bytes": 341896,
+      "previewBytes": 14552,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:tilt-maze:ball",
+      "app": "tilt-maze",
+      "assetId": "ball",
+      "appTitle": "倾斜迷宫",
+      "label": "星环弹珠",
+      "file": "assets/models/ball.glb",
+      "preview": "assets/ui/model-ball.webp",
+      "bytes": 72536,
+      "previewBytes": 11692,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:whack3d:char-mole",
+      "app": "whack3d",
+      "assetId": "char-mole",
+      "appTitle": "地鼠三洞",
+      "label": "花园小鼹",
+      "file": "assets/models/char-mole.glb",
+      "preview": "assets/ui/model-char-mole.webp",
+      "bytes": 256608,
+      "previewBytes": 6584,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:hoops:ball",
+      "app": "hoops",
+      "assetId": "ball",
+      "appTitle": "投篮机",
+      "label": "街球",
+      "file": "assets/models/ball.glb",
+      "preview": "assets/ui/model-ball.webp",
+      "bytes": 85432,
+      "previewBytes": 13992,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:hop-platform:player",
+      "app": "hop-platform",
+      "assetId": "player",
+      "appTitle": "高空跳台",
+      "label": "云跃旅人",
+      "file": "assets/models/player.glb",
+      "preview": "assets/ui/model-player.webp",
+      "bytes": 429712,
+      "previewBytes": 7518,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:match3-3d:gem-rainbow",
+      "app": "match3-3d",
+      "assetId": "gem-rainbow",
+      "appTitle": "宝石三消",
+      "label": "虹彩宝石",
+      "file": "assets/models/gem-rainbow.glb",
+      "preview": "assets/ui/model-gem-rainbow.webp",
+      "bytes": 20156,
+      "previewBytes": 10038,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:sokoban3d:hero",
+      "app": "sokoban3d",
+      "assetId": "hero",
+      "appTitle": "立体推箱",
+      "label": "仓库小卫士",
+      "file": "assets/models/hero.glb",
+      "preview": "assets/ui/model-hero.webp",
+      "bytes": 172180,
+      "previewBytes": 11218,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:diorama:windmill",
+      "app": "diorama",
+      "assetId": "windmill",
+      "appTitle": "小岛沙盘",
+      "label": "云端风车",
+      "file": "assets/models/windmill.glb",
+      "preview": "assets/ui/model-windmill.webp",
+      "bytes": 162152,
+      "previewBytes": 9464,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:cube-turn:crown",
+      "app": "cube-turn",
+      "assetId": "crown",
+      "appTitle": "方块转面",
+      "label": "黄金王冠",
+      "file": "assets/models/crown.glb",
+      "preview": "assets/ui/model-crown.webp",
+      "bytes": 35512,
+      "previewBytes": 17478,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:bowling:pin",
+      "app": "bowling",
+      "assetId": "pin",
+      "appTitle": "保龄球道",
+      "label": "经典球瓶",
+      "file": "assets/models/pin.glb",
+      "preview": "assets/ui/model-pin.webp",
+      "bytes": 31640,
+      "previewBytes": 5588,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:hidden3d:spellbook",
+      "app": "hidden3d",
+      "assetId": "spellbook",
+      "appTitle": "找物房间",
+      "label": "魔法秘典",
+      "file": "assets/models/spellbook.glb",
+      "preview": "assets/ui/model-spellbook.webp",
+      "bytes": 86160,
+      "previewBytes": 10220,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:td3d:tower-cannon",
+      "app": "td3d",
+      "assetId": "tower-cannon",
+      "appTitle": "立体塔防",
+      "label": "加农炮塔",
+      "file": "assets/models/tower-cannon.glb",
+      "preview": "assets/ui/model-tower-cannon.webp",
+      "bytes": 127988,
+      "previewBytes": 14782,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:pool3d:trophy",
+      "app": "pool3d",
+      "assetId": "trophy",
+      "appTitle": "台球清台",
+      "label": "金杯奖座",
+      "file": "assets/models/trophy.glb",
+      "preview": "assets/ui/model-trophy.webp",
+      "bytes": 59040,
+      "previewBytes": 17390,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:golf3d:trophy",
+      "app": "golf3d",
+      "assetId": "trophy",
+      "appTitle": "迷你高尔夫",
+      "label": "果岭金杯",
+      "file": "assets/models/trophy.glb",
+      "preview": "assets/ui/model-trophy.webp",
+      "bytes": 69600,
+      "previewBytes": 14370,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:rhythm3d:trophy",
+      "app": "rhythm3d",
+      "assetId": "trophy",
+      "appTitle": "立体音轨",
+      "label": "舞台金杯",
+      "file": "assets/models/trophy.glb",
+      "preview": "assets/ui/model-trophy.webp",
+      "bytes": 106084,
+      "previewBytes": 13066,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:room-decor:sofa-cozy",
+      "app": "room-decor",
+      "assetId": "sofa-cozy",
+      "appTitle": "房间装扮",
+      "label": "奶油沙发",
+      "file": "assets/models/sofa-cozy.glb",
+      "preview": "assets/ui/model-sofa-cozy.webp",
+      "bytes": 95912,
+      "previewBytes": 6920,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:kart-lap:kart",
+      "app": "kart-lap",
+      "assetId": "kart",
+      "appTitle": "迷你卡丁",
+      "label": "珊瑚卡丁车",
+      "file": "assets/models/kart.glb",
+      "preview": "assets/ui/model-kart.webp",
+      "bytes": 194236,
+      "previewBytes": 13708,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:idle-mine3d:miner",
+      "app": "idle-mine3d",
+      "assetId": "miner",
+      "appTitle": "放置小矿",
+      "label": "金矿矿工",
+      "file": "assets/models/miner.glb",
+      "preview": "assets/ui/model-miner.webp",
+      "bytes": 296388,
+      "previewBytes": 12526,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:hidden3d:owl",
+      "app": "hidden3d",
+      "assetId": "owl",
+      "appTitle": "找物房间",
+      "label": "阁楼猫头鹰",
+      "file": "assets/models/owl.glb",
+      "preview": "assets/ui/model-owl.webp",
+      "bytes": 144388,
+      "previewBytes": 8408,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "3d:rogue3d:hero",
+      "app": "rogue3d",
+      "assetId": "hero",
+      "appTitle": "迷你肉鸽",
+      "label": "地牢骑士",
+      "file": "assets/models/hero.glb",
+      "preview": "assets/ui/model-hero.webp",
+      "bytes": 246836,
+      "previewBytes": 14520,
+      "license": "CC0-1.0"
+    }
+  ]
+}

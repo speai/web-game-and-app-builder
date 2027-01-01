@@ -1,0 +1,269 @@
+{
+  "generatedAt": "2026-12-27T14:29:32.513Z",
+  "ok": true,
+  "softWarnings": 0,
+  "pending": 0,
+  "checks": [
+    {
+      "name": "JS gzip（入口 chunk 合计）",
+      "actual": 300037,
+      "soft": 1258291.2,
+      "hard": 1677721.6,
+      "status": "pass",
+      "detail": "index+three gzip=0.29 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）",
+      "unit": "bytes",
+      "display": {
+        "name": "JS gzip（入口 chunk 合计）",
+        "status": "PASS",
+        "actual": "0.29 MB",
+        "soft": "1.20 MB",
+        "hard": "1.60 MB",
+        "detail": "index+three gzip=0.29 MB；按需 KTX2 解码器另计 0.01 MB（raw 0.56 MB）"
+      }
+    },
+    {
+      "name": "首包（html+css+入口 js，gzip）",
+      "actual": 307238,
+      "soft": 2621440,
+      "hard": 3145728,
+      "status": "pass",
+      "detail": "html 1925B + css 5276B + js 300037B",
+      "unit": "bytes",
+      "display": {
+        "name": "首包（html+css+入口 js，gzip）",
+        "status": "PASS",
+        "actual": "0.29 MB",
+        "soft": "2.50 MB",
+        "hard": "3.00 MB",
+        "detail": "html 1925B + css 5276B + js 300037B"
+      }
+    },
+    {
+      "name": "GLB 模型合计",
+      "actual": 3099012,
+      "soft": 3670016,
+      "hard": 5242880,
+      "status": "pass",
+      "detail": "15 个 GLB",
+      "unit": "bytes",
+      "display": {
+        "name": "GLB 模型合计",
+        "status": "PASS",
+        "actual": "2.96 MB",
+        "soft": "3.50 MB",
+        "hard": "5.00 MB",
+        "detail": "15 个 GLB"
+      }
+    },
+    {
+      "name": "贴图合计",
+      "actual": 271608,
+      "soft": 1572864,
+      "hard": 4718592,
+      "status": "pass",
+      "detail": "3 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）",
+      "unit": "bytes",
+      "display": {
+        "name": "贴图合计",
+        "status": "PASS",
+        "actual": "0.26 MB",
+        "soft": "1.50 MB",
+        "hard": "4.50 MB",
+        "detail": "3 张贴图（基座贴图嵌入 env GLB 时按独立发布文件计一次）"
+      }
+    },
+    {
+      "name": "音频合计",
+      "actual": 584043,
+      "soft": 2097152,
+      "hard": 3145728,
+      "status": "pass",
+      "detail": "3 首 BGM + 19 个 SFX（程序化合成 mp3）",
+      "unit": "bytes",
+      "display": {
+        "name": "音频合计",
+        "status": "PASS",
+        "actual": "0.56 MB",
+        "soft": "2.00 MB",
+        "hard": "3.00 MB",
+        "detail": "3 首 BGM + 19 个 SFX（程序化合成 mp3）"
+      }
+    },
+    {
+      "name": "UI 图合计（启动屏 + 图标）",
+      "actual": 941511,
+      "soft": 1048576,
+      "hard": 1572864,
+      "status": "pass",
+      "detail": "splash ×2 + icons ×4",
+      "unit": "bytes",
+      "display": {
+        "name": "UI 图合计（启动屏 + 图标）",
+        "status": "PASS",
+        "actual": "0.90 MB",
+        "soft": "1.00 MB",
+        "hard": "1.50 MB",
+        "detail": "splash ×2 + icons ×4"
+      }
+    },
+    {
+      "name": "资产总计",
+      "actual": 4896174,
+      "soft": 10485760,
+      "hard": 12582912,
+      "status": "pass",
+      "detail": "manifest 46 项",
+      "unit": "bytes",
+      "display": {
+        "name": "资产总计",
+        "status": "PASS",
+        "actual": "4.67 MB",
+        "soft": "10.00 MB",
+        "hard": "12.00 MB",
+        "detail": "manifest 46 项"
+      }
+    },
+    {
+      "name": "PWA 套件 zip",
+      "actual": 3359127,
+      "soft": 13631488,
+      "hard": 16777216,
+      "status": "pass",
+      "detail": "examples/whack3d/whack3d-0.6.0-web.zip",
+      "unit": "bytes",
+      "display": {
+        "name": "PWA 套件 zip",
+        "status": "PASS",
+        "actual": "3.20 MB",
+        "soft": "13.00 MB",
+        "hard": "16.00 MB",
+        "detail": "examples/whack3d/whack3d-0.6.0-web.zip"
+      }
+    },
+    {
+      "name": "单文件 HTML",
+      "actual": 8186070,
+      "soft": 15728640,
+      "hard": 20971520,
+      "status": "pass",
+      "detail": "examples/whack3d/whack3d-0.6.0-single.html",
+      "unit": "bytes",
+      "display": {
+        "name": "单文件 HTML",
+        "status": "PASS",
+        "actual": "7.81 MB",
+        "soft": "15.00 MB",
+        "hard": "20.00 MB",
+        "detail": "examples/whack3d/whack3d-0.6.0-single.html"
+      }
+    },
+    {
+      "name": "draw calls 峰值",
+      "actual": 104,
+      "soft": 140,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-27-whack3d-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "draw calls 峰值",
+        "status": "PASS",
+        "actual": "104",
+        "soft": "140",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-27-whack3d-smoke.json"
+      }
+    },
+    {
+      "name": "三角面峰值",
+      "actual": 35548,
+      "soft": 320000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-27-whack3d-smoke.json",
+      "unit": "count",
+      "display": {
+        "name": "三角面峰值",
+        "status": "PASS",
+        "actual": "35,548",
+        "soft": "320,000",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-27-whack3d-smoke.json"
+      }
+    },
+    {
+      "name": "显存占用（估算）",
+      "actual": 211,
+      "soft": 256,
+      "hard": null,
+      "status": "pass",
+      "detail": "textures=76 geometries=60（粗估 2.5MB/贴图 + 0.35MB/几何）",
+      "unit": "MB-est",
+      "display": {
+        "name": "显存占用（估算）",
+        "status": "PASS",
+        "actual": "211 MB(est)",
+        "soft": "256",
+        "hard": "n/a",
+        "detail": "textures=76 geometries=60（粗估 2.5MB/贴图 + 0.35MB/几何）"
+      }
+    },
+    {
+      "name": "加载耗时（navigate → ready）",
+      "actual": 641,
+      "soft": 5000,
+      "hard": null,
+      "status": "pass",
+      "detail": "探针：docs/probes/2026-12-27-whack3d-smoke.json",
+      "unit": "ms",
+      "display": {
+        "name": "加载耗时（navigate → ready）",
+        "status": "PASS",
+        "actual": "641 ms",
+        "soft": "5000 ms",
+        "hard": "n/a",
+        "detail": "探针：docs/probes/2026-12-27-whack3d-smoke.json"
+      }
+    }
+  ],
+  "build": {
+    "entryJs": [
+      {
+        "file": "assets/index-BXGsJmd7.js",
+        "bytes": 385011,
+        "gzip": 146399
+      },
+      {
+        "file": "assets/three-BA2QVuLl.js",
+        "bytes": 610553,
+        "gzip": 152246
+      },
+      {
+        "file": "sw.js",
+        "bytes": 3215,
+        "gzip": 1392
+      }
+    ],
+    "lazyJs": [
+      {
+        "file": "assets/basis_transcoder-o4Hde_L7.js",
+        "bytes": 57529,
+        "gzip": 15169
+      }
+    ],
+    "cssBytes": 21264,
+    "cssGzip": 5276,
+    "htmlBytes": 4741,
+    "htmlGzip": 1925,
+    "distTotalBytes": 6509054,
+    "pwaZip": {
+      "file": "examples/whack3d/whack3d-0.6.0-web.zip",
+      "bytes": 3359127
+    },
+    "singleHtml": {
+      "file": "examples/whack3d/whack3d-0.6.0-single.html",
+      "bytes": 8186070
+    }
+  },
+  "probe": "docs/probes/2026-12-27-whack3d-smoke.json"
+}

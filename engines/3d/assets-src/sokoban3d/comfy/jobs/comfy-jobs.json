@@ -1,0 +1,126 @@
+{
+  "note": "sokoban3d（立体推箱）ComfyUI 出图任务清单。模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，Apache-2.0 等宽松许可，输出无使用限制（见 docs/data/model-licenses.csv approved）。",
+  "workflow": "assets-src/sokoban3d/comfy/workflows/z-image-sokoban3d.json",
+  "jobs": [
+    {
+      "id": "tex-sokoban3d-wood-planks",
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-wood-planks.png",
+      "seed": 3601,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/sokoban3d/tex-wood-planks",
+      "use": "炉火木屋 1x1 地板砖贴图（同时嵌入 floor-cabin.glb 与 bookshelf.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：蜂蜜色与浅焦糖色交替的长条橡木地板，细腻的木纹与年轮节疤，板缝深棕色清晰，表面柔和清漆光泽，正交俯视平铺，光照均匀，无方向性阴影，四边可无缝拼接，高级微缩房间 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-sokoban3d-wood-crate",
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-wood-crate.png",
+      "seed": 3602,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/sokoban3d/tex-wood-crate",
+      "use": "木箱正反面贴图（同时嵌入 crate.glb 与 crate-gold.glb）",
+      "prompt": "正方形游戏材质贴图：浅松木条横向拼接的箱板正面，每条木板有清晰木纹、圆铜钉和轻微磨损的边角，板间深色缝隙，暖色柔光，正交平面，光照均匀，高级手绘 PBR 材质，无文字。"
+    },
+    {
+      "id": "tex-sokoban3d-cabin-wall",
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-cabin-wall.png",
+      "seed": 3603,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/sokoban3d/tex-cabin-wall",
+      "use": "炉火木屋墙块贴图（嵌入 wall-cabin.glb）",
+      "prompt": "正方形游戏材质贴图：暖米色粗灰泥墙面被深棕色橡木横梁与斜撑十字框分隔，灰泥有细腻批刮纹理，木梁有木纹与铆钉，暖调复古，正交平面，光照均匀，无方向性阴影，高级微缩房间 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-sokoban3d-stone-hearth",
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-stone-hearth.png",
+      "seed": 3604,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/sokoban3d/tex-stone-hearth",
+      "use": "壁炉石砌面贴图（嵌入 fireplace.glb）",
+      "prompt": "正方形游戏材质贴图：暖灰色与浅褐色不规则石块砌成的壁炉墙面，石块带圆润倒角与粗粝质感，深色灰缝，带一点烟熏暖色，正交平面，光照均匀，高级 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-sokoban3d-stone-cobble",
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-stone-cobble.png",
+      "seed": 3605,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/sokoban3d/tex-stone-cobble",
+      "use": "苔石庭院 1x1 地板砖贴图（同时嵌入 floor-garden.glb 与 fountain.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：大小不一的暖灰色青石板拼铺地面，石板缝里长着鲜嫩青苔与三叶草小芽，石板表面有细腻颗粒与轻微高光，正交俯视平铺，光照均匀，四边可无缝拼接，高级微缩庭院 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-sokoban3d-hedge-leaf",
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-hedge-leaf.png",
+      "seed": 3606,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/sokoban3d/tex-hedge-leaf",
+      "use": "苔石庭院树篱墙块贴图（嵌入 wall-garden.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：修剪整齐的深绿黄杨树篱叶片表面，密实的椭圆小叶片层层叠叠，顶端嫩芽偏黄绿，底部深绿阴影，柔和自然光，正交平面，四边可无缝拼接，高级 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-sokoban3d-ice-slab",
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-ice-slab.png",
+      "seed": 3607,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/sokoban3d/tex-ice-slab",
+      "use": "极光冰屋 1x1 地板砖贴图（嵌入 floor-ice.glb）",
+      "prompt": "正方形无缝平铺游戏材质贴图：浅冰蓝色半透明冰块拼成的地板，内部有细腻冰裂纹与白色霜花气泡，边缘泛白光，清澈通透，正交俯视平铺，光照均匀，四边可无缝拼接，高级极地 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-sokoban3d-ice-block",
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-ice-block.png",
+      "seed": 3608,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/sokoban3d/tex-ice-block",
+      "use": "极光冰屋冰砖墙块贴图（嵌入 wall-ice.glb）",
+      "prompt": "正方形游戏材质贴图：蓝白色积雪覆盖的冰砖层层砌起，砖块半透明带霜纹与淡青色寒气，砖缝有白色冰霜，冷调清透，正交平面，光照均匀，高级极地 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "tex-sokoban3d-rug-weave",
+      "out": "apps/sokoban3d/public/assets/textures/tex-sokoban3d-rug-weave.png",
+      "seed": 3609,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/sokoban3d/tex-rug-weave",
+      "use": "炉火木屋编织地毯贴图（嵌入 rug.glb）",
+      "prompt": "正方形游戏材质贴图：暖红、琥珀金与奶油白的北欧风几何编织地毯纹样，粗麻编织纹理清晰，菱形与条纹对称图案，边缘流苏收边，正交俯视，光照均匀，高级 3D 游戏材质，无文字。"
+    },
+    {
+      "id": "icon-master",
+      "out": "assets-src/sokoban3d/comfy/selected/icon-master.png",
+      "seed": 3611,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/sokoban3d/icon-master",
+      "use": "应用图标母版（process_comfy.py 派生 4 个尺寸）",
+      "prompt": "手机游戏应用图标，居中构图：一只圆润可爱的奶白木头发条机器人，戴青绿针织帽、系橘色围巾、两只发光的青色圆眼，正把一只带金色包角的木箱推上一块发光的金色圆形目标垫，脚下是暖木地板，背景是温暖的炉火木屋微缩房间，柔和暖光与金色光粒，圆润 3D 皮克斯风格渲染，干净无文字，高级 3D 休闲解谜游戏图标，纯白外底尽量少。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "assets-src/sokoban3d/comfy/selected/splash-portrait.png",
+      "seed": 3621,
+      "width": 768,
+      "height": 1664,
+      "prefix": "games3d/sokoban3d/splash-portrait",
+      "use": "竖屏启动屏（导出 WebP 1170×2532）",
+      "prompt": "竖版手机游戏启动屏插画：可爱 3D 皮克斯风格的微缩房间剖面，画面下方是暖光橡木地板房间，奶白木头发条机器人「小推」戴青绿针织帽与橘色围巾，推着一只带金色包角的木箱走向发光的金色圆形目标垫，房间角落有石砌壁炉和提灯，画面上方留出大片干净的深棕到暖橙渐变柔光空间，无文字，高级 3D 休闲解谜游戏启动页，竖构图。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "assets-src/sokoban3d/comfy/selected/splash-landscape.png",
+      "seed": 3622,
+      "width": 1664,
+      "height": 768,
+      "prefix": "games3d/sokoban3d/splash-landscape",
+      "use": "横屏启动屏（导出 WebP 2532×1170）",
+      "prompt": "横版手机游戏启动屏插画：可爱 3D 皮克斯风格的微缩房间剖面，画面中央偏下是暖光橡木地板房间，奶白木头发条机器人「小推」戴青绿针织帽与橘色围巾，推着一只带金色包角的木箱走向发光的金色圆形目标垫，房间角落有石砌壁炉和提灯，左右两侧留出干净的深棕到暖橙渐变柔光空间，无文字，高级 3D 休闲解谜游戏启动页，横构图。"
+    }
+  ]
+}

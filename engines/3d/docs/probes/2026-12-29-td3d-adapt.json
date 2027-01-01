@@ -1,0 +1,383 @@
+{
+  "suite": "td3d-adapt",
+  "generatedAt": "2026-12-29T12:56:09.114Z",
+  "appVersion": "0.20.0",
+  "viewports": 23,
+  "passed": 62,
+  "total": 62,
+  "ok": true,
+  "checks": [
+    {
+      "group": "appfeel",
+      "name": "viewport 元信息：viewport-fit=cover + 禁止缩放 + 状态栏主题色",
+      "ok": true,
+      "detail": "viewport=width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    },
+    {
+      "group": "appfeel",
+      "name": "Web App Manifest：self-check ok / standalone / 自有图标与启动配置",
+      "ok": true,
+      "detail": "{\"name\":\"立体塔防 · Tower Defense 3D\",\"short\":\"立体塔防\",\"display\":\"standalone\",\"orientation\":\"any\",\"start\":\"./\",\"scope\":\"./\",\"icons\":4,\"theme\":\"#07161f\",\"bg\":\"#07161f\"}"
+    },
+    {
+      "group": "appfeel",
+      "name": "原生 App 观感地基：position:fixed 根容器 / 不可滚动溢出 / 不可选中 / iOS standalone",
+      "ok": true,
+      "detail": "{\"fixed\":true,\"touchAction\":\"none\",\"apple\":\"yes\"}"
+    },
+    {
+      "group": "appfeel",
+      "name": "零外链脚本/样式（全量本地资源，离线可安装）",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "group": "appfeel",
+      "name": "prefers-reduced-motion：系统开启时场景与动效读到 reduced=true，恢复后回到 false",
+      "ok": true,
+      "detail": "{\"rmOn\":true,\"rmOff\":false}"
+    },
+    {
+      "group": "appfeel",
+      "name": "弹层触控目标：设置弹层所有可点按钮 ≥44px",
+      "ok": true,
+      "detail": "btns=9 small=[]"
+    },
+    {
+      "group": "appfeel",
+      "name": "Android 返回键（popstate）在游玩中呼出暂停而非退出应用",
+      "ok": true,
+      "detail": "paused=true"
+    },
+    {
+      "group": "appfeel",
+      "name": "切后台（visibilitychange hidden）自动暂停对局",
+      "ok": true,
+      "detail": "paused=true"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-se-320x568] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=320x568 vp=320x568 cards=288x56,288x56,288x56 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-se-320x568] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=8,104,304,366 speed={\"x\":215,\"y\":8,\"w\":46,\"h\":44,\"r\":261,\"b\":52} pause={\"x\":266,\"y\":8,\"w\":46,\"h\":44,\"r\":312,\"b\":52} send={\"x\":151,\"y\":59,\"w\":87,\"h\":44,\"r\":237,\"b\":103} shop={\"x\":8,\"y\":482,\"w\":304,\"h\":78,\"r\":312,\"b\":560} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[android-360x640] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=360x640 vp=360x640 cards=328x56,328x56,328x56 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[android-360x640] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=8,104,344,438 speed={\"x\":255,\"y\":8,\"w\":46,\"h\":44,\"r\":301,\"b\":52} pause={\"x\":306,\"y\":8,\"w\":46,\"h\":44,\"r\":352,\"b\":52} send={\"x\":171,\"y\":59,\"w\":87,\"h\":44,\"r\":257,\"b\":103} shop={\"x\":8,\"y\":554,\"w\":344,\"h\":78,\"r\":352,\"b\":632} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-15-390x844] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=390x844 vp=390x844 cards=358x62,358x62,358x62 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-15-390x844] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=8,104,374,642 speed={\"x\":285,\"y\":8,\"w\":46,\"h\":44,\"r\":331,\"b\":52} pause={\"x\":336,\"y\":8,\"w\":46,\"h\":44,\"r\":382,\"b\":52} send={\"x\":186,\"y\":59,\"w\":87,\"h\":44,\"r\":272,\"b\":103} shop={\"x\":8,\"y\":754,\"w\":374,\"h\":82,\"r\":382,\"b\":836} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[promax-430x932] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=430x932 vp=430x932 cards=398x62,398x62,398x62 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[promax-430x932] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=8,104,414,730 speed={\"x\":325,\"y\":8,\"w\":46,\"h\":44,\"r\":371,\"b\":52} pause={\"x\":376,\"y\":8,\"w\":46,\"h\":44,\"r\":422,\"b\":52} send={\"x\":206,\"y\":59,\"w\":87,\"h\":44,\"r\":292,\"b\":103} shop={\"x\":8,\"y\":842,\"w\":414,\"h\":82,\"r\":422,\"b\":924} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-cover-344x882] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=344x882 vp=344x882 cards=312x62,312x62,312x62 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-cover-344x882] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=8,104,328,680 speed={\"x\":239,\"y\":8,\"w\":46,\"h\":44,\"r\":285,\"b\":52} pause={\"x\":290,\"y\":8,\"w\":46,\"h\":44,\"r\":336,\"b\":52} send={\"x\":163,\"y\":59,\"w\":87,\"h\":44,\"r\":249,\"b\":103} shop={\"x\":8,\"y\":796,\"w\":328,\"h\":78,\"r\":336,\"b\":874} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-inner-673x841] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=673x841 vp=673x841 cards=440x62,440x62,440x62 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-inner-673x841] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=8,104,657,639 speed={\"x\":568,\"y\":8,\"w\":46,\"h\":44,\"r\":614,\"b\":52} pause={\"x\":619,\"y\":8,\"w\":46,\"h\":44,\"r\":665,\"b\":52} send={\"x\":327,\"y\":59,\"w\":87,\"h\":44,\"r\":414,\"b\":103} shop={\"x\":77,\"y\":751,\"w\":520,\"h\":82,\"r\":597,\"b\":833} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-inner-841x673-land] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=841x673 vp=841x673 cards=440x62,440x62,440x62 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-inner-841x673-land] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=6,54,741,611 speed={\"x\":736,\"y\":8,\"w\":46,\"h\":44,\"r\":782,\"b\":52} pause={\"x\":787,\"y\":8,\"w\":46,\"h\":44,\"r\":833,\"b\":52} send={\"x\":411,\"y\":59,\"w\":87,\"h\":44,\"r\":498,\"b\":103} shop={\"x\":161,\"y\":583,\"w\":520,\"h\":82,\"r\":681,\"b\":665} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[phone-land-844x390] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=844x390 vp=844x390 cards=383x50,383x50,383x50 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[phone-land-844x390] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=6,54,744,328 speed={\"x\":158,\"y\":8,\"w\":46,\"h\":44,\"r\":204,\"b\":52} pause={\"x\":209,\"y\":8,\"w\":46,\"h\":44,\"r\":255,\"b\":52} send={\"x\":648,\"y\":9,\"w\":87,\"h\":44,\"r\":735,\"b\":53} shop={\"x\":756,\"y\":42,\"w\":82,\"h\":306,\"r\":838,\"b\":348} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[legacy-land-480x320] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=480x320 vp=480x320 cards=233x50,233x50,233x50 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[legacy-land-480x320] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=6,54,380,258 speed={\"x\":158,\"y\":8,\"w\":46,\"h\":44,\"r\":204,\"b\":52} pause={\"x\":209,\"y\":8,\"w\":46,\"h\":44,\"r\":255,\"b\":52} send={\"x\":299,\"y\":9,\"w\":87,\"h\":44,\"r\":386,\"b\":53} shop={\"x\":392,\"y\":7,\"w\":82,\"h\":306,\"r\":474,\"b\":313} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-se-land-568x320] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=568x320 vp=568x320 cards=280x50,280x50,280x50 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-se-land-568x320] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=6,54,468,258 speed={\"x\":158,\"y\":8,\"w\":46,\"h\":44,\"r\":204,\"b\":52} pause={\"x\":209,\"y\":8,\"w\":46,\"h\":44,\"r\":255,\"b\":52} send={\"x\":372,\"y\":9,\"w\":87,\"h\":44,\"r\":459,\"b\":53} shop={\"x\":480,\"y\":7,\"w\":82,\"h\":306,\"r\":562,\"b\":313} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-8-land-667x375] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=667x375 vp=667x375 cards=333x50,333x50,333x50 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-8-land-667x375] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=6,54,567,313 speed={\"x\":158,\"y\":8,\"w\":46,\"h\":44,\"r\":204,\"b\":52} pause={\"x\":209,\"y\":8,\"w\":46,\"h\":44,\"r\":255,\"b\":52} send={\"x\":471,\"y\":9,\"w\":87,\"h\":44,\"r\":558,\"b\":53} shop={\"x\":579,\"y\":35,\"w\":82,\"h\":306,\"r\":661,\"b\":341} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-x-land-812x375] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=812x375 vp=812x375 cards=383x50,383x50,383x50 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-x-land-812x375] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=6,54,712,313 speed={\"x\":158,\"y\":8,\"w\":46,\"h\":44,\"r\":204,\"b\":52} pause={\"x\":209,\"y\":8,\"w\":46,\"h\":44,\"r\":255,\"b\":52} send={\"x\":616,\"y\":9,\"w\":87,\"h\":44,\"r\":703,\"b\":53} shop={\"x\":724,\"y\":35,\"w\":82,\"h\":306,\"r\":806,\"b\":341} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[promax-land-932x430] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=932x430 vp=932x430 cards=383x50,383x50,383x50 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[promax-land-932x430] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=6,54,832,368 speed={\"x\":158,\"y\":8,\"w\":46,\"h\":44,\"r\":204,\"b\":52} pause={\"x\":209,\"y\":8,\"w\":46,\"h\":44,\"r\":255,\"b\":52} send={\"x\":736,\"y\":9,\"w\":87,\"h\":44,\"r\":823,\"b\":53} shop={\"x\":844,\"y\":62,\"w\":82,\"h\":306,\"r\":926,\"b\":368} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-cover-land-882x344] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=882x344 vp=882x344 cards=383x50,383x50,383x50 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-cover-land-882x344] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=6,54,782,282 speed={\"x\":158,\"y\":8,\"w\":46,\"h\":44,\"r\":204,\"b\":52} pause={\"x\":209,\"y\":8,\"w\":46,\"h\":44,\"r\":255,\"b\":52} send={\"x\":686,\"y\":9,\"w\":87,\"h\":44,\"r\":773,\"b\":53} shop={\"x\":794,\"y\":19,\"w\":82,\"h\":306,\"r\":876,\"b\":325} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-mini-744x1133] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=744x1133 vp=744x1133 cards=440x62,440x62,440x62 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-mini-744x1133] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=8,104,728,931 speed={\"x\":639,\"y\":8,\"w\":46,\"h\":44,\"r\":685,\"b\":52} pause={\"x\":690,\"y\":8,\"w\":46,\"h\":44,\"r\":736,\"b\":52} send={\"x\":363,\"y\":59,\"w\":87,\"h\":44,\"r\":449,\"b\":103} shop={\"x\":112,\"y\":1043,\"w\":520,\"h\":82,\"r\":632,\"b\":1125} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-mini-land-1133x744] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=1133x744 vp=1133x744 cards=440x62,440x62,440x62 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-mini-land-1133x744] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=6,54,1033,682 speed={\"x\":1028,\"y\":8,\"w\":46,\"h\":44,\"r\":1074,\"b\":52} pause={\"x\":1079,\"y\":8,\"w\":46,\"h\":44,\"r\":1125,\"b\":52} send={\"x\":557,\"y\":59,\"w\":87,\"h\":44,\"r\":644,\"b\":103} shop={\"x\":307,\"y\":654,\"w\":520,\"h\":82,\"r\":827,\"b\":736} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-768x1024] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=768x1024 vp=768x1024 cards=440x62,440x62,440x62 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-768x1024] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=8,104,752,822 speed={\"x\":663,\"y\":8,\"w\":46,\"h\":44,\"r\":709,\"b\":52} pause={\"x\":714,\"y\":8,\"w\":46,\"h\":44,\"r\":760,\"b\":52} send={\"x\":375,\"y\":59,\"w\":87,\"h\":44,\"r\":461,\"b\":103} shop={\"x\":124,\"y\":934,\"w\":520,\"h\":82,\"r\":644,\"b\":1016} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-1024x768-land] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=1024x768 vp=1024x768 cards=440x62,440x62,440x62 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-1024x768-land] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=6,54,924,706 speed={\"x\":919,\"y\":8,\"w\":46,\"h\":44,\"r\":965,\"b\":52} pause={\"x\":970,\"y\":8,\"w\":46,\"h\":44,\"r\":1016,\"b\":52} send={\"x\":503,\"y\":59,\"w\":87,\"h\":44,\"r\":589,\"b\":103} shop={\"x\":252,\"y\":678,\"w\":520,\"h\":82,\"r\":772,\"b\":760} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-820x1180] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=820x1180 vp=820x1180 cards=440x62,440x62,440x62 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-820x1180] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=8,104,804,978 speed={\"x\":715,\"y\":8,\"w\":46,\"h\":44,\"r\":761,\"b\":52} pause={\"x\":766,\"y\":8,\"w\":46,\"h\":44,\"r\":812,\"b\":52} send={\"x\":401,\"y\":59,\"w\":87,\"h\":44,\"r\":487,\"b\":103} shop={\"x\":150,\"y\":1090,\"w\":520,\"h\":82,\"r\":670,\"b\":1172} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-1180x820-land] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=1180x820 vp=1180x820 cards=440x62,440x62,440x62 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-1180x820-land] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=6,54,1080,758 speed={\"x\":1075,\"y\":8,\"w\":46,\"h\":44,\"r\":1121,\"b\":52} pause={\"x\":1126,\"y\":8,\"w\":46,\"h\":44,\"r\":1172,\"b\":52} send={\"x\":581,\"y\":59,\"w\":87,\"h\":44,\"r\":667,\"b\":103} shop={\"x\":330,\"y\":730,\"w\":520,\"h\":82,\"r\":850,\"b\":812} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro11-834x1194] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=834x1194 vp=834x1194 cards=440x62,440x62,440x62 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro11-834x1194] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=8,104,818,992 speed={\"x\":729,\"y\":8,\"w\":46,\"h\":44,\"r\":775,\"b\":52} pause={\"x\":780,\"y\":8,\"w\":46,\"h\":44,\"r\":826,\"b\":52} send={\"x\":408,\"y\":59,\"w\":87,\"h\":44,\"r\":494,\"b\":103} shop={\"x\":157,\"y\":1104,\"w\":520,\"h\":82,\"r\":677,\"b\":1186} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro129-1024x1366] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=1024x1366 vp=1024x1366 cards=440x62,440x62,440x62 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro129-1024x1366] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=8,104,1008,1164 speed={\"x\":919,\"y\":8,\"w\":46,\"h\":44,\"r\":965,\"b\":52} pause={\"x\":970,\"y\":8,\"w\":46,\"h\":44,\"r\":1016,\"b\":52} send={\"x\":503,\"y\":59,\"w\":87,\"h\":44,\"r\":589,\"b\":103} shop={\"x\":252,\"y\":1276,\"w\":520,\"h\":82,\"r\":772,\"b\":1358} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro129-land-1366x1024] 主菜单：不溢出 / 满屏画布 / 取景 ok / 三主题三模式卡均可见且 ≥44px / 零报错",
+      "ok": true,
+      "detail": "scroll=1366x1024 vp=1366x1024 cards=440x62,440x62,440x62 chips=90x44,90x44,90x44 foot=4 offs=0 small=0 vfit=ok err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro129-land-1366x1024] 游玩：HUD / 波次条 / 5 塔商店全部可见不重叠且 ≥44px / 取景 ok / 零报错",
+      "ok": true,
+      "detail": "vfit=ok vframe=6,54,1266,962 speed={\"x\":1261,\"y\":8,\"w\":46,\"h\":44,\"r\":1307,\"b\":52} pause={\"x\":1312,\"y\":8,\"w\":46,\"h\":44,\"r\":1358,\"b\":52} send={\"x\":674,\"y\":59,\"w\":87,\"h\":44,\"r\":760,\"b\":103} shop={\"x\":423,\"y\":934,\"w\":520,\"h\":82,\"r\":943,\"b\":1016} overlaps=0 offs=0 leaves=8 calls=57 err=0"
+    },
+    {
+      "group": "probes",
+      "name": "ultra 档：SSAO + Bloom + SMAA 后处理生效，DPR=2，画布像素与 CSS 尺寸 2× 匹配",
+      "ok": true,
+      "detail": "{\"quality\":\"ultra\",\"dpr\":2,\"cw\":780,\"ch\":1688,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true}}"
+    },
+    {
+      "group": "probes",
+      "name": "渲染预算：draw calls ≤ 260 / 三角面 > 20k / 贴图 ≥ 25 / 12 张主题贴图（3 主题 × 基色+法线）已绑定",
+      "ok": true,
+      "detail": "calls=57 tris=24095 tex=27 bound=12"
+    },
+    {
+      "group": "probes",
+      "name": "取景体检 ok：vfit=ok / 浮岛 fitOk / 静景合批 > 0 / 路径格就位",
+      "ok": true,
+      "detail": "vframe=8,104,374,642 fit=true merged=17 pads=0 pathTiles=21"
+    },
+    {
+      "group": "probes",
+      "name": "WebGL 上下文丢失：事件被接管并自动暂停对局",
+      "ok": true,
+      "detail": "prevented=true phase=paused"
+    },
+    {
+      "group": "safe",
+      "name": "[safe-notch-390x844] 安全区 47/0/34/0：3D 安全框内缩在安全区内且取景 ok / HUD 与商店避开刘海与底部横条",
+      "ok": true,
+      "detail": "vframe=8,151,374,561 vfit=ok speed={\"x\":285,\"y\":55,\"w\":46,\"h\":44,\"r\":331,\"b\":99} send={\"x\":186,\"y\":106,\"w\":87,\"h\":44,\"r\":272,\"b\":150} shop={\"x\":8,\"y\":720,\"w\":374,\"h\":82,\"r\":382,\"b\":802}"
+    },
+    {
+      "group": "safe",
+      "name": "[safe-notch-844x390-land] 安全区 0/47/21/47：3D 安全框内缩在安全区内且取景 ok / HUD 与商店避开刘海与底部横条",
+      "ok": true,
+      "detail": "vframe=53,54,650,307 vfit=ok speed={\"x\":205,\"y\":8,\"w\":46,\"h\":44,\"r\":251,\"b\":52} send={\"x\":601,\"y\":9,\"w\":87,\"h\":44,\"r\":688,\"b\":53} shop={\"x\":709,\"y\":42,\"w\":82,\"h\":306,\"r\":791,\"b\":348}"
+    },
+    {
+      "group": "safe",
+      "name": "[safe-ipad-820x1180] 安全区 24/0/20/0：3D 安全框内缩在安全区内且取景 ok / HUD 与商店避开刘海与底部横条",
+      "ok": true,
+      "detail": "vframe=8,128,804,934 vfit=ok speed={\"x\":715,\"y\":32,\"w\":46,\"h\":44,\"r\":761,\"b\":76} send={\"x\":401,\"y\":83,\"w\":87,\"h\":44,\"r\":487,\"b\":127} shop={\"x\":150,\"y\":1070,\"w\":520,\"h\":82,\"r\":670,\"b\":1152}"
+    },
+    {
+      "group": "runtime",
+      "name": "全程零未捕获异常 / 零 console error / 零 HTTP 错误 / 零应用错误",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"logErrors\":[],\"http\":[]}"
+    }
+  ]
+}

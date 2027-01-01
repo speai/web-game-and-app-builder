@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": true,
+  "inBlend": null,
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\docs\\probes\\2026-12-27-blender-probe.glb",
+  "bytes": 53056,
+  "elapsedMs": 468.2,
+  "scene": "ProbeScene",
+  "objectCount": 3,
+  "objectsByType": {
+    "MESH": 3
+  },
+  "meshes": [
+    {
+      "name": "ProbeFloor",
+      "vertices": 4,
+      "triangles": 2,
+      "materials": [
+        "ProbeFloorMat"
+      ]
+    },
+    {
+      "name": "ProbeCrate",
+      "vertices": 96,
+      "triangles": 188,
+      "materials": [
+        "ProbeCrateMat"
+      ]
+    },
+    {
+      "name": "ProbeRing",
+      "vertices": 768,
+      "triangles": 1536,
+      "materials": [
+        "ProbeRingMat"
+      ]
+    }
+  ],
+  "totalVertices": 868,
+  "totalTriangles": 1726,
+  "materials": [
+    "ProbeCrateMat",
+    "ProbeFloorMat",
+    "ProbeRingMat"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\blender\\chapel.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\models\\chapel.glb",
+  "bytes": 203052,
+  "elapsedMs": 348.1,
+  "scene": "dio_chapel",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "ChapelMesh",
+      "vertices": 1556,
+      "triangles": 2988,
+      "materials": [
+        "Plaster",
+        "RoofTiles",
+        "StoneDark",
+        "TrimWhite",
+        "NavyDark",
+        "Brass",
+        "WoodDark",
+        "GlassSoft",
+        "GlassWarm"
+      ]
+    }
+  ],
+  "totalVertices": 1556,
+  "totalTriangles": 2988,
+  "materials": [
+    "Brass",
+    "GlassSoft",
+    "GlassWarm",
+    "NavyDark",
+    "Plaster",
+    "RoofTiles",
+    "StoneDark",
+    "TrimWhite",
+    "WoodDark"
+  ],
+  "images": [
+    "tex-diorama-plaster-normal.jpg",
+    "tex-diorama-plaster.jpg",
+    "tex-diorama-roof-normal.jpg",
+    "tex-diorama-roof.jpg",
+    "tex-diorama-stone-normal.jpg",
+    "tex-diorama-stone.jpg",
+    "tex-diorama-wood-normal.jpg",
+    "tex-diorama-wood.jpg"
+  ],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

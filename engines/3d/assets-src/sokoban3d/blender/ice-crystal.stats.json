@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\sokoban3d\\blender\\ice-crystal.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\sokoban3d\\public\\assets\\models\\ice-crystal.glb",
+  "bytes": 13704,
+  "elapsedMs": 338.2,
+  "scene": "s3_ice-crystal",
+  "objectCount": 1,
+  "objectsByType": {
+    "MESH": 1
+  },
+  "meshes": [
+    {
+      "name": "IceCrystalMesh",
+      "vertices": 108,
+      "triangles": 180,
+      "materials": [
+        "CrystalRock",
+        "CrystalIce",
+        "CrystalIceSoft"
+      ]
+    }
+  ],
+  "totalVertices": 108,
+  "totalTriangles": 180,
+  "materials": [
+    "CrystalIce",
+    "CrystalIceSoft",
+    "CrystalRock"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

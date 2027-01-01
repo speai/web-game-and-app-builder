@@ -1,0 +1,66 @@
+{
+  "note": "tilt-maze ComfyUI 出图任务清单。所有任务共用 z-image-tilt-maze.json（模型：z_image_turbo_int8_convrot + qwen_3_4b + ae，全部在 docs/data/model-licenses.csv 中 approved：Apache-2.0，输出无使用限制）。",
+  "workflow": "assets-src/tilt-maze/comfy/workflows/z-image-tilt-maze.json",
+  "jobs": [
+    {
+      "id": "tex-garden-stone",
+      "out": "apps/tilt-maze/public/assets/textures/tex-garden-stone.png",
+      "seed": 2201,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/tilt-maze/tex-garden-stone",
+      "use": "env-garden 苔石基座贴图（同时嵌入 env-garden.glb）",
+      "prompt": "正方形无缝平铺材质贴图：温润的浅苔绿色抛光玉石地面，细密的天然石纹与柔和的金色细脉，表面带细微的露珠光泽，漫射光均匀，平面正交俯视，无阴影方向，无接缝，高清材质球贴图质感，无文字。"
+    },
+    {
+      "id": "tex-machine-brass",
+      "out": "apps/tilt-maze/public/assets/textures/tex-machine-brass.png",
+      "seed": 2202,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/tilt-maze/tex-machine-brass",
+      "use": "env-machine 黄铜铭牌贴图（同时嵌入 env-machine.glb）",
+      "prompt": "正方形无缝平铺材质贴图：抛光黄铜金属面板，细腻的拉丝纹路与同心圆车削刻痕，暖金色高光，铆钉孔点缀在四角，工业精密仪器质感，平面正交俯视，光照均匀，无接缝，无文字。"
+    },
+    {
+      "id": "tex-celestial-marble",
+      "out": "apps/tilt-maze/public/assets/textures/tex-celestial-marble.png",
+      "seed": 2203,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/tilt-maze/tex-celestial-marble",
+      "use": "env-celestial 星象仪基座贴图（同时嵌入 env-celestial.glb）",
+      "prompt": "正方形无缝平铺材质贴图：深邃午夜蓝的抛光星空大理石，内部有细密的金色裂纹脉络与点点星尘微光，像被抛光的宇宙水晶石板，平面正交俯视，光照均匀，无接缝，高级奢华材质，无文字。"
+    },
+    {
+      "id": "icon-master",
+      "out": "assets-src/tilt-maze/comfy/selected/icon-master.png",
+      "seed": 2211,
+      "width": 1024,
+      "height": 1024,
+      "prefix": "games3d/tilt-maze/icon-master",
+      "use": "应用图标母版（再由 PIL 派生 512 / 192 / maskable / apple-touch）",
+      "prompt": "手机游戏应用图标设计：深墨绿色圆角方形底，中央是一颗悬浮在倾斜棋盘迷宫上方的抛光翡翠色玻璃弹珠，弹珠带金色环带与高光反射，下方是立体的石质迷宫方块与一颗发光的金色星星，暖金色轮廓光，柔和的雾光，强烈的中心构图，扁平与微立体结合的高级图标质感，干净、醒目、高对比，无文字。"
+    },
+    {
+      "id": "splash-portrait",
+      "out": "assets-src/tilt-maze/comfy/selected/splash-portrait.png",
+      "seed": 2221,
+      "width": 768,
+      "height": 1664,
+      "prefix": "games3d/tilt-maze/splash-portrait",
+      "use": "启动屏主视觉（竖屏，转 WebP 1170×2532）",
+      "prompt": "竖屏手机游戏主视觉插画：一座悬浮在暮色云海之上的立体倾斜迷宫，由温润的苔绿色玉石方砖、金色镶边与发光的星星组成，迷宫在画面中下方，一条蜿蜒路径通向发光的金色拱门终点；画面中央一颗抛光翡翠色玻璃弹珠带着金色尾迹沿着迷宫滚动；四周是薄雾、发光的萤火、远处悬浮的星象环与暖金色落日余晖，天空从墨绿渐变到琥珀金，上方留出大面积干净天空；电影级游戏主视觉，高细节，通透，无文字。"
+    },
+    {
+      "id": "splash-landscape",
+      "out": "assets-src/tilt-maze/comfy/selected/splash-landscape.png",
+      "seed": 2222,
+      "width": 1664,
+      "height": 768,
+      "prefix": "games3d/tilt-maze/splash-landscape",
+      "use": "启动屏主视觉（横屏，转 WebP 2532×1170）",
+      "prompt": "横屏宽幅手机游戏主视觉插画：一座悬浮在暮色云海之上的立体倾斜迷宫，由温润的苔绿色玉石方砖、金色镶边与发光的星星组成，迷宫在画面中央偏下，一条蜿蜒路径通向发光的金色拱门终点；一颗抛光翡翠色玻璃弹珠带着金色尾迹沿着迷宫滚动；四周是薄雾、萤火微光、远处的星象环与暖金色落日余晖，天空从墨绿渐变到琥珀金；超宽电影级构图，高细节，通透明亮，无文字。"
+    }
+  ]
+}

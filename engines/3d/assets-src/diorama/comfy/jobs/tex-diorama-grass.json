@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\diorama\\comfy\\workflows\\z-image-diorama.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "0518d679-107b-45aa-a241-bd9a7995620c",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3901,
+  "promptText": "正方形无缝平铺游戏材质贴图：葱郁的微缩风格草地俯视图，嫩绿与草绿交错的短草，点缀零星三叶草与小草花，柔和自然光，光照均匀，无方向性阴影，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。",
+  "overrides": {
+    "5": {
+      "text": "正方形无缝平铺游戏材质贴图：葱郁的微缩风格草地俯视图，嫩绿与草绿交错的短草，点缀零星三叶草与小草花，柔和自然光，光照均匀，无方向性阴影，四边可无缝拼接，高级微缩沙盘 3D 游戏材质，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3901
+    },
+    "10": {
+      "filename_prefix": "games3d/diorama/tex-grass"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-grass_00002_.png",
+    "subfolder": "games3d\\diorama",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\diorama\\public\\assets\\textures\\tex-diorama-grass.png",
+  "bytes": 2542889,
+  "queueWaitAndRunMs": 14308,
+  "polls": 15,
+  "totalMs": 14372,
+  "wallMs": 14456,
+  "statsFile": null
+}

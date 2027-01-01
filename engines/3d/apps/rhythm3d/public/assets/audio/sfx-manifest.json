@@ -1,0 +1,120 @@
+{
+  "bgm": {
+    "bgm-neon-pulse": {
+      "file": "bgm-neon-pulse.mp3",
+      "bytes": 859106,
+      "seconds": 60.0,
+      "bpm": 128,
+      "bars": 32,
+      "notes": 232,
+      "rms": 0.3347,
+      "peak": 0.9
+    },
+    "bgm-cyber-drift": {
+      "file": "bgm-cyber-drift.mp3",
+      "bytes": 883243,
+      "seconds": 61.714,
+      "bpm": 140,
+      "bars": 36,
+      "notes": 333,
+      "rms": 0.3585,
+      "peak": 0.9
+    },
+    "bgm-starlight-rush": {
+      "file": "bgm-starlight-rush.mp3",
+      "bytes": 903357,
+      "seconds": 63.158,
+      "bpm": 152,
+      "bars": 40,
+      "notes": 378,
+      "rms": 0.3615,
+      "peak": 0.9
+    }
+  },
+  "sfx": {
+    "hit-perfect": {
+      "file": "sfx-hit-perfect.mp3",
+      "bytes": 5058,
+      "seconds": 0.26
+    },
+    "hit-great": {
+      "file": "sfx-hit-great.mp3",
+      "bytes": 4640,
+      "seconds": 0.22
+    },
+    "hit-good": {
+      "file": "sfx-hit-good.mp3",
+      "bytes": 3804,
+      "seconds": 0.18
+    },
+    "gold": {
+      "file": "sfx-gold.mp3",
+      "bytes": 12582,
+      "seconds": 0.55
+    },
+    "miss": {
+      "file": "sfx-miss.mp3",
+      "bytes": 5058,
+      "seconds": 0.24
+    },
+    "empty": {
+      "file": "sfx-empty.mp3",
+      "bytes": 2132,
+      "seconds": 0.07
+    },
+    "combo": {
+      "file": "sfx-combo.mp3",
+      "bytes": 6730,
+      "seconds": 0.36
+    },
+    "count": {
+      "file": "sfx-count.mp3",
+      "bytes": 3386,
+      "seconds": 0.14
+    },
+    "go": {
+      "file": "sfx-go.mp3",
+      "bytes": 7566,
+      "seconds": 0.4
+    },
+    "life-lost": {
+      "file": "sfx-life-lost.mp3",
+      "bytes": 6312,
+      "seconds": 0.32
+    },
+    "win": {
+      "file": "sfx-win.mp3",
+      "bytes": 20419,
+      "seconds": 1.9
+    },
+    "fail": {
+      "file": "sfx-fail.mp3",
+      "bytes": 27211,
+      "seconds": 1.3
+    },
+    "ui-tap": {
+      "file": "sfx-ui-tap.mp3",
+      "bytes": 2132,
+      "seconds": 0.06
+    },
+    "ui-confirm": {
+      "file": "sfx-ui-confirm.mp3",
+      "bytes": 5058,
+      "seconds": 0.24
+    },
+    "ui-cancel": {
+      "file": "sfx-ui-cancel.mp3",
+      "bytes": 4222,
+      "seconds": 0.2
+    },
+    "ui-toggle": {
+      "file": "sfx-ui-toggle.mp3",
+      "bytes": 2550,
+      "seconds": 0.1
+    }
+  },
+  "source": "procedural synthesis (numpy additive / noise), self-authored original music & sfx, no ML model used",
+  "license": "CC0-1.0",
+  "sampleRate": 44100,
+  "totalBytes": 2764566
+}

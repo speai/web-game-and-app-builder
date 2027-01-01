@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\comfy\\workflows\\z-image-hop-platform.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "ac770fee-9e2a-40df-b871-b12c4d7eea59",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 3411,
+  "promptText": "手机游戏应用图标设计：湛蓝天空与柔软云海背景，一个戴着蓝色兜帽围巾、大眼睛的可爱 Q 版星跃旅人小男孩正从一座飘浮的花园浮空岛跃向更高的云朵平台，伸手去够一颗闪亮的金色星星，上方还有发光的星门，金色星星与白色速度光点环绕，色彩明亮饱和，电影级 3D 卡通渲染，中心构图，干净醒目，无文字。",
+  "overrides": {
+    "5": {
+      "text": "手机游戏应用图标设计：湛蓝天空与柔软云海背景，一个戴着蓝色兜帽围巾、大眼睛的可爱 Q 版星跃旅人小男孩正从一座飘浮的花园浮空岛跃向更高的云朵平台，伸手去够一颗闪亮的金色星星，上方还有发光的星门，金色星星与白色速度光点环绕，色彩明亮饱和，电影级 3D 卡通渲染，中心构图，干净醒目，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 3411
+    },
+    "10": {
+      "filename_prefix": "games3d/hop-platform/icon-master"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "icon-master_00001_.png",
+    "subfolder": "games3d\\hop-platform",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\hop-platform\\comfy\\selected\\icon-master.png",
+  "bytes": 1125886,
+  "queueWaitAndRunMs": 4094,
+  "polls": 5,
+  "totalMs": 4142,
+  "wallMs": 4201,
+  "statsFile": null
+}

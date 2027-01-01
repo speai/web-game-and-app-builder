@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\pool3d\\comfy\\workflows\\z-image-pool3d.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "b850abbe-0cb5-482f-9fe4-b2db28924d73",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 6222,
+  "promptText": "正方形四方连续平铺材质贴图：赛博朋克夜店风格的深黑色抛光环氧树脂地板，地面嵌着细窄的青蓝色与品红色霓虹发光直线分割成大方格，深色镜面反射着柔和光晕，无文字，平面正交俯视，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。",
+  "overrides": {
+    "5": {
+      "text": "正方形四方连续平铺材质贴图：赛博朋克夜店风格的深黑色抛光环氧树脂地板，地面嵌着细窄的青蓝色与品红色霓虹发光直线分割成大方格，深色镜面反射着柔和光晕，无文字，平面正交俯视，光照均匀，四边可无缝拼接，高端写实 PBR 材质贴图，无边框。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 6222
+    },
+    "10": {
+      "filename_prefix": "games3d/pool3d/tex-neon-floor"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "tex-neon-floor_00001_.png",
+    "subfolder": "games3d\\pool3d",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\pool3d\\public\\assets\\textures\\tex-pool3d-neon-floor.png",
+  "bytes": 1352782,
+  "queueWaitAndRunMs": 4097,
+  "polls": 5,
+  "totalMs": 4144,
+  "wallMs": 4210,
+  "statsFile": null
+}

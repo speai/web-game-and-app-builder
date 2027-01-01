@@ -1,0 +1,98 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\golf3d\\blender\\trophy.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\golf3d\\public\\assets\\models\\trophy.glb",
+  "bytes": 69600,
+  "elapsedMs": 464.7,
+  "scene": "Scene",
+  "objectCount": 8,
+  "objectsByType": {
+    "MESH": 8
+  },
+  "meshes": [
+    {
+      "name": "TrophyBase",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TrophyMarble"
+      ]
+    },
+    {
+      "name": "TrophyBaseTrim",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TrophyGold"
+      ]
+    },
+    {
+      "name": "TrophyPlaque",
+      "vertices": 56,
+      "triangles": 108,
+      "materials": [
+        "TrophyPlaque"
+      ]
+    },
+    {
+      "name": "TrophyStem",
+      "vertices": 88,
+      "triangles": 172,
+      "materials": [
+        "TrophyGold"
+      ]
+    },
+    {
+      "name": "TrophyCup",
+      "vertices": 224,
+      "triangles": 444,
+      "materials": [
+        "TrophyGold"
+      ]
+    },
+    {
+      "name": "TrophyHandle-1",
+      "vertices": 154,
+      "triangles": 308,
+      "materials": [
+        "TrophyGoldDark"
+      ]
+    },
+    {
+      "name": "TrophyHandle1",
+      "vertices": 154,
+      "triangles": 308,
+      "materials": [
+        "TrophyGoldDark"
+      ]
+    },
+    {
+      "name": "TrophyBall",
+      "vertices": 314,
+      "triangles": 624,
+      "materials": [
+        "GolfBall"
+      ]
+    }
+  ],
+  "totalVertices": 1102,
+  "totalTriangles": 2180,
+  "materials": [
+    "GolfBall",
+    "TrophyGold",
+    "TrophyGoldDark",
+    "TrophyMarble",
+    "TrophyPlaque"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}

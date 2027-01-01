@@ -1,0 +1,1082 @@
+{
+  "generatedAt": "2026-12-28T02:47:26.687Z",
+  "ok": true,
+  "version": "0.9.0",
+  "probe": "lane-runner playable smoke",
+  "browser": "Edg/159.0.4402.78",
+  "loadMs": 411,
+  "checks": [
+    {
+      "name": "启动就绪：phase=menu 且 __laneRunner.ready",
+      "ok": true,
+      "detail": "version=0.9.0 phase=menu loadMs=411"
+    },
+    {
+      "name": "启动屏已移除、主菜单可见",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "PWA manifest 自检通过",
+      "ok": true,
+      "detail": "manifestOk=1 sw=null"
+    },
+    {
+      "name": "3 张模式卡 + 4 个触控按钮就位",
+      "ok": true,
+      "detail": "cards=3 touch=4"
+    },
+    {
+      "name": "主菜单文案无 i18n key 泄漏（如 menu.play）",
+      "ok": true,
+      "detail": "leak=false"
+    },
+    {
+      "name": "画布按 DPR2 铺满 390×844（780×1688）",
+      "ok": true,
+      "detail": "canvas=780x1688"
+    },
+    {
+      "name": "页面零 error 收集",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "设置面板打开且渲染",
+      "ok": true,
+      "detail": "title=设置 h=742.71875"
+    },
+    {
+      "name": "画质拉到 ultra 且后处理链激活（SSAO + Bloom + SMAA，DPR 2.0）",
+      "ok": true,
+      "detail": "quality=ultra setting=ultra dpr=2 flags={\"ssao\":true,\"bloom\":true,\"smaa\":true}"
+    },
+    {
+      "name": "中英切换生效",
+      "ok": true,
+      "detail": "en=\"LANE DASH\"(en) zh=\"车道疾跑\"(zh-CN)"
+    },
+    {
+      "name": "换道指令：左/右/右/左 → 0/1/2/1",
+      "ok": true,
+      "detail": "1→0→1→2→1"
+    },
+    {
+      "name": "跳跃指令：离地并落回地面",
+      "ok": true,
+      "detail": "midY=0.86 grounded(mid)=false grounded(after)=true"
+    },
+    {
+      "name": "滑铲指令：滑铲约 560ms 后恢复",
+      "ok": true,
+      "detail": "mid=true after=false"
+    },
+    {
+      "name": "自动巡航 5.2s 仍在游玩且分数/距离推进",
+      "ok": true,
+      "detail": "score=666 dist=132 speed=18.3"
+    },
+    {
+      "name": "HUD 分数与 dataset.score 同步",
+      "ok": true,
+      "detail": "hud=\"666\" attr=666"
+    },
+    {
+      "name": "游玩态：data-playing=1、HUD 可见、触控按钮 ≥48px 在屏内",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "音频已解锁并完成预解码",
+      "ok": true,
+      "detail": "unlocked=true decoded=26 music=bgm-lane-0 cues=33"
+    },
+    {
+      "name": "暂停：进入 paused、面板可见、距离冻结",
+      "ok": true,
+      "detail": "dist=136→136 title=已暂停"
+    },
+    {
+      "name": "恢复：回到 playing 且距离继续增长",
+      "ok": true,
+      "detail": "dist=136→146"
+    },
+    {
+      "name": "死亡 950ms 后进入结算：面板可见、分数>0、7 格统计",
+      "ok": true,
+      "detail": "phase=dying→result summaryScore=893 grid=7"
+    },
+    {
+      "name": "新纪录判定与本地落盘（endless）",
+      "ok": true,
+      "detail": "bestRaw={\"score\":893,\"dist\":146,\"coins\":24}"
+    },
+    {
+      "name": "结算态：data-result=1、触控层收起",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "返回主菜单：最高分刷新、data-result 清除",
+      "ok": true,
+      "detail": "top=893 best=893"
+    },
+    {
+      "name": "每日挑战：无倒计时计时器、模式正确",
+      "ok": true,
+      "detail": "mode=daily timeLeftMs=-1 pill=\"每日挑战\""
+    },
+    {
+      "name": "每日挑战：结算写入当日 dailyKey 纪录",
+      "ok": true,
+      "detail": "dailyKey=2026-12-28 score=8"
+    },
+    {
+      "name": "点击模式卡进入倒计时（starting）→ 自动进入游玩",
+      "ok": true,
+      "detail": "afterClick=starting afterWait=playing"
+    },
+    {
+      "name": "倒计时序列可见（3/2/1/GO 或准备）",
+      "ok": true,
+      "detail": "texts=[\"左右换道 · 上滑跳跃 · 下滑滑铲准备\",\"左右换道 · 上滑跳跃 · 下滑滑铲3\",\"左右换道 · 上滑跳跃 · 下滑滑铲2\",\"左右换道 · 上滑跳跃 · 下滑滑铲1\",\"冲！\"]"
+    },
+    {
+      "name": "计时冲刺：60s 计时器生效",
+      "ok": true,
+      "detail": "timeLeftMs=59983"
+    },
+    {
+      "name": "主题门 1：霓虹城 → 赤岩峡谷",
+      "ok": true,
+      "detail": "restarts=0"
+    },
+    {
+      "name": "主题门 2：赤岩峡谷 → 极光雪原",
+      "ok": true,
+      "detail": "restarts=0"
+    },
+    {
+      "name": "环境块首尾相接：玩家与镜头脚下全程有路面（无回收空洞）",
+      "ok": true,
+      "detail": "samples=86 bad=0"
+    },
+    {
+      "name": "横屏 844×390：画布重设为 1688×780、无横向溢出、phase=menu",
+      "ok": true,
+      "detail": "canvas=1688x780 scrollW=844"
+    },
+    {
+      "name": "横屏：3 张模式卡并排/可见",
+      "ok": true,
+      "detail": "[\"253x110\",\"253x110\",\"253x110\"]"
+    },
+    {
+      "name": "横屏游玩：2.8s 后 playing、分数>0、无横向溢出",
+      "ok": true,
+      "detail": "score=23 dist=47 scrollW=844"
+    },
+    {
+      "name": "横屏：4 个触控按钮显示且在屏内 ≥48px",
+      "ok": true,
+      "detail": "[\"lane-left:60x60@18,322\",\"slide:56x56@22,258\",\"jump:72x72@752,242\",\"lane-right:60x60@766,322\"]"
+    },
+    {
+      "name": "横屏触控：滑铲在左拇指侧、跳跃在右拇指侧，中央让给赛道视野",
+      "ok": true,
+      "detail": "slide=@22,258 jump=@752,242 L=@18,322 R=@766,322"
+    },
+    {
+      "name": "横屏游玩：场景块重建成功（三角面 > 8000，回归：长跑后回菜单/开新局槽位复位）",
+      "ok": true,
+      "detail": "tris=75666 calls=83"
+    },
+    {
+      "name": "横屏结算：面板在屏内且可滚动容纳",
+      "ok": true,
+      "detail": "{\"phase\":\"result\",\"hidden\":false,\"w\":640,\"h\":358,\"top\":15,\"bottom\":373,\"innerH\":390,\"scrollH\":374,\"clientH\":356}"
+    },
+    {
+      "name": "360×640：画布 720×1280、无横向溢出、模式卡完整宽度",
+      "ok": true,
+      "detail": "[\"328x109\",\"328x109\",\"328x109\"]"
+    },
+    {
+      "name": "360×640 游玩（赤岩峡谷开局）：playing、分数>0、触控键全在屏内 ≥48px",
+      "ok": true,
+      "detail": "[\"lane-left:68x68@18,556\",\"slide:62x62@149,468\",\"jump:82x82@139,542\",\"lane-right:68x68@274,556\"]"
+    },
+    {
+      "name": "360×640：HUD 暂停键不与分数重叠且 ≥40px",
+      "ok": true,
+      "detail": "pause={\"x\":12,\"y\":15,\"w\":48,\"h\":48} score={\"x\":74,\"y\":17,\"w\":207,\"h\":45}"
+    },
+    {
+      "name": "360×640 游玩：场景块重建成功（三角面 > 8000）",
+      "ok": true,
+      "detail": "tris=69386 calls=80"
+    },
+    {
+      "name": "全流程保持 ultra 画质（?governor=0 关闭自动降档）",
+      "ok": true,
+      "detail": "降档样本=无"
+    },
+    {
+      "name": "全流程页面零错误、零失败资源请求",
+      "ok": true,
+      "detail": "errors=[] badRes=[] resources=46"
+    }
+  ],
+  "passed": 44,
+  "failed": 0,
+  "stage": {
+    "label": "boot-menu",
+    "quality": "ultra",
+    "postfx": true,
+    "postfxActive": true,
+    "flags": {
+      "ssao": true,
+      "bloom": true,
+      "smaa": true
+    },
+    "dpr": 2,
+    "width": 390,
+    "height": 844,
+    "calls": 86,
+    "triangles": 75990,
+    "points": 360,
+    "geometries": 83,
+    "textures": 26,
+    "programs": 24,
+    "frameMs": 0.5
+  },
+  "stageSamples": [
+    {
+      "label": "boot-menu",
+      "quality": "ultra",
+      "postfx": true,
+      "postfxActive": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "dpr": 2,
+      "width": 390,
+      "height": 844,
+      "calls": 83,
+      "triangles": 75666,
+      "points": 360,
+      "geometries": 54,
+      "textures": 26,
+      "programs": 24,
+      "frameMs": 0.5
+    },
+    {
+      "label": "settings-ultra",
+      "quality": "ultra",
+      "postfx": true,
+      "postfxActive": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "dpr": 2,
+      "width": 390,
+      "height": 844,
+      "calls": 83,
+      "triangles": 75666,
+      "points": 360,
+      "geometries": 54,
+      "textures": 26,
+      "programs": 24,
+      "frameMs": 0.4
+    },
+    {
+      "label": "portrait-neon-play",
+      "quality": "ultra",
+      "postfx": true,
+      "postfxActive": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "dpr": 2,
+      "width": 390,
+      "height": 844,
+      "calls": 86,
+      "triangles": 75990,
+      "points": 360,
+      "geometries": 57,
+      "textures": 26,
+      "programs": 24,
+      "frameMs": 0.7
+    },
+    {
+      "label": "pause",
+      "quality": "ultra",
+      "postfx": true,
+      "postfxActive": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "dpr": 2,
+      "width": 390,
+      "height": 844,
+      "calls": 86,
+      "triangles": 75990,
+      "points": 360,
+      "geometries": 57,
+      "textures": 26,
+      "programs": 24,
+      "frameMs": 0.4
+    },
+    {
+      "label": "portrait-result",
+      "quality": "ultra",
+      "postfx": true,
+      "postfxActive": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "dpr": 2,
+      "width": 390,
+      "height": 844,
+      "calls": 86,
+      "triangles": 75990,
+      "points": 360,
+      "geometries": 57,
+      "textures": 26,
+      "programs": 24,
+      "frameMs": 0.5
+    },
+    {
+      "label": "canyon",
+      "quality": "ultra",
+      "postfx": true,
+      "postfxActive": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "dpr": 2,
+      "width": 390,
+      "height": 844,
+      "calls": 83,
+      "triangles": 70382,
+      "points": 360,
+      "geometries": 70,
+      "textures": 26,
+      "programs": 24,
+      "frameMs": 0.4
+    },
+    {
+      "label": "snow",
+      "quality": "ultra",
+      "postfx": true,
+      "postfxActive": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "dpr": 2,
+      "width": 390,
+      "height": 844,
+      "calls": 86,
+      "triangles": 74410,
+      "points": 360,
+      "geometries": 83,
+      "textures": 26,
+      "programs": 24,
+      "frameMs": 0.6
+    },
+    {
+      "label": "landscape-play",
+      "quality": "ultra",
+      "postfx": true,
+      "postfxActive": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "dpr": 2,
+      "width": 844,
+      "height": 390,
+      "calls": 83,
+      "triangles": 75666,
+      "points": 360,
+      "geometries": 83,
+      "textures": 26,
+      "programs": 24,
+      "frameMs": 0.4
+    },
+    {
+      "label": "small-canyon-play",
+      "quality": "ultra",
+      "postfx": true,
+      "postfxActive": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "dpr": 2,
+      "width": 360,
+      "height": 640,
+      "calls": 80,
+      "triangles": 69386,
+      "points": 360,
+      "geometries": 83,
+      "textures": 26,
+      "programs": 24,
+      "frameMs": 0.4
+    }
+  ],
+  "shots": [
+    {
+      "name": "settings",
+      "file": "docs/probes/2026-12-28-lane-runner-settings.png",
+      "bytes": 383118
+    },
+    {
+      "name": "menu",
+      "file": "docs/probes/2026-12-28-lane-runner-menu.png",
+      "bytes": 1040409
+    },
+    {
+      "name": "play",
+      "file": "docs/probes/2026-12-28-lane-runner-play.png",
+      "bytes": 1314526
+    },
+    {
+      "name": "pause",
+      "file": "docs/probes/2026-12-28-lane-runner-pause.png",
+      "bytes": 529172
+    },
+    {
+      "name": "result",
+      "file": "docs/probes/2026-12-28-lane-runner-result.png",
+      "bytes": 534432
+    },
+    {
+      "name": "canyon",
+      "file": "docs/probes/2026-12-28-lane-runner-canyon.png",
+      "bytes": 1176597
+    },
+    {
+      "name": "snow",
+      "file": "docs/probes/2026-12-28-lane-runner-snow.png",
+      "bytes": 1400676
+    },
+    {
+      "name": "landscape-menu",
+      "file": "docs/probes/2026-12-28-lane-runner-landscape-menu.png",
+      "bytes": 978587
+    },
+    {
+      "name": "landscape-play",
+      "file": "docs/probes/2026-12-28-lane-runner-landscape-play.png",
+      "bytes": 1157714
+    },
+    {
+      "name": "landscape-result",
+      "file": "docs/probes/2026-12-28-lane-runner-landscape-result.png",
+      "bytes": 502938
+    },
+    {
+      "name": "small-menu",
+      "file": "docs/probes/2026-12-28-lane-runner-small-menu.png",
+      "bytes": 718148
+    },
+    {
+      "name": "small-play",
+      "file": "docs/probes/2026-12-28-lane-runner-small-play.png",
+      "bytes": 820247
+    }
+  ],
+  "notes": {
+    "browser": "Edg/159.0.4402.78",
+    "boot": {
+      "version": "0.9.0",
+      "errors": [],
+      "manifestOk": "1",
+      "sw": null,
+      "bootGone": true,
+      "canvasW": 780,
+      "canvasH": 1688,
+      "canvasCssW": 390,
+      "canvasCssH": 844,
+      "menuHidden": false,
+      "modeCards": 3,
+      "title": "车道疾跑",
+      "touchButtons": 4,
+      "htmlLang": "zh-CN",
+      "innerW": 390,
+      "innerH": 844,
+      "i18nLeak": false
+    },
+    "i18n": {
+      "en": {
+        "lang": "en",
+        "title": "LANE DASH"
+      },
+      "zh": {
+        "lang": "zh-CN",
+        "title": "车道疾跑"
+      }
+    },
+    "play": {
+      "state": {
+        "phase": "playing",
+        "mode": "endless",
+        "score": 666,
+        "best": 666,
+        "dist": 132,
+        "lane": 0,
+        "y": 0,
+        "grounded": true,
+        "sliding": false,
+        "combo": 26,
+        "mult": 4,
+        "speed": 18.33200000000001,
+        "theme": 0,
+        "coins": 22,
+        "shield": 0,
+        "surge": 0.9400000000000006,
+        "surgeMs": 0,
+        "magnetMs": 0,
+        "timeLeftMs": -1,
+        "over": false,
+        "endReason": "",
+        "scoreAttr": "666",
+        "phaseAttr": "playing",
+        "resultAttr": null,
+        "readyAttr": "1",
+        "quality": "ultra",
+        "qualitySetting": "ultra",
+        "fps": 120,
+        "isNewRecord": false,
+        "summary": null,
+        "sheet": false,
+        "sheetClosedRecently": false,
+        "lastAnnouncement": "出发！",
+        "audio": {
+          "unlocked": true,
+          "muted": false,
+          "music": "bgm-lane-0",
+          "decoded": 26,
+          "stats": {
+            "decodeOk": 26,
+            "decodeFail": 0,
+            "cuesPlayed": 33,
+            "cuesSynth": 0,
+            "musicStarts": 1
+          }
+        },
+        "fullscreen": false,
+        "standalone": false,
+        "capabilities": {
+          "fullscreen": true,
+          "orientationLock": true,
+          "wakeLock": true,
+          "vibrate": true,
+          "serviceWorker": true,
+          "standalone": false,
+          "touch": true
+        },
+        "modelCount": 10
+      },
+      "hud": {
+        "scoreText": "666",
+        "distText": "×4|132m||每日挑战|◆ 22",
+        "playingAttr": "1",
+        "resultAttr": null,
+        "hudVisible": true,
+        "touchVisible": true,
+        "canvasW": 780,
+        "canvasH": 1688
+      }
+    },
+    "result": {
+      "state": {
+        "phase": "result",
+        "mode": "endless",
+        "score": 893,
+        "best": 893,
+        "dist": 146,
+        "lane": 2,
+        "y": 0,
+        "grounded": true,
+        "sliding": false,
+        "combo": 29,
+        "mult": 4,
+        "speed": 23.294880000000017,
+        "theme": 0,
+        "coins": 24,
+        "shield": 1,
+        "surge": 0.07,
+        "surgeMs": 3900,
+        "magnetMs": 0,
+        "timeLeftMs": -1,
+        "over": true,
+        "endReason": "hit",
+        "scoreAttr": "893",
+        "phaseAttr": "result",
+        "resultAttr": "1",
+        "readyAttr": "1",
+        "quality": "ultra",
+        "qualitySetting": "ultra",
+        "fps": 120,
+        "isNewRecord": true,
+        "summary": {
+          "mode": "endless",
+          "dailyKey": "2026-12-28",
+          "score": 893,
+          "best": 893,
+          "previousBest": 0,
+          "isNewRecord": true,
+          "dist": 146,
+          "coins": 24,
+          "bestCombo": 29,
+          "nearMiss": 4,
+          "dashes": 1,
+          "dodges": 1,
+          "timeUp": false
+        },
+        "sheet": false,
+        "sheetClosedRecently": false,
+        "lastAnnouncement": "新纪录，得分 893",
+        "audio": {
+          "unlocked": true,
+          "muted": false,
+          "music": "bgm-lane-0",
+          "decoded": 26,
+          "stats": {
+            "decodeOk": 26,
+            "decodeFail": 0,
+            "cuesPlayed": 42,
+            "cuesSynth": 0,
+            "musicStarts": 1
+          }
+        },
+        "fullscreen": false,
+        "standalone": false,
+        "capabilities": {
+          "fullscreen": true,
+          "orientationLock": true,
+          "wakeLock": true,
+          "vibrate": true,
+          "serviceWorker": true,
+          "standalone": false,
+          "touch": true
+        },
+        "modelCount": 10
+      },
+      "dom": {
+        "hidden": false,
+        "score": "893",
+        "grid": 7,
+        "record": "",
+        "resultAttr": "1",
+        "lastScore": "893",
+        "bestKeys": [
+          "g3d:lane-runner:best:endless"
+        ],
+        "bestRaw": "{\"score\":893,\"dist\":146,\"coins\":24}",
+        "announce": "疾风冲刺！",
+        "menuTouchHidden": true
+      }
+    },
+    "countdown": {
+      "seen": [
+        "左右换道 · 上滑跳跃 · 下滑滑铲准备",
+        "左右换道 · 上滑跳跃 · 下滑滑铲3",
+        "左右换道 · 上滑跳跃 · 下滑滑铲2",
+        "左右换道 · 上滑跳跃 · 下滑滑铲1",
+        "冲！"
+      ],
+      "visible": true
+    },
+    "themes": {
+      "gotCanyon": true,
+      "gotSnow": true,
+      "restarts": 0
+    },
+    "landscapeMenu": {
+      "innerW": 844,
+      "innerH": 390,
+      "scrollW": 844,
+      "phase": "menu",
+      "cards": [
+        {
+          "w": 253,
+          "h": 110,
+          "top": 210,
+          "bottom": 320
+        },
+        {
+          "w": 253,
+          "h": 110,
+          "top": 210,
+          "bottom": 320
+        },
+        {
+          "w": 253,
+          "h": 110,
+          "top": 210,
+          "bottom": 320
+        }
+      ],
+      "canvasW": 1688,
+      "canvasH": 780,
+      "menuScrollable": false
+    },
+    "landscapePlay": {
+      "state": {
+        "phase": "playing",
+        "mode": "endless",
+        "score": 23,
+        "best": 893,
+        "dist": 47,
+        "lane": 1,
+        "y": 0,
+        "grounded": true,
+        "sliding": false,
+        "combo": 0,
+        "mult": 1,
+        "speed": 17.172,
+        "theme": 0,
+        "coins": 0,
+        "shield": 0,
+        "surge": 0,
+        "surgeMs": 0,
+        "magnetMs": 0,
+        "timeLeftMs": -1,
+        "over": false,
+        "endReason": "",
+        "scoreAttr": "23",
+        "phaseAttr": "playing",
+        "resultAttr": null,
+        "readyAttr": "1",
+        "quality": "ultra",
+        "qualitySetting": "ultra",
+        "fps": 120,
+        "isNewRecord": true,
+        "summary": {
+          "mode": "time-rush",
+          "dailyKey": "2026-12-28",
+          "score": 8588,
+          "best": 8588,
+          "previousBest": 0,
+          "isNewRecord": true,
+          "dist": 587,
+          "coins": 94,
+          "bestCombo": 100,
+          "nearMiss": 2,
+          "dashes": 3,
+          "dodges": 4,
+          "timeUp": false
+        },
+        "sheet": false,
+        "sheetClosedRecently": false,
+        "lastAnnouncement": "出发！",
+        "audio": {
+          "unlocked": true,
+          "muted": false,
+          "music": "bgm-lane-0",
+          "decoded": 26,
+          "stats": {
+            "decodeOk": 26,
+            "decodeFail": 0,
+            "cuesPlayed": 179,
+            "cuesSynth": 0,
+            "musicStarts": 11
+          }
+        },
+        "fullscreen": false,
+        "standalone": false,
+        "capabilities": {
+          "fullscreen": true,
+          "orientationLock": true,
+          "wakeLock": true,
+          "vibrate": true,
+          "serviceWorker": true,
+          "standalone": false,
+          "touch": true
+        },
+        "modelCount": 10
+      },
+      "ui": {
+        "touchShown": true,
+        "bw": 72,
+        "bh": 72,
+        "br": 824,
+        "bb": 314,
+        "buttons": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 322,
+            "w": 60,
+            "h": 60
+          },
+          {
+            "cmd": "slide",
+            "x": 22,
+            "y": 258,
+            "w": 56,
+            "h": 56
+          },
+          {
+            "cmd": "jump",
+            "x": 752,
+            "y": 242,
+            "w": 72,
+            "h": 72
+          },
+          {
+            "cmd": "lane-right",
+            "x": 766,
+            "y": 322,
+            "w": 60,
+            "h": 60
+          }
+        ],
+        "hud": {
+          "x": 0,
+          "y": 0,
+          "w": 844,
+          "h": 390
+        },
+        "scrollW": 844,
+        "innerW": 844,
+        "innerH": 390,
+        "safeBottom": ""
+      }
+    },
+    "landscapeResult": {
+      "phase": "result",
+      "hidden": false,
+      "w": 640,
+      "h": 358,
+      "top": 15,
+      "bottom": 373,
+      "innerH": 390,
+      "scrollH": 374,
+      "clientH": 356
+    },
+    "smallMenu": {
+      "phase": "menu",
+      "innerW": 360,
+      "innerH": 640,
+      "scrollW": 360,
+      "cards": [
+        {
+          "w": 328,
+          "h": 109,
+          "bottom": 336
+        },
+        {
+          "w": 328,
+          "h": 109,
+          "bottom": 452
+        },
+        {
+          "w": 328,
+          "h": 109,
+          "bottom": 568
+        }
+      ],
+      "canvasW": 720,
+      "canvasH": 1280
+    },
+    "smallPlay": {
+      "state": {
+        "phase": "playing",
+        "mode": "endless",
+        "score": 21,
+        "best": 893,
+        "dist": 43,
+        "lane": 2,
+        "y": 0,
+        "grounded": true,
+        "sliding": false,
+        "combo": 0,
+        "mult": 1,
+        "speed": 17.124,
+        "theme": 1,
+        "coins": 0,
+        "shield": 0,
+        "surge": 0,
+        "surgeMs": 0,
+        "magnetMs": 0,
+        "timeLeftMs": -1,
+        "over": false,
+        "endReason": "",
+        "scoreAttr": "21",
+        "phaseAttr": "playing",
+        "resultAttr": null,
+        "readyAttr": "1",
+        "quality": "ultra",
+        "qualitySetting": "ultra",
+        "fps": 120,
+        "isNewRecord": false,
+        "summary": {
+          "mode": "endless",
+          "dailyKey": "2026-12-28",
+          "score": 35,
+          "best": 893,
+          "previousBest": 893,
+          "isNewRecord": false,
+          "dist": 50,
+          "coins": 1,
+          "bestCombo": 1,
+          "nearMiss": 0,
+          "dashes": 0,
+          "dodges": 0,
+          "timeUp": false
+        },
+        "sheet": false,
+        "sheetClosedRecently": false,
+        "lastAnnouncement": "出发！",
+        "audio": {
+          "unlocked": true,
+          "muted": false,
+          "music": "bgm-lane-1",
+          "decoded": 26,
+          "stats": {
+            "decodeOk": 26,
+            "decodeFail": 0,
+            "cuesPlayed": 182,
+            "cuesSynth": 0,
+            "musicStarts": 13
+          }
+        },
+        "fullscreen": false,
+        "standalone": false,
+        "capabilities": {
+          "fullscreen": true,
+          "orientationLock": true,
+          "wakeLock": true,
+          "vibrate": true,
+          "serviceWorker": true,
+          "standalone": false,
+          "touch": true
+        },
+        "modelCount": 10
+      },
+      "ui": {
+        "btns": [
+          {
+            "cmd": "lane-left",
+            "x": 18,
+            "y": 556,
+            "w": 68,
+            "h": 68
+          },
+          {
+            "cmd": "slide",
+            "x": 149,
+            "y": 468,
+            "w": 62,
+            "h": 62
+          },
+          {
+            "cmd": "jump",
+            "x": 139,
+            "y": 542,
+            "w": 82,
+            "h": 82
+          },
+          {
+            "cmd": "lane-right",
+            "x": 274,
+            "y": 556,
+            "w": 68,
+            "h": 68
+          }
+        ],
+        "pause": {
+          "x": 12,
+          "y": 15,
+          "w": 48,
+          "h": 48
+        },
+        "score": {
+          "x": 74,
+          "y": 17,
+          "w": 207,
+          "h": 45
+        },
+        "pauseOverlapsScore": false,
+        "scrollW": 360,
+        "innerW": 360,
+        "innerH": 640
+      }
+    },
+    "resources": {
+      "errors": [],
+      "resources": [],
+      "resourcesCount": 46
+    },
+    "stagePeak": {
+      "label": "boot-menu",
+      "quality": "ultra",
+      "postfx": true,
+      "postfxActive": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "dpr": 2,
+      "width": 390,
+      "height": 844,
+      "calls": 86,
+      "triangles": 75990,
+      "points": 360,
+      "geometries": 83,
+      "textures": 26,
+      "programs": 24,
+      "frameMs": 0.5
+    },
+    "bootStage": {
+      "label": "boot-menu",
+      "quality": "ultra",
+      "postfx": true,
+      "postfxActive": true,
+      "flags": {
+        "ssao": true,
+        "bloom": true,
+        "smaa": true
+      },
+      "dpr": 2,
+      "width": 390,
+      "height": 844,
+      "calls": 83,
+      "triangles": 75666,
+      "points": 360,
+      "geometries": 54,
+      "textures": 26,
+      "programs": 24,
+      "frameMs": 0.5
+    }
+  },
+  "errors": {
+    "page": [],
+    "badResources": [],
+    "consoleErrors": [],
+    "logErrors": [],
+    "exceptions": []
+  },
+  "durationMs": 59906
+}

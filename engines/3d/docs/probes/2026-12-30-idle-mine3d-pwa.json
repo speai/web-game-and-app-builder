@@ -1,0 +1,114 @@
+{
+  "generatedAt": "2026-12-30T07:48:19.466Z",
+  "suite": "idle-mine3d-pwa",
+  "version": "0.26.0",
+  "swVersion": "idle-mine3d-v0.26.0",
+  "cache": {
+    "key": "idle-mine3d-v0.26.0",
+    "entries": 66,
+    "assets": 59
+  },
+  "offlineLoadMs": 434,
+  "offlinePlay": {
+    "play": {
+      "clicks": 30,
+      "ore": 409,
+      "calls": 544,
+      "triangles": 45127
+    },
+    "result": {
+      "stars": 1,
+      "totalOre": 3827,
+      "depth": 8
+    },
+    "rush": {
+      "theme": "crystal",
+      "triangles": 44179,
+      "stars": 3,
+      "totalOre": 527711
+    }
+  },
+  "shots": [
+    "docs/probes/2026-12-30-idle-mine3d-pwa-offline-menu.png",
+    "docs/probes/2026-12-30-idle-mine3d-pwa-offline-play.png",
+    "docs/probes/2026-12-30-idle-mine3d-pwa-offline-result.png",
+    "docs/probes/2026-12-30-idle-mine3d-pwa-offline-rush-result.png"
+  ],
+  "ok": true,
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "id": "dist",
+      "name": "sw.js VERSION 与版本一致（idle-mine3d-v<ver>）",
+      "ok": true,
+      "detail": "swVersion=idle-mine3d-v0.26.0"
+    },
+    {
+      "id": "dist",
+      "name": "sw-assets.json 含全部 22 GLB / 12 张贴图（3 洞窟壁画 + 3 宝石 + 3 岩壁 + 3 法线）/ 19 段音频（3 BGM + 16 SFX）/ 4 图标 / 2 启动屏（59 条）",
+      "ok": true,
+      "detail": "entries=59 glb=22 tex=12 mp3=19"
+    },
+    {
+      "id": "sw",
+      "name": "Service Worker 注册成功并接管页面",
+      "ok": true,
+      "detail": "{\"active\":true,\"controller\":true,\"scope\":\"http://127.0.0.1:49684/\"}"
+    },
+    {
+      "id": "sw",
+      "name": "Cache Storage 预缓存完整（缓存名 idle-mine3d-v<ver>、条目 ≥ 62：壳层 + 构建产物 + 22 GLB / 12 贴图 / 19 音频 / 图标 / 启动屏）",
+      "ok": true,
+      "detail": "{\"key\":\"idle-mine3d-v0.26.0\",\"count\":66,\"probe\":{\"icons/icon-192.png\":true,\"assets/models/miner.glb\":true,\"assets/models/crystal-cluster.glb\":true,\"assets/models/ore-vein-gold.glb\":true,\"assets/models/mine-cart.glb\":true,\"assets/textures/tex-idlemine-cave-crystal.jpg\":true,\"assets/textures/tex-idlemine-wall-gold.jpg\":true,\"assets/textures/tex-idlemine-wall-lava-normal.jpg\":true,\"assets/textures/tex-idlemine-gem-crystal.jpg\":true,\"assets/audio/bgm-crystal-cavern.mp3\":true,\"assets/audio/sfx-tap.mp3\":true,\"assets/ui/splash-portrait.webp\":true}}"
+    },
+    {
+      "id": "sw",
+      "name": "manifest 自检通过（dataset.manifestOk=1）",
+      "ok": true,
+      "detail": "manifestOk=1"
+    },
+    {
+      "id": "online",
+      "name": "联网首开主菜单正常（ultra 后处理 / ≥24 贴图 / 主菜单 3D 布景 / 5 灯 / 零应用错误）",
+      "ok": true,
+      "detail": "tris=45127 calls=544 tex=26 props=30 q=ultra errors=0"
+    },
+    {
+      "id": "offline",
+      "name": "断网 reload：Service Worker 接管下仍能启动（主菜单就绪 / ultra / ≥24 贴图 / 22 GLB 布景就绪 / 标题「放置小矿」/ 3 主题 · 3 模式 / 无 i18n 泄漏）",
+      "ok": true,
+      "detail": "loadMs=434 tris=45127 calls=544 tex=26 props=30 controller=true leak=false title=放置小矿"
+    },
+    {
+      "id": "offline",
+      "name": "断网开局：真实点击「开始挖矿」→ 水晶矿洞经典放置（真实 Pointer 敲 30 次：clicks=30 · 矿石入账 · ultra + SSAO·Bloom·SMAA · 布景 ≥24 件 · 5 灯 · 零错误）",
+      "ok": true,
+      "detail": "{\"screen\":\"play\",\"phase\":\"playing\",\"mode\":\"mine\",\"theme\":\"crystal\",\"clicks\":30,\"ore\":409,\"quality\":\"ultra\",\"triangles\":45127,\"props\":30,\"lights\":5,\"calls\":544,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true},\"errors\":[]}"
+    },
+    {
+      "id": "offline",
+      "name": "离线收工：autoFinish → 经典放置结算 DOM（满载而归 / 深度与总矿石 > 0 / 星级 0–3 / 动作 next·again·menu / 存档 bestDepth ≥ 1 · plays ≥ 1 / 无泄漏 / 零错误）",
+      "ok": true,
+      "detail": "{\"r\":{\"mode\":\"mine\",\"theme\":\"crystal\",\"dateKey\":null,\"depth\":8,\"totalOre\":3827,\"clicks\":30,\"crits\":3,\"stars\":1,\"score\":3827,\"duration\":41.3,\"quit\":false,\"won\":true},\"title\":\"满载而归\",\"acts\":\"next,again,menu\",\"save\":{\"hasProgress\":true,\"progressTheme\":\"crystal\",\"progressDepth\":8,\"progressOre\":317,\"bestDepth\":8,\"bestOre\":3827,\"rushBest\":0,\"rushStars\":0,\"dailyDate\":null,\"dailyBest\":0,\"dailyStars\":0,\"plays\":1,\"lastSeenAt\":1798616895509}}"
+    },
+    {
+      "id": "offline",
+      "name": "离线矿潮冲刺：真实点「矿潮冲刺」→ 进入水晶矿洞 60 秒倒计时（ultra · 新主题 GLB 与贴图均来自 SW 缓存 · 零错误）→ 完赛结算（mode=rush · 星级 1–3 · 存档 rushBest/rushStars 写入）",
+      "ok": true,
+      "detail": "{\"rush0\":{\"mode\":\"rush\",\"theme\":\"crystal\",\"timeLeft\":59.39190000000002,\"quality\":\"ultra\",\"triangles\":44179,\"tex\":26,\"errors\":[]},\"r\":{\"mode\":\"rush\",\"theme\":\"crystal\",\"dateKey\":null,\"depth\":19,\"totalOre\":527711,\"clicks\":198,\"crits\":37,\"stars\":3,\"score\":527711,\"duration\":60,\"quit\":false,\"won\":true},\"save\":{\"hasProgress\":true,\"progressTheme\":\"crystal\",\"progressDepth\":8,\"progressOre\":317,\"bestDepth\":8,\"bestOre\":3827,\"rushBest\":527711,\"rushStars\":3,\"dailyDate\":null,\"dailyBest\":0,\"dailyStars\":0,\"plays\":2,\"lastSeenAt\":1798616898351},\"kicker\":\"矿潮冲刺 · 60 秒\"}"
+    },
+    {
+      "id": "offline",
+      "name": "离线全程零应用错误",
+      "ok": true,
+      "detail": "{\"appErrors\":[],\"exceptions\":[]}"
+    },
+    {
+      "id": "runtime",
+      "name": "零未捕获异常 / 零 console error / 零资源加载失败（离线预期内网络错误除外）",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"loadingFailed\":[],\"http\":[],\"logErrors\":[]}"
+    }
+  ]
+}

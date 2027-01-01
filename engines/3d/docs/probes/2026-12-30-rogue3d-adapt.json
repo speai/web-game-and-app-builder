@@ -1,0 +1,437 @@
+{
+  "suite": "rogue3d-adapt",
+  "generatedAt": "2026-12-30T13:58:21.120Z",
+  "appVersion": "0.28.0",
+  "viewports": 23,
+  "passed": 71,
+  "total": 71,
+  "ok": true,
+  "checks": [
+    {
+      "group": "appfeel",
+      "name": "viewport 元信息：viewport-fit=cover + 禁止缩放 + 状态栏主题色",
+      "ok": true,
+      "detail": "viewport=width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    },
+    {
+      "group": "appfeel",
+      "name": "Web App Manifest：display=standalone / 自有图标与启动配置 / link manifest",
+      "ok": true,
+      "detail": "{\"name\":\"迷你肉鸽 · Rogue Cubes\",\"short\":\"迷你肉鸽\",\"display\":\"standalone\",\"orientation\":\"any\",\"start\":\"./\",\"scope\":\"./\",\"icons\":4,\"theme\":\"#0b0806\",\"bg\":\"#0b0806\"}"
+    },
+    {
+      "group": "appfeel",
+      "name": "原生 App 观感地基：position:fixed 根容器 / 不可滚动溢出 / touch-action:none / iOS standalone / 单 canvas",
+      "ok": true,
+      "detail": "{\"fixed\":true,\"touchAction\":\"none\",\"apple\":\"yes\",\"overflow\":\"hidden\",\"canvas\":1}"
+    },
+    {
+      "group": "appfeel",
+      "name": "零外链脚本/样式（全量本地资源，离线可安装）",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "group": "appfeel",
+      "name": "设置弹层：主按钮 ≥44px / 分段选项 ≥32px / 开关行高 ≥32px / 全部选项齐全（画质·音量·音效·触感·自动战斗·提示·语言·完成）/ 弹层不溢出",
+      "ok": true,
+      "detail": "open=true scrollOK=true inVp=true btns=11 rows=[{\"x\":37,\"y\":232,\"w\":317,\"h\":42,\"r\":354,\"b\":274},{\"x\":37,\"y\":274,\"w\":317,\"h\":42,\"r\":354,\"b\":316},{\"x\":37,\"y\":316,\"w\":317,\"h\":42,\"r\":354,\"b\":358},{\"x\":37,\"y\":358,\"w\":317,\"h\":42,\"r\":354,\"b\":400},{\"x\":37,\"y\":400,\"w\":317,\"h\":42,\"r\":354,\"b\":442}] small=[] missing="
+    },
+    {
+      "group": "appfeel",
+      "name": "主菜单提供全屏入口（Fullscreen API + 沉浸布局降级）",
+      "ok": true,
+      "detail": "btn=true api=true"
+    },
+    {
+      "group": "appfeel",
+      "name": "每日挑战：主题由今日种子锁定，点击其他主题仅提示不切换",
+      "ok": true,
+      "detail": "{\"mode\":\"daily\",\"toast\":\"每日挑战主题由今日种子决定\",\"shown\":true}"
+    },
+    {
+      "group": "appfeel",
+      "name": "Android 返回键（popstate）：游玩中先打开暂停弹层（不退出应用），再按一次恢复游玩",
+      "ok": true,
+      "detail": "paused=true resumed=true"
+    },
+    {
+      "group": "appfeel",
+      "name": "白标（White Label）：默认态非白标（原生品牌生效）",
+      "ok": true,
+      "detail": "{\"active\":false,\"source\":\"none\"}"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-se-320x568] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=dungeon scroll=320x568 vp=320x568 card=366/366 fits=true scrollable=false cta={\"x\":15,\"y\":453,\"w\":290,\"h\":46,\"r\":305,\"b\":499} modes=92x59@15,301 92x59@114,301 92x59@213,301 themes=92x59@15,384 92x59@114,384 92x59@213,384 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-se-320x568] 战斗 HUD（dungeon）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":9,\"y\":8,\"w\":187,\"h\":78,\"r\":196,\"b\":86} score={\"x\":205,\"y\":8,\"w\":60,\"h\":59,\"r\":265,\"b\":67} icons=pause:40x40@271,8 fullscreen:40x40@271,53 dpad={\"x\":159,\"y\":408,\"w\":152,\"h\":152,\"r\":311,\"b\":560} skills=44x48@9,469 44x48@59,469 44x48@109,469 auto={\"x\":9,\"y\":524,\"w\":82,\"h\":36,\"r\":91,\"b\":560} guide={\"x\":65,\"y\":375,\"w\":191,\"h\":27,\"r\":256,\"b\":402} overlays= offs=0 flags=11111111111111 calls=543 tris=143767 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[android-360x640] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=ice scroll=360x640 vp=360x640 card=366/366 fits=true scrollable=false cta={\"x\":15,\"y\":525,\"w\":330,\"h\":46,\"r\":345,\"b\":571} modes=105x59@15,373 105x59@127,373 105x59@240,373 themes=105x59@15,456 105x59@127,456 105x59@240,456 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[android-360x640] 战斗 HUD（ice）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":9,\"y\":8,\"w\":194,\"h\":78,\"r\":203,\"b\":86} score={\"x\":245,\"y\":8,\"w\":60,\"h\":59,\"r\":305,\"b\":67} icons=pause:40x40@311,8 fullscreen:40x40@311,53 dpad={\"x\":191,\"y\":472,\"w\":160,\"h\":160,\"r\":351,\"b\":632} skills=48x54@9,535 48x54@63,535 48x54@117,535 auto={\"x\":9,\"y\":596,\"w\":82,\"h\":36,\"r\":91,\"b\":632} guide={\"x\":85,\"y\":417,\"w\":191,\"h\":27,\"r\":276,\"b\":444} overlays= offs=0 flags=11111111111111 calls=462 tris=115727 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-15-390x844] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=library scroll=390x844 vp=390x844 card=433/433 fits=true scrollable=false cta={\"x\":15,\"y\":696,\"w\":360,\"h\":52,\"r\":375,\"b\":748} modes=115x59@15,540 115x59@137,540 115x59@260,540 themes=115x59@15,627 115x59@137,627 115x59@260,627 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-15-390x844] 战斗 HUD（library）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":9,\"y\":8,\"w\":205,\"h\":78,\"r\":214,\"b\":86} score={\"x\":275,\"y\":8,\"w\":60,\"h\":59,\"r\":335,\"b\":67} icons=pause:40x40@341,8 fullscreen:40x40@341,53 dpad={\"x\":210,\"y\":665,\"w\":171,\"h\":171,\"r\":381,\"b\":836} skills=51x57@9,736 51x57@66,736 51x57@122,736 auto={\"x\":9,\"y\":800,\"w\":82,\"h\":36,\"r\":91,\"b\":836} guide={\"x\":100,\"y\":621,\"w\":191,\"h\":27,\"r\":291,\"b\":648} overlays= offs=0 flags=11111111111111 calls=811 tris=191083 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[promax-430x932] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=dungeon scroll=430x932 vp=430x932 card=433/433 fits=true scrollable=false cta={\"x\":15,\"y\":784,\"w\":400,\"h\":52,\"r\":415,\"b\":836} modes=129x59@15,628 129x59@151,628 129x59@286,628 themes=129x59@15,715 129x59@151,715 129x59@286,715 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[promax-430x932] 战斗 HUD（dungeon）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":9,\"y\":8,\"w\":220,\"h\":78,\"r\":229,\"b\":86} score={\"x\":315,\"y\":8,\"w\":60,\"h\":59,\"r\":375,\"b\":67} icons=pause:40x40@381,8 fullscreen:40x40@381,53 dpad={\"x\":234,\"y\":737,\"w\":187,\"h\":187,\"r\":421,\"b\":924} skills=56x62@9,819 56x62@71,819 56x62@133,819 auto={\"x\":9,\"y\":888,\"w\":82,\"h\":36,\"r\":91,\"b\":924} guide={\"x\":120,\"y\":709,\"w\":191,\"h\":27,\"r\":311,\"b\":736} overlays= offs=0 flags=11111111111111 calls=542 tris=143627 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-cover-344x882] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=ice scroll=344x882 vp=344x882 card=433/433 fits=true scrollable=false cta={\"x\":15,\"y\":734,\"w\":314,\"h\":52,\"r\":329,\"b\":786} modes=100x59@15,578 100x59@122,578 100x59@229,578 themes=100x59@15,665 100x59@122,665 100x59@229,665 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-cover-344x882] 战斗 HUD（ice）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":9,\"y\":8,\"w\":193,\"h\":78,\"r\":202,\"b\":86} score={\"x\":229,\"y\":8,\"w\":60,\"h\":59,\"r\":289,\"b\":67} icons=pause:40x40@295,8 fullscreen:40x40@295,53 dpad={\"x\":179,\"y\":718,\"w\":156,\"h\":156,\"r\":335,\"b\":874} skills=48x54@9,777 48x54@63,777 48x54@117,777 auto={\"x\":9,\"y\":838,\"w\":82,\"h\":36,\"r\":91,\"b\":874} guide={\"x\":77,\"y\":659,\"w\":191,\"h\":27,\"r\":268,\"b\":686} overlays= offs=0 flags=11111111111111 calls=461 tris=114863 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-inner-673x841] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=library scroll=673x841 vp=673x841 card=433/433 fits=true scrollable=false cta={\"x\":82,\"y\":693,\"w\":510,\"h\":52,\"r\":592,\"b\":745} modes=165x59@82,537 165x59@254,537 165x59@426,537 themes=165x59@82,624 165x59@254,624 165x59@426,624 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-inner-673x841] 战斗 HUD（library）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":9,\"y\":8,\"w\":261,\"h\":78,\"r\":270,\"b\":86} score={\"x\":558,\"y\":8,\"w\":60,\"h\":59,\"r\":618,\"b\":67} icons=pause:40x40@624,8 fullscreen:40x40@624,53 dpad={\"x\":472,\"y\":641,\"w\":192,\"h\":192,\"r\":664,\"b\":833} skills=58x64@9,726 58x64@73,726 58x64@137,726 auto={\"x\":9,\"y\":797,\"w\":82,\"h\":36,\"r\":91,\"b\":833} guide={\"x\":241,\"y\":618,\"w\":191,\"h\":27,\"r\":432,\"b\":645} overlays= offs=0 flags=11111111111111 calls=818 tris=192991 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-inner-841x673-land] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=dungeon scroll=841x673 vp=841x673 card=394/394 fits=true scrollable=false cta={\"x\":26,\"y\":419,\"w\":325,\"h\":46,\"r\":351,\"b\":465} modes=104x59@26,263 104x59@137,263 104x59@247,263 themes=104x59@26,350 104x59@137,350 104x59@247,350 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-inner-841x673-land] 战斗 HUD（dungeon）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":8,\"y\":6,\"w\":259,\"h\":70,\"r\":267,\"b\":76} score={\"x\":689,\"y\":6,\"w\":53,\"h\":52,\"r\":742,\"b\":58} icons=pause:40x40@748,6 fullscreen:40x40@793,6 dpad={\"x\":656,\"y\":491,\"w\":176,\"h\":176,\"r\":832,\"b\":667} skills=56x60@9,564 56x60@71,564 56x60@133,564 auto={\"x\":9,\"y\":631,\"w\":82,\"h\":36,\"r\":91,\"b\":667} guide={\"x\":331,\"y\":529,\"w\":180,\"h\":24,\"r\":510,\"b\":553} overlays= offs=0 flags=11111111111111 calls=549 tris=147335 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[phone-land-844x390] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=ice scroll=844x390 vp=844x390 card=284/284 fits=true scrollable=false cta={\"x\":26,\"y\":241,\"w\":326,\"h\":46,\"r\":352,\"b\":287} modes=105x52@26,131 105x52@136,131 106x52@247,131 themes=105x52@26,183 105x52@136,183 106x52@247,183 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[phone-land-844x390] 战斗 HUD（ice）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":8,\"y\":6,\"w\":231,\"h\":52,\"r\":239,\"b\":58} score={\"x\":692,\"y\":6,\"w\":53,\"h\":52,\"r\":745,\"b\":58} icons=pause:40x40@751,6 fullscreen:40x40@796,6 dpad={\"x\":675,\"y\":224,\"w\":160,\"h\":160,\"r\":835,\"b\":384} skills=44x47@9,296 44x47@59,296 44x47@109,296 auto={\"x\":9,\"y\":350,\"w\":82,\"h\":34,\"r\":91,\"b\":384} guide={\"x\":332,\"y\":266,\"w\":180,\"h\":24,\"r\":512,\"b\":290} overlays= offs=0 flags=11111111111111 calls=474 tris=118867 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[legacy-land-480x320] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=library scroll=480x320 vp=480x320 card=284/284 fits=true scrollable=false cta={\"x\":26,\"y\":206,\"w\":174,\"h\":46,\"r\":200,\"b\":252} modes=55x52@26,96 55x52@86,96 55x52@145,96 themes=55x52@26,148 55x52@86,148 55x52@145,148 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[legacy-land-480x320] 战斗 HUD（library）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":8,\"y\":6,\"w\":171,\"h\":52,\"r\":179,\"b\":58} score={\"x\":328,\"y\":6,\"w\":53,\"h\":52,\"r\":381,\"b\":58} icons=pause:40x40@387,6 fullscreen:40x40@432,6 dpad={\"x\":319,\"y\":162,\"w\":152,\"h\":152,\"r\":471,\"b\":314} skills=44x46@9,227 44x46@59,227 44x46@109,227 auto={\"x\":9,\"y\":280,\"w\":82,\"h\":34,\"r\":91,\"b\":314} guide={\"x\":150,\"y\":196,\"w\":180,\"h\":24,\"r\":330,\"b\":220} overlays= offs=0 flags=11111111111111 calls=825 tris=194907 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-se-land-568x320] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=dungeon scroll=568x320 vp=568x320 card=284/284 fits=true scrollable=false cta={\"x\":26,\"y\":206,\"w\":211,\"h\":46,\"r\":237,\"b\":252} modes=67x52@26,96 67x52@98,96 67x52@170,96 themes=67x52@26,148 67x52@98,148 67x52@170,148 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-se-land-568x320] 战斗 HUD（dungeon）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":8,\"y\":6,\"w\":186,\"h\":52,\"r\":194,\"b\":58} score={\"x\":416,\"y\":6,\"w\":53,\"h\":52,\"r\":469,\"b\":58} icons=pause:40x40@475,6 fullscreen:40x40@520,6 dpad={\"x\":407,\"y\":162,\"w\":152,\"h\":152,\"r\":559,\"b\":314} skills=44x46@9,227 44x46@59,227 44x46@109,227 auto={\"x\":9,\"y\":280,\"w\":82,\"h\":34,\"r\":91,\"b\":314} guide={\"x\":194,\"y\":196,\"w\":180,\"h\":24,\"r\":374,\"b\":220} overlays= offs=0 flags=11111111111111 calls=552 tris=148127 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-8-land-667x375] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=ice scroll=667x375 vp=667x375 card=284/284 fits=true scrollable=false cta={\"x\":26,\"y\":233,\"w\":252,\"h\":46,\"r\":278,\"b\":279} modes=81x52@26,124 81x52@112,124 81x52@197,124 themes=81x52@26,176 81x52@112,176 81x52@197,176 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-8-land-667x375] 战斗 HUD（ice）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":8,\"y\":6,\"w\":207,\"h\":52,\"r\":215,\"b\":58} score={\"x\":515,\"y\":6,\"w\":53,\"h\":52,\"r\":568,\"b\":58} icons=pause:40x40@574,6 fullscreen:40x40@619,6 dpad={\"x\":503,\"y\":214,\"w\":155,\"h\":155,\"r\":658,\"b\":369} skills=44x46@9,282 44x46@59,282 44x46@109,282 auto={\"x\":9,\"y\":335,\"w\":82,\"h\":34,\"r\":91,\"b\":369} guide={\"x\":244,\"y\":251,\"w\":180,\"h\":24,\"r\":423,\"b\":275} overlays= offs=0 flags=11111111111111 calls=474 tris=118867 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-x-land-812x375] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=library scroll=812x375 vp=812x375 card=284/284 fits=true scrollable=false cta={\"x\":26,\"y\":233,\"w\":313,\"h\":46,\"r\":339,\"b\":279} modes=101x52@26,124 101x52@132,124 101x52@238,124 themes=101x52@26,176 101x52@132,176 101x52@238,176 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[iphone-x-land-812x375] 战斗 HUD（library）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":8,\"y\":6,\"w\":231,\"h\":52,\"r\":239,\"b\":58} score={\"x\":660,\"y\":6,\"w\":53,\"h\":52,\"r\":713,\"b\":58} icons=pause:40x40@719,6 fullscreen:40x40@764,6 dpad={\"x\":648,\"y\":214,\"w\":155,\"h\":155,\"r\":803,\"b\":369} skills=44x46@9,282 44x46@59,282 44x46@109,282 auto={\"x\":9,\"y\":335,\"w\":82,\"h\":34,\"r\":91,\"b\":369} guide={\"x\":316,\"y\":251,\"w\":180,\"h\":24,\"r\":496,\"b\":275} overlays= offs=0 flags=11111111111111 calls=825 tris=194907 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[promax-land-932x430] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=dungeon scroll=932x430 vp=932x430 card=284/284 fits=true scrollable=false cta={\"x\":26,\"y\":261,\"w\":363,\"h\":46,\"r\":389,\"b\":307} modes=118x52@26,151 118x52@149,151 118x52@272,151 themes=118x52@26,203 118x52@149,203 118x52@272,203 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[promax-land-932x430] 战斗 HUD（dungeon）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":8,\"y\":6,\"w\":231,\"h\":52,\"r\":239,\"b\":58} score={\"x\":780,\"y\":6,\"w\":53,\"h\":52,\"r\":833,\"b\":58} icons=pause:40x40@839,6 fullscreen:40x40@884,6 dpad={\"x\":759,\"y\":260,\"w\":164,\"h\":164,\"r\":923,\"b\":424} skills=47x52@9,331 47x52@62,331 47x52@116,331 auto={\"x\":9,\"y\":390,\"w\":82,\"h\":34,\"r\":91,\"b\":424} guide={\"x\":376,\"y\":306,\"w\":180,\"h\":24,\"r\":556,\"b\":330} overlays= offs=0 flags=11111111111111 calls=552 tris=148127 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-cover-land-882x344] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=ice scroll=882x344 vp=882x344 card=284/284 fits=true scrollable=false cta={\"x\":26,\"y\":218,\"w\":342,\"h\":46,\"r\":368,\"b\":264} modes=111x52@26,108 111x52@142,108 111x52@258,108 themes=111x52@26,160 111x52@142,160 111x52@258,160 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[fold-cover-land-882x344] 战斗 HUD（ice）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":8,\"y\":6,\"w\":231,\"h\":52,\"r\":239,\"b\":58} score={\"x\":730,\"y\":6,\"w\":53,\"h\":52,\"r\":783,\"b\":58} icons=pause:40x40@789,6 fullscreen:40x40@834,6 dpad={\"x\":721,\"y\":186,\"w\":152,\"h\":152,\"r\":873,\"b\":338} skills=44x46@9,251 44x46@59,251 44x46@109,251 auto={\"x\":9,\"y\":304,\"w\":82,\"h\":34,\"r\":91,\"b\":338} guide={\"x\":351,\"y\":220,\"w\":180,\"h\":24,\"r\":531,\"b\":244} overlays= offs=0 flags=11111111111111 calls=474 tris=118867 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-mini-744x1133] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=library scroll=744x1133 vp=744x1133 card=433/433 fits=true scrollable=false cta={\"x\":117,\"y\":985,\"w\":510,\"h\":52,\"r\":627,\"b\":1037} modes=165x59@117,829 165x59@289,829 165x59@462,829 themes=165x59@117,916 165x59@289,916 165x59@462,916 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-mini-744x1133] 战斗 HUD（library）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":9,\"y\":8,\"w\":261,\"h\":78,\"r\":270,\"b\":86} score={\"x\":629,\"y\":8,\"w\":60,\"h\":59,\"r\":689,\"b\":67} icons=pause:40x40@695,8 fullscreen:40x40@695,53 dpad={\"x\":543,\"y\":933,\"w\":192,\"h\":192,\"r\":735,\"b\":1125} skills=58x64@9,1018 58x64@73,1018 58x64@137,1018 auto={\"x\":9,\"y\":1089,\"w\":82,\"h\":36,\"r\":91,\"b\":1125} guide={\"x\":277,\"y\":910,\"w\":191,\"h\":27,\"r\":468,\"b\":937} overlays= offs=0 flags=11111111111111 calls=813 tris=191619 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-mini-land-1133x744] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=dungeon scroll=1133x744 vp=1133x744 card=394/394 fits=true scrollable=false cta={\"x\":26,\"y\":455,\"w\":402,\"h\":46,\"r\":428,\"b\":501} modes=129x59@26,299 129x59@162,299 129x59@299,299 themes=129x59@26,386 129x59@162,386 129x59@299,386 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-mini-land-1133x744] 战斗 HUD（dungeon）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":8,\"y\":6,\"w\":259,\"h\":70,\"r\":267,\"b\":76} score={\"x\":981,\"y\":6,\"w\":53,\"h\":52,\"r\":1034,\"b\":58} icons=pause:40x40@1040,6 fullscreen:40x40@1085,6 dpad={\"x\":948,\"y\":562,\"w\":176,\"h\":176,\"r\":1124,\"b\":738} skills=56x60@9,635 56x60@71,635 56x60@133,635 auto={\"x\":9,\"y\":702,\"w\":82,\"h\":36,\"r\":91,\"b\":738} guide={\"x\":477,\"y\":600,\"w\":180,\"h\":24,\"r\":656,\"b\":624} overlays= offs=0 flags=11111111111111 calls=552 tris=148127 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-768x1024] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=ice scroll=768x1024 vp=768x1024 card=433/433 fits=true scrollable=false cta={\"x\":129,\"y\":876,\"w\":510,\"h\":52,\"r\":639,\"b\":928} modes=165x59@129,720 165x59@301,720 165x59@474,720 themes=165x59@129,807 165x59@301,807 165x59@474,807 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-768x1024] 战斗 HUD（ice）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":9,\"y\":8,\"w\":261,\"h\":78,\"r\":270,\"b\":86} score={\"x\":653,\"y\":8,\"w\":60,\"h\":59,\"r\":713,\"b\":67} icons=pause:40x40@719,8 fullscreen:40x40@719,53 dpad={\"x\":567,\"y\":824,\"w\":192,\"h\":192,\"r\":759,\"b\":1016} skills=58x64@9,909 58x64@73,909 58x64@137,909 auto={\"x\":9,\"y\":980,\"w\":82,\"h\":36,\"r\":91,\"b\":1016} guide={\"x\":289,\"y\":801,\"w\":191,\"h\":27,\"r\":480,\"b\":828} overlays= offs=0 flags=11111111111111 calls=462 tris=115579 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-1024x768-land] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=library scroll=1024x768 vp=1024x768 card=394/394 fits=true scrollable=false cta={\"x\":26,\"y\":467,\"w\":402,\"h\":46,\"r\":428,\"b\":513} modes=129x59@26,311 129x59@162,311 129x59@299,311 themes=129x59@26,398 129x59@162,398 129x59@299,398 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-1024x768-land] 战斗 HUD（library）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":8,\"y\":6,\"w\":259,\"h\":70,\"r\":267,\"b\":76} score={\"x\":872,\"y\":6,\"w\":53,\"h\":52,\"r\":925,\"b\":58} icons=pause:40x40@931,6 fullscreen:40x40@976,6 dpad={\"x\":839,\"y\":586,\"w\":176,\"h\":176,\"r\":1015,\"b\":762} skills=56x60@9,659 56x60@71,659 56x60@133,659 auto={\"x\":9,\"y\":726,\"w\":82,\"h\":36,\"r\":91,\"b\":762} guide={\"x\":422,\"y\":624,\"w\":180,\"h\":24,\"r\":602,\"b\":648} overlays= offs=0 flags=11111111111111 calls=823 tris=194511 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-820x1180] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=dungeon scroll=820x1180 vp=820x1180 card=433/433 fits=true scrollable=false cta={\"x\":155,\"y\":1032,\"w\":510,\"h\":52,\"r\":665,\"b\":1084} modes=165x59@155,876 165x59@327,876 165x59@500,876 themes=165x59@155,963 165x59@327,963 165x59@500,963 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-820x1180] 战斗 HUD（dungeon）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":9,\"y\":8,\"w\":261,\"h\":78,\"r\":270,\"b\":86} score={\"x\":705,\"y\":8,\"w\":60,\"h\":59,\"r\":765,\"b\":67} icons=pause:40x40@771,8 fullscreen:40x40@771,53 dpad={\"x\":619,\"y\":980,\"w\":192,\"h\":192,\"r\":811,\"b\":1172} skills=58x64@9,1065 58x64@73,1065 58x64@137,1065 auto={\"x\":9,\"y\":1136,\"w\":82,\"h\":36,\"r\":91,\"b\":1172} guide={\"x\":315,\"y\":957,\"w\":191,\"h\":27,\"r\":506,\"b\":984} overlays= offs=0 flags=11111111111111 calls=543 tris=143767 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-1180x820-land] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=ice scroll=1180x820 vp=1180x820 card=394/394 fits=true scrollable=false cta={\"x\":26,\"y\":493,\"w\":402,\"h\":46,\"r\":428,\"b\":539} modes=129x59@26,337 129x59@162,337 129x59@299,337 themes=129x59@26,424 129x59@162,424 129x59@299,424 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-1180x820-land] 战斗 HUD（ice）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":8,\"y\":6,\"w\":259,\"h\":70,\"r\":267,\"b\":76} score={\"x\":1028,\"y\":6,\"w\":53,\"h\":52,\"r\":1081,\"b\":58} icons=pause:40x40@1087,6 fullscreen:40x40@1132,6 dpad={\"x\":995,\"y\":638,\"w\":176,\"h\":176,\"r\":1171,\"b\":814} skills=56x60@9,711 56x60@71,711 56x60@133,711 auto={\"x\":9,\"y\":778,\"w\":82,\"h\":36,\"r\":91,\"b\":814} guide={\"x\":500,\"y\":676,\"w\":180,\"h\":24,\"r\":680,\"b\":700} overlays= offs=0 flags=11111111111111 calls=474 tris=118867 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro11-834x1194] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=library scroll=834x1194 vp=834x1194 card=433/433 fits=true scrollable=false cta={\"x\":162,\"y\":1046,\"w\":510,\"h\":52,\"r\":672,\"b\":1098} modes=165x59@162,890 165x59@334,890 165x59@507,890 themes=165x59@162,977 165x59@334,977 165x59@507,977 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro11-834x1194] 战斗 HUD（library）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":9,\"y\":8,\"w\":261,\"h\":78,\"r\":270,\"b\":86} score={\"x\":719,\"y\":8,\"w\":60,\"h\":59,\"r\":779,\"b\":67} icons=pause:40x40@785,8 fullscreen:40x40@785,53 dpad={\"x\":633,\"y\":994,\"w\":192,\"h\":192,\"r\":825,\"b\":1186} skills=58x64@9,1079 58x64@73,1079 58x64@137,1079 auto={\"x\":9,\"y\":1150,\"w\":82,\"h\":36,\"r\":91,\"b\":1186} guide={\"x\":322,\"y\":971,\"w\":191,\"h\":27,\"r\":513,\"b\":998} overlays= offs=0 flags=11111111111111 calls=813 tris=191619 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro129-1024x1366] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=dungeon scroll=1024x1366 vp=1024x1366 card=433/433 fits=true scrollable=false cta={\"x\":257,\"y\":1218,\"w\":510,\"h\":52,\"r\":767,\"b\":1270} modes=165x59@257,1062 165x59@429,1062 165x59@602,1062 themes=165x59@257,1149 165x59@429,1149 165x59@602,1149 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro129-1024x1366] 战斗 HUD（dungeon）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":9,\"y\":8,\"w\":261,\"h\":78,\"r\":270,\"b\":86} score={\"x\":909,\"y\":8,\"w\":60,\"h\":59,\"r\":969,\"b\":67} icons=pause:40x40@975,8 fullscreen:40x40@975,53 dpad={\"x\":823,\"y\":1166,\"w\":192,\"h\":192,\"r\":1015,\"b\":1358} skills=58x64@9,1251 58x64@73,1251 58x64@137,1251 auto={\"x\":9,\"y\":1322,\"w\":82,\"h\":36,\"r\":91,\"b\":1358} guide={\"x\":417,\"y\":1143,\"w\":191,\"h\":27,\"r\":608,\"b\":1170} overlays= offs=0 flags=11111111111111 calls=543 tris=143623 rooms=2 en=1"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro129-land-1366x1024] 主菜单：无横溢 / 满屏画布 / 三模式卡·三主题卡·开始 CTA 均 ≥44px / 副标题完整 / 设置全屏钮可达 / 不越界 / 零报错",
+      "ok": true,
+      "detail": "theme=ice scroll=1366x1024 vp=1366x1024 card=394/394 fits=true scrollable=false cta={\"x\":26,\"y\":595,\"w\":402,\"h\":46,\"r\":428,\"b\":641} modes=129x59@26,439 129x59@162,439 129x59@299,439 themes=129x59@26,526 129x59@162,526 129x59@299,526 tools=47x36,47x36 hOffs=[] overlaps=[] tOffs=[] vOffs=[] small=[] smallP=[] subs=0 err=0"
+    },
+    {
+      "group": "matrix",
+      "name": "[ipad-pro129-land-1366x1024] 战斗 HUD（ice）：楼层·血条·得分·暂停/全屏·三技能·方向键·自动·传送门全部在屏内且互不遮挡 / 触控钮 ≥44px（图标钮 ≥40px）/ 场景就绪 / 零报错",
+      "ok": true,
+      "detail": "screen=playing/playing/playing topLeft={\"x\":8,\"y\":6,\"w\":259,\"h\":70,\"r\":267,\"b\":76} score={\"x\":1214,\"y\":6,\"w\":53,\"h\":52,\"r\":1267,\"b\":58} icons=pause:40x40@1273,6 fullscreen:40x40@1318,6 dpad={\"x\":1181,\"y\":842,\"w\":176,\"h\":176,\"r\":1357,\"b\":1018} skills=56x60@9,915 56x60@71,915 56x60@133,915 auto={\"x\":9,\"y\":982,\"w\":82,\"h\":36,\"r\":91,\"b\":1018} guide={\"x\":593,\"y\":880,\"w\":180,\"h\":24,\"r\":773,\"b\":904} overlays= offs=0 flags=11111111111111 calls=474 tris=118867 rooms=2 en=1"
+    },
+    {
+      "group": "probes",
+      "name": "主题场景 [dungeon]：菜单 3D 房间就绪（≥8 件场景道具 / 主角与 3 小怪 / 贴图与绘制正常）",
+      "ok": true,
+      "detail": "{\"theme\":\"dungeon\",\"roomReady\":true,\"props\":61,\"entities\":4,\"enemies\":3,\"calls\":580,\"tris\":160667,\"tex\":28,\"err\":0}"
+    },
+    {
+      "group": "probes",
+      "name": "主题场景 [ice]：菜单 3D 房间就绪（≥8 件场景道具 / 主角与 3 小怪 / 贴图与绘制正常）",
+      "ok": true,
+      "detail": "{\"theme\":\"ice\",\"roomReady\":true,\"props\":61,\"entities\":4,\"enemies\":3,\"calls\":470,\"tris\":126931,\"tex\":28,\"err\":0}"
+    },
+    {
+      "group": "probes",
+      "name": "主题场景 [library]：菜单 3D 房间就绪（≥8 件场景道具 / 主角与 3 小怪 / 贴图与绘制正常）",
+      "ok": true,
+      "detail": "{\"theme\":\"library\",\"roomReady\":true,\"props\":61,\"entities\":4,\"enemies\":3,\"calls\":855,\"tris\":206895,\"tex\":28,\"err\":0}"
+    },
+    {
+      "group": "probes",
+      "name": "ultra 档：SSAO + Bloom + SMAA 后处理生效，DPR=2，画布像素与 CSS 尺寸 2× 匹配",
+      "ok": true,
+      "detail": "{\"quality\":\"ultra\",\"dpr\":2,\"cw\":780,\"ch\":1688,\"cssW\":390,\"cssH\":844,\"flags\":{\"ssao\":true,\"bloom\":true,\"smaa\":true}}"
+    },
+    {
+      "group": "probes",
+      "name": "渲染预算（沉眠地牢 · 第 1 层）：draw calls ≤ 1600 / 三角面 > 80000 / 贴图 ≥ 16 / 几何体 ≥ 60 / 布景 ≥ 8 件 / 灯 ≥ 3",
+      "ok": true,
+      "detail": "calls=568 tris=154491 tex=28 geo=460 props=61 lights=6 cam=[1.59,16.41,12.8]"
+    },
+    {
+      "group": "probes",
+      "name": "暂停弹层：点击 HUD 暂停钮打开 / 继续·重开·设置·退出齐全 / 主按钮 ≥44px / 不溢出",
+      "ok": true,
+      "detail": "open=true phase=paused/pause scrollOK=true acts=resume,restart,open-settings,quit main=317x44,317x44,317x44,317x44"
+    },
+    {
+      "group": "probes",
+      "name": "暂停后继续战斗：回到游玩状态且弹层关闭",
+      "ok": true,
+      "detail": "resumed=true"
+    },
+    {
+      "group": "probes",
+      "name": "WebGL 上下文丢失：事件被接管（preventDefault）并弹出图形中断恢复提示（画面暂时中断，正在恢复…），应用零错误",
+      "ok": true,
+      "detail": "prevented=true toast=画面上下文丢失，正在恢复… shown=true err=0 phase=playing"
+    },
+    {
+      "group": "probes",
+      "name": "WebGL 上下文恢复：弹出「画面已恢复」，应用零错误",
+      "ok": true,
+      "detail": "toast=画面已恢复 errors=0"
+    },
+    {
+      "group": "safe",
+      "name": "[safe-notch-390x844] 主菜单安全区 47/0/34/0：品牌·三模式卡·三主题卡·开始 CTA·设置/全屏钮·底栏全部避开刘海与底部横条",
+      "ok": true,
+      "detail": "brand={\"x\":15,\"y\":391,\"w\":360,\"h\":42,\"r\":375,\"b\":433} cta={\"x\":15,\"y\":662,\"w\":360,\"h\":52,\"r\":375,\"b\":714} tools=[{\"act\":\"settings\",\"x\":15,\"y\":764,\"w\":47,\"h\":36,\"r\":62,\"b\":800},{\"act\":\"fullscreen\",\"x\":70,\"y\":764,\"w\":47,\"h\":36,\"r\":117,\"b\":800}] themes0={\"theme\":\"dungeon\",\"x\":15,\"y\":593,\"w\":115,\"h\":59,\"r\":130,\"b\":652} last={\"theme\":\"library\",\"x\":260,\"y\":593,\"w\":115,\"h\":59,\"r\":375,\"b\":652} foot={\"x\":15,\"y\":764,\"w\":360,\"h\":36,\"r\":375,\"b\":800}"
+    },
+    {
+      "group": "safe",
+      "name": "[safe-notch-390x844] 战斗 HUD 安全区：楼层·血条·得分·暂停/全屏·三技能·方向键·自动全部避开刘海与底部横条",
+      "ok": true,
+      "detail": "topLeft={\"x\":9,\"y\":55,\"w\":162,\"h\":77,\"r\":171,\"b\":132} score={\"x\":285,\"y\":55,\"w\":50,\"h\":59,\"r\":335,\"b\":114} icons=[{\"act\":\"pause\",\"x\":341,\"y\":55,\"w\":40,\"h\":40,\"r\":381,\"b\":95},{\"act\":\"fullscreen\",\"x\":341,\"y\":100,\"w\":40,\"h\":40,\"r\":381,\"b\":140}] dpad={\"x\":210,\"y\":631,\"w\":171,\"h\":171,\"r\":381,\"b\":802} skills=[{\"x\":9,\"y\":702,\"w\":51,\"h\":57,\"r\":60,\"b\":759},{\"x\":66,\"y\":702,\"w\":51,\"h\":57,\"r\":116,\"b\":759},{\"x\":122,\"y\":702,\"w\":51,\"h\":57,\"r\":173,\"b\":759}] auto={\"x\":9,\"y\":766,\"w\":82,\"h\":36,\"r\":91,\"b\":802}"
+    },
+    {
+      "group": "safe",
+      "name": "[safe-notch-844x390-land] 主菜单安全区 0/47/21/47：品牌·三模式卡·三主题卡·开始 CTA·设置/全屏钮·底栏全部避开刘海与底部横条",
+      "ok": true,
+      "detail": "brand={\"x\":73,\"y\":54,\"w\":326,\"h\":42,\"r\":399,\"b\":96} cta={\"x\":73,\"y\":230,\"w\":326,\"h\":46,\"r\":399,\"b\":276} tools=[{\"act\":\"settings\",\"x\":73,\"y\":281,\"w\":47,\"h\":36,\"r\":120,\"b\":317},{\"act\":\"fullscreen\",\"x\":128,\"y\":281,\"w\":47,\"h\":36,\"r\":175,\"b\":317}] themes0={\"theme\":\"dungeon\",\"x\":73,\"y\":173,\"w\":105,\"h\":52,\"r\":178,\"b\":224} last={\"theme\":\"library\",\"x\":294,\"y\":173,\"w\":106,\"h\":52,\"r\":399,\"b\":224} foot={\"x\":73,\"y\":281,\"w\":326,\"h\":36,\"r\":399,\"b\":317}"
+    },
+    {
+      "group": "safe",
+      "name": "[safe-notch-844x390-land] 战斗 HUD 安全区：楼层·血条·得分·暂停/全屏·三技能·方向键·自动全部避开刘海与底部横条",
+      "ok": true,
+      "detail": "topLeft={\"x\":55,\"y\":6,\"w\":188,\"h\":49,\"r\":243,\"b\":55} score={\"x\":650,\"y\":6,\"w\":48,\"h\":52,\"r\":698,\"b\":58} icons=[{\"act\":\"pause\",\"x\":704,\"y\":6,\"w\":40,\"h\":40,\"r\":744,\"b\":46},{\"act\":\"fullscreen\",\"x\":749,\"y\":6,\"w\":40,\"h\":40,\"r\":789,\"b\":46}] dpad={\"x\":628,\"y\":203,\"w\":160,\"h\":160,\"r\":788,\"b\":363} skills=[{\"x\":56,\"y\":275,\"w\":44,\"h\":47,\"r\":100,\"b\":322},{\"x\":106,\"y\":275,\"w\":44,\"h\":47,\"r\":150,\"b\":322},{\"x\":156,\"y\":275,\"w\":44,\"h\":47,\"r\":200,\"b\":322}] auto={\"x\":56,\"y\":329,\"w\":82,\"h\":34,\"r\":138,\"b\":363}"
+    },
+    {
+      "group": "safe",
+      "name": "[safe-ipad-820x1180] 主菜单安全区 24/0/20/0：品牌·三模式卡·三主题卡·开始 CTA·设置/全屏钮·底栏全部避开刘海与底部横条",
+      "ok": true,
+      "detail": "brand={\"x\":155,\"y\":741,\"w\":510,\"h\":42,\"r\":665,\"b\":783} cta={\"x\":155,\"y\":1012,\"w\":510,\"h\":52,\"r\":665,\"b\":1064} tools=[{\"act\":\"settings\",\"x\":155,\"y\":1114,\"w\":47,\"h\":36,\"r\":202,\"b\":1150},{\"act\":\"fullscreen\",\"x\":210,\"y\":1114,\"w\":47,\"h\":36,\"r\":257,\"b\":1150}] themes0={\"theme\":\"dungeon\",\"x\":155,\"y\":943,\"w\":165,\"h\":59,\"r\":320,\"b\":1002} last={\"theme\":\"library\",\"x\":500,\"y\":943,\"w\":165,\"h\":59,\"r\":665,\"b\":1002} foot={\"x\":155,\"y\":1114,\"w\":510,\"h\":36,\"r\":665,\"b\":1150}"
+    },
+    {
+      "group": "safe",
+      "name": "[safe-ipad-820x1180] 战斗 HUD 安全区：楼层·血条·得分·暂停/全屏·三技能·方向键·自动全部避开刘海与底部横条",
+      "ok": true,
+      "detail": "topLeft={\"x\":9,\"y\":32,\"w\":218,\"h\":77,\"r\":227,\"b\":109} score={\"x\":715,\"y\":32,\"w\":50,\"h\":59,\"r\":765,\"b\":91} icons=[{\"act\":\"pause\",\"x\":771,\"y\":32,\"w\":40,\"h\":40,\"r\":811,\"b\":72},{\"act\":\"fullscreen\",\"x\":771,\"y\":77,\"w\":40,\"h\":40,\"r\":811,\"b\":117}] dpad={\"x\":619,\"y\":960,\"w\":192,\"h\":192,\"r\":811,\"b\":1152} skills=[{\"x\":9,\"y\":1045,\"w\":58,\"h\":64,\"r\":67,\"b\":1109},{\"x\":73,\"y\":1045,\"w\":58,\"h\":64,\"r\":131,\"b\":1109},{\"x\":137,\"y\":1045,\"w\":58,\"h\":64,\"r\":195,\"b\":1109}] auto={\"x\":9,\"y\":1116,\"w\":82,\"h\":36,\"r\":91,\"b\":1152}"
+    },
+    {
+      "group": "runtime",
+      "name": "全程零未捕获异常 / 零 console error / 零 HTTP 错误 / 零应用错误",
+      "ok": true,
+      "detail": "{\"exceptions\":[],\"consoleErrors\":[],\"logErrors\":[],\"http\":[]}"
+    }
+  ]
+}

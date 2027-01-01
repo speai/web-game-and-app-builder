@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "baseUrl": "http://127.0.0.1:8188",
+  "workflow": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\workflows\\z-image-escape-room.json",
+  "models": [
+    "z_image_turbo_int8_convrot.safetensors",
+    "qwen_3_4b.safetensors",
+    "ae.safetensors"
+  ],
+  "promptId": "79758ada-0d0f-4e0a-9da3-ff26becfcd3d",
+  "comfyuiVersion": "0.50.0",
+  "device": "cuda:0 NVIDIA GeForce RTX 5090 Laptop GPU : cudaMallocAsync",
+  "seed": 4111,
+  "promptText": "手机游戏应用图标设计：一扇半开的古老雕花木门，温暖金色光芒从门缝倾泻而出，门上镶嵌华丽黄铜钥匙孔、齿轮与罗盘纹饰，深蓝墨绿神秘背景带星尘与萤火微光，3D 卡通渲染旗舰手游图标质感，中心构图，光影立体，干净醒目，无文字。",
+  "overrides": {
+    "5": {
+      "text": "手机游戏应用图标设计：一扇半开的古老雕花木门，温暖金色光芒从门缝倾泻而出，门上镶嵌华丽黄铜钥匙孔、齿轮与罗盘纹饰，深蓝墨绿神秘背景带星尘与萤火微光，3D 卡通渲染旗舰手游图标质感，中心构图，光影立体，干净醒目，无文字。"
+    },
+    "7": {
+      "width": 1024,
+      "height": 1024
+    },
+    "8": {
+      "seed": 4111
+    },
+    "10": {
+      "filename_prefix": "games3d/escape-room/icon-master"
+    }
+  },
+  "image": {
+    "nodeId": "10",
+    "filename": "icon-master_00001_.png",
+    "subfolder": "games3d\\escape-room",
+    "type": "output"
+  },
+  "output": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\escape-room\\comfy\\selected\\icon-master.png",
+  "bytes": 1047941,
+  "queueWaitAndRunMs": 14348,
+  "polls": 15,
+  "totalMs": 14415,
+  "wallMs": 14516,
+  "statsFile": null
+}

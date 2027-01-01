@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "device": "auto",
+  "engineInfo": {
+    "engineRequested": null
+  },
+  "demo": false,
+  "inBlend": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\blender\\beach-umbrella.blend",
+  "out": "C:\\Users\\chenhua\\Desktop\\3d-game-generator\\apps\\kart-lap\\public\\assets\\models\\beach-umbrella.glb",
+  "bytes": 10148,
+  "elapsedMs": 356.0,
+  "scene": "Scene",
+  "objectCount": 3,
+  "objectsByType": {
+    "MESH": 3
+  },
+  "meshes": [
+    {
+      "name": "Base",
+      "vertices": 28,
+      "triangles": 52,
+      "materials": [
+        "Stone"
+      ]
+    },
+    {
+      "name": "Pole",
+      "vertices": 16,
+      "triangles": 28,
+      "materials": [
+        "White"
+      ]
+    },
+    {
+      "name": "Canopy",
+      "vertices": 33,
+      "triangles": 48,
+      "materials": [
+        "Paint",
+        "White"
+      ]
+    }
+  ],
+  "totalVertices": 77,
+  "totalTriangles": 128,
+  "materials": [
+    "Paint",
+    "Stone",
+    "White"
+  ],
+  "images": [],
+  "actions": 0,
+  "keepCameras": false,
+  "keepLights": false
+}
