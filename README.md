@@ -83,9 +83,11 @@ npm run workbench:build    # 构建工作台静态壳
 npm run workbench:preview  # 预览构建产物
 npm run smoke:workbench    # 37 项无头 Edge 端到端冒烟（本地 Vite preview）
 npm run probe:workbench-ia # 42 项工作台 IA / 筛选 / URL / 双语 / 移动端探针
-npm run probe:webapps      # 62 项 Web 应用交互 / 导出 / 英文 / 离线探针
+npm run probe:webapps      # 130 项 12 个 Web 应用交互 / 导出 / 英文 / 离线探针
+npm run probe:2d-en        # 123 个 2D 模板英文固定标签探针（固定标签 0 违规）
 npm run probe:beta         # 25 项 Beta 界面探针（英文 / 主题 / 四控件 / 法律 / 移动端）
-npm run audit:en           # 70 步英文界面审计（0 中文残留，含 2D/3D/Web 制作档案）
+npm run audit:en           # 82 步英文界面审计（0 中文残留，含 2D/3D/Web 制作档案）
+npm run audit:web-capabilities # Web 应用能力声明 / 实现 / 探针三层门禁（12/12）
 npm run audit:bundle       # 工作台构建体积预算审计
 npm run probe:live         # 线上站点复验（部署后运行）
 
@@ -123,18 +125,20 @@ npm run smoke:workbench
 - **上游模型**：Z-Image-Turbo、ACE-Step 1.5 XL Turbo、Wan2.2 I2V-A14B 等全部 Apache-2.0 / MIT 零附加条件；MiniMax H3、LTX-2.5、HunyuanVideo 1.5、FLUX dev、FLUX.2 klein 9B、Qwen-Image-2.1 omni 等附条件模型**不进入**底座、素材库或分发物。
 - 第三方依赖与模型清单见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。名称 SpecForge / 造游工坊未做商标注册检索。
 
-## 当前状态（2027-01-01，v0.3.0-alpha.1 应用工坊预览）
+## 当前状态（2027-01-01，v0.3.0-beta.1 应用工坊）
 
-- **应用工坊工作台改版已落地**（`docs/07` Phase A–E）：149 条目录（2D 123 + 3D 20 + Web 应用 6）、`engines/web` + 6 个 Web 试点应用、顶部 `游戏 / 应用` 一级切换、左侧两级筛选与能力面板、URL / localStorage 兼容迁移、英文 0 中文残留、明暗主题与 390 / 768 / 1440 响应式。
-- **自动门禁全绿**：`typecheck` 通过；`npm test` 目录 18/18 + vitest 93/93；`catalog:check` 149 / `gamespec:check` 143 / `assetforge:check` 1,455；`probe:workbench-ia` **42/42**；`probe:webapps` **62/62**；`smoke:workbench` **37/37**（Vite preview 与本地静态站 `dist-site/` 各一次）；`probe:beta` **25/25**；`audit:en` **70 步 0 findings**；`audit:bundle` **PASS**（入口 268.9 KB gzip / JS 合计 302.1 KB gzip）；`audit-workbench` **0 findings**。报告与截图在 `docs/probes/`。
-- **版本与发布**：`package.json` / `package-lock.json` / `engines/web` / `SITE_VERSION` 统一 `0.3.0-alpha.1`；`docs/06` 路线图、`docs/07` 详细计划与实施结果、`docs/05` §8 发布记录、本 README 与 `HANDOFF` 已同步；站点静态站构建通过（4,036 文件 / 772.29 MiB）。公开快照提交 `38105ef` 已部署线上（Actions run `53123452442` 成功），线上复验：smoke **37/37**、英文专项 **7/7**、线上 Web 应用全量探针 **62/62**。
+- **应用工坊扩到 12 个 Web 应用**：目录 **155 条**（2D 123 + 3D 20 + Web 应用 12）。新增 6 个零远程纯前端应用：倒计时与纪念日 `countdown`、随堂测验 `quiz`、电子邀请函 `invitation`、作品集 `portfolio`、分账器 `split-bill`、配色生成器 `color-palette`；原有 6 个为番茄钟 / 单位换算 / 闪卡记忆 / 活动落地页 / 白噪音机 / 封面排版器。7 个应用 family 全部非空（工具 3 / 学习 2 / 活动与营销 2 / 展示 1 / 创意生活 1 / 数据 1 / 生成器 2）。
+- **Web 应用能力声明门禁**：`scripts/audit-web-capabilities.mjs` 三层检查（声明层已知能力、强制 `offline`+`pwa`、双语/许可；实现层 `appShell`/无远程/本地存储/Canvas PNG/SVG/CSV/剪贴板/音频、skip-link + 唯一 h1、`@media`；探针层登记与真实断言），**12/12 pass**；`tests/web-capabilities.test.mjs` 3 项通过；Web AppSpec 升为 4 道门禁（新增 `capabilities`）。
+- **2D 游戏内固定标签英文化（M3）**：不改独立仓 `engines/2d`，在根仓 `packages/engine-adapters/src/i18n-2d.ts` 维护英文固定标签词典（490 条）与 52 条动态规则，由 `engine2d.ts` 在英文模式的预览 / 单文件 / PWA ZIP 拼装前注入自包含脚本（DOM 文本、`aria-label/title/placeholder/alt`、Canvas `fillText/strokeText/measureText`，`MutationObserver` 覆盖动态内容）。`probe:2d-en` **123/123 通过、固定标签违规 0**；`probe:2d` 全量导出 **492 单文件 + 212 PWA failures=0**。各模板独有的玩法提示、物品名、题库/成语/汉字等**内容型中文不做机翻**，在报告中如实统计（初始画面 832 条文本 / 1324 条属性，详见 `docs/probes/2027-01-01-2d-en.json`）。
+- **自动门禁全绿**：`typecheck` 通过；`npm test` 目录 21/21 + vitest **95/95**；`catalog:check` 155 / `gamespec:check` 143 / `assetforge:check` 1,455；`probe:workbench-ia` **42/42**；`probe:webapps` **130/130**；`smoke:workbench` **37/37**；`probe:beta` **25/25**；`audit:en` **82 步 0 findings**；`probe:2d-en` **123/123**；`audit:bundle` **PASS**（入口 **286.6 KB gzip** / 1,067 KB raw，JS 合计 349.1 KB gzip，预算 320 / 384）；报告与截图在 `docs/probes/`。
+- **版本与发布**：根 `package.json` / `package-lock.json` / `engines/web` / 12 个 Web manifest / `SITE_VERSION` 统一 `0.3.0-beta.1`；首页 meta/og 改 155 模板；`docs/05` §9、`docs/06` §11、`docs/07` §14、本 README 与 `HANDOFF` 已同步本轮；发布快照与线上复验见 `docs/05` §9。
 - **历史基线**：第六轮收口与公开发布记录见 [`docs/04-全量核验报告-2026-12-31.md`](docs/04-全量核验报告-2026-12-31.md)、[`docs/05-公开发布与上线-2027-01-01.md`](docs/05-公开发布与上线-2027-01-01.md)。
 
 ### 未验证边界（如实保留）
 
-- 无人工审美 / BGM 听审；无真机 iOS Safari / Android Chrome / PWA standalone、触屏安全区、硬件帧率与发热实测；2D / 3D / Web 应用的音频解锁、静音持久化、切后台暂停、PWA 离线只在无头 Edge 与探针做静态 / DOM 断言。
-- 英文模式下 2D 引擎生成游戏内的固定标签（如“分数 / 最高”）仍为中文；3D 导出单文件不读取工作台语言存档（游戏内可手动切 EN）；中文生成提示词保留在中文 GameSpec，英文界面显示英文说明而非逐字机翻；两份中文文档路径在英文界面以英文文献引用显示。
-- Web 应用目前 6 / 12 个试点（`docs/06` M2 进行中）；入口 JS 较旧版增加约 23 KB gzip（仍低于 320 KB 硬预算）；通用 ConfigPanel 与 Asset Forge `usedBy` 对 Web 模板的联动仍为后续项。
+- 无人工审美 / BGM 听审；无真机 iOS Safari / Android Chrome / PWA standalone、触屏安全区、硬件帧率与发热实测；2D / 3D / Web 应用的音频解锁、静音持久化、切后台暂停、PWA 离线只在无头 Edge 与探针做静态 / DOM 断言。12 个 Web 应用中新增 6 个已重新生成 1440×900 截图并目检（invitation / portfolio / split-bill / color-palette），人工审美评价仍保留未验证。
+- 2D 英文模式：共享固定标签（工具栏、统计标签、按钮、弹窗动作、模式与计数、坐标/数字动态标签、Canvas 文字）已英文化；玩法提示、物品/食材/宝石名、题库与成语/汉字/知识问答等**内容层中文**按设计保留中文原文，不做逐字机翻（`docs/07` §14 已登记统计口径）。
+- 3D 导出单文件不读取工作台语言存档（游戏内可手动切 EN）；中文生成提示词保留在中文 GameSpec，英文界面显示英文说明而非逐字机翻；两份中文文档路径在英文界面以英文文献引用显示。
+- Cloudflare 边缘配置未自动化：旧域名 `2dgame.specul.com` 的 301 跳转、`http://forge.specul.com` → HTTPS 的 Always Use HTTPS 需要在 Cloudflare 控制台手工配置（本机凭据仅有 GitHub 域名/账号/Token，无 Cloudflare API Token）；现状与手工步骤见 `docs/probes/2027-01-01-domain-https-audit.json` 与 `docs/05` §9。入口 JS 为 286.6 KB gzip（较旧版约 +40 KB，仍低于 320 KB 硬预算，`audit:bundle` 已记录偏差）。
 - 3D `outro` / `transition` 仅 832×384 fast 档；`intro-master` 1280×592 无音轨、未补帧 / 混音；非视频外观槽位每模板精选 1 套；每模板 `unit` 门禁仍为 `unknown`；`catalog` 版本仍标 v1.1.0。
-- 旧域名 `2dgame.specul.com` 的 301 跳转策略尚未配置（新站把旧试玩画廊保留在 `forge.specul.com/play/`）。
-- 中国大陆网络访问 GitHub Pages / `forge.specul.com` 的稳定性未做多区域真机拨测；Cloudflare 代理与 HTTPS 证书状态以线上响应为准。
+- 中国大陆网络访问 GitHub Pages / `forge.specul.com` 的稳定性未做多区域真机拨测；商标未检索 / 未注册。

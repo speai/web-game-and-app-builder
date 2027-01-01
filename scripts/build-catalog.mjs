@@ -33,7 +33,7 @@ const OUT = join(ROOT, 'catalog', 'catalog.json');
 
 const SCHEMA_VERSION = 1;
 /** 目录规模基线：引擎模板数变化时必须同步更新这里（防静默漂移）。 */
-const EXPECTED = { total: 149, '2d': 123, '3d': 20, web: 6 };
+const EXPECTED = { total: 155, '2d': 123, '3d': 20, web: 12 };
 
 /** 2D 题材英文名（2D 源头 CATEGORIES 只有中文 label；统一目录补齐双语）。 */
 const CAT_EN_2D = {
@@ -76,7 +76,7 @@ const WEB_FAMILIES = [
   { id: 'generator', label: '生成器', labelEn: 'Generators' },
 ];
 const WEB_FAMILY_MAP = new Map(WEB_FAMILIES.map((f) => [f.id, f]));
-const WEB_SLUG_ORDER = ['pomodoro', 'unit-converter', 'flashcards', 'event-landing', 'white-noise', 'cover-studio'];
+const WEB_SLUG_ORDER = ['pomodoro', 'unit-converter', 'flashcards', 'event-landing', 'white-noise', 'cover-studio', 'countdown', 'quiz', 'invitation', 'portfolio', 'split-bill', 'color-palette'];
 const WEB_CAPABILITY_KEYS = new Set(['offline', 'pwa', 'audio', 'image-export', 'svg-export', 'audio-export', 'storage', 'share-link', 'csv-export']);
 const WEB_THEMES = [
   { id: 'midnight', label: '午夜', labelEn: 'Midnight', bg: '#0d1020', surface: '#171c33', ink: '#f3f5ff', accent: '#8aa4ff', dark: true },

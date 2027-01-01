@@ -1,10 +1,10 @@
-// SpecForge Web 应用探针（Phase D）：6 个试点应用逐一验证
+// SpecForge Web 应用探针（Phase D / M2）：12 个应用逐一验证
 // - 工作台内 srcdoc 实时预览（zh）：标题/语言/无横向溢出/无障碍基本项/零远程引用/署名
-// - 每个应用的真实交互（计时、换算、翻卡、活动弹窗+ICS+海报、白噪音播放、封面 SVG+PNG）
+// - 每个应用的真实交互（计时、换算、翻卡、活动弹窗+ICS+海报、白噪音播放、封面 SVG+PNG、倒计时、测验、邀请函、作品集、分账、配色）
 // - 预览与导出同源：single HTML / PWA ZIP / 静态站点 ZIP 三种交付物真实下载并解包核对
 // - 英文模式（?lang=en）：应用内 0 中文残留
 // - 导出单文件离线（file://）三视口 390×844 / 768×1024 / 1440×900：无横向溢出、可渲染
-// - Web AppSpec 制作档案（zh/en 双语、6 节点、3 门禁、2 条未验证声明、无“归档保留原文”提示）
+// - Web AppSpec 制作档案（zh/en 双语、6 节点、4 门禁、2 条未验证声明、无“归档保留原文”提示）
 // 用法：npm run workbench:build && node scripts/probe-webapps.mjs
 import fs from 'node:fs';
 import fsp from 'node:fs/promises';
@@ -28,6 +28,12 @@ const APPS = [
   { slug: 'event-landing', title: '活动落地页', enTitle: 'Event Landing', marker: 'id="countdown"' },
   { slug: 'white-noise', title: '白噪音机', enTitle: 'White Noise', marker: 'id="playBtn"' },
   { slug: 'cover-studio', title: '封面排版器', enTitle: 'Cover Studio', marker: 'id="coverSvg"' },
+  { slug: 'countdown', title: '倒计时与纪念日', enTitle: 'Countdown & Milestones', marker: 'id="cdDays"' },
+  { slug: 'quiz', title: '随堂测验', enTitle: 'Quiz Builder', marker: 'id="startBtn"' },
+  { slug: 'invitation', title: '电子邀请函', enTitle: 'Invitation', marker: 'id="posterBtn"' },
+  { slug: 'portfolio', title: '作品集', enTitle: 'Portfolio', marker: 'id="projectGrid"' },
+  { slug: 'split-bill', title: '分账器', enTitle: 'Split Bill', marker: 'id="billTotal"' },
+  { slug: 'color-palette', title: '配色生成器', enTitle: 'Color Palette', marker: 'id="palette"' },
 ];
 
 if (!fs.existsSync(path.join(DIST, 'index.html'))) {
@@ -205,6 +211,189 @@ const INTERACTIONS = {
     const kicker = ${JSON.stringify('SPECFORGE PRESENTS')};
     return { ratio, viewBox, svgText, hasKicker: svgText.includes(kicker), w: svg ? svg.getAttribute('width') : null, h: svg ? svg.getAttribute('height') : null };
   `,
+  countdown: `
+    const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+    const label0 = d.getElementById('eventLabel').textContent.trim();
+    const days0 = d.getElementById('cdDays').textContent.trim();
+    const hours0 = d.getElementById('cdHours').textContent.trim();
+    const targetText = d.getElementById('targetText').textContent.trim();
+    const list0 = d.querySelectorAll('#eventList .item').length;
+    const empty0 = d.getElementById('emptyHint').hidden;
+    d.getElementById('evName').value = 'Summer Trip';
+    d.getElementById('evDate').value = '2027-07-01T08:00';
+    d.getElementById('addEvent').click();
+    await sleep(120);
+    const label1 = d.getElementById('eventLabel').textContent.trim();
+    const list1 = d.querySelectorAll('#eventList .item').length;
+    const activeId = d.querySelector('#eventList .item.active')?.getAttribute('data-id') || '';
+    const msg = d.getElementById('formMsg').textContent.trim();
+    const empty1 = d.getElementById('emptyHint').hidden;
+    const storedKeys = Object.keys(w.localStorage).filter((k) => k.startsWith('sfweb:countdown:'));
+    d.querySelector('#eventList [data-pick="primary"]').click();
+    await sleep(80);
+    const label2 = d.getElementById('eventLabel').textContent.trim();
+    d.getElementById('shareBtn').click();
+    await sleep(220);
+    const shareToast = d.getElementById('toast').textContent.trim();
+    d.getElementById('resetBtn').click();
+    await sleep(60);
+    return { label0, days0, hours0, targetText, list0, empty0, label1, list1, activeId, msg, empty1, storedKeys, label2, shareToast };
+  `,
+  quiz: `
+    const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+    d.getElementById('startBtn').click();
+    await sleep(100);
+    const startHidden = d.getElementById('startView').hidden;
+    const qCounter0 = d.getElementById('qCounter').textContent.trim();
+    const qText0 = d.getElementById('qText').textContent.trim();
+    let steps = 0;
+    for (let i = 0; i < 5; i++) {
+      const right = d.querySelector('#opts .opt[data-correct="true"]');
+      if (!right) break;
+      right.click();
+      await sleep(50);
+      if (!d.getElementById('opts').querySelector('.opt.correct')) break;
+      steps += 1;
+      d.getElementById('nextBtn').click();
+      await sleep(60);
+    }
+    const resultHidden = d.getElementById('resultView').hidden;
+    const score = d.getElementById('scoreBig').textContent.trim();
+    const verdict = d.getElementById('verdict').textContent.trim();
+    const detail = d.getElementById('scoreDetail').textContent.trim();
+    const review = d.querySelectorAll('#reviewList li').length;
+    const best = d.getElementById('bestText').textContent.trim();
+    const storedKeys = Object.keys(w.localStorage).filter((k) => k.startsWith('sfweb:quiz:'));
+    return { startHidden, qCounter0, qText0, steps, resultHidden, score, verdict, detail, review, best, storedKeys };
+  `,
+  invitation: `
+    const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+    const names0 = d.getElementById('inviteNames').textContent.trim();
+    const date0 = d.getElementById('inviteDate').textContent.trim();
+    const venue0 = d.getElementById('inviteVenue').textContent.trim();
+    const days0 = d.getElementById('daysLeft').textContent.trim();
+    const rsvpHidden0 = d.getElementById('rsvpResult').hidden;
+    d.getElementById('rsvpName').value = 'Ada';
+    d.getElementById('rsvpGuests').value = '2';
+    d.getElementById('rsvpBtn').click();
+    await sleep(100);
+    const rsvpHidden1 = d.getElementById('rsvpResult').hidden;
+    const rsvpText = d.getElementById('rsvpResult').textContent.replace(/\\s+/g, ' ').trim();
+    const storedKeys = Object.keys(w.localStorage).filter((k) => k.startsWith('sfweb:invitation:'));
+    const storedRaw = w.localStorage.getItem(storedKeys[0] || '') || '';
+    d.getElementById('shareBtn').click();
+    await sleep(220);
+    const shareToast = d.getElementById('toast').textContent.trim();
+    return { names0, date0, venue0, days0, rsvpHidden0, rsvpHidden1, rsvpText, storedKeys, storedAda: storedRaw.includes('Ada'), shareToast };
+  `,
+  portfolio: `
+    const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+    const cards0 = d.querySelectorAll('#projectGrid .proj').length;
+    const count0 = d.getElementById('resultCount').textContent.trim();
+    const saved0 = d.getElementById('savedCount').textContent.trim();
+    d.querySelector('.filters [data-filter="system"]').click();
+    await sleep(80);
+    const filtered = d.querySelectorAll('#projectGrid .proj').length;
+    const activeChip = d.querySelector('.filters .chip[aria-pressed="true"]')?.getAttribute('data-filter') || '';
+    d.querySelector('[data-open="atlas"]').click();
+    await sleep(100);
+    const modalOpen = !d.getElementById('projectModal').hidden;
+    const modalTitle = d.getElementById('modalTitle').textContent.trim();
+    const outcomes = d.querySelectorAll('#modalOutcomes li').length;
+    d.dispatchEvent(new w.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+    await sleep(80);
+    const modalClosed = d.getElementById('projectModal').hidden;
+    d.querySelector('.filters [data-filter="all"]').click();
+    await sleep(80);
+    const cardsAll = d.querySelectorAll('#projectGrid .proj').length;
+    d.querySelector('[data-save="northwind"]').click();
+    await sleep(80);
+    const saved1 = d.getElementById('savedCount').textContent.trim();
+    const savedPressed = d.querySelector('[data-save="northwind"]').getAttribute('aria-pressed');
+    const storedKeys = Object.keys(w.localStorage).filter((k) => k.startsWith('sfweb:portfolio:'));
+    const storedRaw = w.localStorage.getItem(storedKeys[0] || '') || '';
+    d.getElementById('shareBtn').click();
+    await sleep(220);
+    const shareToast = d.getElementById('toast').textContent.trim();
+    d.getElementById('copyEmail').click();
+    await sleep(220);
+    const emailToast = d.getElementById('toast').textContent.trim();
+    return { cards0, count0, saved0, filtered, activeChip, modalOpen, modalTitle, outcomes, modalClosed, cardsAll, saved1, savedPressed, storedKeys, storedSaved: storedRaw.includes('northwind'), shareToast, emailToast };
+  `,
+  'split-bill': `
+    const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+    const setVal = (el, v) => { const s = Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, 'value').set; s.call(el, v); el.dispatchEvent(new w.Event('input', { bubbles: true })); };
+    const per0 = d.getElementById('perPerson').getAttribute('data-value');
+    const list0 = d.querySelectorAll('#shareList li').length;
+    const name0 = d.querySelector('#namesList .personName')?.value || '';
+    setVal(d.getElementById('billTotal'), '300');
+    await sleep(60);
+    const per300 = d.getElementById('perPerson').getAttribute('data-value');
+    d.getElementById('plusPerson').click();
+    await sleep(60);
+    const people5 = d.getElementById('peopleCount').textContent.trim();
+    const per5 = d.getElementById('perPerson').getAttribute('data-value');
+    d.getElementById('minusPerson').click();
+    d.getElementById('minusPerson').click();
+    await sleep(80);
+    const people3 = d.getElementById('peopleCount').textContent.trim();
+    const per3 = d.getElementById('perPerson').getAttribute('data-value');
+    const grand3 = d.getElementById('grandTotal').textContent.trim();
+    const firstInput = d.querySelector('#namesList .personName');
+    firstInput.value = 'Ava';
+    firstInput.dispatchEvent(new w.Event('input', { bubbles: true }));
+    firstInput.dispatchEvent(new w.Event('change', { bubbles: true }));
+    await sleep(60);
+    const firstName = d.querySelector('#shareList .nm').textContent.trim();
+    setVal(d.getElementById('billTotal'), '301');
+    const round = d.getElementById('roundToggle');
+    round.checked = true; round.dispatchEvent(new w.Event('change', { bubbles: true }));
+    await sleep(70);
+    const perRound = d.getElementById('perPerson').getAttribute('data-value');
+    const roundNote = d.getElementById('roundNote').textContent.trim();
+    round.checked = false; round.dispatchEvent(new w.Event('change', { bubbles: true }));
+    setVal(d.getElementById('billTotal'), '300');
+    await sleep(70);
+    const storedKeys = Object.keys(w.localStorage).filter((k) => k.startsWith('sfweb:split-bill:'));
+    d.getElementById('copyBtn').click();
+    await sleep(220);
+    const copyToast = d.getElementById('toast').textContent.trim();
+    return { per0, list0, name0, per300, people5, per5, people3, per3, grand3, firstName, perRound, roundNote, perFinal: d.getElementById('perPerson').getAttribute('data-value'), storedKeys, copyToast };
+  `,
+  'color-palette': `
+    const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+    const count0 = d.querySelectorAll('#palette .swatch').length;
+    const hex0 = Array.from(d.querySelectorAll('#palette .swatch')).map((b) => b.getAttribute('data-hex'));
+    const base0 = d.getElementById('baseInput').value;
+    const chips0 = d.getElementById('harmonyChip').textContent.trim() + ' | ' + d.getElementById('countChip').textContent.trim() + ' | ' + d.getElementById('formatChip').textContent.trim();
+    const contrast0 = d.querySelectorAll('#palette .cr').length;
+    d.querySelector('#palette .swatch').click();
+    await sleep(220);
+    const copyToast = d.getElementById('toast').textContent.trim();
+    d.getElementById('shuffleBtn').click();
+    await sleep(100);
+    const base1 = d.getElementById('baseInput').value;
+    const hex1 = Array.from(d.querySelectorAll('#palette .swatch')).map((b) => b.getAttribute('data-hex'));
+    const changed = hex1.some((h, i) => h !== hex0[i]);
+    const input = d.getElementById('baseInput');
+    input.value = '#ff0000';
+    d.getElementById('applyBtn').click();
+    await sleep(80);
+    const base2 = d.getElementById('baseInput').value;
+    const hex2 = Array.from(d.querySelectorAll('#palette .swatch')).map((b) => b.getAttribute('data-hex'));
+    const count2 = hex2.length;
+    const contrast1 = d.querySelectorAll('#palette .cr').length;
+    input.value = 'oops';
+    d.getElementById('applyBtn').click();
+    await sleep(80);
+    const invalidToast = d.getElementById('toast').textContent.trim();
+    const count3 = d.querySelectorAll('#palette .swatch').length;
+    const baseAfterInvalid = d.getElementById('baseInput').value;
+    d.getElementById('shareBtn').click();
+    await sleep(220);
+    const shareToast = d.getElementById('toast').textContent.trim();
+    return { count0, hex0, base0, chips0, contrast0, copyToast, base1, hex1, changed, base2, hex2, count2, contrast1, invalidToast, count3, baseAfterInvalid, shareToast };
+  `,
 };
 
 try {
@@ -332,6 +521,74 @@ try {
         add('封面排版器 PNG 导出下载：Canvas 光栅化成功、PNG 签名正确、体积 > 15KB',
           coverPng.length > 15000 && coverPng[0] === 0x89 && coverPng.subarray(1, 4).toString('latin1') === 'PNG',
           `${(coverPng.length / 1024).toFixed(1)}KB`);
+      } else if (app.slug === 'countdown') {
+        add('倒计时与纪念日交互：主日期实时倒数（天/时）→ 添加“Summer Trip”后切为当前并写入本地存储 → 切回主日期 → 分享文案给出明确提示',
+          inter.label0 === 'Launch Day' && /^\d+$/.test(inter.days0) && Number(inter.days0) >= 1 && /^\d{2}$/.test(inter.hours0) && inter.targetText.includes('目标时间') && inter.list0 === 1 && inter.empty0 === false && inter.label1 === 'Summer Trip' && inter.list1 === 2 && inter.activeId.startsWith('m') && inter.msg === '已添加纪念日' && inter.empty1 === true && inter.storedKeys.length >= 1 && inter.label2 === 'Launch Day' && inter.shareToast.includes('分享文案'),
+          JSON.stringify(inter).slice(0, 460));
+      } else if (app.slug === 'quiz') {
+        add('随堂测验交互：开始后进入第 1 / 5 题 → 连答 5 题正确 → 结果页 100% 已通过、5 / 5、5 条回顾、历史最佳与本地存储写入',
+          inter.startHidden === true && inter.qCounter0.includes('第 1 / 5') && inter.qText0.length > 4 && inter.steps === 5 && inter.resultHidden === false && inter.score === '100%' && inter.verdict === '已通过' && inter.detail.includes('5 / 5') && inter.review === 5 && inter.best.includes('100%') && inter.storedKeys.length >= 1,
+          JSON.stringify(inter).slice(0, 420));
+        await page.evaluate("document.querySelector('#preview-frame').contentDocument.getElementById('exportBtn').click(); true");
+        const quizCsvPath = await waitDownload(dlDir, 'quiz-results.csv', 15000);
+        const quizCsv = (await fsp.readFile(quizCsvPath, 'utf8')).replace(/^\uFEFF/, '');
+        const quizCsvLines = quizCsv.split(/\r?\n/).filter(Boolean);
+        add('随堂测验 CSV 导出：真实下载 6 行（表头 + 5 题）、UTF-8 BOM、含 is_correct 列且 5 题全为 yes',
+          quizCsvLines.length === 6 && quizCsvLines[0] === '"question","selected","correct","is_correct","explanation"' && (quizCsv.match(/"yes"/g) || []).length === 5 && quizCsv.includes('gap'),
+          `${quizCsvLines.length} 行 · ${Buffer.byteLength(quizCsv)}B`);
+        const retry = await page.evaluate(`(async () => { const d = document.querySelector('#preview-frame').contentDocument; d.getElementById('retryBtn').click(); await new Promise((r) => setTimeout(r, 100)); const qView = d.getElementById('quizView').hidden === false; const wrong = d.querySelector('#opts .opt[data-correct="false"]'); wrong.click(); await new Promise((r) => setTimeout(r, 60)); const fb = d.getElementById('feedback').className; const hasCorrectMarked = d.querySelectorAll('#opts .opt.correct').length === 1; return { qView, fb, hasCorrectMarked }; })()`, { awaitPromise: true });
+        add('随堂测验重试：再来一轮回到第 1 题，答错时反馈标红且同时标出正确答案',
+          retry.qView === true && retry.fb.includes('bad') && retry.hasCorrectMarked === true, JSON.stringify(retry));
+      } else if (app.slug === 'invitation') {
+        add('电子邀请函交互：姓名/时间/地点/倒数正常 → 填写 RSVP（Ada · 2 位宾客）保存到本地并显示确认 → 分享文案提示',
+          inter.names0 === 'Lin & Yu' && inter.date0.includes('2027') && inter.venue0.includes('Garden Hall') && /^\d+ 天后相见$/.test(inter.days0) && inter.rsvpHidden0 === true && inter.rsvpHidden1 === false && inter.rsvpText.includes('Ada') && inter.rsvpText.includes('2 位宾客') && inter.storedKeys.length >= 1 && inter.storedAda === true && inter.shareToast.includes('邀请文案'),
+          JSON.stringify(inter).slice(0, 420));
+        await page.evaluate("document.querySelector('#preview-frame').contentDocument.getElementById('posterBtn').click(); true");
+        const invitePath = await waitDownload(dlDir, 'invitation-poster.png', 20000);
+        const invitePng = await fsp.readFile(invitePath);
+        add('电子邀请函 PNG 海报导出：真实 Canvas 导出、PNG 签名正确、体积 > 10KB',
+          invitePng.length > 10000 && invitePng[0] === 0x89 && invitePng.subarray(1, 4).toString('latin1') === 'PNG',
+          `${(invitePng.length / 1024).toFixed(1)}KB`);
+      } else if (app.slug === 'portfolio') {
+        add('作品集交互：默认 3 张项目卡 → 按“系统”筛选剩 1 张 → 打开 Atlas 详情弹窗（3 条成果）→ Esc 关闭 → 恢复全部 → 收藏 Northwind 写入本地与计数 → 分享/复制邮箱提示',
+          inter.cards0 === 3 && inter.count0.includes('3 / 3') && inter.saved0 === '0 个收藏' && inter.filtered === 1 && inter.activeChip === 'system' && inter.modalOpen === true && inter.modalTitle === 'Atlas 设计系统' && inter.outcomes === 3 && inter.modalClosed === true && inter.cardsAll === 3 && inter.saved1 === '1 个收藏' && inter.savedPressed === 'true' && inter.storedKeys.length >= 1 && inter.storedSaved === true && inter.shareToast.includes('简介') && inter.emailToast.includes('hello@averychen.design'),
+          JSON.stringify(inter).slice(0, 480));
+      } else if (app.slug === 'split-bill') {
+        add('分账器交互：268 元 4 人默认每人 73.70 → 改 300 元 4 人 82.50 → 加人到 5 人 66.00 → 减到 3 人 110.00（总额 330.00）→ 改名 Ava 同步明细 → 301 元取整 111.00 并说明 → 恢复 300 元并写入本地与复制摘要',
+          inter.per0 === '73.70' && inter.list0 === 4 && inter.name0 === '成员 1' && inter.per300 === '82.50' && inter.people5 === '5 人' && inter.per5 === '66.00' && inter.people3 === '3 人' && inter.per3 === '110.00' && inter.grand3.includes('330.00') && inter.firstName === 'Ava' && inter.perRound === '111.00' && inter.roundNote.includes('取整') && inter.perFinal === '110.00' && inter.storedKeys.length >= 1 && inter.copyToast.includes('摘要'),
+          JSON.stringify(inter).slice(0, 480));
+        await page.evaluate("document.querySelector('#preview-frame').contentDocument.getElementById('csvBtn').click(); true");
+        const splitCsvPath = await waitDownload(dlDir, 'split-bill.csv', 15000);
+        const splitCsv = (await fsp.readFile(splitCsvPath, 'utf8')).replace(/^\uFEFF/, '');
+        const splitLines = splitCsv.split(/\r?\n/).filter(Boolean);
+        add('分账器 CSV 导出：真实下载 4 行（表头 + 3 人）、UTF-8 BOM、含 Ava / 110.00 / CNY 与总额小费列',
+          splitLines.length === 4 && splitLines[0] === '"name","share","currency","total_with_tip","tip_percent"' && splitCsv.includes('"Ava"') && splitCsv.includes('"110.00"') && splitCsv.includes('"CNY"') && splitCsv.includes('"330.00"'),
+          `${splitLines.length} 行 · ${Buffer.byteLength(splitCsv)}B`);
+      } else if (app.slug === 'color-palette') {
+        add('配色生成器交互：默认 5 色、#5B8DEF、邻近色 / 5 色 / HEX 标记、5 组对比度 → 点击色块复制提示 → 随机换色后色板变化 → 应用 #FF0000 必含纯红且仍 5 色 → 非法值保留原色板并提示 → 分享链接提示',
+          inter.count0 === 5 && inter.base0 === '#5B8DEF' && inter.chips0.includes('邻近色') && inter.chips0.includes('5 色') && inter.chips0.includes('HEX') && inter.contrast0 === 5 && /已复制|色值/.test(inter.copyToast) && /^#[0-9A-F]{6}$/.test(inter.base1) && inter.base1 !== inter.base0 && inter.changed === true && inter.hex1.length === 5 && inter.base2 === '#FF0000' && inter.hex2.includes('#FF0000') && inter.count2 === 5 && inter.contrast1 === 5 && inter.invalidToast.includes('十六进制') && inter.count3 === 5 && inter.baseAfterInvalid === 'oops' && inter.shareToast.includes('分享链接'),
+          JSON.stringify(inter).slice(0, 480));
+        await page.evaluate("document.querySelector('#preview-frame').contentDocument.getElementById('svgBtn').click(); true");
+        const palSvgPath = await waitDownload(dlDir, 'palette.svg', 15000);
+        const palSvg = await fsp.readFile(palSvgPath, 'utf8');
+        add('配色生成器 SVG 导出：真实文件含 <svg / viewBox 1200×460 / #F... 色块 / RGB 标注 / 内联样式',
+          palSvg.includes('<svg') && palSvg.includes('viewBox="0 0 1200 460"') && palSvg.includes('#') && palSvg.includes('rgb(') && palSvg.length > 1200,
+          `${(palSvg.length / 1024).toFixed(1)}KB`);
+        await page.evaluate("document.querySelector('#preview-frame').contentDocument.getElementById('pngBtn').click(); true");
+        const palPngPath = await waitDownload(dlDir, 'palette.png', 20000);
+        const palPng = await fsp.readFile(palPngPath);
+        add('配色生成器 PNG 导出：Canvas 光栅化成功、PNG 签名正确、体积 > 10KB',
+          palPng.length > 10000 && palPng[0] === 0x89 && palPng.subarray(1, 4).toString('latin1') === 'PNG',
+          `${(palPng.length / 1024).toFixed(1)}KB`);
+      }
+
+      // 本地存储能力：声明 storage 的应用在真实交互后必须写出 sfweb:<slug>: 命名空间的键
+      const STORAGE_APPS = ['pomodoro', 'flashcards', 'white-noise', 'countdown', 'quiz', 'invitation', 'portfolio', 'split-bill'];
+      if (STORAGE_APPS.includes(app.slug)) {
+        const lsKeys = await page.evaluate(`Object.keys(document.querySelector('#preview-frame').contentWindow.localStorage).filter((k) => k.startsWith('sfweb:${app.slug}:')).sort()`);
+        entry.storage = lsKeys;
+        add(`${app.slug} 本地存储：真实交互后写入 sfweb:${app.slug}: 命名空间（${lsKeys.length} 个键）`,
+          Array.isArray(lsKeys) && lsKeys.length >= 1, lsKeys.join(', ').slice(0, 220));
       }
 
       // 主题切换（paper）实时重渲染
@@ -449,8 +706,8 @@ try {
     await page.evaluate("document.querySelector('[data-testid=\"open-gamespec\"]').click(); true");
     await page.waitFor("document.body.dataset.specModal === 'open' && document.querySelectorAll('#spec-modal .spec-node').length > 0", 8000, 'web AppSpec modal');
     const specZh = await page.evalJson(`(() => { const m = document.querySelector('#spec-modal'); return { nodes: m.querySelectorAll('.spec-node').length, gates: m.querySelectorAll('.spec-gate').length, gatePass: m.querySelectorAll('.spec-gate--pass').length, unverified: m.querySelectorAll('.spec-unverified li').length, sources: m.querySelectorAll('.spec-sources li').length, title: document.querySelector('#spec-head h2')?.textContent?.replace(/\\s+/g, ' ').trim(), text: m.innerText.replace(/\\s+/g, ' '), archiveNote: m.innerText.includes('归档保留原文') }; })()`);
-    add('Web AppSpec（中文）：番茄钟 6 节点 / 3 门禁全 pass / 2 条未验证声明 / 5 个来源 / 无“归档保留原文”提示（已双语）',
-      specZh.nodes === 6 && specZh.gates === 3 && specZh.gatePass === 3 && specZh.unverified === 2 && specZh.sources === 5 && specZh.archiveNote === false && specZh.text.includes('应用运行时') && specZh.text.includes('MIT'),
+    add('Web AppSpec（中文）：番茄钟 6 节点 / 4 门禁全 pass / 2 条未验证声明 / 5 个来源 / 含能力声明门禁 / 无“归档保留原文”提示（已双语）',
+      specZh.nodes === 6 && specZh.gates === 4 && specZh.gatePass === 4 && specZh.unverified === 2 && specZh.sources === 5 && specZh.archiveNote === false && specZh.text.includes('应用运行时') && specZh.text.includes('能力声明门禁') && specZh.text.includes('MIT'),
       `${specZh.title} | 节点 ${specZh.nodes} · 门禁 ${specZh.gates}/${specZh.gatePass} · 未验证 ${specZh.unverified} · 来源 ${specZh.sources}`);
     await page.screenshot(path.join(SHOTS_DIR, 'web-appspec-zh.png'));
     await page.evaluate("document.querySelector('#spec-close').click(); true");
@@ -459,9 +716,9 @@ try {
     await page.waitFor("document.documentElement.lang === 'en' && document.body.dataset.ready === '1' && document.body.dataset.selectedId === 'web:pomodoro' && document.body.dataset.specState === 'ready'", 25000, 'web AppSpec en ready');
     await page.evaluate("document.querySelector('[data-testid=\"open-gamespec\"]').click(); true");
     await page.waitFor("document.body.dataset.specModal === 'open' && document.querySelectorAll('#spec-modal .spec-node').length > 0", 8000, 'web AppSpec en modal');
-    const specEn = await page.evalJson(`(() => { const m = document.querySelector('#spec-modal'); const cjk = (m.innerText.match(/[\\u3400-\\u9fff]/g) || []).length; return { title: document.querySelector('#spec-head h2')?.textContent?.replace(/\\s+/g, ' ').trim(), cjk, archiveNote: m.innerText.includes('归档保留原文'), nodes: m.querySelectorAll('.spec-node').length, gatePass: m.querySelectorAll('.spec-gate--pass').length, enTitle: /Template manifest/.test(m.innerText), enGate: /Manifest validated/.test(m.innerText), enUnverified: /PWA install and offline relaunch/.test(m.innerText) }; })()`);
-    add('Web AppSpec（英文）：弹窗内 0 中文、标题/节点/门禁/未验证声明全英文、6 节点 3 门禁 pass、无归档提示',
-      specEn.cjk === 0 && specEn.archiveNote === false && specEn.nodes === 6 && specEn.gatePass === 3 && specEn.enTitle && specEn.enGate && specEn.enUnverified && /Pomodoro/.test(specEn.title || ''),
+    const specEn = await page.evalJson(`(() => { const m = document.querySelector('#spec-modal'); const cjk = (m.innerText.match(/[\\u3400-\\u9fff]/g) || []).length; return { title: document.querySelector('#spec-head h2')?.textContent?.replace(/\\s+/g, ' ').trim(), cjk, archiveNote: m.innerText.includes('归档保留原文'), nodes: m.querySelectorAll('.spec-node').length, gatePass: m.querySelectorAll('.spec-gate--pass').length, enTitle: /Template manifest/.test(m.innerText), enGate: /Manifest validated/.test(m.innerText), enUnverified: /PWA install and offline relaunch/.test(m.innerText), text: m.innerText.replace(/\\s+/g, ' ') }; })()`);
+    add('Web AppSpec（英文）：弹窗内 0 中文、标题/节点/门禁/未验证声明全英文、6 节点 4 门禁 pass、含能力声明门禁、无归档提示',
+      specEn.cjk === 0 && specEn.archiveNote === false && specEn.nodes === 6 && specEn.gatePass === 4 && specEn.enTitle && specEn.enGate && specEn.enUnverified && /Capability declaration gate/.test(specEn.text || '') && /Pomodoro/.test(specEn.title || ''),
       JSON.stringify(specEn));
     await page.screenshot(path.join(SHOTS_DIR, 'web-appspec-en.png'));
     await page.evaluate("document.querySelector('#spec-close').click(); true");

@@ -91,7 +91,7 @@ const STATE = `(() => {
 const state = (page) => page.evalJson(STATE);
 async function goto(page, query = '') {
   await page.goto(baseUrl + query);
-  await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '149'", 20000, `ready ${query}`);
+  await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '155'", 20000, `ready ${query}`);
   await sleep(200);
 }
 async function click(page, selector) {
@@ -115,7 +115,7 @@ try {
     // 1. 默认态
     let s = await state(page);
     report.snapshots.boot = s;
-    add('1. 默认进入 games，选中 2d:2048，顶部仅 游戏(143)/应用(6) 两个一级标签', s.kind === 'games' && s.selected === '2d:2048' && s.kindTabs.length === 2 && s.kindTabs[0].text === '游戏 143' && s.kindTabs[1].text === '应用 6' && s.kindTabs[0].active && !s.kindTabs[0].hidden && !s.kindTabs[1].hidden, JSON.stringify(s.kindTabs));
+    add('1. 默认进入 games，选中 2d:2048，顶部仅 游戏(143)/应用(12) 两个一级标签', s.kind === 'games' && s.selected === '2d:2048' && s.kindTabs.length === 2 && s.kindTabs[0].text === '游戏 143' && s.kindTabs[1].text === '应用 12' && s.kindTabs[0].active && !s.kindTabs[0].hidden && !s.kindTabs[1].hidden, JSON.stringify(s.kindTabs));
     add('1b. 游戏左侧第一级为 全部游戏 143 / 2D 123 / 3D 旗舰 20（role=tab + aria-selected），计数为全池', s.primary.length === 3 && s.primary[0].text === '全部游戏 143' && s.primary[1].text === '2D 123' && s.primary[2].text === '3D 旗舰 20' && s.primary.every((p) => p.role === 'tab' && p.sel !== null) && s.primary[0].active && s.cards === 143 && s.count === '143 / 143 个游戏', s.primary.map((p) => p.text).join(' / '));
     await page.screenshot(SHOTS.games2d);
 
@@ -140,20 +140,20 @@ try {
     await click(page, '.kind-tab[data-kind="apps"]');
     s = await state(page);
     report.snapshots.appsBoot = s;
-    add('5. 应用标签：6 个应用 + 一级 全部应用 + 7 个分类（共 8 chip），显示 6 / 6 个应用，能力筛选按钮出现', s.kind === 'apps' && s.cards === 6 && s.count === '6 / 6 个应用' && s.primary.length === 8 && s.primary[0].text === '全部应用 6' && s.primary[1].text === '工具 2' && s.primary.some((p) => p.id === 'showcase' && p.text === '展示 0') && s.capPanelHidden === true && s.capBtnText === '能力筛选', `${s.count} | ${s.primary.map((p) => p.text).join(' / ')}`);
+    add('5. 应用标签：12 个应用 + 一级 全部应用 + 7 个分类（共 8 chip），7 类全部非空，显示 12 / 12 个应用，能力筛选按钮出现', s.kind === 'apps' && s.cards === 12 && s.count === '12 / 12 个应用' && s.primary.length === 8 && s.primary[0].text === '全部应用 12' && s.primary[1].text === '工具 3' && s.primary[2].text === '学习 2' && s.primary[3].text === '活动与营销 2' && s.primary[4].text === '展示 1' && s.primary[5].text === '创意生活 1' && s.primary[6].text === '数据 1' && s.primary[7].text === '生成器 2' && s.capPanelHidden === true && s.capBtnText === '能力筛选', `${s.count} | ${s.primary.map((p) => p.text).join(' / ')}`);
     await page.screenshot(SHOTS.appsAll);
 
-    // 6. 应用分类（工具）+ 空分类（展示）
+    // 6. 应用分类（工具 / 展示）
     await click(page, '#primary-filter [data-family="tool"]');
     s = await state(page);
-    add('6. 应用分类 工具：2 个应用（番茄钟 / 单位换算），计数 2 / 6 个应用', s.family === 'tool' && s.cards === 2 && s.count === '2 / 6 个应用' && s.primary.find((p) => p.id === 'tool')?.active === true, `${s.count}`);
+    add('6. 应用分类 工具：3 个应用（番茄钟 / 单位换算 / 倒计时与纪念日），计数 3 / 12 个应用', s.family === 'tool' && s.cards === 3 && s.count === '3 / 12 个应用' && s.primary.find((p) => p.id === 'tool')?.active === true, `${s.count}`);
     await click(page, '#primary-filter [data-family="showcase"]');
     s = await state(page);
-    add('6b. 空分类 展示：显示“这个分类还没有应用。”+“查看全部应用”按钮，无卡片且不报错', s.cards === 0 && !!s.empty && s.empty.includes('这个分类还没有应用') && s.empty.includes('查看全部应用'), s.empty || '');
-    await page.screenshot(SHOTS.empty);
-    await click(page, '[data-testid="reset-apps"]');
+    add('6b. 展示分类：1 个应用（作品集），计数 1 / 12 个应用，展示空分类已补齐不再为空', s.family === 'showcase' && s.cards === 1 && s.count === '1 / 12 个应用' && s.primary.find((p) => p.id === 'showcase')?.active === true, `${s.count}`);
+    await page.screenshot(SHOTS.appsToolCap);
+    await click(page, '#primary-filter [data-family="all"]');
     s = await state(page);
-    add('6c. 空分类点击“查看全部应用”：恢复 6 个应用', s.family === 'all' && s.cards === 6, `${s.count}`);
+    add('6c. 切回全部应用：恢复 12 个应用', s.family === 'all' && s.cards === 12, `${s.count}`);
 
     // 7. 能力筛选面板：AND、取消/Esc 不生效、应用生效、chips 单个移除、清空
     await click(page, '#cap-filter-btn');
@@ -164,7 +164,7 @@ try {
     await page.screenshot(SHOTS.appsToolCap);
     await click(page, '#cap-cancel');
     s = await state(page);
-    add('8. 能力面板：勾选后点“取消”不生效（仍 6 条、无已选 chips）', s.capPanelHidden === true && s.cards === 6 && s.caps === '' && s.capChips.length === 0, `${s.cards} caps=${s.caps}`);
+    add('8. 能力面板：勾选后点“取消”不生效（仍 12 条、无已选 chips）', s.capPanelHidden === true && s.cards === 12 && s.caps === '' && s.capChips.length === 0, `${s.cards} caps=${s.caps}`);
 
     await click(page, '#cap-filter-btn');
     await click(page, '#cap-panel [data-cap-key="offline"]');
@@ -172,28 +172,28 @@ try {
     await page.evaluate("document.querySelector('#cap-panel').dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); true");
     await sleep(250);
     s = await state(page);
-    add('8b. 能力面板：Esc 关闭且不应用改动，焦点归还 #cap-filter-btn', s.capPanelHidden === true && s.cards === 6 && s.caps === '' && (await page.evalJson("document.activeElement?.id")) === 'cap-filter-btn', `focus=${await page.evalJson("document.activeElement?.id")}`);
+    add('8b. 能力面板：Esc 关闭且不应用改动，焦点归还 #cap-filter-btn', s.capPanelHidden === true && s.cards === 12 && s.caps === '' && (await page.evalJson("document.activeElement?.id")) === 'cap-filter-btn', `focus=${await page.evalJson("document.activeElement?.id")}`);
 
     await click(page, '#cap-filter-btn');
     await click(page, '#cap-panel [data-cap-key="offline"]');
     await click(page, '#cap-panel [data-cap-key="audio"]');
     await click(page, '#cap-apply');
     s = await state(page);
-    add('9. 能力筛选 AND（可离线 + 声音）应用生效：2 个应用（番茄钟 / 白噪音机）、2 个已选 chip、按钮显示 已选 2 项、URL 同步 cap=', s.caps === 'offline,audio' && s.cards === 2 && s.capChips.length === 2 && s.capBtnText.includes('已选 2 项') && /cap=offline(%2C|,)audio/.test(s.url) && s.primary[0].text === '全部应用 6', `${s.count} caps=${s.caps} chips=${s.capChips.map((c) => c.text).join(' + ')} | ${s.url}`);
+    add('9. 能力筛选 AND（可离线 + 声音）应用生效：2 个应用（番茄钟 / 白噪音机）、2 个已选 chip、按钮显示 已选 2 项、URL 同步 cap=', s.caps === 'offline,audio' && s.cards === 2 && s.capChips.length === 2 && s.capBtnText.includes('已选 2 项') && /cap=offline(%2C|,)audio/.test(s.url) && s.primary[0].text === '全部应用 12', `${s.count} caps=${s.caps} chips=${s.capChips.map((c) => c.text).join(' + ')} | ${s.url}`);
 
     await click(page, '#cap-selected [data-cap-remove="audio"]');
     s = await state(page);
-    add('10. 已选 chips 单个 × 移除（移除 声音）：恢复只按 可离线 过滤（6 条）并保留 1 个 chip', s.caps === 'offline' && s.cards === 6 && s.capChips.length === 1 && s.capChips[0].key === 'offline', `caps=${s.caps} cards=${s.cards}`);
+    add('10. 已选 chips 单个 × 移除（移除 声音）：恢复只按 可离线 过滤（12 条）并保留 1 个 chip', s.caps === 'offline' && s.cards === 12 && s.capChips.length === 1 && s.capChips[0].key === 'offline', `caps=${s.caps} cards=${s.cards}`);
     await click(page, '#cap-filter-btn');
     await click(page, '#cap-panel #cap-clear');
     await click(page, '#cap-apply');
     s = await state(page);
-    add('10b. 面板“清空”+“应用筛选”：恢复 6 条、无已选 chips', s.caps === '' && s.cards === 6 && s.capChips.length === 0 && s.capBtnText === '能力筛选', `${s.count} caps=${s.caps}`);
+    add('10b. 面板“清空”+“应用筛选”：恢复 12 条、无已选 chips', s.caps === '' && s.cards === 12 && s.capChips.length === 0 && s.capBtnText === '能力筛选', `${s.count} caps=${s.caps}`);
 
     // 8. 搜索：中文 / 英文 / 跨标签提示
     await setSearch(page, '番茄');
     s = await state(page);
-    add('11. 应用标签搜索“番茄”：命中 1 条（番茄钟）', s.cards === 1 && s.cards > 0 && s.count.startsWith('1 / 6') && s.search === '番茄', `${s.count}`);
+    add('11. 应用标签搜索“番茄”：命中 1 条（番茄钟）', s.cards === 1 && s.cards > 0 && s.count.startsWith('1 / 12') && s.search === '番茄', `${s.count}`);
     await setSearch(page, 'Pomodoro');
     s = await state(page);
     add('11b. 应用标签搜索英文 Pomodoro（大小写不敏感）：命中 1 条', s.cards === 1, `${s.count}`);
@@ -248,13 +248,13 @@ try {
     // 11. URL 直达与刷新
     await goto(page, '?tab=apps&family=tool');
     s = await state(page);
-    add('19. URL ?tab=apps&family=tool 直达：应用标签 + 工具分类 + 2 条 + 计数 2 / 6', s.kind === 'apps' && s.family === 'tool' && s.cards === 2 && s.selected === 'web:pomodoro', `selected=${s.selected} ${s.count}`);
+    add('19. URL ?tab=apps&family=tool 直达：应用标签 + 工具分类 + 3 条 + 计数 3 / 12', s.kind === 'apps' && s.family === 'tool' && s.cards === 3 && s.selected === 'web:pomodoro', `selected=${s.selected} ${s.count}`);
     await goto(page, '?tab=games&runtime=3d&cat=3d-runner&app=3d:lane-runner');
     s = await state(page);
     add('20. URL ?tab=games&runtime=3d&cat=3d-runner&app=3d:lane-runner：标签/平台/题材/选中完整恢复', s.kind === 'games' && s.runtime === '3d' && s.category === '3d-runner' && s.cards === 1 && s.selected === '3d:lane-runner', `selected=${s.selected} ${s.count}`);
     await goto(page, '?tab=apps&family=bogus&cap=nope&app=missing');
     s = await state(page);
-    add('20b. 无效 URL 参数：逐项回退（apps/bogus→family=all，app=missing 回退首个应用），不报错不空白', s.kind === 'apps' && s.family === 'all' && s.cards === 6 && s.selected === 'web:pomodoro', `family=${s.family} selected=${s.selected} ${s.count}`);
+    add('20b. 无效 URL 参数：逐项回退（apps/bogus→family=all，app=missing 回退首个应用），不报错不空白', s.kind === 'apps' && s.family === 'all' && s.cards === 12 && s.selected === 'web:pomodoro', `family=${s.family} selected=${s.selected} ${s.count}`);
 
     await goto(page, '?tab=apps&family=tool');
     await click(page, '#primary-filter [data-family="learning"]');
@@ -266,7 +266,7 @@ try {
     await page.waitFor("document.documentElement.lang === 'en'", 5000, 'english mode');
     s = await state(page);
     const enUi = await page.evalJson(`(() => ({ kindTabs: Array.from(document.querySelectorAll('.kind-tab')).map((b) => b.textContent.replace(/\\s+/g, ' ').trim()), primary: Array.from(document.querySelectorAll('#primary-filter .primary-chip')).map((b) => b.textContent.replace(/\\s+/g, ' ').trim()), count: document.querySelector('#library-count').textContent.trim(), capBtn: document.querySelector('#cap-filter-btn').textContent.replace(/\\s+/g, ' ').trim(), searchPh: document.querySelector('#search').placeholder, brand: document.querySelector('.brand-name-line').innerText.trim(), cjkInList: /[\\u3400-\\u9fff]/.test(document.querySelector('#template-list').innerText), cjkInMain: /[\\u3400-\\u9fff]/.test(document.querySelector('.library').innerText + document.querySelector('#stage-head').innerText) }))()`);
-    add('22. 英文模式 URL ?lang=en&tab=apps&family=tool：保留 tab/family 与 2 条列表，一级/分类/计数/能力按钮/占位符全英文且列表与舞台无中文', enUi.kindTabs.join('|') === 'Games 143|Apps 6' && enUi.primary[0].startsWith('All apps 6') && enUi.count === '2 / 6 apps' && enUi.capBtn === 'Capability filter' && /apps/i.test(enUi.searchPh) && enUi.cjkInList === false && enUi.cjkInMain === false, JSON.stringify(enUi));
+    add('22. 英文模式 URL ?lang=en&tab=apps&family=tool：保留 tab/family 与 3 条列表，一级/分类/计数/能力按钮/占位符全英文且列表与舞台无中文', enUi.kindTabs.join('|') === 'Games 143|Apps 12' && enUi.primary[0].startsWith('All apps 12') && enUi.count === '3 / 12 apps' && enUi.capBtn === 'Capability filter' && /apps/i.test(enUi.searchPh) && enUi.cjkInList === false && enUi.cjkInMain === false, JSON.stringify(enUi));
     await page.screenshot(SHOTS.enLight);
 
     // 13. 键盘：方向键切换一级标签；能力面板焦点圈定
@@ -322,7 +322,7 @@ try {
     await click(page, '.kind-tab[data-kind="apps"]');
     await sleep(350);
     const m390apps = await page.evalJson(`(() => ({ sw: document.documentElement.scrollWidth, iw: window.innerWidth, cards: document.querySelectorAll('#template-list .tpl-card').length, capH: Math.round(document.querySelector('#cap-filter-btn')?.getBoundingClientRect().height || 0), primSw: document.querySelector('#primary-filter')?.scrollWidth, primCw: document.querySelector('#primary-filter')?.clientWidth }))()`);
-    add('29. 390×844 应用标签：无横向溢出、6 条应用、能力按钮 ≥ 40px、一级分类可横向滑动', m390apps.sw <= m390apps.iw && m390apps.cards === 6 && m390apps.capH >= 40 && m390apps.primSw >= m390apps.primCw, JSON.stringify(m390apps));
+    add('29. 390×844 应用标签：无横向溢出、12 条应用、能力按钮 ≥ 40px、一级分类可横向滑动', m390apps.sw <= m390apps.iw && m390apps.cards === 12 && m390apps.capH >= 40 && m390apps.primSw >= m390apps.primCw, JSON.stringify(m390apps));
     await page.screenshot(SHOTS.mobileApps);
     await click(page, '#cap-filter-btn');
     await sleep(250);
@@ -335,7 +335,7 @@ try {
     await page.s('Emulation.setDeviceMetricsOverride', { width: 768, height: 1024, deviceScaleFactor: 1, mobile: true, screenWidth: 768, screenHeight: 1024, screenOrientation: { type: 'portraitPrimary', angle: 0 } });
     await goto(page, '?tab=apps');
     const t768 = await page.evalJson(`({ sw: document.documentElement.scrollWidth, iw: window.innerWidth, cards: document.querySelectorAll('#template-list .tpl-card').length })`);
-    add('30b. 768×1024：无横向溢出，应用列表 6 条', t768.sw <= t768.iw && t768.cards === 6, JSON.stringify(t768));
+    add('30b. 768×1024：无横向溢出，应用列表 12 条', t768.sw <= t768.iw && t768.cards === 12, JSON.stringify(t768));
 
     // 恢复 1440，统计异常
     await page.s('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false, screenWidth: 1440, screenHeight: 900, screenOrientation: { type: 'landscapePrimary', angle: 90 } });

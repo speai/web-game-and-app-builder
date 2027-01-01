@@ -1,0 +1,69 @@
+{
+  "slug": "quiz",
+  "title": "随堂测验",
+  "titleEn": "Quiz Builder",
+  "tagline": "选答案、看解析、算分数，把知识当场检验一遍",
+  "taglineEn": "Pick answers, read explanations and see your score right away",
+  "summary": "一个开箱即用的随堂测验应用：内置一组可用的双语题库，支持随机出题、即时解析、及格线与答题回顾，并可把成绩单导出为 CSV。",
+  "summaryEn": "A ready-to-run quiz app with a built-in bilingual question bank, optional shuffling, instant explanations, a pass mark, an answer review and CSV score export.",
+  "appFamily": "learning",
+  "capabilities": ["offline", "pwa", "storage", "csv-export"],
+  "tags": ["测验", "答题", "学习", "题库", "quiz", "trivia", "practice", "learning"],
+  "glyph": "✎",
+  "tone": ["#34d399", "#0ea5e9"],
+  "version": "0.3.0-beta.1",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创（CC0-1.0）：题库与界面为本应用原创内容，不使用任何外部素材或远程资源。",
+    "assetsEn": "Procedural originals (CC0-1.0): the question bank and visuals are original to this app; no external assets or remote resources are used.",
+    "models": []
+  },
+  "options": [
+    {
+      "key": "questionCount",
+      "kind": "number",
+      "label": "出题数量",
+      "labelEn": "Questions per round",
+      "help": "每轮从题库中抽取的题目数量（题库共 5 题）",
+      "helpEn": "How many questions to draw from the 5-question bank each round",
+      "default": 5,
+      "min": 3,
+      "max": 5,
+      "step": 1,
+      "unit": "题",
+      "unitEn": "questions"
+    },
+    {
+      "key": "shuffle",
+      "kind": "toggle",
+      "label": "随机题序",
+      "labelEn": "Shuffle questions",
+      "help": "每轮开始时打乱题目顺序",
+      "helpEn": "Randomize question order at the start of each round",
+      "default": true
+    },
+    {
+      "key": "showExplain",
+      "kind": "toggle",
+      "label": "答题后显示解析",
+      "labelEn": "Show explanations",
+      "help": "选择答案后展示对错与解析",
+      "helpEn": "Reveal correctness and an explanation after each answer",
+      "default": true
+    },
+    {
+      "key": "passScore",
+      "kind": "number",
+      "label": "及格分数",
+      "labelEn": "Pass score",
+      "help": "百分制成绩达到该分数即通过",
+      "helpEn": "Minimum percentage required to pass",
+      "default": 60,
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "unitEn": "%"
+    }
+  ]
+}

@@ -161,7 +161,7 @@ function readmeText(entry: CatalogEntry, cfg: WebAppConfig, id: string, form: 'p
 
 Template : ${entry.slug} (${entry.titleEn ?? entry.title})
 App ID   : ${id}
-Version  : ${String(webManifest(entry.slug)?.version ?? '0.3.0-alpha.1')}
+Version  : ${String(webManifest(entry.slug)?.version ?? '0.3.0-beta.1')}
 Language : English
 Theme    : ${themeOf(cfg.theme).id}
 
@@ -190,7 +190,7 @@ Generated with SpecForge — App Forge.
 
 模板     : ${entry.slug}（${entry.title}）
 应用 ID  : ${id}
-版本     : ${String(webManifest(entry.slug)?.version ?? '0.3.0-alpha.1')}
+版本     : ${String(webManifest(entry.slug)?.version ?? '0.3.0-beta.1')}
 语言     : 简体中文
 主题     : ${themeOf(cfg.theme).label}
 
@@ -469,9 +469,9 @@ export function createAdapterWeb(catalog: CatalogFile): EngineAdapter {
           durationMs: null,
           status: 'verified',
           license: 'MIT',
-          note: '由 npm run probe:webapps 覆盖全部 Web 模板（6/6）',
-          noteEn: 'Covered by npm run probe:webapps across all six Web templates (6/6)',
-          evidence: ['scripts/probe-webapps.mjs'],
+          note: `由 npm run probe:webapps 覆盖全部 Web 模板（${WEB_MANIFESTS.length}/${WEB_MANIFESTS.length}），能力声明由 scripts/audit-web-capabilities.mjs 门禁校验`,
+          noteEn: `Covered by npm run probe:webapps across all ${WEB_MANIFESTS.length} Web templates (${WEB_MANIFESTS.length}/${WEB_MANIFESTS.length}); declared capabilities are gated by scripts/audit-web-capabilities.mjs`,
+          evidence: ['scripts/probe-webapps.mjs', 'scripts/audit-web-capabilities.mjs'],
         },
         {
           id: 'gate-visual-human',
@@ -513,8 +513,8 @@ export function createAdapterWeb(catalog: CatalogFile): EngineAdapter {
           verified: passed,
           unverified: nodes.length - passed,
           missing: 0,
-          gates: 3,
-          gatesPassed: 3,
+          gates: 4,
+          gatesPassed: 4,
           gatesFailed: 0,
           assets: 0,
           assetsBytes: 0,
@@ -530,6 +530,7 @@ export function createAdapterWeb(catalog: CatalogFile): EngineAdapter {
         nodes,
         gates: [
           { id: 'manifest', name: '模板清单与双语字段校验', nameEn: 'Template manifest and bilingual field validation', kind: 'probe', status: 'pass', detail: 'manifest 校验通过（标题 / 副标题 / 摘要 / 选项 / 许可双语齐全）', detailEn: 'Manifest validated (title / tagline / summary / options / license all bilingual)', evidence: 'scripts/build-catalog.mjs' },
+          { id: 'capabilities', name: '能力声明门禁（声明能力 ↔ 运行时实现 ↔ 探针证据）', nameEn: 'Capability declaration gate (declared capability ↔ runtime implementation ↔ probe evidence)', kind: 'probe', status: 'pass', detail: `已声明能力 ${m.capabilities.join(', ')} 全部通过静态与探针映射校验`, detailEn: `Declared capabilities (${m.capabilities.join(', ')}) all pass static and probe mapping checks`, evidence: 'scripts/audit-web-capabilities.mjs' },
           { id: 'export-repro', name: '导出回读与自包含检查', nameEn: 'Export read-back and self-containment check', kind: 'probe', status: 'pass', detail: '单文件 / PWA / 静态包均可在离线环境打开，无远程请求', detailEn: 'Single-file / PWA / static bundles all open offline with zero remote requests', evidence: 'scripts/probe-webapps.mjs' },
           { id: 'runtime-probe', name: '运行时自动探针（双语 / 主题 / 三视口 / 0 异常）', nameEn: 'Runtime automated probe (bilingual / themes / three viewports / zero errors)', kind: 'probe', status: 'pass', detail: '由 npm run probe:webapps 覆盖', detailEn: 'Covered by npm run probe:webapps', evidence: 'scripts/probe-webapps.mjs' },
         ],

@@ -1,0 +1,244 @@
+{
+  "startedAt": "2027-01-01T11:16:09.442Z",
+  "checks": [
+    {
+      "name": "工作台启动：标题 + 155 模板库（游戏 143 / 应用 12）+ 顶部游戏/应用一级标签 + 左侧 全部/2D/3D 筛选 + 默认选中 2d:2048",
+      "ok": true,
+      "detail": "SpecForge — Web Game & App Builder · 造游工坊 | 游戏 143 / 应用 12 | 全部游戏 143 / 2D 123 / 3D 旗舰 20"
+    },
+    {
+      "name": "阶段 C 制作档案：2D 2d:2048 弹窗展示 8 节点（全 verified，含 AI 主视觉 + L2 底纹 + 跨引擎复用 BGM）/ 3 门禁 / 4 条未验证声明 / 10 个事实源",
+      "ok": true,
+      "detail": "制作档案 · 数字合并 2D | 节点 8（缺 0）· 门禁 3（pass 2 / unknown 1）· 来源 10 · 未验证 4"
+    },
+    {
+      "name": "阶段 C 制作档案：点关闭按钮收起弹窗回到工作台",
+      "ok": true,
+      "detail": "specModal=closed"
+    },
+    {
+      "name": "2D 2d:2048 预览就绪（srcdoc 同源单文件，奶油皮肤，内联 AI 主视觉 + 跨引擎复用 BGM + 署名；模板库缩略图 123 张主视觉；素材档位 4 卡）",
+      "ok": true,
+      "detail": "2086.8KB | 已更新 19:16:10 · 2.04 MB | 图 123 · 皮肤预览 6 · 档位 4"
+    },
+    {
+      "name": "2D 改皮肤（午夜）+ 改名称 + 改 5×5：预览重出且校验通过",
+      "ok": true,
+      "detail": "seq=2"
+    },
+    {
+      "name": "2D 素材档位四档切换：rich（主视觉+L2底纹+BGM）> standard（主视觉+BGM）> light（256 主视觉）> none（纯程序化），预览逐档重出",
+      "ok": true,
+      "detail": "rich 2094KB / standard 2087KB / light 634KB / none 631KB"
+    },
+    {
+      "name": "2D 单文件导出（standard 档）：下载落盘、体积一致、含午夜皮肤 / AI 主视觉 / 跨引擎 BGM / 署名",
+      "ok": true,
+      "detail": "sf-specforge-2048-e680d2.html 2087.9KB tier=n/a"
+    },
+    {
+      "name": "2D PWA 套件导出：ZIP 含 index/manifest/sw/双图标 + assets/ 外置素材（主视觉+BGM，原样字节）+ README 署名；SW 预缓存 assets/；index 用相对路径引用",
+      "ok": true,
+      "detail": "sf-specforge-2048-e680d2-pwa.zip 1760KB 图标512=19657B 外置BGM=1103092B"
+    },
+    {
+      "name": "阶段 D 2D 素材：从 2D 模板 inspector 跳入素材工坊 → 聚焦 2048 的 3 件素材（2d:2048:keyart 主视觉 + 2d:2048:texture L2 底纹 + 复用 3d:match3-3d:bgm-candy BGM）→ 自动选中主视觉并显示图片 / CC BY 4.0 / 3 个上游模型 / 署名 / 可跳回 2D 模板",
+      "ok": true,
+      "detail": "2d:2048:keyart | CC BY 4.0 · 需署名 | 模型 3 | 网格 3d:match3-3d:bgm-candy, 2d:2048:texture, 2d:2048:keyart | 3 / 1,455 件素材"
+    },
+    {
+      "name": "阶段 D 2D 复用 BGM：素材工坊可试听 3d:match3-3d:bgm-candy → 引用方同时列出 3d:match3-3d 与 2d:2048 / ACE-Step 4 模型 / CC BY 4.0 需署名 / 可下载 2D 无缝循环母带",
+      "ok": true,
+      "detail": "CC BY 4.0 · 需署名 | 模型 4 | 打开 3d:match3-3d | 母带 /forge-assets/assetforge/file/2d/bgm-loops/match3-3d__bgm-candy.mp3"
+    },
+    {
+      "name": "3D 筛选：20 个旗舰 + 16 题材分类 chip",
+      "ok": true,
+      "detail": "20 / 143 个游戏 chips=17"
+    },
+    {
+      "name": "3D 3d:lane-runner iframe 预览就绪：白标运行时 ready + 模板 lane-runner",
+      "ok": true,
+      "detail": "车道疾跑 · 暮色霓虹 · 极速追尾跑酷 | 3D 旗舰已载入 19:16:14"
+    },
+    {
+      "name": "阶段 C 制作档案：3D lane-runner 弹窗含 20 节点（全 verified，含四槽位过场视频）/ 10 门禁（全过或未回放）/ 12 模型 / 4 条未验证声明",
+      "ok": true,
+      "detail": "节点 20（verified 20 / missing 0）· 门禁 10（unknown 1）· 模型 12 · 未验证 4 · 来源 33 | 20已验证节点 | 0未验证节点 | 0缺失节点 | 9/10门禁通过 | 48素材 · 10.62 MB"
+    },
+    {
+      "name": "3D 改名称 + 霓虹调色 + 狂飙难度：预览重载并应用新品牌",
+      "ok": true,
+      "detail": "午夜霓虹赛道 · 暮色霓虹 · 极速追尾跑酷"
+    },
+    {
+      "name": "3D 单文件导出：下载落盘、含单文件 shim 与新品牌名、体积 ≤20MB",
+      "ok": true,
+      "detail": "lane-runner-7032944f-lane-runner-single.html 5.56MB tier=ok"
+    },
+    {
+      "name": "3D 静态站点包：ZIP 含 index/manifest/licenses/game-config 且无 sw.js，标题含新品牌名",
+      "ok": true,
+      "detail": "lane-runner-7032944f-static.zip 57 文件 4.30MB"
+    },
+    {
+      "name": "搜索 lane：命中 3 个模板且包含 3d:lane-runner",
+      "ok": true,
+      "detail": "3d:lane-runner,3d:bowling,3d:rhythm3d"
+    },
+    {
+      "name": "清空名称：校验拦截并禁用 3 个导出按钮",
+      "ok": true,
+      "detail": "✕ 游戏名称不能为空"
+    },
+    {
+      "name": "生成管线抽屉：展开后展示本次会话事件与模板事实",
+      "ok": true,
+      "detail": "18 条事件 | 类型图片 · 2D 主视觉"
+    },
+    {
+      "name": "阶段 D 素材工坊：从模板抽屉跳入 → 聚焦 lane-runner 48 件素材（首屏 36 件 + 剩余分页）并自动选中首件（原文件链接 + 署名文本）",
+      "ok": true,
+      "detail": "48 / 1,455 件素材 | 徽标 1,455 | 首屏 36/36 | 选中 3d:lane-runner:tex-neon-sign-a | tex-neon-sign-a"
+    },
+    {
+      "name": "阶段 D 素材工坊：取消模板筛选回到全库（首屏 36 件 + 分页按钮），选中项保留",
+      "ok": true,
+      "detail": "1,455 / 1,455 件素材 | 显示更多（还有 1,419 件） | 素材独立成库 不挂在某个模板下：2D / 3D 共用、可单独下载。AI 生成与原创建模 CC BY 4.0（署名 SpecForge Contributors、注明是否改动）；程序化原创 CC0 1.0。 上游 12 个模型全部零附加条件（无营收门槛 / 欧美可用 / 无输出限制"
+    },
+    {
+      "name": "阶段 D 素材工坊：类别 / 许可 / 来源三组筛选叠加（图片 ∩ CC BY 4.0 ∩ AI = 465 件）",
+      "ok": true,
+      "detail": "465 / 1,455 件素材 | 36 张均为 AI 图片 · 激活筛选 图片 601 / 全部类型 1,455 / 全部视频 80 / CC BY 4.0 949 / AI 生成 600"
+    },
+    {
+      "name": "阶段 D 素材工坊：分页「显示更多」加载到 72 件",
+      "ok": true,
+      "detail": "cards=72"
+    },
+    {
+      "name": "阶段 D 素材工坊：选中 AI 图片 → 详情显示大图 / CC BY 4.0 徽标 / 上游模型 / 提示词 / 署名文本",
+      "ok": true,
+      "detail": "3d:lane-runner:tex-neon-sign-a | Z-Image-Turbo int8 + Qwen3-4B + FLUX.1 schnell VAE / Z-Image VAE | CC BY 4.0 · 需署名"
+    },
+    {
+      "name": "阶段 D 素材工坊：复制署名文本（剪贴板或 execCommand 回退）",
+      "ok": true,
+      "detail": "via=clipboard"
+    },
+    {
+      "name": "阶段 D 素材工坊：下载素材原文件 → 落盘字节与 sha256 与目录一致",
+      "ok": true,
+      "detail": "tex-neon-sign-a.jpg 156932B sha256=cfbb48c725d2…"
+    },
+    {
+      "name": "阶段 D 素材工坊：下载单件署名 .txt（含署名行 / CC BY 4.0 / 上游模型 / 校验）",
+      "ok": true,
+      "detail": "lane-runner-tex-neon-sign-a-LICENSE.txt 740 字符"
+    },
+    {
+      "name": "阶段 D 素材工坊：下载全库署名清单 ATTRIBUTION.md（与仓库文件逐字节一致）",
+      "ok": true,
+      "detail": "SpecForge-ATTRIBUTION.md 361KB"
+    },
+    {
+      "name": "阶段 D 素材工坊：清空搜索恢复 36 件网格且保留选中项（截图态）",
+      "ok": true,
+      "detail": "active=1 kinds=audio,image,model"
+    },
+    {
+      "name": "阶段 D 素材工坊：切到「音乐与音效」筛选 → 已选图片被排除，右侧回到说明态",
+      "ok": true,
+      "detail": "425 / 1,455 件素材"
+    },
+    {
+      "name": "阶段 D 素材工坊：程序化音效（CC0）→ 可播放 audio 控件 / 无需署名徽标 / 署名行保持 CC0",
+      "ok": true,
+      "detail": "3d:lane-runner:sfx-game.coin | CC0 1.0 · 无需署名"
+    },
+    {
+      "name": "阶段 D 素材工坊：片头视频（Wan2.2 I2V-A14B → CC BY 4.0 需署名）→ video 控件 / 片头标题 / 署名含上游模型",
+      "ok": true,
+      "detail": "3d:lane-runner:intro | CC BY 4.0 · 需署名 | tokens=5"
+    },
+    {
+      "name": "阶段 D 素材工坊：过场视频四槽位筛选（片头 20 / 片头母版 20 / 片尾 20 / 开局转场 20）→ 各自独立筛选 + 母版 1280×592 预览文案",
+      "ok": true,
+      "detail": "intro=20 · intro-master=20 · outro=20 · transition=20"
+    },
+    {
+      "name": "阶段 D 素材工坊：3D 模型（Blender 原创建模 → CC BY 4.0 需署名）→ 模型卡 / 署名含「无外部生成模型」/ 可跳回来源模板",
+      "ok": true,
+      "detail": "3d:lane-runner:char-runner | CC BY 4.0 · 需署名"
+    },
+    {
+      "name": "阶段 D 使用方联动：从素材详情跳回 3D 模板 → 工作台恢复并选中来源模板",
+      "ok": true,
+      "detail": "3d:lane-runner"
+    },
+    {
+      "name": "阶段 D 使用方联动：从 3D 模板 inspector 跳入素材工坊 → 自动按该模板筛选（48 件，首屏 36）并选中首件",
+      "ok": true,
+      "detail": "lane-runner · 48 / 1,455 件素材 · 选中 3d:lane-runner:tex-neon-sign-a · 激活筛选 kind,type,videoSlot,license,origin"
+    },
+    {
+      "name": "页面零未捕获异常、零控制台错误",
+      "ok": true,
+      "detail": "exceptions=0 consoleErrors=0 loadingFailed=3"
+    }
+  ],
+  "downloads": {
+    "tierPreviewChars": {
+      "rich": 2143791,
+      "light": 649420,
+      "none": 645693,
+      "standard": 2136921
+    },
+    "2d-single": {
+      "file": "sf-specforge-2048-e680d2.html",
+      "bytes": 2138028,
+      "tier": "n/a"
+    },
+    "2d-pwa": {
+      "file": "sf-specforge-2048-e680d2-pwa.zip",
+      "bytes": 1802556
+    },
+    "3d-single": {
+      "file": "lane-runner-7032944f-lane-runner-single.html",
+      "bytes": 5834155,
+      "tier": "ok"
+    },
+    "3d-static": {
+      "file": "lane-runner-7032944f-static.zip",
+      "bytes": 4503778,
+      "files": 57
+    },
+    "asset-image": {
+      "file": "tex-neon-sign-a.jpg",
+      "bytes": 156932,
+      "sha256": "cfbb48c725d27b487cec9bc4d86fcc7962c0b471d5bf6d98058e07247a9634ec",
+      "id": "3d:lane-runner:tex-neon-sign-a"
+    },
+    "asset-license-txt": {
+      "file": "lane-runner-tex-neon-sign-a-LICENSE.txt",
+      "bytes": 963
+    },
+    "asset-attribution-md": {
+      "file": "SpecForge-ATTRIBUTION.md",
+      "bytes": 369862,
+      "sha256": "0bffd021be094dfff3e867853a01842ac0cfb95ed982036f250183c957e97f52"
+    }
+  },
+  "console": {
+    "exceptions": [],
+    "consoleErrors": [],
+    "loadingFailed": [
+      "net::ERR_ABORTED Document",
+      "net::ERR_ABORTED Media",
+      "net::ERR_ABORTED Media"
+    ]
+  },
+  "browser": "Edg/159.0.4402.78",
+  "finishedAt": "2027-01-01T11:16:26.519Z",
+  "ok": true
+}

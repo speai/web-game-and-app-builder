@@ -1,9 +1,9 @@
 {
   "name": "specforge",
-  "version": "0.3.0-alpha.1",
+  "version": "0.3.0-beta.1",
   "private": true,
   "type": "module",
-  "description": "SpecForge — App Forge builder for web games and apps: 149 templates (123 2D + 20 3D games + 6 Web apps), live preview, export HTML5 / PWA / static, 1,455 CC BY / CC0 assets, GameSpec / AppSpec provenance.",
+  "description": "SpecForge — App Forge builder for web games and apps: 155 templates (123 2D + 20 3D games + 12 Web apps), live preview, export HTML5 / PWA / static, 1,455 CC BY / CC0 assets, GameSpec / AppSpec provenance.",
   "license": "MIT",
   "keywords": [
     "specforge",
@@ -41,6 +41,7 @@
     "video:qc": "node engines/3d/scripts/video-qc.mjs",
     "video:ingest": "node engines/3d/scripts/ingest-intro-videos.mjs",
     "probe:2d": "node scripts/run-probe-2d.mjs",
+    "probe:2d-en": "node scripts/probe-2d-en.mjs",
     "qc:2d": "node scripts/qc-2d-assets.mjs",
     "workbench": "vite --config apps/workbench/vite.config.ts",
     "workbench:build": "vite build --config apps/workbench/vite.config.ts",
@@ -56,6 +57,7 @@
     "probe:live": "node scripts/probe-live-beta.mjs",
     "audit:en": "node scripts/audit-en.mjs",
     "audit:bundle": "node scripts/audit-bundle.mjs",
+    "audit:web-capabilities": "node scripts/audit-web-capabilities.mjs",
     "engines:status": "node scripts/engines.mjs status",
     "engines:typecheck": "node scripts/engines.mjs typecheck",
     "engines:test": "node scripts/engines.mjs test"

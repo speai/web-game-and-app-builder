@@ -1,0 +1,64 @@
+{
+  "slug": "countdown",
+  "title": "倒计时与纪念日",
+  "titleEn": "Countdown & Milestones",
+  "tagline": "盯住下一个重要日子，再收藏更多值得期待的日期",
+  "taglineEn": "Keep the next big day in sight and save every date worth waiting for",
+  "summary": "一个可收藏多个重要日期的倒计时应用：大号数字实时倒数天、时、分、秒，可添加纪念日、切换当前目标、本地保存并一键复制分享文案。",
+  "summaryEn": "A countdown app for every date that matters: a large live timer for days, hours, minutes and seconds, plus milestones you can add, switch, keep in local storage and share as text.",
+  "appFamily": "tool",
+  "capabilities": ["offline", "pwa", "storage", "share-link"],
+  "tags": ["倒计时", "纪念日", "日期", "提醒", "countdown", "milestone", "timer", "date"],
+  "glyph": "⏳",
+  "tone": ["#7c9cff", "#c084fc"],
+  "version": "0.3.0-beta.1",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创（CC0-1.0）：全部界面与图形由浏览器实时生成，不使用任何外部素材或远程资源。",
+    "assetsEn": "Procedural originals (CC0-1.0): every visual and glyph is generated in the browser; no external assets or remote resources are used.",
+    "models": []
+  },
+  "options": [
+    {
+      "key": "label",
+      "kind": "text",
+      "label": "事件名称",
+      "labelEn": "Event name",
+      "help": "显示在倒计时上方的标题",
+      "helpEn": "Title shown above the countdown",
+      "default": "Launch Day",
+      "maxLength": 40
+    },
+    {
+      "key": "targetDate",
+      "kind": "text",
+      "label": "目标日期",
+      "labelEn": "Target date",
+      "help": "格式 YYYY-MM-DDTHH:mm，按访问者本地时区计算",
+      "helpEn": "Format YYYY-MM-DDTHH:mm, calculated in the visitor's local time zone",
+      "default": "2027-12-31T23:59",
+      "maxLength": 32
+    },
+    {
+      "key": "style",
+      "kind": "choice",
+      "label": "视觉风格",
+      "labelEn": "Visual style",
+      "default": "digital",
+      "choices": [
+        { "value": "digital", "label": "数字仪表", "labelEn": "Digital" },
+        { "value": "calm", "label": "柔和卡片", "labelEn": "Calm" },
+        { "value": "bold", "label": "高对比海报", "labelEn": "Bold" }
+      ]
+    },
+    {
+      "key": "showSeconds",
+      "kind": "toggle",
+      "label": "显示秒",
+      "labelEn": "Show seconds",
+      "help": "关闭后只显示天、时、分",
+      "helpEn": "When off, show days, hours and minutes only",
+      "default": true
+    }
+  ]
+}

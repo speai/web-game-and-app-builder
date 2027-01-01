@@ -244,3 +244,35 @@ describe('2D 适配器 · 预览与导出（2d:2048，Node 直读引擎产物）
     expect(lic.assets).toContain('跨引擎复用');
   });
 });
+
+describe('2D 适配器 · 英文固定标签翻译层（M3）', () => {
+  const stubIcons: PwaIconRenderer = {
+    render: async (_glyph, _look, size) => new Uint8Array([0x89, 0x50, 0x4e, 0x47, size & 0xff, (size >> 8) & 0xff]),
+  };
+
+  it('中文模式不注入翻译层；英文预览注入词典 / DOM 与 Canvas 翻译脚本且位于 runtime 之前', async () => {
+    const cfg = adapter.getDefaultConfig(e2048);
+    const zh = await adapter.buildPreview(e2048, { ...cfg, assetMode: 'none' }, src);
+    if (zh.kind !== 'srcdoc') throw new Error('expected srcdoc');
+    expect(zh.html).not.toContain('__SF_I18N_2D__');
+    const en = await adapter.buildPreview(e2048, { ...cfg, assetMode: 'none', lang: 'en' }, src);
+    if (en.kind !== 'srcdoc') throw new Error('expected srcdoc');
+    expect(en.html).toContain('lang="en"');
+    expect(en.html).toContain('__SF_I18N_2D__');
+    expect(en.html).toContain('__sfI18nPatched');
+    expect(en.html).toContain('"背景音乐：点击静音":"Background music: click to mute"');
+    expect(en.html.indexOf('window.__GAME_CONFIG__')).toBeLessThan(en.html.indexOf('__SF_I18N_2D__'));
+  });
+
+  it('英文单文件与 PWA 套件都带翻译层；中文 PWA 不带', async () => {
+    const cfg = adapter.getDefaultConfig(e2048);
+    const enSingle = await adapter.exportSingle(e2048, { ...cfg, assetMode: 'none', lang: 'en' }, src);
+    expect(new TextDecoder().decode(enSingle.files[0]!.bytes)).toContain('__SF_I18N_2D__');
+    const enZip = await adapter.exportZip(e2048, { ...cfg, assetMode: 'none', lang: 'en' }, src, 'pwa', stubIcons);
+    const enHtml = new TextDecoder().decode(readStoredZip(enZip.files[0]!.bytes).find((f) => f.name === 'index.html')!.data);
+    expect(enHtml).toContain('__SF_I18N_2D__');
+    const zhZip = await adapter.exportZip(e2048, { ...cfg, assetMode: 'none' }, src, 'pwa', stubIcons);
+    const zhHtml = new TextDecoder().decode(readStoredZip(zhZip.files[0]!.bytes).find((f) => f.name === 'index.html')!.data);
+    expect(zhHtml).not.toContain('__SF_I18N_2D__');
+  });
+});

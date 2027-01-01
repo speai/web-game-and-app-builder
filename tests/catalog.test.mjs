@@ -8,27 +8,30 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const catalog = JSON.parse(readFileSync(join(ROOT, 'catalog', 'catalog.json'), 'utf8'));
 
-test('catalog 基线数量：149 = 游戏 143（2D 123 + 3D 20）+ Web 应用 6', () => {
-  assert.equal(catalog.counts.total, 149);
+test('catalog 基线数量：155 = 游戏 143（2D 123 + 3D 20）+ Web 应用 12', () => {
+  assert.equal(catalog.counts.total, 155);
   assert.equal(catalog.counts.byEngine['2d'], 123);
   assert.equal(catalog.counts.byEngine['3d'], 20);
-  assert.equal(catalog.counts.byEngine.web, 6);
+  assert.equal(catalog.counts.byEngine.web, 12);
   assert.equal(catalog.counts.byKind.game, 143);
-  assert.equal(catalog.counts.byKind.app, 6);
+  assert.equal(catalog.counts.byKind.app, 12);
   assert.deepEqual(catalog.counts.byFamily, {
     game: 143,
-    tool: 2,
-    learning: 1,
-    marketing: 1,
-    showcase: 0,
+    tool: 3,
+    learning: 2,
+    marketing: 2,
+    showcase: 1,
     creative: 1,
-    data: 0,
-    generator: 1,
+    data: 1,
+    generator: 2,
   });
-  assert.equal(catalog.entries.length, 149);
+  assert.equal(catalog.entries.length, 155);
   assert.equal(catalog.entries.filter((e) => e.engine === '2d').length, 123);
   assert.equal(catalog.entries.filter((e) => e.engine === '3d').length, 20);
-  assert.equal(catalog.entries.filter((e) => e.engine === 'web').length, 6);
+  assert.equal(catalog.entries.filter((e) => e.engine === 'web').length, 12);
+  for (const id of ['web:countdown', 'web:quiz', 'web:invitation', 'web:portfolio', 'web:split-bill', 'web:color-palette']) {
+    assert.ok(catalog.entries.some((e) => e.id === id), `缺少新增 Web 应用：${id}`);
+  }
 });
 
 test('id 唯一且格式为 engine:slug', () => {
@@ -39,7 +42,7 @@ test('id 唯一且格式为 engine:slug', () => {
     assert.ok(!ids.has(e.id), `重复 id: ${e.id}`);
     ids.add(e.id);
   }
-  assert.equal(ids.size, 149);
+  assert.equal(ids.size, 155);
 });
 
 test('每条都能定位到真实源码目录', () => {

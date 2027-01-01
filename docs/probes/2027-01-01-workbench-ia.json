@@ -1,11 +1,11 @@
 {
-  "startedAt": "2027-01-01T09:57:28.041Z",
+  "startedAt": "2027-01-01T11:08:42.684Z",
   "baseUrl": "http://127.0.0.1:5192/",
   "checks": [
     {
-      "name": "1. 默认进入 games，选中 2d:2048，顶部仅 游戏(143)/应用(6) 两个一级标签",
+      "name": "1. 默认进入 games，选中 2d:2048，顶部仅 游戏(143)/应用(12) 两个一级标签",
       "ok": true,
-      "detail": "[{\"kind\":\"games\",\"text\":\"游戏 143\",\"active\":true,\"hidden\":false,\"sel\":\"true\"},{\"kind\":\"apps\",\"text\":\"应用 6\",\"active\":false,\"hidden\":false,\"sel\":\"false\"}]"
+      "detail": "[{\"kind\":\"games\",\"text\":\"游戏 143\",\"active\":true,\"hidden\":false,\"sel\":\"true\"},{\"kind\":\"apps\",\"text\":\"应用 12\",\"active\":false,\"hidden\":false,\"sel\":\"false\"}]"
     },
     {
       "name": "1b. 游戏左侧第一级为 全部游戏 143 / 2D 123 / 3D 旗舰 20（role=tab + aria-selected），计数为全池",
@@ -33,24 +33,24 @@
       "detail": "cards=20"
     },
     {
-      "name": "5. 应用标签：6 个应用 + 一级 全部应用 + 7 个分类（共 8 chip），显示 6 / 6 个应用，能力筛选按钮出现",
+      "name": "5. 应用标签：12 个应用 + 一级 全部应用 + 7 个分类（共 8 chip），7 类全部非空，显示 12 / 12 个应用，能力筛选按钮出现",
       "ok": true,
-      "detail": "6 / 6 个应用 | 全部应用 6 / 工具 2 / 学习 1 / 活动与营销 1 / 展示 0 / 创意生活 1 / 数据 0 / 生成器 1"
+      "detail": "12 / 12 个应用 | 全部应用 12 / 工具 3 / 学习 2 / 活动与营销 2 / 展示 1 / 创意生活 1 / 数据 1 / 生成器 2"
     },
     {
-      "name": "6. 应用分类 工具：2 个应用（番茄钟 / 单位换算），计数 2 / 6 个应用",
+      "name": "6. 应用分类 工具：3 个应用（番茄钟 / 单位换算 / 倒计时与纪念日），计数 3 / 12 个应用",
       "ok": true,
-      "detail": "2 / 6 个应用"
+      "detail": "3 / 12 个应用"
     },
     {
-      "name": "6b. 空分类 展示：显示“这个分类还没有应用。”+“查看全部应用”按钮，无卡片且不报错",
+      "name": "6b. 展示分类：1 个应用（作品集），计数 1 / 12 个应用，展示空分类已补齐不再为空",
       "ok": true,
-      "detail": "这个分类还没有应用。 先去看看全部已上线的应用，或切换到其他分类。 查看全部应用"
+      "detail": "1 / 12 个应用"
     },
     {
-      "name": "6c. 空分类点击“查看全部应用”：恢复 6 个应用",
+      "name": "6c. 切回全部应用：恢复 12 个应用",
       "ok": true,
-      "detail": "6 / 6 个应用"
+      "detail": "12 / 12 个应用"
     },
     {
       "name": "7. 能力筛选面板：打开可见、aria-expanded=true、选项为目录真实出现的能力（8 项，按字典顺序），焦点进入面板",
@@ -58,9 +58,9 @@
       "detail": "options=offline,pwa,audio,image-export,svg-export,storage,share-link,csv-export"
     },
     {
-      "name": "8. 能力面板：勾选后点“取消”不生效（仍 6 条、无已选 chips）",
+      "name": "8. 能力面板：勾选后点“取消”不生效（仍 12 条、无已选 chips）",
       "ok": true,
-      "detail": "6 caps="
+      "detail": "12 caps="
     },
     {
       "name": "8b. 能力面板：Esc 关闭且不应用改动，焦点归还 #cap-filter-btn",
@@ -70,27 +70,27 @@
     {
       "name": "9. 能力筛选 AND（可离线 + 声音）应用生效：2 个应用（番茄钟 / 白噪音机）、2 个已选 chip、按钮显示 已选 2 项、URL 同步 cap=",
       "ok": true,
-      "detail": "2 / 6 个应用 caps=offline,audio chips=可离线 × + 声音 × | ?tab=apps&cap=offline%2Caudio"
+      "detail": "2 / 12 个应用 caps=offline,audio chips=可离线 × + 声音 × | ?tab=apps&cap=offline%2Caudio"
     },
     {
-      "name": "10. 已选 chips 单个 × 移除（移除 声音）：恢复只按 可离线 过滤（6 条）并保留 1 个 chip",
+      "name": "10. 已选 chips 单个 × 移除（移除 声音）：恢复只按 可离线 过滤（12 条）并保留 1 个 chip",
       "ok": true,
-      "detail": "caps=offline cards=6"
+      "detail": "caps=offline cards=12"
     },
     {
-      "name": "10b. 面板“清空”+“应用筛选”：恢复 6 条、无已选 chips",
+      "name": "10b. 面板“清空”+“应用筛选”：恢复 12 条、无已选 chips",
       "ok": true,
-      "detail": "6 / 6 个应用 caps="
+      "detail": "12 / 12 个应用 caps="
     },
     {
       "name": "11. 应用标签搜索“番茄”：命中 1 条（番茄钟）",
       "ok": true,
-      "detail": "1 / 6 个应用"
+      "detail": "1 / 12 个应用"
     },
     {
       "name": "11b. 应用标签搜索英文 Pomodoro（大小写不敏感）：命中 1 条",
       "ok": true,
-      "detail": "1 / 6 个应用"
+      "detail": "1 / 12 个应用"
     },
     {
       "name": "12. 游戏标签搜索“番茄钟”：0 结果并显示跨标签提示“应用里有 1 个匹配结果”",
@@ -128,9 +128,9 @@
       "detail": "title=车道疾跑3D跑酷"
     },
     {
-      "name": "19. URL ?tab=apps&family=tool 直达：应用标签 + 工具分类 + 2 条 + 计数 2 / 6",
+      "name": "19. URL ?tab=apps&family=tool 直达：应用标签 + 工具分类 + 3 条 + 计数 3 / 12",
       "ok": true,
-      "detail": "selected=web:pomodoro 2 / 6 个应用"
+      "detail": "selected=web:pomodoro 3 / 12 个应用"
     },
     {
       "name": "20. URL ?tab=games&runtime=3d&cat=3d-runner&app=3d:lane-runner：标签/平台/题材/选中完整恢复",
@@ -140,7 +140,7 @@
     {
       "name": "20b. 无效 URL 参数：逐项回退（apps/bogus→family=all，app=missing 回退首个应用），不报错不空白",
       "ok": true,
-      "detail": "family=all selected=web:pomodoro 6 / 6 个应用"
+      "detail": "family=all selected=web:pomodoro 12 / 12 个应用"
     },
     {
       "name": "21. 修改筛选后 URL 同步（replaceState，不堆历史）：family=learning，历史长度不变",
@@ -148,9 +148,9 @@
       "detail": "?tab=apps&family=learning"
     },
     {
-      "name": "22. 英文模式 URL ?lang=en&tab=apps&family=tool：保留 tab/family 与 2 条列表，一级/分类/计数/能力按钮/占位符全英文且列表与舞台无中文",
+      "name": "22. 英文模式 URL ?lang=en&tab=apps&family=tool：保留 tab/family 与 3 条列表，一级/分类/计数/能力按钮/占位符全英文且列表与舞台无中文",
       "ok": true,
-      "detail": "{\"kindTabs\":[\"Games 143\",\"Apps 6\"],\"primary\":[\"All apps 6\",\"Tools 2\",\"Learning 1\",\"Events & Marketing 1\",\"Showcase 0\",\"Creative & Life 1\",\"Data 0\",\"Generators 1\"],\"count\":\"2 / 6 apps\",\"capBtn\":\"Capability filter\",\"searchPh\":\"Search apps, names, capabilities…\",\"brand\":\"SpecForge\\nBeta\",\"cjkInList\":false,\"cjkInMain\":false}"
+      "detail": "{\"kindTabs\":[\"Games 143\",\"Apps 12\"],\"primary\":[\"All apps 12\",\"Tools 3\",\"Learning 2\",\"Events & Marketing 2\",\"Showcase 1\",\"Creative & Life 1\",\"Data 1\",\"Generators 2\"],\"count\":\"3 / 12 apps\",\"capBtn\":\"Capability filter\",\"searchPh\":\"Search apps, names, capabilities…\",\"brand\":\"SpecForge\\nBeta\",\"cjkInList\":false,\"cjkInMain\":false}"
     },
     {
       "name": "23. 键盘：游戏标签聚焦后按 → 切到应用并移动焦点；按 ← 可切回游戏",
@@ -193,9 +193,9 @@
       "detail": "scroll=390/390 topbarBottom=177 workspaceTop=177 kindH=40 chipH=40 firstRow=254"
     },
     {
-      "name": "29. 390×844 应用标签：无横向溢出、6 条应用、能力按钮 ≥ 40px、一级分类可横向滑动",
+      "name": "29. 390×844 应用标签：无横向溢出、12 条应用、能力按钮 ≥ 40px、一级分类可横向滑动",
       "ok": true,
-      "detail": "{\"sw\":390,\"iw\":390,\"cards\":6,\"capH\":40,\"primSw\":580,\"primCw\":390}"
+      "detail": "{\"sw\":390,\"iw\":390,\"cards\":12,\"capH\":40,\"primSw\":587,\"primCw\":390}"
     },
     {
       "name": "30. 390×844 能力面板为底部抽屉：贴底、左右贴边、不溢出视口",
@@ -203,9 +203,9 @@
       "detail": "{\"open\":true,\"top\":387,\"bottom\":844,\"ih\":844,\"left\":0,\"right\":390,\"iw\":390}"
     },
     {
-      "name": "30b. 768×1024：无横向溢出，应用列表 6 条",
+      "name": "30b. 768×1024：无横向溢出，应用列表 12 条",
       "ok": true,
-      "detail": "{\"sw\":768,\"iw\":768,\"cards\":6}"
+      "detail": "{\"sw\":768,\"iw\":768,\"cards\":12}"
     },
     {
       "name": "31. 全程零未捕获异常、零控制台错误",
@@ -375,7 +375,7 @@
         },
         {
           "kind": "apps",
-          "text": "应用 6",
+          "text": "应用 12",
           "active": false,
           "hidden": false,
           "sel": "false"
@@ -403,43 +403,43 @@
       "family": "all",
       "category": "all",
       "caps": "",
-      "visible": 6,
-      "pool": 6,
+      "visible": 12,
+      "pool": 12,
       "selected": "web:pomodoro",
-      "cards": 6,
-      "count": "6 / 6 个应用",
+      "cards": 12,
+      "count": "12 / 12 个应用",
       "primary": [
         {
           "id": "all",
-          "text": "全部应用 6",
+          "text": "全部应用 12",
           "active": true,
           "role": "tab",
           "sel": "true"
         },
         {
           "id": "tool",
-          "text": "工具 2",
+          "text": "工具 3",
           "active": false,
           "role": "tab",
           "sel": "false"
         },
         {
           "id": "learning",
-          "text": "学习 1",
+          "text": "学习 2",
           "active": false,
           "role": "tab",
           "sel": "false"
         },
         {
           "id": "marketing",
-          "text": "活动与营销 1",
+          "text": "活动与营销 2",
           "active": false,
           "role": "tab",
           "sel": "false"
         },
         {
           "id": "showcase",
-          "text": "展示 0",
+          "text": "展示 1",
           "active": false,
           "role": "tab",
           "sel": "false"
@@ -453,14 +453,14 @@
         },
         {
           "id": "data",
-          "text": "数据 0",
+          "text": "数据 1",
           "active": false,
           "role": "tab",
           "sel": "false"
         },
         {
           "id": "generator",
-          "text": "生成器 1",
+          "text": "生成器 2",
           "active": false,
           "role": "tab",
           "sel": "false"
@@ -477,7 +477,7 @@
         },
         {
           "kind": "apps",
-          "text": "应用 6",
+          "text": "应用 12",
           "active": true,
           "hidden": false,
           "sel": "true"
@@ -512,7 +512,7 @@
       "net::ERR_ABORTED Document"
     ]
   },
-  "finishedAt": "2027-01-01T09:57:51.962Z",
+  "finishedAt": "2027-01-01T11:09:06.598Z",
   "total": 42,
   "passed": 42,
   "failed": 0

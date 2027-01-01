@@ -1,0 +1,69 @@
+{
+  "slug": "portfolio",
+  "title": "作品集",
+  "titleEn": "Portfolio",
+  "tagline": "一页展示你的项目、角色与联系方式",
+  "taglineEn": "A single page for your projects, role and contact details",
+  "summary": "一个可定制的个人作品集应用：网格或杂志式双布局、三种强调色、可筛选的项目卡片、项目详情弹窗、收藏夹、联系方式复制与分享文案。",
+  "summaryEn": "A customizable personal portfolio with grid or editorial layouts, three accent colors, filterable project cards, detail dialogs, saved projects, contact copy and share text.",
+  "appFamily": "showcase",
+  "capabilities": ["offline", "pwa", "storage", "share-link"],
+  "tags": ["作品集", "简历", "展示", "个人主页", "portfolio", "showcase", "resume", "personal"],
+  "glyph": "◈",
+  "tone": ["#60a5fa", "#a78bfa"],
+  "version": "0.3.0-beta.1",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创（CC0-1.0）：示例项目文案、几何封面与图标均为本应用原创，不使用任何外部素材或远程资源。",
+    "assetsEn": "Procedural originals (CC0-1.0): sample project copy, geometric covers and icons are original to this app; no external assets or remote resources are used.",
+    "models": []
+  },
+  "options": [
+    {
+      "key": "owner",
+      "kind": "text",
+      "label": "姓名",
+      "labelEn": "Your name",
+      "default": "Avery Chen",
+      "maxLength": 40
+    },
+    {
+      "key": "role",
+      "kind": "text",
+      "label": "职业 / 身份",
+      "labelEn": "Role / title",
+      "default": "Product Designer & Creative Developer",
+      "maxLength": 80
+    },
+    {
+      "key": "layout",
+      "kind": "choice",
+      "label": "版式",
+      "labelEn": "Layout",
+      "default": "grid",
+      "choices": [
+        { "value": "grid", "label": "网格卡片", "labelEn": "Grid cards" },
+        { "value": "editorial", "label": "杂志编排", "labelEn": "Editorial" }
+      ]
+    },
+    {
+      "key": "accent",
+      "kind": "choice",
+      "label": "强调色",
+      "labelEn": "Accent color",
+      "default": "cobalt",
+      "choices": [
+        { "value": "cobalt", "label": "钴蓝", "labelEn": "Cobalt" },
+        { "value": "ember", "label": "余烬橙", "labelEn": "Ember" },
+        { "value": "mint", "label": "薄荷绿", "labelEn": "Mint" }
+      ]
+    },
+    {
+      "key": "showContact",
+      "kind": "toggle",
+      "label": "显示联系方式",
+      "labelEn": "Show contact section",
+      "default": true
+    }
+  ]
+}

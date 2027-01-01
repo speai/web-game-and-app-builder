@@ -1,0 +1,78 @@
+{
+  "slug": "color-palette",
+  "title": "配色生成器",
+  "titleEn": "Color Palette",
+  "tagline": "从一个基础色出发，生成协调的五色方案并导出",
+  "taglineEn": "Start from one base color, generate a harmonious palette and export it",
+  "summary": "一个面向设计与开发者的配色工具：支持邻近、互补、三角、单色四种配色规则，实时生成 3–6 色色板，可随机换色、点击复制色值，并导出 SVG 或 PNG。",
+  "summaryEn": "A palette tool for designers and developers: analogous, complementary, triadic and monochrome harmonies generate 3–6 swatches in real time, with shuffle, click-to-copy values and SVG or PNG export.",
+  "appFamily": "generator",
+  "capabilities": ["offline", "pwa", "image-export", "svg-export", "share-link"],
+  "tags": ["配色", "色板", "调色板", "设计", "palette", "color", "design", "generator"],
+  "glyph": "◐",
+  "tone": ["#e879f9", "#38bdf8"],
+  "version": "0.3.0-beta.1",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创（CC0-1.0）：色板与导出图形由浏览器实时生成，不使用任何外部素材或远程资源。",
+    "assetsEn": "Procedural originals (CC0-1.0): palettes and exported artwork are generated in the browser; no external assets or remote resources are used.",
+    "models": []
+  },
+  "options": [
+    {
+      "key": "baseColor",
+      "kind": "text",
+      "label": "基础色",
+      "labelEn": "Base color",
+      "help": "十六进制色值，如 #5b8def；非法值会自动回退到默认色",
+      "helpEn": "Hex value such as #5b8def; invalid values fall back to the default",
+      "default": "#5b8def",
+      "maxLength": 7
+    },
+    {
+      "key": "harmony",
+      "kind": "choice",
+      "label": "配色规则",
+      "labelEn": "Harmony rule",
+      "default": "analogous",
+      "choices": [
+        { "value": "analogous", "label": "邻近色", "labelEn": "Analogous" },
+        { "value": "complementary", "label": "互补色", "labelEn": "Complementary" },
+        { "value": "triadic", "label": "三角配色", "labelEn": "Triadic" },
+        { "value": "monochrome", "label": "单色阶", "labelEn": "Monochrome" }
+      ]
+    },
+    {
+      "key": "count",
+      "kind": "number",
+      "label": "颜色数量",
+      "labelEn": "Swatch count",
+      "default": 5,
+      "min": 3,
+      "max": 6,
+      "step": 1,
+      "unit": "色",
+      "unitEn": "colors"
+    },
+    {
+      "key": "format",
+      "kind": "choice",
+      "label": "色值格式",
+      "labelEn": "Value format",
+      "default": "hex",
+      "choices": [
+        { "value": "hex", "label": "HEX", "labelEn": "HEX" },
+        { "value": "rgb", "label": "RGB", "labelEn": "RGB" }
+      ]
+    },
+    {
+      "key": "showContrast",
+      "kind": "toggle",
+      "label": "显示对比度参考",
+      "labelEn": "Show contrast hints",
+      "help": "在每个色块上标注对白 / 对黑的对比度",
+      "helpEn": "Label each swatch with its contrast against white and black",
+      "default": true
+    }
+  ]
+}

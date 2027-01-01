@@ -38,8 +38,8 @@ const base: WorkbenchState = {
 };
 
 describe('catalog-filter：目录分桶与标签计数', () => {
-  it('tabCounts 按 appKind 分桶：143 游戏 / 6 应用', () => {
-    expect(tabCounts(entries)).toEqual({ games: 143, apps: 6 });
+  it('tabCounts 按 appKind 分桶：143 游戏 / 12 应用', () => {
+    expect(tabCounts(entries)).toEqual({ games: 143, apps: 12 });
   });
 
   it('entryKind 对缺 appKind 的旧条目兜底：2d/3d → games，其他 → apps', () => {
@@ -63,7 +63,7 @@ describe('catalog-filter：目录分桶与标签计数', () => {
 
   it('entriesForTab 返回当前标签的全部条目', () => {
     expect(entriesForTab(entries, 'games')).toHaveLength(143);
-    expect(entriesForTab(entries, 'apps')).toHaveLength(6);
+    expect(entriesForTab(entries, 'apps')).toHaveLength(12);
     expect(entriesForTab(entries, 'apps').every((e) => e.engine === 'web')).toBe(true);
   });
 
@@ -76,12 +76,12 @@ describe('catalog-filter：目录分桶与标签计数', () => {
     expect(opts[2].label).toBe('3D 旗舰');
   });
 
-  it('primaryOptions(应用) = 全部应用 + 7 个 family（含 0 计数分类）', () => {
+  it('primaryOptions(应用) = 全部应用 + 7 个 family（7 类全部非空）', () => {
     const opts = primaryOptions(entries, 'apps');
     expect(opts.map((o) => o.id)).toEqual(['all', ...APP_FAMILY_ORDER]);
     expect(opts).toHaveLength(8);
     const byId = Object.fromEntries(opts.map((o) => [o.id, o.count]));
-    expect(byId).toEqual({ all: 6, tool: 2, learning: 1, marketing: 1, showcase: 0, creative: 1, data: 0, generator: 1 });
+    expect(byId).toEqual({ all: 12, tool: 3, learning: 2, marketing: 2, showcase: 1, creative: 1, data: 1, generator: 2 });
     expect(opts.find((o) => o.id === 'showcase')!.label).toBe('展示');
     expect(opts.find((o) => o.id === 'showcase')!.labelEn).toBe('Showcase');
   });
@@ -134,14 +134,14 @@ describe('catalog-filter：第二级分类与能力', () => {
     const caps = capabilityOptions(entries);
     expect(caps.map((c) => c.key)).toEqual(['offline', 'pwa', 'audio', 'image-export', 'svg-export', 'storage', 'share-link', 'csv-export']);
     const byKey = Object.fromEntries(caps.map((c) => [c.key, c.count]));
-    expect(byKey.offline).toBe(6);
-    expect(byKey.pwa).toBe(6);
+    expect(byKey.offline).toBe(12);
+    expect(byKey.pwa).toBe(12);
     expect(byKey.audio).toBe(2);
-    expect(byKey['image-export']).toBe(2);
-    expect(byKey['svg-export']).toBe(1);
-    expect(byKey.storage).toBe(3);
-    expect(byKey['share-link']).toBe(2);
-    expect(byKey['csv-export']).toBe(1);
+    expect(byKey['image-export']).toBe(4);
+    expect(byKey['svg-export']).toBe(2);
+    expect(byKey.storage).toBe(8);
+    expect(byKey['share-link']).toBe(6);
+    expect(byKey['csv-export']).toBe(3);
     expect(caps.every((c) => c.label && c.labelEn)).toBe(true);
   });
 
@@ -174,14 +174,14 @@ describe('catalog-filter：filterEntries 与搜索', () => {
     expect(list).toHaveLength(17);
   });
 
-  it('应用：family=tool 得 2（番茄钟 + 单位换算）', () => {
+  it('应用：family=tool 得 3（倒计时与纪念日 + 番茄钟 + 单位换算）', () => {
     const list = filterEntries(entries, { ...base, kindFilter: 'apps', familyFilter: 'tool' });
-    expect(list.map((e) => e.id).sort()).toEqual(['web:pomodoro', 'web:unit-converter']);
+    expect(list.map((e) => e.id).sort()).toEqual(['web:countdown', 'web:pomodoro', 'web:unit-converter']);
   });
 
-  it('应用：零计数 family 返回空数组', () => {
-    expect(filterEntries(entries, { ...base, kindFilter: 'apps', familyFilter: 'showcase' })).toHaveLength(0);
-    expect(filterEntries(entries, { ...base, kindFilter: 'apps', familyFilter: 'data' })).toHaveLength(0);
+  it('应用：原空分类已补齐（showcase=作品集，data=分账器）', () => {
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', familyFilter: 'showcase' }).map((e) => e.id)).toEqual(['web:portfolio']);
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', familyFilter: 'data' }).map((e) => e.id)).toEqual(['web:split-bill']);
   });
 
   it('应用：单能力 audio 得 2（番茄钟 + 白噪音）', () => {
@@ -195,9 +195,9 @@ describe('catalog-filter：filterEntries 与搜索', () => {
     expect(filterEntries(entries, { ...base, kindFilter: 'apps', capabilities: ['audio', 'share-link'] })).toHaveLength(0);
   });
 
-  it('应用：capabilities 同时含 image-export 与 svg-export 只剩封面排版器', () => {
+  it('应用：capabilities 同时含 image-export 与 svg-export 命中封面排版器与配色生成器', () => {
     const list = filterEntries(entries, { ...base, kindFilter: 'apps', capabilities: ['image-export', 'svg-export'] });
-    expect(list.map((e) => e.id)).toEqual(['web:cover-studio']);
+    expect(list.map((e) => e.id)).toEqual(['web:cover-studio', 'web:color-palette']);
   });
 
   it('应用：family 与 capabilities 叠加', () => {

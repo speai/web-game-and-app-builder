@@ -1,4 +1,4 @@
-// Beta 界面自动验收（v0.3.0-alpha.1 / 149 模板）：英文模式 / 明暗主题 / 顶栏四控件 / 页脚与法律弹窗 / 移动端布局 + 截图。
+// Beta 界面自动验收（v0.3.0-beta.1 / 155 模板）：英文模式 / 明暗主题 / 顶栏四控件 / 页脚与法律弹窗 / 移动端布局 + 截图。
 // 用法：npm run workbench:build && node scripts/probe-beta-ui.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -49,13 +49,13 @@ function cjkProbeExpr() {
   })()`;
 }
 
-const report = { version: 'v0.3.0-alpha.1', checks: results, console: {} };
+const report = { version: 'v0.3.0-beta.1', checks: results, console: {} };
 try {
   await withEdge('forge-beta-probe-', async ({ conn, browser }) => {
     const buckets = { exceptions: [], consoleErrors: [], loadingFailed: [] };
     const page = await openPage(conn, 'about:blank', { width: 1440, height: 900, deviceScaleFactor: 1, buckets });
     await page.goto(baseUrl + '?lang=en');
-    await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '149'", 25000, 'ready en');
+    await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '155'", 25000, 'ready en');
     await sleep(600);
     const enBoot = await page.evalJson(`(() => ({
       lang: document.documentElement.lang,
@@ -79,7 +79,7 @@ try {
       previewLangEn: (() => { const s = document.querySelector('#preview-frame')?.srcdoc || ''; return s.includes('"htmlLang":"en"') && s.includes('<html lang="en"'); })(),
     }))()`);
     add('URL ?lang=en 生效：html lang=en / 默认 dark / Beta 徽标英文', enBoot.lang === 'en' && enBoot.theme === 'dark' && enBoot.badge === 'Beta', JSON.stringify(enBoot.controls));
-    add('页脚：Beta 测试版版本号 + 英文版权/许可/免责声明 + 链接全英文', /v0\.3\.0-alpha\.1/.test(enBoot.footerVersion) && /^Beta/.test(enBoot.footerVersion) && /MIT · Assets CC BY 4\.0/.test(enBoot.footerRow) && /Beta release provided/.test(enBoot.footerText) && /Terms of Use/.test(enBoot.footerRow) && !/[\u4e00-\u9fff]/.test(enBoot.footerRow + enBoot.footerText), `${enBoot.footerVersion} | ${enBoot.footerRow} | ${enBoot.footerText}`);
+    add('页脚：Beta 测试版版本号 + 英文版权/许可/免责声明 + 链接全英文', /v0\.3\.0-beta\.1/.test(enBoot.footerVersion) && /^Beta/.test(enBoot.footerVersion) && /MIT · Assets CC BY 4\.0/.test(enBoot.footerRow) && /Beta release provided/.test(enBoot.footerText) && /Terms of Use/.test(enBoot.footerRow) && !/[\u4e00-\u9fff]/.test(enBoot.footerRow + enBoot.footerText), `${enBoot.footerVersion} | ${enBoot.footerRow} | ${enBoot.footerText}`);
     add('顶栏四控件存在且英文标签就绪', enBoot.controls.every((c) => c && c.label && !/[\u4e00-\u9fff]/.test(c.label)), enBoot.controls.map((c) => `${c.id}:${c.label}:${c.state ?? c.text}`).join(' | '));
     add('顶栏在 1440 宽不溢出、语言按钮只显示「中」不被词典误译', enBoot.topbarScrollW <= 1440 && enBoot.actionsRight <= enBoot.vw && enBoot.langBtnText === '中' && !enBoot.overflowX, `topbar=${enBoot.topbarScrollW} actionsRight=${enBoot.actionsRight} langBtn=${JSON.stringify(enBoot.langBtnText)}`);
     add('英文模式 2D 预览/导出来源写入 html lang=en 与 htmlLang=en', enBoot.previewLangEn === true, `previewLangEn=${enBoot.previewLangEn}`);

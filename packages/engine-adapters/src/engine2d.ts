@@ -8,6 +8,7 @@ import { composeGameHtml, type RuntimeConfig, type SkinLook } from '../../../eng
 import { buildPwaZip, renderPwaIconPng } from '../../../engines/2d/apps/studio/src/pwa';
 import { assetforgeCatalogUrl, runtime2dUrl } from './asset-urls';
 import { fetchGameSpec } from './gamespec';
+import { localizeRuntime2d } from './i18n-2d';
 import type {
   AssetCatalog,
   AssetMode2d,
@@ -304,7 +305,7 @@ export function createAdapter2d(catalog: CatalogFile): EngineAdapter {
     },
 
     async buildPreview(entry, config, src) {
-      const runtime = await runtimeOf(entry, src);
+      const runtime = localizeRuntime2d(await runtimeOf(entry, src), config.lang);
       const loaded = await loadAssets2d(entry, config.assetMode ?? 'standard', src);
       const html = composeGameHtml(toRuntimeConfig2d(entry, config, loaded.keyArt, loaded.bgm, loaded.mode, loaded.texture), runtime, lookOf(config.theme));
       return { kind: 'srcdoc', html, note: '2D 单文件 HTML（srcdoc 实时预览，与导出成品同源）' };
@@ -318,7 +319,7 @@ export function createAdapter2d(catalog: CatalogFile): EngineAdapter {
     },
 
     async exportSingle(entry, config, src): Promise<ExportResult> {
-      const runtime = await runtimeOf(entry, src);
+      const runtime = localizeRuntime2d(await runtimeOf(entry, src), config.lang);
       const loaded = await loadAssets2d(entry, config.assetMode ?? 'standard', src);
       const cfg = toRuntimeConfig2d(entry, config, loaded.keyArt, loaded.bgm, loaded.mode, loaded.texture);
       const html = composeGameHtml(cfg, runtime, lookOf(config.theme));
@@ -333,7 +334,7 @@ export function createAdapter2d(catalog: CatalogFile): EngineAdapter {
 
     async exportZip(entry, config, src, form, icons): Promise<ExportResult> {
       if (form !== 'pwa') throw new Error('2D 引擎只支持 PWA 套件 ZIP（不支持静态站点包）');
-      const runtime = await runtimeOf(entry, src);
+      const runtime = localizeRuntime2d(await runtimeOf(entry, src), config.lang);
       const loaded = await loadAssets2d(entry, config.assetMode ?? 'standard', src);
       const cfg = toRuntimeConfig2d(entry, config, loaded.keyArt, loaded.bgm, loaded.mode, loaded.texture);
       const look = lookOf(config.theme);

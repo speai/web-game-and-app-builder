@@ -269,6 +269,7 @@ function start() {
   endAt = Date.now() + remaining * 1000;
   if (timerId) window.clearInterval(timerId);
   timerId = window.setInterval(tick, 200);
+  saveStats();
   announce(UI.started);
   render();
 }

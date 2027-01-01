@@ -1,4 +1,4 @@
-// 线上站点复验（v0.3.0-alpha.1）：英文模式 / 149 模板 / 应用标签 6 个 / 3D 英文预览 / 0 中文残留。
+// 线上站点复验（v0.3.0-beta.1）：英文模式 / 155 模板 / 应用标签 12 个 / 3D 英文预览 / 0 中文残留。
 // 用法：SITE_URL=https://forge.specul.com/ node scripts/probe-live-beta.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -8,11 +8,11 @@ import { withEdge, openPage, sleep } from '../engines/3d/scripts/studio-harness.
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(HERE, '..');
 const SITE = (process.env.SITE_URL || 'https://forge.specul.com/').replace(/\/?$/, '/');
-const REPORT_PATH = path.join(REPO, 'docs', 'probes', '2027-01-01-live-beta-v0.3.0-alpha.1.json');
-const SHOT_PATH = path.join(REPO, 'docs', 'probes', 'live-3d-en-v0.3.0-alpha.1.png');
+const REPORT_PATH = path.join(REPO, 'docs', 'probes', '2027-01-01-live-beta-v0.3.0-beta.1.json');
+const SHOT_PATH = path.join(REPO, 'docs', 'probes', 'live-3d-en-v0.3.0-beta.1.png');
 const reCjk = /[\u3400-\u9fff]/;
 
-const result = { site: SITE, version: 'v0.3.0-alpha.1', checks: [], console: {} };
+const result = { site: SITE, version: 'v0.3.0-beta.1', checks: [], console: {} };
 const add = (name, ok, detail = '') => {
   result.checks.push({ name, ok: !!ok, detail: String(detail).slice(0, 1200) });
   console.log(`${ok ? '  ✓' : '  ✗'} ${name}${detail ? ` — ${String(detail).slice(0, 260)}` : ''}`);
@@ -22,7 +22,7 @@ await withEdge('specforge-live-beta-', async ({ conn }) => {
   const buckets = { exceptions: [], consoleErrors: [], loadingFailed: [] };
   const page = await openPage(conn, 'about:blank', { width: 1440, height: 900, deviceScaleFactor: 1, buckets });
   await page.goto(SITE + '?lang=en');
-  await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '149'", 30000, 'live ready en');
+  await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '155'", 30000, 'live ready en');
   await sleep(700);
   const boot = await page.evalJson(`(() => ({
     lang: document.documentElement.lang,
@@ -33,11 +33,11 @@ await withEdge('specforge-live-beta-', async ({ conn }) => {
     kindTabs: [...document.querySelectorAll('.kind-tab')].map((b) => ({ kind: b.dataset.kind, text: b.textContent.replace(/\\s+/g, ' ').trim(), hidden: b.hidden })),
     script: [...document.scripts].map((s) => s.src).filter((s) => s.includes('/assets/index-')),
   }))()`);
-  add('线上英文启动：html lang=en / Beta 徽标 / v0.3.0-alpha.1 页脚', boot.lang === 'en' && boot.badge === 'Beta' && /v0\.3\.0-alpha\.1/.test(boot.version || '') && /Terms of Use/.test(boot.footer || ''), `${boot.badge} | ${boot.version} | ${boot.script.join(',')}`);
+  add('线上英文启动：html lang=en / Beta 徽标 / v0.3.0-beta.1 页脚', boot.lang === 'en' && boot.badge === 'Beta' && /v0\.3\.0-beta\.1/.test(boot.version || '') && /Terms of Use/.test(boot.footer || ''), `${boot.badge} | ${boot.version} | ${boot.script.join(',')}`);
   add('顶栏四控件英文标签就绪', boot.controls.every((c) => c && c.label && !reCjk.test(c.label)), boot.controls.map((c) => `${c.id}:${c.label}`).join(' | '));
-  add('一级标签：Games 143 / Apps 6', boot.kindTabs.length === 2 && /Games/.test(boot.kindTabs[0].text) && /143/.test(boot.kindTabs[0].text) && /Apps/.test(boot.kindTabs[1].text) && /6/.test(boot.kindTabs[1].text) && !boot.kindTabs[0].hidden && !boot.kindTabs[1].hidden, JSON.stringify(boot.kindTabs));
+  add('一级标签：Games 143 / Apps 12', boot.kindTabs.length === 2 && /Games/.test(boot.kindTabs[0].text) && /143/.test(boot.kindTabs[0].text) && /Apps/.test(boot.kindTabs[1].text) && /12/.test(boot.kindTabs[1].text) && !boot.kindTabs[0].hidden && !boot.kindTabs[1].hidden, JSON.stringify(boot.kindTabs));
 
-  // 应用标签：6 个应用预览卡片可见
+  // 应用标签：12 个应用预览卡片可见
   await page.evaluate("document.querySelector('.kind-tab[data-kind=\"apps\"]').click(); true");
   await sleep(500);
   const apps = await page.evalJson(`(() => ({
@@ -45,7 +45,7 @@ await withEdge('specforge-live-beta-', async ({ conn }) => {
     cards: [...document.querySelectorAll('#template-list .tpl-card')].map((c) => c.dataset.entryId),
     primary: [...document.querySelectorAll('#primary-filter .primary-chip')].map((b) => b.textContent.replace(/\\s+/g, ' ').trim()),
   }))()`);
-  add('线上应用标签：6 个 Web 应用 + 8 个一级分类（全应用 + 7 family）', apps.cards.length === 6 && apps.cards.every((id) => id.startsWith('web:')) && apps.primary.length === 8, `${apps.count} | ${apps.cards.join(',')}`);
+  add('线上应用标签：12 个 Web 应用 + 8 个一级分类（全应用 + 7 family，7 类全部非空）', apps.cards.length === 12 && apps.cards.every((id) => id.startsWith('web:')) && apps.primary.length === 8, `${apps.count} | ${apps.cards.join(',')}`);
 
   // 游戏 3D 英文预览
   await page.evaluate("document.querySelector('.kind-tab[data-kind=\"games\"]').click(); document.querySelector('#primary-filter [data-runtime=\"3d\"]').click(); true");

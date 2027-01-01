@@ -1,6 +1,6 @@
 // 英文模式全量残留审计（Phase B/C/D/E）：在 ?lang=en 下遍历
 // 游戏 2D/3D 与全部题材、应用标签与 7 分类、能力筛选面板与已选 chips、搜索/空状态/跨标签提示、
-// 6 个 Web 应用预览 + Web AppSpec、2D/3D 制作档案、生成管线抽屉、空名称校验、素材工坊首页与素材详情、
+// 12 个 Web 应用预览 + Web AppSpec、2D/3D 制作档案、生成管线抽屉、空名称校验、素材工坊首页与素材详情、
 // 四个法律弹窗与页脚，扫描可见文本与 title/aria-label/placeholder/alt/option 中的中文（CJK）。
 // 输出 docs/probes/2027-01-01-en-audit.json；0 findings 视为通过。
 import fs from 'node:fs';
@@ -68,7 +68,7 @@ try {
     const click = (sel) => page.evaluate(`(() => { const el = document.querySelector(${JSON.stringify(sel)}); if (!el) return false; el.click(); return true; })()`);
     const goto = async (q) => {
       await page.goto(base + q);
-      await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '149' && document.documentElement.lang === 'en'", 25000, `ready ${q}`);
+      await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '155' && document.documentElement.lang === 'en'", 25000, `ready ${q}`);
       await sleep(350);
     };
 
@@ -134,10 +134,10 @@ try {
     await click('#fav-toggle');
     await step('apps-fav-empty');
     await click('#fav-toggle');
-    // 空分类
+    // 展示分类（已补齐，不再为空）
     await click('#primary-filter [data-family="showcase"]');
-    await step('apps-empty-family');
-    await click('[data-testid="reset-apps"]');
+    await step('apps-family-showcase');
+    await click('#primary-filter [data-family="all"]');
     // 跨标签搜索提示（游戏搜 Pomodoro → 提示应用有 1 个）
     await click('.kind-tab[data-kind="games"]');
     await click('#primary-filter [data-runtime="all"]');
@@ -147,8 +147,8 @@ try {
     if (hint) await step('cross-tab-jump-apps');
     await setSearch('');
 
-    // 6 个 Web 应用预览 + Web AppSpec
-    for (const slug of ['pomodoro', 'unit-converter', 'flashcards', 'event-landing', 'white-noise', 'cover-studio']) {
+    // 12 个 Web 应用预览 + Web AppSpec
+    for (const slug of ['pomodoro', 'unit-converter', 'flashcards', 'event-landing', 'white-noise', 'cover-studio', 'countdown', 'quiz', 'invitation', 'portfolio', 'split-bill', 'color-palette']) {
       await goto(`?lang=en&tab=apps&app=web%3A${slug}`);
       await page.waitFor("document.body.dataset.previewState === 'ready'", 25000, `web ${slug} preview`);
       await sleep(300);

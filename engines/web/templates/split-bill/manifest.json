@@ -1,0 +1,82 @@
+{
+  "slug": "split-bill",
+  "title": "分账器",
+  "titleEn": "Split Bill",
+  "tagline": "聚餐、旅行、合租账单，几秒算清每个人该付多少",
+  "taglineEn": "Meals, trips and shared rent — work out everyone's share in seconds",
+  "summary": "一个清爽的分账应用：输入总额、小费比例与人数，自动计算每人应付金额，支持向上取整、成员改名、本地保存与 CSV 明细导出。",
+  "summaryEn": "A clean bill splitter: enter the total, tip percentage and headcount to see each person's share instantly, with optional round-up, editable names, local persistence and CSV export.",
+  "appFamily": "data",
+  "capabilities": ["offline", "pwa", "storage", "csv-export"],
+  "tags": ["分账", "AA", "预算", "账单", "split", "bill", "budget", "tip"],
+  "glyph": "⊘",
+  "tone": ["#f59e0b", "#ef4444"],
+  "version": "0.3.0-beta.1",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创（CC0-1.0）：全部界面与图形由浏览器实时生成，不使用任何外部素材或远程资源。",
+    "assetsEn": "Procedural originals (CC0-1.0): every visual and glyph is generated in the browser; no external assets or remote resources are used.",
+    "models": []
+  },
+  "options": [
+    {
+      "key": "currency",
+      "kind": "choice",
+      "label": "货币",
+      "labelEn": "Currency",
+      "default": "cny",
+      "choices": [
+        { "value": "cny", "label": "人民币 ¥", "labelEn": "CNY ¥" },
+        { "value": "usd", "label": "美元 $", "labelEn": "USD $" },
+        { "value": "eur", "label": "欧元 €", "labelEn": "EUR €" }
+      ]
+    },
+    {
+      "key": "total",
+      "kind": "number",
+      "label": "账单总额",
+      "labelEn": "Bill total",
+      "help": "税前或小费前的消费总额",
+      "helpEn": "Total before tip",
+      "default": 268,
+      "min": 0,
+      "max": 99999,
+      "step": 1,
+      "unit": "元",
+      "unitEn": "units"
+    },
+    {
+      "key": "tipPct",
+      "kind": "number",
+      "label": "小费比例",
+      "labelEn": "Tip percentage",
+      "default": 10,
+      "min": 0,
+      "max": 30,
+      "step": 1,
+      "unit": "%",
+      "unitEn": "%"
+    },
+    {
+      "key": "people",
+      "kind": "number",
+      "label": "人数",
+      "labelEn": "People",
+      "default": 4,
+      "min": 2,
+      "max": 12,
+      "step": 1,
+      "unit": "人",
+      "unitEn": "people"
+    },
+    {
+      "key": "roundUp",
+      "kind": "toggle",
+      "label": "每人金额向上取整",
+      "labelEn": "Round each share up",
+      "help": "便于线下收款，多出的部分留作下次聚餐基金",
+      "helpEn": "Handy for cash collection; any extra stays in the group pot",
+      "default": false
+    }
+  ]
+}

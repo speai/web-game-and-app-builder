@@ -5,6 +5,12 @@ import flashcardsManifest from '../templates/flashcards/manifest.json';
 import eventLandingManifest from '../templates/event-landing/manifest.json';
 import whiteNoiseManifest from '../templates/white-noise/manifest.json';
 import coverStudioManifest from '../templates/cover-studio/manifest.json';
+import countdownManifest from '../templates/countdown/manifest.json';
+import quizManifest from '../templates/quiz/manifest.json';
+import invitationManifest from '../templates/invitation/manifest.json';
+import portfolioManifest from '../templates/portfolio/manifest.json';
+import splitBillManifest from '../templates/split-bill/manifest.json';
+import colorPaletteManifest from '../templates/color-palette/manifest.json';
 
 import { WEB_THEMES, themeOf } from './kit';
 
@@ -59,6 +65,12 @@ export const WEB_MANIFESTS: readonly WebManifest[] = [
   eventLandingManifest,
   whiteNoiseManifest,
   coverStudioManifest,
+  countdownManifest,
+  quizManifest,
+  invitationManifest,
+  portfolioManifest,
+  splitBillManifest,
+  colorPaletteManifest,
 ] as unknown as WebManifest[];
 
 export const WEB_TEMPLATE_SLUGS = WEB_MANIFESTS.map((m) => m.slug);

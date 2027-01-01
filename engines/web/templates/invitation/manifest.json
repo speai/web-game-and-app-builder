@@ -1,0 +1,80 @@
+{
+  "slug": "invitation",
+  "title": "电子邀请函",
+  "titleEn": "Invitation",
+  "tagline": "把婚礼、派对或开幕酒会做成一张可回复、可保存的邀请函",
+  "taglineEn": "Turn a wedding, party or opening night into a reply-ready invitation you can save",
+  "summary": "一个精致的电子邀请函应用：三种仪式风格、实时日期倒数、在线回复表单、本地保存回复，并可把邀请函导出为 PNG 海报。",
+  "summaryEn": "A polished digital invitation with three ceremonial styles, a live countdown, an RSVP form saved locally and a PNG poster export.",
+  "appFamily": "marketing",
+  "capabilities": ["offline", "pwa", "storage", "image-export", "share-link"],
+  "tags": ["邀请函", "婚礼", "派对", "请柬", "invitation", "rsvp", "wedding", "party"],
+  "glyph": "✉",
+  "tone": ["#f472b6", "#fbbf24"],
+  "version": "0.3.0-beta.1",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创（CC0-1.0）：全部花纹、渐变与海报均由浏览器实时生成，不使用任何外部素材或远程资源。",
+    "assetsEn": "Procedural originals (CC0-1.0): every ornament, gradient and poster is generated in the browser; no external assets or remote resources are used.",
+    "models": []
+  },
+  "options": [
+    {
+      "key": "hostNames",
+      "kind": "text",
+      "label": "主角姓名",
+      "labelEn": "Host names",
+      "help": "显示在邀请函正中的名字",
+      "helpEn": "Names shown at the center of the invitation",
+      "default": "Lin & Yu",
+      "maxLength": 60
+    },
+    {
+      "key": "eventDate",
+      "kind": "text",
+      "label": "活动时间",
+      "labelEn": "Event date",
+      "help": "格式 YYYY-MM-DDTHH:mm，按访问者本地时区计算",
+      "helpEn": "Format YYYY-MM-DDTHH:mm, calculated in the visitor's local time zone",
+      "default": "2027-10-01T18:00",
+      "maxLength": 32
+    },
+    {
+      "key": "venue",
+      "kind": "text",
+      "label": "地点",
+      "labelEn": "Venue",
+      "default": "Garden Hall · Shanghai",
+      "maxLength": 80
+    },
+    {
+      "key": "message",
+      "kind": "text",
+      "label": "邀请词",
+      "labelEn": "Invitation line",
+      "default": "Together with joy, we invite you to celebrate with us.",
+      "maxLength": 160
+    },
+    {
+      "key": "style",
+      "kind": "choice",
+      "label": "仪式风格",
+      "labelEn": "Ceremony style",
+      "default": "floral",
+      "choices": [
+        { "value": "floral", "label": "花园花卉", "labelEn": "Garden floral" },
+        { "value": "midnight", "label": "午夜鎏金", "labelEn": "Midnight gold" },
+        { "value": "minimal", "label": "极简留白", "labelEn": "Minimal whitespace" }
+      ]
+    },
+    {
+      "key": "showRsvp",
+      "kind": "toggle",
+      "label": "显示回复表单",
+      "labelEn": "Show RSVP form",
+      "help": "让宾客填写出席意向并保存在本地",
+      "helpEn": "Let guests record their reply and keep it locally",
+      "default": true
+    }
+  ]
+}

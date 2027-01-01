@@ -16,7 +16,7 @@ export interface SitePrefs {
 }
 
 const PREFS_KEY = 'specforge:site:v1';
-export const SITE_VERSION = 'v0.3.0-alpha.1';
+export const SITE_VERSION = 'v0.3.0-beta.1';
 export const SITE_RELEASE_YEAR = '2027';
 
 function loadPrefs(): SitePrefs {

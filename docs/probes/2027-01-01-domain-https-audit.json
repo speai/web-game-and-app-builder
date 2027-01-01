@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2027-01-01T11:16:30.000Z",
+  "scope": "M4 域名 / HTTPS 收尾现状核验（发布 v0.3.0-beta.1 前）",
+  "targets": {
+    "https://forge.specul.com/": {
+      "status": 200,
+      "server": "cloudflare",
+      "redirectTo": null,
+      "ok": true
+    },
+    "http://forge.specul.com/": {
+      "status": 200,
+      "server": "cloudflare",
+      "redirectTo": null,
+      "problem": "仍返回 200，未 301 跳转到 HTTPS；需要 Cloudflare Always Use HTTPS 或 Redirect Rule"
+    },
+    "https://2dgame.specul.com/": {
+      "status": 404,
+      "server": "cloudflare",
+      "redirectTo": null,
+      "problem": "旧域名未 301 到 https://forge.specul.com/；旧试玩内容保留在 /play/"
+    }
+  },
+  "githubPages": {
+    "cname": "forge.specul.com",
+    "build_type": "workflow",
+    "https_enforced": false,
+    "patchHttpsEnforced": "未成功：PATCH /repos/speai/web-game-and-app-builder/pages 返回 404（现有 GH_TOKEN 无 Pages 管理写权限或设置受保护）；未继续重试",
+    "note": "即使开启 Pages Enforce HTTPS，浏览器 HTTP → Cloudflare 边缘的 301 仍需要 Cloudflare 侧 Always Use HTTPS"
+  },
+  "cloudflare": {
+    "apiTokenAvailable": false,
+    "credentialKeysAvailable": ["GH_DOMAIN", "GH_ACCOUNT", "GH_TOKEN"],
+    "note": "无 Cloudflare API Token / Global Key，无法自动创建 Redirect Rule 或开启 Always Use HTTPS"
+  },
+  "manualSteps": [
+    "Cloudflare Dashboard → specul.com 站点 → Rules → Redirect Rules → 新建规则：当 Hostname equals 2dgame.specul.com 时 301 到 https://forge.specul.com/（勾选保留路径或按需映射 /play/）",
+    "Cloudflare Dashboard → specul.com → SSL/TLS → Edge Certificates → 开启 Always Use HTTPS；确认 Automatic HTTPS Rewrites 开启",
+    "可选：GitHub 仓库 Settings → Pages → 勾选 Enforce HTTPS（若 GitHub 侧源站证书已签发）",
+    "配置后复验：curl -I http://forge.specul.com/ 应返回 301 Location: https://forge.specul.com/；curl -I https://2dgame.specul.com/ 应返回 301 Location: https://forge.specul.com/"
+  ],
+  "status": "partially_blocked_manual_cloudflare_config_required"
+}

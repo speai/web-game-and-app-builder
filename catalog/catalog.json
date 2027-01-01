@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
   "name": "SpecForge Catalog",
-  "generatedAt": "2027-01-01T09:19:31.623Z",
+  "generatedAt": "2027-01-01T10:36:32.347Z",
   "generatedBy": "scripts/build-catalog.mjs",
   "counts": {
-    "total": 149,
+    "total": 155,
     "byEngine": {
       "2d": 123,
       "3d": 20,
-      "web": 6
+      "web": 12
     },
     "byRuntime": {
       "2d": 123,
       "3d": 20,
-      "web": 6
+      "web": 12
     },
     "byKind": {
       "game": 143,
-      "app": 6
+      "app": 12
     },
     "byFamily": {
       "game": 143,
-      "tool": 2,
-      "learning": 1,
-      "marketing": 1,
-      "showcase": 0,
+      "tool": 3,
+      "learning": 2,
+      "marketing": 2,
+      "showcase": 1,
       "creative": 1,
-      "data": 0,
-      "generator": 1
+      "data": 1,
+      "generator": 2
     },
     "byCategory": {
       "2d": {
@@ -57,13 +57,13 @@
         "动作肉鸽": 1
       },
       "web": {
-        "tool": 2,
-        "learning": 1,
-        "marketing": 1,
-        "showcase": 0,
+        "tool": 3,
+        "learning": 2,
+        "marketing": 2,
+        "showcase": 1,
         "creative": 1,
-        "data": 0,
-        "generator": 1
+        "data": 1,
+        "generator": 2
       }
     }
   },
@@ -414,33 +414,33 @@
       "labelEn": "Web App Engine",
       "repoDir": "engines/web",
       "packageName": "@specforge/web-apps",
-      "version": "0.3.0-alpha.1",
+      "version": "0.3.0-beta.1",
       "description": "纯前端 Web 应用运行时：无远程依赖、可离线、可导出单文件 HTML / PWA 套件 / 静态站点包；配置面板支持选项、开关、数字与文本。",
-      "templateCount": 6,
+      "templateCount": 12,
       "categories": [
         {
           "id": "tool",
           "label": "工具",
           "labelEn": "Tools",
-          "count": 2
+          "count": 3
         },
         {
           "id": "learning",
           "label": "学习",
           "labelEn": "Learning",
-          "count": 1
+          "count": 2
         },
         {
           "id": "marketing",
           "label": "活动与营销",
           "labelEn": "Events & Marketing",
-          "count": 1
+          "count": 2
         },
         {
           "id": "showcase",
           "label": "展示",
           "labelEn": "Showcase",
-          "count": 0
+          "count": 1
         },
         {
           "id": "creative",
@@ -452,13 +452,13 @@
           "id": "data",
           "label": "数据",
           "labelEn": "Data",
-          "count": 0
+          "count": 1
         },
         {
           "id": "generator",
           "label": "生成器",
           "labelEn": "Generators",
-          "count": 1
+          "count": 2
         }
       ],
       "themes": [
@@ -15366,7 +15366,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "tool",
-        "version": "0.3.0-alpha.1",
+        "version": "0.3.0-beta.1",
         "manifest": "engines/web/templates/pomodoro/manifest.json"
       }
     },
@@ -15497,7 +15497,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "tool",
-        "version": "0.3.0-alpha.1",
+        "version": "0.3.0-beta.1",
         "manifest": "engines/web/templates/unit-converter/manifest.json"
       }
     },
@@ -15614,7 +15614,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "learning",
-        "version": "0.3.0-alpha.1",
+        "version": "0.3.0-beta.1",
         "manifest": "engines/web/templates/flashcards/manifest.json"
       }
     },
@@ -15745,7 +15745,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "marketing",
-        "version": "0.3.0-alpha.1",
+        "version": "0.3.0-beta.1",
         "manifest": "engines/web/templates/event-landing/manifest.json"
       }
     },
@@ -15928,7 +15928,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "creative",
-        "version": "0.3.0-alpha.1",
+        "version": "0.3.0-beta.1",
         "manifest": "engines/web/templates/white-noise/manifest.json"
       }
     },
@@ -16107,8 +16107,748 @@
       "engineMeta": {
         "badge": "Web",
         "family": "generator",
-        "version": "0.3.0-alpha.1",
+        "version": "0.3.0-beta.1",
         "manifest": "engines/web/templates/cover-studio/manifest.json"
+      }
+    },
+    {
+      "id": "web:countdown",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "tool",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "storage",
+        "share-link"
+      ],
+      "slug": "countdown",
+      "order": 7,
+      "title": "倒计时与纪念日",
+      "titleEn": "Countdown & Milestones",
+      "tagline": "盯住下一个重要日子，再收藏更多值得期待的日期",
+      "taglineEn": "Keep the next big day in sight and save every date worth waiting for",
+      "summary": "一个可收藏多个重要日期的倒计时应用：大号数字实时倒数天、时、分、秒，可添加纪念日、切换当前目标、本地保存并一键复制分享文案。",
+      "summaryEn": "A countdown app for every date that matters: a large live timer for days, hours, minutes and seconds, plus milestones you can add, switch, keep in local storage and share as text.",
+      "category": {
+        "id": "tool",
+        "label": "工具",
+        "labelEn": "Tools"
+      },
+      "tags": [
+        "倒计时",
+        "纪念日",
+        "日期",
+        "提醒",
+        "countdown",
+        "milestone",
+        "timer",
+        "date"
+      ],
+      "sourceDir": "engines/web/templates/countdown",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "⏳",
+        "toneA": "#7c9cff",
+        "toneB": "#c084fc"
+      },
+      "options": [
+        {
+          "key": "label",
+          "kind": "text",
+          "label": "事件名称",
+          "labelEn": "Event name",
+          "help": "显示在倒计时上方的标题",
+          "helpEn": "Title shown above the countdown",
+          "default": "Launch Day",
+          "maxLength": 40
+        },
+        {
+          "key": "targetDate",
+          "kind": "text",
+          "label": "目标日期",
+          "labelEn": "Target date",
+          "help": "格式 YYYY-MM-DDTHH:mm，按访问者本地时区计算",
+          "helpEn": "Format YYYY-MM-DDTHH:mm, calculated in the visitor's local time zone",
+          "default": "2027-12-31T23:59",
+          "maxLength": 32
+        },
+        {
+          "key": "style",
+          "kind": "choice",
+          "label": "视觉风格",
+          "labelEn": "Visual style",
+          "default": "digital",
+          "choices": [
+            {
+              "value": "digital",
+              "label": "数字仪表",
+              "labelEn": "Digital"
+            },
+            {
+              "value": "calm",
+              "label": "柔和卡片",
+              "labelEn": "Calm"
+            },
+            {
+              "value": "bold",
+              "label": "高对比海报",
+              "labelEn": "Bold"
+            }
+          ]
+        },
+        {
+          "key": "showSeconds",
+          "kind": "toggle",
+          "label": "显示秒",
+          "labelEn": "Show seconds",
+          "help": "关闭后只显示天、时、分",
+          "helpEn": "When off, show days, hours and minutes only",
+          "default": true
+        }
+      ],
+      "optionCount": 4,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创（CC0-1.0）：全部界面与图形由浏览器实时生成，不使用任何外部素材或远程资源。",
+        "assetsEn": "Procedural originals (CC0-1.0): every visual and glyph is generated in the browser; no external assets or remote resources are used.",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "tool",
+        "version": "0.3.0-beta.1",
+        "manifest": "engines/web/templates/countdown/manifest.json"
+      }
+    },
+    {
+      "id": "web:quiz",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "learning",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "storage",
+        "csv-export"
+      ],
+      "slug": "quiz",
+      "order": 8,
+      "title": "随堂测验",
+      "titleEn": "Quiz Builder",
+      "tagline": "选答案、看解析、算分数，把知识当场检验一遍",
+      "taglineEn": "Pick answers, read explanations and see your score right away",
+      "summary": "一个开箱即用的随堂测验应用：内置一组可用的双语题库，支持随机出题、即时解析、及格线与答题回顾，并可把成绩单导出为 CSV。",
+      "summaryEn": "A ready-to-run quiz app with a built-in bilingual question bank, optional shuffling, instant explanations, a pass mark, an answer review and CSV score export.",
+      "category": {
+        "id": "learning",
+        "label": "学习",
+        "labelEn": "Learning"
+      },
+      "tags": [
+        "测验",
+        "答题",
+        "学习",
+        "题库",
+        "quiz",
+        "trivia",
+        "practice",
+        "learning"
+      ],
+      "sourceDir": "engines/web/templates/quiz",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "✎",
+        "toneA": "#34d399",
+        "toneB": "#0ea5e9"
+      },
+      "options": [
+        {
+          "key": "questionCount",
+          "kind": "number",
+          "label": "出题数量",
+          "labelEn": "Questions per round",
+          "help": "每轮从题库中抽取的题目数量（题库共 5 题）",
+          "helpEn": "How many questions to draw from the 5-question bank each round",
+          "default": 5,
+          "min": 3,
+          "max": 5,
+          "step": 1,
+          "unit": "题",
+          "unitEn": "questions"
+        },
+        {
+          "key": "shuffle",
+          "kind": "toggle",
+          "label": "随机题序",
+          "labelEn": "Shuffle questions",
+          "help": "每轮开始时打乱题目顺序",
+          "helpEn": "Randomize question order at the start of each round",
+          "default": true
+        },
+        {
+          "key": "showExplain",
+          "kind": "toggle",
+          "label": "答题后显示解析",
+          "labelEn": "Show explanations",
+          "help": "选择答案后展示对错与解析",
+          "helpEn": "Reveal correctness and an explanation after each answer",
+          "default": true
+        },
+        {
+          "key": "passScore",
+          "kind": "number",
+          "label": "及格分数",
+          "labelEn": "Pass score",
+          "help": "百分制成绩达到该分数即通过",
+          "helpEn": "Minimum percentage required to pass",
+          "default": 60,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "unit": "%",
+          "unitEn": "%"
+        }
+      ],
+      "optionCount": 4,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创（CC0-1.0）：题库与界面为本应用原创内容，不使用任何外部素材或远程资源。",
+        "assetsEn": "Procedural originals (CC0-1.0): the question bank and visuals are original to this app; no external assets or remote resources are used.",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "learning",
+        "version": "0.3.0-beta.1",
+        "manifest": "engines/web/templates/quiz/manifest.json"
+      }
+    },
+    {
+      "id": "web:invitation",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "marketing",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "storage",
+        "image-export",
+        "share-link"
+      ],
+      "slug": "invitation",
+      "order": 9,
+      "title": "电子邀请函",
+      "titleEn": "Invitation",
+      "tagline": "把婚礼、派对或开幕酒会做成一张可回复、可保存的邀请函",
+      "taglineEn": "Turn a wedding, party or opening night into a reply-ready invitation you can save",
+      "summary": "一个精致的电子邀请函应用：三种仪式风格、实时日期倒数、在线回复表单、本地保存回复，并可把邀请函导出为 PNG 海报。",
+      "summaryEn": "A polished digital invitation with three ceremonial styles, a live countdown, an RSVP form saved locally and a PNG poster export.",
+      "category": {
+        "id": "marketing",
+        "label": "活动与营销",
+        "labelEn": "Events & Marketing"
+      },
+      "tags": [
+        "邀请函",
+        "婚礼",
+        "派对",
+        "请柬",
+        "invitation",
+        "rsvp",
+        "wedding",
+        "party"
+      ],
+      "sourceDir": "engines/web/templates/invitation",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "✉",
+        "toneA": "#f472b6",
+        "toneB": "#fbbf24"
+      },
+      "options": [
+        {
+          "key": "hostNames",
+          "kind": "text",
+          "label": "主角姓名",
+          "labelEn": "Host names",
+          "help": "显示在邀请函正中的名字",
+          "helpEn": "Names shown at the center of the invitation",
+          "default": "Lin & Yu",
+          "maxLength": 60
+        },
+        {
+          "key": "eventDate",
+          "kind": "text",
+          "label": "活动时间",
+          "labelEn": "Event date",
+          "help": "格式 YYYY-MM-DDTHH:mm，按访问者本地时区计算",
+          "helpEn": "Format YYYY-MM-DDTHH:mm, calculated in the visitor's local time zone",
+          "default": "2027-10-01T18:00",
+          "maxLength": 32
+        },
+        {
+          "key": "venue",
+          "kind": "text",
+          "label": "地点",
+          "labelEn": "Venue",
+          "default": "Garden Hall · Shanghai",
+          "maxLength": 80
+        },
+        {
+          "key": "message",
+          "kind": "text",
+          "label": "邀请词",
+          "labelEn": "Invitation line",
+          "default": "Together with joy, we invite you to celebrate with us.",
+          "maxLength": 160
+        },
+        {
+          "key": "style",
+          "kind": "choice",
+          "label": "仪式风格",
+          "labelEn": "Ceremony style",
+          "default": "floral",
+          "choices": [
+            {
+              "value": "floral",
+              "label": "花园花卉",
+              "labelEn": "Garden floral"
+            },
+            {
+              "value": "midnight",
+              "label": "午夜鎏金",
+              "labelEn": "Midnight gold"
+            },
+            {
+              "value": "minimal",
+              "label": "极简留白",
+              "labelEn": "Minimal whitespace"
+            }
+          ]
+        },
+        {
+          "key": "showRsvp",
+          "kind": "toggle",
+          "label": "显示回复表单",
+          "labelEn": "Show RSVP form",
+          "help": "让宾客填写出席意向并保存在本地",
+          "helpEn": "Let guests record their reply and keep it locally",
+          "default": true
+        }
+      ],
+      "optionCount": 6,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创（CC0-1.0）：全部花纹、渐变与海报均由浏览器实时生成，不使用任何外部素材或远程资源。",
+        "assetsEn": "Procedural originals (CC0-1.0): every ornament, gradient and poster is generated in the browser; no external assets or remote resources are used.",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "marketing",
+        "version": "0.3.0-beta.1",
+        "manifest": "engines/web/templates/invitation/manifest.json"
+      }
+    },
+    {
+      "id": "web:portfolio",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "showcase",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "storage",
+        "share-link"
+      ],
+      "slug": "portfolio",
+      "order": 10,
+      "title": "作品集",
+      "titleEn": "Portfolio",
+      "tagline": "一页展示你的项目、角色与联系方式",
+      "taglineEn": "A single page for your projects, role and contact details",
+      "summary": "一个可定制的个人作品集应用：网格或杂志式双布局、三种强调色、可筛选的项目卡片、项目详情弹窗、收藏夹、联系方式复制与分享文案。",
+      "summaryEn": "A customizable personal portfolio with grid or editorial layouts, three accent colors, filterable project cards, detail dialogs, saved projects, contact copy and share text.",
+      "category": {
+        "id": "showcase",
+        "label": "展示",
+        "labelEn": "Showcase"
+      },
+      "tags": [
+        "作品集",
+        "简历",
+        "展示",
+        "个人主页",
+        "portfolio",
+        "showcase",
+        "resume",
+        "personal"
+      ],
+      "sourceDir": "engines/web/templates/portfolio",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "◈",
+        "toneA": "#60a5fa",
+        "toneB": "#a78bfa"
+      },
+      "options": [
+        {
+          "key": "owner",
+          "kind": "text",
+          "label": "姓名",
+          "labelEn": "Your name",
+          "default": "Avery Chen",
+          "maxLength": 40
+        },
+        {
+          "key": "role",
+          "kind": "text",
+          "label": "职业 / 身份",
+          "labelEn": "Role / title",
+          "default": "Product Designer & Creative Developer",
+          "maxLength": 80
+        },
+        {
+          "key": "layout",
+          "kind": "choice",
+          "label": "版式",
+          "labelEn": "Layout",
+          "default": "grid",
+          "choices": [
+            {
+              "value": "grid",
+              "label": "网格卡片",
+              "labelEn": "Grid cards"
+            },
+            {
+              "value": "editorial",
+              "label": "杂志编排",
+              "labelEn": "Editorial"
+            }
+          ]
+        },
+        {
+          "key": "accent",
+          "kind": "choice",
+          "label": "强调色",
+          "labelEn": "Accent color",
+          "default": "cobalt",
+          "choices": [
+            {
+              "value": "cobalt",
+              "label": "钴蓝",
+              "labelEn": "Cobalt"
+            },
+            {
+              "value": "ember",
+              "label": "余烬橙",
+              "labelEn": "Ember"
+            },
+            {
+              "value": "mint",
+              "label": "薄荷绿",
+              "labelEn": "Mint"
+            }
+          ]
+        },
+        {
+          "key": "showContact",
+          "kind": "toggle",
+          "label": "显示联系方式",
+          "labelEn": "Show contact section",
+          "default": true
+        }
+      ],
+      "optionCount": 5,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创（CC0-1.0）：示例项目文案、几何封面与图标均为本应用原创，不使用任何外部素材或远程资源。",
+        "assetsEn": "Procedural originals (CC0-1.0): sample project copy, geometric covers and icons are original to this app; no external assets or remote resources are used.",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "showcase",
+        "version": "0.3.0-beta.1",
+        "manifest": "engines/web/templates/portfolio/manifest.json"
+      }
+    },
+    {
+      "id": "web:split-bill",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "data",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "storage",
+        "csv-export"
+      ],
+      "slug": "split-bill",
+      "order": 11,
+      "title": "分账器",
+      "titleEn": "Split Bill",
+      "tagline": "聚餐、旅行、合租账单，几秒算清每个人该付多少",
+      "taglineEn": "Meals, trips and shared rent — work out everyone's share in seconds",
+      "summary": "一个清爽的分账应用：输入总额、小费比例与人数，自动计算每人应付金额，支持向上取整、成员改名、本地保存与 CSV 明细导出。",
+      "summaryEn": "A clean bill splitter: enter the total, tip percentage and headcount to see each person's share instantly, with optional round-up, editable names, local persistence and CSV export.",
+      "category": {
+        "id": "data",
+        "label": "数据",
+        "labelEn": "Data"
+      },
+      "tags": [
+        "分账",
+        "AA",
+        "预算",
+        "账单",
+        "split",
+        "bill",
+        "budget",
+        "tip"
+      ],
+      "sourceDir": "engines/web/templates/split-bill",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "⊘",
+        "toneA": "#f59e0b",
+        "toneB": "#ef4444"
+      },
+      "options": [
+        {
+          "key": "currency",
+          "kind": "choice",
+          "label": "货币",
+          "labelEn": "Currency",
+          "default": "cny",
+          "choices": [
+            {
+              "value": "cny",
+              "label": "人民币 ¥",
+              "labelEn": "CNY ¥"
+            },
+            {
+              "value": "usd",
+              "label": "美元 $",
+              "labelEn": "USD $"
+            },
+            {
+              "value": "eur",
+              "label": "欧元 €",
+              "labelEn": "EUR €"
+            }
+          ]
+        },
+        {
+          "key": "total",
+          "kind": "number",
+          "label": "账单总额",
+          "labelEn": "Bill total",
+          "help": "税前或小费前的消费总额",
+          "helpEn": "Total before tip",
+          "default": 268,
+          "min": 0,
+          "max": 99999,
+          "step": 1,
+          "unit": "元",
+          "unitEn": "units"
+        },
+        {
+          "key": "tipPct",
+          "kind": "number",
+          "label": "小费比例",
+          "labelEn": "Tip percentage",
+          "default": 10,
+          "min": 0,
+          "max": 30,
+          "step": 1,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "key": "people",
+          "kind": "number",
+          "label": "人数",
+          "labelEn": "People",
+          "default": 4,
+          "min": 2,
+          "max": 12,
+          "step": 1,
+          "unit": "人",
+          "unitEn": "people"
+        },
+        {
+          "key": "roundUp",
+          "kind": "toggle",
+          "label": "每人金额向上取整",
+          "labelEn": "Round each share up",
+          "help": "便于线下收款，多出的部分留作下次聚餐基金",
+          "helpEn": "Handy for cash collection; any extra stays in the group pot",
+          "default": false
+        }
+      ],
+      "optionCount": 5,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创（CC0-1.0）：全部界面与图形由浏览器实时生成，不使用任何外部素材或远程资源。",
+        "assetsEn": "Procedural originals (CC0-1.0): every visual and glyph is generated in the browser; no external assets or remote resources are used.",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "data",
+        "version": "0.3.0-beta.1",
+        "manifest": "engines/web/templates/split-bill/manifest.json"
+      }
+    },
+    {
+      "id": "web:color-palette",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "generator",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "svg-export",
+        "share-link"
+      ],
+      "slug": "color-palette",
+      "order": 12,
+      "title": "配色生成器",
+      "titleEn": "Color Palette",
+      "tagline": "从一个基础色出发，生成协调的五色方案并导出",
+      "taglineEn": "Start from one base color, generate a harmonious palette and export it",
+      "summary": "一个面向设计与开发者的配色工具：支持邻近、互补、三角、单色四种配色规则，实时生成 3–6 色色板，可随机换色、点击复制色值，并导出 SVG 或 PNG。",
+      "summaryEn": "A palette tool for designers and developers: analogous, complementary, triadic and monochrome harmonies generate 3–6 swatches in real time, with shuffle, click-to-copy values and SVG or PNG export.",
+      "category": {
+        "id": "generator",
+        "label": "生成器",
+        "labelEn": "Generators"
+      },
+      "tags": [
+        "配色",
+        "色板",
+        "调色板",
+        "设计",
+        "palette",
+        "color",
+        "design",
+        "generator"
+      ],
+      "sourceDir": "engines/web/templates/color-palette",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "◐",
+        "toneA": "#e879f9",
+        "toneB": "#38bdf8"
+      },
+      "options": [
+        {
+          "key": "baseColor",
+          "kind": "text",
+          "label": "基础色",
+          "labelEn": "Base color",
+          "help": "十六进制色值，如 #5b8def；非法值会自动回退到默认色",
+          "helpEn": "Hex value such as #5b8def; invalid values fall back to the default",
+          "default": "#5b8def",
+          "maxLength": 7
+        },
+        {
+          "key": "harmony",
+          "kind": "choice",
+          "label": "配色规则",
+          "labelEn": "Harmony rule",
+          "default": "analogous",
+          "choices": [
+            {
+              "value": "analogous",
+              "label": "邻近色",
+              "labelEn": "Analogous"
+            },
+            {
+              "value": "complementary",
+              "label": "互补色",
+              "labelEn": "Complementary"
+            },
+            {
+              "value": "triadic",
+              "label": "三角配色",
+              "labelEn": "Triadic"
+            },
+            {
+              "value": "monochrome",
+              "label": "单色阶",
+              "labelEn": "Monochrome"
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "kind": "number",
+          "label": "颜色数量",
+          "labelEn": "Swatch count",
+          "default": 5,
+          "min": 3,
+          "max": 6,
+          "step": 1,
+          "unit": "色",
+          "unitEn": "colors"
+        },
+        {
+          "key": "format",
+          "kind": "choice",
+          "label": "色值格式",
+          "labelEn": "Value format",
+          "default": "hex",
+          "choices": [
+            {
+              "value": "hex",
+              "label": "HEX",
+              "labelEn": "HEX"
+            },
+            {
+              "value": "rgb",
+              "label": "RGB",
+              "labelEn": "RGB"
+            }
+          ]
+        },
+        {
+          "key": "showContrast",
+          "kind": "toggle",
+          "label": "显示对比度参考",
+          "labelEn": "Show contrast hints",
+          "help": "在每个色块上标注对白 / 对黑的对比度",
+          "helpEn": "Label each swatch with its contrast against white and black",
+          "default": true
+        }
+      ],
+      "optionCount": 5,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创（CC0-1.0）：色板与导出图形由浏览器实时生成，不使用任何外部素材或远程资源。",
+        "assetsEn": "Procedural originals (CC0-1.0): palettes and exported artwork are generated in the browser; no external assets or remote resources are used.",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "generator",
+        "version": "0.3.0-beta.1",
+        "manifest": "engines/web/templates/color-palette/manifest.json"
       }
     }
   ]
