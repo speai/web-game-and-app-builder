@@ -7,11 +7,12 @@
   "titleEn": "Claw Machine",
   "category": {
     "id": "casual",
-    "label": "休闲创意"
+    "label": "休闲创意",
+    "labelEn": "Casual & Creative"
   },
   "version": "0.34.0",
   "engineVersion": "0.34.0",
-  "generatedAt": "2026-12-31T17:50:25.452Z",
+  "generatedAt": "2027-01-01T09:56:27.568Z",
   "generatedBy": "scripts/build-gamespec.mjs",
   "summary": "摆动爪子看准时机落爪，抓取橱窗里的原创毛绒玩偶：越靠近娃娃判定越准，完美 / 不错 / 还行对应不同得分，首次抓到还有新发现加分。糖果乐园 / 森林小屋 / 星际补给三台机台共 12 只玩偶，每台 6 次机会，图鉴永久收集。",
   "stats": {
@@ -93,7 +94,9 @@
         "source": "engines/3d/docs/data/model-licenses.csv"
       }
     ],
-    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。",
+    "assetsEn": "Gameplay elements and SFX are procedural originals (CC0-1.0); L0 key art and L2 decorative textures are AI-generated (Z-Image-Turbo, Apache-2.0; released as CC BY 4.0); L1 looping BGM reuses licensed 3D tracks (AI-generated ACE-Step 1.5 XL Turbo, MIT, released as CC BY 4.0; or procedural originals CC0-1.0). Every asset is indexed independently in Asset Forge. Single-file exports inline attribution; PWA kits ship external assets/ with attribution in README and HTML comments.",
+    "outboundEn": "Game bundle code is MIT; L0 key art, L2 decorative textures and reused L1 BGM are independently stored in assetforge (public CC BY 4.0 or CC0-1.0 as marked per asset). Keep bundled attribution and license files with any redistribution."
   },
   "nodes": [
     {
@@ -121,7 +124,10 @@
       "evidence": [
         "engines/2d/apps/studio/src/catalog.ts",
         "catalog/catalog.json"
-      ]
+      ],
+      "titleEn": "Template spec (Studio catalog entry)",
+      "toolEn": "SpecForge unified catalog ← engines/2d/apps/studio/src/catalog.ts",
+      "noteEn": "Template id arcade-claw · kernel kernel-arcade-claw · 2 adjustable gameplay options · localized feature highlights are listed in the workbench inspector."
     },
     {
       "id": "2d:arcade-claw:spec",
@@ -150,7 +156,10 @@
       "note": "应用 arcade-claw · 默认主题 sakura · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
       "evidence": [
         "engines/2d/apps/arcade-claw/game.config.json"
-      ]
+      ],
+      "titleEn": "Default configuration (game.config.json)",
+      "toolEn": "2D app config (brand / skin palette / storage prefix)",
+      "noteEn": "App arcade-claw · default theme sakura · 6 skin palettes · storage prefix games: · package version 0.1.0"
     },
     {
       "id": "2d:arcade-claw:kernel",
@@ -174,7 +183,10 @@
       "note": "1 个源文件 · 单测 1 个文件 / 305 行（测试文件存在，本轮未逐模板重放）",
       "evidence": [
         "engines/2d/packages/kernel-arcade-claw/test/arcade-claw.test.ts"
-      ]
+      ],
+      "titleEn": "Gameplay kernel · kernel-arcade-claw",
+      "toolEn": "TypeScript kernel package (pure logic, no rendering dependency)",
+      "noteEn": "1 source files · 1 unit-test file(s) / 305 lines (test files present; not replayed per template in this record)"
     },
     {
       "id": "2d:arcade-claw:assembly",
@@ -228,7 +240,10 @@
       "note": "6 个源文件（@games/arcade-claw@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
       "evidence": [
         "engines/2d/apps/arcade-claw/package.json"
-      ]
+      ],
+      "titleEn": "Gameplay app & rendering UI",
+      "toolEn": "TypeScript + Canvas / DOM + Vite",
+      "noteEn": "6 source files (@games/arcade-claw@0.1.0); ships default skins and examples; re-skinning in Studio replaces only brand and palette."
     },
     {
       "id": "2d:arcade-claw:export",
@@ -257,7 +272,10 @@
       "note": "runtime 99.4 KB · 示例 101.7 KB（arcade-claw-sakura-forest-steady.html）",
       "evidence": [
         "engines/2d/examples/arcade-claw-sakura-forest-steady.html"
-      ]
+      ],
+      "titleEn": "Runtime build & single-file example",
+      "toolEn": "scripts/build-runtimes.mjs → single-file runtime; Studio compose.ts assembles allow-listed HTML",
+      "noteEn": "runtime 99.4 KB · example 101.7 KB (arcade-claw-sakura-forest-steady.html)"
     },
     {
       "id": "2d:arcade-claw:ai-assets",
@@ -283,7 +301,11 @@
         "library/2d/ledger.csv",
         "library/2d/arcade-claw/keyart.webp",
         "docs/03-2D全面AI化方案.md"
-      ]
+      ],
+      "titleEn": "AI asset layer · L0 key art",
+      "toolEn": "Z-Image-Turbo (ComfyUI 0.50.0) → WebP q82 1024×1024 → compose runtime background injection",
+      "noteEn": "L0 key art 1024×1024 WebP (36.7 KB; per-asset budget ≤ 260,000 B, within budget) · upstream Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE (all Apache-2.0, zero conditions) · public CC BY 4.0 (attribution: SpecForge Contributors) · used as start-screen / stage background layer and does not affect gameplay; a 256×256 light derivative keyart-sm.webp serves the light tier; L1 loop BGM is covered by the audio-bgm node (cross-engine reuse).",
+      "promptEn": null
     },
     {
       "id": "2d:arcade-claw:audio-bgm",
@@ -311,7 +333,11 @@
         "docs/03-2D全面AI化方案.md",
         "library/2d/bgm-loop-manifest.json",
         "engines/3d/apps/hoops/public/assets/audio/bgm-park-carnival.mp3"
-      ]
+      ],
+      "titleEn": "L1 loop BGM · reused published 3D track",
+      "toolEn": "Reused published 3D BGM (3d:hoops:bgm-park-carnival) → inlined by compose at runtime (standard tier)",
+      "noteEn": "L1 loop BGM reuses 3d:hoops:bgm-park-carnival cross-engine (1134.2 KB, generated with ACE-Step 1.5 XL Turbo · MIT · public CC BY 4.0); the 3D source is stored once and was not regenerated; the source track is inlined directly after passing seam-energy and bitrate checks; inlined into exported HTML for standard / rich tiers (unlock on first gesture / loop / persisted mute / pause when backgrounded); light and none tiers omit BGM; no human listening review (objective acoustic QC only).",
+      "promptEn": "Lively park carnival groove， bright brass stabs， marimba melody， handclaps， bouncy bass， upbeat drums， sunny celebration atmosphere， festive street court fun， crisp stereo mix， seamless loop. BPM 116. Key Bb major. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming."
     },
     {
       "id": "2d:arcade-claw:ai-texture",
@@ -337,7 +363,11 @@
         "library/2d/ledger-textures.csv",
         "library/2d/arcade-claw/texture.webp",
         "docs/03-2D全面AI化方案.md"
-      ]
+      ],
+      "titleEn": "L2 decorative texture · 512×512 low-contrast tile",
+      "toolEn": "Z-Image-Turbo (ComfyUI 0.50.0) → WebP q78 512×512 → compose rich-tier background overlay",
+      "noteEn": "L2 decorative texture 512×512 WebP (11.8 KB; per-asset budget ≤ 80,000 B, within budget) · upstream Z-Image-Turbo int8 / Qwen3-4B / AE (Apache-2.0, zero conditions) · public CC BY 4.0 · overlaid only in the rich tier beneath the key art as a tiled low-contrast pattern; does not affect gameplay.",
+      "promptEn": null
     }
   ],
   "gates": [
@@ -347,7 +377,9 @@
       "kind": "unit",
       "status": "unknown",
       "detail": "1 个测试文件 / 305 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
-      "evidence": "engines/2d/packages/kernel-arcade-claw/test/arcade-claw.test.ts"
+      "evidence": "engines/2d/packages/kernel-arcade-claw/test/arcade-claw.test.ts",
+      "nameEn": "Kernel unit-test file",
+      "detailEn": "1 test file(s) / 305 lines present; full 2D engine suite measured after the Phase A move (1800/1800 passing); this record did not re-run tests per template."
     },
     {
       "id": "catalog-sync",
@@ -355,7 +387,9 @@
       "kind": "audit",
       "status": "pass",
       "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
-      "evidence": "catalog/catalog.json"
+      "evidence": "catalog/catalog.json",
+      "nameEn": "Unified catalog sync",
+      "detailEn": "catalog:check passed (143 entries in sync with both engines' sources)."
     },
     {
       "id": "example",
@@ -363,7 +397,9 @@
       "kind": "example",
       "status": "pass",
       "detail": "arcade-claw-sakura-forest-steady.html 存在 · 104,145 B · sha256 d3be10bddf46…",
-      "evidence": "engines/2d/examples/arcade-claw-sakura-forest-steady.html"
+      "evidence": "engines/2d/examples/arcade-claw-sakura-forest-steady.html",
+      "nameEn": "Single-file example file",
+      "detailEn": "arcade-claw-sakura-forest-steady.html present · 104,145 B · sha256 d3be10bddf46……"
     }
   ],
   "unverified": [
@@ -376,7 +412,8 @@
     {
       "path": "engines/2d/apps/studio/src/catalog.ts",
       "role": "source",
-      "note": "TEMPLATES 中 id=arcade-claw 的条目"
+      "note": "TEMPLATES 中 id=arcade-claw 的条目",
+      "noteEn": "Entry id=arcade-claw in TEMPLATES"
     },
     {
       "path": "catalog/catalog.json",
@@ -393,32 +430,46 @@
     {
       "path": "engines/2d/apps/studio/public/runtimes/arcade-claw.js",
       "role": "source",
-      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）",
+      "noteEn": "2D single-file runtime (built by build-runtimes.mjs)"
     },
     {
       "path": "engines/2d/examples/arcade-claw-sakura-forest-steady.html",
       "role": "example",
-      "note": "单文件示例"
+      "note": "单文件示例",
+      "noteEn": "Single-file example"
     },
     {
       "path": "library/2d/ledger.csv",
       "role": "ledger",
-      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+      "note": "2D 主视觉账本（library/2d/ledger.csv）",
+      "noteEn": "2D key-art ledger (library/2d/ledger.csv)"
     },
     {
       "path": "engines/3d/docs/assets-ledger.csv",
       "role": "ledger",
-      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）",
+      "noteEn": "3D asset ledger (L1 BGM reuse source; 1,243 entries site-wide)"
     },
     {
       "path": "library/2d/bgm-map.json",
       "role": "map",
-      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）",
+      "noteEn": "2D L1 loop BGM reuse map (123 templates → 51 published 3D tracks)"
     },
     {
       "path": "library/2d/ledger-textures.csv",
       "role": "ledger",
-      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）",
+      "noteEn": "2D L2 decorative-texture ledger (library/2d/ledger-textures.csv)"
     }
-  ]
+  ],
+  "summaryEn": "Swing the claw, drop on time and collect 12 original plush toys across three machines.",
+  "unverifiedEn": [
+    "Real devices (iOS Safari / Android Chrome / PWA standalone) have not been physically tested.",
+    "2D AI overhaul: L0 key art is integrated (start screen / stage background layer); L1 loop BGM is reused cross-engine from published 3D tracks (not newly generated for 2D; no human listening review); L2 decorative textures are generated and integrated in the rich tier (512×512 tiled dark pattern, decorative only).",
+    "2D AI asset export size / PWA offline walks were verified by AI-side automated probes and a headless browser, not on physical devices; AI key art / textures were checked by AI visual sampling and objective image statistics, not human aesthetic review; BGM was checked by objective AI acoustic QC, not human listening review.",
+    "Kernel unit tests were measured as a full suite after the Phase A move (1,800/1,800); this record did not replay them template by template."
+  ],
+  "localizedEn": true
 }

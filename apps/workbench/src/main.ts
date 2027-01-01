@@ -30,6 +30,28 @@ import {
 import { createFetchSource } from '../../../packages/engine-adapters/src/source-fetch';
 import { enabledViews } from './view-registry';
 import {
+  CAPABILITY_LABELS,
+  DEFAULT_GAME_ID,
+  buildWorkbenchSearch,
+  capabilityOptions,
+  categoryOptions,
+  defaultSelectedForKind,
+  entriesForTab,
+  entryFamily,
+  entryKind,
+  filterEntries,
+  kindLabel,
+  mergePersisted,
+  pickInitialState,
+  primaryOptions,
+  reconcileCategory,
+  tabCounts,
+  type KindFilter,
+  type PersistedWorkbench,
+  type RuntimeFilter,
+  type WorkbenchState,
+} from './catalog-filter';
+import {
   applyDocumentLang,
   applyDocumentTheme,
   getPrefs,
@@ -75,54 +97,71 @@ const themes3d = (catalog.engines['3d']!.themes as ThemeMeta[] | undefined) ?? [
 const stylePacks3d = (catalog.engines['3d']!.stylePacks as StylePackMeta[] | undefined) ?? [];
 const engineVersions: Record<string, string> = {};
 const engineAssetPolicies: Record<string, string> = {};
-const engineTabs: Array<{ id: string; short: string; count: number }> = [];
 for (const [id, meta] of Object.entries(catalog.engines ?? {})) {
   engineVersions[id] = String(meta?.version ?? '');
   engineAssetPolicies[id] = String((meta?.assetPolicy as { note?: string } | undefined)?.note ?? '');
-  engineTabs.push({ id, short: String(meta?.label ?? id).replace(/引擎$/, '') || id.toUpperCase(), count: catalog.counts.byEngine[id] ?? 0 });
 }
 const engineStatusText = [...Object.entries(engineVersions).map(([id, v]) => `${id.toUpperCase()} ${v}`), `目录 ${catalog.counts.total} 条`].join(' · ');
+const kindCounts = tabCounts(entries);
 
 // ---------------------------------------------------------------------------
 // 状态
 // ---------------------------------------------------------------------------
-type EngineFilter = 'all' | (string & {});
-
-interface Persisted {
-  favorites: string[];
-  recent: string[];
-  lastId: string | null;
-}
-
 const STORAGE_KEY = 'specforge:workbench:v1';
+type RawStored = Record<string, unknown> & { favorites?: unknown; recent?: unknown };
 
-function loadPersisted(): Persisted {
+const rawStored: RawStored | null = (() => {
   try {
-    const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? 'null') as Partial<Persisted> | null;
-    return {
-      favorites: Array.isArray(raw?.favorites) ? raw.favorites.filter((id): id is string => typeof id === 'string' && entryById.has(id)) : [],
-      recent: Array.isArray(raw?.recent) ? raw.recent.filter((id): id is string => typeof id === 'string' && entryById.has(id)) : [],
-      lastId: typeof raw?.lastId === 'string' && entryById.has(raw.lastId) ? raw.lastId : null,
-    };
+    const parsed: unknown = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? 'null');
+    return parsed && typeof parsed === 'object' ? (parsed as RawStored) : null;
   } catch {
-    return { favorites: [], recent: [], lastId: null };
+    return null;
   }
-}
+})();
+const persistedFilter: PersistedWorkbench = mergePersisted(rawStored, entries);
+const initialResolved = pickInitialState(entries, location.search, { defaultGameId: DEFAULT_GAME_ID, persisted: persistedFilter });
 
-const persisted = loadPersisted();
+// 兼容旧链接 #t=<id>（未带 ?app= 时生效；随后由 selectEntry 改写成 ?app= 形式）
+const legacyTemplateHash = /#t=([^&]+)/.exec(location.hash);
+let legacyHashId: string | null = null;
+if (legacyTemplateHash && !new URLSearchParams(location.search).has('app')) {
+  const hid = decodeURIComponent(legacyTemplateHash[1]!);
+  if (entryById.has(hid)) legacyHashId = hid;
+}
+const initialKind: KindFilter = legacyHashId ? entryKind(entryById.get(legacyHashId)!) : initialResolved.state.kindFilter;
+const initialSelectedId: string = legacyHashId ?? initialResolved.selectedId;
+const initialPure = initialResolved.state;
+
+const categoryByRuntime: { all: string | null; '2d': string | null; '3d': string | null } = {
+  all: persistedFilter.categoryByRuntime.all ?? null,
+  '2d': persistedFilter.categoryByRuntime['2d'] ?? null,
+  '3d': persistedFilter.categoryByRuntime['3d'] ?? null,
+};
+if (!legacyHashId && initialPure.kindFilter === 'games') categoryByRuntime[initialPure.runtimeFilter] = initialPure.categoryId;
 
 const state = {
   mode: 'workbench' as 'workbench' | 'assets',
-  engineFilter: 'all' as EngineFilter,
-  category: 'all',
-  query: '',
-  favOnly: false,
-  favorites: new Set<string>(persisted.favorites),
-  recent: [...persisted.recent],
-  selectedId: null as string | null,
+  kindFilter: initialKind,
+  runtimeFilter: (legacyHashId ? 'all' : initialPure.runtimeFilter) as RuntimeFilter,
+  familyFilter: legacyHashId ? 'all' : initialPure.familyFilter,
+  categoryId: legacyHashId ? null : initialPure.categoryId,
+  capabilities: legacyHashId ? [] : [...initialPure.capabilities],
+  query: legacyHashId ? '' : initialPure.query,
+  favOnly: legacyHashId ? false : initialPure.favOnly,
+  categoryByRuntime,
+  /** 每个一级标签各自记住的上次选中 */
+  selectedByKind: {
+    games: initialKind === 'games' ? initialSelectedId : (persistedFilter.lastByTab.games ?? null),
+    apps: initialKind === 'apps' ? initialSelectedId : (persistedFilter.lastByTab.apps ?? null),
+  } as Record<KindFilter, string | null>,
+  favorites: new Set<string>(
+    Array.isArray(rawStored?.favorites) ? rawStored.favorites.filter((id): id is string => typeof id === 'string' && entryById.has(id)) : [],
+  ),
+  recent: Array.isArray(rawStored?.recent) ? rawStored.recent.filter((id): id is string => typeof id === 'string' && entryById.has(id)) : [],
+  selectedId: initialSelectedId || null,
   config: null as EngineConfig | null,
   device: 'portrait' as 'portrait' | 'landscape',
-  /** 当前选中模板的 GameSpec 制作档案（随选择异步读取；缓存见 specCache） */
+  /** 当前选中模板的 GameSpec / AppSpec 制作档案（随选择异步读取；缓存见 specCache） */
   pipeline: null as GameSpec | null,
 };
 
@@ -139,7 +178,18 @@ function savePersisted(): void {
   try {
     localStorage.setItem(
       STORAGE_KEY,
-      JSON.stringify({ favorites: [...state.favorites], recent: state.recent, lastId: state.selectedId } satisfies Persisted),
+      JSON.stringify({
+        favorites: [...state.favorites],
+        recent: state.recent,
+        lastId: state.selectedId,
+        kindFilter: state.kindFilter,
+        lastByTab: state.selectedByKind,
+        runtimeFilter: state.runtimeFilter,
+        familyFilter: state.familyFilter,
+        categoryByRuntime: state.categoryByRuntime,
+        capabilities: state.capabilities,
+        favOnly: state.favOnly,
+      }),
     );
   } catch {
     /* 隐私模式等写不进去时忽略 */
@@ -228,9 +278,9 @@ app.innerHTML = /* html */ `
     <div class="mode-tabs" role="tablist" aria-label="视图切换">
       ${enabledViews().map((v, i) => `<button type="button" class="mode-tab${i === 0 ? ' is-active' : ''}" data-mode="${escapeHtml(v.id)}" role="tab" aria-selected="${i === 0}">${escapeHtml(locText(v.label))}${v.badge === 'assets' ? ' <b id="mode-assets-count">…</b>' : ''}</button>`).join('\n      ')}
     </div>
-    <div class="engine-tabs" role="tablist" aria-label="引擎筛选">
-      <button type="button" class="engine-tab" data-engine="all">全部 <b>${catalog.counts.total}</b></button>
-      ${engineTabs.map((t) => `<button type="button" class="engine-tab" data-engine="${escapeHtml(t.id)}">${escapeHtml(locText(t.short))} <b>${t.count}</b></button>`).join('\n      ')}
+    <div class="kind-tabs" role="tablist" aria-label="${t('应用类型切换', 'Content type')}" data-testid="kind-tabs">
+      <button type="button" class="kind-tab" role="tab" data-kind="games" data-testid="kind-tab-games" aria-controls="workbench-workspace" aria-selected="false">${t('游戏', 'Games')} <b>${kindCounts.games}</b></button>
+      <button type="button" class="kind-tab" role="tab" data-kind="apps" data-testid="kind-tab-apps" aria-controls="workbench-workspace" aria-selected="false"${kindCounts.apps === 0 ? ' hidden' : ''}>${t('应用', 'Apps')} <b>${kindCounts.apps}</b></button>
     </div>
     <label class="search">
       <span class="search-icon">⌕</span>
@@ -248,11 +298,26 @@ app.innerHTML = /* html */ `
   </header>
 
   <div class="workspace" id="workbench-workspace">
-    <aside class="library" aria-label="模板库">
+    <aside class="library" aria-label="${t('模板库', 'Template library')}">
       <div class="library-head">
-        <span id="library-count" class="library-count"></span>
+        <span id="library-count" class="library-count" data-testid="library-count" aria-live="polite" aria-atomic="true"></span>
       </div>
-      <div id="category-bar" class="category-bar"></div>
+      <div id="primary-filter" class="primary-filter" role="tablist" aria-label="${t('内容分类', 'Content categories')}" data-testid="primary-filter"></div>
+      <div id="category-bar" class="category-bar" data-testid="category-bar"></div>
+      <div id="cap-row" class="cap-row" hidden>
+        <button type="button" id="cap-filter-btn" class="cap-filter-btn" data-testid="cap-filter-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="cap-panel">${t('能力筛选', 'Capability filter')} <span id="cap-filter-count" class="cap-filter-count"></span></button>
+        <div id="cap-selected" class="cap-selected" data-testid="cap-selected" hidden></div>
+      </div>
+      <div id="cap-panel" class="cap-panel" role="dialog" aria-modal="false" aria-label="${t('按能力筛选应用', 'Filter apps by capability')}" data-testid="cap-panel" hidden>
+        <div class="cap-panel-head"><strong>${t('能力筛选', 'Capability filter')}</strong><small>${t('选中的能力需同时满足（AND）', 'Selected capabilities must all match (AND)')}</small></div>
+        <div id="cap-panel-list" class="cap-panel-list"></div>
+        <div class="cap-panel-actions">
+          <button type="button" class="ghost-btn" id="cap-clear">${t('清空', 'Clear')}</button>
+          <span class="spacer"></span>
+          <button type="button" class="ghost-btn" id="cap-cancel">${t('取消', 'Cancel')}</button>
+          <button type="button" class="ghost-btn cap-apply" id="cap-apply" data-testid="cap-apply">${t('应用筛选', 'Apply filters')}</button>
+        </div>
+      </div>
       <div id="template-list" class="template-list" data-testid="template-list"></div>
     </aside>
 
@@ -345,6 +410,13 @@ const $ = <T extends Element>(sel: string): T => {
 
 const listEl = $<HTMLDivElement>('#template-list');
 const categoryBar = $<HTMLDivElement>('#category-bar');
+const primaryFilter = $<HTMLDivElement>('#primary-filter');
+const capRow = $<HTMLDivElement>('#cap-row');
+const capBtn = $<HTMLButtonElement>('#cap-filter-btn');
+const capCountEl = $<HTMLSpanElement>('#cap-filter-count');
+const capSelected = $<HTMLDivElement>('#cap-selected');
+const capPanel = $<HTMLDivElement>('#cap-panel');
+const capPanelList = $<HTMLDivElement>('#cap-panel-list');
 const libraryCount = $<HTMLSpanElement>('#library-count');
 const stageHead = $<HTMLDivElement>('#stage-head');
 const stageEl = $<HTMLDivElement>('#stage');
@@ -493,7 +565,7 @@ function legalDoc(kind: LegalKind): { title: string; updated: string; sections: 
           title: 'Terms of Use',
           updated: 'Last updated: January 1, 2027',
           sections: [
-            { h: '1. The service', p: ['SpecForge (“造游工坊”, “we”, “this site”) is a browser-based workspace for exploring templates, configuring options, previewing and exporting web games and apps. Assembly and export run locally in your browser; files are not uploaded to us.'] },
+            { h: '1. The service', p: ['SpecForge (“we”, “us”, “this site”) is a browser-based workspace for exploring templates, configuring options, previewing and exporting web games and apps. Assembly and export run locally in your browser; files are not uploaded to us.'] },
             { h: '2. Beta phase', p: ['The site is a Beta release. Features, templates, assets, URLs and export formats may change, malfunction or be discontinued at any time without notice. Beta versions may contain incomplete features or defects and are provided free of charge for evaluation and production testing.'] },
             { h: '3. Acceptable use', p: ['You agree not to use the site or its exports to create or distribute unlawful, infringing, deceptive, malicious or harmful content, or to interfere with the site, its infrastructure or other users. You are solely responsible for names, text, media and configuration you enter and for any product you publish.'] },
             { h: '4. Licenses', p: ['Template and engine source code is released under the MIT License unless stated otherwise. Assets are released under CC BY 4.0 or CC0 1.0 as marked per asset; exported bundles include the applicable license and attribution files. You must keep attribution notices intact when required.'] },
@@ -571,7 +643,7 @@ function legalDoc(kind: LegalKind): { title: string; updated: string; sections: 
         title: 'Copyright & Licenses',
         updated: 'Last updated: January 1, 2027',
         sections: [
-          { h: 'Copyright', p: ['© 2027 SpecForge Contributors. All rights reserved except where expressly licensed. “SpecForge”, “造游工坊” and the SF logo are project marks; no endorsement or trademark license is granted by use of this site.'] },
+          { h: 'Copyright', p: ['© 2027 SpecForge Contributors. All rights reserved except where expressly licensed. “SpecForge” and the SF logo are project marks; no endorsement or trademark license is granted by use of this site.'] },
           { h: 'Source code', p: ['Template and engine source code in the public repository is licensed under the MIT License unless a specific component states otherwise. See the LICENSE and component notices in the repository.'] },
           { h: 'Assets', p: ['AI-generated images, music, cutscene videos and original Blender models are licensed under CC BY 4.0: credit SpecForge Contributors, link to the license and indicate if changes were made. Procedural originals are released under CC0 1.0 and require no attribution. Per-asset attribution is available as a .txt download in Asset Forge and in the bundle ATTRIBUTION files.'] },
           { h: 'Your exports', p: ['You retain rights to original names, text and media you add. Exported bundles combine your content with open-source templates and assets, which remain under their respective licenses; keep the bundled licenses and attribution files with any redistribution.'] },
@@ -648,67 +720,177 @@ function currentEntry(): CatalogEntry | null {
 }
 
 function filteredEntries(): CatalogEntry[] {
-  const q = state.query.trim().toLowerCase();
-  return entries.filter((e) => {
-    if (state.engineFilter !== 'all' && e.engine !== state.engineFilter) return false;
-    if (state.engineFilter !== 'all' && state.category !== 'all' && e.category.label !== state.category) return false;
-    if (state.favOnly && !state.favorites.has(e.id)) return false;
-    if (q) {
-      const hay = [
-        e.title,
-        e.titleEn ?? '',
-        e.slug,
-        e.summary,
-        e.category.label,
-        ...(e.tags ?? []),
-        String(e.engineMeta?.kernelFamily ?? ''),
-        String(e.engineMeta?.kernel ?? ''),
-        String(e.engineMeta?.badge ?? ''),
-      ]
-        .join(' ')
-        .toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
-    return true;
-  });
+  return filterEntries(entries, state, { favorites: state.favorites });
 }
 
-function renderEngineTabs(): void {
-  for (const btn of app.querySelectorAll<HTMLButtonElement>('.engine-tab')) {
-    const active = btn.dataset.engine === state.engineFilter;
+function syncSearchPlaceholder(): void {
+  if (state.mode === 'assets') {
+    searchInput.placeholder = t('搜索素材 / 模板 / 提示词 / 上游模型…', 'Search assets, templates, prompts, models…');
+    return;
+  }
+  searchInput.placeholder =
+    state.kindFilter === 'apps'
+      ? t('搜索应用 / 名称 / 能力…', 'Search apps, names, capabilities…')
+      : t('搜索模板 / 标签 / 内核…', 'Search templates, tags, kernels…');
+}
+
+/** 把当前筛选状态写回地址栏（只写非默认值；保留 #a= 素材哈希只在素材模式下）。 */
+function syncWorkbenchUrl(): void {
+  if (state.mode !== 'workbench') return;
+  try {
+    const url = new URL(location.href);
+    url.search = buildWorkbenchSearch(state, state.selectedId, defaultSelectedForKind(entries, state.kindFilter));
+    url.hash = '';
+    history.replaceState(null, '', url.pathname + url.search);
+  } catch {
+    /* 某些内嵌环境禁止 history 修改时忽略，不影响功能 */
+  }
+}
+
+function afterFilterChange(): void {
+  savePersisted();
+  renderLibrary();
+  syncWorkbenchUrl();
+}
+
+function renderKindTabs(): void {
+  for (const btn of app.querySelectorAll<HTMLButtonElement>('.kind-tab')) {
+    const active = btn.dataset.kind === state.kindFilter;
     btn.classList.toggle('is-active', active);
     btn.setAttribute('aria-selected', String(active));
   }
 }
 
-function renderCategories(): void {
-  if (state.engineFilter === 'all') {
-    categoryBar.innerHTML = '';
-    categoryBar.hidden = true;
-    return;
-  }
-  const pool = entries.filter((e) => e.engine === state.engineFilter);
-  const seen: Array<{ label: string; count: number }> = [];
-  for (const e of pool) {
-    const hit = seen.find((c) => c.label === e.category.label);
-    if (hit) hit.count += 1;
-    else seen.push({ label: e.category.label, count: 1 });
-  }
-  if (!seen.some((c) => c.label === state.category)) state.category = 'all';
-  categoryBar.hidden = false;
-  categoryBar.innerHTML =
-    `<button type="button" class="cat-chip${state.category === 'all' ? ' is-active' : ''}" data-category="all">${t('全部题材', 'All genres')} <i>${pool.length}</i></button>` +
-    seen.map((c) => `<button type="button" class="cat-chip${state.category === c.label ? ' is-active' : ''}" data-category="${escapeHtml(c.label)}">${escapeHtml(locText(c.label))} <i>${c.count}</i></button>`).join('');
+function renderPrimaryFilter(): void {
+  const kind = state.kindFilter;
+  const opts = primaryOptions(entries, kind);
+  primaryFilter.dataset.kind = kind;
+  primaryFilter.innerHTML = opts
+    .map((o) => {
+      const active =
+        kind === 'games'
+          ? o.id === 'all'
+            ? state.runtimeFilter === 'all'
+            : state.runtimeFilter === o.id
+          : o.id === 'all'
+            ? state.familyFilter === 'all'
+            : state.familyFilter === o.id;
+      const attr = kind === 'games' ? `data-runtime="${escapeHtml(o.id)}"` : `data-family="${escapeHtml(o.id)}"`;
+      const label = isEn() ? o.labelEn : o.label;
+      return `<button type="button" class="primary-chip${active ? ' is-active' : ''}" role="tab" aria-selected="${active}" ${attr} data-primary-id="${escapeHtml(o.id)}">${escapeHtml(label)} <i>${o.count}</i></button>`;
+    })
+    .join('');
 }
 
-/** 模板角标字形：中文界面用目录自带汉字，英文界面用英文标题首字母，避免英文列表残留汉字。 */
+function renderCapButton(): void {
+  const caps = capabilityOptions(entries);
+  capBtn.disabled = caps.length === 0;
+  capSelected.innerHTML = state.capabilities
+    .map((key) => {
+      const label = CAPABILITY_LABELS[key as keyof typeof CAPABILITY_LABELS];
+      const text = label ? (isEn() ? label.labelEn : label.label) : key;
+      return `<button type="button" class="cap-chip" data-cap-remove="${escapeHtml(key)}" aria-label="${escapeHtml(t(`移除能力筛选：${text}`, `Remove capability filter: ${text}`))}">${escapeHtml(text)} <i aria-hidden="true">×</i></button>`;
+    })
+    .join('');
+  capSelected.hidden = state.capabilities.length === 0;
+  const n = state.capabilities.length;
+  capCountEl.textContent = n ? t(`已选 ${n} 项`, `${n} selected`) : '';
+  capCountEl.hidden = n === 0;
+  capBtn.classList.toggle('is-active', n > 0);
+  capBtn.setAttribute('aria-expanded', String(capPanelOpen));
+  capBtn.dataset.active = String(n);
+}
+
+let capDraft: Set<string> = new Set();
+let capPanelOpen = false;
+
+function renderCapPanel(): void {
+  const opts = capabilityOptions(entries);
+  capPanelList.innerHTML = opts
+    .map((c) => {
+      const checked = capDraft.has(c.key);
+      const label = isEn() ? c.labelEn : c.label;
+      return `<label class="cap-opt${checked ? ' is-checked' : ''}" data-cap-option="${escapeHtml(c.key)}">
+  <input type="checkbox" data-cap-key="${escapeHtml(c.key)}"${checked ? ' checked' : ''} />
+  <span class="cap-opt-box" aria-hidden="true">✓</span>
+  <span class="cap-opt-label">${escapeHtml(label)}</span>
+  <i>${c.count}</i>
+</label>`;
+    })
+    .join('');
+}
+
+function openCapPanel(): void {
+  if (state.kindFilter !== 'apps' || capabilityOptions(entries).length === 0) return;
+  capDraft = new Set(state.capabilities);
+  capPanelOpen = true;
+  renderCapPanel();
+  capPanel.hidden = false;
+  capBtn.setAttribute('aria-expanded', 'true');
+  document.body.dataset.capPanel = 'open';
+  capPanel.querySelector<HTMLInputElement>('input[type="checkbox"]')?.focus();
+  playUiSound('tap');
+}
+
+/** 关闭能力面板：apply=true 才把草稿写入 state.capabilities；取消 / Esc / 点外面都不应用。 */
+function closeCapPanel(apply: boolean): void {
+  if (!capPanelOpen) return;
+  capPanelOpen = false;
+  capPanel.hidden = true;
+  capBtn.setAttribute('aria-expanded', 'false');
+  delete document.body.dataset.capPanel;
+  if (apply) {
+    const valid = new Set(capabilityOptions(entries).map((c) => c.key));
+    state.capabilities = [...capDraft].filter((k) => valid.has(k));
+    afterFilterChange();
+  } else {
+    renderCapButton();
+  }
+  capBtn.focus();
+}
+
+function renderCategories(): void {
+  if (state.kindFilter !== 'games') {
+    categoryBar.hidden = true;
+    categoryBar.innerHTML = '';
+    capRow.hidden = false;
+    renderCapButton();
+    return;
+  }
+  if (capPanelOpen) closeCapPanel(false);
+  capRow.hidden = true;
+  const opts = categoryOptions(entries, state.runtimeFilter);
+  const reconciled = reconcileCategory(entries, state.runtimeFilter, state.categoryId);
+  if (reconciled !== state.categoryId) {
+    state.categoryId = reconciled;
+    state.categoryByRuntime[state.runtimeFilter] = reconciled;
+  }
+  const total = opts.reduce((a, c) => a + c.count, 0);
+  categoryBar.hidden = false;
+  categoryBar.innerHTML =
+    `<button type="button" class="cat-chip${state.categoryId === null ? ' is-active' : ''}" data-category="all">${t('全部题材', 'All genres')} <i>${total}</i></button>` +
+    opts
+      .map((c) => {
+        const label = isEn() ? c.labelEn : c.label;
+        return `<button type="button" class="cat-chip${state.categoryId === c.id ? ' is-active' : ''}" data-category="${escapeHtml(c.id)}" data-cat-id="${escapeHtml(c.id)}">${escapeHtml(label)} <i>${c.count}</i></button>`;
+      })
+      .join('');
+}
+
+/** 模板角标字形：中文界面用目录自带汉字，英文界面用英文标题首字母，避免英文列表残留汉字；Web 应用使用中性符号字形。 */
 function glyphOf(entry: CatalogEntry): string {
+  if (entry.engine === 'web') return entry.art.kind === 'glyph' ? entry.art.glyph : '✦';
   if (entry.art.kind !== 'glyph') return '?';
   if (!isEn()) return entry.art.glyph;
   return Array.from((entry.titleEn || entry.title || '?').trim())[0]?.toUpperCase() ?? '?';
 }
 
 function artOf(entry: CatalogEntry): string {
+  if (entry.engine === 'web') {
+    const toneA = entry.art.kind === 'glyph' ? entry.art.toneA : '#8aa4ff';
+    const toneB = entry.art.kind === 'glyph' ? entry.art.toneB : '#c7d2fe';
+    return `<span class="tpl-art tpl-art--glyph tpl-art--app" style="--tile-a:${escapeHtml(toneA)};--tile-b:${escapeHtml(toneB)}" aria-hidden="true">${escapeHtml(glyphOf(entry))}</span>`;
+  }
   if (entry.art.kind === 'glyph') {
     // 2D 全面 AI 化：模板库优先展示每款模板的 AI 主视觉，字母字形退化为角标
     return `<span class="tpl-art tpl-art--keyart"><img src="${keyart2dUrl(entry.slug)}" alt="" loading="lazy" decoding="async" /><em class="tpl-art-glyph" aria-hidden="true">${escapeHtml(glyphOf(entry))}</em></span>`;
@@ -716,13 +898,68 @@ function artOf(entry: CatalogEntry): string {
   return `<img class="tpl-art tpl-art--shot" src="${shot3dUrl(entry.slug)}" alt="" loading="lazy" decoding="async" />`;
 }
 
+/** 只在芯片行内部横向滚动，让选中芯片进入可见区（不引起页面纵向滚动）。 */
+function scrollActiveChipIntoView(row: HTMLElement): void {
+  const el = row.querySelector<HTMLElement>('.is-active');
+  if (!el || row.scrollWidth <= row.clientWidth) return;
+  const c = row.getBoundingClientRect();
+  const r = el.getBoundingClientRect();
+  if (r.left < c.left) row.scrollLeft -= c.left - r.left + 8;
+  else if (r.right > c.right) row.scrollLeft += r.right - c.right + 8;
+}
+
 function renderLibrary(): void {
-  renderEngineTabs();
+  renderKindTabs();
+  renderPrimaryFilter();
   renderCategories();
+  scrollActiveChipIntoView(primaryFilter);
+  if (!categoryBar.hidden) scrollActiveChipIntoView(categoryBar);
+  if (!capSelected.hidden) scrollActiveChipIntoView(capSelected);
+  syncSearchPlaceholder();
+  document.body.dataset.kind = state.kindFilter;
+  document.body.dataset.kindLabel = kindLabel(state.kindFilter, 'en');
+  document.body.dataset.runtimeFilter = state.runtimeFilter;
+  document.body.dataset.familyFilter = state.familyFilter;
+  document.body.dataset.categoryId = state.categoryId ?? 'all';
+  document.body.dataset.capabilities = state.capabilities.join(',');
   const list = filteredEntries();
-  libraryCount.textContent = t(`${list.length} / ${entries.length} 个模板`, `${list.length} / ${entries.length} templates`);
+  const poolTotal = entriesForTab(entries, state.kindFilter).length;
+  document.body.dataset.visibleCount = String(list.length);
+  document.body.dataset.poolCount = String(poolTotal);
+  libraryCount.textContent =
+    state.kindFilter === 'games'
+      ? t(`${list.length} / ${poolTotal} 个游戏`, `${list.length} / ${poolTotal} games`)
+      : t(`${list.length} / ${poolTotal} 个应用`, `${list.length} / ${poolTotal} apps`);
   if (list.length === 0) {
-    listEl.innerHTML = `<div class="list-empty">${t('没有匹配的模板。', 'No matching templates.')}<br />${t('换个关键词，或切回「全部」。', 'Try another keyword or switch back to All.')}</div>`;
+    const isApps = state.kindFilter === 'apps';
+    const otherKind: KindFilter = isApps ? 'games' : 'apps';
+    const otherState = {
+      kindFilter: otherKind,
+      runtimeFilter: 'all' as const,
+      familyFilter: 'all',
+      categoryId: null,
+      capabilities: [],
+      query: state.query,
+      favOnly: state.favOnly,
+    };
+    const otherMatches = filterEntries(entries, otherState, { favorites: state.favorites });
+    let otherHint = '';
+    if (otherMatches.length > 0) {
+      if (state.favOnly && !state.query.trim()) {
+        const label = otherKind === 'apps' ? t('应用', 'Apps') : t('游戏', 'Games');
+        otherHint = `<button type="button" class="ghost-btn list-empty-btn list-empty-btn--jump" data-jump-other="favorites" data-testid="cross-tab-fav-hint">${escapeHtml(t(`${label}标签里还有 ${otherMatches.length} 个收藏`, `${otherMatches.length} favorites in ${label}`))} →</button>`;
+      } else if (state.query.trim()) {
+        const label = otherKind === 'apps' ? t('应用', 'Apps') : t('游戏', 'Games');
+        otherHint = `<button type="button" class="ghost-btn list-empty-btn list-empty-btn--jump" data-jump-other="query" data-testid="cross-tab-query-hint">${escapeHtml(t(`${label}里有 ${otherMatches.length} 个匹配结果`, `${otherMatches.length} matches in ${label}`))} →</button>`;
+      }
+    }
+    const famOpt = isApps ? primaryOptions(entries, 'apps').find((o) => o.id === state.familyFilter) : undefined;
+    const emptyFamily = Boolean(famOpt && famOpt.id !== 'all' && famOpt.count === 0);
+    if (emptyFamily) {
+      listEl.innerHTML = `<div class="list-empty" data-testid="list-empty"><strong>${t('这个分类还没有应用。', 'No apps in this category yet.')}</strong><br />${t('先去看看全部已上线的应用，或切换到其他分类。', 'Browse all available apps or switch to another category.')}<br /><button type="button" class="ghost-btn list-empty-btn" data-reset-apps data-testid="reset-apps">${t('查看全部应用', 'View all apps')}</button></div>`;
+    } else {
+      listEl.innerHTML = `<div class="list-empty" data-testid="list-empty"><strong>${isApps ? t('没有匹配的应用。', 'No matching apps.') : t('没有匹配的游戏。', 'No matching games.')}</strong><br />${t('换个关键词或筛选条件试试。', 'Try another keyword or filter.')}<br /><button type="button" class="ghost-btn list-empty-btn" data-clear-filters data-testid="clear-filters">${t('清除筛选', 'Clear filters')}</button>${otherHint ? `<br />${otherHint}` : ''}</div>`;
+    }
     return;
   }
   listEl.innerHTML = list
@@ -730,16 +967,18 @@ function renderLibrary(): void {
       const active = e.id === state.selectedId;
       const fav = state.favorites.has(e.id);
       const sub = isEn() ? locCategory(e) : `${e.category.label}${e.titleEn ? ` · ${e.titleEn}` : ''}`;
+      const pill = e.engine === 'web' ? t('应用', 'App') : e.engine.toUpperCase();
+      const kind = entryKind(e);
       return /* html */ `
-<div class="tpl-row${active ? ' is-active' : ''}">
-  <button type="button" class="tpl-card" data-entry-id="${escapeHtml(e.id)}" aria-current="${active ? 'true' : 'false'}" title="${escapeHtml(locSummary(e))}">
+<div class="tpl-row${active ? ' is-active' : ''}" data-row-kind="${kind}">
+  <button type="button" class="tpl-card" data-entry-id="${escapeHtml(e.id)}" data-entry-kind="${kind}" aria-current="${active ? 'true' : 'false'}" title="${escapeHtml(locSummary(e))}">
     ${artOf(e)}
     <span class="tpl-text">
-      <span class="tpl-title">${escapeHtml(locTitle(e))}<em class="engine-pill engine-pill--${e.engine}">${e.engine.toUpperCase()}</em></span>
+      <span class="tpl-title">${escapeHtml(locTitle(e))}<em class="engine-pill engine-pill--${e.engine}">${escapeHtml(pill)}</em></span>
       <span class="tpl-sub">${escapeHtml(sub)}</span>
     </span>
   </button>
-  <button type="button" class="tpl-star${fav ? ' is-on' : ''}" data-star="${escapeHtml(e.id)}" aria-label="${fav ? '取消收藏' : '收藏'}" aria-pressed="${fav}">${fav ? '★' : '☆'}</button>
+  <button type="button" class="tpl-star${fav ? ' is-on' : ''}" data-star="${escapeHtml(e.id)}" aria-label="${fav ? t('取消收藏', 'Remove from favorites') : t('收藏', 'Add to favorites')}" aria-pressed="${fav}">${fav ? '★' : '☆'}</button>
 </div>`;
     })
     .join('');
@@ -887,10 +1126,29 @@ async function refreshPreview(): Promise<void> {
   }
 }
 
+let pendingKindFocus: KindFilter | null = null;
+let pendingKindFocusTimer = 0;
+/** 键盘切换一级标签后，预览 iframe 载入可能把焦点抢进 iframe；若用户尚未做其他操作，把焦点归还刚切到的标签。 */
+function restorePendingKindFocus(): void {
+  if (!pendingKindFocus) return;
+  const want = pendingKindFocus;
+  if (state.kindFilter !== want) {
+    pendingKindFocus = null;
+    return;
+  }
+  const btn = app.querySelector<HTMLButtonElement>(`.kind-tab[data-kind="${want}"]`);
+  if (btn && document.activeElement !== btn) btn.focus();
+}
+
 frame.addEventListener('load', () => {
   if (pendingUrlSeq !== null && pendingUrlSeq === previewSeq) {
     pendingUrlSeq = null;
     setPreviewState('ready', t(`3D 旗舰已载入 ${fmtTime(Date.now())}`, `3D flagship ready ${fmtTime(Date.now())}`));
+  }
+  if (pendingKindFocus) {
+    restorePendingKindFocus();
+    window.setTimeout(restorePendingKindFocus, 60);
+    window.setTimeout(restorePendingKindFocus, 220);
   }
 });
 
@@ -975,6 +1233,26 @@ function optionControl(opt: CatalogEntry['options'][number], current: string | n
   ${help ? `<small class="opt-help">${escapeHtml(help)}</small>` : ''}
 </label>`;
   }
+  if (opt.kind === 'number') {
+    const unit = isEn() ? opt.unitEn || opt.unit || '' : opt.unit || '';
+    const min = opt.min ?? undefined;
+    const max = opt.max ?? undefined;
+    const step = opt.step ?? 1;
+    return /* html */ `<div class="opt-number" role="group" aria-label="${escapeHtml(label)}">
+  <span class="opt-label">${escapeHtml(label)}${help ? `<small class="opt-help"> ${escapeHtml(help)}</small>` : ''}</span>
+  <span class="opt-number-row">
+    <input type="number" data-opt-number="${escapeHtml(opt.key)}" value="${escapeHtml(String(current))}"${min !== undefined ? ` min="${min}"` : ''}${max !== undefined ? ` max="${max}"` : ''} step="${step}" inputmode="decimal" autocomplete="off" aria-label="${escapeHtml(label)}" />
+    ${unit ? `<span class="opt-unit">${escapeHtml(unit)}</span>` : ''}
+  </span>
+</div>`;
+  }
+  if (opt.kind === 'text') {
+    const maxLen = opt.maxLength ?? 120;
+    return /* html */ `<label class="field opt-text">
+  <span class="field-label opt-label">${escapeHtml(label)}${help ? `<small class="opt-help"> ${escapeHtml(help)}</small>` : ''}</span>
+  <input type="text" data-opt-text="${escapeHtml(opt.key)}" maxlength="${maxLen}" autocomplete="off" spellcheck="false" value="${escapeHtml(String(current ?? ''))}" />
+</label>`;
+  }
   const choices = opt.choices ?? [];
   return /* html */ `<div class="opt-choice" role="group" aria-label="${escapeHtml(label)}">
   <span class="opt-label">${escapeHtml(label)}${help ? `<small class="opt-help"> ${escapeHtml(help)}</small>` : ''}</span>
@@ -1006,7 +1284,19 @@ const LICENSE_EN: Record<string, { assets: string; models: Record<string, string
       'z_image_turbo_int8_convrot.safetensors（Z-Image-Turbo int8 · Apache-2.0 · 输出无限制）': 'z_image_turbo_int8_convrot.safetensors (Z-Image-Turbo int8 · Apache-2.0 · no output restrictions)',
     },
   },
+  web: {
+    assets:
+      'Web app code is MIT-licensed. All interface graphics, glyphs and synthesized sounds are procedural originals generated in the browser (CC0-1.0); no third-party assets, remote fonts or network requests are used. Single-file, PWA and static-bundle exports ship README and ATTRIBUTION files; preview and export run locally in your browser.',
+    models: {},
+  },
 };
+
+/** 各引擎的品牌字段长度上限（与适配器 validateConfig 保持一致）。 */
+function fieldLimits(entry: CatalogEntry): { name: number; tagline: number; desc: number } {
+  if (entry.engine === 'web') return { name: 28, tagline: 44, desc: 120 };
+  if (entry.engine === '3d') return { name: 20, tagline: 40, desc: 0 };
+  return { name: 20, tagline: 32, desc: 90 };
+}
 
 function licenseHtml(lic: LicenseInfo, engine: string): string {
   const en = isEn();
@@ -1032,9 +1322,15 @@ function renderInspector(): void {
   }
   const adapter = adapters[entry.engine];
   const is3d = entry.engine === '3d';
+  const isWeb = entry.engine === 'web';
+  const is2d = entry.engine === '2d';
+  const limits = fieldLimits(entry);
   const lic = adapter.getLicenseInfo(entry);
-  const taglineMax = is3d ? 40 : 32;
-  const taglineLabel = is3d ? t('副标题', 'Subtitle') : t('标语', 'Tagline');
+  const taglineLabel = is2d ? t('标语', 'Tagline') : t('副标题', 'Subtitle');
+  const nameLabel = isWeb ? t('应用名称', 'App name') : t('游戏名称', 'Game name');
+  const exportNote = isWeb
+    ? t('在本地浏览器内组装，不经过服务器；可导出单文件 HTML、PWA 套件与静态站点包（内含 README 与 ATTRIBUTION）。', 'Assembled locally in your browser — no server involved. Export a single HTML file, a PWA kit or a static site bundle (README and ATTRIBUTION included).')
+    : t('在本地浏览器内组装，不经过服务器；3D 导出附 licenses.html / licenses.json / README。', 'Assembled locally in your browser — no server involved. 3D exports include licenses.html / licenses.json / README.');
   inspector.innerHTML = /* html */ `
 <header class="insp-head">
   <div>
@@ -1049,19 +1345,19 @@ function renderInspector(): void {
   <section class="insp-block">
     <h3>品牌</h3>
     <label class="field">
-      <span class="field-label">游戏名称 <em id="len-name"></em></span>
-      <input id="f-name" type="text" maxlength="20" autocomplete="off" spellcheck="false" value="${escapeHtml(cfg.name)}" />
+      <span class="field-label">${nameLabel} <em id="len-name"></em></span>
+      <input id="f-name" type="text" maxlength="${limits.name}" autocomplete="off" spellcheck="false" value="${escapeHtml(cfg.name)}" />
     </label>
     <label class="field">
       <span class="field-label">${taglineLabel} <em id="len-tagline"></em></span>
-      <input id="f-tagline" type="text" maxlength="${taglineMax}" autocomplete="off" spellcheck="false" value="${escapeHtml(cfg.tagline)}" />
+      <input id="f-tagline" type="text" maxlength="${limits.tagline}" autocomplete="off" spellcheck="false" value="${escapeHtml(cfg.tagline)}" />
     </label>
     ${
       is3d
         ? ''
         : `<label class="field">
       <span class="field-label">简介 <em id="len-desc"></em></span>
-      <textarea id="f-desc" rows="2" maxlength="90">${escapeHtml(cfg.description ?? '')}</textarea>
+      <textarea id="f-desc" rows="2" maxlength="${limits.desc}">${escapeHtml(cfg.description ?? '')}</textarea>
     </label>`
     }
   </section>
@@ -1087,16 +1383,16 @@ function renderInspector(): void {
   </section>
 
   ${
-    is3d
-      ? ''
-      : `<section class="insp-block" id="asset-tier-block">
+    is2d
+      ? `<section class="insp-block" id="asset-tier-block">
     <h3>素材档位 <small>图片 · 音乐模块</small></h3>
     ${assetTierCards(entry, cfg.assetMode ?? 'standard')}
   </section>`
+      : ''
   }
 
   <section class="insp-block">
-    <h3>玩法选项 <small>${t(`${entry.options.length} 项`, `${entry.options.length} options`)}</small></h3>
+    <h3>${isWeb ? t('应用选项', 'App options') : t('玩法选项', 'Gameplay options')} <small>${t(`${entry.options.length} 项`, `${entry.options.length} options`)}</small></h3>
     <div class="options">${entry.options.map((opt) => optionControl(opt, cfg.options[opt.key] ?? opt.default)).join('')}</div>
   </section>
 
@@ -1105,10 +1401,10 @@ function renderInspector(): void {
     <div class="export-btns" id="export-btns">
       ${adapter
         .exportFormats(entry)
-        .map((f) => `<button type="button" class="export-btn" data-export="${f.form}">${escapeHtml(f.label)}<small>.${f.ext}</small></button>`)
+        .map((f) => `<button type="button" class="export-btn" data-export="${f.form}">${escapeHtml(locText(f.label))}<small>.${f.ext}</small></button>`)
         .join('')}
     </div>
-    <p class="export-note">在本地浏览器内组装，不经过服务器；3D 导出附 licenses.html / licenses.json / README。</p>
+    <p class="export-note">${exportNote}</p>
     <div id="export-status" class="export-status" data-testid="export-status" hidden></div>
   </section>
 
@@ -1135,8 +1431,9 @@ function currentSpec(): GameSpec | null {
 
 function specBlockInner(entry: CatalogEntry): string {
   const s = currentSpec();
-  if (!s) return `<h3>制作档案 <small>GameSpec</small></h3><p class="spec-hint">${t('正在读取制作档案…', 'Loading production record…')}</p>`;
-  return /* html */ `<h3>制作档案 <small>GameSpec · ${escapeHtml(s.schemaVersion)}</small></h3>
+  const specName = entry.engine === 'web' ? 'AppSpec' : 'GameSpec';
+  if (!s) return `<h3>制作档案 <small>${specName}</small></h3><p class="spec-hint">${t('正在读取制作档案…', 'Loading production record…')}</p>`;
+  return /* html */ `<h3>制作档案 <small>${specName} · ${escapeHtml(s.schemaVersion)}</small></h3>
   <div class="spec-stats spec-stats--compact" data-testid="spec-stats">
     <span class="spec-stat spec-stat--ok"><b>${s.stats.verified}</b>${t('已验证节点', 'verified nodes')}</span>
     <span class="spec-stat spec-stat--gap"><b>${s.stats.unverified + s.stats.missing}</b>${t('未验证 / 缺失', 'unverified / missing')}</span>
@@ -1161,15 +1458,17 @@ function refreshSpecBlock(): void {
 
 function refreshLengths(): void {
   const cfg = state.config;
-  if (!cfg) return;
+  const entry = currentEntry();
+  if (!cfg || !entry) return;
+  const limits = fieldLimits(entry);
   const set = (id: string, value: string, max: number): void => {
     const el = inspector.querySelector<HTMLElement>(`#${id}`);
     if (el) el.textContent = `${Array.from(value).length}/${max}`;
   };
-  set('len-name', cfg.name, 20);
-  set('len-tagline', cfg.tagline, cfg.engine === '3d' ? 40 : 32);
+  set('len-name', cfg.name, limits.name);
+  set('len-tagline', cfg.tagline, limits.tagline);
   const desc = inspector.querySelector<HTMLElement>('#len-desc');
-  if (desc) desc.textContent = `${Array.from(cfg.description ?? '').length}/90`;
+  if (desc) desc.textContent = `${Array.from(cfg.description ?? '').length}/${limits.desc}`;
 }
 
 function refreshValidation(): void {
@@ -1257,6 +1556,18 @@ inspector.addEventListener('input', (ev) => {
     default:
       if (target instanceof HTMLInputElement && target.dataset.optToggle) {
         cfg.options[target.dataset.optToggle] = target.checked;
+        onConfigChanged(300);
+      } else if (target instanceof HTMLInputElement && target.dataset.optNumber) {
+        const raw = target.value.trim();
+        if (raw !== '') {
+          const n = Number(raw);
+          if (Number.isFinite(n)) {
+            cfg.options[target.dataset.optNumber] = n;
+            onConfigChanged(300);
+          }
+        }
+      } else if (target instanceof HTMLInputElement && target.dataset.optText) {
+        cfg.options[target.dataset.optText] = target.value;
         onConfigChanged(300);
       }
   }
@@ -1357,8 +1668,8 @@ function showExportStatus(result: ExportResult | null, error?: string): void {
   const names = result.files.map((f) => f.filename).join(isEn() ? ', ' : '、');
   box.innerHTML = /* html */ `<strong>${t('已导出', 'Exported')} ${escapeHtml(names)}</strong>
 <span>${fmtBytes(result.totalBytes)} · ${t('档位：', 'Tier: ')}${escapeHtml(tierLabel(result.tier))}</span>
-${result.budgetNote ? `<small>${escapeHtml(locNote(result.budgetNote) || result.budgetNote)}</small>` : ''}
-${(result.notes ?? []).map((n) => `<small>${escapeHtml(locNote(n) || n)}</small>`).join('')}`;
+${result.budgetNote && (!isEn() || locNote(result.budgetNote)) ? `<small>${escapeHtml(isEn() ? locNote(result.budgetNote) : result.budgetNote)}</small>` : ''}
+${(result.notes ?? []).map((n) => (isEn() ? locNote(n) : n)).filter(Boolean).map((n) => `<small>${escapeHtml(n)}</small>`).join('')}`;
 }
 
 async function runExport(form: ExportForm): Promise<void> {
@@ -1434,6 +1745,16 @@ function factsFor(entry: CatalogEntry): Array<[string, string]> {
     rows.push([t('镜头 / 钩子', 'Camera / hook'), en ? String(em.camera ?? '—') : `${String(em.camera ?? '—')} · ${String(em.hook ?? '—')}`]);
     rows.push([t('调试钩子', 'Debug hook'), String(em.debugHook ?? '—')]);
     rows.push([t('导出产物', 'Artifacts'), `.studio-bundles/${entry.slug}（app.js + app.css + manifest） + apps/${entry.slug}/dist`]);
+  } else if (entry.engine === 'web') {
+    const capLabels = (entry.capabilities ?? []).map((c) => {
+      const lab = CAPABILITY_LABELS[c];
+      return lab ? (en ? lab.labelEn : lab.label) : c;
+    });
+    rows.push([t('应用分类', 'App family'), locCategory(entry)]);
+    rows.push([t('能力', 'Capabilities'), capLabels.join(en ? ' · ' : ' · ') || '—']);
+    rows.push([t('导出产物', 'Artifacts'), t('单文件 HTML · PWA 安装套件 ZIP · 静态站点包 ZIP', 'Single-file HTML · PWA install kit ZIP · static site bundle ZIP')]);
+    rows.push([t('运行时', 'Runtime'), t('纯前端程序化生成，无远程请求', 'Pure front-end procedural runtime, no remote requests')]);
+    rows.push([t('素材路线', 'Asset pipeline'), en ? 'Procedural originals (CC0-1.0) generated in the browser · no external assets' : '浏览器内程序化原创（CC0-1.0）· 不使用外部素材']);
   } else {
     // 后续扩展产线：通用兜底，仅展示目录里已有的元数据，不假设引擎内部结构
     const extra = Object.entries(em).filter(([, v]) => typeof v === 'string' || typeof v === 'number').slice(0, 4);
@@ -1458,6 +1779,7 @@ function factsFor(entry: CatalogEntry): Array<[string, string]> {
 
 function gateNameFor(g: GameSpecGate): string {
   if (!isEn()) return g.name;
+  if (g.nameEn) return g.nameEn;
   const byKind: Record<string, string> = {
     unit: 'Unit tests',
     audit: 'Catalog sync',
@@ -1470,6 +1792,7 @@ function gateNameFor(g: GameSpecGate): string {
 
 function gateDetailFor(g: GameSpecGate): string {
   if (!isEn()) return g.detail;
+  if (g.detailEn) return g.detailEn;
   const translated = locNote(g.detail);
   if (translated) return translated;
   return g.status === 'pass' ? 'Passed — archived details in the full record' : g.status === 'fail' ? 'Failed — archived details in the full record' : 'Not replayed — archived details in the full record';
@@ -1591,6 +1914,15 @@ const SPEC_STAGE_LABEL_EN: Record<string, string> = {
   doc: 'Docs',
 };
 
+/** 英文界面里的中文文档名用英文文献引用显示（仓库真实路径保持中文原名，不改文件）。 */
+const EN_DOC_REFERENCES: Record<string, string> = {
+  'docs/03-2D全面AI化方案.md': 'docs/03 · 2D AI overhaul plan',
+  'engines/3d/docs/20-1.2.0-视频与素材库计划.md': 'engines/3d/docs/20 · v1.2.0 video & asset library plan',
+};
+function displayPath(p: string): string {
+  return isEn() ? EN_DOC_REFERENCES[p] ?? p : p;
+}
+
 async function loadPipeline(entry: CatalogEntry): Promise<void> {
   const seq = ++pipelineSeq;
   document.body.dataset.specState = 'loading';
@@ -1614,32 +1946,44 @@ async function loadPipeline(entry: CatalogEntry): Promise<void> {
 function gateRowHtml(g: GameSpecGate): string {
   const pill = g.status === 'pass' ? 'ok' : g.status === 'fail' ? 'bad' : 'gap';
   return `<tr class="spec-gate spec-gate--${g.status}" data-gate-id="${escapeHtml(g.id)}" data-gate-status="${g.status}">
-  <td><b>${escapeHtml(g.name)}</b><code>${escapeHtml(g.id)}</code></td>
+  <td><b>${escapeHtml(gateNameFor(g))}</b><code>${escapeHtml(g.id)}</code></td>
   <td>${escapeHtml((isEn() ? GATE_KIND_LABEL_EN : GATE_KIND_LABEL)[g.kind] ?? g.kind)}</td>
   <td><span class="status-pill status-pill--${pill}">${escapeHtml((isEn() ? GATE_STATUS_LABEL_EN : GATE_STATUS_LABEL)[g.status] ?? g.status)}</span></td>
-  <td class="spec-gate-detail">${escapeHtml(g.detail)}</td>
-  <td><code class="spec-ev">${escapeHtml(g.evidence)}</code>${g.date ? `<small>${escapeHtml(g.date)}</small>` : ''}</td>
+  <td class="spec-gate-detail">${escapeHtml(gateDetailFor(g))}</td>
+  <td><code class="spec-ev">${escapeHtml(displayPath(g.evidence))}</code>${g.date ? `<small>${escapeHtml(g.date)}</small>` : ''}</td>
 </tr>`;
 }
 
 function nodeCardHtml(n: GameSpecNode): string {
+  const en = isEn();
   const meta: string[] = [];
-  if (n.tool) meta.push(t(`工具 ${n.tool}`, `Tool ${n.tool}`));
+  const toolText = en ? n.toolEn ?? n.tool : n.tool;
+  if (toolText) meta.push(t(`工具 ${toolText}`, `Tool ${toolText}`));
   if (n.model) meta.push(t(`模型 ${n.model}`, `Model ${n.model}`));
   if (n.seed !== null && n.seed !== undefined) meta.push(`seed ${n.seed}`);
   if (n.durationMs !== null) meta.push(t(`耗时 ${n.durationMs.toLocaleString('en-US')} ms`, `Duration ${n.durationMs.toLocaleString('en-US')} ms`));
-  if (n.license) meta.push(t(`许可 ${n.license}`, `License ${n.license}`));
-  const prompt = n.prompt ? `<details class="spec-details spec-prompt"><summary>${t(`提示词 / 描述（${Array.from(n.prompt).length} 字）`, `Prompt / description (${Array.from(n.prompt).length} chars)`)}</summary><pre>${escapeHtml(n.prompt)}</pre></details>` : '';
+  const licText = en ? n.licenseEn ?? (n.license && !/[\u3400-\u9fff]/.test(n.license) ? n.license : null) : n.license;
+  if (licText) meta.push(t(`许可 ${licText}`, `License ${licText}`));
+  const promptChars = n.prompt ? Array.from(n.prompt).length : 0;
+  const promptText = en
+    ? n.promptEn ?? (n.prompt ? `The verbatim generation prompt is archived in Chinese in the canonical production record (${promptChars} characters); no paraphrased translation is shown.` : null)
+    : n.prompt;
+  const prompt = promptText ? `<details class="spec-details spec-prompt"><summary>${t(`提示词 / 描述（${Array.from(promptText).length} 字）`, `Prompt / description (${Array.from(promptText).length} chars)`)}</summary><pre>${escapeHtml(promptText)}</pre></details>` : '';
   const outputs = n.outputs.length
     ? `<details class="spec-details"><summary>${t(`产物 ${n.outputs.length} 件`, `Outputs (${n.outputs.length})`)}</summary><ul class="spec-outs">${n.outputs
-        .map((o) => `<li><code>${escapeHtml(o.path)}</code><small>${fmtBytes(o.bytes)}${o.sha256 ? ` · sha256 ${o.sha256.slice(0, 12)}…` : ''}${o.note ? ` · ${escapeHtml(o.note)}` : ''}</small></li>`)
+        .map((o) => {
+          const outNote = en ? o.noteEn ?? (o.note && !/[\u3400-\u9fff]/.test(o.note) ? o.note : null) : o.note;
+          return `<li><code>${escapeHtml(displayPath(o.path))}</code><small>${fmtBytes(o.bytes)}${o.sha256 ? ` · sha256 ${o.sha256.slice(0, 12)}…` : ''}${outNote ? ` · ${escapeHtml(outNote)}` : ''}</small></li>`;
+        })
         .join('')}</ul></details>`
     : '';
-  const evidence = n.evidence.length ? `<div class="spec-node-ev">${t('证据：', 'Evidence: ')}${n.evidence.map((e) => `<code>${escapeHtml(e)}</code>`).join(' ')}</div>` : '';
+  const evidence = n.evidence.length ? `<div class="spec-node-ev">${t('证据：', 'Evidence: ')}${n.evidence.map((e) => `<code>${escapeHtml(displayPath(e))}</code>`).join(' ')}</div>` : '';
+  const nodeTitle = en && n.titleEn ? n.titleEn : n.title;
+  const nodeNote = en ? n.noteEn ?? n.note : n.note;
   return `<article class="spec-node spec-node--${n.status}" data-node-id="${escapeHtml(n.id)}" data-stage="${n.stage}" data-status="${n.status}">
-  <header class="spec-node-head"><span class="spec-node-title">${escapeHtml(n.title)}</span><span class="status-pill status-pill--${n.status === 'verified' ? 'ok' : 'gap'}">${escapeHtml((isEn() ? SPEC_STATUS_LABEL_EN : SPEC_STATUS_LABEL)[n.status] ?? n.status)}</span></header>
+  <header class="spec-node-head"><span class="spec-node-title">${escapeHtml(nodeTitle)}</span><span class="status-pill status-pill--${n.status === 'verified' ? 'ok' : 'gap'}">${escapeHtml((en ? SPEC_STATUS_LABEL_EN : SPEC_STATUS_LABEL)[n.status] ?? n.status)}</span></header>
   <div class="spec-node-meta">${meta.map((m) => `<span>${escapeHtml(m)}</span>`).join('')}</div>
-  ${n.note ? `<p class="spec-node-note">${escapeHtml(n.note)}</p>` : ''}
+  ${nodeNote ? `<p class="spec-node-note">${escapeHtml(nodeNote)}</p>` : ''}
   ${prompt}${outputs}${evidence}
 </article>`;
 }
@@ -1680,12 +2024,15 @@ function renderSpecModal(): void {
         )
         .join('')}</ul></div>`
     : '';
-  const licenseAssets = en ? LICENSE_EN[spec.engine]?.assets ?? spec.licenseSummary.assets : spec.licenseSummary.assets;
+  const licenseAssets = en
+    ? spec.licenseSummary.assetsEn ?? LICENSE_EN[spec.engine]?.assets ?? spec.licenseSummary.assets
+    : spec.licenseSummary.assets;
   const outbound = en
-    ? 'Code MIT; assets CC BY 4.0 or CC0 1.0 as marked per asset in Asset Forge. Keep bundled attribution and license files with any redistribution.'
+    ? spec.licenseSummary.outboundEn ?? 'Code MIT; assets CC BY 4.0 or CC0 1.0 as marked per asset in Asset Forge. Keep bundled attribution and license files with any redistribution.'
     : spec.licenseSummary.outbound;
+  const unverifiedList = en && spec.unverifiedEn?.length ? spec.unverifiedEn : spec.unverified;
   specBody.innerHTML = /* html */ `
-${en ? `<p class="spec-lang-note">This page shows the production record of this template. Section labels and summary are in English; archived gate findings, node notes, source notes and unverified statements are kept in their original language.</p>` : ''}
+${en && !spec.localizedEn ? `<p class="spec-lang-note">This page shows the production record of this template. Section labels and summary are in English; archived gate findings, node notes, source notes and unverified statements are kept in their original language.</p>` : ''}
 <section class="spec-section">
   <h3>${t('摘要与许可', 'Summary & license')}</h3>
   <p class="spec-summary">${escapeHtml(specSummary)}</p>
@@ -1698,7 +2045,7 @@ ${en ? `<p class="spec-lang-note">This page shows the production record of this 
 </section>
 <section class="spec-section spec-unverified">
   <h3>${t('未验证边界 / 如实声明', 'Unverified boundaries / disclosures')} <small>${t(`${spec.unverified.length} 条`, `${spec.unverified.length} items`)}</small></h3>
-  <ul>${spec.unverified.map((u) => `<li>${escapeHtml(u)}</li>`).join('')}</ul>
+  <ul>${unverifiedList.map((u) => `<li>${escapeHtml(u)}</li>`).join('')}</ul>
 </section>
 <section class="spec-section">
   <h3>${t('门禁（gates）', 'Gates')} <small>${t(`${spec.gates.length} 项 · 通过 ${stats.gatesPassed} · 失败 ${stats.gatesFailed} · 未回放 ${spec.gates.filter((g) => g.status === 'unknown').length}`, `${spec.gates.length} gates · ${stats.gatesPassed} passed · ${stats.gatesFailed} failed · ${spec.gates.filter((g) => g.status === 'unknown').length} not replayed`)}</small></h3>
@@ -1713,7 +2060,7 @@ ${en ? `<p class="spec-lang-note">This page shows the production record of this 
 </section>
 <section class="spec-section">
   <h3>${t('数据来源', 'Data sources')} <small>${t(`${spec.sources.length} 个事实源`, `${spec.sources.length} sources`)}</small></h3>
-  <ul class="spec-sources">${spec.sources.map((s) => `<li><span class="spec-src-role">${escapeHtml(s.role)}</span><code>${escapeHtml(s.path)}</code>${s.note ? `<small>${escapeHtml(s.note)}</small>` : ''}</li>`).join('')}</ul>
+  <ul class="spec-sources">${spec.sources.map((s) => `<li><span class="spec-src-role">${escapeHtml(s.role)}</span><code>${escapeHtml(displayPath(s.path))}</code>${(en && s.noteEn) || s.note ? `<small>${escapeHtml(en ? s.noteEn ?? (/[\u3400-\u9fff]/.test(s.note ?? '') ? '' : s.note ?? '') : s.note ?? '')}</small>` : ''}</li>`).join('')}</ul>
 </section>`;
 }
 
@@ -1741,19 +2088,149 @@ specModal.addEventListener('click', (ev) => {
   if (t.id === 'spec-close' || t === specModal) closeSpecModal();
 });
 window.addEventListener('keydown', (ev) => {
-  if (ev.key !== 'Escape') return;
-  if (!legalModal.hidden) closeLegalModal();
-  else if (!specModal.hidden) closeSpecModal();
+  if (ev.key === 'Escape') {
+    if (capPanelOpen) closeCapPanel(false);
+    else if (!legalModal.hidden) closeLegalModal();
+    else if (!specModal.hidden) closeSpecModal();
+    return;
+  }
+  // 能力筛选面板：Tab 焦点圈定在面板内（输入 → 清空/取消/应用 → 回到第一个）
+  if (capPanelOpen && ev.key === 'Tab') {
+    const focusables = Array.from(capPanel.querySelectorAll<HTMLElement>('input, button:not([disabled])')).filter(
+      (el) => !el.hidden && el.offsetParent !== null,
+    );
+    if (focusables.length) {
+      const first = focusables[0]!;
+      const last = focusables[focusables.length - 1]!;
+      const active = document.activeElement as HTMLElement | null;
+      if (ev.shiftKey && (active === first || !capPanel.contains(active))) {
+        ev.preventDefault();
+        last.focus();
+      } else if (!ev.shiftKey && (active === last || !capPanel.contains(active))) {
+        ev.preventDefault();
+        first.focus();
+      }
+    }
+    return;
+  }
+  // 一级标签：左右方向键切换并移动焦点（role=tab 标准交互）
+  const kindBtn = (ev.target as HTMLElement | null)?.closest?.<HTMLButtonElement>('.kind-tab');
+  if (kindBtn && (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft')) {
+    ev.preventDefault();
+    const next: KindFilter = kindBtn.dataset.kind === 'games' ? 'apps' : 'games';
+    pendingKindFocus = next;
+    window.clearTimeout(pendingKindFocusTimer);
+    window.setTimeout(() => {
+      pendingKindFocus = null;
+    }, 1500);
+    setKind(next);
+    app.querySelector<HTMLButtonElement>(`.kind-tab[data-kind="${next}"]`)?.focus();
+  }
 });
 
+/** 芯片行横向溢出时：鼠标滚轮转为横向滚动（仅确实溢出才拦截，避免影响页面纵向滚动）。 */
+for (const row of [primaryFilter, categoryBar, capSelected]) {
+  row.addEventListener(
+    'wheel',
+    (ev) => {
+      if (row.scrollWidth <= row.clientWidth) return;
+      if (Math.abs(ev.deltaY) <= Math.abs(ev.deltaX)) return;
+      row.scrollLeft += ev.deltaY;
+      ev.preventDefault();
+    },
+    { passive: false },
+  );
+}
+
 // ---------------------------------------------------------------------------
-// 选择模板
+// 选择模板 / 应用（选中与筛选解耦：筛选不改选中；卡片点击 / 跨标签跳转才换选中）
 // ---------------------------------------------------------------------------
+function syncFavToggle(): void {
+  favToggle.classList.toggle('is-active', state.favOnly);
+  favToggle.setAttribute('aria-pressed', String(state.favOnly));
+  favToggle.textContent = state.favOnly ? t('★ 只看收藏', '★ Favorites only') : t('☆ 只看收藏', '☆ Favorites only');
+}
+
+/** 顶部一级标签切换：重置该标签下的筛选，恢复该标签上次选中（否则默认选中）。 */
+function setKind(kind: KindFilter): void {
+  if (state.kindFilter === kind) return;
+  if (kind === 'apps' && kindCounts.apps === 0) return;
+  state.kindFilter = kind;
+  if (kind === 'games') {
+    state.familyFilter = 'all';
+    state.capabilities = [];
+    state.runtimeFilter = 'all';
+    state.categoryId = reconcileCategory(entries, 'all', state.categoryByRuntime.all);
+    state.categoryByRuntime.all = state.categoryId;
+  } else {
+    state.runtimeFilter = 'all';
+    state.categoryId = null;
+    state.familyFilter = 'all';
+    state.capabilities = [];
+  }
+  syncFavToggle();
+  const remembered = state.selectedByKind[kind];
+  const pool = entriesForTab(entries, kind);
+  const nextId = remembered && pool.some((e) => e.id === remembered) ? remembered : defaultSelectedForKind(entries, kind);
+  if (nextId) selectEntry(nextId);
+  else renderLibrary();
+}
+
+/** 卡片点击 / 跨标签跳转 / 素材工坊回跳 / #t= 兼容：必要时切换标签并松开遮挡筛选，确保目标可见且被选中。 */
+function goToEntry(id: string, opts: { silent?: boolean; reason?: string } = {}): void {
+  const entry = entryById.get(id);
+  if (!entry) return;
+  const kind = entryKind(entry);
+  if (state.kindFilter !== kind) {
+    state.kindFilter = kind;
+    if (kind === 'games') {
+      state.familyFilter = 'all';
+      state.capabilities = [];
+      state.runtimeFilter = 'all';
+      state.categoryId = reconcileCategory(entries, 'all', state.categoryByRuntime.all);
+      state.categoryByRuntime.all = state.categoryId;
+    } else {
+      state.runtimeFilter = 'all';
+      state.categoryId = null;
+      state.familyFilter = 'all';
+      state.capabilities = [];
+    }
+    state.query = '';
+    searchInput.value = '';
+  }
+  const visible = (): boolean => filteredEntries().some((e) => e.id === id);
+  if (!visible() && state.favOnly && !state.favorites.has(id)) {
+    state.favOnly = false;
+    syncFavToggle();
+  }
+  if (!visible() && kind === 'games') {
+    if (state.runtimeFilter !== 'all' && entry.engine !== state.runtimeFilter) state.runtimeFilter = 'all';
+    if (state.categoryId && (entry.category?.id ?? '') !== state.categoryId) state.categoryId = null;
+    state.categoryByRuntime[state.runtimeFilter] = state.categoryId;
+  }
+  if (!visible() && kind === 'apps') {
+    if (state.familyFilter !== 'all' && entryFamily(entry) !== state.familyFilter) state.familyFilter = 'all';
+    const caps = new Set(entry.capabilities ?? []);
+    if (state.capabilities.length && !state.capabilities.every((c) => caps.has(c))) state.capabilities = [];
+  }
+  if (!visible() && state.query) {
+    state.query = '';
+    searchInput.value = '';
+  }
+  if (id === state.selectedId) {
+    // 仅放宽了筛选：保持预览不重载，只刷新列表与 URL / 持久化
+    afterFilterChange();
+    return;
+  }
+  selectEntry(id, { silent: opts.silent });
+}
+
 function selectEntry(id: string, opts: { silent?: boolean } = {}): void {
   const entry = entryById.get(id);
   if (!entry) return;
   const adapter = adapters[entry.engine];
   state.selectedId = id;
+  state.selectedByKind[entryKind(entry)] = id;
   state.config = adapter.getDefaultConfig(entry);
   if (state.config) state.config.lang = isEn() ? 'en' : 'zh';
   if (isEn() && state.config) {
@@ -1764,6 +2241,10 @@ function selectEntry(id: string, opts: { silent?: boolean } = {}): void {
     } else if (entry.engine === '3d') {
       state.config.name = String(entry.engineMeta?.sheetNameEn || entry.titleEn || entry.title);
       if (/[\u3400-\u9fff]/.test(state.config.tagline)) state.config.tagline = 'Neon Dusk · High-Speed Chase';
+    } else if (entry.engine === 'web') {
+      state.config.name = entry.titleEn || entry.title;
+      state.config.tagline = entry.taglineEn || entry.tagline;
+      state.config.description = entry.summaryEn || state.config.description;
     }
   }
   if (entry.engine === '2d') document.body.dataset.activeAssetMode = state.config.assetMode ?? 'standard';
@@ -1772,23 +2253,14 @@ function selectEntry(id: string, opts: { silent?: boolean } = {}): void {
   if (!specModal.hidden) closeSpecModal();
   state.recent = [id, ...state.recent.filter((x) => x !== id)].slice(0, 8);
   savePersisted();
-  // 如果当前筛选条件下看不到它，放宽筛选（例如从最近里点进来）
-  if (!filteredEntries().some((e) => e.id === id)) {
-    if (state.favOnly && !state.favorites.has(id)) state.favOnly = false;
-    if (state.engineFilter !== 'all' && state.engineFilter !== entry.engine) state.engineFilter = 'all';
-    state.category = 'all';
-    state.query = '';
-    searchInput.value = '';
-  }
-  renderEngineTabs();
-  renderCategories();
   renderLibrary();
   scrollActiveIntoView();
   renderStageHead();
   renderInspector();
   stageEmpty.hidden = true;
   renderDeviceToggle();
-  if (state.mode === 'workbench') history.replaceState(null, '', `#t=${encodeURIComponent(id)}`);
+  frame.title = entry.engine === 'web' ? t('应用实时预览', 'Live app preview') : t('游戏实时预览', 'Live game preview');
+  syncWorkbenchUrl();
   void refreshPreview();
   void loadPipeline(entry);
   pushEvent({
@@ -1797,8 +2269,8 @@ function selectEntry(id: string, opts: { silent?: boolean } = {}): void {
     detail: `${entry.id} · ${locText(adapter.label)} · ${t('默认配置已载入', 'default configuration loaded')}`,
     status: 'ok',
   });
-  if (!opts.silent) document.body.dataset.selectedId = id;
   document.body.dataset.selectedId = id;
+  document.body.dataset.selectedKind = entryKind(entry);
 }
 
 // ---------------------------------------------------------------------------
@@ -2296,15 +2768,15 @@ function setMode(mode: 'workbench' | 'assets', opts: { silent?: boolean } = {}):
     b.classList.toggle('is-active', on);
     b.setAttribute('aria-selected', String(on));
   }
-  for (const sel of ['.engine-tabs', '#fav-toggle']) {
+  for (const sel of ['.kind-tabs', '#fav-toggle']) {
     const el = app.querySelector<HTMLElement>(sel);
     if (el) el.hidden = mode !== 'workbench';
   }
   if (changed) {
     searchInput.value = mode === 'assets' ? afState.query : state.query;
-    searchInput.placeholder = mode === 'assets' ? t('搜索素材 / 模板 / 提示词 / 上游模型…', 'Search assets, templates, prompts, models…') : t('搜索模板 / 标签 / 内核…', 'Search templates, tags, kernels…');
     window.clearTimeout(searchTimer);
   }
+  syncSearchPlaceholder();
   if (mode === 'assets') {
     if (!opts.silent) history.replaceState(null, '', afState.selectedId ? `#a=${encodeURIComponent(afState.selectedId)}` : '#assets');
     void ensureAssetCatalog().then(() => {
@@ -2312,7 +2784,7 @@ function setMode(mode: 'workbench' | 'assets', opts: { silent?: boolean } = {}):
     });
     renderAfAll();
   } else {
-    if (!opts.silent) history.replaceState(null, '', state.selectedId ? `#t=${encodeURIComponent(state.selectedId)}` : '#');
+    syncWorkbenchUrl();
     if (changed) renderLibrary();
   }
 }
@@ -2353,8 +2825,14 @@ function openAssetsForApp(slug: string): void {
 // 事件绑定
 // ---------------------------------------------------------------------------
 app.addEventListener('click', (ev) => {
+  pendingKindFocus = null;
   const target = ev.target as HTMLElement;
-  if (target.closest('.mode-tab, .tpl-card, .cat-chip, .engine-tab, .ghost-btn, .seg-btn, .export-btn, .af-card, [data-star], .swatch, .pack-chip, .asset-tier, .drawer-handle, [data-af-filter], [data-open-template], [data-open-assets-app], .open-gamespec')) playUiSound('tap');
+  if (
+    target.closest(
+      '.mode-tab, .tpl-card, .cat-chip, .kind-tab, .primary-chip, .cap-filter-btn, #cap-panel .ghost-btn, .ghost-btn, .seg-btn, .export-btn, .af-card, [data-star], .swatch, .pack-chip, .asset-tier, .drawer-handle, [data-af-filter], [data-open-template], [data-open-assets-app], .open-gamespec, [data-reset-apps], [data-clear-filters]',
+    )
+  )
+    playUiSound('tap');
   const modeTab = target.closest<HTMLButtonElement>('.mode-tab');
   if (modeTab) {
     setMode(modeTab.dataset.mode === 'assets' ? 'assets' : 'workbench');
@@ -2373,8 +2851,8 @@ app.addEventListener('click', (ev) => {
   if (openTplBtn) {
     const id = openTplBtn.dataset.openTemplate!;
     if (entryById.has(id)) {
-      setMode('workbench');
-      if (id !== state.selectedId) selectEntry(id);
+      if (state.mode !== 'workbench') setMode('workbench', { silent: true });
+      goToEntry(id);
     }
     return;
   }
@@ -2400,17 +2878,119 @@ app.addEventListener('click', (ev) => {
     void handleAfAction(afAction.dataset.afAction!);
     return;
   }
-  const engineTab = target.closest<HTMLButtonElement>('.engine-tab');
-  if (engineTab) {
-    state.engineFilter = engineTab.dataset.engine as EngineFilter;
-    state.category = 'all';
-    renderLibrary();
+  // ---- 顶部一级标签：游戏 / 应用 ----
+  const kindTab = target.closest<HTMLButtonElement>('.kind-tab');
+  if (kindTab) {
+    setKind(kindTab.dataset.kind === 'apps' ? 'apps' : 'games');
     return;
   }
+  // ---- 左侧第一级：游戏（全部 / 2D / 3D 旗舰）或应用（全部 + 7 类） ----
+  const primaryBtn = target.closest<HTMLButtonElement>('[data-runtime], [data-family]');
+  if (primaryBtn) {
+    const rt = primaryBtn.dataset.runtime;
+    const fam = primaryBtn.dataset.family;
+    if (rt !== undefined) {
+      const next = rt === '2d' || rt === '3d' ? rt : 'all';
+      if (next !== state.runtimeFilter) {
+        state.runtimeFilter = next;
+        state.categoryId = reconcileCategory(entries, next, state.categoryByRuntime[next]);
+        state.categoryByRuntime[next] = state.categoryId;
+        afterFilterChange();
+      }
+      return;
+    }
+    if (fam !== undefined) {
+      const next = fam === 'all' ? 'all' : fam;
+      if (next !== state.familyFilter) {
+        state.familyFilter = next;
+        afterFilterChange();
+      }
+      return;
+    }
+  }
+  // ---- 左侧第二级：题材（游戏） ----
   const catChip = target.closest<HTMLButtonElement>('.cat-chip');
   if (catChip) {
-    state.category = catChip.dataset.category ?? 'all';
-    renderLibrary();
+    const id = catChip.dataset.category ?? 'all';
+    const next = id === 'all' ? null : id;
+    if (next !== state.categoryId) {
+      state.categoryId = next;
+      state.categoryByRuntime[state.runtimeFilter] = next;
+      afterFilterChange();
+    }
+    return;
+  }
+  // ---- 应用：能力筛选面板 / 清空 / 取消 / 应用 ----
+  if (target.closest('#cap-filter-btn')) {
+    if (capPanelOpen) closeCapPanel(false);
+    else openCapPanel();
+    return;
+  }
+  if (target.closest('#cap-apply')) {
+    closeCapPanel(true);
+    return;
+  }
+  if (target.closest('#cap-cancel')) {
+    closeCapPanel(false);
+    return;
+  }
+  if (target.closest('#cap-clear')) {
+    capDraft = new Set();
+    renderCapPanel();
+    return;
+  }
+  // ---- 已选能力 chips：单个 × 移除 ----
+  const capRemove = target.closest<HTMLButtonElement>('[data-cap-remove]');
+  if (capRemove) {
+    const key = capRemove.dataset.capRemove!;
+    state.capabilities = state.capabilities.filter((k) => k !== key);
+    afterFilterChange();
+    return;
+  }
+  // ---- 跨标签提示：切到另一标签并保留搜索词 / 收藏筛选 ----
+  const jumpOther = target.closest<HTMLButtonElement>('[data-jump-other]');
+  if (jumpOther) {
+    const targetKind: KindFilter = state.kindFilter === 'games' ? 'apps' : 'games';
+    state.kindFilter = targetKind;
+    state.runtimeFilter = 'all';
+    state.categoryId = null;
+    state.categoryByRuntime[state.runtimeFilter] = null;
+    state.familyFilter = 'all';
+    state.capabilities = [];
+    const list = filterEntries(entries, state, { favorites: state.favorites });
+    const first = list[0];
+    if (first) {
+      selectEntry(first.id);
+    } else {
+      afterFilterChange();
+    }
+    return;
+  }
+  // ---- 空状态按钮 ----
+  if (target.closest('[data-reset-apps]')) {
+    state.familyFilter = 'all';
+    state.capabilities = [];
+    state.query = '';
+    searchInput.value = '';
+    afterFilterChange();
+    return;
+  }
+  if (target.closest('[data-clear-filters]')) {
+    if (state.kindFilter === 'games') {
+      state.runtimeFilter = 'all';
+      state.categoryId = null;
+      state.categoryByRuntime.all = null;
+    } else {
+      state.familyFilter = 'all';
+      state.capabilities = [];
+    }
+    state.query = '';
+    if (state.favOnly) {
+      state.favOnly = false;
+      syncFavToggle();
+    }
+    searchInput.value = '';
+    afterFilterChange();
     return;
   }
   const star = target.closest<HTMLButtonElement>('[data-star]');
@@ -2425,7 +3005,7 @@ app.addEventListener('click', (ev) => {
   const card = target.closest<HTMLButtonElement>('[data-entry-id]');
   if (card) {
     const id = card.dataset.entryId!;
-    if (id !== state.selectedId) selectEntry(id);
+    goToEntry(id);
     return;
   }
   const deviceBtn = target.closest<HTMLButtonElement>('[data-device-mode]');
@@ -2438,10 +3018,8 @@ app.addEventListener('click', (ev) => {
 
 favToggle.addEventListener('click', () => {
   state.favOnly = !state.favOnly;
-  favToggle.classList.toggle('is-active', state.favOnly);
-  favToggle.setAttribute('aria-pressed', String(state.favOnly));
-  favToggle.textContent = state.favOnly ? '★ 只看收藏' : '☆ 只看收藏';
-  renderLibrary();
+  syncFavToggle();
+  afterFilterChange();
 });
 
 let searchTimer: number | undefined;
@@ -2456,7 +3034,23 @@ searchInput.addEventListener('input', () => {
     }
     state.query = searchInput.value;
     renderLibrary();
+    syncWorkbenchUrl();
   }, 120);
+});
+
+// 能力筛选面板：勾选只改草稿；点“应用筛选”才写入 state（取消 / Esc / 点外面均不应用）
+capPanel.addEventListener('change', (ev) => {
+  const target = ev.target as HTMLInputElement | null;
+  if (!target || !(target instanceof HTMLInputElement) || !target.dataset.capKey) return;
+  if (target.checked) capDraft.add(target.dataset.capKey);
+  else capDraft.delete(target.dataset.capKey);
+  target.closest('.cap-opt')?.classList.toggle('is-checked', target.checked);
+});
+document.addEventListener('pointerdown', (ev) => {
+  if (!capPanelOpen) return;
+  const t = ev.target as Node | null;
+  if (t && (capPanel.contains(t) || capBtn.contains(t))) return;
+  closeCapPanel(false);
 });
 
 afFilters.addEventListener('change', (ev) => {
@@ -2492,7 +3086,7 @@ window.addEventListener('hashchange', () => {
   if (!m) return;
   const id = decodeURIComponent(m[1]!);
   if (state.mode !== 'workbench') setMode('workbench', { silent: true });
-  if (id !== state.selectedId && entryById.has(id)) selectEntry(id);
+  if (entryById.has(id)) goToEntry(id);
 });
 
 // 预览 iframe 自适应缩放
@@ -2505,20 +3099,16 @@ document.body.dataset.ready = '1';
 document.body.dataset.catalogCount = String(entries.length);
 syncTopControls();
 startI18nObserver();
-renderEngineTabs();
-renderLibrary();
+syncFavToggle();
 renderDeviceToggle();
 renderPipeline();
 // 顶栏「素材工坊」徽标预取：本地 2 MB 目录，进素材工坊即可秒开
 void ensureAssetCatalog();
 
 const assetHashMatch = /^#a=(.+)$/.exec(location.hash);
-const templateHashMatch = /#t=([^&]+)/.exec(location.hash);
-const initialId = (templateHashMatch && entryById.has(decodeURIComponent(templateHashMatch[1]!)) ? decodeURIComponent(templateHashMatch[1]!) : null) ?? persisted.lastId ?? entries[0]!.id;
 if (location.hash === '#assets' || assetHashMatch) {
   setMode('assets', { silent: true });
-  renderLibrary();
-  selectEntry(initialId, { silent: true });
+  selectEntry(initialSelectedId, { silent: true });
   if (assetHashMatch) {
     const assetId = decodeURIComponent(assetHashMatch[1]!);
     void ensureAssetCatalog().then(() => {
@@ -2527,7 +3117,7 @@ if (location.hash === '#assets' || assetHashMatch) {
   }
 } else {
   document.body.dataset.mode = 'workbench';
-  selectEntry(initialId, { silent: true });
+  selectEntry(initialSelectedId, { silent: true });
 }
 
 // 供 e2e / 调试读取（只读快照）
@@ -2537,6 +3127,15 @@ declare global {
       catalogCounts: CatalogFile['counts'];
       snapshot: () => {
         selectedId: string | null;
+        selectedKind: string | null;
+        kind: string;
+        runtimeFilter: string;
+        familyFilter: string;
+        categoryId: string | null;
+        capabilities: string[];
+        visibleCount: number;
+        poolCount: number;
+        capPanel: string | null;
         previewState: string;
         exportState: string | null;
         events: number;
@@ -2559,6 +3158,15 @@ window.__SPECFORGE__ = {
   catalogCounts: catalog.counts,
   snapshot: () => ({
     selectedId: state.selectedId,
+    selectedKind: document.body.dataset.selectedKind ?? null,
+    kind: state.kindFilter,
+    runtimeFilter: state.runtimeFilter,
+    familyFilter: state.familyFilter,
+    categoryId: state.categoryId,
+    capabilities: [...state.capabilities],
+    visibleCount: Number(document.body.dataset.visibleCount || 0),
+    poolCount: Number(document.body.dataset.poolCount || 0),
+    capPanel: document.body.dataset.capPanel ?? null,
     previewState,
     exportState: document.body.dataset.exportState ?? null,
     events: events.length,

@@ -1,0 +1,1030 @@
+{
+  "startedAt": "2027-01-01T09:57:54.360Z",
+  "baseUrl": "http://127.0.0.1:5193/",
+  "apps": {
+    "pomodoro": {
+      "slug": "pomodoro",
+      "preview": {
+        "kind": "apps",
+        "selected": "web:pomodoro",
+        "count": "6 / 6 个应用",
+        "previewState": "ready",
+        "srcdocLen": 16199,
+        "title": "番茄钟",
+        "lang": "zh-CN",
+        "h1": 1,
+        "bodyLen": 143,
+        "overflow": {
+          "iw": 390,
+          "ih": 844,
+          "sw": 390
+        },
+        "credit": "由 SpecForge 造游工坊生成 · 番茄钟 · 自包含、可离线",
+        "remote": false,
+        "badBtn": 0,
+        "badField": 0,
+        "buttons": 3,
+        "fields": 0,
+        "skip": true,
+        "themeSwatches": [
+          "midnight",
+          "paper",
+          "forest"
+        ],
+        "hasMarker": true
+      },
+      "interaction": {
+        "time0": "25:00",
+        "time1": "24:59",
+        "labelRunning": "暂停",
+        "ariaRunning": "暂停计时",
+        "labelPaused": "开始",
+        "phase": "short",
+        "timeSkip": "05:00",
+        "pill": "短休息",
+        "timeReset": "05:00"
+      },
+      "theme": {
+        "bg": "#f5f0e6",
+        "active": "paper",
+        "seq": 2
+      },
+      "exports": {
+        "single": {
+          "file": "sf-pomodoro-7f378c.html",
+          "bytes": 16628,
+          "reported": 16628
+        },
+        "pwa": {
+          "file": "sf-pomodoro-7f378c-pwa.zip",
+          "bytes": 47498,
+          "reported": 47498,
+          "entries": 7
+        },
+        "static": {
+          "file": "sf-pomodoro-7f378c-static.zip",
+          "bytes": 45991,
+          "reported": 45991,
+          "entries": 6
+        }
+      },
+      "english": {
+        "iframeLang": "en",
+        "iframeTitle": "Pomodoro Timer",
+        "cjkIframe": [],
+        "cjkStage": [],
+        "cjkInspector": [],
+        "cjkLibrary": [],
+        "stageTitle": "Pomodoro TimerWEBTools",
+        "count": "6 / 6 apps",
+        "wireTitle": "Pomodoro Timer",
+        "wireCredit": "Built with SpecForge · Pomodoro Timer · self-contained & offline-ready"
+      },
+      "viewports": {
+        "390": {
+          "iw": 390,
+          "ih": 844,
+          "sw": 390,
+          "sh": 844,
+          "title": "番茄钟",
+          "textLen": 147,
+          "h1": "番茄钟",
+          "crash": ""
+        },
+        "768": {
+          "iw": 768,
+          "ih": 1024,
+          "sw": 768,
+          "sh": 1024,
+          "title": "番茄钟",
+          "textLen": 147,
+          "h1": "番茄钟",
+          "crash": ""
+        },
+        "1440": {
+          "iw": 1440,
+          "ih": 900,
+          "sw": 1440,
+          "sh": 900,
+          "title": "番茄钟",
+          "textLen": 147,
+          "h1": "番茄钟",
+          "crash": ""
+        }
+      },
+      "errors": {
+        "exceptions": [],
+        "consoleErrors": []
+      }
+    },
+    "unit-converter": {
+      "slug": "unit-converter",
+      "preview": {
+        "kind": "apps",
+        "selected": "web:unit-converter",
+        "count": "6 / 6 个应用",
+        "previewState": "ready",
+        "srcdocLen": 20086,
+        "title": "单位换算",
+        "lang": "zh-CN",
+        "h1": 1,
+        "bodyLen": 309,
+        "overflow": {
+          "iw": 390,
+          "ih": 844,
+          "sw": 390
+        },
+        "credit": "由 SpecForge 造游工坊生成 · 单位换算 · 自包含、可离线",
+        "remote": false,
+        "badBtn": 0,
+        "badField": 0,
+        "buttons": 13,
+        "fields": 3,
+        "skip": true,
+        "themeSwatches": [
+          "midnight",
+          "paper",
+          "forest"
+        ],
+        "hasMarker": true
+      },
+      "interaction": {
+        "initUnit": "km",
+        "res1": "212",
+        "unit1": "°F",
+        "formula1": "换算公式: °F = °C × 9/5 + 32",
+        "from0": "c",
+        "to0": "f",
+        "from1": "f",
+        "to1": "c",
+        "res2": "37.7778",
+        "unit2": "°C",
+        "errHidden": false,
+        "resBad": "—",
+        "toastCopy": "复制失败，请手动选择结果",
+        "toastShare": "分享链接复制失败",
+        "hash": ""
+      },
+      "theme": {
+        "bg": "#f5f0e6",
+        "active": "paper",
+        "seq": 2
+      },
+      "exports": {
+        "single": {
+          "file": "sf-unit-converter-0e794f.html",
+          "bytes": 20762,
+          "reported": 20762
+        },
+        "pwa": {
+          "file": "sf-unit-converter-0e794f-pwa.zip",
+          "bytes": 45243,
+          "reported": 45243,
+          "entries": 7
+        },
+        "static": {
+          "file": "sf-unit-converter-0e794f-static.zip",
+          "bytes": 43730,
+          "reported": 43730,
+          "entries": 6
+        }
+      },
+      "english": {
+        "iframeLang": "en",
+        "iframeTitle": "Unit Converter",
+        "cjkIframe": [],
+        "cjkStage": [],
+        "cjkInspector": [],
+        "cjkLibrary": [],
+        "stageTitle": "Unit ConverterWEBTools",
+        "count": "6 / 6 apps",
+        "wireTitle": "Unit Converter",
+        "wireCredit": "Built with SpecForge · Unit Converter · self-contained & offline-ready"
+      },
+      "viewports": {
+        "390": {
+          "iw": 390,
+          "ih": 844,
+          "sw": 390,
+          "sh": 844,
+          "title": "单位换算",
+          "textLen": 313,
+          "h1": "单位换算",
+          "crash": ""
+        },
+        "768": {
+          "iw": 768,
+          "ih": 1024,
+          "sw": 768,
+          "sh": 1024,
+          "title": "单位换算",
+          "textLen": 313,
+          "h1": "单位换算",
+          "crash": ""
+        },
+        "1440": {
+          "iw": 1440,
+          "ih": 900,
+          "sw": 1440,
+          "sh": 900,
+          "title": "单位换算",
+          "textLen": 313,
+          "h1": "单位换算",
+          "crash": ""
+        }
+      },
+      "errors": {
+        "exceptions": [],
+        "consoleErrors": []
+      }
+    },
+    "flashcards": {
+      "slug": "flashcards",
+      "preview": {
+        "kind": "apps",
+        "selected": "web:flashcards",
+        "count": "6 / 6 个应用",
+        "previewState": "ready",
+        "srcdocLen": 19005,
+        "title": "闪卡记忆",
+        "lang": "zh-CN",
+        "h1": 1,
+        "bodyLen": 206,
+        "overflow": {
+          "iw": 390,
+          "ih": 844,
+          "sw": 390
+        },
+        "credit": "由 SpecForge 造游工坊生成 · 闪卡记忆 · 自包含、可离线",
+        "remote": false,
+        "badBtn": 0,
+        "badField": 0,
+        "buttons": 8,
+        "fields": 0,
+        "skip": true,
+        "themeSwatches": [
+          "midnight",
+          "paper",
+          "forest"
+        ],
+        "hasMarker": true
+      },
+      "interaction": {
+        "front0": "是什么让 PWA 成为渐进式 Web 应用？",
+        "pressed0": "false",
+        "pressed1": "true",
+        "backText": "可安装、可离线、具备应用体验，同时保留 Web 的本质。",
+        "mastery1": "1 / 12",
+        "front1": "HTTP GET 请求做什么？",
+        "note1": "2 / 12",
+        "frontBack": "是什么让 PWA 成为渐进式 Web 应用？",
+        "noteShuffle": "1 / 12",
+        "masteryReset": "0 / 12",
+        "dailyReset": "0 / 10"
+      },
+      "csv": {
+        "bytes": 1221,
+        "lines": 13,
+        "header": "id,front,back,mastered",
+        "note": "卡组已导出为 CSV"
+      },
+      "theme": {
+        "bg": "#f5f0e6",
+        "active": "paper",
+        "seq": 2
+      },
+      "exports": {
+        "single": {
+          "file": "sf-flashcards-9fc56b.html",
+          "bytes": 20673,
+          "reported": 20673
+        },
+        "pwa": {
+          "file": "sf-flashcards-9fc56b-pwa.zip",
+          "bytes": 51045,
+          "reported": 51045,
+          "entries": 7
+        },
+        "static": {
+          "file": "sf-flashcards-9fc56b-static.zip",
+          "bytes": 49536,
+          "reported": 49536,
+          "entries": 6
+        }
+      },
+      "english": {
+        "iframeLang": "en",
+        "iframeTitle": "Flashcards",
+        "cjkIframe": [],
+        "cjkStage": [],
+        "cjkInspector": [],
+        "cjkLibrary": [],
+        "stageTitle": "FlashcardsWEBLearning",
+        "count": "6 / 6 apps",
+        "wireTitle": "Flashcards",
+        "wireCredit": "Built with SpecForge · Flashcards · self-contained & offline-ready"
+      },
+      "viewports": {
+        "390": {
+          "iw": 390,
+          "ih": 844,
+          "sw": 390,
+          "sh": 844,
+          "title": "闪卡记忆",
+          "textLen": 181,
+          "h1": "闪卡记忆",
+          "crash": ""
+        },
+        "768": {
+          "iw": 768,
+          "ih": 1024,
+          "sw": 768,
+          "sh": 1024,
+          "title": "闪卡记忆",
+          "textLen": 191,
+          "h1": "闪卡记忆",
+          "crash": ""
+        },
+        "1440": {
+          "iw": 1440,
+          "ih": 900,
+          "sw": 1440,
+          "sh": 900,
+          "title": "闪卡记忆",
+          "textLen": 211,
+          "h1": "闪卡记忆",
+          "crash": ""
+        }
+      },
+      "errors": {
+        "exceptions": [],
+        "consoleErrors": []
+      }
+    },
+    "event-landing": {
+      "slug": "event-landing",
+      "preview": {
+        "kind": "apps",
+        "selected": "web:event-landing",
+        "count": "6 / 6 个应用",
+        "previewState": "ready",
+        "srcdocLen": 20154,
+        "title": "活动落地页",
+        "lang": "zh-CN",
+        "h1": 1,
+        "bodyLen": 309,
+        "overflow": {
+          "iw": 390,
+          "ih": 844,
+          "sw": 390
+        },
+        "credit": "由 SpecForge 造游工坊生成 · 活动落地页 · 自包含、可离线",
+        "remote": false,
+        "badBtn": 0,
+        "badField": 0,
+        "buttons": 6,
+        "fields": 0,
+        "skip": true,
+        "themeSwatches": [
+          "midnight",
+          "paper",
+          "forest"
+        ],
+        "hasMarker": true
+      },
+      "interaction": {
+        "cdD": "168",
+        "cdGridHidden": false,
+        "ctaText": "Reserve a seat →",
+        "openAfterCta": true,
+        "dialogTitle": "分享这场活动",
+        "openAfterClose": false,
+        "agendaItems": 3
+      },
+      "theme": {
+        "bg": "#f5f0e6",
+        "active": "paper",
+        "seq": 2
+      },
+      "exports": {
+        "single": {
+          "file": "sf-event-landing-3be8c2.html",
+          "bytes": 21153,
+          "reported": 21153
+        },
+        "pwa": {
+          "file": "sf-event-landing-3be8c2-pwa.zip",
+          "bytes": 52735,
+          "reported": 52735,
+          "entries": 7
+        },
+        "static": {
+          "file": "sf-event-landing-3be8c2-static.zip",
+          "bytes": 51223,
+          "reported": 51223,
+          "entries": 6
+        }
+      },
+      "english": {
+        "iframeLang": "en",
+        "iframeTitle": "Event Landing Page",
+        "cjkIframe": [],
+        "cjkStage": [],
+        "cjkInspector": [],
+        "cjkLibrary": [],
+        "stageTitle": "Event Landing PageWEBEvents & Marketing",
+        "count": "6 / 6 apps",
+        "wireTitle": "Event Landing Page",
+        "wireCredit": "Built with SpecForge · Event Landing Page · self-contained & offline-ready"
+      },
+      "viewports": {
+        "390": {
+          "iw": 390,
+          "ih": 844,
+          "sw": 390,
+          "sh": 920,
+          "title": "活动落地页",
+          "textLen": 318,
+          "h1": "活动落地页",
+          "crash": ""
+        },
+        "768": {
+          "iw": 768,
+          "ih": 1024,
+          "sw": 768,
+          "sh": 1024,
+          "title": "活动落地页",
+          "textLen": 333,
+          "h1": "活动落地页",
+          "crash": ""
+        },
+        "1440": {
+          "iw": 1440,
+          "ih": 900,
+          "sw": 1440,
+          "sh": 912,
+          "title": "活动落地页",
+          "textLen": 333,
+          "h1": "活动落地页",
+          "crash": ""
+        }
+      },
+      "errors": {
+        "exceptions": [],
+        "consoleErrors": []
+      }
+    },
+    "white-noise": {
+      "slug": "white-noise",
+      "preview": {
+        "kind": "apps",
+        "selected": "web:white-noise",
+        "count": "6 / 6 个应用",
+        "previewState": "ready",
+        "srcdocLen": 22248,
+        "title": "白噪音机",
+        "lang": "zh-CN",
+        "h1": 1,
+        "bodyLen": 218,
+        "overflow": {
+          "iw": 390,
+          "ih": 844,
+          "sw": 390
+        },
+        "credit": "由 SpecForge 造游工坊生成 · 白噪音机 · 自包含、可离线",
+        "remote": false,
+        "badBtn": 0,
+        "badField": 0,
+        "buttons": 9,
+        "fields": 1,
+        "skip": true,
+        "themeSwatches": [
+          "midnight",
+          "paper",
+          "forest"
+        ],
+        "hasMarker": true
+      },
+      "interaction": {
+        "sound0": "雨声",
+        "playing": true,
+        "labelWhilePlaying": "暂停",
+        "statusPlaying": "播放中",
+        "timerText": "30:00",
+        "otherSound": "ocean",
+        "sound1": "海浪",
+        "pressedNew": "true",
+        "layerChosen": "rain",
+        "heroMix": "混音: 海浪 + 雨声",
+        "otherVol": "low",
+        "pressedVol": "true",
+        "stopped": true
+      },
+      "theme": {
+        "bg": "#f5f0e6",
+        "active": "paper",
+        "seq": 2
+      },
+      "exports": {
+        "single": {
+          "file": "sf-white-noise-563659.html",
+          "bytes": 22909,
+          "reported": 22909
+        },
+        "pwa": {
+          "file": "sf-white-noise-563659-pwa.zip",
+          "bytes": 44810,
+          "reported": 44810,
+          "entries": 7
+        },
+        "static": {
+          "file": "sf-white-noise-563659-static.zip",
+          "bytes": 43300,
+          "reported": 43300,
+          "entries": 6
+        }
+      },
+      "english": {
+        "iframeLang": "en",
+        "iframeTitle": "White Noise Mixer",
+        "cjkIframe": [],
+        "cjkStage": [],
+        "cjkInspector": [],
+        "cjkLibrary": [],
+        "stageTitle": "White Noise MixerWEBCreative & Life",
+        "count": "6 / 6 apps",
+        "wireTitle": "White Noise Mixer",
+        "wireCredit": "Built with SpecForge · White Noise Mixer · self-contained & offline-ready"
+      },
+      "viewports": {
+        "390": {
+          "iw": 390,
+          "ih": 844,
+          "sw": 390,
+          "sh": 844,
+          "title": "白噪音机",
+          "textLen": 226,
+          "h1": "白噪音机",
+          "crash": ""
+        },
+        "768": {
+          "iw": 768,
+          "ih": 1024,
+          "sw": 768,
+          "sh": 1024,
+          "title": "白噪音机",
+          "textLen": 226,
+          "h1": "白噪音机",
+          "crash": ""
+        },
+        "1440": {
+          "iw": 1440,
+          "ih": 900,
+          "sw": 1440,
+          "sh": 900,
+          "title": "白噪音机",
+          "textLen": 226,
+          "h1": "白噪音机",
+          "crash": ""
+        }
+      },
+      "errors": {
+        "exceptions": [],
+        "consoleErrors": []
+      }
+    },
+    "cover-studio": {
+      "slug": "cover-studio",
+      "preview": {
+        "kind": "apps",
+        "selected": "web:cover-studio",
+        "count": "6 / 6 个应用",
+        "previewState": "ready",
+        "srcdocLen": 12772,
+        "title": "封面排版器",
+        "lang": "zh-CN",
+        "h1": 1,
+        "bodyLen": 234,
+        "overflow": {
+          "iw": 390,
+          "ih": 844,
+          "sw": 390
+        },
+        "credit": "由 SpecForge 造游工坊生成 · 封面排版器 · 自包含、可离线",
+        "remote": false,
+        "badBtn": 0,
+        "badField": 0,
+        "buttons": 2,
+        "fields": 0,
+        "skip": true,
+        "themeSwatches": [
+          "midnight",
+          "paper",
+          "forest"
+        ],
+        "hasMarker": true
+      },
+      "interaction": {
+        "ratio": "4:5",
+        "viewBox": "0 0 1080 1350",
+        "svgText": "SPECFORGE PRESENTS 封面排版器 输入标题与副标题，生成可下载的封面 图 SPECFORGE · COVER STUDIO 4:5 · 1080×1350",
+        "hasKicker": true,
+        "w": "1080",
+        "h": "1350"
+      },
+      "theme": {
+        "bg": "#f5f0e6",
+        "active": "paper",
+        "seq": 2
+      },
+      "exports": {
+        "single": {
+          "file": "sf-cover-studio-faac51.html",
+          "bytes": 13201,
+          "reported": 13201
+        },
+        "pwa": {
+          "file": "sf-cover-studio-faac51-pwa.zip",
+          "bytes": 42567,
+          "reported": 42567,
+          "entries": 7
+        },
+        "static": {
+          "file": "sf-cover-studio-faac51-static.zip",
+          "bytes": 41056,
+          "reported": 41056,
+          "entries": 6
+        }
+      },
+      "english": {
+        "iframeLang": "en",
+        "iframeTitle": "Cover Studio",
+        "cjkIframe": [],
+        "cjkStage": [],
+        "cjkInspector": [],
+        "cjkLibrary": [],
+        "stageTitle": "Cover StudioWEBGenerators",
+        "count": "6 / 6 apps",
+        "wireTitle": "Cover Studio",
+        "wireCredit": "Built with SpecForge · Cover Studio · self-contained & offline-ready"
+      },
+      "viewports": {
+        "390": {
+          "iw": 390,
+          "ih": 844,
+          "sw": 390,
+          "sh": 844,
+          "title": "封面排版器",
+          "textLen": 238,
+          "h1": "封面排版器",
+          "crash": ""
+        },
+        "768": {
+          "iw": 768,
+          "ih": 1024,
+          "sw": 768,
+          "sh": 1024,
+          "title": "封面排版器",
+          "textLen": 238,
+          "h1": "封面排版器",
+          "crash": ""
+        },
+        "1440": {
+          "iw": 1440,
+          "ih": 900,
+          "sw": 1440,
+          "sh": 900,
+          "title": "封面排版器",
+          "textLen": 238,
+          "h1": "封面排版器",
+          "crash": ""
+        }
+      },
+      "errors": {
+        "exceptions": [],
+        "consoleErrors": []
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "pomodoro 预览：应用标签选中、srcdoc 15.8KB、同源渲染、无横向溢出、零远程引用、无障碍基本项、3 主题可选、含署名",
+      "ok": true,
+      "detail": "lang=zh-CN title=番茄钟 h1=1 btns=3 fields=0 iw=390 sw=390 themes=midnight/paper/forest skip=true"
+    },
+    {
+      "name": "番茄钟交互：初始 25:00 → 开始后倒计时减少且按钮变“暂停” → 暂停恢复“开始” → 跳过到短休息 05:00 → 重置归零当前阶段",
+      "ok": true,
+      "detail": "{\"time0\":\"25:00\",\"time1\":\"24:59\",\"labelRunning\":\"暂停\",\"ariaRunning\":\"暂停计时\",\"labelPaused\":\"开始\",\"phase\":\"short\",\"timeSkip\":\"05:00\",\"pill\":\"短休息\",\"timeReset\":\"05:00\"}"
+    },
+    {
+      "name": "pomodoro 切换主题 paper：预览重渲染，--bg 变为纸感浅色且皮肤选中 paper",
+      "ok": true,
+      "detail": "{\"bg\":\"#f5f0e6\",\"active\":\"paper\",\"seq\":2}"
+    },
+    {
+      "name": "pomodoro 单文件 HTML 导出：下载落盘、字节与回执一致、与预览同源、含应用名称与署名、无外部脚本/样式引用、≤300KB",
+      "ok": true,
+      "detail": "sf-pomodoro-7f378c.html 16.2KB"
+    },
+    {
+      "name": "pomodoro PWA 套件 ZIP：index/manifest/sw/192+512 图标/README/ATTRIBUTION 齐全；manifest standalone + 相对 start_url；index 注册本地 sw.js；SW 预缓存；图标为合法 PNG；README/ATTRIBUTION 含 MIT + CC0-1.0",
+      "ok": true,
+      "detail": "sf-pomodoro-7f378c-pwa.zip 46.4KB · 7 文件 · manifest=\"番茄钟\" theme=#c4561f"
+    },
+    {
+      "name": "pomodoro 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
+      "ok": true,
+      "detail": "sf-pomodoro-7f378c-static.zip 44.9KB · 6 文件"
+    },
+    {
+      "name": "pomodoro 英文模式（?lang=en）：应用 html lang=en、标题/署名英文，应用内 / 舞台 / 配置面板 / 模板列表 0 中文残留",
+      "ok": true,
+      "detail": "iframe=\"Pomodoro Timer\" h1=\"Pomodoro Timer\" stage=\"Pomodoro TimerWEBTools\" cjk={\"iframe\":[],\"stage\":[],\"insp\":[],\"lib\":[]}"
+    },
+    {
+      "name": "pomodoro 导出单文件离线 file:// 三视口（390×844 / 768×1024 / 1440×900）：无横向溢出、标题与正文渲染、无崩溃文案、0 异常",
+      "ok": true,
+      "detail": "{\"390\":{\"iw\":390,\"ih\":844,\"sw\":390,\"sh\":844,\"title\":\"番茄钟\",\"textLen\":147,\"h1\":\"番茄钟\",\"crash\":\"\"},\"768\":{\"iw\":768,\"ih\":1024,\"sw\":768,\"sh\":1024,\"title\":\"番茄钟\",\"textLen\":147,\"h1\":\"番茄钟\",\"crash\":\"\"},\"1440\":{\"iw\":1440,\"ih\":900,\"sw\":1440,\"sh\":900,\"title\":\"番茄钟\",\"textLen\":147,\"h1\":\"番茄钟\",\"crash\":\"\"}} ex=0 ce=0"
+    },
+    {
+      "name": "pomodoro 全程 0 未捕获异常 / 0 控制台错误",
+      "ok": true,
+      "detail": "ex=0 ce=0"
+    },
+    {
+      "name": "unit-converter 预览：应用标签选中、srcdoc 19.6KB、同源渲染、无横向溢出、零远程引用、无障碍基本项、3 主题可选、含署名",
+      "ok": true,
+      "detail": "lang=zh-CN title=单位换算 h1=1 btns=13 fields=3 iw=390 sw=390 themes=midnight/paper/forest skip=true"
+    },
+    {
+      "name": "单位换算交互：切温度 → 100°C = 212°F 并显示公式 → 交换为 °F→°C ≈ 37.78 → 非法输入报错并显示 — → 复制/分享按钮均给出明确提示（无剪贴板权限时降级为手动复制提示，不静默失败）",
+      "ok": true,
+      "detail": "{\"initUnit\":\"km\",\"res1\":\"212\",\"unit1\":\"°F\",\"formula1\":\"换算公式: °F = °C × 9/5 + 32\",\"from0\":\"c\",\"to0\":\"f\",\"from1\":\"f\",\"to1\":\"c\",\"res2\":\"37.7778\",\"unit2\":\"°C\",\"errHidden\":false,\"resBad\":\"—\",\"toastCopy\":\"复制失败，请手动选择结果\",\"toastShare\":\"分享链接复制失败\",\"hash\":\"\"}"
+    },
+    {
+      "name": "unit-converter 切换主题 paper：预览重渲染，--bg 变为纸感浅色且皮肤选中 paper",
+      "ok": true,
+      "detail": "{\"bg\":\"#f5f0e6\",\"active\":\"paper\",\"seq\":2}"
+    },
+    {
+      "name": "unit-converter 单文件 HTML 导出：下载落盘、字节与回执一致、与预览同源、含应用名称与署名、无外部脚本/样式引用、≤300KB",
+      "ok": true,
+      "detail": "sf-unit-converter-0e794f.html 20.3KB"
+    },
+    {
+      "name": "unit-converter PWA 套件 ZIP：index/manifest/sw/192+512 图标/README/ATTRIBUTION 齐全；manifest standalone + 相对 start_url；index 注册本地 sw.js；SW 预缓存；图标为合法 PNG；README/ATTRIBUTION 含 MIT + CC0-1.0",
+      "ok": true,
+      "detail": "sf-unit-converter-0e794f-pwa.zip 44.2KB · 7 文件 · manifest=\"单位换算\" theme=#c4561f"
+    },
+    {
+      "name": "unit-converter 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
+      "ok": true,
+      "detail": "sf-unit-converter-0e794f-static.zip 42.7KB · 6 文件"
+    },
+    {
+      "name": "unit-converter 英文模式（?lang=en）：应用 html lang=en、标题/署名英文，应用内 / 舞台 / 配置面板 / 模板列表 0 中文残留",
+      "ok": true,
+      "detail": "iframe=\"Unit Converter\" h1=\"Unit Converter\" stage=\"Unit ConverterWEBTools\" cjk={\"iframe\":[],\"stage\":[],\"insp\":[],\"lib\":[]}"
+    },
+    {
+      "name": "unit-converter 导出单文件离线 file:// 三视口（390×844 / 768×1024 / 1440×900）：无横向溢出、标题与正文渲染、无崩溃文案、0 异常",
+      "ok": true,
+      "detail": "{\"390\":{\"iw\":390,\"ih\":844,\"sw\":390,\"sh\":844,\"title\":\"单位换算\",\"textLen\":313,\"h1\":\"单位换算\",\"crash\":\"\"},\"768\":{\"iw\":768,\"ih\":1024,\"sw\":768,\"sh\":1024,\"title\":\"单位换算\",\"textLen\":313,\"h1\":\"单位换算\",\"crash\":\"\"},\"1440\":{\"iw\":1440,\"ih\":900,\"sw\":1440,\"sh\":900,\"title\":\"单位换算\",\"textLen\":313,\"h1\":\"单位换算\",\"crash\":\"\"}} ex=0 ce=0"
+    },
+    {
+      "name": "unit-converter 全程 0 未捕获异常 / 0 控制台错误",
+      "ok": true,
+      "detail": "ex=0 ce=0"
+    },
+    {
+      "name": "flashcards 预览：应用标签选中、srcdoc 18.6KB、同源渲染、无横向溢出、零远程引用、无障碍基本项、3 主题可选、含署名",
+      "ok": true,
+      "detail": "lang=zh-CN title=闪卡记忆 h1=1 btns=8 fields=0 iw=390 sw=390 themes=midnight/paper/forest skip=true"
+    },
+    {
+      "name": "闪卡记忆交互：翻面 aria-pressed=true → 标记认识掌握度 1/12 且自动进入下一张 → 上一张返回 → 洗牌 → 重置归零 0/12 与今日 0/10",
+      "ok": true,
+      "detail": "{\"front0\":\"是什么让 PWA 成为渐进式 Web 应用？\",\"pressed0\":\"false\",\"pressed1\":\"true\",\"backText\":\"可安装、可离线、具备应用体验，同时保留 Web 的本质。\",\"mastery1\":\"1 / 12\",\"front1\":\"HTTP GET 请求做什么？\",\"note1\":\"2 / 12\",\"frontBack\":\"是什么让 PWA 成为渐进式 Web 应用？\",\"noteShuffle\":\"1 / 12\",\"masteryReset\":\"0 / 12\",\"dailyReset\":\"0 / 10\"}"
+    },
+    {
+      "name": "闪卡记忆 CSV 导出：真实下载 13 行（表头 + 12 张卡）、UTF-8 BOM、含 mastered 列、提示“卡组已导出为 CSV”",
+      "ok": true,
+      "detail": "13 行 · 卡组已导出为 CSV"
+    },
+    {
+      "name": "flashcards 切换主题 paper：预览重渲染，--bg 变为纸感浅色且皮肤选中 paper",
+      "ok": true,
+      "detail": "{\"bg\":\"#f5f0e6\",\"active\":\"paper\",\"seq\":2}"
+    },
+    {
+      "name": "flashcards 单文件 HTML 导出：下载落盘、字节与回执一致、与预览同源、含应用名称与署名、无外部脚本/样式引用、≤300KB",
+      "ok": true,
+      "detail": "sf-flashcards-9fc56b.html 20.2KB"
+    },
+    {
+      "name": "flashcards PWA 套件 ZIP：index/manifest/sw/192+512 图标/README/ATTRIBUTION 齐全；manifest standalone + 相对 start_url；index 注册本地 sw.js；SW 预缓存；图标为合法 PNG；README/ATTRIBUTION 含 MIT + CC0-1.0",
+      "ok": true,
+      "detail": "sf-flashcards-9fc56b-pwa.zip 49.8KB · 7 文件 · manifest=\"闪卡记忆\" theme=#c4561f"
+    },
+    {
+      "name": "flashcards 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
+      "ok": true,
+      "detail": "sf-flashcards-9fc56b-static.zip 48.4KB · 6 文件"
+    },
+    {
+      "name": "flashcards 英文模式（?lang=en）：应用 html lang=en、标题/署名英文，应用内 / 舞台 / 配置面板 / 模板列表 0 中文残留",
+      "ok": true,
+      "detail": "iframe=\"Flashcards\" h1=\"Flashcards\" stage=\"FlashcardsWEBLearning\" cjk={\"iframe\":[],\"stage\":[],\"insp\":[],\"lib\":[]}"
+    },
+    {
+      "name": "flashcards 导出单文件离线 file:// 三视口（390×844 / 768×1024 / 1440×900）：无横向溢出、标题与正文渲染、无崩溃文案、0 异常",
+      "ok": true,
+      "detail": "{\"390\":{\"iw\":390,\"ih\":844,\"sw\":390,\"sh\":844,\"title\":\"闪卡记忆\",\"textLen\":181,\"h1\":\"闪卡记忆\",\"crash\":\"\"},\"768\":{\"iw\":768,\"ih\":1024,\"sw\":768,\"sh\":1024,\"title\":\"闪卡记忆\",\"textLen\":191,\"h1\":\"闪卡记忆\",\"crash\":\"\"},\"1440\":{\"iw\":1440,\"ih\":900,\"sw\":1440,\"sh\":900,\"title\":\"闪卡记忆\",\"textLen\":211,\"h1\":\"闪卡记忆\",\"crash\":\"\"}} ex=0 ce=0"
+    },
+    {
+      "name": "flashcards 全程 0 未捕获异常 / 0 控制台错误",
+      "ok": true,
+      "detail": "ex=0 ce=0"
+    },
+    {
+      "name": "event-landing 预览：应用标签选中、srcdoc 19.7KB、同源渲染、无横向溢出、零远程引用、无障碍基本项、3 主题可选、含署名",
+      "ok": true,
+      "detail": "lang=zh-CN title=活动落地页 h1=1 btns=6 fields=0 iw=390 sw=390 themes=midnight/paper/forest skip=true"
+    },
+    {
+      "name": "活动落地页交互：倒计时数字正常显示 → 点击 CTA 打开报名弹窗（含标题）→ 关闭按钮收起 → 议程 ≥ 3 条",
+      "ok": true,
+      "detail": "{\"cdD\":\"168\",\"cdGridHidden\":false,\"ctaText\":\"Reserve a seat →\",\"openAfterCta\":true,\"dialogTitle\":\"分享这场活动\",\"openAfterClose\":false,\"agendaItems\":3}"
+    },
+    {
+      "name": "活动落地页 ICS 日历下载：含 VCALENDAR / VEVENT / DTSTART:20270618T193000 / 场地",
+      "ok": true,
+      "detail": "368B"
+    },
+    {
+      "name": "活动落地页海报 PNG 下载：真实 Canvas 导出、PNG 签名正确、体积 > 10KB",
+      "ok": true,
+      "detail": "1499.7KB"
+    },
+    {
+      "name": "event-landing 切换主题 paper：预览重渲染，--bg 变为纸感浅色且皮肤选中 paper",
+      "ok": true,
+      "detail": "{\"bg\":\"#f5f0e6\",\"active\":\"paper\",\"seq\":2}"
+    },
+    {
+      "name": "event-landing 单文件 HTML 导出：下载落盘、字节与回执一致、与预览同源、含应用名称与署名、无外部脚本/样式引用、≤300KB",
+      "ok": true,
+      "detail": "sf-event-landing-3be8c2.html 20.7KB"
+    },
+    {
+      "name": "event-landing PWA 套件 ZIP：index/manifest/sw/192+512 图标/README/ATTRIBUTION 齐全；manifest standalone + 相对 start_url；index 注册本地 sw.js；SW 预缓存；图标为合法 PNG；README/ATTRIBUTION 含 MIT + CC0-1.0",
+      "ok": true,
+      "detail": "sf-event-landing-3be8c2-pwa.zip 51.5KB · 7 文件 · manifest=\"活动落地页\" theme=#c4561f"
+    },
+    {
+      "name": "event-landing 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
+      "ok": true,
+      "detail": "sf-event-landing-3be8c2-static.zip 50.0KB · 6 文件"
+    },
+    {
+      "name": "event-landing 英文模式（?lang=en）：应用 html lang=en、标题/署名英文，应用内 / 舞台 / 配置面板 / 模板列表 0 中文残留",
+      "ok": true,
+      "detail": "iframe=\"Event Landing Page\" h1=\"Event Landing Page\" stage=\"Event Landing PageWEBEvents & Marketing\" cjk={\"iframe\":[],\"stage\":[],\"insp\":[],\"lib\":[]}"
+    },
+    {
+      "name": "event-landing 导出单文件离线 file:// 三视口（390×844 / 768×1024 / 1440×900）：无横向溢出、标题与正文渲染、无崩溃文案、0 异常",
+      "ok": true,
+      "detail": "{\"390\":{\"iw\":390,\"ih\":844,\"sw\":390,\"sh\":920,\"title\":\"活动落地页\",\"textLen\":318,\"h1\":\"活动落地页\",\"crash\":\"\"},\"768\":{\"iw\":768,\"ih\":1024,\"sw\":768,\"sh\":1024,\"title\":\"活动落地页\",\"textLen\":333,\"h1\":\"活动落地页\",\"crash\":\"\"},\"1440\":{\"iw\":1440,\"ih\":900,\"sw\":1440,\"sh\":912,\"title\":\"活动落地页\",\"textLen\":333,\"h1\":\"活动落地页\",\"crash\":\"\"}} ex=0 ce=0"
+    },
+    {
+      "name": "event-landing 全程 0 未捕获异常 / 0 控制台错误",
+      "ok": true,
+      "detail": "ex=0 ce=0"
+    },
+    {
+      "name": "white-noise 预览：应用标签选中、srcdoc 21.7KB、同源渲染、无横向溢出、零远程引用、无障碍基本项、3 主题可选、含署名",
+      "ok": true,
+      "detail": "lang=zh-CN title=白噪音机 h1=1 btns=9 fields=1 iw=390 sw=390 themes=midnight/paper/forest skip=true"
+    },
+    {
+      "name": "白噪音机交互：播放后进入播放态（按钮变暂停 / 状态“播放中” / 计时显示）→ 切换声源生效 → 叠加图层显示混音 → 切换音量档位 → 再点停止",
+      "ok": true,
+      "detail": "{\"sound0\":\"雨声\",\"playing\":true,\"labelWhilePlaying\":\"暂停\",\"statusPlaying\":\"播放中\",\"timerText\":\"30:00\",\"otherSound\":\"ocean\",\"sound1\":\"海浪\",\"pressedNew\":\"true\",\"layerChosen\":\"rain\",\"heroMix\":\"混音: 海浪 + 雨声\",\"otherVol\":\"low\",\"pressedVol\":\"true\",\"stopped\":true}"
+    },
+    {
+      "name": "white-noise 切换主题 paper：预览重渲染，--bg 变为纸感浅色且皮肤选中 paper",
+      "ok": true,
+      "detail": "{\"bg\":\"#f5f0e6\",\"active\":\"paper\",\"seq\":2}"
+    },
+    {
+      "name": "white-noise 单文件 HTML 导出：下载落盘、字节与回执一致、与预览同源、含应用名称与署名、无外部脚本/样式引用、≤300KB",
+      "ok": true,
+      "detail": "sf-white-noise-563659.html 22.4KB"
+    },
+    {
+      "name": "white-noise PWA 套件 ZIP：index/manifest/sw/192+512 图标/README/ATTRIBUTION 齐全；manifest standalone + 相对 start_url；index 注册本地 sw.js；SW 预缓存；图标为合法 PNG；README/ATTRIBUTION 含 MIT + CC0-1.0",
+      "ok": true,
+      "detail": "sf-white-noise-563659-pwa.zip 43.8KB · 7 文件 · manifest=\"白噪音机\" theme=#c4561f"
+    },
+    {
+      "name": "white-noise 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
+      "ok": true,
+      "detail": "sf-white-noise-563659-static.zip 42.3KB · 6 文件"
+    },
+    {
+      "name": "white-noise 英文模式（?lang=en）：应用 html lang=en、标题/署名英文，应用内 / 舞台 / 配置面板 / 模板列表 0 中文残留",
+      "ok": true,
+      "detail": "iframe=\"White Noise Mixer\" h1=\"White Noise Mixer\" stage=\"White Noise MixerWEBCreative & Life\" cjk={\"iframe\":[],\"stage\":[],\"insp\":[],\"lib\":[]}"
+    },
+    {
+      "name": "white-noise 导出单文件离线 file:// 三视口（390×844 / 768×1024 / 1440×900）：无横向溢出、标题与正文渲染、无崩溃文案、0 异常",
+      "ok": true,
+      "detail": "{\"390\":{\"iw\":390,\"ih\":844,\"sw\":390,\"sh\":844,\"title\":\"白噪音机\",\"textLen\":226,\"h1\":\"白噪音机\",\"crash\":\"\"},\"768\":{\"iw\":768,\"ih\":1024,\"sw\":768,\"sh\":1024,\"title\":\"白噪音机\",\"textLen\":226,\"h1\":\"白噪音机\",\"crash\":\"\"},\"1440\":{\"iw\":1440,\"ih\":900,\"sw\":1440,\"sh\":900,\"title\":\"白噪音机\",\"textLen\":226,\"h1\":\"白噪音机\",\"crash\":\"\"}} ex=0 ce=0"
+    },
+    {
+      "name": "white-noise 全程 0 未捕获异常 / 0 控制台错误",
+      "ok": true,
+      "detail": "ex=0 ce=0"
+    },
+    {
+      "name": "cover-studio 预览：应用标签选中、srcdoc 12.5KB、同源渲染、无横向溢出、零远程引用、无障碍基本项、3 主题可选、含署名",
+      "ok": true,
+      "detail": "lang=zh-CN title=封面排版器 h1=1 btns=2 fields=0 iw=390 sw=390 themes=midnight/paper/forest skip=true"
+    },
+    {
+      "name": "封面排版器渲染：默认 4:5、1080×1350 SVG、含 kicker 文案与 viewBox",
+      "ok": true,
+      "detail": "{\"ratio\":\"4:5\",\"viewBox\":\"0 0 1080 1350\",\"svgText\":\"SPECFORGE PRESENTS 封面排版器 输入标题与副标题，生成可下载的封面 图 SPECFORGE · COVER STUDIO 4:5 · 1080×1350\",\"hasKicker\":true,\"w\":\"1080\",\"h\":\"1350\"}"
+    },
+    {
+      "name": "封面排版器 SVG 导出下载：真实文件含 <svg / viewBox / 1080×1350 / kicker 文案 / 内联样式",
+      "ok": true,
+      "detail": "3.6KB"
+    },
+    {
+      "name": "封面排版器 PNG 导出下载：Canvas 光栅化成功、PNG 签名正确、体积 > 15KB",
+      "ok": true,
+      "detail": "1655.7KB"
+    },
+    {
+      "name": "cover-studio 切换主题 paper：预览重渲染，--bg 变为纸感浅色且皮肤选中 paper",
+      "ok": true,
+      "detail": "{\"bg\":\"#f5f0e6\",\"active\":\"paper\",\"seq\":2}"
+    },
+    {
+      "name": "cover-studio 单文件 HTML 导出：下载落盘、字节与回执一致、与预览同源、含应用名称与署名、无外部脚本/样式引用、≤300KB",
+      "ok": true,
+      "detail": "sf-cover-studio-faac51.html 12.9KB"
+    },
+    {
+      "name": "cover-studio PWA 套件 ZIP：index/manifest/sw/192+512 图标/README/ATTRIBUTION 齐全；manifest standalone + 相对 start_url；index 注册本地 sw.js；SW 预缓存；图标为合法 PNG；README/ATTRIBUTION 含 MIT + CC0-1.0",
+      "ok": true,
+      "detail": "sf-cover-studio-faac51-pwa.zip 41.6KB · 7 文件 · manifest=\"封面排版器\" theme=#c4561f"
+    },
+    {
+      "name": "cover-studio 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
+      "ok": true,
+      "detail": "sf-cover-studio-faac51-static.zip 40.1KB · 6 文件"
+    },
+    {
+      "name": "cover-studio 英文模式（?lang=en）：应用 html lang=en、标题/署名英文，应用内 / 舞台 / 配置面板 / 模板列表 0 中文残留",
+      "ok": true,
+      "detail": "iframe=\"Cover Studio\" h1=\"Cover Studio\" stage=\"Cover StudioWEBGenerators\" cjk={\"iframe\":[],\"stage\":[],\"insp\":[],\"lib\":[]}"
+    },
+    {
+      "name": "cover-studio 导出单文件离线 file:// 三视口（390×844 / 768×1024 / 1440×900）：无横向溢出、标题与正文渲染、无崩溃文案、0 异常",
+      "ok": true,
+      "detail": "{\"390\":{\"iw\":390,\"ih\":844,\"sw\":390,\"sh\":844,\"title\":\"封面排版器\",\"textLen\":238,\"h1\":\"封面排版器\",\"crash\":\"\"},\"768\":{\"iw\":768,\"ih\":1024,\"sw\":768,\"sh\":1024,\"title\":\"封面排版器\",\"textLen\":238,\"h1\":\"封面排版器\",\"crash\":\"\"},\"1440\":{\"iw\":1440,\"ih\":900,\"sw\":1440,\"sh\":900,\"title\":\"封面排版器\",\"textLen\":238,\"h1\":\"封面排版器\",\"crash\":\"\"}} ex=0 ce=0"
+    },
+    {
+      "name": "cover-studio 全程 0 未捕获异常 / 0 控制台错误",
+      "ok": true,
+      "detail": "ex=0 ce=0"
+    },
+    {
+      "name": "Web AppSpec（中文）：番茄钟 6 节点 / 3 门禁全 pass / 2 条未验证声明 / 5 个来源 / 无“归档保留原文”提示（已双语）",
+      "ok": true,
+      "detail": "制作档案 · 番茄钟 WEB | 节点 6 · 门禁 3/3 · 未验证 2 · 来源 5"
+    },
+    {
+      "name": "Web AppSpec（英文）：弹窗内 0 中文、标题/节点/门禁/未验证声明全英文、6 节点 3 门禁 pass、无归档提示",
+      "ok": true,
+      "detail": "{\"title\":\"Production Record · Pomodoro Timer WEB\",\"cjk\":0,\"archiveNote\":false,\"nodes\":6,\"gatePass\":3,\"enTitle\":true,\"enGate\":true,\"enUnverified\":true}"
+    },
+    {
+      "name": "工作台 Web 应用探针全程零未捕获异常 / 零控制台错误",
+      "ok": true,
+      "detail": "ex=0 ce=0"
+    }
+  ],
+  "browser": "Edg/159.0.4402.78",
+  "console": {
+    "exceptions": [],
+    "consoleErrors": []
+  },
+  "finishedAt": "2027-01-01T09:58:54.322Z",
+  "total": 62,
+  "passed": 62,
+  "failed": 0
+}

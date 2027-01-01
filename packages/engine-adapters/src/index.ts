@@ -4,6 +4,7 @@
  */
 import { createAdapter2d } from './engine2d';
 import { createAdapter3d } from './engine3d';
+import { createAdapterWeb } from './engineweb';
 import { AdapterRegistry, createAdapterRegistry } from './registry';
 import type { CatalogFile, CoreEngineId, EngineAdapter, EngineId } from './types';
 
@@ -12,6 +13,7 @@ export * from './asset-urls';
 export { AdapterRegistry, createAdapterRegistry, type EngineRegistration } from './registry';
 export { createAdapter2d, brandIdFor2d, toRuntimeConfig2d, LIMITS_2D, clearRuntimeCache2d, type KeyArtAsset, type TextureAsset, type BgmAsset } from './engine2d';
 export { createAdapter3d, toGameConfig3d, clearBundleCache3d } from './engine3d';
+export { createAdapterWeb, webAppId, toWebAppConfig, LIMITS_WEB, WEB_CAPABILITIES, WEB_THEMES, WEB_MANIFESTS, webCapabilityLabel, type WebAppConfig, type WebManifest } from './engineweb';
 export { fetchGameSpec, fetchAssetCatalog } from './gamespec';
 
 /**
@@ -35,9 +37,9 @@ export function createFullAdapterRegistry(catalog: CatalogFile, extraAdapters: E
 }
 
 function builtinRegistrations(catalog: CatalogFile): Array<{ adapter: EngineAdapter; meta?: Record<string, unknown> }> {
-  const cores: CoreEngineId[] = ['2d', '3d'];
+  const cores: CoreEngineId[] = ['2d', '3d', 'web'];
   return cores.map((id) => ({
-    adapter: id === '2d' ? createAdapter2d(catalog) : createAdapter3d(catalog),
+    adapter: id === '2d' ? createAdapter2d(catalog) : id === '3d' ? createAdapter3d(catalog) : createAdapterWeb(catalog),
     meta: catalog.engines[id],
   }));
 }

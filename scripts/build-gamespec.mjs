@@ -32,6 +32,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { localizeSpecEn, fallbacks as enFallbacks } from './lib/gamespec-en.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..');
@@ -1216,6 +1217,8 @@ const entries = catalog.entries;
 const files = new Map(); // relPath -> object
 
 for (const entry of entries) {
+  // Web 应用（appKind=app / engine=web）的 AppSpec 由 engineweb.getPipeline 动态生成，不写入 gamespec/ 静态档案
+  if (entry.engine !== '2d' && entry.engine !== '3d') continue;
   const built = entry.engine === '3d' ? build3d(entry) : build2d(entry);
   const statsNodes = { verified: 0, unverified: 0, missing: 0 };
   for (const n of built.nodes) statsNodes[n.status] += 1;
@@ -1251,8 +1254,9 @@ for (const entry of entries) {
     unverified: built.unverified,
     sources: built.sources,
   };
-  files.set(`gamespec/${entry.engine}/${entry.slug}.json`, spec);
+  files.set(`gamespec/${entry.engine}/${entry.slug}.json`, localizeSpecEn(spec, entry));
 }
+for (const x of enFallbacks) problems.push(`GameSpec 英文层缺少翻译规则（${x.kind}）：${x.sample}`);
 
 // index
 const indexEntries = [...files.values()].map((s) => ({
@@ -1304,6 +1308,7 @@ const index = {
 function validate(spec) {
   const errs = [];
   if (spec.schemaVersion !== SCHEMA_VERSION) errs.push('schemaVersion');
+  if (spec.localizedEn !== true) errs.push('英文层未完整本地化（localizedEn != true）');
   if (!/^[a-z0-9]+:[a-z0-9-]+$/.test(spec.id)) errs.push('id');
   if (!spec.nodes.length) errs.push('nodes 为空');
   const ids = new Set();

@@ -8,9 +8,14 @@
  * - 适配器本身不碰 DOM（PWA 图标渲染等浏览器能力通过参数注入），可在 Node 单测里直接跑。
  */
 
-/** 核心内置引擎 ID；EngineId 开放为任意字符串，供后续非游戏产线（图片 / 音乐 / 视频 / 应用生成器等）注册新 adapter。 */
-export type CoreEngineId = '2d' | '3d';
+/** 核心内置引擎 ID；EngineId 开放为任意字符串，供后续非游戏产线注册新 adapter。 */
+export type CoreEngineId = '2d' | '3d' | 'web';
 export type EngineId = string;
+
+/** 应用工坊一级分类：游戏是一种应用，其余为非游戏应用。 */
+export type AppKind = 'game' | 'app';
+/** 应用家族：game 仅用于游戏；其余 7 类用于 Web 应用（工具 / 学习 / 活动与营销 / 展示 / 创意生活 / 数据 / 生成器）。 */
+export type AppFamily = 'game' | 'tool' | 'learning' | 'marketing' | 'showcase' | 'creative' | 'data' | 'generator';
 
 export interface CatalogChoice {
   value: string | number;
@@ -21,13 +26,21 @@ export interface CatalogChoice {
 
 export interface CatalogOption {
   key: string;
-  kind: 'choice' | 'toggle';
+  kind: 'choice' | 'toggle' | 'number' | 'text';
   label: string;
   labelEn?: string;
   help?: string;
   helpEn?: string;
   default: string | number | boolean;
   choices?: CatalogChoice[];
+  /** number：范围 / 步长 / 单位（unit 为中文，unitEn 为英文） */
+  min?: number;
+  max?: number;
+  step?: number;
+  unit?: string;
+  unitEn?: string;
+  /** text：最大长度 */
+  maxLength?: number;
 }
 
 export interface CatalogArtGlyph {
@@ -48,6 +61,12 @@ export interface CatalogEntry {
   engine: EngineId;
   slug: string;
   order: number;
+  /** 一级分类：游戏 / 应用（旧目录缺省时按 engine 推断：2d/3d → game，其余 → app）。 */
+  appKind?: AppKind;
+  /** 应用家族；游戏为 game，Web 应用为 tool/learning/marketing/showcase/creative/data/generator。 */
+  appFamily?: AppFamily;
+  /** 应用能力声明（仅 Web 应用使用），如 offline / pwa / audio / storage / share-link / image-export / csv-export。 */
+  capabilities?: string[];
   title: string;
   titleEn?: string;
   tagline: string;
@@ -78,7 +97,17 @@ export interface CatalogFile {
   name: string;
   generatedAt: string;
   generatedBy: string;
-  counts: { total: number; byEngine: Record<EngineId, number>; byCategory: Record<string, Record<string, number>> };
+  counts: {
+    total: number;
+    byEngine: Record<EngineId, number>;
+    byCategory: Record<string, Record<string, number>>;
+    /** 一级分类计数：game = 2d + 3d，app = 非游戏应用 */
+    byKind?: Record<string, number>;
+    /** 应用家族计数（含 game） */
+    byFamily?: Record<string, number>;
+    /** 按 runtime 计数（与 byEngine 一致，语义更贴应用工坊） */
+    byRuntime?: Record<EngineId, number>;
+  };
   engines: Record<EngineId, Record<string, unknown>>;
   entries: CatalogEntry[];
 }
@@ -183,31 +212,39 @@ export interface GameSpecFileRef {
   sha256?: string;
   label?: string;
   note?: string;
+  noteEn?: string;
 }
 
 export interface GameSpecNode {
   id: string;
   stage: GameSpecStage;
   title: string;
+  titleEn?: string;
   tool: string | null;
+  toolEn?: string | null;
   model: string | null;
   prompt: string | null;
+  promptEn?: string | null;
   seed: number | string | null;
   inputs?: string[];
   outputs: GameSpecFileRef[];
   durationMs: number | null;
   status: GameSpecNodeStatus;
   license: string | null;
+  licenseEn?: string | null;
   note: string | null;
+  noteEn?: string | null;
   evidence: string[];
 }
 
 export interface GameSpecGate {
   id: string;
   name: string;
-  kind: 'unit' | 'probe' | 'budget' | 'e2e' | 'audit' | 'example' | 'manual';
+  nameEn?: string;
+  kind: 'unit' | 'probe' | 'budget' | 'e2e' | 'audit' | 'example' | 'manual' | string;
   status: 'pass' | 'fail' | 'unknown' | 'missing';
   detail: string;
+  detailEn?: string;
   date?: string;
   evidence: string;
 }
@@ -235,6 +272,9 @@ export interface GameSpec {
   generatedAt: string;
   generatedBy: string;
   summary: string;
+  summaryEn?: string;
+  /** 当所有说明性字段（节点 / 门禁 / 来源 / 未验证声明）都已提供英文时置 true，英文界面可省略“归档保留原文”提示。 */
+  localizedEn?: boolean;
   stats: {
     nodes: number;
     verified: number;
@@ -246,11 +286,12 @@ export interface GameSpec {
     assets: number;
     assetsBytes: number;
   };
-  licenseSummary: { code: string; assets: string; models: GameSpecModel[]; outbound: string };
+  licenseSummary: { code: string; assets: string; assetsEn?: string; models: GameSpecModel[]; outbound: string; outboundEn?: string };
   nodes: GameSpecNode[];
   gates: GameSpecGate[];
   unverified: string[];
-  sources: Array<{ path: string; role: string; note?: string }>;
+  unverifiedEn?: string[];
+  sources: Array<{ path: string; role: string; note?: string; noteEn?: string }>;
 }
 
 /* ---------------------------------------------------------------------------

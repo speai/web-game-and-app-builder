@@ -1,0 +1,83 @@
+{
+  "slug": "event-landing",
+  "title": "活动落地页",
+  "titleEn": "Event Landing Page",
+  "tagline": "为发布会、沙龙或演出做一页完整的活动页",
+  "taglineEn": "A complete one-page site for launches, salons and shows",
+  "summary": "无需后端的活动落地页：主视觉、实时倒计时、时间地点、双语议程、报名按钮与分享封面海报导出，全部集中在一个可离线打开的单文件里。",
+  "summaryEn": "A backend-free event landing page: key visual, live countdown, date and venue, bilingual agenda, call-to-action and share-poster PNG export — all inside one offline-ready HTML file.",
+  "appFamily": "marketing",
+  "capabilities": ["offline", "pwa", "share-link", "image-export"],
+  "tags": ["活动", "落地页", "报名", "发布会", "营销", "event", "landing", "launch"],
+  "glyph": "✦",
+  "tone": ["#ff8f6b", "#f9c74f"],
+  "version": "0.3.0-alpha.1",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创（CC0-1.0）：背景、光斑与海报全部由浏览器实时绘制，不使用任何外部素材。",
+    "assetsEn": "Procedural originals (CC0-1.0): backgrounds, glows and posters are drawn in the browser; no external assets are used.",
+    "models": []
+  },
+  "options": [
+    {
+      "key": "eventDate",
+      "kind": "text",
+      "label": "活动时间",
+      "labelEn": "Event date",
+      "help": "格式：2027-06-18 19:30（本地时间）",
+      "helpEn": "Format: 2027-06-18 19:30 (local time)",
+      "default": "2027-06-18 19:30",
+      "maxLength": 32
+    },
+    {
+      "key": "venue",
+      "kind": "text",
+      "label": "活动地点",
+      "labelEn": "Venue",
+      "help": "场馆与城市，显示在时间下方",
+      "helpEn": "Venue and city shown under the date",
+      "default": "West Bund Dome · Shanghai",
+      "maxLength": 60
+    },
+    {
+      "key": "ctaLabel",
+      "kind": "text",
+      "label": "报名按钮文案",
+      "labelEn": "CTA label",
+      "help": "主按钮上的文字，例如“立即报名”",
+      "helpEn": "Text on the primary button, e.g. Reserve a seat",
+      "default": "Reserve a seat",
+      "maxLength": 28
+    },
+    {
+      "key": "layout",
+      "kind": "choice",
+      "label": "版式",
+      "labelEn": "Layout",
+      "default": "spotlight",
+      "choices": [
+        { "value": "spotlight", "label": "聚焦", "labelEn": "Spotlight" },
+        { "value": "split", "label": "分栏", "labelEn": "Split" },
+        { "value": "minimal", "label": "极简", "labelEn": "Minimal" }
+      ]
+    },
+    {
+      "key": "showCountdown",
+      "kind": "toggle",
+      "label": "倒计时",
+      "labelEn": "Countdown",
+      "help": "显示距活动开始的天 / 时 / 分 / 秒",
+      "helpEn": "Show days / hours / minutes / seconds until the event",
+      "default": true
+    },
+    {
+      "key": "showAgenda",
+      "kind": "toggle",
+      "label": "活动议程",
+      "labelEn": "Agenda",
+      "help": "显示内置的三段式议程",
+      "helpEn": "Show the built-in three-part agenda",
+      "default": true
+    }
+  ]
+}

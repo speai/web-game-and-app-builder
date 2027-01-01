@@ -16,7 +16,7 @@ export interface SitePrefs {
 }
 
 const PREFS_KEY = 'specforge:site:v1';
-export const SITE_VERSION = 'v0.2.0-beta.1';
+export const SITE_VERSION = 'v0.3.0-alpha.1';
 export const SITE_RELEASE_YEAR = '2027';
 
 function loadPrefs(): SitePrefs {
@@ -412,6 +412,32 @@ const UI_ZH_EN: Record<string, string> = {
 
   // 主题切换等
   'GitHub 仓库': 'GitHub repository',
+
+  // 应用工坊（Web 应用）与一级标签 / 两级筛选
+  '内容类型': 'Content type',
+  '全部游戏': 'All games',
+  '全部应用': 'All apps',
+  '全部题材': 'All genres',
+  '能力筛选': 'Capability filter',
+  '清除筛选': 'Clear filters',
+  '查看全部应用': 'View all apps',
+  '应用选项': 'App options',
+  '应用名称': 'App name',
+  '应用实时预览': 'Live app preview',
+  'Web 应用引擎': 'Web App Engine',
+  'Web 应用单文件 HTML（srcdoc 实时预览，与导出成品同源）': 'Web app single-file HTML (live srcdoc preview, same source as the export)',
+  '静态站点包 ZIP': 'Static Site Bundle ZIP',
+  'Web 应用单文件目标 ≤ 300 KB（无外部素材、无远程依赖；纯前端可离线运行）': 'Web app single-file target ≤ 300 KB (no external assets or remote dependencies; runs offline in the browser)',
+  'Web 应用 PWA 套件：index.html + manifest.webmanifest + sw.js + 图标 + README + ATTRIBUTION': 'Web app PWA kit: index.html + manifest.webmanifest + sw.js + icons + README + ATTRIBUTION',
+  'Web 应用静态站点包：index.html + 静态资源 + README + ATTRIBUTION': 'Web app static bundle: index.html + static assets + README + ATTRIBUTION',
+  'Web 应用单文件导出：内联全部 CSS / JS，无远程依赖': 'Web app single-file export: all CSS / JS inlined, no remote dependencies',
+  '导出的 PWA / 静态包内已包含 README 与 ATTRIBUTION': 'Exported PWA / static bundles include README and ATTRIBUTION',
+  '应用分类': 'App family',
+  '能力': 'Capabilities',
+  '纯前端程序化生成，无远程请求': 'Pure front-end procedural runtime, no remote requests',
+  '浏览器内程序化原创（CC0-1.0）· 不使用外部素材': 'Procedural originals (CC0-1.0) generated in the browser · no external assets',
+  '单文件 HTML · PWA 安装套件 ZIP · 静态站点包 ZIP': 'Single-file HTML · PWA install kit ZIP · static site bundle ZIP',
+  '页面端内联样式与脚本，无远程字体 / 图片 / 音频请求': 'Inline styles and scripts with no remote font, image or audio requests',
 };
 
 for (const [zh, en] of Object.entries(UI_ZH_EN)) EXACT.set(zh, en);
@@ -444,12 +470,24 @@ const REGEX_RULES: Array<[RegExp, string]> = [
   [/^素材 · (.+)$/, 'Asset · $1'],
   [/^已下载署名文本 (.+)$/, 'Downloaded attribution $1'],
   [/^(.+) · 默认配置已载入$/, '$1 · default configuration loaded'],
-  [/^(.+) 个字$/, '$1 characters'],
-  [/^(.+) 字$/, '$1 characters'],
   [/^游戏名称最多 (\d+) 个字$/, 'Game name can be at most $1 characters'],
+  [/^应用名称最多 (\d+) 个字$/, 'App name can be at most $1 characters'],
+  [/^游戏名称不能为空$/, 'Game name is required'],
+  [/^应用名称不能为空$/, 'App name is required'],
+  [/^游戏名称不能包含控制字符$/, 'Game name cannot contain control characters'],
+  [/^应用名称不能包含控制字符$/, 'App name cannot contain control characters'],
   [/^标语最多 (\d+) 个字$/, 'Tagline can be at most $1 characters'],
   [/^副标题最多 (\d+) 个字$/, 'Subtitle can be at most $1 characters'],
   [/^简介最多 (\d+) 个字$/, 'Description can be at most $1 characters'],
+  [/^(.+) 个字$/, '$1 characters'],
+  [/^(.+) 字$/, '$1 characters'],
+  [/^未知主题：(.+)$/, 'Unknown theme: $1'],
+  [/^未知的 Web 应用模板：(.+)$/, 'Unknown web app template: $1'],
+  [/^(.+) 需在 (.+)–(.+) 之间$/, '$1 must be between $2 and $3'],
+  [/^(.+) 必须是数字$/, '$1 must be a number'],
+  [/^(.+) 必须是开 \/ 关布尔值$/, '$1 must be a boolean value'],
+  [/^(.+) 必须是文本$/, '$1 must be text'],
+  [/^(.+) 最多 (\d+) 个字$/, '$1 can have at most $2 characters'],
   [/^未知皮肤：(.+)$/, 'Unknown skin: $1'],
   [/^未知素材档位：(.+)$/, 'Unknown asset tier: $1'],
   [/^(.+) 取值不合法：(.+)$/, '$1 has an invalid value: $2'],

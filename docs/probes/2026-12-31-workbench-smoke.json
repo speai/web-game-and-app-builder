@@ -1,10 +1,10 @@
 {
-  "startedAt": "2026-12-31T17:53:29.928Z",
+  "startedAt": "2027-01-01T09:59:59.781Z",
   "checks": [
     {
-      "name": "工作台启动：标题 + 143 模板库 + 三档引擎筛选 + 默认选中 2d:2048",
+      "name": "工作台启动：标题 + 149 模板库（游戏 143 / 应用 6）+ 顶部游戏/应用一级标签 + 左侧 全部/2D/3D 筛选 + 默认选中 2d:2048",
       "ok": true,
-      "detail": "SpecForge 工作台 · 造游工坊 | 全部 143 / 2D 123 / 3D 旗舰 20"
+      "detail": "SpecForge — Web Game & App Builder · 造游工坊 | 游戏 143 / 应用 6 | 全部游戏 143 / 2D 123 / 3D 旗舰 20"
     },
     {
       "name": "阶段 C 制作档案：2D 2d:2048 弹窗展示 8 节点（全 verified，含 AI 主视觉 + L2 底纹 + 跨引擎复用 BGM）/ 3 门禁 / 4 条未验证声明 / 10 个事实源",
@@ -19,7 +19,7 @@
     {
       "name": "2D 2d:2048 预览就绪（srcdoc 同源单文件，奶油皮肤，内联 AI 主视觉 + 跨引擎复用 BGM + 署名；模板库缩略图 123 张主视觉；素材档位 4 卡）",
       "ok": true,
-      "detail": "2086.8KB | 已更新 01:53:33 · 2.04 MB | 图 123 · 皮肤预览 6 · 档位 4"
+      "detail": "2086.8KB | 已更新 18:00:00 · 2.04 MB | 图 123 · 皮肤预览 6 · 档位 4"
     },
     {
       "name": "2D 改皮肤（午夜）+ 改名称 + 改 5×5：预览重出且校验通过",
@@ -54,12 +54,12 @@
     {
       "name": "3D 筛选：20 个旗舰 + 16 题材分类 chip",
       "ok": true,
-      "detail": "20 / 143 个模板 chips=17"
+      "detail": "20 / 143 个游戏 chips=17"
     },
     {
       "name": "3D 3d:lane-runner iframe 预览就绪：白标运行时 ready + 模板 lane-runner",
       "ok": true,
-      "detail": "车道疾跑 · 暮色霓虹 · 极速追尾跑酷 | 3D 旗舰已载入 01:53:37"
+      "detail": "车道疾跑 · 暮色霓虹 · 极速追尾跑酷 | 3D 旗舰已载入 18:00:04"
     },
     {
       "name": "阶段 C 制作档案：3D lane-runner 弹窗含 20 节点（全 verified，含四槽位过场视频）/ 10 门禁（全过或未回放）/ 12 模型 / 4 条未验证声明",
@@ -184,7 +184,7 @@
     {
       "name": "页面零未捕获异常、零控制台错误",
       "ok": true,
-      "detail": "exceptions=0 consoleErrors=0 loadingFailed=1"
+      "detail": "exceptions=0 consoleErrors=0 loadingFailed=3"
     }
   ],
   "downloads": {
@@ -233,10 +233,12 @@
     "exceptions": [],
     "consoleErrors": [],
     "loadingFailed": [
-      "net::ERR_ABORTED Document"
+      "net::ERR_ABORTED Document",
+      "net::ERR_ABORTED Media",
+      "net::ERR_ABORTED Media"
     ]
   },
   "browser": "Edg/159.0.4402.78",
-  "finishedAt": "2026-12-31T17:53:49.056Z",
+  "finishedAt": "2027-01-01T10:00:16.452Z",
   "ok": true
 }

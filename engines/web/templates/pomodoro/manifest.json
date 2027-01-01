@@ -1,0 +1,109 @@
+{
+  "slug": "pomodoro",
+  "title": "番茄钟",
+  "titleEn": "Pomodoro Timer",
+  "tagline": "专注 25 分钟，休息 5 分钟",
+  "taglineEn": "Focus 25 minutes, rest 5",
+  "summary": "一个安静、可靠的番茄工作法计时器：专注与休息自动轮换，长休息间隔可调，提示音在本地合成，进度保存在浏览器里。",
+  "summaryEn": "A calm, dependable Pomodoro timer with automatic focus and break cycles, configurable long-break rounds, locally synthesized chimes and progress stored in your browser.",
+  "appFamily": "tool",
+  "capabilities": ["offline", "pwa", "audio", "storage"],
+  "tags": ["专注", "计时", "番茄工作法", "习惯", "focus", "timer", "productivity"],
+  "glyph": "◷",
+  "tone": ["#ff7a59", "#ffd166"],
+  "version": "0.3.0-alpha.1",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创（CC0-1.0）：全部界面、图形与提示音由浏览器实时生成，不使用任何外部素材或远程资源。",
+    "assetsEn": "Procedural originals (CC0-1.0): every visual, glyph and chime is generated in the browser; no external assets or remote resources are used.",
+    "models": []
+  },
+  "options": [
+    {
+      "key": "focusMin",
+      "kind": "number",
+      "label": "专注时长",
+      "labelEn": "Focus length",
+      "help": "每轮学习或工作的分钟数",
+      "helpEn": "Minutes in each focus round",
+      "default": 25,
+      "min": 5,
+      "max": 120,
+      "step": 5,
+      "unit": "分钟",
+      "unitEn": "min"
+    },
+    {
+      "key": "shortBreak",
+      "kind": "number",
+      "label": "短休息",
+      "labelEn": "Short break",
+      "help": "每个专注轮次后的休息分钟数",
+      "helpEn": "Minutes between focus rounds",
+      "default": 5,
+      "min": 1,
+      "max": 30,
+      "step": 1,
+      "unit": "分钟",
+      "unitEn": "min"
+    },
+    {
+      "key": "longBreak",
+      "kind": "number",
+      "label": "长休息",
+      "labelEn": "Long break",
+      "help": "完成一轮循环后的长休息分钟数",
+      "helpEn": "Minutes after a full set of rounds",
+      "default": 15,
+      "min": 5,
+      "max": 60,
+      "step": 5,
+      "unit": "分钟",
+      "unitEn": "min"
+    },
+    {
+      "key": "rounds",
+      "kind": "number",
+      "label": "长休息间隔",
+      "labelEn": "Rounds before long break",
+      "help": "每完成多少个专注轮次进入长休息",
+      "helpEn": "Focus rounds completed before a long break",
+      "default": 4,
+      "min": 2,
+      "max": 8,
+      "step": 1,
+      "unit": "轮",
+      "unitEn": "rounds"
+    },
+    {
+      "key": "chime",
+      "kind": "toggle",
+      "label": "提示音",
+      "labelEn": "Chime",
+      "help": "阶段结束时播放本地合成提示音",
+      "helpEn": "Play a locally synthesized chime when a phase ends",
+      "default": true
+    },
+    {
+      "key": "chimeStyle",
+      "kind": "choice",
+      "label": "提示音色",
+      "labelEn": "Chime tone",
+      "default": "bell",
+      "choices": [
+        { "value": "bell", "label": "钟声", "labelEn": "Bell" },
+        { "value": "soft", "label": "柔和", "labelEn": "Soft" },
+        { "value": "digital", "label": "电子音", "labelEn": "Digital" }
+      ]
+    },
+    {
+      "key": "autoStart",
+      "kind": "toggle",
+      "label": "自动开始下一阶段",
+      "labelEn": "Auto-start next phase",
+      "help": "当前阶段结束后自动进入下一阶段",
+      "helpEn": "Start the next phase automatically when one ends",
+      "default": false
+    }
+  ]
+}

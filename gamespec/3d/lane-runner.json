@@ -6,13 +6,13 @@
   "title": "车道疾跑",
   "titleEn": "Lane Runner 3D",
   "category": {
-    "id": "run",
+    "id": "3d-runner",
     "label": "跑酷",
     "labelEn": "Runner"
   },
   "version": "1.1.0",
   "engineVersion": "1.1.0",
-  "generatedAt": "2026-12-31T17:50:25.585Z",
+  "generatedAt": "2027-01-01T09:56:27.639Z",
   "generatedBy": "scripts/build-gamespec.mjs",
   "summary": "暮色霓虹里的三车道追尾跑酷：换道、跳跃、滑铲，擦身超车拿连击，三段主题世界越跑越快。",
   "stats": {
@@ -139,7 +139,9 @@
         "source": "engines/3d/docs/data/model-licenses.csv"
       }
     ],
-    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。",
+    "assetsEn": "Original assets, distributed with the repository under MIT. Textures, icons and splash screens are generated with local ComfyUI (models under Apache-2.0); 3D models are original Blender 5.3 creations; audio is procedurally synthesized. Individual released assets are CC BY 4.0 or CC0 1.0 as marked in Asset Forge.",
+    "outboundEn": "Game bundle code is MIT; L0 key art, L2 decorative textures and reused L1 BGM are independently stored in assetforge (public CC BY 4.0 or CC0-1.0 as marked per asset). Keep bundled attribution and license files with any redistribution."
   },
   "nodes": [
     {
@@ -164,7 +166,10 @@
       "note": "美术方向、配色、资产清单与参考图的设定来源。",
       "evidence": [
         "engines/3d/assets-src/lane-runner/art-bible.md"
-      ]
+      ],
+      "titleEn": "Art Bible",
+      "toolEn": "Art direction document drafted with human + AI assistance",
+      "noteEn": "Art direction, palette, asset inventory and reference sources."
     },
     {
       "id": "3d:lane-runner:spec",
@@ -196,7 +201,10 @@
       "evidence": [
         "catalog/catalog.json",
         "engines/3d/packages/kernel-lane-runner/package.json"
-      ]
+      ],
+      "titleEn": "Template spec & default configuration",
+      "toolEn": "SpecForge unified catalog + `@games3d/studio-core` template metadata",
+      "noteEn": "Gameplay options 6 · modes 3 · kernel package kernel-lane-runner"
     },
     {
       "id": "3d:lane-runner:kernel",
@@ -240,7 +248,10 @@
       "note": "5 个源文件 · 单测 1 个文件 / 669 行（测试文件存在，本轮未逐模板重放）",
       "evidence": [
         "engines/3d/packages/kernel-lane-runner/test/kernel.test.ts"
-      ]
+      ],
+      "titleEn": "Gameplay kernel · kernel-lane-runner",
+      "toolEn": "TypeScript kernel package (pure logic, no rendering dependency)",
+      "noteEn": "5 source files · 1 unit-test file(s) / 669 lines (test files present; not replayed per template in this record)"
     },
     {
       "id": "3d:lane-runner:model-blender",
@@ -320,7 +331,10 @@
       "evidence": [
         "engines/3d/docs/assets-ledger.csv",
         "engines/3d/assets-src/lane-runner/blender/build-stats.json"
-      ]
+      ],
+      "titleEn": "Original Blender modeling (10 assets)",
+      "toolEn": "Blender 5.3.1",
+      "noteEn": "Scripted modeling plus hand refinement, exported as glTF (meshopt compression); .blend sources live in assets-src/lane-runner/blender/. Blender is a tool (GPL); outputs are original CC0-1.0."
     },
     {
       "id": "3d:lane-runner:comfy:concept-city",
@@ -345,7 +359,12 @@
       "evidence": [
         "engines/3d/assets-src/lane-runner/comfy/jobs/concept-city.json",
         "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Art Bible mood board · Neon City theme",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job concept-city · 768×1344 · server 87769 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:lane-runner:comfy:concept-canyon",
@@ -370,7 +389,12 @@
       "evidence": [
         "engines/3d/assets-src/lane-runner/comfy/jobs/concept-canyon.json",
         "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Art Bible mood board · Red Rock Canyon theme",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job concept-canyon · 768×1344 · server 4190 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:lane-runner:comfy:concept-snow",
@@ -395,7 +419,12 @@
       "evidence": [
         "engines/3d/assets-src/lane-runner/comfy/jobs/concept-snow.json",
         "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Art Bible mood board · Aurora Snowfield theme",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job concept-snow · 768×1344 · server 4151 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:lane-runner:comfy:tex-neon-sign-a",
@@ -421,7 +450,12 @@
       "evidence": [
         "engines/3d/assets-src/lane-runner/comfy/jobs/tex-neon-sign-a.json",
         "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · neon-sign-a",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-neon-sign-a · 1024×1024 · server 4142 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json · master original (apps/lane-runner/public/assets/textures/tex-neon-sign-a.png) is not in the asset ledger; this points to the published derivative: tex-neon-sign-a",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:lane-runner:comfy:tex-neon-sign-b",
@@ -447,7 +481,12 @@
       "evidence": [
         "engines/3d/assets-src/lane-runner/comfy/jobs/tex-neon-sign-b.json",
         "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · neon-sign-b",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-neon-sign-b · 1024×1024 · server 4158 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json · master original (apps/lane-runner/public/assets/textures/tex-neon-sign-b.png) is not in the asset ledger; this points to the published derivative: tex-neon-sign-b",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:lane-runner:comfy:icon-master",
@@ -472,7 +511,12 @@
       "evidence": [
         "engines/3d/assets-src/lane-runner/comfy/jobs/icon-master.json",
         "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "App icon master (derived to 512 / 192 / maskable / apple-touch)",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job icon-master · 1024×1024 · server 4217 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:lane-runner:comfy:splash-portrait",
@@ -497,7 +541,12 @@
       "evidence": [
         "engines/3d/assets-src/lane-runner/comfy/jobs/splash-portrait.json",
         "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Portrait splash key visual (WebP 1170×2532)",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job splash-portrait · 768×1664 · server 5213 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:lane-runner:comfy:splash-landscape",
@@ -522,7 +571,12 @@
       "evidence": [
         "engines/3d/assets-src/lane-runner/comfy/jobs/splash-landscape.json",
         "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Landscape splash key visual (WebP 2532×1170)",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job splash-landscape · 1664×768 · server 5199 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\lane-runner\\comfy\\workflows\\z-image-lane-runner.json",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:lane-runner:assets-image",
@@ -589,7 +643,10 @@
       "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
       "evidence": [
         "engines/3d/docs/assets-ledger.csv"
-      ]
+      ],
+      "titleEn": "Published image assets (textures / icons / splash · 8 items)",
+      "toolEn": "ComfyUI 0.50.0 + Pillow release derivatives",
+      "noteEn": "Published image assets are cropped / compressed / derived from ComfyUI originals to release specs (JPEG / WebP / PNG); per-asset details are in the asset ledger and generation-job nodes."
     },
     {
       "id": "3d:lane-runner:bgm:bgm-neon-drive",
@@ -616,7 +673,11 @@
         "engines/3d/assets-src/audio/bgm-briefs.json",
         "engines/3d/assets-src/audio/bgm-master.json",
         "engines/3d/docs/assets-ledger.csv"
-      ]
+      ],
+      "titleEn": "BGM · bgm-neon-drive",
+      "toolEn": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "noteEn": "128 BPM · E minor · 58s seamless-loop master · -16.37 LUFS · TP -3.9 dBTP · MP3 160 kbps 48 kHz stereo · objective AI QC passed · no human listening review · mastered 2026-12-31T01:05:33.169Z",
+      "promptEn": "High-energy neon city endless runner, driving synthwave beat, pulsing octave bass, bright arpeggios, heroic synth lead, funky guitar chops, fast night chase momentum, powerful wide stereo mix, seamless loop."
     },
     {
       "id": "3d:lane-runner:bgm:bgm-canyon-pulse",
@@ -643,7 +704,11 @@
         "engines/3d/assets-src/audio/bgm-briefs.json",
         "engines/3d/assets-src/audio/bgm-master.json",
         "engines/3d/docs/assets-ledger.csv"
-      ]
+      ],
+      "titleEn": "BGM · bgm-canyon-pulse",
+      "toolEn": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "noteEn": "120 BPM · D minor · 58s seamless-loop master · -16.41 LUFS · TP -4.15 dBTP · MP3 160 kbps 48 kHz stereo · objective AI QC passed · no human listening review · mastered 2026-12-31T01:07:16.551Z",
+      "promptEn": "Cinematic desert canyon chase rock-electro, gritty analog bass, driving tribal drums, twangy tremolo guitar motif, echoing synth pads, urgent adventure momentum, bold wide stereo mix, seamless loop."
     },
     {
       "id": "3d:lane-runner:audio-procedural",
@@ -807,7 +872,10 @@
       "evidence": [
         "engines/3d/docs/assets-ledger.csv",
         "engines/3d/assets-src/lane-runner/audio/sfx-manifest.json"
-      ]
+      ],
+      "titleEn": "Procedural SFX / original synthesis (24 items)",
+      "toolEn": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "noteEn": "Fully procedural code synthesis (no external models; CC0-1.0); synthesis scripts live in assets-src/lane-runner/audio/ and scripts/."
     },
     {
       "id": "3d:lane-runner:assembly",
@@ -877,7 +945,7 @@
         {
           "path": "engines/3d/apps/lane-runner/src/ui.ts",
           "bytes": 41342,
-          "sha256": "126ab6ace75dc418b15568fc51cb7588aab4af529342a587f89f10b471f32c39"
+          "sha256": "a8ae45975af9346905ab266a86bade709478c5f2749a7f4f62698f1020c95e0b"
         }
       ],
       "durationMs": null,
@@ -886,7 +954,10 @@
       "note": "应用包 @games3d/lane-runner-app@1.1.0（9 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
       "evidence": [
         "engines/3d/apps/lane-runner/package.json"
-      ]
+      ],
+      "titleEn": "Gameplay app & white-label integration",
+      "toolEn": "TypeScript + Three.js + Vite (@games3d/studio-core white-label config)",
+      "noteEn": "App package @games3d/lane-runner-app@1.1.0 (9 source files); white-label parameters: brand name / tagline / theme / palette preset / brand color / gameplay options."
     },
     {
       "id": "3d:lane-runner:build-bundle",
@@ -901,12 +972,12 @@
         {
           "path": "engines/3d/.studio-bundles/lane-runner/manifest.json",
           "bytes": 4736,
-          "sha256": "98b89f546c5dcea2caa7d08444765b3087627202ab1c65459397329875837a7d"
+          "sha256": "a6e1ebd1015ed93f536e4b4dbef8767a2753317c0032bc95ba6f2fb73cf95526"
         },
         {
           "path": "engines/3d/.studio-bundles/lane-runner/app.js",
           "bytes": 1184582,
-          "sha256": "22717f875f65e1c5fff6e9f1ba2ac7db56092222a338d49965348da04c682d49"
+          "sha256": "6d0bec0bdcd5ff2ae305b60f2d0050b7682dac807da50bc8f555349ba37b0fd8"
         },
         {
           "path": "engines/3d/.studio-bundles/lane-runner/app.css",
@@ -916,16 +987,19 @@
         {
           "path": "engines/3d/apps/lane-runner/dist/index.html",
           "bytes": 4330,
-          "sha256": "b8ea89021a7642778c6192c5dfaebd11e166fc038dade495f73383e4e5e7e0b9"
+          "sha256": "8515366a976b01951179aded2a2ab160084e91483a67d69e0d29e823b811f17c"
         }
       ],
-      "durationMs": 1270,
+      "durationMs": 1218,
       "status": "verified",
       "license": "MIT",
-      "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:49.870Z · dist 55 文件 / 6.57 MB · app.js 1,184,582 B · app.css 34,050 B",
+      "note": "bundle v1.1.0 · 构建于 2027-01-01T03:08:58.783Z · dist 55 文件 / 6.57 MB · app.js 1,184,582 B · app.css 34,050 B",
       "evidence": [
         "engines/3d/.studio-bundles/lane-runner/manifest.json"
-      ]
+      ],
+      "titleEn": "Studio bundle (bundle + dist)",
+      "toolEn": "scripts/studio-bundles.mjs (app.js with all dist assets inlined)",
+      "noteEn": "bundle v1.1.0 · built 2027-01-01T03:08:58.783Z · dist 55 files / 6.57 MB · app.js 1,184,582 B · app.css 34,050 B"
     },
     {
       "id": "3d:lane-runner:export-example",
@@ -955,7 +1029,10 @@
       "evidence": [
         "engines/3d/examples/lane-runner/lane-runner-1.1.0-single.json",
         "engines/3d/examples/lane-runner/lane-runner-1.1.0-web.json"
-      ]
+      ],
+      "titleEn": "Official example export (v1.1.0 single-file + Web ZIP)",
+      "toolEn": "scripts/single-file.mjs / scripts/examples.mjs",
+      "noteEn": "Single file 5.24 MB (soft 15 / hard 20 MB) · 38 files inlined (10 gzipped) · export verification passed (file:// · Edg/159.0.4402.78 · load 502 ms / first paint 480 ms) · Web ZIP 57 entries"
     },
     {
       "id": "3d:lane-runner:video",
@@ -1019,7 +1096,12 @@
         "engines/3d/apps/lane-runner/public/assets/video/transition.mp4",
         "engines/3d/assets-src/video/jobs/lane-runner-transition-fast-20261231T161122.json",
         "engines/3d/docs/probes/2026-12-31-video-qc/lane-runner-transition-strip.jpg"
-      ]
+      ],
+      "titleEn": "Cutscene video slots (intro fast + master / outro / opening transition · Wan2.2 I2V-A14B)",
+      "toolEn": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "noteEn": "All four cutscene video slots are published: Intro (fast lightweight tier) 832×384 · 49 frames @16fps · 3.0625s · 1.12 MB · SSIM 0.882 · frozen frames 0 · black frames 0; Intro (master HD tier) 1280×592 · 65 frames @16fps · 4.0625s · 2.22 MB · SSIM 0.916 · frozen frames 0 · black frames 0; Outro 832×384 · 49 frames @16fps · 3.0625s · 1.11 MB · SSIM 0.883 · frozen frames 0 · black frames 0; Opening transition 832×384 · 49 frames @16fps · 3.0625s · 1.34 MB · SSIM 0.884 · frozen frames 0 · black frames 0. Intro first frame = landscape splash screen (I2V anchor); all clips have no audio track. Wan2.2 I2V-A14B nvfp4 and all five models are zero-conditions (Apache-2.0; no revenue threshold / no regional exclusion / no output restrictions); public CC BY 4.0. Objective AI QC (ffprobe specs + freezedetect / blackdetect + first-frame SSIM) and 5-frame contact-sheet AI visual checks passed. The Studio asset library exposes appearance slots for intro (lightweight / HD), outro, opening transition, theme texture and 3D ornament; exports inject intro, opening-transition, outro, theme-texture and 3D-ornament layers. No human aesthetic review was performed.",
+      "licenseEn": "Apache-2.0 (upstream Wan2.2 I2V-A14B, Apache-2.0 zero-conditions) · public CC BY 4.0",
+      "promptEn": null
     }
   ],
   "gates": [
@@ -1030,7 +1112,9 @@
       "status": "pass",
       "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.882（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "nameEn": "Intro video (fast lightweight tier) automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "832×384 · h264 / yuv420p · 49 frames @16fps · 3.0625s · first-frame SSIM 0.882 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "video-qc-master",
@@ -1039,7 +1123,9 @@
       "status": "pass",
       "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.916（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "nameEn": "Intro video master (HD tier) automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "1280×592 · h264 / yuv420p · 65 frames @16fps · 4.0625s · first-frame SSIM 0.916 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "video-qc-outro",
@@ -1048,7 +1134,9 @@
       "status": "pass",
       "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.883（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "nameEn": "Outro video automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "832×384 · h264 / yuv420p · 49 frames @16fps · 3.0625s · first-frame SSIM 0.883 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "video-qc-transition",
@@ -1057,7 +1145,9 @@
       "status": "pass",
       "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.884（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "nameEn": "Opening transition video automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "832×384 · h264 / yuv420p · 49 frames @16fps · 3.0625s · first-frame SSIM 0.884 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "smoke",
@@ -1066,7 +1156,9 @@
       "status": "pass",
       "detail": "44/44 项通过 · app v0.17.1 · 载入 423 ms",
       "date": "2026-12-29",
-      "evidence": "engines/3d/docs/probes/2026-12-29-lane-runner-smoke.json"
+      "evidence": "engines/3d/docs/probes/2026-12-29-lane-runner-smoke.json",
+      "nameEn": "Smoke test (headless browser load + play)",
+      "detailEn": "44/44 checks passed · app v0.17.1 · load 423 ms"
     },
     {
       "id": "pwa",
@@ -1075,7 +1167,9 @@
       "status": "pass",
       "detail": "11/11 项通过 · app v?",
       "date": "2026-12-28",
-      "evidence": "engines/3d/docs/probes/2026-12-28-lane-runner-pwa.json"
+      "evidence": "engines/3d/docs/probes/2026-12-28-lane-runner-pwa.json",
+      "nameEn": "PWA offline & install check",
+      "detailEn": "11/11 checks passed · app v?"
     },
     {
       "id": "adapt",
@@ -1084,7 +1178,9 @@
       "status": "pass",
       "detail": "检查 24/24 · 视口 23/23 · 安全区 3/3 · 探针 5/5 · AppFeel 14/14 · 异常 0 · console error 0 · 耗时 108s",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-lane-runner-adapt.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-lane-runner-adapt.json",
+      "nameEn": "Multi-viewport adaptation + safe area + AppFeel audit",
+      "detailEn": "checks 24/24 · viewports 23/23 · safe area 3/3 · probes 5/5 · AppFeel 14/14 · exceptions 0 · console error 0 · duration 108s"
     },
     {
       "id": "budget",
@@ -1093,7 +1189,9 @@
       "status": "pass",
       "detail": "13 项预算 · 软警告 0 · 待补 0",
       "date": "2026-12-29",
-      "evidence": "engines/3d/docs/probes/2026-12-29-lane-runner-budget.json"
+      "evidence": "engines/3d/docs/probes/2026-12-29-lane-runner-budget.json",
+      "nameEn": "Size budget check",
+      "detailEn": "13 budget checks · soft warnings 0 · pending 0"
     },
     {
       "id": "single-verify",
@@ -1102,7 +1200,9 @@
       "status": "pass",
       "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 502 ms / 首屏 480 ms · 内联 38 文件",
       "date": "2026-12-31",
-      "evidence": "engines/3d/examples/lane-runner/lane-runner-1.1.0-single.json"
+      "evidence": "engines/3d/examples/lane-runner/lane-runner-1.1.0-single.json",
+      "nameEn": "Single-file export verification (browser file:// run)",
+      "detailEn": "verify.ok=true · Edg/159.0.4402.78 · load 502 ms / first paint 480 ms · 38 files inlined"
     },
     {
       "id": "unit",
@@ -1110,7 +1210,9 @@
       "kind": "unit",
       "status": "unknown",
       "detail": "1 个测试文件 / 669 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
-      "evidence": "engines/3d/packages/kernel-lane-runner/test/kernel.test.ts"
+      "evidence": "engines/3d/packages/kernel-lane-runner/test/kernel.test.ts",
+      "nameEn": "Kernel unit-test file",
+      "detailEn": "1 test file(s) / 669 lines present; full 3D engine suite measured on 2026-12-31 (847/847 passing); this record did not re-run tests per template."
     }
   ],
   "unverified": [
@@ -1123,17 +1225,20 @@
     {
       "path": "engines/3d/apps/lane-runner/assets.manifest.json",
       "role": "manifest",
-      "note": "48 条素材记录"
+      "note": "48 条素材记录",
+      "noteEn": "48 asset records"
     },
     {
       "path": "engines/3d/docs/assets-ledger.csv",
       "role": "ledger",
-      "note": "素材账本（全站 1,243 条）"
+      "note": "素材账本（全站 1,243 条）",
+      "noteEn": "Asset ledger (1,243 entries site-wide)"
     },
     {
       "path": "engines/3d/docs/data/model-licenses.csv",
       "role": "ledger",
-      "note": "上游模型许可登记"
+      "note": "上游模型许可登记",
+      "noteEn": "Upstream model license registry"
     },
     {
       "path": "engines/3d/assets-src/lane-runner/art-bible.md",
@@ -1150,12 +1255,14 @@
     {
       "path": "engines/3d/assets-src/lane-runner/blender/build-stats.json",
       "role": "job",
-      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）",
+      "noteEn": "Blender batch-modeling stats (tris / vertices / exportMs)"
     },
     {
       "path": "engines/3d/assets-src/lane-runner/comfy/jobs/jobs.json",
       "role": "job",
-      "note": "8 个 ComfyUI 出图任务"
+      "note": "8 个 ComfyUI 出图任务",
+      "noteEn": "8 ComfyUI image-generation jobs"
     },
     {
       "path": "engines/3d/assets-src/lane-runner/comfy/jobs/concept-city.json",
@@ -1196,12 +1303,14 @@
     {
       "path": "engines/3d/assets-src/audio/bgm-briefs.json",
       "role": "brief",
-      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性",
+      "noteEn": "Prompt / BPM / key for 55 AI BGM tracks"
     },
     {
       "path": "engines/3d/assets-src/audio/bgm-master.json",
       "role": "master",
-      "note": "55 首 AI BGM 的母带 QC 记录"
+      "note": "55 首 AI BGM 的母带 QC 记录",
+      "noteEn": "Mastering QC records for 55 AI BGM tracks"
     },
     {
       "path": "engines/3d/assets-src/lane-runner/audio/sfx-manifest.json",
@@ -1210,22 +1319,26 @@
     {
       "path": "engines/3d/.studio-bundles/lane-runner/manifest.json",
       "role": "bundle",
-      "note": "bundle v1.1.0 · dist 55 文件"
+      "note": "bundle v1.1.0 · dist 55 文件",
+      "noteEn": "bundle v1.1.0 · dist 55 files"
     },
     {
       "path": "engines/3d/examples/lane-runner/lane-runner-1.1.0-web.json",
       "role": "example",
-      "note": "Web ZIP 57 条目"
+      "note": "Web ZIP 57 条目",
+      "noteEn": "Web ZIP · 57 entries"
     },
     {
       "path": "engines/3d/assets-src/video/briefs.json",
       "role": "brief",
-      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）",
+      "noteEn": "60 cutscene video briefs (20 templates × intro fast + master / outro / opening transition; prompt / first frame / spec / license)"
     },
     {
       "path": "engines/3d/scripts/video-qc.mjs",
       "role": "script",
-      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）",
+      "noteEn": "Cutscene video automated QC (ffprobe specs + freezedetect / blackdetect + first-frame SSIM + 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
@@ -1234,42 +1347,58 @@
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
       "role": "probe",
-      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Intro video (fast lightweight tier) automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
       "role": "probe",
-      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Intro video master (HD tier) automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
       "role": "probe",
-      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Outro video automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
       "role": "probe",
-      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Opening transition video automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-29-lane-runner-smoke.json",
       "role": "probe",
-      "note": "冒烟报告"
+      "note": "冒烟报告",
+      "noteEn": "Smoke-test report"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-28-lane-runner-pwa.json",
       "role": "probe",
-      "note": "PWA 报告"
+      "note": "PWA 报告",
+      "noteEn": "PWA report"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-31-lane-runner-adapt.json",
       "role": "probe",
-      "note": "多视口适配报告"
+      "note": "多视口适配报告",
+      "noteEn": "Multi-viewport adaptation report"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-29-lane-runner-budget.json",
       "role": "probe",
-      "note": "体积预算报告"
+      "note": "体积预算报告",
+      "noteEn": "Size-budget report"
     }
-  ]
+  ],
+  "summaryEn": "Lane Runner 3D: Three lanes. Three worlds. One run.",
+  "unverifiedEn": [
+    "Real devices (iOS Safari / Android Chrome / PWA standalone) have not been physically tested; current probes simulate viewports / safe areas / AppFeel in desktop headless Edge.",
+    "Frame rate and thermal behavior on physical devices have not been measured.",
+    "The 2 AI BGM tracks for this template underwent objective AI acoustic QC only; no human listening review was performed.",
+    "All four cutscene video slots (intro 832×384 fast lightweight tier + 1280×592 master HD tier; outro / opening transition 832×384) passed objective AI QC and contact-sheet visual checks; no human aesthetic review or real-device audio / autoplay testing was performed."
+  ],
+  "localizedEn": true
 }

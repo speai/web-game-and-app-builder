@@ -6,13 +6,13 @@
   "title": "迷你卡丁",
   "titleEn": "Kart Lap",
   "category": {
-    "id": "sports",
+    "id": "3d-racing",
     "label": "竞速街机",
     "labelEn": "Arcade Racing"
   },
   "version": "1.1.0",
   "engineVersion": "1.1.0",
-  "generatedAt": "2026-12-31T17:50:26.537Z",
+  "generatedAt": "2027-01-01T09:56:28.084Z",
   "generatedBy": "scripts/build-gamespec.mjs",
   "summary": "三主题闭合赛道上的旗舰街机卡丁车：金湾海岸（落日 · 棕榈 · 灯塔）、霓虹都市（午夜 · 霓虹 · 高架灯河）、雪山回环（极光 · 松林 · 冰雪回环）。22 个 Blender 5.3 原创 GLB 布景与 4 辆可换色卡丁车，ComfyUI（Z-Image Turbo）天空 / 路面 / 法线 / 横幅贴图与图标启动屏，3 首原创 BGM 与 16 个音效。3-2-1-GO 发车灯、漂移蓄力两级小喷、加速带、3 名 AI 对手与车车碰撞、最快圈 / 总成绩本地榜；计时赛 / 三站杯赛 / 每日赛道三模式，全屏移动端触控 + 键盘双操作与沉浸式 HUD。",
   "stats": {
@@ -139,7 +139,9 @@
         "source": "engines/3d/docs/data/model-licenses.csv"
       }
     ],
-    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。",
+    "assetsEn": "Original assets, distributed with the repository under MIT. Textures, icons and splash screens are generated with local ComfyUI (models under Apache-2.0); 3D models are original Blender 5.3 creations; audio is procedurally synthesized. Individual released assets are CC BY 4.0 or CC0 1.0 as marked in Asset Forge.",
+    "outboundEn": "Game bundle code is MIT; L0 key art, L2 decorative textures and reused L1 BGM are independently stored in assetforge (public CC BY 4.0 or CC0-1.0 as marked per asset). Keep bundled attribution and license files with any redistribution."
   },
   "nodes": [
     {
@@ -164,7 +166,10 @@
       "note": "美术方向、配色、资产清单与参考图的设定来源。",
       "evidence": [
         "engines/3d/assets-src/kart-lap/art-bible.md"
-      ]
+      ],
+      "titleEn": "Art Bible",
+      "toolEn": "Art direction document drafted with human + AI assistance",
+      "noteEn": "Art direction, palette, asset inventory and reference sources."
     },
     {
       "id": "3d:kart-lap:spec",
@@ -196,7 +201,10 @@
       "evidence": [
         "catalog/catalog.json",
         "engines/3d/packages/kernel-kart-lap/package.json"
-      ]
+      ],
+      "titleEn": "Template spec & default configuration",
+      "toolEn": "SpecForge unified catalog + `@games3d/studio-core` template metadata",
+      "noteEn": "Gameplay options 4 · modes 3 · kernel package kernel-kart-lap"
     },
     {
       "id": "3d:kart-lap:kernel",
@@ -230,7 +238,10 @@
       "note": "3 个源文件 · 单测 1 个文件 / 252 行（测试文件存在，本轮未逐模板重放）",
       "evidence": [
         "engines/3d/packages/kernel-kart-lap/test/kernel-kart-lap.test.ts"
-      ]
+      ],
+      "titleEn": "Gameplay kernel · kernel-kart-lap",
+      "toolEn": "TypeScript kernel package (pure logic, no rendering dependency)",
+      "noteEn": "3 source files · 1 unit-test file(s) / 252 lines (test files present; not replayed per template in this record)"
     },
     {
       "id": "3d:kart-lap:model-blender",
@@ -382,7 +393,10 @@
       "evidence": [
         "engines/3d/docs/assets-ledger.csv",
         "engines/3d/assets-src/kart-lap/blender/build-stats.json"
-      ]
+      ],
+      "titleEn": "Original Blender modeling (22 assets)",
+      "toolEn": "Blender 5.3.1",
+      "noteEn": "Scripted modeling plus hand refinement, exported as glTF (meshopt compression); .blend sources live in assets-src/kart-lap/blender/. Blender is a tool (GPL); outputs are original CC0-1.0."
     },
     {
       "id": "3d:kart-lap:comfy:tex-kartlap-sky-coast",
@@ -408,7 +422,12 @@
       "evidence": [
         "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-sky-coast.json",
         "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · kartlap-sky-coast",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-kartlap-sky-coast · 1024×512 · server 3146 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · master original (apps/kart-lap/public/assets/textures/tex-kartlap-sky-coast.png) is not in the asset ledger; this points to the published derivative: tex-kartlap-sky-coast",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:kart-lap:comfy:tex-kartlap-sky-neon",
@@ -434,7 +453,12 @@
       "evidence": [
         "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-sky-neon.json",
         "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · kartlap-sky-neon",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-kartlap-sky-neon · 1024×512 · server 2112 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · master original (apps/kart-lap/public/assets/textures/tex-kartlap-sky-neon.png) is not in the asset ledger; this points to the published derivative: tex-kartlap-sky-neon",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:kart-lap:comfy:tex-kartlap-sky-snow",
@@ -460,7 +484,12 @@
       "evidence": [
         "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-sky-snow.json",
         "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · kartlap-sky-snow",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-kartlap-sky-snow · 1024×512 · server 2107 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · master original (apps/kart-lap/public/assets/textures/tex-kartlap-sky-snow.png) is not in the asset ledger; this points to the published derivative: tex-kartlap-sky-snow",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:kart-lap:comfy:tex-kartlap-road-coast",
@@ -486,7 +515,12 @@
       "evidence": [
         "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-road-coast.json",
         "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · kartlap-road-coast",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-kartlap-road-coast · 1024×1024 · server 4138 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · master original (apps/kart-lap/public/assets/textures/tex-kartlap-road-coast.png) is not in the asset ledger; this points to the published derivative: tex-kartlap-road-coast",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:kart-lap:comfy:tex-kartlap-road-neon",
@@ -512,7 +546,12 @@
       "evidence": [
         "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-road-neon.json",
         "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · kartlap-road-neon",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-kartlap-road-neon · 1024×1024 · server 4134 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · master original (apps/kart-lap/public/assets/textures/tex-kartlap-road-neon.png) is not in the asset ledger; this points to the published derivative: tex-kartlap-road-neon",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:kart-lap:comfy:tex-kartlap-road-snow",
@@ -538,7 +577,12 @@
       "evidence": [
         "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-road-snow.json",
         "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · kartlap-road-snow",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-kartlap-road-snow · 1024×1024 · server 4154 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · master original (apps/kart-lap/public/assets/textures/tex-kartlap-road-snow.png) is not in the asset ledger; this points to the published derivative: tex-kartlap-road-snow",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:kart-lap:comfy:tex-kartlap-banner-coast",
@@ -564,7 +608,12 @@
       "evidence": [
         "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-banner-coast.json",
         "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · kartlap-banner-coast",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-kartlap-banner-coast · 1024×512 · server 2113 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · master original (apps/kart-lap/public/assets/textures/tex-kartlap-banner-coast.png) is not in the asset ledger; this points to the published derivative: tex-kartlap-banner-coast",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:kart-lap:comfy:tex-kartlap-banner-neon",
@@ -590,7 +639,12 @@
       "evidence": [
         "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-banner-neon.json",
         "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · kartlap-banner-neon",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-kartlap-banner-neon · 1024×512 · server 2111 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · master original (apps/kart-lap/public/assets/textures/tex-kartlap-banner-neon.png) is not in the asset ledger; this points to the published derivative: tex-kartlap-banner-neon",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:kart-lap:comfy:tex-kartlap-banner-snow",
@@ -616,7 +670,12 @@
       "evidence": [
         "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-banner-snow.json",
         "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · kartlap-banner-snow",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-kartlap-banner-snow · 1024×512 · server 2246 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · master original (apps/kart-lap/public/assets/textures/tex-kartlap-banner-snow.png) is not in the asset ledger; this points to the published derivative: tex-kartlap-banner-snow",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:kart-lap:comfy:icon-master",
@@ -660,7 +719,12 @@
       "evidence": [
         "engines/3d/assets-src/kart-lap/comfy/jobs/icon-master.json",
         "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "App icon master (derived to 512 / 192 / maskable / apple-touch)",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job icon-master · 1024×1024 · server 4176 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · master original (apps/kart-lap/public/icons/icon-master.png) is not in the asset ledger; this points to the published derivative: icon-512、icon-192、icon-maskable-512、apple-touch-icon",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:kart-lap:comfy:splash-portrait",
@@ -692,7 +756,12 @@
       "evidence": [
         "engines/3d/assets-src/kart-lap/comfy/jobs/splash-portrait.json",
         "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Portrait splash key visual (WebP 1170×2532)",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job splash-portrait · 896×1984 · server 7254 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · master original (apps/kart-lap/public/assets/ui/splash-portrait.png) is not in the asset ledger; this points to the published derivative: splash-portrait、splash-landscape",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:kart-lap:comfy:splash-landscape",
@@ -724,7 +793,12 @@
       "evidence": [
         "engines/3d/assets-src/kart-lap/comfy/jobs/splash-landscape.json",
         "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Landscape splash key visual (WebP 2532×1170)",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job splash-landscape · 1984×896 · server 7247 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\kart-lap\\comfy\\workflows\\z-image-kartlap.json · master original (apps/kart-lap/public/assets/ui/splash-landscape.png) is not in the asset ledger; this points to the published derivative: splash-portrait、splash-landscape",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:kart-lap:assets-image",
@@ -833,7 +907,10 @@
       "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
       "evidence": [
         "engines/3d/docs/assets-ledger.csv"
-      ]
+      ],
+      "titleEn": "Published image assets (textures / icons / splash · 15 items)",
+      "toolEn": "ComfyUI 0.50.0 + Pillow release derivatives",
+      "noteEn": "Published image assets are cropped / compressed / derived from ComfyUI originals to release specs (JPEG / WebP / PNG); per-asset details are in the asset ledger and generation-job nodes."
     },
     {
       "id": "3d:kart-lap:bgm:bgm-coast-breeze",
@@ -860,7 +937,11 @@
         "engines/3d/assets-src/audio/bgm-briefs.json",
         "engines/3d/assets-src/audio/bgm-master.json",
         "engines/3d/docs/assets-ledger.csv"
-      ]
+      ],
+      "titleEn": "BGM · bgm-coast-breeze",
+      "toolEn": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "noteEn": "124 BPM · D major · 58s seamless-loop master · -16.41 LUFS · TP -4.28 dBTP · MP3 160 kbps 48 kHz stereo · objective AI QC passed · no human listening review · mastered 2026-12-31T01:07:07.441Z",
+      "promptEn": "Bright coastal kart racing anthem, driving four-on-the-floor drums, sunny saw lead melody, bouncy bass, surf-rock guitar accents, joyful high-speed summer race, energetic glossy mix, seamless loop."
     },
     {
       "id": "3d:kart-lap:bgm:bgm-neon-pulse",
@@ -887,7 +968,11 @@
         "engines/3d/assets-src/audio/bgm-briefs.json",
         "engines/3d/assets-src/audio/bgm-master.json",
         "engines/3d/docs/assets-ledger.csv"
-      ]
+      ],
+      "titleEn": "BGM · bgm-neon-pulse",
+      "toolEn": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "noteEn": "132 BPM · A minor · 58s seamless-loop master · -16.42 LUFS · TP -3.86 dBTP · MP3 160 kbps 48 kHz stereo · objective AI QC passed · no human listening review · mastered 2026-12-31T01:07:10.478Z",
+      "promptEn": "Energetic neon synthwave racing music, fast stereo arpeggios, punchy kick, square and saw lead, octave synth bass, retro-futuristic night city speed, loud exciting full mix, seamless loop."
     },
     {
       "id": "3d:kart-lap:bgm:bgm-frost-drift",
@@ -914,7 +999,11 @@
         "engines/3d/assets-src/audio/bgm-briefs.json",
         "engines/3d/assets-src/audio/bgm-master.json",
         "engines/3d/docs/assets-ledger.csv"
-      ]
+      ],
+      "titleEn": "BGM · bgm-frost-drift",
+      "toolEn": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "noteEn": "118 BPM · E minor · 58s seamless-loop master · -16.42 LUFS · TP -3.6 dBTP · MP3 160 kbps 48 kHz stereo · objective AI QC passed · no human listening review · mastered 2026-12-31T01:07:13.520Z",
+      "promptEn": "Icy snow mountain kart race, sparkling bell melody, airy cool pads, square bass, crisp light drums, fast drifting groove, exhilarating winter wonderland speed, clean wide mix, seamless loop."
     },
     {
       "id": "3d:kart-lap:audio-procedural",
@@ -1029,7 +1118,10 @@
       "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/kart-lap/audio/ 与 scripts/。",
       "evidence": [
         "engines/3d/docs/assets-ledger.csv"
-      ]
+      ],
+      "titleEn": "Procedural SFX / original synthesis (16 items)",
+      "toolEn": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "noteEn": "Fully procedural code synthesis (no external models; CC0-1.0); synthesis scripts live in assets-src/kart-lap/audio/ and scripts/."
     },
     {
       "id": "3d:kart-lap:assembly",
@@ -1098,7 +1190,10 @@
       "note": "应用包 @games3d/kart-lap-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
       "evidence": [
         "engines/3d/apps/kart-lap/package.json"
-      ]
+      ],
+      "titleEn": "Gameplay app & white-label integration",
+      "toolEn": "TypeScript + Three.js + Vite (@games3d/studio-core white-label config)",
+      "noteEn": "App package @games3d/kart-lap-app@1.1.0 (7 source files); white-label parameters: brand name / tagline / theme / palette preset / brand color / gameplay options."
     },
     {
       "id": "3d:kart-lap:build-bundle",
@@ -1137,7 +1232,10 @@
       "note": "bundle v1.1.0 · 构建于 2026-12-31T17:50:02.265Z · dist 71 文件 / 8.23 MB · app.js 1,176,661 B · app.css 24,134 B",
       "evidence": [
         "engines/3d/.studio-bundles/kart-lap/manifest.json"
-      ]
+      ],
+      "titleEn": "Studio bundle (bundle + dist)",
+      "toolEn": "scripts/studio-bundles.mjs (app.js with all dist assets inlined)",
+      "noteEn": "bundle v1.1.0 · built 2026-12-31T17:50:02.265Z · dist 71 files / 8.23 MB · app.js 1,176,661 B · app.css 24,134 B"
     },
     {
       "id": "3d:kart-lap:export-example",
@@ -1167,7 +1265,10 @@
       "evidence": [
         "engines/3d/examples/kart-lap/kart-lap-1.1.0-single.json",
         "engines/3d/examples/kart-lap/kart-lap-1.1.0-web.json"
-      ]
+      ],
+      "titleEn": "Official example export (v1.1.0 single-file + Web ZIP)",
+      "toolEn": "scripts/single-file.mjs / scripts/examples.mjs",
+      "noteEn": "Single file 7.96 MB (soft 15 / hard 20 MB) · 54 files inlined (23 gzipped) · export verification passed (file:// · Edg/159.0.4402.78 · load 641 ms / first paint 1137 ms) · Web ZIP 73 entries"
     },
     {
       "id": "3d:kart-lap:video",
@@ -1231,7 +1332,12 @@
         "engines/3d/apps/kart-lap/public/assets/video/transition.mp4",
         "engines/3d/assets-src/video/jobs/kart-lap-transition-fast-20261231T165847.json",
         "engines/3d/docs/probes/2026-12-31-video-qc/kart-lap-transition-strip.jpg"
-      ]
+      ],
+      "titleEn": "Cutscene video slots (intro fast + master / outro / opening transition · Wan2.2 I2V-A14B)",
+      "toolEn": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "noteEn": "All four cutscene video slots are published: Intro (fast lightweight tier) 832×384 · 49 frames @16fps · 3.0625s · 1.15 MB · SSIM 0.924 · frozen frames 0 · black frames 0; Intro (master HD tier) 1280×592 · 65 frames @16fps · 4.0625s · 2.68 MB · SSIM 0.946 · frozen frames 0 · black frames 0; Outro 832×384 · 49 frames @16fps · 3.0625s · 0.73 MB · SSIM 0.922 · frozen frames 0 · black frames 0; Opening transition 832×384 · 49 frames @16fps · 3.0625s · 1.58 MB · SSIM 0.923 · frozen frames 0 · black frames 0. Intro first frame = landscape splash screen (I2V anchor); all clips have no audio track. Wan2.2 I2V-A14B nvfp4 and all five models are zero-conditions (Apache-2.0; no revenue threshold / no regional exclusion / no output restrictions); public CC BY 4.0. Objective AI QC (ffprobe specs + freezedetect / blackdetect + first-frame SSIM) and 5-frame contact-sheet AI visual checks passed. The Studio asset library exposes appearance slots for intro (lightweight / HD), outro, opening transition, theme texture and 3D ornament; exports inject intro, opening-transition, outro, theme-texture and 3D-ornament layers. No human aesthetic review was performed.",
+      "licenseEn": "Apache-2.0 (upstream Wan2.2 I2V-A14B, Apache-2.0 zero-conditions) · public CC BY 4.0",
+      "promptEn": null
     }
   ],
   "gates": [
@@ -1242,7 +1348,9 @@
       "status": "pass",
       "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.924（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "nameEn": "Intro video (fast lightweight tier) automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "832×384 · h264 / yuv420p · 49 frames @16fps · 3.0625s · first-frame SSIM 0.924 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "video-qc-master",
@@ -1251,7 +1359,9 @@
       "status": "pass",
       "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.946（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "nameEn": "Intro video master (HD tier) automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "1280×592 · h264 / yuv420p · 65 frames @16fps · 4.0625s · first-frame SSIM 0.946 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "video-qc-outro",
@@ -1260,7 +1370,9 @@
       "status": "pass",
       "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.922（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "nameEn": "Outro video automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "832×384 · h264 / yuv420p · 49 frames @16fps · 3.0625s · first-frame SSIM 0.922 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "video-qc-transition",
@@ -1269,7 +1381,9 @@
       "status": "pass",
       "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.923（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "nameEn": "Opening transition video automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "832×384 · h264 / yuv420p · 49 frames @16fps · 3.0625s · first-frame SSIM 0.923 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "smoke",
@@ -1278,7 +1392,9 @@
       "status": "pass",
       "detail": "12/12 项通过 · app v0.25.0 · 载入 769 ms",
       "date": "2026-12-30",
-      "evidence": "engines/3d/docs/probes/2026-12-30-kart-lap-smoke.json"
+      "evidence": "engines/3d/docs/probes/2026-12-30-kart-lap-smoke.json",
+      "nameEn": "Smoke test (headless browser load + play)",
+      "detailEn": "12/12 checks passed · app v0.25.0 · load 769 ms"
     },
     {
       "id": "pwa",
@@ -1287,7 +1403,9 @@
       "status": "pass",
       "detail": "12/12 项通过 · app v0.25.0",
       "date": "2026-12-30",
-      "evidence": "engines/3d/docs/probes/2026-12-30-kart-lap-pwa.json"
+      "evidence": "engines/3d/docs/probes/2026-12-30-kart-lap-pwa.json",
+      "nameEn": "PWA offline & install check",
+      "detailEn": "12/12 checks passed · app v0.25.0"
     },
     {
       "id": "adapt",
@@ -1296,7 +1414,9 @@
       "status": "pass",
       "detail": "检查 67/67 · AppFeel 8/8 · 矩阵 46/46 · 探针 6/6 · 安全区 6/6 · 运行时 1/1",
       "date": "2026-12-30",
-      "evidence": "engines/3d/docs/probes/2026-12-30-kart-lap-adapt.json"
+      "evidence": "engines/3d/docs/probes/2026-12-30-kart-lap-adapt.json",
+      "nameEn": "Multi-viewport adaptation + safe area + AppFeel audit",
+      "detailEn": "checks 67/67 · AppFeel 8/8 · matrix 46/46 · probes 6/6 · safe area 6/6 · runtime 1/1"
     },
     {
       "id": "budget",
@@ -1305,7 +1425,9 @@
       "status": "pass",
       "detail": "13 项预算 · 软警告 1 · 待补 0",
       "date": "2026-12-30",
-      "evidence": "engines/3d/docs/probes/2026-12-30-kart-lap-budget.json"
+      "evidence": "engines/3d/docs/probes/2026-12-30-kart-lap-budget.json",
+      "nameEn": "Size budget check",
+      "detailEn": "13 budget checks · soft warnings 1 · pending 0"
     },
     {
       "id": "single-verify",
@@ -1314,7 +1436,9 @@
       "status": "pass",
       "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 641 ms / 首屏 1137 ms · 内联 54 文件",
       "date": "2026-12-31",
-      "evidence": "engines/3d/examples/kart-lap/kart-lap-1.1.0-single.json"
+      "evidence": "engines/3d/examples/kart-lap/kart-lap-1.1.0-single.json",
+      "nameEn": "Single-file export verification (browser file:// run)",
+      "detailEn": "verify.ok=true · Edg/159.0.4402.78 · load 641 ms / first paint 1137 ms · 54 files inlined"
     },
     {
       "id": "unit",
@@ -1322,7 +1446,9 @@
       "kind": "unit",
       "status": "unknown",
       "detail": "1 个测试文件 / 252 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
-      "evidence": "engines/3d/packages/kernel-kart-lap/test/kernel-kart-lap.test.ts"
+      "evidence": "engines/3d/packages/kernel-kart-lap/test/kernel-kart-lap.test.ts",
+      "nameEn": "Kernel unit-test file",
+      "detailEn": "1 test file(s) / 252 lines present; full 3D engine suite measured on 2026-12-31 (847/847 passing); this record did not re-run tests per template."
     }
   ],
   "unverified": [
@@ -1335,17 +1461,20 @@
     {
       "path": "engines/3d/apps/kart-lap/assets.manifest.json",
       "role": "manifest",
-      "note": "63 条素材记录"
+      "note": "63 条素材记录",
+      "noteEn": "63 asset records"
     },
     {
       "path": "engines/3d/docs/assets-ledger.csv",
       "role": "ledger",
-      "note": "素材账本（全站 1,243 条）"
+      "note": "素材账本（全站 1,243 条）",
+      "noteEn": "Asset ledger (1,243 entries site-wide)"
     },
     {
       "path": "engines/3d/docs/data/model-licenses.csv",
       "role": "ledger",
-      "note": "上游模型许可登记"
+      "note": "上游模型许可登记",
+      "noteEn": "Upstream model license registry"
     },
     {
       "path": "engines/3d/assets-src/kart-lap/art-bible.md",
@@ -1362,12 +1491,14 @@
     {
       "path": "engines/3d/assets-src/kart-lap/blender/build-stats.json",
       "role": "job",
-      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）",
+      "noteEn": "Blender batch-modeling stats (tris / vertices / exportMs)"
     },
     {
       "path": "engines/3d/assets-src/kart-lap/comfy/jobs/jobs.json",
       "role": "job",
-      "note": "12 个 ComfyUI 出图任务"
+      "note": "12 个 ComfyUI 出图任务",
+      "noteEn": "12 ComfyUI image-generation jobs"
     },
     {
       "path": "engines/3d/assets-src/kart-lap/comfy/jobs/tex-kartlap-sky-coast.json",
@@ -1424,32 +1555,38 @@
     {
       "path": "engines/3d/assets-src/audio/bgm-briefs.json",
       "role": "brief",
-      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性",
+      "noteEn": "Prompt / BPM / key for 55 AI BGM tracks"
     },
     {
       "path": "engines/3d/assets-src/audio/bgm-master.json",
       "role": "master",
-      "note": "55 首 AI BGM 的母带 QC 记录"
+      "note": "55 首 AI BGM 的母带 QC 记录",
+      "noteEn": "Mastering QC records for 55 AI BGM tracks"
     },
     {
       "path": "engines/3d/.studio-bundles/kart-lap/manifest.json",
       "role": "bundle",
-      "note": "bundle v1.1.0 · dist 71 文件"
+      "note": "bundle v1.1.0 · dist 71 文件",
+      "noteEn": "bundle v1.1.0 · dist 71 files"
     },
     {
       "path": "engines/3d/examples/kart-lap/kart-lap-1.1.0-web.json",
       "role": "example",
-      "note": "Web ZIP 73 条目"
+      "note": "Web ZIP 73 条目",
+      "noteEn": "Web ZIP · 73 entries"
     },
     {
       "path": "engines/3d/assets-src/video/briefs.json",
       "role": "brief",
-      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）",
+      "noteEn": "60 cutscene video briefs (20 templates × intro fast + master / outro / opening transition; prompt / first frame / spec / license)"
     },
     {
       "path": "engines/3d/scripts/video-qc.mjs",
       "role": "script",
-      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）",
+      "noteEn": "Cutscene video automated QC (ffprobe specs + freezedetect / blackdetect + first-frame SSIM + 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
@@ -1458,42 +1595,58 @@
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
       "role": "probe",
-      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Intro video (fast lightweight tier) automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
       "role": "probe",
-      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Intro video master (HD tier) automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
       "role": "probe",
-      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Outro video automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
       "role": "probe",
-      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Opening transition video automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-30-kart-lap-smoke.json",
       "role": "probe",
-      "note": "冒烟报告"
+      "note": "冒烟报告",
+      "noteEn": "Smoke-test report"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-30-kart-lap-pwa.json",
       "role": "probe",
-      "note": "PWA 报告"
+      "note": "PWA 报告",
+      "noteEn": "PWA report"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-30-kart-lap-adapt.json",
       "role": "probe",
-      "note": "多视口适配报告"
+      "note": "多视口适配报告",
+      "noteEn": "Multi-viewport adaptation report"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-30-kart-lap-budget.json",
       "role": "probe",
-      "note": "体积预算报告"
+      "note": "体积预算报告",
+      "noteEn": "Size-budget report"
     }
-  ]
+  ],
+  "summaryEn": "Kart Lap: Three-world arcade kart racing with drift boosts, boost pads and a daily track.",
+  "unverifiedEn": [
+    "Real devices (iOS Safari / Android Chrome / PWA standalone) have not been physically tested; current probes simulate viewports / safe areas / AppFeel in desktop headless Edge.",
+    "Frame rate and thermal behavior on physical devices have not been measured.",
+    "The 3 AI BGM tracks for this template underwent objective AI acoustic QC only; no human listening review was performed.",
+    "All four cutscene video slots (intro 832×384 fast lightweight tier + 1280×592 master HD tier; outro / opening transition 832×384) passed objective AI QC and contact-sheet visual checks; no human aesthetic review or real-device audio / autoplay testing was performed."
+  ],
+  "localizedEn": true
 }

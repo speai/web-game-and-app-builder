@@ -1,0 +1,72 @@
+{
+  "slug": "unit-converter",
+  "title": "单位换算",
+  "titleEn": "Unit Converter",
+  "tagline": "长度、质量、温度、体积、数据与速度的即时换算",
+  "taglineEn": "Instant conversion for length, mass, temperature, volume, data and speed",
+  "summary": "日常与工程场景都够用的多类别单位换算器：实时换算、小数位可调、公式可见、结果一键复制，并可将当前换算编码为分享链接。",
+  "summaryEn": "A multi-category converter for everyday and engineering use: live conversion, adjustable precision, visible formula, one-tap copy and a shareable link that encodes the current conversion.",
+  "appFamily": "tool",
+  "capabilities": ["offline", "pwa", "share-link"],
+  "tags": ["换算", "计算", "长度", "温度", "工具", "converter", "calculator", "units"],
+  "glyph": "⇄",
+  "tone": ["#4ecdc4", "#8aa4ff"],
+  "version": "0.3.0-alpha.1",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创（CC0-1.0）：界面与图标均由代码实时绘制，不使用任何外部素材。",
+    "assetsEn": "Procedural originals (CC0-1.0): every visual and glyph is drawn in code; no external assets are used.",
+    "models": []
+  },
+  "options": [
+    {
+      "key": "defaultCategory",
+      "kind": "choice",
+      "label": "默认类别",
+      "labelEn": "Default category",
+      "help": "打开应用时默认选中的换算类别",
+      "helpEn": "Conversion category selected when the app opens",
+      "default": "length",
+      "choices": [
+        { "value": "length", "label": "长度", "labelEn": "Length" },
+        { "value": "mass", "label": "质量", "labelEn": "Mass" },
+        { "value": "temperature", "label": "温度", "labelEn": "Temperature" },
+        { "value": "volume", "label": "体积", "labelEn": "Volume" },
+        { "value": "data", "label": "数据", "labelEn": "Data" },
+        { "value": "speed", "label": "速度", "labelEn": "Speed" }
+      ]
+    },
+    {
+      "key": "decimals",
+      "kind": "number",
+      "label": "小数位数",
+      "labelEn": "Decimal places",
+      "help": "换算结果保留的小数位数（自动去除多余的尾随 0）",
+      "helpEn": "Digits after the decimal point (trailing zeros are trimmed)",
+      "default": 4,
+      "min": 0,
+      "max": 8,
+      "step": 1,
+      "unit": "位",
+      "unitEn": "digits"
+    },
+    {
+      "key": "showFormula",
+      "kind": "toggle",
+      "label": "显示换算公式",
+      "labelEn": "Show formula",
+      "help": "在结果下方展示换算系数或温度公式",
+      "helpEn": "Show the conversion factor or temperature formula below the result",
+      "default": true
+    },
+    {
+      "key": "quickValues",
+      "kind": "toggle",
+      "label": "快捷数值",
+      "labelEn": "Quick values",
+      "help": "显示 1 / 10 / 100 / 1000 等一键填入按钮",
+      "helpEn": "Show one-tap preset values such as 1 / 10 / 100 / 1000",
+      "default": true
+    }
+  ]
+}

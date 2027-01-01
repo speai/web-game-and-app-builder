@@ -13,7 +13,7 @@
 //   /forge-assets/3d/bundles   → engines/3d/apps/studio/dist/bundles（3D 导出内核 bundle）
 //   /forge-assets/3d/legal     → engines/3d/apps/studio/dist/legal
 //   /forge-assets/3d/shots     → engines/3d/apps/studio/dist/shots
-//   /forge-assets/gamespec     → gamespec/（143 份制作档案）
+//   /forge-assets/gamespec     → gamespec/（143 份游戏制作档案；Web 应用 AppSpec 由适配器内嵌生成，无需静态文件）
 //   /forge-assets/assetforge   → assetforge/{catalog.json,ATTRIBUTION.md} + 素材文件（2D / 3D）
 //   /play/                     → engines/2d/dist-pages/play（旧版 125 份在线试玩，保留直达入口）
 import { spawnSync } from 'node:child_process';
@@ -131,6 +131,12 @@ const check = (condition, msg) => {
 
 check(fs.existsSync(path.join(OUT, 'index.html')), '缺 index.html');
 for (const ent of catalog.entries) {
+  if (ent.appKind === 'app') {
+    // Web 应用模板是纯前端单文件/iframe，AppSpec 与预览均由工作台适配器内嵌提供，无静态 forge-assets 依赖。
+    check(ent.engine === 'web', `应用条目应为 web 引擎: ${ent.id}`);
+    check(Array.isArray(ent.capabilities), `Web 应用缺 capabilities 数组: ${ent.id}`);
+    continue;
+  }
   check(fs.existsSync(path.join(OUT, 'forge-assets', 'gamespec', ent.engine, `${ent.slug}.json`)), `缺 GameSpec: ${ent.engine}/${ent.slug}`);
   if (ent.engine === '2d') {
     check(fs.existsSync(path.join(OUT, 'forge-assets', '2d', 'runtimes', path.basename(ent.runtime || ''))), `缺 2D runtime: ${ent.runtime}`);
@@ -164,6 +170,8 @@ const summary = {
   bytes,
   mib: +(bytes / 1024 / 1024).toFixed(2),
   catalogTemplates: catalog.entries.length,
+  catalogByKind: catalog.counts?.byKind ?? null,
+  webApps: catalog.entries.filter((e) => e.appKind === 'app').length,
   assetforgeAssets: af.assets.length,
   legacyPlay: fs.existsSync(path.join(OUT, 'play', 'index.html')),
   checks: { templates: catalog.entries.length, assetUrls: af.assets.length, problems: 0 },

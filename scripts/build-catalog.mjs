@@ -28,11 +28,61 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..');
 const E2 = join(ROOT, 'engines', '2d');
 const E3 = join(ROOT, 'engines', '3d');
+const EW = join(ROOT, 'engines', 'web');
 const OUT = join(ROOT, 'catalog', 'catalog.json');
 
 const SCHEMA_VERSION = 1;
 /** 目录规模基线：引擎模板数变化时必须同步更新这里（防静默漂移）。 */
-const EXPECTED = { total: 143, '2d': 123, '3d': 20 };
+const EXPECTED = { total: 149, '2d': 123, '3d': 20, web: 6 };
+
+/** 2D 题材英文名（2D 源头 CATEGORIES 只有中文 label；统一目录补齐双语）。 */
+const CAT_EN_2D = {
+  merge: 'Number Merge',
+  arcade: 'Arcade Reflex',
+  puzzle: 'Grid Puzzle',
+  board: 'Board & Strategy',
+  quiz: 'Quiz & Trivia',
+  casual: 'Casual & Creative',
+};
+
+/** 3D 细分题材的稳定全局 id（原 Studio category 字段是粗分组，多个细分会重复，不能直接当作筛选键）。 */
+const GENRE_ID_3D = {
+  跑酷: '3d-runner',
+  解谜: '3d-puzzle',
+  街机: '3d-arcade',
+  体育: '3d-sports',
+  平台跳跃: '3d-platformer',
+  益智消除: '3d-match',
+  益智推箱: '3d-sokoban',
+  创意沙盘: '3d-diorama',
+  立体益智: '3d-puzzle-3d',
+  策略: '3d-strategy',
+  音乐节奏: '3d-rhythm',
+  休闲装扮: '3d-cozy',
+  竞速街机: '3d-racing',
+  放置经营: '3d-idle',
+  找物解谜: '3d-hidden',
+  动作肉鸽: '3d-roguelike',
+};
+
+/** 应用家族（7 类非游戏应用）：顺序即工作台一级分类 chip 的顺序，全部保留（计数可为 0，用于空态指引）。 */
+const WEB_FAMILIES = [
+  { id: 'tool', label: '工具', labelEn: 'Tools' },
+  { id: 'learning', label: '学习', labelEn: 'Learning' },
+  { id: 'marketing', label: '活动与营销', labelEn: 'Events & Marketing' },
+  { id: 'showcase', label: '展示', labelEn: 'Showcase' },
+  { id: 'creative', label: '创意生活', labelEn: 'Creative & Life' },
+  { id: 'data', label: '数据', labelEn: 'Data' },
+  { id: 'generator', label: '生成器', labelEn: 'Generators' },
+];
+const WEB_FAMILY_MAP = new Map(WEB_FAMILIES.map((f) => [f.id, f]));
+const WEB_SLUG_ORDER = ['pomodoro', 'unit-converter', 'flashcards', 'event-landing', 'white-noise', 'cover-studio'];
+const WEB_CAPABILITY_KEYS = new Set(['offline', 'pwa', 'audio', 'image-export', 'svg-export', 'audio-export', 'storage', 'share-link', 'csv-export']);
+const WEB_THEMES = [
+  { id: 'midnight', label: '午夜', labelEn: 'Midnight', bg: '#0d1020', surface: '#171c33', ink: '#f3f5ff', accent: '#8aa4ff', dark: true },
+  { id: 'paper', label: '纸白', labelEn: 'Paper', bg: '#f5f0e6', surface: '#fffdf8', ink: '#231d15', accent: '#c4561f', dark: false },
+  { id: 'forest', label: '松林', labelEn: 'Forest', bg: '#0c1d17', surface: '#142b22', ink: '#effbf4', accent: '#62d49c', dark: true },
+];
 
 const checkMode = process.argv.includes('--check');
 const problems = [];
@@ -141,6 +191,22 @@ async function load3d() {
   return { pkg, s, sheet, sheetBySlug };
 }
 
+/* ------------------------------------------------------------ sources: Web */
+
+function loadWeb() {
+  const pkg = readJson(join(EW, 'package.json'));
+  const dir = join(EW, 'templates');
+  if (!existsSync(dir)) throw new Error('缺少目录：engines/web/templates');
+  const manifests = readdirSync(dir)
+    .filter((name) => existsSync(join(dir, name, 'manifest.json')))
+    .map((name) => {
+      const manifest = readJson(join(dir, name, 'manifest.json'));
+      if (manifest.slug !== name) problems.push(`Web 模板目录名与 manifest.slug 不一致：${name} vs ${manifest.slug}`);
+      return manifest;
+    });
+  return { pkg, manifests };
+}
+
 /* ------------------------------------------------------------ build 2D entries */
 
 function build2dEntries({ c, i18n, runtimeToApp, exampleById, catLabel }) {
@@ -164,6 +230,8 @@ function build2dEntries({ c, i18n, runtimeToApp, exampleById, catLabel }) {
     return {
       id: `2d:${t.id}`,
       engine: '2d',
+      appKind: 'game',
+      appFamily: 'game',
       slug: t.id,
       order: i + 1,
       title: t.name,
@@ -172,7 +240,7 @@ function build2dEntries({ c, i18n, runtimeToApp, exampleById, catLabel }) {
       taglineEn: en.tagline ?? null,
       summary: t.summary,
       summaryEn: en.description ?? null,
-      category: { id: catId, label },
+      category: { id: catId, label, labelEn: CAT_EN_2D[catId] ?? label },
       tags: [...(c.TEMPLATE_KEYWORDS[t.id] ?? [])],
       sourceDir: appRel ? `engines/2d/${appRel}` : null,
       runtime: runtimeRel,
@@ -232,9 +300,14 @@ function build3dEntries({ s, sheetBySlug }) {
     const shotRel = pickShot(t.slug);
     if (!shotRel) problems.push(`3D 截图缺失：engines/3d/docs/shots/${t.slug}/*.png`);
 
+    const genreId = GENRE_ID_3D[t.categoryLabel];
+    if (!genreId) problems.push(`3D 题材 ${t.categoryLabel} 缺少稳定 genre id 映射`);
+
     return {
       id: `3d:${t.slug}`,
       engine: '3d',
+      appKind: 'game',
+      appFamily: 'game',
       slug: t.slug,
       order: t.order,
       title: t.name,
@@ -243,9 +316,9 @@ function build3dEntries({ s, sheetBySlug }) {
       taglineEn: t.taglineEn,
       summary: t.description,
       summaryEn: t.descriptionEn,
-      // 3D 的 category（run/puzzle/arcade/sports/platformer/strategy）是 Studio 的粗分组；
-      // 模板卡片上展示的细分题材是 categoryLabel（16 种，例如 解谜 / 益智推箱 / 体育）。
-      category: { id: t.category, label: t.categoryLabel, labelEn: t.categoryLabelEn },
+      // 3D Studio 的 category（run/puzzle/arcade/...）是粗分组，多个细分题材会重复；
+      // 统一目录用 GENRE_ID_3D 映射出的稳定唯一 id（如 3d-puzzle / 3d-sokoban），label 仍是 16 种细分题材。
+      category: { id: genreId ?? `3d-${t.category}`, label: t.categoryLabel, labelEn: t.categoryLabelEn },
       tags: [],
       sourceDir: appRel,
       art: { kind: 'image', icon: iconRel, shot: shotRel },
@@ -296,12 +369,86 @@ function build3dEntries({ s, sheetBySlug }) {
   });
 }
 
+/* ------------------------------------------------------------ build Web entries */
+
+function normalizeWebOption(slug, o) {
+  const base = {
+    key: o.key,
+    kind: o.kind,
+    label: o.label,
+    labelEn: o.labelEn,
+    ...(o.help ? { help: o.help } : {}),
+    ...(o.helpEn ? { helpEn: o.helpEn } : {}),
+    default: o.default,
+  };
+  if (o.kind === 'choice') {
+    base.choices = (o.choices ?? []).map((ch) => ({ value: ch.value, label: ch.label, labelEn: ch.labelEn }));
+  } else if (o.kind === 'number') {
+    for (const k of ['min', 'max', 'step', 'unit', 'unitEn']) if (o[k] !== undefined) base[k] = o[k];
+  } else if (o.kind === 'text') {
+    if (o.maxLength !== undefined) base.maxLength = o.maxLength;
+  }
+  if (!base.labelEn) problems.push(`Web 模板 ${slug} 的配置项 ${o.key} 缺 labelEn`);
+  return base;
+}
+
+function buildWebEntries({ manifests }) {
+  const ordered = [...manifests].sort((a, b) => {
+    const ia = WEB_SLUG_ORDER.indexOf(a.slug);
+    const ib = WEB_SLUG_ORDER.indexOf(b.slug);
+    return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib) || a.slug.localeCompare(b.slug);
+  });
+  return ordered.map((m, i) => {
+    const slug = m.slug;
+    const dirRel = `engines/web/templates/${slug}`;
+    const manifestRel = `${dirRel}/manifest.json`;
+    if (!existsSync(join(ROOT, manifestRel))) problems.push(`Web 模板清单缺失：${manifestRel}`);
+    if (!existsSync(join(EW, 'src', 'templates', `${slug}.ts`))) problems.push(`Web 模板运行时缺失：engines/web/src/templates/${slug}.ts`);
+    const fam = WEB_FAMILY_MAP.get(m.appFamily);
+    if (!fam) problems.push(`Web 模板 ${slug} 的 appFamily 不合法：${m.appFamily}`);
+    if (!WEB_SLUG_ORDER.includes(slug)) problems.push(`Web 模板 ${slug} 不在试点清单（${WEB_SLUG_ORDER.join(', ')}）`);
+    for (const k of ['titleEn', 'taglineEn', 'summaryEn']) {
+      if (!m[k]) problems.push(`Web 模板 ${slug} 缺英文 ${k}`);
+    }
+    if (!Array.isArray(m.capabilities) || m.capabilities.length === 0) problems.push(`Web 模板 ${slug} 缺 capabilities`);
+    for (const cap of m.capabilities ?? []) {
+      if (!WEB_CAPABILITY_KEYS.has(cap)) problems.push(`Web 模板 ${slug} 含未知能力：${cap}`);
+    }
+    if (!m.license?.assetsEn) problems.push(`Web 模板 ${slug} 缺英文许可说明 license.assetsEn`);
+    return {
+      id: `web:${slug}`,
+      engine: 'web',
+      appKind: 'app',
+      appFamily: m.appFamily,
+      capabilities: [...(m.capabilities ?? [])],
+      slug,
+      order: i + 1,
+      title: m.title,
+      titleEn: m.titleEn ?? null,
+      tagline: m.tagline,
+      taglineEn: m.taglineEn ?? null,
+      summary: m.summary,
+      summaryEn: m.summaryEn ?? null,
+      category: { id: fam?.id ?? m.appFamily, label: fam?.label ?? m.appFamily, labelEn: fam?.labelEn ?? m.appFamily },
+      tags: [...(m.tags ?? [])],
+      sourceDir: dirRel,
+      runtime: null,
+      example: null,
+      art: { kind: 'glyph', glyph: m.glyph, toneA: m.tone?.[0] ?? '#8aa4ff', toneB: m.tone?.[1] ?? '#5eead4' },
+      options: (m.options ?? []).map((o) => normalizeWebOption(slug, o)),
+      optionCount: (m.options ?? []).length,
+      license: { code: m.license?.code ?? 'MIT', assets: m.license?.assets ?? '', assetsEn: m.license?.assetsEn ?? '', models: [...(m.license?.models ?? [])] },
+      engineMeta: { badge: 'Web', family: m.appFamily, version: m.version, manifest: manifestRel },
+    };
+  });
+}
+
 /* ------------------------------------------------------------ engine blocks */
 
-function buildEngines({ pkg2, c, pkg3, s, entries2d, entries3d }) {
+function buildEngines({ pkg2, c, pkg3, s, pkgWeb, entries2d, entries3d, entriesWeb }) {
   const count2d = new Map();
   for (const e of entries2d) count2d.set(e.category.id, (count2d.get(e.category.id) ?? 0) + 1);
-  // 3D 用细分题材（category.label）计数，避免粗分组把 16 种题材压成 6 类
+  // 3D 按细分题材（category.label）计数，id 使用稳定 genre id（3d-*）
   const cats3d = [];
   const cat3Index = new Map();
   for (const e of entries3d) {
@@ -313,6 +460,8 @@ function buildEngines({ pkg2, c, pkg3, s, entries2d, entries3d }) {
     }
     it.count++;
   }
+  const countWeb = new Map();
+  for (const e of entriesWeb) countWeb.set(e.category.id, (countWeb.get(e.category.id) ?? 0) + 1);
 
   const themes3d = s.THEME_KEYS.map((k) => {
     const t = s.STUDIO_THEMES[k];
@@ -340,6 +489,7 @@ function buildEngines({ pkg2, c, pkg3, s, entries2d, entries3d }) {
       categories: c.CATEGORIES.filter((x) => x.id !== 'all').map((x) => ({
         id: x.id,
         label: x.label,
+        labelEn: CAT_EN_2D[x.id] ?? x.label,
         count: count2d.get(x.id) ?? 0,
       })),
       themes: c.SKINS.map((s2) => ({ id: s2.id, label: s2.name, mood: s2.mood, dark: s2.dark, bg: s2.bg, accent: s2.accent })),
@@ -365,6 +515,21 @@ function buildEngines({ pkg2, c, pkg3, s, entries2d, entries3d }) {
       exportFormats: ['single-html', 'pwa-zip', 'static-zip'],
       exportLimits: s.EXPORT_LIMITS,
     },
+    web: {
+      id: 'web',
+      label: 'Web 应用引擎',
+      labelEn: 'Web App Engine',
+      repoDir: 'engines/web',
+      packageName: pkgWeb.name,
+      version: pkgWeb.version,
+      description: '纯前端 Web 应用运行时：无远程依赖、可离线、可导出单文件 HTML / PWA 套件 / 静态站点包；配置面板支持选项、开关、数字与文本。',
+      templateCount: entriesWeb.length,
+      categories: WEB_FAMILIES.map((f) => ({ id: f.id, label: f.label, labelEn: f.labelEn, count: countWeb.get(f.id) ?? 0 })),
+      themes: WEB_THEMES,
+      stylePacks: [],
+      capabilities: [...WEB_CAPABILITY_KEYS],
+      exportFormats: ['single-html', 'pwa-zip', 'static-zip'],
+    },
   };
 }
 
@@ -377,11 +542,14 @@ function validate(catalog) {
   if (entries.length !== EXPECTED.total) errs.push(`条目数 ${entries.length} ≠ 基线 ${EXPECTED.total}`);
   if (counts.byEngine['2d'] !== EXPECTED['2d']) errs.push(`2D 条目数 ${counts.byEngine['2d']} ≠ 基线 ${EXPECTED['2d']}`);
   if (counts.byEngine['3d'] !== EXPECTED['3d']) errs.push(`3D 条目数 ${counts.byEngine['3d']} ≠ 基线 ${EXPECTED['3d']}`);
+  if (counts.byEngine.web !== EXPECTED.web) errs.push(`Web 条目数 ${counts.byEngine.web} ≠ 基线 ${EXPECTED.web}`);
+  if (counts.byKind?.game !== EXPECTED['2d'] + EXPECTED['3d']) errs.push(`byKind.game ${counts.byKind?.game} ≠ ${EXPECTED['2d'] + EXPECTED['3d']}`);
+  if (counts.byKind?.app !== EXPECTED.web) errs.push(`byKind.app ${counts.byKind?.app} ≠ ${EXPECTED.web}`);
 
   const ids = new Set();
-  const perEngineSlug = { '2d': new Set(), '3d': new Set() };
+  const perEngineSlug = { '2d': new Set(), '3d': new Set(), web: new Set() };
   for (const e of entries) {
-    if (!/^(2d|3d):[a-z0-9][a-z0-9-]*$/.test(e.id)) errs.push(`id 格式不合法：${e.id}`);
+    if (!/^(2d|3d|web):[a-z0-9][a-z0-9-]*$/.test(e.id)) errs.push(`id 格式不合法：${e.id}`);
     if (ids.has(e.id)) errs.push(`id 重复：${e.id}`);
     ids.add(e.id);
     if (!e.engine || !e.slug) errs.push(`条目缺少 engine/slug：${e.id}`);
@@ -389,8 +557,21 @@ function validate(catalog) {
     if (perEngineSlug[e.engine]?.has(e.slug)) errs.push(`同引擎 slug 重复：${e.id}`);
     perEngineSlug[e.engine]?.add(e.slug);
 
+    const expectKind = e.engine === 'web' ? 'app' : 'game';
+    if (e.appKind !== expectKind) errs.push(`appKind 与 engine 不一致：${e.id}（${e.appKind}）`);
+    if (expectKind === 'game' && e.appFamily !== 'game') errs.push(`游戏 appFamily 必须为 game：${e.id}`);
+    if (expectKind === 'app') {
+      if (!WEB_FAMILY_MAP.has(e.appFamily)) errs.push(`应用 appFamily 不合法：${e.id} → ${e.appFamily}`);
+      if (e.appFamily !== e.category?.id) errs.push(`应用 category 应等于 appFamily：${e.id}`);
+      if (!Array.isArray(e.capabilities) || e.capabilities.length === 0) errs.push(`应用缺 capabilities：${e.id}`);
+      if (!Array.isArray(e.tags) || e.tags.length === 0) errs.push(`应用缺 tags：${e.id}`);
+      if (!e.titleEn || !e.taglineEn || !e.summaryEn) errs.push(`应用缺英文元信息：${e.id}`);
+      if (e.runtime !== null || e.example !== null) errs.push(`Web 应用 runtime/example 应为 null：${e.id}`);
+    }
+
     if (!e.sourceDir || !existsSync(join(ROOT, e.sourceDir))) errs.push(`sourceDir 不存在：${e.id} → ${e.sourceDir}`);
     if (!e.category?.id || !e.category?.label) errs.push(`category 缺失：${e.id}`);
+    if (!e.category?.labelEn) errs.push(`category 缺 labelEn：${e.id}`);
     const engCats = engines[e.engine]?.categories ?? [];
     if (e.category?.id && !engCats.some((c) => c.id === e.category.id && c.label === e.category.label)) {
       errs.push(`category ${e.category.id}/${e.category.label} 不在引擎 ${e.engine} 的 categories 中（${e.id}）`);
@@ -399,13 +580,29 @@ function validate(catalog) {
     for (const o of e.options ?? []) {
       if (!o.key || o.key !== o.key.trim()) errs.push(`option key 不合法：${e.id} → ${o.key}`);
       if (o.default === undefined || o.default === null || o.default === '') errs.push(`option ${e.id}.${o.key} 缺默认值`);
+      if (e.engine === 'web' && !o.labelEn) errs.push(`option 缺 labelEn：${e.id}.${o.key}`);
       if (o.kind === 'choice') {
         if (!Array.isArray(o.choices) || o.choices.length < 2) errs.push(`choice 选项过少：${e.id}.${o.key}`);
         if (!o.choices?.some((ch) => ch.value === o.default)) {
           errs.push(`choice 默认值 ${o.default} 不在候选中：${e.id}.${o.key}`);
         }
+        for (const ch of o.choices ?? []) {
+          if (e.engine === 'web' && !ch.labelEn) errs.push(`choice 缺 labelEn：${e.id}.${o.key}.${ch.value}`);
+        }
       } else if (o.kind === 'toggle') {
         if (typeof o.default !== 'boolean') errs.push(`toggle 默认值不是布尔：${e.id}.${o.key}`);
+      } else if (o.kind === 'number') {
+        if (typeof o.default !== 'number' || !Number.isFinite(o.default)) errs.push(`number 默认值不是数字：${e.id}.${o.key}`);
+        if (o.min !== undefined && o.max !== undefined && o.min > o.max) errs.push(`number 范围非法：${e.id}.${o.key}`);
+        if (o.min !== undefined && o.default < o.min) errs.push(`number 默认值低于 min：${e.id}.${o.key}`);
+        if (o.max !== undefined && o.default > o.max) errs.push(`number 默认值高于 max：${e.id}.${o.key}`);
+        if (e.engine === 'web' && !o.unit && !o.unitEn) errs.push(`Web number 选项缺单位：${e.id}.${o.key}`);
+      } else if (o.kind === 'text') {
+        if (typeof o.default !== 'string') errs.push(`text 默认值不是字符串：${e.id}.${o.key}`);
+        if (typeof o.default === 'string' && o.maxLength !== undefined && Array.from(o.default).length > o.maxLength) {
+          errs.push(`text 默认值超过 maxLength：${e.id}.${o.key}`);
+        }
+        if (e.engine === 'web' && !(o.maxLength >= 1)) errs.push(`Web text 选项缺 maxLength：${e.id}.${o.key}`);
       } else errs.push(`未知 option kind：${e.id}.${o.key} → ${o.kind}`);
     }
     if (e.optionCount !== e.options?.length) errs.push(`optionCount 不一致：${e.id}`);
@@ -436,23 +633,29 @@ function validate(catalog) {
 async function main() {
   const sources2d = await load2d();
   const sources3d = await load3d();
+  const sourcesWeb = loadWeb();
 
   const entries2d = build2dEntries(sources2d);
   const entries3d = build3dEntries(sources3d);
+  const entriesWeb = buildWebEntries(sourcesWeb);
   const engines = buildEngines({
     pkg2: sources2d.pkg,
     c: sources2d.c,
     pkg3: sources3d.pkg,
     s: sources3d.s,
+    pkgWeb: sourcesWeb.pkg,
     entries2d,
     entries3d,
+    entriesWeb,
   });
 
-  const entries = [...entries2d, ...entries3d];
+  const entries = [...entries2d, ...entries3d, ...entriesWeb];
   const byCategory = {
     '2d': Object.fromEntries(engines['2d'].categories.map((c) => [c.id, c.count])),
     '3d': Object.fromEntries(engines['3d'].categories.map((c) => [c.label, c.count])),
+    web: Object.fromEntries(engines.web.categories.map((c) => [c.id, c.count])),
   };
+  const byFamily = Object.fromEntries(['game', ...WEB_FAMILIES.map((f) => f.id)].map((f) => [f, entries.filter((e) => e.appFamily === f).length]));
 
   const catalog = {
     schemaVersion: SCHEMA_VERSION,
@@ -464,7 +667,18 @@ async function main() {
       byEngine: {
         '2d': entries2d.length,
         '3d': entries3d.length,
+        web: entriesWeb.length,
       },
+      byRuntime: {
+        '2d': entries2d.length,
+        '3d': entries3d.length,
+        web: entriesWeb.length,
+      },
+      byKind: {
+        game: entries2d.length + entries3d.length,
+        app: entriesWeb.length,
+      },
+      byFamily,
       byCategory,
     },
     engines,
@@ -504,7 +718,7 @@ async function main() {
       for (const e of errs.slice(0, 30)) console.error('  - ' + e);
       process.exit(1);
     }
-    console.log(`✓ catalog:check 通过：${catalog.counts.total} 条（2D ${catalog.counts.byEngine['2d']} + 3D ${catalog.counts.byEngine['3d']}），与数据源同步`);
+    console.log(`✓ catalog:check 通过：${catalog.counts.total} 条（2D ${catalog.counts.byEngine['2d']} + 3D ${catalog.counts.byEngine['3d']} + Web 应用 ${catalog.counts.byEngine.web}），与数据源同步`);
     return;
   }
 
@@ -517,9 +731,10 @@ async function main() {
   mkdirSync(dirname(OUT), { recursive: true });
   writeFileSync(OUT, `${JSON.stringify(catalog, null, 2)}\n`, 'utf8');
 
-  console.log(`✓ 已生成 ${rel(OUT)}：${catalog.counts.total} 条（2D ${catalog.counts.byEngine['2d']} + 3D ${catalog.counts.byEngine['3d']}）`);
+  console.log(`✓ 已生成 ${rel(OUT)}：${catalog.counts.total} 条（2D ${catalog.counts.byEngine['2d']} + 3D ${catalog.counts.byEngine['3d']} + Web 应用 ${catalog.counts.byEngine.web}）`);
   console.log(`  2D v${engines['2d'].version} 分类：` + engines['2d'].categories.map((c) => `${c.label} ${c.count}`).join(' / '));
   console.log(`  3D v${engines['3d'].version} 分类 ${engines['3d'].categories.length} 个，主题 ${engines['3d'].themes.length} 套，风格包 ${engines['3d'].stylePacks.length} 套`);
+  console.log(`  Web v${engines.web.version} 分类：` + engines.web.categories.map((c) => `${c.label} ${c.count}`).join(' / '));
 }
 
 main().catch((err) => {

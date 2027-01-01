@@ -1,0 +1,91 @@
+{
+  "slug": "white-noise",
+  "title": "白噪音机",
+  "titleEn": "White Noise Mixer",
+  "tagline": "雨声、海浪、风声、炉火与棕色噪音的实时混音",
+  "taglineEn": "Live mixer for rain, ocean, wind, fire and brown noise",
+  "summary": "完全在浏览器里合成的环境声混音器：五种主声源与可选叠层、三档音量、定时关闭与淡出，不使用任何音频文件，断网也能安心专注或入睡。",
+  "summaryEn": "An ambient sound mixer synthesized entirely in your browser: five primary sources plus an optional layer, three volume levels, a sleep timer and fade-out — no audio files, fully offline.",
+  "appFamily": "creative",
+  "capabilities": ["offline", "pwa", "audio", "storage"],
+  "tags": ["白噪音", "专注", "睡眠", "放松", "环境声", "white noise", "ambient", "focus"],
+  "glyph": "♪",
+  "tone": ["#5eead4", "#60a5fa"],
+  "version": "0.3.0-alpha.1",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化音频原创（CC0-1.0）：全部环境声由 Web Audio API 实时合成，无任何录音或外部素材。",
+    "assetsEn": "Procedural audio originals (CC0-1.0): every ambient sound is synthesized live with the Web Audio API; no recordings or external assets are used.",
+    "models": []
+  },
+  "options": [
+    {
+      "key": "sound",
+      "kind": "choice",
+      "label": "主声源",
+      "labelEn": "Primary sound",
+      "help": "打开应用时默认播放的环境声",
+      "helpEn": "Ambient sound selected when the app opens",
+      "default": "rain",
+      "choices": [
+        { "value": "rain", "label": "雨声", "labelEn": "Rain" },
+        { "value": "ocean", "label": "海浪", "labelEn": "Ocean" },
+        { "value": "wind", "label": "风声", "labelEn": "Wind" },
+        { "value": "fire", "label": "炉火", "labelEn": "Fire" },
+        { "value": "brown", "label": "棕色噪音", "labelEn": "Brown noise" }
+      ]
+    },
+    {
+      "key": "layer",
+      "kind": "choice",
+      "label": "叠层声源",
+      "labelEn": "Layer sound",
+      "help": "在主声源上叠加第二种环境声",
+      "helpEn": "Mix a second ambient layer over the primary sound",
+      "default": "none",
+      "choices": [
+        { "value": "none", "label": "不叠加", "labelEn": "None" },
+        { "value": "rain", "label": "雨声", "labelEn": "Rain" },
+        { "value": "ocean", "label": "海浪", "labelEn": "Ocean" },
+        { "value": "wind", "label": "风声", "labelEn": "Wind" },
+        { "value": "fire", "label": "炉火", "labelEn": "Fire" },
+        { "value": "brown", "label": "棕色噪音", "labelEn": "Brown noise" }
+      ]
+    },
+    {
+      "key": "volume",
+      "kind": "choice",
+      "label": "音量",
+      "labelEn": "Volume",
+      "default": "medium",
+      "choices": [
+        { "value": "low", "label": "轻", "labelEn": "Low" },
+        { "value": "medium", "label": "中", "labelEn": "Medium" },
+        { "value": "high", "label": "高", "labelEn": "High" }
+      ]
+    },
+    {
+      "key": "timerMin",
+      "kind": "number",
+      "label": "定时时长",
+      "labelEn": "Sleep timer",
+      "help": "到点自动淡出并停止；0 表示不计时",
+      "helpEn": "Fade out and stop after this many minutes; 0 means no timer",
+      "default": 30,
+      "min": 0,
+      "max": 180,
+      "step": 5,
+      "unit": "分钟",
+      "unitEn": "min"
+    },
+    {
+      "key": "fadeOut",
+      "kind": "toggle",
+      "label": "结束前淡出",
+      "labelEn": "Fade out at the end",
+      "help": "定时结束前 10 秒逐渐降低音量",
+      "helpEn": "Gradually lower the volume during the last 10 seconds",
+      "default": true
+    }
+  ]
+}

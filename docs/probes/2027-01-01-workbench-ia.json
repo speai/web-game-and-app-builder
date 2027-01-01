@@ -1,0 +1,519 @@
+{
+  "startedAt": "2027-01-01T09:57:28.041Z",
+  "baseUrl": "http://127.0.0.1:5192/",
+  "checks": [
+    {
+      "name": "1. 默认进入 games，选中 2d:2048，顶部仅 游戏(143)/应用(6) 两个一级标签",
+      "ok": true,
+      "detail": "[{\"kind\":\"games\",\"text\":\"游戏 143\",\"active\":true,\"hidden\":false,\"sel\":\"true\"},{\"kind\":\"apps\",\"text\":\"应用 6\",\"active\":false,\"hidden\":false,\"sel\":\"false\"}]"
+    },
+    {
+      "name": "1b. 游戏左侧第一级为 全部游戏 143 / 2D 123 / 3D 旗舰 20（role=tab + aria-selected），计数为全池",
+      "ok": true,
+      "detail": "全部游戏 143 / 2D 123 / 3D 旗舰 20"
+    },
+    {
+      "name": "2. 游戏 → 2D：123 个 2D 模板 + 6 题材（+全部=7 chip），计数 123 / 143 个游戏",
+      "ok": true,
+      "detail": "123 / 143 个游戏 chips=7"
+    },
+    {
+      "name": "3. 游戏 → 3D 旗舰：20 个旗舰 + 16 题材（+全部=17 chip），计数 20 / 143 个游戏",
+      "ok": true,
+      "detail": "20 / 143 个游戏 chips=17"
+    },
+    {
+      "name": "4. 3D 题材 Runner：过滤到 1 条，选中预览不被误清（仍保留当前选中）",
+      "ok": true,
+      "detail": "cards=1 count=1 / 143 个游戏"
+    },
+    {
+      "name": "4b. 3D 全部题材：恢复 20 条",
+      "ok": true,
+      "detail": "cards=20"
+    },
+    {
+      "name": "5. 应用标签：6 个应用 + 一级 全部应用 + 7 个分类（共 8 chip），显示 6 / 6 个应用，能力筛选按钮出现",
+      "ok": true,
+      "detail": "6 / 6 个应用 | 全部应用 6 / 工具 2 / 学习 1 / 活动与营销 1 / 展示 0 / 创意生活 1 / 数据 0 / 生成器 1"
+    },
+    {
+      "name": "6. 应用分类 工具：2 个应用（番茄钟 / 单位换算），计数 2 / 6 个应用",
+      "ok": true,
+      "detail": "2 / 6 个应用"
+    },
+    {
+      "name": "6b. 空分类 展示：显示“这个分类还没有应用。”+“查看全部应用”按钮，无卡片且不报错",
+      "ok": true,
+      "detail": "这个分类还没有应用。 先去看看全部已上线的应用，或切换到其他分类。 查看全部应用"
+    },
+    {
+      "name": "6c. 空分类点击“查看全部应用”：恢复 6 个应用",
+      "ok": true,
+      "detail": "6 / 6 个应用"
+    },
+    {
+      "name": "7. 能力筛选面板：打开可见、aria-expanded=true、选项为目录真实出现的能力（8 项，按字典顺序），焦点进入面板",
+      "ok": true,
+      "detail": "options=offline,pwa,audio,image-export,svg-export,storage,share-link,csv-export"
+    },
+    {
+      "name": "8. 能力面板：勾选后点“取消”不生效（仍 6 条、无已选 chips）",
+      "ok": true,
+      "detail": "6 caps="
+    },
+    {
+      "name": "8b. 能力面板：Esc 关闭且不应用改动，焦点归还 #cap-filter-btn",
+      "ok": true,
+      "detail": "focus=cap-filter-btn"
+    },
+    {
+      "name": "9. 能力筛选 AND（可离线 + 声音）应用生效：2 个应用（番茄钟 / 白噪音机）、2 个已选 chip、按钮显示 已选 2 项、URL 同步 cap=",
+      "ok": true,
+      "detail": "2 / 6 个应用 caps=offline,audio chips=可离线 × + 声音 × | ?tab=apps&cap=offline%2Caudio"
+    },
+    {
+      "name": "10. 已选 chips 单个 × 移除（移除 声音）：恢复只按 可离线 过滤（6 条）并保留 1 个 chip",
+      "ok": true,
+      "detail": "caps=offline cards=6"
+    },
+    {
+      "name": "10b. 面板“清空”+“应用筛选”：恢复 6 条、无已选 chips",
+      "ok": true,
+      "detail": "6 / 6 个应用 caps="
+    },
+    {
+      "name": "11. 应用标签搜索“番茄”：命中 1 条（番茄钟）",
+      "ok": true,
+      "detail": "1 / 6 个应用"
+    },
+    {
+      "name": "11b. 应用标签搜索英文 Pomodoro（大小写不敏感）：命中 1 条",
+      "ok": true,
+      "detail": "1 / 6 个应用"
+    },
+    {
+      "name": "12. 游戏标签搜索“番茄钟”：0 结果并显示跨标签提示“应用里有 1 个匹配结果”",
+      "ok": true,
+      "detail": "应用里有 1 个匹配结果 → | 没有匹配的游戏。 换个关键词或筛选条件试试。 清除筛选 应用里有 1 个匹配结果 →"
+    },
+    {
+      "name": "13. 点击跨标签提示：切到应用并保留搜索词，显示番茄钟并选中",
+      "ok": true,
+      "detail": "kind=apps q=番茄钟 cards=1 selected=web:pomodoro"
+    },
+    {
+      "name": "14. 游戏标签搜索 lane：命中 ≥ 3 个模板且包含 3d:lane-runner（全游戏池搜索，中文/英文搜索路径正常）",
+      "ok": true,
+      "detail": "9 / 143 个游戏"
+    },
+    {
+      "name": "15. 应用标签只看收藏（0 个）→ 显示跨标签提示“游戏标签里还有 1 个收藏”",
+      "ok": true,
+      "detail": "游戏标签里还有 1 个收藏 → | 没有匹配的应用。 换个关键词或筛选条件试试。 清除筛选 游戏标签里还有 1 个收藏 →"
+    },
+    {
+      "name": "16. 点击收藏跨标签提示：切到游戏，开启只看收藏并选中 3d:lane-runner",
+      "ok": true,
+      "detail": "cards=1 selected=3d:lane-runner fav=true"
+    },
+    {
+      "name": "17. 当前选中 2d:2048 被 3D 筛选排除：列表仅 20 条，但选中/舞台/预览保持 2d:2048 不重载",
+      "ok": true,
+      "detail": "selected=2d:2048 seq=8→8 cards=20"
+    },
+    {
+      "name": "18. 点击列表另一模板 3d:lane-runner：舞台/配置/选中同步切换",
+      "ok": true,
+      "detail": "title=车道疾跑3D跑酷"
+    },
+    {
+      "name": "19. URL ?tab=apps&family=tool 直达：应用标签 + 工具分类 + 2 条 + 计数 2 / 6",
+      "ok": true,
+      "detail": "selected=web:pomodoro 2 / 6 个应用"
+    },
+    {
+      "name": "20. URL ?tab=games&runtime=3d&cat=3d-runner&app=3d:lane-runner：标签/平台/题材/选中完整恢复",
+      "ok": true,
+      "detail": "selected=3d:lane-runner 1 / 143 个游戏"
+    },
+    {
+      "name": "20b. 无效 URL 参数：逐项回退（apps/bogus→family=all，app=missing 回退首个应用），不报错不空白",
+      "ok": true,
+      "detail": "family=all selected=web:pomodoro 6 / 6 个应用"
+    },
+    {
+      "name": "21. 修改筛选后 URL 同步（replaceState，不堆历史）：family=learning，历史长度不变",
+      "ok": true,
+      "detail": "?tab=apps&family=learning"
+    },
+    {
+      "name": "22. 英文模式 URL ?lang=en&tab=apps&family=tool：保留 tab/family 与 2 条列表，一级/分类/计数/能力按钮/占位符全英文且列表与舞台无中文",
+      "ok": true,
+      "detail": "{\"kindTabs\":[\"Games 143\",\"Apps 6\"],\"primary\":[\"All apps 6\",\"Tools 2\",\"Learning 1\",\"Events & Marketing 1\",\"Showcase 0\",\"Creative & Life 1\",\"Data 0\",\"Generators 1\"],\"count\":\"2 / 6 apps\",\"capBtn\":\"Capability filter\",\"searchPh\":\"Search apps, names, capabilities…\",\"brand\":\"SpecForge\\nBeta\",\"cjkInList\":false,\"cjkInMain\":false}"
+    },
+    {
+      "name": "23. 键盘：游戏标签聚焦后按 → 切到应用并移动焦点；按 ← 可切回游戏",
+      "ok": true,
+      "detail": "{\"kind\":\"apps\",\"focus\":\"apps\"}"
+    },
+    {
+      "name": "23b. 键盘：应用标签按 ← 切回游戏并移动焦点",
+      "ok": true,
+      "detail": "immediate={\"kind\":\"games\",\"tag\":\"BUTTON\",\"cls\":\"kind-tab is-active\",\"k\":\"games\"} after={\"kind\":\"games\",\"tag\":\"BUTTON\",\"cls\":\"kind-tab is-active\",\"focus\":\"games\"}"
+    },
+    {
+      "name": "23c. 能力面板焦点圈定：最后一个按钮 Tab 回到面板第一个复选框；Esc 关闭归还焦点",
+      "ok": true,
+      "detail": "{\"inPanel\":true,\"tag\":\"INPUT\",\"key\":\"offline\"}"
+    },
+    {
+      "name": "24. 旧版 localStorage v1（lastId=3d:lane-runner）迁移：刷新后仍选中 lane-runner",
+      "ok": true,
+      "detail": "selected=3d:lane-runner kind=games"
+    },
+    {
+      "name": "25. 脏 localStorage（非法 JSON）：不白屏，回退默认 games + 2d:2048",
+      "ok": true,
+      "detail": "selected=2d:2048 kind=games"
+    },
+    {
+      "name": "26. 1440×900：无横向溢出、顶栏不压住工作区、左侧筛选后首屏仍可见 ≥ 6 条模板",
+      "ok": true,
+      "detail": "scroll=1440/1440 topbar=54 visibleRows=10"
+    },
+    {
+      "name": "27. 浅色主题切换：data-theme=light，新组件（kind-tabs / primary-chip）有浅色覆盖",
+      "ok": true,
+      "detail": "{\"theme\":\"light\",\"kindBg\":\"rgb(235, 228, 215)\",\"chipBg\":\"rgb(253, 236, 207)\",\"text\":\"rgb(122, 74, 12)\",\"bodyBg\":\"rgb(243, 239, 231)\"}"
+    },
+    {
+      "name": "28. 390×844：无横向溢出（scrollWidth==innerWidth），顶栏不遮工作区，一级切换可见，触控目标 ≥ 40px，首屏可见模板列表",
+      "ok": true,
+      "detail": "scroll=390/390 topbarBottom=177 workspaceTop=177 kindH=40 chipH=40 firstRow=254"
+    },
+    {
+      "name": "29. 390×844 应用标签：无横向溢出、6 条应用、能力按钮 ≥ 40px、一级分类可横向滑动",
+      "ok": true,
+      "detail": "{\"sw\":390,\"iw\":390,\"cards\":6,\"capH\":40,\"primSw\":580,\"primCw\":390}"
+    },
+    {
+      "name": "30. 390×844 能力面板为底部抽屉：贴底、左右贴边、不溢出视口",
+      "ok": true,
+      "detail": "{\"open\":true,\"top\":387,\"bottom\":844,\"ih\":844,\"left\":0,\"right\":390,\"iw\":390}"
+    },
+    {
+      "name": "30b. 768×1024：无横向溢出，应用列表 6 条",
+      "ok": true,
+      "detail": "{\"sw\":768,\"iw\":768,\"cards\":6}"
+    },
+    {
+      "name": "31. 全程零未捕获异常、零控制台错误",
+      "ok": true,
+      "detail": "exceptions=0 consoleErrors=0"
+    }
+  ],
+  "snapshots": {
+    "boot": {
+      "kind": "games",
+      "runtime": "all",
+      "family": "all",
+      "category": "all",
+      "caps": "",
+      "visible": 143,
+      "pool": 143,
+      "selected": "2d:2048",
+      "cards": 143,
+      "count": "143 / 143 个游戏",
+      "primary": [
+        {
+          "id": "all",
+          "text": "全部游戏 143",
+          "active": true,
+          "role": "tab",
+          "sel": "true"
+        },
+        {
+          "id": "2d",
+          "text": "2D 123",
+          "active": false,
+          "role": "tab",
+          "sel": "false"
+        },
+        {
+          "id": "3d",
+          "text": "3D 旗舰 20",
+          "active": false,
+          "role": "tab",
+          "sel": "false"
+        }
+      ],
+      "cats": [
+        {
+          "id": "all",
+          "text": "全部题材 143",
+          "active": true
+        },
+        {
+          "id": "merge",
+          "text": "数字合并 5",
+          "active": false
+        },
+        {
+          "id": "arcade",
+          "text": "街机反应 35",
+          "active": false
+        },
+        {
+          "id": "puzzle",
+          "text": "网格益智 34",
+          "active": false
+        },
+        {
+          "id": "board",
+          "text": "棋类对弈 7",
+          "active": false
+        },
+        {
+          "id": "quiz",
+          "text": "问答知识 17",
+          "active": false
+        },
+        {
+          "id": "casual",
+          "text": "休闲创意 25",
+          "active": false
+        },
+        {
+          "id": "3d-runner",
+          "text": "跑酷 1",
+          "active": false
+        },
+        {
+          "id": "3d-puzzle",
+          "text": "解谜 2",
+          "active": false
+        },
+        {
+          "id": "3d-arcade",
+          "text": "街机 1",
+          "active": false
+        },
+        {
+          "id": "3d-sports",
+          "text": "体育 4",
+          "active": false
+        },
+        {
+          "id": "3d-platformer",
+          "text": "平台跳跃 1",
+          "active": false
+        },
+        {
+          "id": "3d-match",
+          "text": "益智消除 1",
+          "active": false
+        },
+        {
+          "id": "3d-sokoban",
+          "text": "益智推箱 1",
+          "active": false
+        },
+        {
+          "id": "3d-diorama",
+          "text": "创意沙盘 1",
+          "active": false
+        },
+        {
+          "id": "3d-puzzle-3d",
+          "text": "立体益智 1",
+          "active": false
+        },
+        {
+          "id": "3d-strategy",
+          "text": "策略 1",
+          "active": false
+        },
+        {
+          "id": "3d-rhythm",
+          "text": "音乐节奏 1",
+          "active": false
+        },
+        {
+          "id": "3d-cozy",
+          "text": "休闲装扮 1",
+          "active": false
+        },
+        {
+          "id": "3d-racing",
+          "text": "竞速街机 1",
+          "active": false
+        },
+        {
+          "id": "3d-idle",
+          "text": "放置经营 1",
+          "active": false
+        },
+        {
+          "id": "3d-hidden",
+          "text": "找物解谜 1",
+          "active": false
+        },
+        {
+          "id": "3d-roguelike",
+          "text": "动作肉鸽 1",
+          "active": false
+        }
+      ],
+      "kindTabs": [
+        {
+          "kind": "games",
+          "text": "游戏 143",
+          "active": true,
+          "hidden": false,
+          "sel": "true"
+        },
+        {
+          "kind": "apps",
+          "text": "应用 6",
+          "active": false,
+          "hidden": false,
+          "sel": "false"
+        }
+      ],
+      "capBtnText": "能力筛选",
+      "capChips": [],
+      "capPanelHidden": true,
+      "empty": null,
+      "hintQuery": null,
+      "hintFav": null,
+      "favActive": false,
+      "search": "",
+      "url": "",
+      "previewSeq": 1,
+      "previewState": "ready",
+      "specModal": false,
+      "title": "数字合并2D数字合并",
+      "inspId": "2d:2048",
+      "lang": "zh-CN"
+    },
+    "appsBoot": {
+      "kind": "apps",
+      "runtime": "all",
+      "family": "all",
+      "category": "all",
+      "caps": "",
+      "visible": 6,
+      "pool": 6,
+      "selected": "web:pomodoro",
+      "cards": 6,
+      "count": "6 / 6 个应用",
+      "primary": [
+        {
+          "id": "all",
+          "text": "全部应用 6",
+          "active": true,
+          "role": "tab",
+          "sel": "true"
+        },
+        {
+          "id": "tool",
+          "text": "工具 2",
+          "active": false,
+          "role": "tab",
+          "sel": "false"
+        },
+        {
+          "id": "learning",
+          "text": "学习 1",
+          "active": false,
+          "role": "tab",
+          "sel": "false"
+        },
+        {
+          "id": "marketing",
+          "text": "活动与营销 1",
+          "active": false,
+          "role": "tab",
+          "sel": "false"
+        },
+        {
+          "id": "showcase",
+          "text": "展示 0",
+          "active": false,
+          "role": "tab",
+          "sel": "false"
+        },
+        {
+          "id": "creative",
+          "text": "创意生活 1",
+          "active": false,
+          "role": "tab",
+          "sel": "false"
+        },
+        {
+          "id": "data",
+          "text": "数据 0",
+          "active": false,
+          "role": "tab",
+          "sel": "false"
+        },
+        {
+          "id": "generator",
+          "text": "生成器 1",
+          "active": false,
+          "role": "tab",
+          "sel": "false"
+        }
+      ],
+      "cats": [],
+      "kindTabs": [
+        {
+          "kind": "games",
+          "text": "游戏 143",
+          "active": false,
+          "hidden": false,
+          "sel": "false"
+        },
+        {
+          "kind": "apps",
+          "text": "应用 6",
+          "active": true,
+          "hidden": false,
+          "sel": "true"
+        }
+      ],
+      "capBtnText": "能力筛选",
+      "capChips": [],
+      "capPanelHidden": true,
+      "empty": null,
+      "hintQuery": null,
+      "hintFav": null,
+      "favActive": false,
+      "search": "",
+      "url": "?tab=apps",
+      "previewSeq": 2,
+      "previewState": "ready",
+      "specModal": false,
+      "title": "番茄钟WEB工具",
+      "inspId": "web:pomodoro",
+      "lang": "zh-CN"
+    }
+  },
+  "browser": "Edg/159.0.4402.78",
+  "console": {
+    "exceptions": [],
+    "consoleErrors": [],
+    "loadingFailed": [
+      "net::ERR_ABORTED Document",
+      "net::ERR_ABORTED Document",
+      "net::ERR_ABORTED Document",
+      "net::ERR_ABORTED Document",
+      "net::ERR_ABORTED Document"
+    ]
+  },
+  "finishedAt": "2027-01-01T09:57:51.962Z",
+  "total": 42,
+  "passed": 42,
+  "failed": 0
+}

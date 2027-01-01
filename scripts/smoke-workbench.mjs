@@ -101,17 +101,19 @@ try {
     const page = await openPage(conn, 'about:blank', { width: 1440, height: 900, deviceScaleFactor: 1, buckets });
 
     await page.goto(baseUrl);
-    await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '143'", 25000, 'workbench ready');
+    await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '149'", 25000, 'workbench ready');
     const boot = await page.evalJson(`(() => ({
       title: document.title,
       cards: document.querySelectorAll('#template-list .tpl-card').length,
       libraryCount: document.querySelector('#library-count')?.textContent,
-      tabs: Array.from(document.querySelectorAll('.engine-tab')).map((b) => b.textContent.replace(/\\s+/g, ' ').trim()),
+      kindTabs: Array.from(document.querySelectorAll('.kind-tab')).map((b) => b.textContent.replace(/\\s+/g, ' ').trim()),
+      primaryChips: Array.from(document.querySelectorAll('#primary-filter .primary-chip')).map((b) => b.textContent.replace(/\\s+/g, ' ').trim()),
+      activeKind: document.querySelector('.kind-tab.is-active')?.dataset.kind,
       selected: document.body.dataset.selectedId,
       inspectorId: document.querySelector('.insp-id')?.textContent,
       devices: document.querySelectorAll('[data-device-mode]').length,
     }))()`);
-    add('工作台启动：标题 + 143 模板库 + 三档引擎筛选 + 默认选中 2d:2048', boot.cards === 143 && boot.libraryCount.startsWith('143 / 143') && boot.tabs.length === 3 && boot.tabs[0].includes('143') && boot.tabs[1].includes('123') && boot.tabs[2].includes('20') && boot.selected === '2d:2048' && boot.inspectorId === '2d:2048', `${boot.title} | ${boot.tabs.join(' / ')}`);
+    add('工作台启动：标题 + 149 模板库（游戏 143 / 应用 6）+ 顶部游戏/应用一级标签 + 左侧 全部/2D/3D 筛选 + 默认选中 2d:2048', boot.cards === 143 && boot.libraryCount.startsWith('143 / 143') && boot.kindTabs.length === 2 && boot.kindTabs[0].includes('143') && boot.kindTabs[1].includes('6') && boot.primaryChips.length === 3 && boot.primaryChips[0].includes('143') && boot.primaryChips[1].includes('123') && boot.primaryChips[2].includes('20') && boot.activeKind === 'games' && boot.selected === '2d:2048' && boot.inspectorId === '2d:2048', `${boot.title} | ${boot.kindTabs.join(' / ')} | ${boot.primaryChips.join(' / ')}`);
 
     // 阶段 C：GameSpec 制作档案（2D 2d:2048）——异步读取 + 弹窗全览
     await page.waitFor("document.body.dataset.specState === 'ready' && Number(document.body.dataset.specNodes) >= 6", 15000, '2D GameSpec ready');
@@ -249,7 +251,7 @@ try {
     await page.waitFor("document.body.dataset.mode === 'workbench' && document.body.dataset.selectedId === '2d:2048' && document.querySelector('#workbench-workspace').hidden === false", 8000, '素材工坊跳回 2D 模板');
 
     // 切 3D：筛选 + 选择 lane-runner + iframe 预览（白标运行时 ready）
-    await page.evaluate("document.querySelector('.engine-tab[data-engine=\"3d\"]').click(); true");
+    await page.evaluate("document.querySelector('.kind-tab[data-kind=\"games\"]').click(); document.querySelector('#primary-filter [data-runtime=\"3d\"]').click(); true");
     await sleep(250);
     const filter3d = await page.evalJson(`(() => ({ cards: document.querySelectorAll('#template-list .tpl-card').length, chips: document.querySelectorAll('#category-bar .cat-chip').length, count: document.querySelector('#library-count').textContent }))()`);
     add('3D 筛选：20 个旗舰 + 16 题材分类 chip', filter3d.cards === 20 && filter3d.chips === 17, `${filter3d.count} chips=${filter3d.chips}`);
@@ -370,7 +372,7 @@ try {
       workbenchHidden: document.querySelector('#workbench-workspace').hidden,
       assetsHidden: document.querySelector('#assets-workspace').hidden,
       drawerHidden: document.querySelector('#drawer').hidden,
-      engineTabsHidden: document.querySelector('.engine-tabs').hidden,
+      engineTabsHidden: document.querySelector('.kind-tabs').hidden,
       modeTabActive: document.querySelector('.mode-tab.is-active')?.dataset.mode,
     }))()`);
     const afFirst = AF.assets.find((a) => a.id === afOpen.selected);
@@ -559,8 +561,8 @@ try {
     // 使用方联动：素材 → 模板（工作台），模板 inspector → 素材工坊
     await page.evaluate("document.querySelector('#af-inspector [data-open-template]').click(); true");
     await page.waitFor(`document.body.dataset.mode === 'workbench' && document.body.dataset.selectedId === '3d:${model.app}' && document.querySelector('#assets-workspace').hidden === true && document.querySelector('#workbench-workspace').hidden === false`, 8000, '素材工坊跳回 3D 模板');
-    const jumpBack = await page.evalJson(`(() => ({ mode: document.querySelector('.mode-tab.is-active')?.dataset.mode, engineTabActive: document.querySelector('.engine-tab.is-active')?.dataset.engine, inspectorId: document.querySelector('.insp-id')?.textContent }))()`);
-    add('阶段 D 使用方联动：从素材详情跳回 3D 模板 → 工作台恢复并选中来源模板', jumpBack.mode === 'workbench' && jumpBack.engineTabActive === '3d' && jumpBack.inspectorId === `3d:${model.app}`, `${jumpBack.inspectorId}`);
+    const jumpBack = await page.evalJson(`(() => ({ mode: document.querySelector('.mode-tab.is-active')?.dataset.mode, activeKind: document.querySelector('.kind-tab.is-active')?.dataset.kind, activeRuntime: document.querySelector('#primary-filter .primary-chip.is-active')?.dataset.runtime, inspectorId: document.querySelector('.insp-id')?.textContent }))()`);
+    add('阶段 D 使用方联动：从素材详情跳回 3D 模板 → 工作台恢复并选中来源模板', jumpBack.mode === 'workbench' && jumpBack.activeKind === 'games' && jumpBack.inspectorId === `3d:${model.app}`, `${jumpBack.inspectorId}`);
     await page.waitFor(`!!document.querySelector('#inspector [data-open-assets-app="${model.app}"]')`, 8000, '模板 inspector 的素材入口');
     const appAssets = AF.apps[model.app].assets;
     await page.evaluate(`document.querySelector('#inspector [data-open-assets-app="${model.app}"]').click(); true`);

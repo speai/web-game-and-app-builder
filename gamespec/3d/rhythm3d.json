@@ -6,13 +6,13 @@
   "title": "立体音轨",
   "titleEn": "Beat Lane",
   "category": {
-    "id": "arcade",
+    "id": "3d-rhythm",
     "label": "音乐节奏",
     "labelEn": "Rhythm"
   },
   "version": "1.1.0",
   "engineVersion": "1.1.0",
-  "generatedAt": "2026-12-31T17:50:26.422Z",
+  "generatedAt": "2027-01-01T09:56:28.035Z",
   "generatedBy": "scripts/build-gamespec.mjs",
   "summary": "霓虹夜店、复古赛博与星门舞台三座三维节奏舞台：音符沿三条发光音轨向判定线滑落，在恰当时机点击收下 Perfect / Great / Good，连续命中点燃连击、EQ 光柱、射灯光束与粒子；金音符额外加分。三模式（曲目挑战 3 首原创曲 / 每日曲目按日期生成谱面 / 无尽冲分 90 秒）、3–5 命或无限命、四档速度、三档判定、延迟校准与触感反馈；Blender 5.3 程序化建模 13 个 GLB、本地 ComfyUI（Z-Image Turbo）15 张 1024² 主题贴图与 9 张法线贴图、程序化合成 3 首原创曲目 BGM 与 16 个原创音效。",
   "stats": {
@@ -103,7 +103,9 @@
         "source": "engines/3d/docs/data/model-licenses.csv"
       }
     ],
-    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。",
+    "assetsEn": "Original assets, distributed with the repository under MIT. Textures, icons and splash screens are generated with local ComfyUI (models under Apache-2.0); 3D models are original Blender 5.3 creations; audio is procedurally synthesized. Individual released assets are CC BY 4.0 or CC0 1.0 as marked in Asset Forge.",
+    "outboundEn": "Game bundle code is MIT; L0 key art, L2 decorative textures and reused L1 BGM are independently stored in assetforge (public CC BY 4.0 or CC0-1.0 as marked per asset). Keep bundled attribution and license files with any redistribution."
   },
   "nodes": [
     {
@@ -128,7 +130,10 @@
       "note": "美术方向、配色、资产清单与参考图的设定来源。",
       "evidence": [
         "engines/3d/assets-src/rhythm3d/art-bible.md"
-      ]
+      ],
+      "titleEn": "Art Bible",
+      "toolEn": "Art direction document drafted with human + AI assistance",
+      "noteEn": "Art direction, palette, asset inventory and reference sources."
     },
     {
       "id": "3d:rhythm3d:spec",
@@ -160,7 +165,10 @@
       "evidence": [
         "catalog/catalog.json",
         "engines/3d/packages/kernel-rhythm3d/package.json"
-      ]
+      ],
+      "titleEn": "Template spec & default configuration",
+      "toolEn": "SpecForge unified catalog + `@games3d/studio-core` template metadata",
+      "noteEn": "Gameplay options 4 · modes 3 · kernel package kernel-rhythm3d"
     },
     {
       "id": "3d:rhythm3d:kernel",
@@ -189,7 +197,10 @@
       "note": "2 个源文件 · 单测 1 个文件 / 606 行（测试文件存在，本轮未逐模板重放）",
       "evidence": [
         "engines/3d/packages/kernel-rhythm3d/test/kernel-rhythm3d.test.ts"
-      ]
+      ],
+      "titleEn": "Gameplay kernel · kernel-rhythm3d",
+      "toolEn": "TypeScript kernel package (pure logic, no rendering dependency)",
+      "noteEn": "2 source files · 1 unit-test file(s) / 606 lines (test files present; not replayed per template in this record)"
     },
     {
       "id": "3d:rhythm3d:model-blender",
@@ -287,7 +298,10 @@
       "evidence": [
         "engines/3d/docs/assets-ledger.csv",
         "engines/3d/assets-src/rhythm3d/blender/build-stats.json"
-      ]
+      ],
+      "titleEn": "Original Blender modeling (13 assets)",
+      "toolEn": "Blender 5.3.1",
+      "noteEn": "Scripted modeling plus hand refinement, exported as glTF (meshopt compression); .blend sources live in assets-src/rhythm3d/blender/. Blender is a tool (GPL); outputs are original CC0-1.0."
     },
     {
       "id": "3d:rhythm3d:comfy:tex-rhythm3d-neon-floor",
@@ -313,7 +327,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-neon-floor.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · rhythm3d-neon-floor",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-rhythm3d-neon-floor · 1024×1024 · server 4171 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-floor.png) is not in the asset ledger; this points to the published derivative: tex-rhythm3d-neon-floor",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:comfy:tex-rhythm3d-neon-lane",
@@ -339,7 +358,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-neon-lane.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · rhythm3d-neon-lane",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-rhythm3d-neon-lane · 1024×1024 · server 4153 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-lane.png) is not in the asset ledger; this points to the published derivative: tex-rhythm3d-neon-lane",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:comfy:tex-rhythm3d-neon-wall",
@@ -365,7 +389,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-neon-wall.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · rhythm3d-neon-wall",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-rhythm3d-neon-wall · 1024×1024 · server 4147 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/tex-rhythm3d-neon-wall.png) is not in the asset ledger; this points to the published derivative: tex-rhythm3d-neon-wall",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:comfy:tex-rhythm3d-art-neon",
@@ -391,7 +420,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-art-neon.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · rhythm3d-art-neon",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-rhythm3d-art-neon · 1024×1024 · server 4134 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-neon.png) is not in the asset ledger; this points to the published derivative: tex-rhythm3d-art-neon",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:comfy:tex-rhythm3d-cyber-floor",
@@ -417,7 +451,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cyber-floor.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · rhythm3d-cyber-floor",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-rhythm3d-cyber-floor · 1024×1024 · server 4161 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-floor.png) is not in the asset ledger; this points to the published derivative: tex-rhythm3d-cyber-floor",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:comfy:tex-rhythm3d-cyber-lane",
@@ -443,7 +482,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cyber-lane.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · rhythm3d-cyber-lane",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-rhythm3d-cyber-lane · 1024×1024 · server 4125 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-lane.png) is not in the asset ledger; this points to the published derivative: tex-rhythm3d-cyber-lane",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:comfy:tex-rhythm3d-cyber-wall",
@@ -469,7 +513,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cyber-wall.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · rhythm3d-cyber-wall",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-rhythm3d-cyber-wall · 1024×1024 · server 4144 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/tex-rhythm3d-cyber-wall.png) is not in the asset ledger; this points to the published derivative: tex-rhythm3d-cyber-wall",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:comfy:tex-rhythm3d-art-cyber",
@@ -495,7 +544,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-art-cyber.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · rhythm3d-art-cyber",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-rhythm3d-art-cyber · 1024×1024 · server 4160 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-cyber.png) is not in the asset ledger; this points to the published derivative: tex-rhythm3d-art-cyber",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:comfy:tex-rhythm3d-cosmic-floor",
@@ -521,7 +575,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cosmic-floor.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · rhythm3d-cosmic-floor",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-rhythm3d-cosmic-floor · 1024×1024 · server 4131 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-floor.png) is not in the asset ledger; this points to the published derivative: tex-rhythm3d-cosmic-floor",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:comfy:tex-rhythm3d-cosmic-lane",
@@ -547,7 +606,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cosmic-lane.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · rhythm3d-cosmic-lane",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-rhythm3d-cosmic-lane · 1024×1024 · server 4160 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-lane.png) is not in the asset ledger; this points to the published derivative: tex-rhythm3d-cosmic-lane",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:comfy:tex-rhythm3d-cosmic-wall",
@@ -573,7 +637,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-cosmic-wall.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · rhythm3d-cosmic-wall",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-rhythm3d-cosmic-wall · 1024×1024 · server 4150 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/tex-rhythm3d-cosmic-wall.png) is not in the asset ledger; this points to the published derivative: tex-rhythm3d-cosmic-wall",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:comfy:tex-rhythm3d-art-cosmic",
@@ -599,7 +668,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-art-cosmic.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · rhythm3d-art-cosmic",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-rhythm3d-art-cosmic · 1024×1024 · server 4141 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/tex-rhythm3d-art-cosmic.png) is not in the asset ledger; this points to the published derivative: tex-rhythm3d-art-cosmic",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:comfy:icon-master",
@@ -643,7 +717,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/icon-master.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "App icon master (derived to 512 / 192 / maskable / apple-touch)",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job icon-master · 1024×1024 · server 4127 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/icon-master.png) is not in the asset ledger; this points to the published derivative: icon-512、icon-192、icon-maskable-512、apple-touch-icon",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:comfy:splash-portrait",
@@ -675,7 +754,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/splash-portrait.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Portrait splash key visual (WebP 1170×2532)",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job splash-portrait · 896×1984 · server 7222 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/splash-portrait.png) is not in the asset ledger; this points to the published derivative: splash-portrait、splash-landscape",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:comfy:splash-landscape",
@@ -707,7 +791,12 @@
       "evidence": [
         "engines/3d/assets-src/rhythm3d/comfy/jobs/splash-landscape.json",
         "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Landscape splash key visual (WebP 2532×1170)",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job splash-landscape · 1984×896 · server 7303 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\rhythm3d\\comfy\\workflows\\z-image-rhythm3d.json · master original (apps/rhythm3d/public/assets/textures/splash-landscape.png) is not in the asset ledger; this points to the published derivative: splash-portrait、splash-landscape",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:rhythm3d:assets-image",
@@ -834,7 +923,10 @@
       "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
       "evidence": [
         "engines/3d/docs/assets-ledger.csv"
-      ]
+      ],
+      "titleEn": "Published image assets (textures / icons / splash · 18 items)",
+      "toolEn": "ComfyUI 0.50.0 + Pillow release derivatives",
+      "noteEn": "Published image assets are cropped / compressed / derived from ComfyUI originals to release specs (JPEG / WebP / PNG); per-asset details are in the asset ledger and generation-job nodes."
     },
     {
       "id": "3d:rhythm3d:audio-procedural",
@@ -967,7 +1059,10 @@
       "note": "纯代码程序化合成（无外部模型参与，CC0-1.0）；合成脚本在 assets-src/rhythm3d/audio/ 与 scripts/。",
       "evidence": [
         "engines/3d/docs/assets-ledger.csv"
-      ]
+      ],
+      "titleEn": "Procedural SFX / original synthesis (19 items)",
+      "toolEn": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "noteEn": "Fully procedural code synthesis (no external models; CC0-1.0); synthesis scripts live in assets-src/rhythm3d/audio/ and scripts/."
     },
     {
       "id": "3d:rhythm3d:assembly",
@@ -1036,7 +1131,10 @@
       "note": "应用包 @games3d/rhythm3d-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
       "evidence": [
         "engines/3d/apps/rhythm3d/package.json"
-      ]
+      ],
+      "titleEn": "Gameplay app & white-label integration",
+      "toolEn": "TypeScript + Three.js + Vite (@games3d/studio-core white-label config)",
+      "noteEn": "App package @games3d/rhythm3d-app@1.1.0 (7 source files); white-label parameters: brand name / tagline / theme / palette preset / brand color / gameplay options."
     },
     {
       "id": "3d:rhythm3d:build-bundle",
@@ -1075,7 +1173,10 @@
       "note": "bundle v1.1.0 · 构建于 2026-12-31T17:50:00.723Z · dist 71 文件 / 9.86 MB · app.js 1,166,016 B · app.css 22,834 B",
       "evidence": [
         "engines/3d/.studio-bundles/rhythm3d/manifest.json"
-      ]
+      ],
+      "titleEn": "Studio bundle (bundle + dist)",
+      "toolEn": "scripts/studio-bundles.mjs (app.js with all dist assets inlined)",
+      "noteEn": "bundle v1.1.0 · built 2026-12-31T17:50:00.723Z · dist 71 files / 9.86 MB · app.js 1,166,016 B · app.css 22,834 B"
     },
     {
       "id": "3d:rhythm3d:export-example",
@@ -1105,7 +1206,10 @@
       "evidence": [
         "engines/3d/examples/rhythm3d/rhythm3d-1.1.0-single.json",
         "engines/3d/examples/rhythm3d/rhythm3d-1.1.0-web.json"
-      ]
+      ],
+      "titleEn": "Official example export (v1.1.0 single-file + Web ZIP)",
+      "toolEn": "scripts/single-file.mjs / scripts/examples.mjs",
+      "noteEn": "Single file 9.82 MB (soft 15 / hard 20 MB) · 54 files inlined (14 gzipped) · export verification passed (file:// · Edg/159.0.4402.78 · load 1110 ms / first paint 1336 ms) · Web ZIP 73 entries"
     },
     {
       "id": "3d:rhythm3d:video",
@@ -1169,7 +1273,12 @@
         "engines/3d/apps/rhythm3d/public/assets/video/transition.mp4",
         "engines/3d/assets-src/video/jobs/rhythm3d-transition-fast-20261231T165245.json",
         "engines/3d/docs/probes/2026-12-31-video-qc/rhythm3d-transition-strip.jpg"
-      ]
+      ],
+      "titleEn": "Cutscene video slots (intro fast + master / outro / opening transition · Wan2.2 I2V-A14B)",
+      "toolEn": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "noteEn": "All four cutscene video slots are published: Intro (fast lightweight tier) 832×384 · 49 frames @16fps · 3.0625s · 1.35 MB · SSIM 0.851 · frozen frames 0 · black frames 0; Intro (master HD tier) 1280×592 · 65 frames @16fps · 4.0625s · 3.05 MB · SSIM 0.887 · frozen frames 0 · black frames 0; Outro 832×384 · 49 frames @16fps · 3.0625s · 1.13 MB · SSIM 0.855 · frozen frames 0 · black frames 0; Opening transition 832×384 · 49 frames @16fps · 3.0625s · 1.76 MB · SSIM 0.854 · frozen frames 0 · black frames 0. Intro first frame = landscape splash screen (I2V anchor); all clips have no audio track. Wan2.2 I2V-A14B nvfp4 and all five models are zero-conditions (Apache-2.0; no revenue threshold / no regional exclusion / no output restrictions); public CC BY 4.0. Objective AI QC (ffprobe specs + freezedetect / blackdetect + first-frame SSIM) and 5-frame contact-sheet AI visual checks passed. The Studio asset library exposes appearance slots for intro (lightweight / HD), outro, opening transition, theme texture and 3D ornament; exports inject intro, opening-transition, outro, theme-texture and 3D-ornament layers. No human aesthetic review was performed.",
+      "licenseEn": "Apache-2.0 (upstream Wan2.2 I2V-A14B, Apache-2.0 zero-conditions) · public CC BY 4.0",
+      "promptEn": null
     }
   ],
   "gates": [
@@ -1180,7 +1289,9 @@
       "status": "pass",
       "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.851（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "nameEn": "Intro video (fast lightweight tier) automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "832×384 · h264 / yuv420p · 49 frames @16fps · 3.0625s · first-frame SSIM 0.851 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "video-qc-master",
@@ -1189,7 +1300,9 @@
       "status": "pass",
       "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.0625s · 首帧 SSIM 0.887（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "nameEn": "Intro video master (HD tier) automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "1280×592 · h264 / yuv420p · 65 frames @16fps · 4.0625s · first-frame SSIM 0.887 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "video-qc-outro",
@@ -1198,7 +1311,9 @@
       "status": "pass",
       "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.855（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "nameEn": "Outro video automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "832×384 · h264 / yuv420p · 49 frames @16fps · 3.0625s · first-frame SSIM 0.855 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "video-qc-transition",
@@ -1207,7 +1322,9 @@
       "status": "pass",
       "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.854（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "nameEn": "Opening transition video automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "832×384 · h264 / yuv420p · 49 frames @16fps · 3.0625s · first-frame SSIM 0.854 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "smoke",
@@ -1216,7 +1333,9 @@
       "status": "pass",
       "detail": "19/19 项通过 · app v0.23.0 · 载入 700 ms",
       "date": "2026-12-30",
-      "evidence": "engines/3d/docs/probes/2026-12-30-rhythm3d-smoke.json"
+      "evidence": "engines/3d/docs/probes/2026-12-30-rhythm3d-smoke.json",
+      "nameEn": "Smoke test (headless browser load + play)",
+      "detailEn": "19/19 checks passed · app v0.23.0 · load 700 ms"
     },
     {
       "id": "pwa",
@@ -1225,7 +1344,9 @@
       "status": "pass",
       "detail": "13/13 项通过 · app v0.23.0",
       "date": "2026-12-30",
-      "evidence": "engines/3d/docs/probes/2026-12-30-rhythm3d-pwa.json"
+      "evidence": "engines/3d/docs/probes/2026-12-30-rhythm3d-pwa.json",
+      "nameEn": "PWA offline & install check",
+      "detailEn": "13/13 checks passed · app v0.23.0"
     },
     {
       "id": "adapt",
@@ -1234,7 +1355,9 @@
       "status": "pass",
       "detail": "检查 63/63 · AppFeel 9/9 · 矩阵 46/46 · 探针 4/4 · 安全区 3/3 · 运行时 1/1",
       "date": "2026-12-30",
-      "evidence": "engines/3d/docs/probes/2026-12-30-rhythm3d-adapt.json"
+      "evidence": "engines/3d/docs/probes/2026-12-30-rhythm3d-adapt.json",
+      "nameEn": "Multi-viewport adaptation + safe area + AppFeel audit",
+      "detailEn": "checks 63/63 · AppFeel 9/9 · matrix 46/46 · probes 4/4 · safe area 3/3 · runtime 1/1"
     },
     {
       "id": "budget",
@@ -1243,7 +1366,9 @@
       "status": "pass",
       "detail": "13 项预算 · 软警告 2 · 待补 0",
       "date": "2026-12-30",
-      "evidence": "engines/3d/docs/probes/2026-12-30-rhythm3d-budget.json"
+      "evidence": "engines/3d/docs/probes/2026-12-30-rhythm3d-budget.json",
+      "nameEn": "Size budget check",
+      "detailEn": "13 budget checks · soft warnings 2 · pending 0"
     },
     {
       "id": "single-verify",
@@ -1252,7 +1377,9 @@
       "status": "pass",
       "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 1110 ms / 首屏 1336 ms · 内联 54 文件",
       "date": "2026-12-31",
-      "evidence": "engines/3d/examples/rhythm3d/rhythm3d-1.1.0-single.json"
+      "evidence": "engines/3d/examples/rhythm3d/rhythm3d-1.1.0-single.json",
+      "nameEn": "Single-file export verification (browser file:// run)",
+      "detailEn": "verify.ok=true · Edg/159.0.4402.78 · load 1110 ms / first paint 1336 ms · 54 files inlined"
     },
     {
       "id": "unit",
@@ -1260,7 +1387,9 @@
       "kind": "unit",
       "status": "unknown",
       "detail": "1 个测试文件 / 606 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
-      "evidence": "engines/3d/packages/kernel-rhythm3d/test/kernel-rhythm3d.test.ts"
+      "evidence": "engines/3d/packages/kernel-rhythm3d/test/kernel-rhythm3d.test.ts",
+      "nameEn": "Kernel unit-test file",
+      "detailEn": "1 test file(s) / 606 lines present; full 3D engine suite measured on 2026-12-31 (847/847 passing); this record did not re-run tests per template."
     }
   ],
   "unverified": [
@@ -1272,17 +1401,20 @@
     {
       "path": "engines/3d/apps/rhythm3d/assets.manifest.json",
       "role": "manifest",
-      "note": "63 条素材记录"
+      "note": "63 条素材记录",
+      "noteEn": "63 asset records"
     },
     {
       "path": "engines/3d/docs/assets-ledger.csv",
       "role": "ledger",
-      "note": "素材账本（全站 1,243 条）"
+      "note": "素材账本（全站 1,243 条）",
+      "noteEn": "Asset ledger (1,243 entries site-wide)"
     },
     {
       "path": "engines/3d/docs/data/model-licenses.csv",
       "role": "ledger",
-      "note": "上游模型许可登记"
+      "note": "上游模型许可登记",
+      "noteEn": "Upstream model license registry"
     },
     {
       "path": "engines/3d/assets-src/rhythm3d/art-bible.md",
@@ -1299,12 +1431,14 @@
     {
       "path": "engines/3d/assets-src/rhythm3d/blender/build-stats.json",
       "role": "job",
-      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）",
+      "noteEn": "Blender batch-modeling stats (tris / vertices / exportMs)"
     },
     {
       "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/jobs.json",
       "role": "job",
-      "note": "15 个 ComfyUI 出图任务"
+      "note": "15 个 ComfyUI 出图任务",
+      "noteEn": "15 ComfyUI image-generation jobs"
     },
     {
       "path": "engines/3d/assets-src/rhythm3d/comfy/jobs/tex-rhythm3d-neon-floor.json",
@@ -1373,32 +1507,38 @@
     {
       "path": "engines/3d/assets-src/audio/bgm-briefs.json",
       "role": "brief",
-      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性",
+      "noteEn": "Prompt / BPM / key for 55 AI BGM tracks"
     },
     {
       "path": "engines/3d/assets-src/audio/bgm-master.json",
       "role": "master",
-      "note": "55 首 AI BGM 的母带 QC 记录"
+      "note": "55 首 AI BGM 的母带 QC 记录",
+      "noteEn": "Mastering QC records for 55 AI BGM tracks"
     },
     {
       "path": "engines/3d/.studio-bundles/rhythm3d/manifest.json",
       "role": "bundle",
-      "note": "bundle v1.1.0 · dist 71 文件"
+      "note": "bundle v1.1.0 · dist 71 文件",
+      "noteEn": "bundle v1.1.0 · dist 71 files"
     },
     {
       "path": "engines/3d/examples/rhythm3d/rhythm3d-1.1.0-web.json",
       "role": "example",
-      "note": "Web ZIP 73 条目"
+      "note": "Web ZIP 73 条目",
+      "noteEn": "Web ZIP · 73 entries"
     },
     {
       "path": "engines/3d/assets-src/video/briefs.json",
       "role": "brief",
-      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）",
+      "noteEn": "60 cutscene video briefs (20 templates × intro fast + master / outro / opening transition; prompt / first frame / spec / license)"
     },
     {
       "path": "engines/3d/scripts/video-qc.mjs",
       "role": "script",
-      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）",
+      "noteEn": "Cutscene video automated QC (ffprobe specs + freezedetect / blackdetect + first-frame SSIM + 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
@@ -1407,42 +1547,57 @@
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
       "role": "probe",
-      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Intro video (fast lightweight tier) automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
       "role": "probe",
-      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Intro video master (HD tier) automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
       "role": "probe",
-      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Outro video automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
       "role": "probe",
-      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Opening transition video automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-30-rhythm3d-smoke.json",
       "role": "probe",
-      "note": "冒烟报告"
+      "note": "冒烟报告",
+      "noteEn": "Smoke-test report"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-30-rhythm3d-pwa.json",
       "role": "probe",
-      "note": "PWA 报告"
+      "note": "PWA 报告",
+      "noteEn": "PWA report"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-30-rhythm3d-adapt.json",
       "role": "probe",
-      "note": "多视口适配报告"
+      "note": "多视口适配报告",
+      "noteEn": "Multi-viewport adaptation report"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-30-rhythm3d-budget.json",
       "role": "probe",
-      "note": "体积预算报告"
+      "note": "体积预算报告",
+      "noteEn": "Size-budget report"
     }
-  ]
+  ],
+  "summaryEn": "Beat Lane: Three lanes, three stages, original tracks — Stage, Daily and Endless modes.",
+  "unverifiedEn": [
+    "Real devices (iOS Safari / Android Chrome / PWA standalone) have not been physically tested; current probes simulate viewports / safe areas / AppFeel in desktop headless Edge.",
+    "Frame rate and thermal behavior on physical devices have not been measured.",
+    "All four cutscene video slots (intro 832×384 fast lightweight tier + 1280×592 master HD tier; outro / opening transition 832×384) passed objective AI QC and contact-sheet visual checks; no human aesthetic review or real-device audio / autoplay testing was performed."
+  ],
+  "localizedEn": true
 }

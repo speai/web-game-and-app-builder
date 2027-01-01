@@ -1,13 +1,33 @@
 {
   "schemaVersion": 1,
   "name": "SpecForge Catalog",
-  "generatedAt": "2026-12-31T02:18:46.373Z",
+  "generatedAt": "2027-01-01T09:19:31.623Z",
   "generatedBy": "scripts/build-catalog.mjs",
   "counts": {
-    "total": 143,
+    "total": 149,
     "byEngine": {
       "2d": 123,
-      "3d": 20
+      "3d": 20,
+      "web": 6
+    },
+    "byRuntime": {
+      "2d": 123,
+      "3d": 20,
+      "web": 6
+    },
+    "byKind": {
+      "game": 143,
+      "app": 6
+    },
+    "byFamily": {
+      "game": 143,
+      "tool": 2,
+      "learning": 1,
+      "marketing": 1,
+      "showcase": 0,
+      "creative": 1,
+      "data": 0,
+      "generator": 1
     },
     "byCategory": {
       "2d": {
@@ -35,6 +55,15 @@
         "放置经营": 1,
         "找物解谜": 1,
         "动作肉鸽": 1
+      },
+      "web": {
+        "tool": 2,
+        "learning": 1,
+        "marketing": 1,
+        "showcase": 0,
+        "creative": 1,
+        "data": 0,
+        "generator": 1
       }
     }
   },
@@ -56,31 +85,37 @@
         {
           "id": "merge",
           "label": "数字合并",
+          "labelEn": "Number Merge",
           "count": 5
         },
         {
           "id": "arcade",
           "label": "街机反应",
+          "labelEn": "Arcade Reflex",
           "count": 35
         },
         {
           "id": "puzzle",
           "label": "网格益智",
+          "labelEn": "Grid Puzzle",
           "count": 34
         },
         {
           "id": "board",
           "label": "棋类对弈",
+          "labelEn": "Board & Strategy",
           "count": 7
         },
         {
           "id": "quiz",
           "label": "问答知识",
+          "labelEn": "Quiz & Trivia",
           "count": 17
         },
         {
           "id": "casual",
           "label": "休闲创意",
+          "labelEn": "Casual & Creative",
           "count": 25
         }
       ],
@@ -157,97 +192,97 @@
       "templateCount": 20,
       "categories": [
         {
-          "id": "run",
+          "id": "3d-runner",
           "label": "跑酷",
           "labelEn": "Runner",
           "count": 1
         },
         {
-          "id": "puzzle",
+          "id": "3d-puzzle",
           "label": "解谜",
           "labelEn": "Puzzle",
           "count": 2
         },
         {
-          "id": "arcade",
+          "id": "3d-arcade",
           "label": "街机",
           "labelEn": "Arcade",
           "count": 1
         },
         {
-          "id": "sports",
+          "id": "3d-sports",
           "label": "体育",
           "labelEn": "Sports",
           "count": 4
         },
         {
-          "id": "platformer",
+          "id": "3d-platformer",
           "label": "平台跳跃",
           "labelEn": "Platformer",
           "count": 1
         },
         {
-          "id": "puzzle",
+          "id": "3d-match",
           "label": "益智消除",
           "labelEn": "Puzzle",
           "count": 1
         },
         {
-          "id": "puzzle",
+          "id": "3d-sokoban",
           "label": "益智推箱",
           "labelEn": "Sokoban Puzzle",
           "count": 1
         },
         {
-          "id": "puzzle",
+          "id": "3d-diorama",
           "label": "创意沙盘",
           "labelEn": "Creative Diorama",
           "count": 1
         },
         {
-          "id": "puzzle",
+          "id": "3d-puzzle-3d",
           "label": "立体益智",
           "labelEn": "3D Puzzle",
           "count": 1
         },
         {
-          "id": "strategy",
+          "id": "3d-strategy",
           "label": "策略",
           "labelEn": "Strategy",
           "count": 1
         },
         {
-          "id": "arcade",
+          "id": "3d-rhythm",
           "label": "音乐节奏",
           "labelEn": "Rhythm",
           "count": 1
         },
         {
-          "id": "arcade",
+          "id": "3d-cozy",
           "label": "休闲装扮",
           "labelEn": "Cozy Decor",
           "count": 1
         },
         {
-          "id": "sports",
+          "id": "3d-racing",
           "label": "竞速街机",
           "labelEn": "Arcade Racing",
           "count": 1
         },
         {
-          "id": "arcade",
+          "id": "3d-idle",
           "label": "放置经营",
           "labelEn": "Idle",
           "count": 1
         },
         {
-          "id": "puzzle",
+          "id": "3d-hidden",
           "label": "找物解谜",
           "labelEn": "Hidden Object",
           "count": 1
         },
         {
-          "id": "arcade",
+          "id": "3d-roguelike",
           "label": "动作肉鸽",
           "labelEn": "Action Roguelike",
           "count": 1
@@ -372,12 +407,117 @@
         "zipSoftBytes": 13631488,
         "zipHardBytes": 16777216
       }
+    },
+    "web": {
+      "id": "web",
+      "label": "Web 应用引擎",
+      "labelEn": "Web App Engine",
+      "repoDir": "engines/web",
+      "packageName": "@specforge/web-apps",
+      "version": "0.3.0-alpha.1",
+      "description": "纯前端 Web 应用运行时：无远程依赖、可离线、可导出单文件 HTML / PWA 套件 / 静态站点包；配置面板支持选项、开关、数字与文本。",
+      "templateCount": 6,
+      "categories": [
+        {
+          "id": "tool",
+          "label": "工具",
+          "labelEn": "Tools",
+          "count": 2
+        },
+        {
+          "id": "learning",
+          "label": "学习",
+          "labelEn": "Learning",
+          "count": 1
+        },
+        {
+          "id": "marketing",
+          "label": "活动与营销",
+          "labelEn": "Events & Marketing",
+          "count": 1
+        },
+        {
+          "id": "showcase",
+          "label": "展示",
+          "labelEn": "Showcase",
+          "count": 0
+        },
+        {
+          "id": "creative",
+          "label": "创意生活",
+          "labelEn": "Creative & Life",
+          "count": 1
+        },
+        {
+          "id": "data",
+          "label": "数据",
+          "labelEn": "Data",
+          "count": 0
+        },
+        {
+          "id": "generator",
+          "label": "生成器",
+          "labelEn": "Generators",
+          "count": 1
+        }
+      ],
+      "themes": [
+        {
+          "id": "midnight",
+          "label": "午夜",
+          "labelEn": "Midnight",
+          "bg": "#0d1020",
+          "surface": "#171c33",
+          "ink": "#f3f5ff",
+          "accent": "#8aa4ff",
+          "dark": true
+        },
+        {
+          "id": "paper",
+          "label": "纸白",
+          "labelEn": "Paper",
+          "bg": "#f5f0e6",
+          "surface": "#fffdf8",
+          "ink": "#231d15",
+          "accent": "#c4561f",
+          "dark": false
+        },
+        {
+          "id": "forest",
+          "label": "松林",
+          "labelEn": "Forest",
+          "bg": "#0c1d17",
+          "surface": "#142b22",
+          "ink": "#effbf4",
+          "accent": "#62d49c",
+          "dark": true
+        }
+      ],
+      "stylePacks": [],
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "image-export",
+        "svg-export",
+        "audio-export",
+        "storage",
+        "share-link",
+        "csv-export"
+      ],
+      "exportFormats": [
+        "single-html",
+        "pwa-zip",
+        "static-zip"
+      ]
     }
   },
   "entries": [
     {
       "id": "2d:2048",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "2048",
       "order": 1,
       "title": "数字合并",
@@ -388,7 +528,8 @@
       "summaryEn": "Slide tiles to merge equal numbers and reach the target value.",
       "category": {
         "id": "merge",
-        "label": "数字合并"
+        "label": "数字合并",
+        "labelEn": "Number Merge"
       },
       "tags": [
         "数字",
@@ -468,6 +609,8 @@
     {
       "id": "2d:whack",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "whack",
       "order": 2,
       "title": "打地鼠",
@@ -478,7 +621,8 @@
       "summaryEn": "Moles pop up at random; tap them for points while avoiding bombs.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "打地鼠",
@@ -587,6 +731,8 @@
     {
       "id": "2d:2248",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "2248",
       "order": 3,
       "title": "数字连并",
@@ -597,7 +743,8 @@
       "summaryEn": "Slide tiles in four directions to chain equal numbers and reach the target.",
       "category": {
         "id": "merge",
-        "label": "数字合并"
+        "label": "数字合并",
+        "labelEn": "Number Merge"
       },
       "tags": [
         "连并",
@@ -695,6 +842,8 @@
     {
       "id": "2d:water",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "water",
       "order": 4,
       "title": "倒水排序",
@@ -705,7 +854,8 @@
       "summaryEn": "Pour colored water between tubes until every tube has one color.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "倒水",
@@ -781,6 +931,8 @@
     {
       "id": "2d:sudoku",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "sudoku",
       "order": 5,
       "title": "数独",
@@ -791,7 +943,8 @@
       "summaryEn": "Fill the grid so every row, column and box contains 1-9.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "数独",
@@ -865,6 +1018,8 @@
     {
       "id": "2d:mines",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "mines",
       "order": 6,
       "title": "扫雷",
@@ -875,7 +1030,8 @@
       "summaryEn": "Reveal safe cells and flag every mine using number clues.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "扫雷",
@@ -931,6 +1087,8 @@
     {
       "id": "2d:memory",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "memory",
       "order": 7,
       "title": "记忆翻牌",
@@ -941,7 +1099,8 @@
       "summaryEn": "Flip two cards at a time and match every pair.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "记忆",
@@ -1021,6 +1180,8 @@
     {
       "id": "2d:snake",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "snake",
       "order": 8,
       "title": "贪吃蛇",
@@ -1031,7 +1192,8 @@
       "summaryEn": "Steer the snake to eat food and grow without hitting walls or yourself.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "贪吃蛇",
@@ -1129,6 +1291,8 @@
     {
       "id": "2d:dodge",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "dodge",
       "order": 9,
       "title": "穿越缝隙",
@@ -1139,7 +1303,8 @@
       "summaryEn": "Tap to fly through scrolling gaps without touching the pipes.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "穿越缝隙",
@@ -1197,6 +1362,8 @@
     {
       "id": "2d:box-push",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "box-push",
       "order": 10,
       "title": "推箱入位",
@@ -1207,7 +1374,8 @@
       "summaryEn": "Push crates onto marked targets one move at a time.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "推箱入位",
@@ -1282,6 +1450,8 @@
     {
       "id": "2d:pipe",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "pipe",
       "order": 11,
       "title": "接水管",
@@ -1292,7 +1462,8 @@
       "summaryEn": "Rotate every pipe piece to connect a complete path.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "接水管",
@@ -1373,6 +1544,8 @@
     {
       "id": "2d:block",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "block",
       "order": 12,
       "title": "方块拼盘",
@@ -1383,7 +1556,8 @@
       "summaryEn": "Drag blocks onto the grid and clear full rows or columns.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "方块",
@@ -1472,6 +1646,8 @@
     {
       "id": "2d:gomoku",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "gomoku",
       "order": 13,
       "title": "五子棋",
@@ -1482,7 +1658,8 @@
       "summaryEn": "Take turns placing stones; the first to connect five wins.",
       "category": {
         "id": "board",
-        "label": "棋类对弈"
+        "label": "棋类对弈",
+        "labelEn": "Board & Strategy"
       },
       "tags": [
         "五子棋",
@@ -1577,6 +1754,8 @@
     {
       "id": "2d:idiom",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "idiom",
       "order": 14,
       "title": "猜成语",
@@ -1587,7 +1766,8 @@
       "summaryEn": "Pick the right characters to complete each idiom.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "猜成语",
@@ -1686,6 +1866,8 @@
     {
       "id": "2d:link",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "link",
       "order": 15,
       "title": "连连看",
@@ -1696,7 +1878,8 @@
       "summaryEn": "Match two identical tiles with a path of at most two turns.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "连连看",
@@ -1778,6 +1961,8 @@
     {
       "id": "2d:trivia",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "trivia",
       "order": 16,
       "title": "知识答题",
@@ -1788,7 +1973,8 @@
       "summaryEn": "Answer multiple-choice trivia questions and build a streak.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "知识答题",
@@ -1888,6 +2074,8 @@
     {
       "id": "2d:solitaire",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "solitaire",
       "order": 17,
       "title": "纸牌接龙",
@@ -1898,7 +2086,8 @@
       "summaryEn": "Sort the deck into the foundations in classic Klondike solitaire.",
       "category": {
         "id": "board",
-        "label": "棋类对弈"
+        "label": "棋类对弈",
+        "labelEn": "Board & Strategy"
       },
       "tags": [
         "纸牌接龙",
@@ -1952,6 +2141,8 @@
     {
       "id": "2d:idle",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "idle",
       "order": 18,
       "title": "点击放置",
@@ -1962,7 +2153,8 @@
       "summaryEn": "Tap to earn resources, buy upgrades and prestige for long-term growth.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "点击放置",
@@ -2045,6 +2237,8 @@
     {
       "id": "2d:word-guess",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "word-guess",
       "order": 19,
       "title": "猜词",
@@ -2055,7 +2249,8 @@
       "summaryEn": "Guess a word in a few tries with color hints.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "猜词",
@@ -2144,6 +2339,8 @@
     {
       "id": "2d:breakout",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "breakout",
       "order": 20,
       "title": "打砖块",
@@ -2154,7 +2351,8 @@
       "summaryEn": "Move the paddle to bounce the ball and break every brick.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "打砖块",
@@ -2253,6 +2451,8 @@
     {
       "id": "2d:shooter",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "shooter",
       "order": 21,
       "title": "飞机射击",
@@ -2263,7 +2463,8 @@
       "summaryEn": "Fly a plane, dodge enemy fire and clear incoming waves.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "飞机射击",
@@ -2364,6 +2565,8 @@
     {
       "id": "2d:bubble",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "bubble",
       "order": 22,
       "title": "彩球连消",
@@ -2374,7 +2577,8 @@
       "summaryEn": "Shoot bubbles to match three or more of the same color.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "彩球",
@@ -2473,6 +2677,8 @@
     {
       "id": "2d:match3",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "match3",
       "order": 23,
       "title": "三消",
@@ -2483,7 +2689,8 @@
       "summaryEn": "Swap adjacent gems to match three or more and hit the target score.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "三消",
@@ -2582,6 +2789,8 @@
     {
       "id": "2d:fruit-merge",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "fruit-merge",
       "order": 24,
       "title": "水果罐罐",
@@ -2592,7 +2801,8 @@
       "summaryEn": "Drop fruits and merge identical ones until you reach a watermelon.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "水果罐罐",
@@ -2670,6 +2880,8 @@
     {
       "id": "2d:runner",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "runner",
       "order": 25,
       "title": "2D 跑酷",
@@ -2680,7 +2892,8 @@
       "summaryEn": "Run automatically, jump over obstacles, slide under birds and collect coins.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "跑酷",
@@ -2781,6 +2994,8 @@
     {
       "id": "2d:grid-nonogram",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-nonogram",
       "order": 26,
       "title": "数织",
@@ -2791,7 +3006,8 @@
       "summaryEn": "Use row/column clues to fill cells and reveal pixel art in three sizes and two packs.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "数织",
@@ -2865,6 +3081,8 @@
     {
       "id": "2d:grid-slide",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-slide",
       "order": 27,
       "title": "华容道",
@@ -2875,7 +3093,8 @@
       "summaryEn": "Slide blocks to guide the 2x2 hero to the exit across three boards and two move limits.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "华容道",
@@ -2949,6 +3168,8 @@
     {
       "id": "2d:physics-slingshot",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "physics-slingshot",
       "order": 28,
       "title": "弹弓抛射",
@@ -2959,7 +3180,8 @@
       "summaryEn": "Pull the slingshot, preview the arc and break every target with limited ammo.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "弹弓抛射",
@@ -3038,6 +3260,8 @@
     {
       "id": "2d:arcade-slice",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-slice",
       "order": 29,
       "title": "切水果",
@@ -3048,7 +3272,8 @@
       "summaryEn": "Slice tossed fruit, dodge bombs and chain combos in three speeds plus daily mode.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "切水果",
@@ -3127,6 +3352,8 @@
     {
       "id": "2d:tower-defense",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "tower-defense",
       "order": 30,
       "title": "塔防",
@@ -3137,7 +3364,8 @@
       "summaryEn": "Build arrow and cannon towers along the path, upgrade them and hold off three waves.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "塔防",
@@ -3213,6 +3441,8 @@
     {
       "id": "2d:cards-roguelike",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "cards-roguelike",
       "order": 31,
       "title": "肉鸽牌组",
@@ -3223,7 +3453,8 @@
       "summaryEn": "Draw cards, block attacks and pick rewards across three floors as warrior or mage.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "肉鸽",
@@ -3294,6 +3525,8 @@
     {
       "id": "2d:idle-miner",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "idle-miner",
       "order": 32,
       "title": "挖矿放置",
@@ -3304,7 +3537,8 @@
       "summaryEn": "Tap the vein for ore, upgrade tools and go deeper while idle income keeps flowing.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "挖矿",
@@ -3380,6 +3614,8 @@
     {
       "id": "2d:sim-farm",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "sim-farm",
       "order": 33,
       "title": "农场种植",
@@ -3390,7 +3626,8 @@
       "summaryEn": "Plant carrots, tomatoes and pumpkins, harvest when ripe and earn passive stand income.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "农场",
@@ -3461,6 +3698,8 @@
     {
       "id": "2d:gadget-hidden",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "gadget-hidden",
       "order": 34,
       "title": "寻找隐藏物",
@@ -3471,7 +3710,8 @@
       "summaryEn": "Spot hidden items around a desk or garage scene; misses lower your final score.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "寻物",
@@ -3546,6 +3786,8 @@
     {
       "id": "2d:roguelike-grid",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "roguelike-grid",
       "order": 35,
       "title": "回合地牢",
@@ -3556,7 +3798,8 @@
       "summaryEn": "Move turn by turn, fight monsters, grab potions and relics, and reach the exit.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "回合地牢",
@@ -3627,6 +3870,8 @@
     {
       "id": "2d:arcade-jump",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-jump",
       "order": 36,
       "title": "屋檐连跳",
@@ -3637,7 +3882,8 @@
       "summaryEn": "Hold to charge and release to hop across platforms; land near center for combos.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "屋檐连跳",
@@ -3715,6 +3961,8 @@
     {
       "id": "2d:arcade-pong",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-pong",
       "order": 37,
       "title": "乒乓球对打",
@@ -3725,7 +3973,8 @@
       "summaryEn": "Drag your paddle to rally against the computer and reach the target score first.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "乒乓球",
@@ -3801,6 +4050,8 @@
     {
       "id": "2d:physics-hoop",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "physics-hoop",
       "order": 38,
       "title": "投篮",
@@ -3811,7 +4062,8 @@
       "summaryEn": "Drag to preview the arc, release to shoot, and score in timed or streak mode.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "投篮",
@@ -3887,6 +4139,8 @@
     {
       "id": "2d:rhythm-memory",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "rhythm-memory",
       "order": 39,
       "title": "节奏记忆",
@@ -3897,7 +4151,8 @@
       "summaryEn": "Watch four pads light up in order, then repeat the sequence as it grows longer.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "节奏",
@@ -3969,6 +4224,8 @@
     {
       "id": "2d:story-choices",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "story-choices",
       "order": 40,
       "title": "分支故事",
@@ -3979,7 +4236,8 @@
       "summaryEn": "Choose replies in two original tales and shape three traits toward three endings.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "互动小说",
@@ -4050,6 +4308,8 @@
     {
       "id": "2d:story-chat",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "story-chat",
       "order": 41,
       "title": "聊天谜案",
@@ -4060,7 +4320,8 @@
       "summaryEn": "Chat with clients, unlock clues and pick the right answer in two original cases.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "聊天谜案",
@@ -4131,6 +4392,8 @@
     {
       "id": "2d:gadget-spot",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "gadget-spot",
       "order": 42,
       "title": "找不同",
@@ -4141,7 +4404,8 @@
       "summaryEn": "Compare two original scenes and tap every difference; hints and misses cost points.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "找不同",
@@ -4212,6 +4476,8 @@
     {
       "id": "2d:sim-cafe",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "sim-cafe",
       "order": 43,
       "title": "云朵咖啡",
@@ -4222,7 +4488,8 @@
       "summaryEn": "Brew recipes to order, earn tips, upgrade your machine and collect idle takeaway coins.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "云朵咖啡",
@@ -4294,6 +4561,8 @@
     {
       "id": "2d:board-reversi",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "board-reversi",
       "order": 44,
       "title": "黑白棋",
@@ -4304,7 +4573,8 @@
       "summaryEn": "Place discs to bracket and flip rivals on 6x6 or 8x8, with three AI levels and undo.",
       "category": {
         "id": "board",
-        "label": "棋类对弈"
+        "label": "棋类对弈",
+        "labelEn": "Board & Strategy"
       },
       "tags": [
         "黑白棋",
@@ -4381,6 +4651,8 @@
     {
       "id": "2d:board-battleship",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "board-battleship",
       "order": 45,
       "title": "海战棋",
@@ -4391,7 +4663,8 @@
       "summaryEn": "Arrange your 8x8 fleet, then trade shots with hunt-and-target AI in light or full mode.",
       "category": {
         "id": "board",
-        "label": "棋类对弈"
+        "label": "棋类对弈",
+        "labelEn": "Board & Strategy"
       },
       "tags": [
         "海战棋",
@@ -4468,6 +4741,8 @@
     {
       "id": "2d:grid-maze",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-maze",
       "order": 46,
       "title": "迷宫穿行",
@@ -4478,7 +4753,8 @@
       "summaryEn": "Escape a random maze from start to exit in 3 sizes, relaxed or 90-second blitz.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "迷宫",
@@ -4555,6 +4831,8 @@
     {
       "id": "2d:grid-peg",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-peg",
       "order": 47,
       "title": "孔明棋",
@@ -4565,7 +4843,8 @@
       "summaryEn": "Jump pegs on a 33-hole cross board with center or top opening, undo and solver hints.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "孔明棋",
@@ -4636,6 +4915,8 @@
     {
       "id": "2d:board-checkers",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "board-checkers",
       "order": 48,
       "title": "方格跳棋",
@@ -4646,7 +4927,8 @@
       "summaryEn": "Play 8x8 draughts: step, jump captures, crown kings, three AI levels, undo and win streak.",
       "category": {
         "id": "board",
-        "label": "棋类对弈"
+        "label": "棋类对弈",
+        "labelEn": "Board & Strategy"
       },
       "tags": [
         "方格跳棋",
@@ -4705,6 +4987,8 @@
     {
       "id": "2d:grid-path",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-path",
       "order": 49,
       "title": "一笔画",
@@ -4715,7 +4999,8 @@
       "summaryEn": "Trace one line through every cell from start to goal. 3 sizes, drag or tap, undo, hints.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "一笔画",
@@ -4791,6 +5076,8 @@
     {
       "id": "2d:grid-laser",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-laser",
       "order": 50,
       "title": "激光反射",
@@ -4801,7 +5088,8 @@
       "summaryEn": "Rotate mirrors to steer a laser into the target in three sizes, with hints and best score.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "激光反射",
@@ -4859,6 +5147,8 @@
     {
       "id": "2d:board-dice",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "board-dice",
       "order": 51,
       "title": "快艇骰子",
@@ -4869,7 +5159,8 @@
       "summaryEn": "Roll five dice up to three times, hold picks and fill 13 categories for a 63 bonus.",
       "category": {
         "id": "board",
-        "label": "棋类对弈"
+        "label": "棋类对弈",
+        "labelEn": "Board & Strategy"
       },
       "tags": [
         "快艇骰子",
@@ -4922,6 +5213,8 @@
     {
       "id": "2d:grid-fall",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-fall",
       "order": 52,
       "title": "方块消行",
@@ -4932,7 +5225,8 @@
       "summaryEn": "Drop and rotate seven block shapes to clear lines; faster each level, with hold.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "方块消行",
@@ -5028,6 +5322,8 @@
     {
       "id": "2d:grid-arrow",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-arrow",
       "order": 53,
       "title": "箭头消消",
@@ -5038,7 +5334,8 @@
       "summaryEn": "Tap arrows to slide them off the board once unblocked; three sizes and difficulties.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "箭头消消",
@@ -5119,6 +5416,8 @@
     {
       "id": "2d:grid-pop",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-pop",
       "order": 54,
       "title": "同色点消",
@@ -5129,7 +5428,8 @@
       "summaryEn": "Tap two or more connected same-color tiles to pop them; three sizes, goals or endless.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "同色点消",
@@ -5229,6 +5529,8 @@
     {
       "id": "2d:arcade-stack",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-stack",
       "order": 55,
       "title": "堆叠大师",
@@ -5239,7 +5541,8 @@
       "summaryEn": "Drop sliding blocks near centre for perfect width and combos; three difficulties.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "堆叠大师",
@@ -5316,6 +5619,8 @@
     {
       "id": "2d:physics-pool",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "physics-pool",
       "order": 56,
       "title": "台球",
@@ -5326,7 +5631,8 @@
       "summaryEn": "Aim and strike the cue ball to pot six or ten balls, with an aim guide and best score.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "台球",
@@ -5398,6 +5704,8 @@
     {
       "id": "2d:physics-golf",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "physics-golf",
       "order": 57,
       "title": "迷你高尔夫",
@@ -5408,7 +5716,8 @@
       "summaryEn": "Putt with drag power past walls, sand and water into the cup across 3, 5 or 7 holes.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "迷你高尔夫",
@@ -5486,6 +5795,8 @@
     {
       "id": "2d:physics-soccer",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "physics-soccer",
       "order": 58,
       "title": "点球射门",
@@ -5496,7 +5807,8 @@
       "summaryEn": "Aim a curving penalty past the keeper in a five-kick series or a 60-second timed run.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "点球",
@@ -5574,6 +5886,8 @@
     {
       "id": "2d:physics-darts",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "physics-darts",
       "order": 59,
       "title": "飞镖挑战",
@@ -5584,7 +5898,8 @@
       "summaryEn": "Throw darts with steady power; score bulls, triples and doubles in a 3 or 5-dart run.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "飞镖",
@@ -5662,6 +5977,8 @@
     {
       "id": "2d:casual-flip",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "casual-flip",
       "order": 60,
       "title": "翻转瓶",
@@ -5672,7 +5989,8 @@
       "summaryEn": "Time the meter to flip the bottle upright across 10 flips or a three-life endless run.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "翻转瓶",
@@ -5750,6 +6068,8 @@
     {
       "id": "2d:casual-skip",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "casual-skip",
       "order": 61,
       "title": "打水漂",
@@ -5760,7 +6080,8 @@
       "summaryEn": "Time your throw, then tap when the stone touches water to keep it skipping for combos.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "打水漂",
@@ -5838,6 +6159,8 @@
     {
       "id": "2d:sim-fishing",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "sim-fishing",
       "order": 62,
       "title": "静水垂钓",
@@ -5848,7 +6171,8 @@
       "summaryEn": "Pick water and rod, time the cast, hook the bite and ease the line to land 12 species.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "垂钓",
@@ -5926,6 +6250,8 @@
     {
       "id": "2d:rhythm-piano",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "rhythm-piano",
       "order": 63,
       "title": "节拍琴键",
@@ -5936,7 +6262,8 @@
       "summaryEn": "Hit falling notes across four lanes on original pentatonic tunes in three speeds.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "节拍",
@@ -6019,6 +6346,8 @@
     {
       "id": "2d:grid-color",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-color",
       "order": 64,
       "title": "数字填色",
@@ -6029,7 +6358,8 @@
       "summaryEn": "Pick a color and tap matching numbered regions to fill original pixel pictures.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "数字填色",
@@ -6106,6 +6436,8 @@
     {
       "id": "2d:gadget-scratch",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "gadget-scratch",
       "order": 65,
       "title": "涂抹修复",
@@ -6116,7 +6448,8 @@
       "summaryEn": "Hold and scrub to clear the frost and uncover three original scenes drawn in code.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "涂抹修复",
@@ -6175,6 +6508,8 @@
     {
       "id": "2d:gadget-fidget",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "gadget-fidget",
       "order": 66,
       "title": "捏泡泡",
@@ -6185,7 +6520,8 @@
       "summaryEn": "Press every bubble on a sheet; chained taps build combos up to triple points.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "捏泡泡",
@@ -6262,6 +6598,8 @@
     {
       "id": "2d:sim-organize",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "sim-organize",
       "order": 67,
       "title": "收纳整理",
@@ -6272,7 +6610,8 @@
       "summaryEn": "Pick each item and drop it into the right bin before time runs out in three scenes.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "收纳整理",
@@ -6349,6 +6688,8 @@
     {
       "id": "2d:arcade-jet",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-jet",
       "order": 68,
       "title": "喷气飞行",
@@ -6359,7 +6700,8 @@
       "summaryEn": "Hold to thrust, release to dive through gaps, grab coins and chase your best.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "喷气飞行",
@@ -6436,6 +6778,8 @@
     {
       "id": "2d:arcade-gravity",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-gravity",
       "order": 69,
       "title": "重力翻转",
@@ -6446,7 +6790,8 @@
       "summaryEn": "Tap to flip gravity and pass each gate; three speeds, classic or shield mode.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "重力翻转",
@@ -6523,6 +6868,8 @@
     {
       "id": "2d:arcade-glider",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-glider",
       "order": 70,
       "title": "纸飞机滑翔",
@@ -6533,7 +6880,8 @@
       "summaryEn": "Hold for lift and ride shifting winds to glide far; three craft, two wind levels.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "纸飞机滑翔",
@@ -6610,6 +6958,8 @@
     {
       "id": "2d:arcade-tower",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-tower",
       "order": 71,
       "title": "平衡塔",
@@ -6620,7 +6970,8 @@
       "summaryEn": "Drop blocks when the crane lines up; stack ten layers while keeping the tower balanced.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "平衡塔",
@@ -6698,6 +7049,8 @@
     {
       "id": "2d:sim-cook",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "sim-cook",
       "order": 72,
       "title": "下厨时刻",
@@ -6708,7 +7061,8 @@
       "summaryEn": "Pick ingredients, stir and serve each dish in order before time runs out.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "下厨时刻",
@@ -6791,6 +7145,8 @@
     {
       "id": "2d:sim-fix",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "sim-fix",
       "order": 73,
       "title": "修补小屋",
@@ -6801,7 +7157,8 @@
       "summaryEn": "Pick the right tool, press and hold each spot to fix the room in time.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "修补小屋",
@@ -6884,6 +7241,8 @@
     {
       "id": "2d:sim-flower",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "sim-flower",
       "order": 74,
       "title": "花束工坊",
@@ -6894,7 +7253,8 @@
       "summaryEn": "Read each bouquet order and tap its flowers in sequence; perfect bouquets build combos.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "花束工坊",
@@ -6977,6 +7337,8 @@
     {
       "id": "2d:sim-dressup",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "sim-dressup",
       "order": 75,
       "title": "衣橱搭配",
@@ -6987,7 +7349,8 @@
       "summaryEn": "Read the tags and pick matching tops, bottoms and shoes for the mannequin.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "衣橱搭配",
@@ -7070,6 +7433,8 @@
     {
       "id": "2d:grid-columns",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-columns",
       "order": 76,
       "title": "宝石方阵",
@@ -7080,7 +7445,8 @@
       "summaryEn": "Slide and rotate gem trios to match three in a row or column; chains boost score.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "宝石方阵",
@@ -7163,6 +7529,8 @@
     {
       "id": "2d:grid-triple",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-triple",
       "order": 77,
       "title": "三合一消除",
@@ -7173,7 +7541,8 @@
       "summaryEn": "Tap three connected items to merge them into the next tier before moves run out.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "三合一消除",
@@ -7245,6 +7614,8 @@
     {
       "id": "2d:grid-lines",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-lines",
       "order": 78,
       "title": "连线方块",
@@ -7255,7 +7626,8 @@
       "summaryEn": "Drop coloured pieces to line up five in any direction; combos boost score.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "连线方块",
@@ -7327,6 +7699,8 @@
     {
       "id": "2d:merge-orders",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "merge-orders",
       "order": 79,
       "title": "合成订单",
@@ -7337,7 +7711,8 @@
       "summaryEn": "Merge adjacent equal numbers to reach each timed order before the clock runs out.",
       "category": {
         "id": "merge",
-        "label": "数字合并"
+        "label": "数字合并",
+        "labelEn": "Number Merge"
       },
       "tags": [
         "合成订单",
@@ -7414,6 +7789,8 @@
     {
       "id": "2d:grid-hex-block",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-hex-block",
       "order": 80,
       "title": "六边形拼盘",
@@ -7424,7 +7801,8 @@
       "summaryEn": "Place hex pieces; fill any full axis line to clear and chain bonuses for a high score.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "六边形拼盘",
@@ -7497,6 +7875,8 @@
     {
       "id": "2d:grid-tangram",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-tangram",
       "order": 81,
       "title": "七巧板拼图",
@@ -7507,7 +7887,8 @@
       "summaryEn": "Drag, rotate and flip seven shapes into a silhouette; three outlines with optional guides.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "七巧板拼图",
@@ -7584,6 +7965,8 @@
     {
       "id": "2d:grid-dots",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-dots",
       "order": 82,
       "title": "划线消除",
@@ -7594,7 +7977,8 @@
       "summaryEn": "Connect same-colour dots cell by cell to fill the whole board before moves run out.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "划线消除",
@@ -7671,6 +8055,8 @@
     {
       "id": "2d:grid-loop",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-loop",
       "order": 83,
       "title": "数字搭桥",
@@ -7681,7 +8067,8 @@
       "summaryEn": "Tap aligned islands to add one or two bridges; satisfy every number and connect them all.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "数字搭桥",
@@ -7758,6 +8145,8 @@
     {
       "id": "2d:quiz-math",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "quiz-math",
       "order": 84,
       "title": "速算闯关",
@@ -7768,7 +8157,8 @@
       "summaryEn": "Solve ten timed arithmetic questions across three levels; streaks boost each score.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "速算闯关",
@@ -7845,6 +8235,8 @@
     {
       "id": "2d:cards-24",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "cards-24",
       "order": 85,
       "title": "24 点",
@@ -7855,7 +8247,8 @@
       "summaryEn": "Use four number cards and arithmetic to make 24; hints and five guaranteed puzzles.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "24 点",
@@ -7932,6 +8325,8 @@
     {
       "id": "2d:quiz-cards",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "quiz-cards",
       "order": 86,
       "title": "知识卡片",
@@ -7942,7 +8337,8 @@
       "summaryEn": "Three original eight-card decks: flip-and-recall study plus a four-choice quiz.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "知识卡片",
@@ -8019,6 +8415,8 @@
     {
       "id": "2d:quiz-typing",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "quiz-typing",
       "order": 87,
       "title": "打字练习",
@@ -8029,7 +8427,8 @@
       "summaryEn": "Type five original prompts in English or Chinese; words, sentences or mixed mode.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "打字练习",
@@ -8106,6 +8505,8 @@
     {
       "id": "2d:quiz-chain",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "quiz-chain",
       "order": 88,
       "title": "成语接龙",
@@ -8116,7 +8517,8 @@
       "summaryEn": "Pick the idiom starting with the last character across 8 steps and three original chains.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "成语接龙",
@@ -8192,6 +8594,8 @@
     {
       "id": "2d:word-search",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "word-search",
       "order": 89,
       "title": "找词拼图",
@@ -8202,7 +8606,8 @@
       "summaryEn": "Find eight words by tracing adjacent letters in straight lines across three decks.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "找词拼图",
@@ -8279,6 +8684,8 @@
     {
       "id": "2d:word-cross",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "word-cross",
       "order": 90,
       "title": "填字游戏",
@@ -8289,7 +8696,8 @@
       "summaryEn": "Fill a 4x4 mini crossword from clues and letter banks across three decks and two levels.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "填字游戏",
@@ -8365,6 +8773,8 @@
     {
       "id": "2d:quiz-hanzi",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "quiz-hanzi",
       "order": 91,
       "title": "汉字找茬",
@@ -8375,7 +8785,8 @@
       "summaryEn": "Spot the odd character or pick the right part across eight rounds in three original decks.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "汉字找茬",
@@ -8452,6 +8863,8 @@
     {
       "id": "2d:board-bingo",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "board-bingo",
       "order": 92,
       "title": "宾果",
@@ -8462,7 +8875,8 @@
       "summaryEn": "Light called numbers on your card and race your rival to a line across three modes.",
       "category": {
         "id": "board",
-        "label": "棋类对弈"
+        "label": "棋类对弈",
+        "labelEn": "Board & Strategy"
       },
       "tags": [
         "宾果",
@@ -8520,6 +8934,8 @@
     {
       "id": "2d:grid-sort",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "grid-sort",
       "order": 93,
       "title": "分类大师",
@@ -8530,7 +8946,8 @@
       "summaryEn": "Drag or tap items into the right bin by color, shape or dots in 60 or 45 seconds.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "分类",
@@ -8607,6 +9024,8 @@
     {
       "id": "2d:idle-pet",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "idle-pet",
       "order": 94,
       "title": "电子宠物",
@@ -8617,7 +9036,8 @@
       "summaryEn": "Raise a cat, dog or rabbit: feed, play, clean, sleep, and grow to level five.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "电子宠物",
@@ -8693,6 +9113,8 @@
     {
       "id": "2d:quiz-duo",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "quiz-duo",
       "order": 95,
       "title": "同屏对战答题",
@@ -8703,7 +9125,8 @@
       "summaryEn": "Two players share a screen, take turns on six or ten questions and earn streak bonuses.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "双人",
@@ -8780,6 +9203,8 @@
     {
       "id": "2d:arcade-grow",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-grow",
       "order": 96,
       "title": "大鱼吃小鱼",
@@ -8790,7 +9215,8 @@
       "summaryEn": "Eat smaller fish to grow, dodge bigger ones, chain combos in 60 or 90 seconds.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "大鱼吃小鱼",
@@ -8867,6 +9293,8 @@
     {
       "id": "2d:arcade-gates",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-gates",
       "order": 97,
       "title": "数字门跑酷",
@@ -8877,7 +9305,8 @@
       "summaryEn": "Switch lanes to pass add, minus, times or divide gates; grow your crowd through 10 gates.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "数字门",
@@ -8954,6 +9383,8 @@
     {
       "id": "2d:idle-hatch",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "idle-hatch",
       "order": 98,
       "title": "开蛋收集",
@@ -8964,7 +9395,8 @@
       "summaryEn": "Tap to warm eggs, hatch 12 original creatures and spend idle coins on upgrades.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "开蛋",
@@ -9041,6 +9473,8 @@
     {
       "id": "2d:kids-math",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "kids-math",
       "order": 99,
       "title": "儿童数学",
@@ -9051,7 +9485,8 @@
       "summaryEn": "Counting, comparing, add, subtract and multiply for ages 3 to 8, with instant tips.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "儿童",
@@ -9111,6 +9546,8 @@
     {
       "id": "2d:rhythm-tap",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "rhythm-tap",
       "order": 100,
       "title": "节奏点击",
@@ -9121,7 +9558,8 @@
       "summaryEn": "Tap and hold falling notes on three tracks and three difficulties; earn an S to C rank.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "节奏",
@@ -9204,6 +9642,8 @@
     {
       "id": "2d:arcade-boxer",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-boxer",
       "order": 101,
       "title": "反应拳击",
@@ -9214,7 +9654,8 @@
       "summaryEn": "Dodge and punch on cue across three difficulties and 30 or 60 second runs.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "拳击",
@@ -9291,6 +9732,8 @@
     {
       "id": "2d:arcade-claw",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-claw",
       "order": 102,
       "title": "抓娃娃机",
@@ -9301,7 +9744,8 @@
       "summaryEn": "Swing the claw, drop on time and collect 12 original plush toys across three machines.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "抓娃娃",
@@ -9379,6 +9823,8 @@
     {
       "id": "2d:quiz-daily",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "quiz-daily",
       "order": 103,
       "title": "每日一题",
@@ -9389,7 +9835,8 @@
       "summaryEn": "Five questions a day from three decks, with instant facts, streaks and daily bests.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "每日一题",
@@ -9449,6 +9896,8 @@
     {
       "id": "2d:merge-board",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "merge-board",
       "order": 104,
       "title": "合成小铺",
@@ -9459,7 +9908,8 @@
       "summaryEn": "Tap to merge matching items, spawn fresh stock and fill orders across three themed shops.",
       "category": {
         "id": "merge",
-        "label": "数字合并"
+        "label": "数字合并",
+        "labelEn": "Number Merge"
       },
       "tags": [
         "合成",
@@ -9556,6 +10006,8 @@
     {
       "id": "2d:merge-rush",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "merge-rush",
       "order": 105,
       "title": "合成冲刺",
@@ -9566,7 +10018,8 @@
       "summaryEn": "Merge items against the clock, auto-deliver orders and chain streaks for bonus seconds.",
       "category": {
         "id": "merge",
-        "label": "数字合并"
+        "label": "数字合并",
+        "labelEn": "Number Merge"
       },
       "tags": [
         "合成冲刺",
@@ -9649,6 +10102,8 @@
     {
       "id": "2d:physics-balance",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "physics-balance",
       "order": 106,
       "title": "平衡滚球",
@@ -9659,7 +10114,8 @@
       "summaryEn": "Tilt the board to guide a marble past pegs and pits, collect stars and reach the goal.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "平衡滚球",
@@ -9737,6 +10193,8 @@
     {
       "id": "2d:arcade-pinball",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-pinball",
       "order": 107,
       "title": "弹珠台",
@@ -9747,7 +10205,8 @@
       "summaryEn": "Tap left or right to flip flippers, hit glowing bumpers and chain combos on two tables.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "弹珠台",
@@ -9825,6 +10284,8 @@
     {
       "id": "2d:quiz-language",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "quiz-language",
       "order": 108,
       "title": "外语闯关",
@@ -9835,7 +10296,8 @@
       "summaryEn": "Learn 18 words each in English, Japanese and French with listening and spelling.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "外语",
@@ -9920,6 +10382,8 @@
     {
       "id": "2d:arcade-racer",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-racer",
       "order": 109,
       "title": "极速车道",
@@ -9930,7 +10394,8 @@
       "summaryEn": "Dodge traffic in three lanes, chain near-miss combos and boost with nitro.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "赛车",
@@ -10026,6 +10491,8 @@
     {
       "id": "2d:arcade-platformer",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-platformer",
       "order": 110,
       "title": "云阶跳跃",
@@ -10036,7 +10503,8 @@
       "summaryEn": "Run and jump across three worlds, stomp foes, grab coins and reach the flag.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "平台跳跃",
@@ -10114,6 +10582,8 @@
     {
       "id": "2d:physics-pin",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "physics-pin",
       "order": 111,
       "title": "拔针解谜",
@@ -10124,7 +10594,8 @@
       "summaryEn": "Pull pins and gates, keep the guides, and steer each colored ball into its matching cup.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "拔针",
@@ -10202,6 +10673,8 @@
     {
       "id": "2d:physics-draw",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "physics-draw",
       "order": 112,
       "title": "画线引路",
@@ -10212,7 +10685,8 @@
       "summaryEn": "Draw a track, launch the ball and roll it into the cup across three packs.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "画线",
@@ -10292,6 +10766,8 @@
     {
       "id": "2d:physics-screw",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "physics-screw",
       "order": 113,
       "title": "螺丝拆板",
@@ -10302,7 +10778,8 @@
       "summaryEn": "Tap exposed screws, clear three of a color and drop whole plates to reveal lower layers.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "螺丝",
@@ -10381,6 +10858,8 @@
     {
       "id": "2d:rhythm-tiles",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "rhythm-tiles",
       "order": 114,
       "title": "下落音游",
@@ -10391,7 +10870,8 @@
       "summaryEn": "Hit falling notes across four lanes, hold ribbons, hit chords and earn S ranks.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "音游",
@@ -10494,6 +10974,8 @@
     {
       "id": "2d:arcade-bike",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "arcade-bike",
       "order": 115,
       "title": "坡道单车",
@@ -10504,7 +10986,8 @@
       "summaryEn": "Throttle up hills, flip in the air, land clean and collect fuel on three tracks.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "单车",
@@ -10584,6 +11067,8 @@
     {
       "id": "2d:tower-maze",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "tower-maze",
       "order": 116,
       "title": "迷宫塔防",
@@ -10594,7 +11079,8 @@
       "summaryEn": "Place arrow, frost and cannon towers to reroute waves; upgrade and hold 8 waves.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "塔防",
@@ -10674,6 +11160,8 @@
     {
       "id": "2d:cards-dungeon",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "cards-dungeon",
       "order": 117,
       "title": "卡牌闯关",
@@ -10684,7 +11172,8 @@
       "summaryEn": "Pick blade, arcane or ranger, spend energy on cards, take rewards and climb 3-7 floors.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "卡牌",
@@ -10769,6 +11258,8 @@
     {
       "id": "2d:gadget-room",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "gadget-room",
       "order": 118,
       "title": "密室逃脱",
@@ -10779,7 +11270,8 @@
       "summaryEn": "Inspect scenes, combine items, solve mechanisms and escape nine rooms across 3 themes.",
       "category": {
         "id": "puzzle",
-        "label": "网格益智"
+        "label": "网格益智",
+        "labelEn": "Grid Puzzle"
       },
       "tags": [
         "密室",
@@ -10864,6 +11356,8 @@
     {
       "id": "2d:roguelike-archer",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "roguelike-archer",
       "order": 119,
       "title": "弓箭手肉鸽",
@@ -10874,7 +11368,8 @@
       "summaryEn": "Dodge while your bow auto-fires; collect XP, pick upgrades and beat the forest guardian.",
       "category": {
         "id": "arcade",
-        "label": "街机反应"
+        "label": "街机反应",
+        "labelEn": "Arcade Reflex"
       },
       "tags": [
         "弓箭手",
@@ -10959,6 +11454,8 @@
     {
       "id": "2d:quiz-media",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "quiz-media",
       "order": 120,
       "title": "声画猜谜",
@@ -10969,7 +11466,8 @@
       "summaryEn": "Hear a tune or see a silhouette; pick the right answer from four choices.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "声画猜谜",
@@ -11050,6 +11548,8 @@
     {
       "id": "2d:gadget-brain",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "gadget-brain",
       "order": 121,
       "title": "脑洞解谜",
@@ -11060,7 +11560,8 @@
       "summaryEn": "Solve 24 four-choice riddle teasers; wrong picks cost a heart but you can retry.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "脑洞解谜",
@@ -11140,6 +11641,8 @@
     {
       "id": "2d:kids-literacy",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "kids-literacy",
       "order": 122,
       "title": "儿童识字",
@@ -11150,7 +11653,8 @@
       "summaryEn": "Match pictures to 24 Chinese characters; guided pinyin and solo modes.",
       "category": {
         "id": "quiz",
-        "label": "问答知识"
+        "label": "问答知识",
+        "labelEn": "Quiz & Trivia"
       },
       "tags": [
         "儿童识字",
@@ -11230,6 +11734,8 @@
     {
       "id": "2d:kids-puzzle",
       "engine": "2d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "kids-puzzle",
       "order": 123,
       "title": "儿童形状配对",
@@ -11240,7 +11746,8 @@
       "summaryEn": "Tap a shape then its matching silhouette across 24 shapes in three themes.",
       "category": {
         "id": "casual",
-        "label": "休闲创意"
+        "label": "休闲创意",
+        "labelEn": "Casual & Creative"
       },
       "tags": [
         "儿童形状配对",
@@ -11320,6 +11827,8 @@
     {
       "id": "3d:lane-runner",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "lane-runner",
       "order": 1,
       "title": "车道疾跑",
@@ -11329,7 +11838,7 @@
       "summary": "暮色霓虹里的三车道追尾跑酷：换道、跳跃、滑铲，擦身超车拿连击，三段主题世界越跑越快。",
       "summaryEn": "Lane Runner 3D: Three lanes. Three worlds. One run.",
       "category": {
-        "id": "run",
+        "id": "3d-runner",
         "label": "跑酷",
         "labelEn": "Runner"
       },
@@ -11508,6 +12017,8 @@
     {
       "id": "3d:tilt-maze",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "tilt-maze",
       "order": 2,
       "title": "倾斜迷宫",
@@ -11517,7 +12028,7 @@
       "summary": "三主题 12 关滚球迷宫：倾斜、惯性、翻板、传送带与移动挡板，外加限时挑战与每日迷宫。",
       "summaryEn": "Tilt Maze 3D: Tilt the board. Roll the glass marble. Collect stars. Reach the golden ring.",
       "category": {
-        "id": "puzzle",
+        "id": "3d-puzzle",
         "label": "解谜",
         "labelEn": "Puzzle"
       },
@@ -11690,6 +12201,8 @@
     {
       "id": "3d:whack3d",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "whack3d",
       "order": 3,
       "title": "地鼠三洞",
@@ -11699,7 +12212,7 @@
       "summary": "花园 / 厨房 / 工坊三场景轮换，六只骨骼动画 Q 版角色从九洞冒出；冰冻、双倍、重锤道具与炸弹齐飞。",
       "summaryEn": "Whack 3D: 3 stages · 6 characters · 9 holes.",
       "category": {
-        "id": "arcade",
+        "id": "3d-arcade",
         "label": "街机",
         "labelEn": "Arcade"
       },
@@ -11872,6 +12385,8 @@
     {
       "id": "3d:hoops",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "hoops",
       "order": 4,
       "title": "投篮机",
@@ -11881,7 +12396,7 @@
       "summary": "真实抛体弹道 + 拖拽瞄准 + 12 枚引导光点的 3D 投篮机：三场馆节拍切场、动态篮筐、金球与连中倍率。",
       "summaryEn": "Hoop Shot 3D: Street · Carnival · Beach.",
       "category": {
-        "id": "sports",
+        "id": "3d-sports",
         "label": "体育",
         "labelEn": "Sports"
       },
@@ -12047,6 +12562,8 @@
     {
       "id": "3d:hop-platform",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "hop-platform",
       "order": 5,
       "title": "高空跳台",
@@ -12056,7 +12573,7 @@
       "summary": "Q 版骨骼角色 + 弹簧 / 移动平台 / 星星 / 终点星门的三世界 12 关平台跳跃：关卡冒险、无尽爬塔与每日 60 秒挑战。",
       "summaryEn": "Sky Hopper 3D: Garden · Cloudsea · Starry Night.",
       "category": {
-        "id": "platformer",
+        "id": "3d-platformer",
         "label": "平台跳跃",
         "labelEn": "Platformer"
       },
@@ -12200,6 +12717,8 @@
     {
       "id": "3d:match3-3d",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "match3-3d",
       "order": 6,
       "title": "宝石三消",
@@ -12209,7 +12728,7 @@
       "summary": "7×7 立体棋盘三连消除：糖果庭院 / 冰霜工坊 / 星夜甜品台三章 24 关，四连直线火箭、L/T 炸弹、五连彩虹特殊块，外加限时冲分与无尽升阶，Blender 16 件原创模型 + ComfyUI 主题贴图 + 3 首原创 BGM。",
       "summaryEn": "Gem Match 3D: 24 levels · rockets, bombs & rainbow gems.",
       "category": {
-        "id": "puzzle",
+        "id": "3d-match",
         "label": "益智消除",
         "labelEn": "Puzzle"
       },
@@ -12387,6 +12906,8 @@
     {
       "id": "3d:sokoban3d",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "sokoban3d",
       "order": 7,
       "title": "立体推箱",
@@ -12396,7 +12917,7 @@
       "summary": "在 3D 微缩房间里把所有木箱推到发光目标垫上：炉火木屋 / 苔石庭院 / 极光冰屋三主题 24 关（每关带 BFS 可解性证明），撤销、提示、每日一关与限步挑战，Blender 25 件原创模型 + ComfyUI 主题贴图 + 3 首原创 BGM。",
       "summaryEn": "Box Push 3D: 24 levels in 3 worlds · undo, hints & daily puzzle.",
       "category": {
-        "id": "puzzle",
+        "id": "3d-sokoban",
         "label": "益智推箱",
         "labelEn": "Sokoban Puzzle"
       },
@@ -12574,6 +13095,8 @@
     {
       "id": "3d:diorama",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "diorama",
       "order": 8,
       "title": "小岛沙盘",
@@ -12583,7 +13106,7 @@
       "summary": "在 3D 海面底座上自由摆放 24 件原创微缩模型（8 建筑 / 8 植被 / 8 装饰）：7×7 / 9×9 / 11×11 三档小岛、晴朗 / 细雨 / 飘雪 / 薄雾四种天气、昼夜流转（96 秒一天，入夜灯窗亮起）、12 个每日主题挑战、邻接协同评分、最大 210 字符分享码、拍照模式移轴明信片与本地自动存档。Blender 30 件原创模型 + ComfyUI 贴图 + 3 首原创 BGM。",
       "summaryEn": "Tiny Isle 3D: Build a living miniature isle with 24 pieces · day/night, weather & tilt-shift photo.",
       "category": {
-        "id": "puzzle",
+        "id": "3d-diorama",
         "label": "创意沙盘",
         "labelEn": "Creative Diorama"
       },
@@ -12722,6 +13245,8 @@
     {
       "id": "3d:cube-turn",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "cube-turn",
       "order": 9,
       "title": "方块转面",
@@ -12731,7 +13256,7 @@
       "summary": "一颗倒角圆润的 3×3 立体魔方摆在金 / 木 / 水晶三座主题展台上：点击贴纸或底部六面键转动每一层，让六个面恢复同色。限时复原（90 秒）、步数挑战（28 步预算）与每日打乱（每日同一题面）三种模式；六面进度条、空闲自动提示光环、拖拽轨道视角、双指捏合缩放、全屏与 PWA 离线安装。Blender 10 件原创模型 + ComfyUI 4 张贴图 / 图标 / 启动屏 + 3 首原创 BGM 与 21 个原创音效。",
       "summaryEn": "Cube Turn 3D: A 3D cube on brass, walnut or ice-crystal stages · timed, move-budget & daily scrambles.",
       "category": {
-        "id": "puzzle",
+        "id": "3d-puzzle-3d",
         "label": "立体益智",
         "labelEn": "3D Puzzle"
       },
@@ -12909,6 +13434,8 @@
     {
       "id": "3d:bowling",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "bowling",
       "order": 10,
       "title": "保龄球道",
@@ -12918,7 +13445,7 @@
       "summary": "整条 60 英尺 3D 球道：横拖瞄准、下拉蓄力、左曲 / 直球 / 右曲旋转，10 瓶连锁碰撞与真实倒瓶。经典 10 局标准计分、限时冲分与每日挑战三种模式；复古霓虹 / 经典木纹 / 太空三球馆三套灯光与专属 BGM；Blender 8 件原创模型 + 程序化 1024² PBR 木纹 / 法线贴图 + 3 首原创 BGM 与 16 个原创音效。",
       "summaryEn": "Strike Lane 3D: Retro neon, classic wood & cosmic alleys · real 10-pin physics with hooked spin.",
       "category": {
-        "id": "sports",
+        "id": "3d-sports",
         "label": "体育",
         "labelEn": "Sports"
       },
@@ -13089,6 +13616,8 @@
     {
       "id": "3d:escape-room",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "escape-room",
       "order": 11,
       "title": "密室开门",
@@ -13098,7 +13627,7 @@
       "summary": "三间可环视的 3D 密室：烛影书房、量子实验室与幽灵船舱各 4 章共 12 关。点击发光物件调查线索、拾取关键道具、按顺序破解三处机关（烛台 / 闸刀 / 阀门）、输入三位密码打开保险箱 / 控制台 / 强密码箱，最后推开逃生之门。章节逃脱、限时连锁逃脱与每日谜题三种模式；Blender 三房原创 GLB（约 10.3 万三角面）+ 本地 ComfyUI（Z-Image Turbo）6 张 1024² 主题贴图 / 图标 / 启动屏 + 3 首原创 BGM 与 25 个原创音效。",
       "summaryEn": "One Room Out 3D: Candlelit study, quantum lab & ghost cabin · 12 chapter escape puzzles.",
       "category": {
-        "id": "puzzle",
+        "id": "3d-puzzle",
         "label": "解谜",
         "labelEn": "Puzzle"
       },
@@ -13271,6 +13800,8 @@
     {
       "id": "3d:td3d",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "td3d",
       "order": 12,
       "title": "立体塔防",
@@ -13280,7 +13811,7 @@
       "summary": "一座漂浮在云海之上的微缩浮岛沙盘：13×9 格子战场，5 种原创防御塔（穿云箭塔 / 震地炮台 / 霜华冰塔 / 雷霆线圈 / 烈焰熔炉）对抗 8 种 Q 版敌人（史莱姆 / 幼狼 / 巨像 / 卫士 / 幽光精灵 / 裂变凝胶 / 萨满 / 远古泰坦），三主题（翠风草原 / 霜峰雪原 / 熔心火山）各 4 章共 12 关战役 + 无尽挑战 + 每日挑战（确定性 12 波）。流场寻路、射线拾取建塔、升级出售、1×/2×/3× 速度；Blender 16 个原创 GLB（约 4.6 万三角面）+ 本地 ComfyUI（Z-Image Turbo）6 张 1024² 地面 / 路径基色、6 张派生法线、图标与启动屏 + 3 首原创 BGM 与 22 个原创音效。",
       "summaryEn": "Tower Defense 3D: Breeze Grassland, Frostpeak Snowfield & Emberheart Volcano · 13×9 sky-island tower defense with 5 towers & 8 foes.",
       "category": {
-        "id": "strategy",
+        "id": "3d-strategy",
         "label": "策略",
         "labelEn": "Strategy"
       },
@@ -13441,6 +13972,8 @@
     {
       "id": "3d:pool3d",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "pool3d",
       "order": 13,
       "title": "台球清台",
@@ -13450,7 +13983,7 @@
       "summary": "一间精雕细琢的三维球房：清漆胡桃木台球桌、拉绒台呢、黄铜袋口与 16 颗带号码的清漆台球。拖动台面瞄准、调节力度击球，把 1–15 号球全部打进袋口；带虚线辅助线、幽灵球、目标球去向预览、提示托管与连击计分。三主题（英伦球房 / 赛博霓虹 / 皇室酒红）× 三模式（清台 / 限时 / 每日球局）；Blender 5.3 程序化建模 8 个 GLB（约 16.6 万三角面）、本地 ComfyUI（Z-Image Turbo）15 张 1024² 主题贴图与 12 张派生法线、16 张等距柱状球贴图、3 首原创 BGM 与 15 个原创音效。",
       "summaryEn": "Pool Clear 3D: British Club, Cyber Neon & Royal Velvet · flagship 3D pool on a lacquered table with 16 numbered balls.",
       "category": {
-        "id": "sports",
+        "id": "3d-sports",
         "label": "体育",
         "labelEn": "Sports"
       },
@@ -13616,6 +14149,8 @@
     {
       "id": "3d:golf3d",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "golf3d",
       "order": 14,
       "title": "迷你高尔夫",
@@ -13625,7 +14160,7 @@
       "summary": "三座精雕细琢的三维迷你高尔夫世界：阳光花园、碧海沙滩与霓虹太空，共 18 洞。按住球道拖动瞄准、调节力度出杆，虚线显示真实物理预测的球路；风车、移动光墙、弹力柱、沙坑、水池、加速带与坡度让每一洞都有独特解法。三模式（18 洞巡回 / 每日一洞 / 一杆挑战）+ 一杆进洞、小鸟球计分与星级、提示与托管；Blender 5.3 程序化建模 14 个 GLB（约 7 万三角面）、本地 ComfyUI（Z-Image Turbo）15 张 1024² 贴图与 12 张派生法线、程序化高尔夫球凹坑法线、3 首世界 BGM 与 16 个原创音效。",
       "summaryEn": "Mini Golf 3D: Garden, Island & Space · flagship 3D mini golf with 18 holes, windmills, light walls and boost pads.",
       "category": {
-        "id": "sports",
+        "id": "3d-sports",
         "label": "体育",
         "labelEn": "Sports"
       },
@@ -13759,6 +14294,8 @@
     {
       "id": "3d:rhythm3d",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "rhythm3d",
       "order": 15,
       "title": "立体音轨",
@@ -13768,7 +14305,7 @@
       "summary": "霓虹夜店、复古赛博与星门舞台三座三维节奏舞台：音符沿三条发光音轨向判定线滑落，在恰当时机点击收下 Perfect / Great / Good，连续命中点燃连击、EQ 光柱、射灯光束与粒子；金音符额外加分。三模式（曲目挑战 3 首原创曲 / 每日曲目按日期生成谱面 / 无尽冲分 90 秒）、3–5 命或无限命、四档速度、三档判定、延迟校准与触感反馈；Blender 5.3 程序化建模 13 个 GLB、本地 ComfyUI（Z-Image Turbo）15 张 1024² 主题贴图与 9 张法线贴图、程序化合成 3 首原创曲目 BGM 与 16 个原创音效。",
       "summaryEn": "Beat Lane: Three lanes, three stages, original tracks — Stage, Daily and Endless modes.",
       "category": {
-        "id": "arcade",
+        "id": "3d-rhythm",
         "label": "音乐节奏",
         "labelEn": "Rhythm"
       },
@@ -13929,6 +14466,8 @@
     {
       "id": "3d:room-decor",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "room-decor",
       "order": 16,
       "title": "房间装扮",
@@ -13938,7 +14477,7 @@
       "summary": "一间 6×5 米的三维暖调小屋：从 38 件原创家具里挑选沙发、边桌、绿植、灯具、挂画与地毯，拖拽摆放、捏合旋转、切换配色，再搭配 3 款壁纸、3 款地板与昼夜光影，把房间装点成理想模样。三大模式（自由装修 / 8 大主题任务 / 每日挑战）、实时 6 维评分与三星目标、撤销重做、分享码互传房间、一键生成可分享的装修照片；Blender 5.3 程序化建模 38 个 GLB、本地 ComfyUI（Z-Image Turbo）壁纸 / 地板 / 油画贴图与图标启动屏、程序化合成 3 首循环 BGM 与 16 个音效。",
       "summaryEn": "Cozy Room: 38 original furniture pieces, 8 themed tasks, day/night lighting, free decorating and photo mode.",
       "category": {
-        "id": "arcade",
+        "id": "3d-cozy",
         "label": "休闲装扮",
         "labelEn": "Cozy Decor"
       },
@@ -14060,6 +14599,8 @@
     {
       "id": "3d:kart-lap",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "kart-lap",
       "order": 17,
       "title": "迷你卡丁",
@@ -14069,7 +14610,7 @@
       "summary": "三主题闭合赛道上的旗舰街机卡丁车：金湾海岸（落日 · 棕榈 · 灯塔）、霓虹都市（午夜 · 霓虹 · 高架灯河）、雪山回环（极光 · 松林 · 冰雪回环）。22 个 Blender 5.3 原创 GLB 布景与 4 辆可换色卡丁车，ComfyUI（Z-Image Turbo）天空 / 路面 / 法线 / 横幅贴图与图标启动屏，3 首原创 BGM 与 16 个音效。3-2-1-GO 发车灯、漂移蓄力两级小喷、加速带、3 名 AI 对手与车车碰撞、最快圈 / 总成绩本地榜；计时赛 / 三站杯赛 / 每日赛道三模式，全屏移动端触控 + 键盘双操作与沉浸式 HUD。",
       "summaryEn": "Kart Lap: Three-world arcade kart racing with drift boosts, boost pads and a daily track.",
       "category": {
-        "id": "sports",
+        "id": "3d-racing",
         "label": "竞速街机",
         "labelEn": "Arcade Racing"
       },
@@ -14208,6 +14749,8 @@
     {
       "id": "3d:idle-mine3d",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "idle-mine3d",
       "order": 18,
       "title": "放置小矿",
@@ -14217,7 +14760,7 @@
       "summary": "三主题 3D 地下矿洞旗舰放置挖矿：水晶洞窟（紫蓝晶柱 · 冰蓝矿灯）、金矿峡谷（金色余晖 · 木支架矿道）、熔岩深井（黑曜岩壁 · 熔岩瀑布）。22 个 Blender 5.3 原创 GLB（矿脉 / 巨型水晶簇 / 金堆 / 石笋 / 矿车与矿轨 / Q 版矿工 / 升降笼 / 矿灯 / 火把等）与 12 张 ComfyUI（Z-Image Turbo）洞窟壁画 / 岩壁 PBR 基色与法线 / 宝石 / 图标启动屏，3 首原创 BGM 与 16 个音效。点一下矿脉敲矿，暴击 ×3，矿工与矿车自动开采；矿镐 / 矿工 / 矿车 / 矿灯四条升级线，层进度贯通奖励，经典放置（自动存档 + 最长 8 小时离线收益）/ 60 秒矿潮冲刺 / 75 秒每日矿脉三模式，全屏移动端触控与键盘双操作。",
       "summaryEn": "Idle Mine 3D: Three-theme 3D idle mining with tap crits, four upgrade lines and offline earnings.",
       "category": {
-        "id": "arcade",
+        "id": "3d-idle",
         "label": "放置经营",
         "labelEn": "Idle"
       },
@@ -14356,6 +14899,8 @@
     {
       "id": "3d:hidden3d",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "hidden3d",
       "order": 19,
       "title": "找物房间",
@@ -14365,7 +14910,7 @@
       "summary": "三场景 3D 找物：魔法阁楼、玩具店、海底舱，各 10 件物品。限时 90 秒（7 件）、禅意（10 件不限时）、每日挑战（75 秒 ×1.2 倍分），连击、误点扣时、提示光柱与放大镜。",
       "summaryEn": "Find It 3D: 3D hidden-object: Timed, Zen, Daily.",
       "category": {
-        "id": "puzzle",
+        "id": "3d-hidden",
         "label": "找物解谜",
         "labelEn": "Hidden Object"
       },
@@ -14513,6 +15058,8 @@
     {
       "id": "3d:rogue3d",
       "engine": "3d",
+      "appKind": "game",
+      "appFamily": "game",
       "slug": "rogue3d",
       "order": 20,
       "title": "迷你肉鸽",
@@ -14522,7 +15069,7 @@
       "summary": "三主题方块地牢：自动普攻、回合走位、三技能、12 祝福与 14 种 Build；冒险十层 / 每日 ×1.2 / 无尽冲层。",
       "summaryEn": "Rogue Cubes: 3D turn roguelike.",
       "category": {
-        "id": "arcade",
+        "id": "3d-roguelike",
         "label": "动作肉鸽",
         "labelEn": "Action Roguelike"
       },
@@ -14665,6 +15212,903 @@
         "debugHook": "__rogue3d",
         "sheetNameCn": "迷你肉鸽",
         "sheetNameEn": "Rogue Cubes"
+      }
+    },
+    {
+      "id": "web:pomodoro",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "tool",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "storage"
+      ],
+      "slug": "pomodoro",
+      "order": 1,
+      "title": "番茄钟",
+      "titleEn": "Pomodoro Timer",
+      "tagline": "专注 25 分钟，休息 5 分钟",
+      "taglineEn": "Focus 25 minutes, rest 5",
+      "summary": "一个安静、可靠的番茄工作法计时器：专注与休息自动轮换，长休息间隔可调，提示音在本地合成，进度保存在浏览器里。",
+      "summaryEn": "A calm, dependable Pomodoro timer with automatic focus and break cycles, configurable long-break rounds, locally synthesized chimes and progress stored in your browser.",
+      "category": {
+        "id": "tool",
+        "label": "工具",
+        "labelEn": "Tools"
+      },
+      "tags": [
+        "专注",
+        "计时",
+        "番茄工作法",
+        "习惯",
+        "focus",
+        "timer",
+        "productivity"
+      ],
+      "sourceDir": "engines/web/templates/pomodoro",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "◷",
+        "toneA": "#ff7a59",
+        "toneB": "#ffd166"
+      },
+      "options": [
+        {
+          "key": "focusMin",
+          "kind": "number",
+          "label": "专注时长",
+          "labelEn": "Focus length",
+          "help": "每轮学习或工作的分钟数",
+          "helpEn": "Minutes in each focus round",
+          "default": 25,
+          "min": 5,
+          "max": 120,
+          "step": 5,
+          "unit": "分钟",
+          "unitEn": "min"
+        },
+        {
+          "key": "shortBreak",
+          "kind": "number",
+          "label": "短休息",
+          "labelEn": "Short break",
+          "help": "每个专注轮次后的休息分钟数",
+          "helpEn": "Minutes between focus rounds",
+          "default": 5,
+          "min": 1,
+          "max": 30,
+          "step": 1,
+          "unit": "分钟",
+          "unitEn": "min"
+        },
+        {
+          "key": "longBreak",
+          "kind": "number",
+          "label": "长休息",
+          "labelEn": "Long break",
+          "help": "完成一轮循环后的长休息分钟数",
+          "helpEn": "Minutes after a full set of rounds",
+          "default": 15,
+          "min": 5,
+          "max": 60,
+          "step": 5,
+          "unit": "分钟",
+          "unitEn": "min"
+        },
+        {
+          "key": "rounds",
+          "kind": "number",
+          "label": "长休息间隔",
+          "labelEn": "Rounds before long break",
+          "help": "每完成多少个专注轮次进入长休息",
+          "helpEn": "Focus rounds completed before a long break",
+          "default": 4,
+          "min": 2,
+          "max": 8,
+          "step": 1,
+          "unit": "轮",
+          "unitEn": "rounds"
+        },
+        {
+          "key": "chime",
+          "kind": "toggle",
+          "label": "提示音",
+          "labelEn": "Chime",
+          "help": "阶段结束时播放本地合成提示音",
+          "helpEn": "Play a locally synthesized chime when a phase ends",
+          "default": true
+        },
+        {
+          "key": "chimeStyle",
+          "kind": "choice",
+          "label": "提示音色",
+          "labelEn": "Chime tone",
+          "default": "bell",
+          "choices": [
+            {
+              "value": "bell",
+              "label": "钟声",
+              "labelEn": "Bell"
+            },
+            {
+              "value": "soft",
+              "label": "柔和",
+              "labelEn": "Soft"
+            },
+            {
+              "value": "digital",
+              "label": "电子音",
+              "labelEn": "Digital"
+            }
+          ]
+        },
+        {
+          "key": "autoStart",
+          "kind": "toggle",
+          "label": "自动开始下一阶段",
+          "labelEn": "Auto-start next phase",
+          "help": "当前阶段结束后自动进入下一阶段",
+          "helpEn": "Start the next phase automatically when one ends",
+          "default": false
+        }
+      ],
+      "optionCount": 7,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创（CC0-1.0）：全部界面、图形与提示音由浏览器实时生成，不使用任何外部素材或远程资源。",
+        "assetsEn": "Procedural originals (CC0-1.0): every visual, glyph and chime is generated in the browser; no external assets or remote resources are used.",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "tool",
+        "version": "0.3.0-alpha.1",
+        "manifest": "engines/web/templates/pomodoro/manifest.json"
+      }
+    },
+    {
+      "id": "web:unit-converter",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "tool",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "share-link"
+      ],
+      "slug": "unit-converter",
+      "order": 2,
+      "title": "单位换算",
+      "titleEn": "Unit Converter",
+      "tagline": "长度、质量、温度、体积、数据与速度的即时换算",
+      "taglineEn": "Instant conversion for length, mass, temperature, volume, data and speed",
+      "summary": "日常与工程场景都够用的多类别单位换算器：实时换算、小数位可调、公式可见、结果一键复制，并可将当前换算编码为分享链接。",
+      "summaryEn": "A multi-category converter for everyday and engineering use: live conversion, adjustable precision, visible formula, one-tap copy and a shareable link that encodes the current conversion.",
+      "category": {
+        "id": "tool",
+        "label": "工具",
+        "labelEn": "Tools"
+      },
+      "tags": [
+        "换算",
+        "计算",
+        "长度",
+        "温度",
+        "工具",
+        "converter",
+        "calculator",
+        "units"
+      ],
+      "sourceDir": "engines/web/templates/unit-converter",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "⇄",
+        "toneA": "#4ecdc4",
+        "toneB": "#8aa4ff"
+      },
+      "options": [
+        {
+          "key": "defaultCategory",
+          "kind": "choice",
+          "label": "默认类别",
+          "labelEn": "Default category",
+          "help": "打开应用时默认选中的换算类别",
+          "helpEn": "Conversion category selected when the app opens",
+          "default": "length",
+          "choices": [
+            {
+              "value": "length",
+              "label": "长度",
+              "labelEn": "Length"
+            },
+            {
+              "value": "mass",
+              "label": "质量",
+              "labelEn": "Mass"
+            },
+            {
+              "value": "temperature",
+              "label": "温度",
+              "labelEn": "Temperature"
+            },
+            {
+              "value": "volume",
+              "label": "体积",
+              "labelEn": "Volume"
+            },
+            {
+              "value": "data",
+              "label": "数据",
+              "labelEn": "Data"
+            },
+            {
+              "value": "speed",
+              "label": "速度",
+              "labelEn": "Speed"
+            }
+          ]
+        },
+        {
+          "key": "decimals",
+          "kind": "number",
+          "label": "小数位数",
+          "labelEn": "Decimal places",
+          "help": "换算结果保留的小数位数（自动去除多余的尾随 0）",
+          "helpEn": "Digits after the decimal point (trailing zeros are trimmed)",
+          "default": 4,
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "unit": "位",
+          "unitEn": "digits"
+        },
+        {
+          "key": "showFormula",
+          "kind": "toggle",
+          "label": "显示换算公式",
+          "labelEn": "Show formula",
+          "help": "在结果下方展示换算系数或温度公式",
+          "helpEn": "Show the conversion factor or temperature formula below the result",
+          "default": true
+        },
+        {
+          "key": "quickValues",
+          "kind": "toggle",
+          "label": "快捷数值",
+          "labelEn": "Quick values",
+          "help": "显示 1 / 10 / 100 / 1000 等一键填入按钮",
+          "helpEn": "Show one-tap preset values such as 1 / 10 / 100 / 1000",
+          "default": true
+        }
+      ],
+      "optionCount": 4,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创（CC0-1.0）：界面与图标均由代码实时绘制，不使用任何外部素材。",
+        "assetsEn": "Procedural originals (CC0-1.0): every visual and glyph is drawn in code; no external assets are used.",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "tool",
+        "version": "0.3.0-alpha.1",
+        "manifest": "engines/web/templates/unit-converter/manifest.json"
+      }
+    },
+    {
+      "id": "web:flashcards",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "learning",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "storage",
+        "csv-export"
+      ],
+      "slug": "flashcards",
+      "order": 3,
+      "title": "闪卡记忆",
+      "titleEn": "Flashcards",
+      "tagline": "翻卡、标记掌握、导出卡组",
+      "taglineEn": "Flip, mark as known and export your deck",
+      "summary": "自带三套可立即学习的卡组（网页基础、英语核心词、世界首都），支持翻面、打乱、掌握标记、每日目标与进度保存，并可把当前卡组导出为 CSV。",
+      "summaryEn": "Three ready-to-study decks (Web Basics, Core English Words, World Capitals) with card flipping, shuffle, known-marking, a daily goal and saved progress — plus CSV export of the active deck.",
+      "category": {
+        "id": "learning",
+        "label": "学习",
+        "labelEn": "Learning"
+      },
+      "tags": [
+        "学习",
+        "记忆",
+        "闪卡",
+        "词汇",
+        "复习",
+        "flashcards",
+        "study",
+        "vocabulary"
+      ],
+      "sourceDir": "engines/web/templates/flashcards",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "▣",
+        "toneA": "#a78bfa",
+        "toneB": "#f472b6"
+      },
+      "options": [
+        {
+          "key": "deck",
+          "kind": "choice",
+          "label": "卡组",
+          "labelEn": "Deck",
+          "help": "选择一套内置卡组开始学习",
+          "helpEn": "Pick a built-in deck to study",
+          "default": "web",
+          "choices": [
+            {
+              "value": "web",
+              "label": "网页基础",
+              "labelEn": "Web Basics"
+            },
+            {
+              "value": "words",
+              "label": "英语核心词",
+              "labelEn": "Core English Words"
+            },
+            {
+              "value": "capitals",
+              "label": "世界首都",
+              "labelEn": "World Capitals"
+            }
+          ]
+        },
+        {
+          "key": "shuffle",
+          "kind": "toggle",
+          "label": "打乱顺序",
+          "labelEn": "Shuffle cards",
+          "help": "每次开始学习时随机打乱卡片顺序",
+          "helpEn": "Randomize card order each time you start",
+          "default": true
+        },
+        {
+          "key": "dailyGoal",
+          "kind": "number",
+          "label": "每日目标",
+          "labelEn": "Daily goal",
+          "help": "今天计划完成的学习张数",
+          "helpEn": "Cards you aim to review today",
+          "default": 10,
+          "min": 5,
+          "max": 50,
+          "step": 5,
+          "unit": "张",
+          "unitEn": "cards"
+        },
+        {
+          "key": "autoAdvance",
+          "kind": "toggle",
+          "label": "掌握后自动下一张",
+          "labelEn": "Auto-advance when known",
+          "help": "点击“已掌握”后自动翻到下一张卡",
+          "helpEn": "Flip to the next card after marking a card as known",
+          "default": true
+        }
+      ],
+      "optionCount": 4,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创（CC0-1.0）：卡组内容为本项目原创编写，界面无外部素材。",
+        "assetsEn": "Procedural originals (CC0-1.0): deck content is originally written for this project; no external assets are used.",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "learning",
+        "version": "0.3.0-alpha.1",
+        "manifest": "engines/web/templates/flashcards/manifest.json"
+      }
+    },
+    {
+      "id": "web:event-landing",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "marketing",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "share-link",
+        "image-export"
+      ],
+      "slug": "event-landing",
+      "order": 4,
+      "title": "活动落地页",
+      "titleEn": "Event Landing Page",
+      "tagline": "为发布会、沙龙或演出做一页完整的活动页",
+      "taglineEn": "A complete one-page site for launches, salons and shows",
+      "summary": "无需后端的活动落地页：主视觉、实时倒计时、时间地点、双语议程、报名按钮与分享封面海报导出，全部集中在一个可离线打开的单文件里。",
+      "summaryEn": "A backend-free event landing page: key visual, live countdown, date and venue, bilingual agenda, call-to-action and share-poster PNG export — all inside one offline-ready HTML file.",
+      "category": {
+        "id": "marketing",
+        "label": "活动与营销",
+        "labelEn": "Events & Marketing"
+      },
+      "tags": [
+        "活动",
+        "落地页",
+        "报名",
+        "发布会",
+        "营销",
+        "event",
+        "landing",
+        "launch"
+      ],
+      "sourceDir": "engines/web/templates/event-landing",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "✦",
+        "toneA": "#ff8f6b",
+        "toneB": "#f9c74f"
+      },
+      "options": [
+        {
+          "key": "eventDate",
+          "kind": "text",
+          "label": "活动时间",
+          "labelEn": "Event date",
+          "help": "格式：2027-06-18 19:30（本地时间）",
+          "helpEn": "Format: 2027-06-18 19:30 (local time)",
+          "default": "2027-06-18 19:30",
+          "maxLength": 32
+        },
+        {
+          "key": "venue",
+          "kind": "text",
+          "label": "活动地点",
+          "labelEn": "Venue",
+          "help": "场馆与城市，显示在时间下方",
+          "helpEn": "Venue and city shown under the date",
+          "default": "West Bund Dome · Shanghai",
+          "maxLength": 60
+        },
+        {
+          "key": "ctaLabel",
+          "kind": "text",
+          "label": "报名按钮文案",
+          "labelEn": "CTA label",
+          "help": "主按钮上的文字，例如“立即报名”",
+          "helpEn": "Text on the primary button, e.g. Reserve a seat",
+          "default": "Reserve a seat",
+          "maxLength": 28
+        },
+        {
+          "key": "layout",
+          "kind": "choice",
+          "label": "版式",
+          "labelEn": "Layout",
+          "default": "spotlight",
+          "choices": [
+            {
+              "value": "spotlight",
+              "label": "聚焦",
+              "labelEn": "Spotlight"
+            },
+            {
+              "value": "split",
+              "label": "分栏",
+              "labelEn": "Split"
+            },
+            {
+              "value": "minimal",
+              "label": "极简",
+              "labelEn": "Minimal"
+            }
+          ]
+        },
+        {
+          "key": "showCountdown",
+          "kind": "toggle",
+          "label": "倒计时",
+          "labelEn": "Countdown",
+          "help": "显示距活动开始的天 / 时 / 分 / 秒",
+          "helpEn": "Show days / hours / minutes / seconds until the event",
+          "default": true
+        },
+        {
+          "key": "showAgenda",
+          "kind": "toggle",
+          "label": "活动议程",
+          "labelEn": "Agenda",
+          "help": "显示内置的三段式议程",
+          "helpEn": "Show the built-in three-part agenda",
+          "default": true
+        }
+      ],
+      "optionCount": 6,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创（CC0-1.0）：背景、光斑与海报全部由浏览器实时绘制，不使用任何外部素材。",
+        "assetsEn": "Procedural originals (CC0-1.0): backgrounds, glows and posters are drawn in the browser; no external assets are used.",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "marketing",
+        "version": "0.3.0-alpha.1",
+        "manifest": "engines/web/templates/event-landing/manifest.json"
+      }
+    },
+    {
+      "id": "web:white-noise",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "creative",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "storage"
+      ],
+      "slug": "white-noise",
+      "order": 5,
+      "title": "白噪音机",
+      "titleEn": "White Noise Mixer",
+      "tagline": "雨声、海浪、风声、炉火与棕色噪音的实时混音",
+      "taglineEn": "Live mixer for rain, ocean, wind, fire and brown noise",
+      "summary": "完全在浏览器里合成的环境声混音器：五种主声源与可选叠层、三档音量、定时关闭与淡出，不使用任何音频文件，断网也能安心专注或入睡。",
+      "summaryEn": "An ambient sound mixer synthesized entirely in your browser: five primary sources plus an optional layer, three volume levels, a sleep timer and fade-out — no audio files, fully offline.",
+      "category": {
+        "id": "creative",
+        "label": "创意生活",
+        "labelEn": "Creative & Life"
+      },
+      "tags": [
+        "白噪音",
+        "专注",
+        "睡眠",
+        "放松",
+        "环境声",
+        "white noise",
+        "ambient",
+        "focus"
+      ],
+      "sourceDir": "engines/web/templates/white-noise",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "♪",
+        "toneA": "#5eead4",
+        "toneB": "#60a5fa"
+      },
+      "options": [
+        {
+          "key": "sound",
+          "kind": "choice",
+          "label": "主声源",
+          "labelEn": "Primary sound",
+          "help": "打开应用时默认播放的环境声",
+          "helpEn": "Ambient sound selected when the app opens",
+          "default": "rain",
+          "choices": [
+            {
+              "value": "rain",
+              "label": "雨声",
+              "labelEn": "Rain"
+            },
+            {
+              "value": "ocean",
+              "label": "海浪",
+              "labelEn": "Ocean"
+            },
+            {
+              "value": "wind",
+              "label": "风声",
+              "labelEn": "Wind"
+            },
+            {
+              "value": "fire",
+              "label": "炉火",
+              "labelEn": "Fire"
+            },
+            {
+              "value": "brown",
+              "label": "棕色噪音",
+              "labelEn": "Brown noise"
+            }
+          ]
+        },
+        {
+          "key": "layer",
+          "kind": "choice",
+          "label": "叠层声源",
+          "labelEn": "Layer sound",
+          "help": "在主声源上叠加第二种环境声",
+          "helpEn": "Mix a second ambient layer over the primary sound",
+          "default": "none",
+          "choices": [
+            {
+              "value": "none",
+              "label": "不叠加",
+              "labelEn": "None"
+            },
+            {
+              "value": "rain",
+              "label": "雨声",
+              "labelEn": "Rain"
+            },
+            {
+              "value": "ocean",
+              "label": "海浪",
+              "labelEn": "Ocean"
+            },
+            {
+              "value": "wind",
+              "label": "风声",
+              "labelEn": "Wind"
+            },
+            {
+              "value": "fire",
+              "label": "炉火",
+              "labelEn": "Fire"
+            },
+            {
+              "value": "brown",
+              "label": "棕色噪音",
+              "labelEn": "Brown noise"
+            }
+          ]
+        },
+        {
+          "key": "volume",
+          "kind": "choice",
+          "label": "音量",
+          "labelEn": "Volume",
+          "default": "medium",
+          "choices": [
+            {
+              "value": "low",
+              "label": "轻",
+              "labelEn": "Low"
+            },
+            {
+              "value": "medium",
+              "label": "中",
+              "labelEn": "Medium"
+            },
+            {
+              "value": "high",
+              "label": "高",
+              "labelEn": "High"
+            }
+          ]
+        },
+        {
+          "key": "timerMin",
+          "kind": "number",
+          "label": "定时时长",
+          "labelEn": "Sleep timer",
+          "help": "到点自动淡出并停止；0 表示不计时",
+          "helpEn": "Fade out and stop after this many minutes; 0 means no timer",
+          "default": 30,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "unit": "分钟",
+          "unitEn": "min"
+        },
+        {
+          "key": "fadeOut",
+          "kind": "toggle",
+          "label": "结束前淡出",
+          "labelEn": "Fade out at the end",
+          "help": "定时结束前 10 秒逐渐降低音量",
+          "helpEn": "Gradually lower the volume during the last 10 seconds",
+          "default": true
+        }
+      ],
+      "optionCount": 5,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化音频原创（CC0-1.0）：全部环境声由 Web Audio API 实时合成，无任何录音或外部素材。",
+        "assetsEn": "Procedural audio originals (CC0-1.0): every ambient sound is synthesized live with the Web Audio API; no recordings or external assets are used.",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "creative",
+        "version": "0.3.0-alpha.1",
+        "manifest": "engines/web/templates/white-noise/manifest.json"
+      }
+    },
+    {
+      "id": "web:cover-studio",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "generator",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "svg-export"
+      ],
+      "slug": "cover-studio",
+      "order": 6,
+      "title": "封面排版器",
+      "titleEn": "Cover Studio",
+      "tagline": "输入标题与副标题，生成可下载的封面图",
+      "taglineEn": "Type a title and subtitle, get a downloadable cover",
+      "summary": "面向文章、播客与社交媒体的封面排版器：四种画幅比例、四种配色、三种排版风格，实时矢量渲染，可一键导出 PNG 或 SVG，并复制带配置的分享链接。",
+      "summaryEn": "A cover typesetter for articles, podcasts and social media: four aspect ratios, four palettes, three typographic styles, live vector rendering, one-click PNG or SVG export and a shareable link that carries the design.",
+      "category": {
+        "id": "generator",
+        "label": "生成器",
+        "labelEn": "Generators"
+      },
+      "tags": [
+        "封面",
+        "排版",
+        "设计",
+        "海报",
+        "导出",
+        "cover",
+        "typography",
+        "generator"
+      ],
+      "sourceDir": "engines/web/templates/cover-studio",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "▤",
+        "toneA": "#f472b6",
+        "toneB": "#8aa4ff"
+      },
+      "options": [
+        {
+          "key": "ratio",
+          "kind": "choice",
+          "label": "画幅比例",
+          "labelEn": "Aspect ratio",
+          "default": "4:5",
+          "choices": [
+            {
+              "value": "1:1",
+              "label": "方形 1:1",
+              "labelEn": "Square 1:1"
+            },
+            {
+              "value": "4:5",
+              "label": "竖版 4:5",
+              "labelEn": "Portrait 4:5"
+            },
+            {
+              "value": "16:9",
+              "label": "横版 16:9",
+              "labelEn": "Wide 16:9"
+            },
+            {
+              "value": "9:16",
+              "label": "故事 9:16",
+              "labelEn": "Story 9:16"
+            }
+          ]
+        },
+        {
+          "key": "kicker",
+          "kind": "text",
+          "label": "眉题",
+          "labelEn": "Kicker",
+          "help": "位于标题上方的一行小字，可留空",
+          "helpEn": "Small line above the title; may be left empty",
+          "default": "SPECFORGE PRESENTS",
+          "maxLength": 40
+        },
+        {
+          "key": "palette",
+          "kind": "choice",
+          "label": "配色",
+          "labelEn": "Palette",
+          "default": "aurora",
+          "choices": [
+            {
+              "value": "aurora",
+              "label": "极光",
+              "labelEn": "Aurora"
+            },
+            {
+              "value": "sunset",
+              "label": "落日",
+              "labelEn": "Sunset"
+            },
+            {
+              "value": "mono",
+              "label": "黑白",
+              "labelEn": "Mono"
+            },
+            {
+              "value": "forest",
+              "label": "森林",
+              "labelEn": "Forest"
+            }
+          ]
+        },
+        {
+          "key": "style",
+          "kind": "choice",
+          "label": "排版风格",
+          "labelEn": "Type style",
+          "default": "editorial",
+          "choices": [
+            {
+              "value": "editorial",
+              "label": "杂志",
+              "labelEn": "Editorial"
+            },
+            {
+              "value": "bold",
+              "label": "醒目",
+              "labelEn": "Bold"
+            },
+            {
+              "value": "minimal",
+              "label": "极简",
+              "labelEn": "Minimal"
+            }
+          ]
+        },
+        {
+          "key": "align",
+          "kind": "choice",
+          "label": "对齐方式",
+          "labelEn": "Alignment",
+          "default": "left",
+          "choices": [
+            {
+              "value": "left",
+              "label": "左对齐",
+              "labelEn": "Left"
+            },
+            {
+              "value": "center",
+              "label": "居中",
+              "labelEn": "Center"
+            }
+          ]
+        },
+        {
+          "key": "texture",
+          "kind": "toggle",
+          "label": "氛围纹理",
+          "labelEn": "Ambient texture",
+          "help": "在背景叠加柔和光斑与细颗粒",
+          "helpEn": "Overlay soft glows and fine grain on the background",
+          "default": true
+        }
+      ],
+      "optionCount": 6,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创（CC0-1.0）：封面图形、光斑与纹理均由 SVG 实时绘制，不使用任何外部素材或字体文件。",
+        "assetsEn": "Procedural originals (CC0-1.0): cover shapes, glows and textures are drawn live as SVG; no external assets or font files are used.",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "generator",
+        "version": "0.3.0-alpha.1",
+        "manifest": "engines/web/templates/cover-studio/manifest.json"
       }
     }
   ]

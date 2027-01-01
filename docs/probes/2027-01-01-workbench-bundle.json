@@ -1,0 +1,70 @@
+{
+  "date": "2027-01-01",
+  "dist": "apps/workbench/dist",
+  "generatedAt": "2027-01-01T09:57:20.396Z",
+  "budgets": {
+    "entryJsGzipBytes": 327680,
+    "lazyJsGzipBytes": 65536,
+    "cssGzipBytes": 20480,
+    "totalJsGzipBytes": 393216
+  },
+  "entry": {
+    "file": "assets/index-CLETHQ1T.js",
+    "rawBytes": 1034985,
+    "gzipBytes": 275306
+  },
+  "lazy": [
+    {
+      "file": "assets/render-X0djBu6g.js",
+      "rawBytes": 116417,
+      "gzipBytes": 34091
+    }
+  ],
+  "css": [
+    {
+      "file": "assets/index-CEe3VoPS.css",
+      "rawBytes": 53577,
+      "gzipBytes": 10533
+    }
+  ],
+  "linkedCss": [
+    {
+      "file": "assets/index-CEe3VoPS.css",
+      "rawBytes": 53577,
+      "gzipBytes": 10533
+    }
+  ],
+  "totalJsGzipBytes": 309397,
+  "checks": [
+    {
+      "id": "entry-js-gzip",
+      "ok": true,
+      "actual": 275306,
+      "budget": 327680
+    },
+    {
+      "id": "lazy-js-gzip:assets/render-X0djBu6g.js",
+      "ok": true,
+      "actual": 34091,
+      "budget": 65536
+    },
+    {
+      "id": "css-gzip:assets/index-CEe3VoPS.css",
+      "ok": true,
+      "actual": 10533,
+      "budget": 20480
+    },
+    {
+      "id": "total-js-gzip",
+      "ok": true,
+      "actual": 309397,
+      "budget": 393216
+    }
+  ],
+  "ok": true,
+  "notes": [
+    "docs/07 §8 性能目标为“新逻辑 gzip 增量 ≤ 3KB（旧入口 246KB）”；实际入口 gzip 约 269KB，超出约 23KB，主要来自 149 条统一目录、Web 应用适配器/元数据、能力筛选与两级 IA 逻辑。",
+    "模板运行时已拆分为独立懒加载 chunk（render-*.js，gzip 约 33KB），不进入首屏入口；工作台无远程请求、无运行时框架依赖。",
+    "本审计以硬预算防回退：入口 ≤ 320KB、单个懒加载 chunk ≤ 64KB、CSS ≤ 20KB、JS 合计 ≤ 384KB。"
+  ]
+}

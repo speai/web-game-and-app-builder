@@ -45,6 +45,8 @@
     "generatedAt": { "type": "string", "format": "date-time" },
     "generatedBy": { "type": "string" },
     "summary": { "type": "string" },
+    "summaryEn": { "type": "string" },
+    "localizedEn": { "type": "boolean" },
     "stats": {
       "type": "object",
       "additionalProperties": false,
@@ -68,6 +70,7 @@
       "properties": {
         "code": { "type": "string" },
         "assets": { "type": "string" },
+        "assetsEn": { "type": "string" },
         "models": {
           "type": "array",
           "items": {
@@ -85,7 +88,8 @@
             }
           }
         },
-        "outbound": { "type": "string" }
+        "outbound": { "type": "string" },
+        "outboundEn": { "type": "string" }
       }
     },
     "nodes": {
@@ -101,6 +105,10 @@
       "type": "array",
       "items": { "type": "string", "minLength": 1 }
     },
+    "unverifiedEn": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
     "sources": {
       "type": "array",
       "items": {
@@ -110,9 +118,10 @@
         "properties": {
           "path": { "type": "string" },
           "role": {
-            "enum": ["catalog", "manifest", "ledger", "brief", "master", "job", "probe", "example", "bundle", "doc", "test", "source", "config"]
+            "enum": ["catalog", "manifest", "ledger", "brief", "master", "job", "probe", "example", "bundle", "doc", "test", "source", "config", "map", "script"]
           },
-          "note": { "type": "string" }
+          "note": { "type": "string" },
+          "noteEn": { "type": "string" }
         }
       }
     }
@@ -127,7 +136,8 @@
         "bytes": { "type": "integer", "minimum": 0 },
         "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
         "label": { "type": "string" },
-        "note": { "type": "string" }
+        "note": { "type": "string" },
+        "noteEn": { "type": "string" }
       }
     },
     "node": {
@@ -140,16 +150,21 @@
           "enum": ["brief", "spec", "kernel", "model", "texture", "audio", "video", "assembly", "adapt", "export", "gate", "doc"]
         },
         "title": { "type": "string", "minLength": 1 },
+        "titleEn": { "type": "string" },
         "tool": { "type": ["string", "null"] },
+        "toolEn": { "type": ["string", "null"] },
         "model": { "type": ["string", "null"] },
         "prompt": { "type": ["string", "null"] },
+        "promptEn": { "type": ["string", "null"] },
         "seed": { "type": ["integer", "string", "null"] },
         "inputs": { "type": "array", "items": { "type": "string" } },
         "outputs": { "type": "array", "items": { "$ref": "#/$defs/fileRef" } },
         "durationMs": { "type": ["number", "null"] },
         "status": { "enum": ["verified", "unverified", "missing"] },
         "license": { "type": ["string", "null"] },
+        "licenseEn": { "type": ["string", "null"] },
         "note": { "type": ["string", "null"] },
+        "noteEn": { "type": ["string", "null"] },
         "evidence": { "type": "array", "items": { "type": "string" } }
       }
     },
@@ -160,9 +175,11 @@
       "properties": {
         "id": { "type": "string", "minLength": 1 },
         "name": { "type": "string", "minLength": 1 },
+        "nameEn": { "type": "string", "minLength": 1 },
         "kind": { "enum": ["unit", "probe", "budget", "e2e", "audit", "example", "manual"] },
         "status": { "enum": ["pass", "fail", "unknown", "missing"] },
         "detail": { "type": "string" },
+        "detailEn": { "type": "string" },
         "date": { "type": "string" },
         "evidence": { "type": "string", "minLength": 1 }
       }

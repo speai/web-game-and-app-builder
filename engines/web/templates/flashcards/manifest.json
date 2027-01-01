@@ -1,0 +1,69 @@
+{
+  "slug": "flashcards",
+  "title": "闪卡记忆",
+  "titleEn": "Flashcards",
+  "tagline": "翻卡、标记掌握、导出卡组",
+  "taglineEn": "Flip, mark as known and export your deck",
+  "summary": "自带三套可立即学习的卡组（网页基础、英语核心词、世界首都），支持翻面、打乱、掌握标记、每日目标与进度保存，并可把当前卡组导出为 CSV。",
+  "summaryEn": "Three ready-to-study decks (Web Basics, Core English Words, World Capitals) with card flipping, shuffle, known-marking, a daily goal and saved progress — plus CSV export of the active deck.",
+  "appFamily": "learning",
+  "capabilities": ["offline", "pwa", "storage", "csv-export"],
+  "tags": ["学习", "记忆", "闪卡", "词汇", "复习", "flashcards", "study", "vocabulary"],
+  "glyph": "▣",
+  "tone": ["#a78bfa", "#f472b6"],
+  "version": "0.3.0-alpha.1",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创（CC0-1.0）：卡组内容为本项目原创编写，界面无外部素材。",
+    "assetsEn": "Procedural originals (CC0-1.0): deck content is originally written for this project; no external assets are used.",
+    "models": []
+  },
+  "options": [
+    {
+      "key": "deck",
+      "kind": "choice",
+      "label": "卡组",
+      "labelEn": "Deck",
+      "help": "选择一套内置卡组开始学习",
+      "helpEn": "Pick a built-in deck to study",
+      "default": "web",
+      "choices": [
+        { "value": "web", "label": "网页基础", "labelEn": "Web Basics" },
+        { "value": "words", "label": "英语核心词", "labelEn": "Core English Words" },
+        { "value": "capitals", "label": "世界首都", "labelEn": "World Capitals" }
+      ]
+    },
+    {
+      "key": "shuffle",
+      "kind": "toggle",
+      "label": "打乱顺序",
+      "labelEn": "Shuffle cards",
+      "help": "每次开始学习时随机打乱卡片顺序",
+      "helpEn": "Randomize card order each time you start",
+      "default": true
+    },
+    {
+      "key": "dailyGoal",
+      "kind": "number",
+      "label": "每日目标",
+      "labelEn": "Daily goal",
+      "help": "今天计划完成的学习张数",
+      "helpEn": "Cards you aim to review today",
+      "default": 10,
+      "min": 5,
+      "max": 50,
+      "step": 5,
+      "unit": "张",
+      "unitEn": "cards"
+    },
+    {
+      "key": "autoAdvance",
+      "kind": "toggle",
+      "label": "掌握后自动下一张",
+      "labelEn": "Auto-advance when known",
+      "help": "点击“已掌握”后自动翻到下一张卡",
+      "helpEn": "Flip to the next card after marking a card as known",
+      "default": true
+    }
+  ]
+}

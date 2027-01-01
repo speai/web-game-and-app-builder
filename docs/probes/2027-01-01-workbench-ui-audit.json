@@ -1,0 +1,447 @@
+{
+  "startedAt": "2027-01-01T09:57:14.836Z",
+  "baseUrl": "http://127.0.0.1:5191/",
+  "viewports": [
+    {
+      "w": 1440,
+      "h": 900,
+      "name": "desktop-1440",
+      "layout": {
+        "vw": 1440,
+        "vh": 900,
+        "docScrollW": 1440,
+        "docScrollH": 900,
+        "overflowRight": [],
+        "clippedText": [],
+        "rects": {
+          "topbar": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 54,
+            "right": 1440,
+            "bottom": 54,
+            "vis": true
+          },
+          "workspace": {
+            "x": 0,
+            "y": 54,
+            "w": 1440,
+            "h": 750,
+            "right": 1440,
+            "bottom": 804,
+            "vis": true
+          },
+          "library": {
+            "x": 0,
+            "y": 54,
+            "w": 300,
+            "h": 750,
+            "right": 300,
+            "bottom": 804,
+            "vis": true
+          },
+          "stage": {
+            "x": 300,
+            "y": 54,
+            "w": 788,
+            "h": 750,
+            "right": 1088,
+            "bottom": 804,
+            "vis": true
+          },
+          "inspector": {
+            "x": 1088,
+            "y": 54,
+            "w": 352,
+            "h": 750,
+            "right": 1440,
+            "bottom": 804,
+            "vis": true
+          },
+          "preview": {
+            "x": 551,
+            "y": 135,
+            "w": 287,
+            "h": 604,
+            "right": 837,
+            "bottom": 739,
+            "vis": true
+          }
+        },
+        "tplCardArt": {
+          "keyart": 123,
+          "img": 20
+        }
+      },
+      "a11y": {
+        "buttons": 349,
+        "small": [],
+        "unnamed": [],
+        "imgsNoAlt": 0,
+        "focusables": 354
+      },
+      "shot": "docs\\probes\\ui-audit-desktop-1440.png",
+      "errors": 0
+    },
+    {
+      "w": 1280,
+      "h": 800,
+      "name": "laptop-1280",
+      "layout": {
+        "vw": 1280,
+        "vh": 800,
+        "docScrollW": 1280,
+        "docScrollH": 800,
+        "overflowRight": [],
+        "clippedText": [],
+        "rects": {
+          "topbar": {
+            "x": 0,
+            "y": 0,
+            "w": 1280,
+            "h": 54,
+            "right": 1280,
+            "bottom": 54,
+            "vis": true
+          },
+          "workspace": {
+            "x": 0,
+            "y": 54,
+            "w": 1280,
+            "h": 650,
+            "right": 1280,
+            "bottom": 704,
+            "vis": true
+          },
+          "library": {
+            "x": 0,
+            "y": 54,
+            "w": 300,
+            "h": 650,
+            "right": 300,
+            "bottom": 704,
+            "vis": true
+          },
+          "stage": {
+            "x": 300,
+            "y": 54,
+            "w": 628,
+            "h": 650,
+            "right": 928,
+            "bottom": 704,
+            "vis": true
+          },
+          "inspector": {
+            "x": 928,
+            "y": 54,
+            "w": 352,
+            "h": 650,
+            "right": 1280,
+            "bottom": 704,
+            "vis": true
+          },
+          "preview": {
+            "x": 494,
+            "y": 135,
+            "w": 239,
+            "h": 504,
+            "right": 734,
+            "bottom": 639,
+            "vis": true
+          }
+        },
+        "tplCardArt": {
+          "keyart": 123,
+          "img": 20
+        }
+      },
+      "a11y": {
+        "buttons": 349,
+        "small": [],
+        "unnamed": [],
+        "imgsNoAlt": 0,
+        "focusables": 354
+      },
+      "shot": "docs\\probes\\ui-audit-laptop-1280.png",
+      "errors": 0
+    },
+    {
+      "w": 1024,
+      "h": 768,
+      "name": "tablet-1024",
+      "layout": {
+        "vw": 1024,
+        "vh": 768,
+        "docScrollW": 1024,
+        "docScrollH": 768,
+        "overflowRight": [],
+        "clippedText": [],
+        "rects": {
+          "topbar": {
+            "x": 0,
+            "y": 0,
+            "w": 1024,
+            "h": 54,
+            "right": 1024,
+            "bottom": 54,
+            "vis": true
+          },
+          "workspace": {
+            "x": 0,
+            "y": 54,
+            "w": 1024,
+            "h": 618,
+            "right": 1024,
+            "bottom": 672,
+            "vis": true
+          },
+          "library": {
+            "x": 0,
+            "y": 54,
+            "w": 252,
+            "h": 618,
+            "right": 252,
+            "bottom": 672,
+            "vis": true
+          },
+          "stage": {
+            "x": 252,
+            "y": 54,
+            "w": 452,
+            "h": 618,
+            "right": 704,
+            "bottom": 672,
+            "vis": true
+          },
+          "inspector": {
+            "x": 704,
+            "y": 54,
+            "w": 320,
+            "h": 618,
+            "right": 1024,
+            "bottom": 672,
+            "vis": true
+          },
+          "preview": {
+            "x": 366,
+            "y": 135,
+            "w": 224,
+            "h": 472,
+            "right": 590,
+            "bottom": 607,
+            "vis": true
+          }
+        },
+        "tplCardArt": {
+          "keyart": 123,
+          "img": 20
+        }
+      },
+      "a11y": {
+        "buttons": 349,
+        "small": [],
+        "unnamed": [],
+        "imgsNoAlt": 0,
+        "focusables": 354
+      },
+      "shot": "docs\\probes\\ui-audit-tablet-1024.png",
+      "errors": 0
+    },
+    {
+      "w": 768,
+      "h": 900,
+      "name": "narrow-768",
+      "layout": {
+        "vw": 768,
+        "vh": 900,
+        "docScrollW": 768,
+        "docScrollH": 3426,
+        "overflowRight": [],
+        "clippedText": [],
+        "rects": {
+          "topbar": {
+            "x": 0,
+            "y": 0,
+            "w": 768,
+            "h": 136,
+            "right": 768,
+            "bottom": 136,
+            "vis": true
+          },
+          "workspace": {
+            "x": 0,
+            "y": 136,
+            "w": 768,
+            "h": 3159,
+            "right": 768,
+            "bottom": 3295,
+            "vis": true
+          },
+          "library": {
+            "x": 0,
+            "y": 136,
+            "w": 768,
+            "h": 430,
+            "right": 768,
+            "bottom": 566,
+            "vis": true
+          },
+          "stage": {
+            "x": 0,
+            "y": 566,
+            "w": 768,
+            "h": 998,
+            "right": 768,
+            "bottom": 1563,
+            "vis": true
+          },
+          "inspector": {
+            "x": 0,
+            "y": 1563,
+            "w": 768,
+            "h": 1732,
+            "right": 768,
+            "bottom": 3295,
+            "vis": true
+          },
+          "preview": {
+            "x": 181,
+            "y": 642,
+            "w": 406,
+            "h": 856,
+            "right": 587,
+            "bottom": 1498,
+            "vis": true
+          }
+        },
+        "tplCardArt": {
+          "keyart": 123,
+          "img": 20
+        }
+      },
+      "a11y": {
+        "buttons": 349,
+        "small": [],
+        "unnamed": [],
+        "imgsNoAlt": 0,
+        "focusables": 354
+      },
+      "shot": "docs\\probes\\ui-audit-narrow-768.png",
+      "errors": 0
+    },
+    {
+      "w": 430,
+      "h": 900,
+      "name": "phone-430",
+      "layout": {
+        "vw": 430,
+        "vh": 900,
+        "docScrollW": 430,
+        "docScrollH": 3613,
+        "overflowRight": [],
+        "clippedText": [],
+        "rects": {
+          "topbar": {
+            "x": 0,
+            "y": 0,
+            "w": 430,
+            "h": 177,
+            "right": 430,
+            "bottom": 177,
+            "vis": true
+          },
+          "workspace": {
+            "x": 0,
+            "y": 177,
+            "w": 430,
+            "h": 3270,
+            "right": 430,
+            "bottom": 3446,
+            "vis": true
+          },
+          "library": {
+            "x": 0,
+            "y": 177,
+            "w": 430,
+            "h": 430,
+            "right": 430,
+            "bottom": 607,
+            "vis": true
+          },
+          "stage": {
+            "x": 0,
+            "y": 607,
+            "w": 430,
+            "h": 1020,
+            "right": 430,
+            "bottom": 1627,
+            "vis": true
+          },
+          "inspector": {
+            "x": 0,
+            "y": 1627,
+            "w": 430,
+            "h": 1819,
+            "right": 430,
+            "bottom": 3446,
+            "vis": true
+          },
+          "preview": {
+            "x": 14,
+            "y": 688,
+            "w": 402,
+            "h": 847,
+            "right": 416,
+            "bottom": 1535,
+            "vis": true
+          }
+        },
+        "tplCardArt": {
+          "keyart": 123,
+          "img": 20
+        }
+      },
+      "a11y": {
+        "buttons": 349,
+        "small": [],
+        "unnamed": [],
+        "imgsNoAlt": 0,
+        "focusables": 354
+      },
+      "shot": "docs\\probes\\ui-audit-phone-430.png",
+      "errors": 0
+    }
+  ],
+  "findings": [],
+  "browser": "Edg/159.0.4402.78",
+  "detail2d": {
+    "tplArt": {
+      "keyart": 123,
+      "shot": 20
+    },
+    "previewHasKeyart": true,
+    "previewKeyartBg": true,
+    "previewHasBgm": true,
+    "previewLeaks": [],
+    "inspectorSections": [
+      "品牌",
+      "外观 皮肤",
+      "素材档位 图片 · 音乐模块",
+      "玩法选项 2 项",
+      "导出",
+      "许可",
+      "制作档案 GameSpec · 1.0"
+    ],
+    "themeCards": 6,
+    "themePreviewCards": 6,
+    "assetTiers": 4,
+    "assetTierThumbs": 4,
+    "optionButtons": 6,
+    "exportButtons": [
+      "单文件 HTML.html",
+      "PWA 安装套件 ZIP.zip"
+    ]
+  },
+  "finishedAt": "2027-01-01T09:57:20.319Z"
+}

@@ -1,4 +1,5 @@
 {
+  "version": "v0.3.0-alpha.1",
   "checks": [
     {
       "name": "URL ?lang=en 生效：html lang=en / 默认 dark / Beta 徽标英文",
@@ -8,7 +9,7 @@
     {
       "name": "页脚：Beta 测试版版本号 + 英文版权/许可/免责声明 + 链接全英文",
       "ok": true,
-      "detail": "Beta · v0.2.0-beta.1 | © 2027 SpecForge Contributors Beta · v0.2.0-beta.1 Code MIT · Assets CC BY 4.0 / CC0 1.0 Terms of Use Privacy Notice Disclaimer Copyright & Licenses GitHub repository | This site is a Beta release provided “as is”, without any express or implied warranty; see Terms of Use, Disclaimer, and Copyright & Licenses for full terms."
+      "detail": "Beta · v0.3.0-alpha.1 | © 2027 SpecForge Contributors Beta · v0.3.0-alpha.1 Code MIT · Assets CC BY 4.0 / CC0 1.0 Terms of Use Privacy Notice Disclaimer Copyright & Licenses GitHub repository | This site is a Beta release provided “as is”, without any express or implied warranty; see Terms of Use, Disclaimer, and Copyright & Licenses for full terms."
     },
     {
       "name": "顶栏四控件存在且英文标签就绪",
@@ -28,12 +29,12 @@
     {
       "name": "英文模式首屏：模板标题/舞台/配置均英文",
       "ok": true,
-      "detail": "N Number Merge 2D Number Merge | Number Merge 2D Number Merge Slide and merge, climb higher Grid Kernel | 143 / 143 templates"
+      "detail": "N Number Merge 2D Number Merge | Number Merge 2D Number Merge Slide and merge, climb higher Grid Kernel | 143 / 143 games"
     },
     {
       "name": "布局：页脚不遮挡工作区且不溢出视口",
       "ok": true,
-      "detail": "ws.bottom=815.109375 footer.top=847.5 footer.bottom=900"
+      "detail": "ws.bottom=803.859375 footer.top=836.25 footer.bottom=900"
     },
     {
       "name": "英文模式工作台可见文本零中文残留",
@@ -48,7 +49,7 @@
     {
       "name": "英文模式制作档案弹窗：标题与统计为英文",
       "ok": true,
-      "detail": "Production Record · Number Merge 2D 2d:2048 · v0.34.0 · Engine 0.34.0 · Generated 1/1/2027, 01:50:25 8 verified nodes 0 unverified nodes 0 missing nodes 2/3 gates passed 3 assets · 1.12 MB ✕ Close"
+      "detail": "Production Record · Number Merge 2D 2d:2048 · v0.34.0 · Engine 0.34.0 · Generated 1/1/2027, 17:56:27 8 verified nodes 0 unverified nodes 0 missing nodes 2/3 gates passed 3 assets · 1.12 MB ✕ Close"
     },
     {
       "name": "明暗切换：进入浅色主题并更新按钮文案",
@@ -66,24 +67,24 @@
       "detail": "{\"fs\":true,\"pressed\":\"true\",\"toast\":\"\"}"
     },
     {
-      "name": "英文法律弹窗：使用条款打开且除品牌中文名外全英文",
+      "name": "英文法律弹窗：使用条款打开且全英文（无中文品牌名残留）",
       "ok": true,
       "detail": "Terms of Use"
     },
     {
-      "name": "英文法律弹窗：privacy 除品牌中文名外全英文且有正文",
+      "name": "英文法律弹窗：privacy 全英文且有正文",
       "ok": true,
       "detail": "Privacy Notice (922)"
     },
     {
-      "name": "英文法律弹窗：disclaimer 除品牌中文名外全英文且有正文",
+      "name": "英文法律弹窗：disclaimer 全英文且有正文",
       "ok": true,
       "detail": "Disclaimer (1663)"
     },
     {
-      "name": "英文法律弹窗：copyright 除品牌中文名外全英文且有正文",
+      "name": "英文法律弹窗：copyright 全英文且有正文",
       "ok": true,
-      "detail": "Copyright & Licenses (1076)"
+      "detail": "Copyright & Licenses (1068)"
     },
     {
       "name": "英文模式 3D 模板可见界面零中文残留",
@@ -108,7 +109,7 @@
     {
       "name": "切回中文：lang=zh-CN / 保留浅色主题 / 中文界面恢复",
       "ok": true,
-      "detail": "{\"lang\":\"zh-CN\",\"theme\":\"light\",\"btn\":\"EN\",\"badge\":\"Beta 测试版\",\"footer\":\"Beta 测试版 · v0.2.0-beta.1\",\"stage\":\"数字合并 2D 数字合并 滑动合并，向更高数字进阶 Number Merge 网格内核\"}"
+      "detail": "{\"lang\":\"zh-CN\",\"theme\":\"light\",\"btn\":\"EN\",\"badge\":\"Beta 测试版\",\"footer\":\"Beta 测试版 · v0.3.0-alpha.1\",\"stage\":\"数字合并 2D 数字合并 滑动合并，向更高数字进阶 Number Merge 网格内核\"}"
     },
     {
       "name": "中文法律弹窗：免责声明打开",
@@ -118,7 +119,7 @@
     {
       "name": "移动端 390×844：加载不跳到底部 / 无横向溢出 / 顶栏工具与品牌不重叠 / 页脚可见",
       "ok": true,
-      "detail": "{\"scrollY\":0,\"vw\":390,\"scrollW\":390,\"bodyW\":390,\"footer\":{\"top\":3561.078125,\"h\":142.25,\"w\":390},\"topbarH\":165.6875,\"topbarW\":390,\"actionsRect\":{\"top\":1,\"left\":246,\"right\":378,\"w\":132},\"brandRect\":{\"top\":0,\"right\":158.265625,\"w\":146.265625},\"betaVisible\":true,\"theme\":\"light\"}"
+      "detail": "{\"scrollY\":0,\"vw\":390,\"scrollW\":390,\"bodyW\":390,\"footer\":{\"top\":3642.234375,\"h\":189.25,\"w\":390},\"topbarH\":176.84375,\"topbarW\":390,\"actionsRect\":{\"top\":1,\"left\":246,\"right\":378,\"w\":132},\"brandRect\":{\"top\":0,\"right\":158.265625,\"w\":146.265625},\"betaVisible\":true,\"theme\":\"light\"}"
     },
     {
       "name": "全程零未捕获异常 / 零控制台错误",

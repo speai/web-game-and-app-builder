@@ -6,13 +6,13 @@
   "title": "宝石三消",
   "titleEn": "Gem Match 3D",
   "category": {
-    "id": "puzzle",
+    "id": "3d-match",
     "label": "益智消除",
     "labelEn": "Puzzle"
   },
   "version": "1.1.0",
   "engineVersion": "1.1.0",
-  "generatedAt": "2026-12-31T17:50:25.869Z",
+  "generatedAt": "2027-01-01T09:56:27.771Z",
   "generatedBy": "scripts/build-gamespec.mjs",
   "summary": "7×7 立体棋盘三连消除：糖果庭院 / 冰霜工坊 / 星夜甜品台三章 24 关，四连直线火箭、L/T 炸弹、五连彩虹特殊块，外加限时冲分与无尽升阶，Blender 16 件原创模型 + ComfyUI 主题贴图 + 3 首原创 BGM。",
   "stats": {
@@ -139,7 +139,9 @@
         "source": "engines/3d/docs/data/model-licenses.csv"
       }
     ],
-    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。"
+    "outbound": "游戏包：代码 MIT + 素材沿用原始许可（Blender / 程序化原创 CC0-1.0；Z-Image Turbo 与 Wan2.2 产出 Apache-2.0；ACE-Step 产出 MIT）。独立素材库 Asset Forge 对外：CC BY 4.0（AI 生成与原创建模）与 CC0-1.0（程序化原创），见 assetforge/catalog.json。",
+    "assetsEn": "Original assets, distributed with the repository under MIT. Textures, icons and splash screens are generated with local ComfyUI (models under Apache-2.0); 3D models are original Blender 5.3 creations; audio is procedurally synthesized. Individual released assets are CC BY 4.0 or CC0 1.0 as marked in Asset Forge.",
+    "outboundEn": "Game bundle code is MIT; L0 key art, L2 decorative textures and reused L1 BGM are independently stored in assetforge (public CC BY 4.0 or CC0-1.0 as marked per asset). Keep bundled attribution and license files with any redistribution."
   },
   "nodes": [
     {
@@ -164,7 +166,10 @@
       "note": "美术方向、配色、资产清单与参考图的设定来源。",
       "evidence": [
         "engines/3d/assets-src/match3-3d/art-bible.md"
-      ]
+      ],
+      "titleEn": "Art Bible",
+      "toolEn": "Art direction document drafted with human + AI assistance",
+      "noteEn": "Art direction, palette, asset inventory and reference sources."
     },
     {
       "id": "3d:match3-3d:spec",
@@ -196,7 +201,10 @@
       "evidence": [
         "catalog/catalog.json",
         "engines/3d/packages/kernel-match3-3d/package.json"
-      ]
+      ],
+      "titleEn": "Template spec & default configuration",
+      "toolEn": "SpecForge unified catalog + `@games3d/studio-core` template metadata",
+      "noteEn": "Gameplay options 4 · modes 3 · kernel package kernel-match3-3d"
     },
     {
       "id": "3d:match3-3d:kernel",
@@ -220,7 +228,10 @@
       "note": "1 个源文件 · 单测 1 个文件 / 396 行（测试文件存在，本轮未逐模板重放）",
       "evidence": [
         "engines/3d/packages/kernel-match3-3d/test/kernel-match3-3d.test.ts"
-      ]
+      ],
+      "titleEn": "Gameplay kernel · kernel-match3-3d",
+      "toolEn": "TypeScript kernel package (pure logic, no rendering dependency)",
+      "noteEn": "1 source files · 1 unit-test file(s) / 396 lines (test files present; not replayed per template in this record)"
     },
     {
       "id": "3d:match3-3d:model-blender",
@@ -330,7 +341,10 @@
       "evidence": [
         "engines/3d/docs/assets-ledger.csv",
         "engines/3d/assets-src/match3-3d/blender/build-stats.json"
-      ]
+      ],
+      "titleEn": "Original Blender modeling (15 assets)",
+      "toolEn": "Blender 5.3.1",
+      "noteEn": "Scripted modeling plus hand refinement, exported as glTF (meshopt compression); .blend sources live in assets-src/match3-3d/blender/. Blender is a tool (GPL); outputs are original CC0-1.0."
     },
     {
       "id": "3d:match3-3d:comfy:tex-match3-3d-candy",
@@ -356,7 +370,12 @@
       "evidence": [
         "engines/3d/assets-src/match3-3d/comfy/jobs/tex-match3-3d-candy.json",
         "engines/3d/assets-src/match3-3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · match3-3d-candy",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-match3-3d-candy · 1024×1024 · server 4146 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json · master original (apps/match3-3d/public/assets/textures/tex-match3-3d-candy.png) is not in the asset ledger; this points to the published derivative: tex-match3-3d-candy",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:match3-3d:comfy:tex-match3-3d-ice",
@@ -382,7 +401,12 @@
       "evidence": [
         "engines/3d/assets-src/match3-3d/comfy/jobs/tex-match3-3d-ice.json",
         "engines/3d/assets-src/match3-3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · match3-3d-ice",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-match3-3d-ice · 1024×1024 · server 4140 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json · master original (apps/match3-3d/public/assets/textures/tex-match3-3d-ice.png) is not in the asset ledger; this points to the published derivative: tex-match3-3d-ice",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:match3-3d:comfy:tex-match3-3d-night",
@@ -408,7 +432,12 @@
       "evidence": [
         "engines/3d/assets-src/match3-3d/comfy/jobs/tex-match3-3d-night.json",
         "engines/3d/assets-src/match3-3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Texture / decal · match3-3d-night",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job tex-match3-3d-night · 1024×1024 · server 4131 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json · master original (apps/match3-3d/public/assets/textures/tex-match3-3d-night.png) is not in the asset ledger; this points to the published derivative: tex-match3-3d-night",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:match3-3d:comfy:icon-master",
@@ -433,7 +462,12 @@
       "evidence": [
         "engines/3d/assets-src/match3-3d/comfy/jobs/icon-master.json",
         "engines/3d/assets-src/match3-3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "App icon master (derived to 512 / 192 / maskable / apple-touch)",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job icon-master · 1024×1024 · server 88218 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:match3-3d:comfy:splash-portrait",
@@ -458,7 +492,12 @@
       "evidence": [
         "engines/3d/assets-src/match3-3d/comfy/jobs/splash-portrait.json",
         "engines/3d/assets-src/match3-3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Portrait splash key visual (WebP 1170×2532)",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job splash-portrait · 768×1664 · server 89593 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:match3-3d:comfy:splash-landscape",
@@ -483,7 +522,12 @@
       "evidence": [
         "engines/3d/assets-src/match3-3d/comfy/jobs/splash-landscape.json",
         "engines/3d/assets-src/match3-3d/comfy/jobs/jobs.json"
-      ]
+      ],
+      "titleEn": "Landscape splash key visual (WebP 2532×1170)",
+      "toolEn": "ComfyUI 0.50.0",
+      "noteEn": "job splash-landscape · 1664×768 · server 72819 ms · workflow C:\\Users\\chenhua\\Desktop\\3d-game-generator\\assets-src\\match3-3d\\comfy\\workflows\\z-image-match3-3d.json",
+      "licenseEn": "Apache-2.0 (upstream Z-Image Turbo series, Apache-2.0; generated outputs have no usage restrictions)",
+      "promptEn": null
     },
     {
       "id": "3d:match3-3d:assets-image",
@@ -556,7 +600,10 @@
       "note": "由 ComfyUI 原始出图按发布规格裁切 / 压缩 / 派生（JPEG / WebP / PNG）；逐件说明见素材账本与出图任务节点。",
       "evidence": [
         "engines/3d/docs/assets-ledger.csv"
-      ]
+      ],
+      "titleEn": "Published image assets (textures / icons / splash · 9 items)",
+      "toolEn": "ComfyUI 0.50.0 + Pillow release derivatives",
+      "noteEn": "Published image assets are cropped / compressed / derived from ComfyUI originals to release specs (JPEG / WebP / PNG); per-asset details are in the asset ledger and generation-job nodes."
     },
     {
       "id": "3d:match3-3d:bgm:bgm-candy",
@@ -583,7 +630,11 @@
         "engines/3d/assets-src/audio/bgm-briefs.json",
         "engines/3d/assets-src/audio/bgm-master.json",
         "engines/3d/docs/assets-ledger.csv"
-      ]
+      ],
+      "titleEn": "BGM · bgm-candy",
+      "toolEn": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "noteEn": "116 BPM · C major · 58s seamless-loop master · -16.41 LUFS · TP -4.7 dBTP · MP3 160 kbps 48 kHz stereo · objective AI QC passed · no human listening review · mastered 2026-12-31T01:07:19.611Z",
+      "promptEn": "Playful candy pop puzzle music, bubbly marimba, bright plucks, bouncy bass, light claps and shaker, sweet cheerful melody, colorful glossy production, seamless loop."
     },
     {
       "id": "3d:match3-3d:bgm:bgm-ice",
@@ -610,7 +661,11 @@
         "engines/3d/assets-src/audio/bgm-briefs.json",
         "engines/3d/assets-src/audio/bgm-master.json",
         "engines/3d/docs/assets-ledger.csv"
-      ]
+      ],
+      "titleEn": "BGM · bgm-ice",
+      "toolEn": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "noteEn": "104 BPM · F major · 58s seamless-loop master · -16.43 LUFS · TP -4.07 dBTP · MP3 160 kbps 48 kHz stereo · objective AI QC passed · no human listening review · mastered 2026-12-31T01:07:22.679Z",
+      "promptEn": "Sparkling ice puzzle music, glass bells, soft airy pads, light plucks, gentle shuffle groove, frosty magical cheerful mood, clear shimmering stereo mix, seamless loop."
     },
     {
       "id": "3d:match3-3d:bgm:bgm-night",
@@ -637,7 +692,11 @@
         "engines/3d/assets-src/audio/bgm-briefs.json",
         "engines/3d/assets-src/audio/bgm-master.json",
         "engines/3d/docs/assets-ledger.csv"
-      ]
+      ],
+      "titleEn": "BGM · bgm-night",
+      "toolEn": "ComfyUI 0.50.0 + ACE-Step 1.5 XL Turbo + scripts/audio-master.mjs",
+      "noteEn": "88 BPM · A minor · 58s seamless-loop master · -16.37 LUFS · TP -1.78 dBTP · MP3 160 kbps 48 kHz stereo · objective AI QC passed · no human listening review · mastered 2026-12-31T01:07:26.530Z",
+      "promptEn": "Calm night puzzle music, warm electric piano chords, music-box melody, soft bass, sparse percussion, cozy dreamy starlight mood, clean intimate mix, seamless loop."
     },
     {
       "id": "3d:match3-3d:audio-procedural",
@@ -783,7 +842,10 @@
       "evidence": [
         "engines/3d/docs/assets-ledger.csv",
         "engines/3d/assets-src/match3-3d/audio/sfx-manifest.json"
-      ]
+      ],
+      "titleEn": "Procedural SFX / original synthesis (21 items)",
+      "toolEn": "Python 3.13.16 + numpy 2.5.5 + ffmpeg 9.0.1",
+      "noteEn": "Fully procedural code synthesis (no external models; CC0-1.0); synthesis scripts live in assets-src/match3-3d/audio/ and scripts/."
     },
     {
       "id": "3d:match3-3d:assembly",
@@ -852,7 +914,10 @@
       "note": "应用包 @games3d/match3-3d-app@1.1.0（7 个源文件）；白标参数：品牌名 / 副标题 / 主题 / 调色预设 / 品牌主色 / 玩法选项。",
       "evidence": [
         "engines/3d/apps/match3-3d/package.json"
-      ]
+      ],
+      "titleEn": "Gameplay app & white-label integration",
+      "toolEn": "TypeScript + Three.js + Vite (@games3d/studio-core white-label config)",
+      "noteEn": "App package @games3d/match3-3d-app@1.1.0 (7 source files); white-label parameters: brand name / tagline / theme / palette preset / brand color / gameplay options."
     },
     {
       "id": "3d:match3-3d:build-bundle",
@@ -891,7 +956,10 @@
       "note": "bundle v1.1.0 · 构建于 2026-12-31T17:49:53.851Z · dist 63 文件 / 9.50 MB · app.js 1,164,014 B · app.css 28,233 B",
       "evidence": [
         "engines/3d/.studio-bundles/match3-3d/manifest.json"
-      ]
+      ],
+      "titleEn": "Studio bundle (bundle + dist)",
+      "toolEn": "scripts/studio-bundles.mjs (app.js with all dist assets inlined)",
+      "noteEn": "bundle v1.1.0 · built 2026-12-31T17:49:53.851Z · dist 63 files / 9.50 MB · app.js 1,164,014 B · app.css 28,233 B"
     },
     {
       "id": "3d:match3-3d:export-example",
@@ -921,7 +989,10 @@
       "evidence": [
         "engines/3d/examples/match3-3d/match3-3d-1.1.0-single.json",
         "engines/3d/examples/match3-3d/match3-3d-1.1.0-web.json"
-      ]
+      ],
+      "titleEn": "Official example export (v1.1.0 single-file + Web ZIP)",
+      "toolEn": "scripts/single-file.mjs / scripts/examples.mjs",
+      "noteEn": "Single file 8.88 MB (soft 15 / hard 20 MB) · 46 files inlined (16 gzipped) · export verification passed (file:// · Edg/159.0.4402.78 · load 1037 ms / first paint 1016 ms) · Web ZIP 65 entries"
     },
     {
       "id": "3d:match3-3d:video",
@@ -985,7 +1056,12 @@
         "engines/3d/apps/match3-3d/public/assets/video/transition.mp4",
         "engines/3d/assets-src/video/jobs/match3-3d-transition-fast-20261231T162610.json",
         "engines/3d/docs/probes/2026-12-31-video-qc/match3-3d-transition-strip.jpg"
-      ]
+      ],
+      "titleEn": "Cutscene video slots (intro fast + master / outro / opening transition · Wan2.2 I2V-A14B)",
+      "toolEn": "Wan2.2 I2V-A14B nvfp4 · ComfyUI 0.50.0",
+      "noteEn": "All four cutscene video slots are published: Intro (fast lightweight tier) 832×384 · 49 frames @16fps · 3.0625s · 0.49 MB · SSIM 0.936 · frozen frames 0 · black frames 0; Intro (master HD tier) 1280×592 · 65 frames @16fps · 4.062s · 0.98 MB · SSIM 0.951 · frozen frames 0 · black frames 0; Outro 832×384 · 49 frames @16fps · 3.0625s · 0.52 MB · SSIM 0.938 · frozen frames 0 · black frames 0; Opening transition 832×384 · 49 frames @16fps · 3.0625s · 1.06 MB · SSIM 0.939 · frozen frames 0 · black frames 0. Intro first frame = landscape splash screen (I2V anchor); all clips have no audio track. Wan2.2 I2V-A14B nvfp4 and all five models are zero-conditions (Apache-2.0; no revenue threshold / no regional exclusion / no output restrictions); public CC BY 4.0. Objective AI QC (ffprobe specs + freezedetect / blackdetect + first-frame SSIM) and 5-frame contact-sheet AI visual checks passed. The Studio asset library exposes appearance slots for intro (lightweight / HD), outro, opening transition, theme texture and 3D ornament; exports inject intro, opening-transition, outro, theme-texture and 3D-ornament layers. No human aesthetic review was performed.",
+      "licenseEn": "Apache-2.0 (upstream Wan2.2 I2V-A14B, Apache-2.0 zero-conditions) · public CC BY 4.0",
+      "promptEn": null
     }
   ],
   "gates": [
@@ -996,7 +1072,9 @@
       "status": "pass",
       "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.936（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
+      "nameEn": "Intro video (fast lightweight tier) automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "832×384 · h264 / yuv420p · 49 frames @16fps · 3.0625s · first-frame SSIM 0.936 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "video-qc-master",
@@ -1005,7 +1083,9 @@
       "status": "pass",
       "detail": "1280×592 · h264 / yuv420p · 65 帧 @16fps · 4.062s · 首帧 SSIM 0.951（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
+      "nameEn": "Intro video master (HD tier) automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "1280×592 · h264 / yuv420p · 65 frames @16fps · 4.062s · first-frame SSIM 0.951 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "video-qc-outro",
@@ -1014,7 +1094,9 @@
       "status": "pass",
       "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.938（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
+      "nameEn": "Outro video automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "832×384 · h264 / yuv420p · 49 frames @16fps · 3.0625s · first-frame SSIM 0.938 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "video-qc-transition",
@@ -1023,7 +1105,9 @@
       "status": "pass",
       "detail": "832×384 · h264 / yuv420p · 49 帧 @16fps · 3.0625s · 首帧 SSIM 0.939（门槛 0.55）· 冻帧 0 · 黑场 0 · 5 帧拼版 AI 目检通过",
       "date": "2026-12-31",
-      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json"
+      "evidence": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
+      "nameEn": "Opening transition video automated QC (ffprobe spec + freezedetect / blackdetect + first-frame SSIM)",
+      "detailEn": "832×384 · h264 / yuv420p · 49 frames @16fps · 3.0625s · first-frame SSIM 0.939 (threshold 0.55) · frozen frames 0 · black frames 0 · 5-frame contact-sheet AI visual check passed"
     },
     {
       "id": "smoke",
@@ -1032,7 +1116,9 @@
       "status": "pass",
       "detail": "19/19 项通过 · app v0.17.1 · 载入 627 ms",
       "date": "2026-12-29",
-      "evidence": "engines/3d/docs/probes/2026-12-29-match3-3d-smoke.json"
+      "evidence": "engines/3d/docs/probes/2026-12-29-match3-3d-smoke.json",
+      "nameEn": "Smoke test (headless browser load + play)",
+      "detailEn": "19/19 checks passed · app v0.17.1 · load 627 ms"
     },
     {
       "id": "pwa",
@@ -1041,7 +1127,9 @@
       "status": "pass",
       "detail": "11/11 项通过 · app v0.11.0",
       "date": "2026-12-28",
-      "evidence": "engines/3d/docs/probes/2026-12-28-match3-3d-pwa.json"
+      "evidence": "engines/3d/docs/probes/2026-12-28-match3-3d-pwa.json",
+      "nameEn": "PWA offline & install check",
+      "detailEn": "11/11 checks passed · app v0.11.0"
     },
     {
       "id": "adapt",
@@ -1050,7 +1138,9 @@
       "status": "pass",
       "detail": "检查 23/23 · 矩阵 1/1 · safe-area 3/3 · 3d 4/4 · app-feel 14/14 · 运行时 1/1",
       "date": "2026-12-29",
-      "evidence": "engines/3d/docs/probes/2026-12-29-match3-3d-adapt.json"
+      "evidence": "engines/3d/docs/probes/2026-12-29-match3-3d-adapt.json",
+      "nameEn": "Multi-viewport adaptation + safe area + AppFeel audit",
+      "detailEn": "checks 23/23 · matrix 1/1 · safe-area 3/3 · 3d 4/4 · app-feel 14/14 · runtime 1/1"
     },
     {
       "id": "budget",
@@ -1059,7 +1149,9 @@
       "status": "pass",
       "detail": "13 项预算 · 软警告 0 · 待补 0",
       "date": "2026-12-29",
-      "evidence": "engines/3d/docs/probes/2026-12-29-match3-3d-budget.json"
+      "evidence": "engines/3d/docs/probes/2026-12-29-match3-3d-budget.json",
+      "nameEn": "Size budget check",
+      "detailEn": "13 budget checks · soft warnings 0 · pending 0"
     },
     {
       "id": "single-verify",
@@ -1068,7 +1160,9 @@
       "status": "pass",
       "detail": "verify.ok=true · Edg/159.0.4402.78 · 载入 1037 ms / 首屏 1016 ms · 内联 46 文件",
       "date": "2026-12-31",
-      "evidence": "engines/3d/examples/match3-3d/match3-3d-1.1.0-single.json"
+      "evidence": "engines/3d/examples/match3-3d/match3-3d-1.1.0-single.json",
+      "nameEn": "Single-file export verification (browser file:// run)",
+      "detailEn": "verify.ok=true · Edg/159.0.4402.78 · load 1037 ms / first paint 1016 ms · 46 files inlined"
     },
     {
       "id": "unit",
@@ -1076,7 +1170,9 @@
       "kind": "unit",
       "status": "unknown",
       "detail": "1 个测试文件 / 396 行存在；2026-12-31 实测 3D 引擎全量 847/847 通过，本档案未按模板逐条重放",
-      "evidence": "engines/3d/packages/kernel-match3-3d/test/kernel-match3-3d.test.ts"
+      "evidence": "engines/3d/packages/kernel-match3-3d/test/kernel-match3-3d.test.ts",
+      "nameEn": "Kernel unit-test file",
+      "detailEn": "1 test file(s) / 396 lines present; full 3D engine suite measured on 2026-12-31 (847/847 passing); this record did not re-run tests per template."
     }
   ],
   "unverified": [
@@ -1089,17 +1185,20 @@
     {
       "path": "engines/3d/apps/match3-3d/assets.manifest.json",
       "role": "manifest",
-      "note": "55 条素材记录"
+      "note": "55 条素材记录",
+      "noteEn": "55 asset records"
     },
     {
       "path": "engines/3d/docs/assets-ledger.csv",
       "role": "ledger",
-      "note": "素材账本（全站 1,243 条）"
+      "note": "素材账本（全站 1,243 条）",
+      "noteEn": "Asset ledger (1,243 entries site-wide)"
     },
     {
       "path": "engines/3d/docs/data/model-licenses.csv",
       "role": "ledger",
-      "note": "上游模型许可登记"
+      "note": "上游模型许可登记",
+      "noteEn": "Upstream model license registry"
     },
     {
       "path": "engines/3d/assets-src/match3-3d/art-bible.md",
@@ -1116,12 +1215,14 @@
     {
       "path": "engines/3d/assets-src/match3-3d/blender/build-stats.json",
       "role": "job",
-      "note": "Blender 批量建模统计（tris / vertices / exportMs）"
+      "note": "Blender 批量建模统计（tris / vertices / exportMs）",
+      "noteEn": "Blender batch-modeling stats (tris / vertices / exportMs)"
     },
     {
       "path": "engines/3d/assets-src/match3-3d/comfy/jobs/jobs.json",
       "role": "job",
-      "note": "6 个 ComfyUI 出图任务"
+      "note": "6 个 ComfyUI 出图任务",
+      "noteEn": "6 ComfyUI image-generation jobs"
     },
     {
       "path": "engines/3d/assets-src/match3-3d/comfy/jobs/tex-match3-3d-candy.json",
@@ -1154,12 +1255,14 @@
     {
       "path": "engines/3d/assets-src/audio/bgm-briefs.json",
       "role": "brief",
-      "note": "55 首 AI BGM 的提示词 / BPM / 调性"
+      "note": "55 首 AI BGM 的提示词 / BPM / 调性",
+      "noteEn": "Prompt / BPM / key for 55 AI BGM tracks"
     },
     {
       "path": "engines/3d/assets-src/audio/bgm-master.json",
       "role": "master",
-      "note": "55 首 AI BGM 的母带 QC 记录"
+      "note": "55 首 AI BGM 的母带 QC 记录",
+      "noteEn": "Mastering QC records for 55 AI BGM tracks"
     },
     {
       "path": "engines/3d/assets-src/match3-3d/audio/sfx-manifest.json",
@@ -1168,22 +1271,26 @@
     {
       "path": "engines/3d/.studio-bundles/match3-3d/manifest.json",
       "role": "bundle",
-      "note": "bundle v1.1.0 · dist 63 文件"
+      "note": "bundle v1.1.0 · dist 63 文件",
+      "noteEn": "bundle v1.1.0 · dist 63 files"
     },
     {
       "path": "engines/3d/examples/match3-3d/match3-3d-1.1.0-web.json",
       "role": "example",
-      "note": "Web ZIP 65 条目"
+      "note": "Web ZIP 65 条目",
+      "noteEn": "Web ZIP · 65 entries"
     },
     {
       "path": "engines/3d/assets-src/video/briefs.json",
       "role": "brief",
-      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）"
+      "note": "60 条过场视频 brief（20 模板 × 片头 fast + master / 片尾 / 开局转场；提示词 / 首帧 / 规格 / 许可）",
+      "noteEn": "60 cutscene video briefs (20 templates × intro fast + master / outro / opening transition; prompt / first frame / spec / license)"
     },
     {
       "path": "engines/3d/scripts/video-qc.mjs",
       "role": "script",
-      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）"
+      "note": "过场视频自动质检（ffprobe 规格 + freezedetect / blackdetect + 首帧 SSIM + 5 帧拼版）",
+      "noteEn": "Cutscene video automated QC (ffprobe specs + freezedetect / blackdetect + first-frame SSIM + 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/20-1.2.0-视频与素材库计划.md",
@@ -1192,42 +1299,58 @@
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-report.json",
       "role": "probe",
-      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "片头视频（fast 轻量档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Intro video (fast lightweight tier) automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-master-report.json",
       "role": "probe",
-      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "片头视频母版（master 高清档）自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Intro video master (HD tier) automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-outro-report.json",
       "role": "probe",
-      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "片尾视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Outro video automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-31-video-qc-transition-report.json",
       "role": "probe",
-      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）"
+      "note": "开局转场视频自动质检报告（规格 / 冻帧 / 黑场 / 首帧 SSIM / 5 帧拼版）",
+      "noteEn": "Opening transition video automated QC report (specs / frozen frames / black frames / first-frame SSIM / 5-frame contact sheet)"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-29-match3-3d-smoke.json",
       "role": "probe",
-      "note": "冒烟报告"
+      "note": "冒烟报告",
+      "noteEn": "Smoke-test report"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-28-match3-3d-pwa.json",
       "role": "probe",
-      "note": "PWA 报告"
+      "note": "PWA 报告",
+      "noteEn": "PWA report"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-29-match3-3d-adapt.json",
       "role": "probe",
-      "note": "多视口适配报告"
+      "note": "多视口适配报告",
+      "noteEn": "Multi-viewport adaptation report"
     },
     {
       "path": "engines/3d/docs/probes/2026-12-29-match3-3d-budget.json",
       "role": "probe",
-      "note": "体积预算报告"
+      "note": "体积预算报告",
+      "noteEn": "Size-budget report"
     }
-  ]
+  ],
+  "summaryEn": "Gem Match 3D: 24 levels · rockets, bombs & rainbow gems.",
+  "unverifiedEn": [
+    "Real devices (iOS Safari / Android Chrome / PWA standalone) have not been physically tested; current probes simulate viewports / safe areas / AppFeel in desktop headless Edge.",
+    "Frame rate and thermal behavior on physical devices have not been measured.",
+    "The 3 AI BGM tracks for this template underwent objective AI acoustic QC only; no human listening review was performed.",
+    "All four cutscene video slots (intro 832×384 fast lightweight tier + 1280×592 master HD tier; outro / opening transition 832×384) passed objective AI QC and contact-sheet visual checks; no human aesthetic review or real-device audio / autoplay testing was performed."
+  ],
+  "localizedEn": true
 }

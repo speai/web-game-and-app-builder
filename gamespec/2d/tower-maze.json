@@ -7,11 +7,12 @@
   "titleEn": "Maze Tower Defense",
   "category": {
     "id": "arcade",
-    "label": "街机反应"
+    "label": "街机反应",
+    "labelEn": "Arcade Reflex"
   },
   "version": "0.34.0",
   "engineVersion": "0.34.0",
-  "generatedAt": "2026-12-31T17:50:25.482Z",
+  "generatedAt": "2027-01-01T09:56:27.595Z",
   "generatedBy": "scripts/build-gamespec.mjs",
   "summary": "在迷宫格上建塔改写敌人路线：风弦塔单体速射、霜晶塔减速、重炮塔范围溅射，最高升到 2 级。三张地图（青苔门庭 / 风蚀回廊 / 霜晶迷阵）搭配八波守卫或无尽挑战，每次建塔都会校验所有敌人仍有活路，不会把怪困死。",
   "stats": {
@@ -93,7 +94,9 @@
         "source": "engines/3d/docs/data/model-licenses.csv"
       }
     ],
-    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。"
+    "outbound": "游戏包代码 MIT；L0 主视觉、L2 装饰底纹与复用的 L1 BGM 独立入库 assetforge（对外 CC BY 4.0 / 纯程序化 CC0-1.0，随附署名文本），见 docs/03-2D全面AI化方案.md。",
+    "assetsEn": "Gameplay elements and SFX are procedural originals (CC0-1.0); L0 key art and L2 decorative textures are AI-generated (Z-Image-Turbo, Apache-2.0; released as CC BY 4.0); L1 looping BGM reuses licensed 3D tracks (AI-generated ACE-Step 1.5 XL Turbo, MIT, released as CC BY 4.0; or procedural originals CC0-1.0). Every asset is indexed independently in Asset Forge. Single-file exports inline attribution; PWA kits ship external assets/ with attribution in README and HTML comments.",
+    "outboundEn": "Game bundle code is MIT; L0 key art, L2 decorative textures and reused L1 BGM are independently stored in assetforge (public CC BY 4.0 or CC0-1.0 as marked per asset). Keep bundled attribution and license files with any redistribution."
   },
   "nodes": [
     {
@@ -121,7 +124,10 @@
       "evidence": [
         "engines/2d/apps/studio/src/catalog.ts",
         "catalog/catalog.json"
-      ]
+      ],
+      "titleEn": "Template spec (Studio catalog entry)",
+      "toolEn": "SpecForge unified catalog ← engines/2d/apps/studio/src/catalog.ts",
+      "noteEn": "Template id tower-maze · kernel kernel-tower-maze · 2 adjustable gameplay options · localized feature highlights are listed in the workbench inspector."
     },
     {
       "id": "2d:tower-maze:spec",
@@ -150,7 +156,10 @@
       "note": "应用 tower-maze · 默认主题 mint · 6 套皮肤配色 · 存储前缀 games: · 包版本 0.1.0",
       "evidence": [
         "engines/2d/apps/tower-maze/game.config.json"
-      ]
+      ],
+      "titleEn": "Default configuration (game.config.json)",
+      "toolEn": "2D app config (brand / skin palette / storage prefix)",
+      "noteEn": "App tower-maze · default theme mint · 6 skin palettes · storage prefix games: · package version 0.1.0"
     },
     {
       "id": "2d:tower-maze:kernel",
@@ -174,7 +183,10 @@
       "note": "1 个源文件 · 单测 1 个文件 / 291 行（测试文件存在，本轮未逐模板重放）",
       "evidence": [
         "engines/2d/packages/kernel-tower-maze/test/tower-maze.test.ts"
-      ]
+      ],
+      "titleEn": "Gameplay kernel · kernel-tower-maze",
+      "toolEn": "TypeScript kernel package (pure logic, no rendering dependency)",
+      "noteEn": "1 source files · 1 unit-test file(s) / 291 lines (test files present; not replayed per template in this record)"
     },
     {
       "id": "2d:tower-maze:assembly",
@@ -228,7 +240,10 @@
       "note": "6 个源文件（@games/tower-maze@0.1.0）；提供默认皮肤与示例，Studio 换皮时只替换品牌与配色。",
       "evidence": [
         "engines/2d/apps/tower-maze/package.json"
-      ]
+      ],
+      "titleEn": "Gameplay app & rendering UI",
+      "toolEn": "TypeScript + Canvas / DOM + Vite",
+      "noteEn": "6 source files (@games/tower-maze@0.1.0); ships default skins and examples; re-skinning in Studio replaces only brand and palette."
     },
     {
       "id": "2d:tower-maze:export",
@@ -257,7 +272,10 @@
       "note": "runtime 83.6 KB · 示例 85.6 KB（tower-maze-mint-dune-guard.html）",
       "evidence": [
         "engines/2d/examples/tower-maze-mint-dune-guard.html"
-      ]
+      ],
+      "titleEn": "Runtime build & single-file example",
+      "toolEn": "scripts/build-runtimes.mjs → single-file runtime; Studio compose.ts assembles allow-listed HTML",
+      "noteEn": "runtime 83.6 KB · example 85.6 KB (tower-maze-mint-dune-guard.html)"
     },
     {
       "id": "2d:tower-maze:ai-assets",
@@ -283,7 +301,11 @@
         "library/2d/ledger.csv",
         "library/2d/tower-maze/keyart.webp",
         "docs/03-2D全面AI化方案.md"
-      ]
+      ],
+      "titleEn": "AI asset layer · L0 key art",
+      "toolEn": "Z-Image-Turbo (ComfyUI 0.50.0) → WebP q82 1024×1024 → compose runtime background injection",
+      "noteEn": "L0 key art 1024×1024 WebP (57.2 KB; per-asset budget ≤ 260,000 B, within budget) · upstream Z-Image-Turbo int8 / Qwen3-4B / FLUX.1 schnell VAE (all Apache-2.0, zero conditions) · public CC BY 4.0 (attribution: SpecForge Contributors) · used as start-screen / stage background layer and does not affect gameplay; a 256×256 light derivative keyart-sm.webp serves the light tier; L1 loop BGM is covered by the audio-bgm node (cross-engine reuse).",
+      "promptEn": null
     },
     {
       "id": "2d:tower-maze:audio-bgm",
@@ -305,7 +327,8 @@
           "bytes": 1037304,
           "sha256": "dc06ef4cbf00dc7adb62382db96ea8ecd049f57e2fa5b4ee7a9d0cd03c91f208",
           "label": "2D 无缝循环母带",
-          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.75s–55.75s，3.25s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
+          "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.75s–55.75s，3.25s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）",
+          "noteEn": "Change note: a 2D seamless-loop master was derived from the source track (fade trim to 0.75s–55.75s; 3.25s equal-power crossfade loop; 4 ms edge anti-click slope; 48 kHz stereo MP3 160 kbps)."
         }
       ],
       "durationMs": null,
@@ -319,7 +342,11 @@
         "library/2d/bgm-loop-manifest.json",
         "engines/3d/apps/td3d/public/assets/audio/bgm-snow.mp3",
         "library/2d/bgm-loops/td3d__bgm-snow.mp3"
-      ]
+      ],
+      "titleEn": "L1 loop BGM · reused published 3D track",
+      "toolEn": "Reused published 3D BGM (3d:td3d:bgm-snow) → inlined by compose at runtime (standard tier)",
+      "noteEn": "L1 loop BGM reuses 3d:td3d:bgm-snow cross-engine (1134.2 KB, generated with ACE-Step 1.5 XL Turbo · MIT · public CC BY 4.0); the 3D source is stored once and was not regenerated; the 2D runtime uses a 2D-exclusive seamless-loop master (1013.0 KB; exported attribution notes the edit); inlined into exported HTML for standard / rich tiers (unlock on first gesture / loop / persisted mute / pause when backgrounded); light and none tiers omit BGM; no human listening review (objective acoustic QC only).",
+      "promptEn": "Frosty tactical tower defense music， shimmering bells， tense string ostinato， deep drums， cold ambient pads， determined winter battle mood， wide cinematic mix， seamless loop. BPM 108. Key A minor. Instrumental only， no vocals， no singing， no lyrics， no speech， no humming."
     },
     {
       "id": "2d:tower-maze:ai-texture",
@@ -345,7 +372,11 @@
         "library/2d/ledger-textures.csv",
         "library/2d/tower-maze/texture.webp",
         "docs/03-2D全面AI化方案.md"
-      ]
+      ],
+      "titleEn": "L2 decorative texture · 512×512 low-contrast tile",
+      "toolEn": "Z-Image-Turbo (ComfyUI 0.50.0) → WebP q78 512×512 → compose rich-tier background overlay",
+      "noteEn": "L2 decorative texture 512×512 WebP (9.0 KB; per-asset budget ≤ 80,000 B, within budget) · upstream Z-Image-Turbo int8 / Qwen3-4B / AE (Apache-2.0, zero conditions) · public CC BY 4.0 · overlaid only in the rich tier beneath the key art as a tiled low-contrast pattern; does not affect gameplay.",
+      "promptEn": null
     }
   ],
   "gates": [
@@ -355,7 +386,9 @@
       "kind": "unit",
       "status": "unknown",
       "detail": "1 个测试文件 / 291 行存在；阶段 A 搬入后实测 2D 引擎全量 1800/1800 通过，本档案未按模板逐条重放",
-      "evidence": "engines/2d/packages/kernel-tower-maze/test/tower-maze.test.ts"
+      "evidence": "engines/2d/packages/kernel-tower-maze/test/tower-maze.test.ts",
+      "nameEn": "Kernel unit-test file",
+      "detailEn": "1 test file(s) / 291 lines present; full 2D engine suite measured after the Phase A move (1800/1800 passing); this record did not re-run tests per template."
     },
     {
       "id": "catalog-sync",
@@ -363,7 +396,9 @@
       "kind": "audit",
       "status": "pass",
       "detail": "catalog:check 通过（143 条与两引擎数据源同步）",
-      "evidence": "catalog/catalog.json"
+      "evidence": "catalog/catalog.json",
+      "nameEn": "Unified catalog sync",
+      "detailEn": "catalog:check passed (143 entries in sync with both engines' sources)."
     },
     {
       "id": "example",
@@ -371,7 +406,9 @@
       "kind": "example",
       "status": "pass",
       "detail": "tower-maze-mint-dune-guard.html 存在 · 87,665 B · sha256 619f5d47a389…",
-      "evidence": "engines/2d/examples/tower-maze-mint-dune-guard.html"
+      "evidence": "engines/2d/examples/tower-maze-mint-dune-guard.html",
+      "nameEn": "Single-file example file",
+      "detailEn": "tower-maze-mint-dune-guard.html present · 87,665 B · sha256 619f5d47a389……"
     }
   ],
   "unverified": [
@@ -384,7 +421,8 @@
     {
       "path": "engines/2d/apps/studio/src/catalog.ts",
       "role": "source",
-      "note": "TEMPLATES 中 id=tower-maze 的条目"
+      "note": "TEMPLATES 中 id=tower-maze 的条目",
+      "noteEn": "Entry id=tower-maze in TEMPLATES"
     },
     {
       "path": "catalog/catalog.json",
@@ -401,32 +439,46 @@
     {
       "path": "engines/2d/apps/studio/public/runtimes/tower-maze.js",
       "role": "source",
-      "note": "2D 单文件运行时（build-runtimes.mjs 产物）"
+      "note": "2D 单文件运行时（build-runtimes.mjs 产物）",
+      "noteEn": "2D single-file runtime (built by build-runtimes.mjs)"
     },
     {
       "path": "engines/2d/examples/tower-maze-mint-dune-guard.html",
       "role": "example",
-      "note": "单文件示例"
+      "note": "单文件示例",
+      "noteEn": "Single-file example"
     },
     {
       "path": "library/2d/ledger.csv",
       "role": "ledger",
-      "note": "2D 主视觉账本（library/2d/ledger.csv）"
+      "note": "2D 主视觉账本（library/2d/ledger.csv）",
+      "noteEn": "2D key-art ledger (library/2d/ledger.csv)"
     },
     {
       "path": "engines/3d/docs/assets-ledger.csv",
       "role": "ledger",
-      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）"
+      "note": "3D 素材账本（L1 BGM 复用来源，全站 1,243 条）",
+      "noteEn": "3D asset ledger (L1 BGM reuse source; 1,243 entries site-wide)"
     },
     {
       "path": "library/2d/bgm-map.json",
       "role": "map",
-      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）"
+      "note": "2D L1 循环 BGM 复用映射（123 个模板 → 51 首 3D 已入库曲目）",
+      "noteEn": "2D L1 loop BGM reuse map (123 templates → 51 published 3D tracks)"
     },
     {
       "path": "library/2d/ledger-textures.csv",
       "role": "ledger",
-      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）"
+      "note": "2D L2 装饰底纹账本（library/2d/ledger-textures.csv）",
+      "noteEn": "2D L2 decorative-texture ledger (library/2d/ledger-textures.csv)"
     }
-  ]
+  ],
+  "summaryEn": "Place arrow, frost and cannon towers to reroute waves; upgrade and hold 8 waves.",
+  "unverifiedEn": [
+    "Real devices (iOS Safari / Android Chrome / PWA standalone) have not been physically tested.",
+    "2D AI overhaul: L0 key art is integrated (start screen / stage background layer); L1 loop BGM is reused cross-engine from published 3D tracks (not newly generated for 2D; no human listening review); L2 decorative textures are generated and integrated in the rich tier (512×512 tiled dark pattern, decorative only).",
+    "2D AI asset export size / PWA offline walks were verified by AI-side automated probes and a headless browser, not on physical devices; AI key art / textures were checked by AI visual sampling and objective image statistics, not human aesthetic review; BGM was checked by objective AI acoustic QC, not human listening review.",
+    "Kernel unit tests were measured as a full suite after the Phase A move (1,800/1,800); this record did not replay them template by template."
+  ],
+  "localizedEn": true
 }
