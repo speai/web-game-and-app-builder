@@ -3,7 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#0d1016" />
+    <script>
+      // 首屏前应用已保存的明暗主题 / 语言，避免加载后闪烁；与 src/site-i18n.ts 的 localStorage 键一致。
+      (function () {
+        try {
+          var p = JSON.parse(localStorage.getItem('specforge:site:v1') || 'null') || {};
+          var q = new URLSearchParams(location.search).get('lang');
+          if (q === 'en' || q === 'zh') p.lang = q;
+          var theme = p.theme === 'light' ? 'light' : 'dark';
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.lang = p.lang === 'en' ? 'en' : 'zh-CN';
+          document.documentElement.style.colorScheme = theme;
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.content = theme === 'light' ? '#f4f1ea' : '#0d1016';
+        } catch (e) {}
+      })();
+    </script>
     <meta
       name="description"
       content="SpecForge（造游工坊）— no-code builder for web games and apps. 143 templates (2D + 3D), live preview, export HTML5 / PWA, 1,455 CC BY / CC0 assets."

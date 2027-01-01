@@ -29,7 +29,23 @@ import {
 } from '../../../packages/engine-adapters/src/index';
 import { createFetchSource } from '../../../packages/engine-adapters/src/source-fetch';
 import { enabledViews } from './view-registry';
+import {
+  applyDocumentLang,
+  applyDocumentTheme,
+  getPrefs,
+  isEn,
+  localizeAttribution,
+  setPrefs,
+  SITE_RELEASE_YEAR,
+  SITE_VERSION,
+  startI18nObserver,
+  t,
+  translateText,
+} from './site-i18n';
 import './style.css';
+
+applyDocumentTheme();
+applyDocumentLang();
 
 const catalog = JSON.parse(catalogText) as CatalogFile;
 const adapters = createAdapters(catalog);
@@ -162,6 +178,42 @@ function errMsg(err: unknown): string {
   return err instanceof Error ? err.message : String(err);
 }
 
+// 英文模式：目录数据优先用自带 En 字段，缺失时走 site-i18n 映射表
+const locTitle = (e: CatalogEntry): string => (isEn() ? e.titleEn || e.title : e.title);
+const locTagline = (e: CatalogEntry): string => (isEn() ? e.taglineEn || e.tagline : e.tagline);
+const locSummary = (e: CatalogEntry): string => (isEn() ? e.summaryEn || e.summary : e.summary);
+const locCategory = (e: CatalogEntry): string => (isEn() ? e.category.labelEn || translateText(e.category.label) : e.category.label);
+const locText = (value: string): string => (isEn() ? translateText(value) : value);
+const locNote = (value: string | undefined): string => {
+  if (!value) return '';
+  if (!isEn()) return value;
+  const out = translateText(value);
+  return out === value && /[\u3400-\u9fff]/.test(out) ? '' : out;
+};
+function locTheme(th: ThemeMeta): string {
+  return isEn() ? th.labelEn || translateText(th.label) : th.label;
+}
+function locThemeMood(th: ThemeMeta): string {
+  return th.mood ? locNote(th.mood) ?? '' : '';
+}
+function locBadge(entry: CatalogEntry): string {
+  const badge = String(entry.engineMeta?.badge ?? '');
+  return isEn() ? translateText(badge) : badge;
+}
+function locOptionLabel(opt: CatalogEntry['options'][number]): string {
+  return isEn() ? opt.labelEn || translateText(opt.label) : opt.label;
+}
+function locOptionHelp(opt: CatalogEntry['options'][number]): string {
+  if (!opt.help) return '';
+  return isEn() ? opt.helpEn || locNote(opt.help) : opt.help;
+}
+function locChoiceLabel(c: { label: string; labelEn?: string }): string {
+  return isEn() ? c.labelEn || translateText(c.label) : c.label;
+}
+function locChoiceNote(c: { note?: string }): string {
+  return locNote(c.note);
+}
+
 // ---------------------------------------------------------------------------
 // 骨架
 // ---------------------------------------------------------------------------
@@ -171,14 +223,14 @@ app.innerHTML = /* html */ `
   <header class="topbar">
     <div class="brand">
       <span class="brand-mark">SF</span>
-      <span class="brand-text"><strong>SpecForge</strong><small>造游工坊 · 统一工作台</small></span>
+      <span class="brand-text"><span class="brand-name-line"><strong>SpecForge</strong><span class="beta-badge" data-testid="beta-badge">Beta 测试版</span></span><small>造游工坊 · 统一工作台</small></span>
     </div>
     <div class="mode-tabs" role="tablist" aria-label="视图切换">
-      ${enabledViews().map((v, i) => `<button type="button" class="mode-tab${i === 0 ? ' is-active' : ''}" data-mode="${escapeHtml(v.id)}" role="tab" aria-selected="${i === 0}">${escapeHtml(v.label)}${v.badge === 'assets' ? ' <b id="mode-assets-count">…</b>' : ''}</button>`).join('\n      ')}
+      ${enabledViews().map((v, i) => `<button type="button" class="mode-tab${i === 0 ? ' is-active' : ''}" data-mode="${escapeHtml(v.id)}" role="tab" aria-selected="${i === 0}">${escapeHtml(locText(v.label))}${v.badge === 'assets' ? ' <b id="mode-assets-count">…</b>' : ''}</button>`).join('\n      ')}
     </div>
     <div class="engine-tabs" role="tablist" aria-label="引擎筛选">
       <button type="button" class="engine-tab" data-engine="all">全部 <b>${catalog.counts.total}</b></button>
-      ${engineTabs.map((t) => `<button type="button" class="engine-tab" data-engine="${escapeHtml(t.id)}">${escapeHtml(t.short)} <b>${t.count}</b></button>`).join('\n      ')}
+      ${engineTabs.map((t) => `<button type="button" class="engine-tab" data-engine="${escapeHtml(t.id)}">${escapeHtml(locText(t.short))} <b>${t.count}</b></button>`).join('\n      ')}
     </div>
     <label class="search">
       <span class="search-icon">⌕</span>
@@ -186,7 +238,13 @@ app.innerHTML = /* html */ `
     </label>
     <button type="button" id="fav-toggle" class="chip-btn" aria-pressed="false">☆ 只看收藏</button>
     <span class="spacer"></span>
-    <span class="engine-status" title="目录生成时间 ${escapeHtml(catalog.generatedAt)}">${escapeHtml(engineStatusText)}</span>
+    <span class="engine-status" title="目录生成时间 ${escapeHtml(catalog.generatedAt)}">${escapeHtml(isEn() ? engineStatusText.replace(/目录 (\d+) 条/, 'Catalog $1') : engineStatusText)}</span>
+    <div class="top-actions" role="toolbar" aria-label="站点工具栏">
+      <button type="button" id="btn-fullscreen" class="icon-btn" data-testid="btn-fullscreen" aria-label="全屏" title="全屏" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" id="btn-sound" class="icon-btn" data-testid="btn-sound" aria-label="界面音效：开（点击关闭）" title="界面音效：开（点击关闭）" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ico-speaker" d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="ico-wave" d="M16 8.5a5 5 0 0 1 0 7M18.8 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="ico-mute" d="M16 9l6 6m0-6l-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <button type="button" id="btn-theme" class="icon-btn" data-testid="btn-theme" aria-label="切换为浅色主题" title="切换为浅色主题"><svg viewBox="0 0 24 24" aria-hidden="true"><circle class="ico-sun" cx="12" cy="12" r="4" fill="currentColor"/><g class="ico-sun-rays" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></g><path class="ico-moon" d="M20 14.5A8 8 0 0 1 9.5 4a8.2 8.2 0 1 0 10.5 10.5z" fill="currentColor"/></svg></button>
+      <button type="button" id="btn-lang" class="icon-btn icon-btn--lang" data-testid="btn-lang" data-no-i18n aria-label="Switch to English" title="Switch to English">${isEn() ? '中' : 'EN'}</button>
+    </div>
   </header>
 
   <div class="workspace" id="workbench-workspace">
@@ -247,11 +305,33 @@ app.innerHTML = /* html */ `
     </button>
     <div id="drawer-body" class="drawer-body" hidden></div>
   </section>
+
+  <footer class="site-footer" id="site-footer" data-testid="site-footer">
+    <div class="footer-row">
+      <span class="footer-copy">${t(`© ${SITE_RELEASE_YEAR} SpecForge Contributors · 造游工坊`, `© ${SITE_RELEASE_YEAR} SpecForge Contributors`)}</span>
+      <span class="footer-version" data-testid="footer-version">${t('Beta 测试版', 'Beta')} · <code>${SITE_VERSION}</code></span>
+      <span class="footer-license">${t('代码 MIT · 素材 CC BY 4.0 / CC0 1.0', 'Code MIT · Assets CC BY 4.0 / CC0 1.0')}</span>
+      <nav class="footer-links" aria-label="${t('法律信息', 'Legal information')}">
+        <button type="button" class="footer-link" data-legal="terms">${t('使用条款', 'Terms of Use')}</button>
+        <button type="button" class="footer-link" data-legal="privacy">${t('隐私说明', 'Privacy Notice')}</button>
+        <button type="button" class="footer-link" data-legal="disclaimer">${t('免责声明', 'Disclaimer')}</button>
+        <button type="button" class="footer-link" data-legal="copyright">${t('版权与许可', 'Copyright & Licenses')}</button>
+        <a class="footer-link" href="https://github.com/speai/web-game-and-app-builder" target="_blank" rel="noopener noreferrer">${t('GitHub 仓库', 'GitHub repository')}</a>
+      </nav>
+    </div>
+    <p class="footer-fine">${t('本站为 Beta 测试版，按“现状”提供，不附带任何明示或默示担保；完整条款见使用条款、免责声明与版权与许可。', 'This site is a Beta release provided “as is”, without any express or implied warranty; see Terms of Use, Disclaimer, and Copyright & Licenses for full terms.')}</p>
+  </footer>
 </div>
 <div id="spec-modal" class="spec-modal" hidden role="dialog" aria-modal="true" aria-label="制作档案 GameSpec">
   <div class="spec-sheet" role="document">
     <header class="spec-head" id="spec-head"></header>
     <div class="spec-body" id="spec-body"></div>
+  </div>
+</div>
+<div id="legal-modal" class="spec-modal legal-modal" hidden role="dialog" aria-modal="true" aria-label="法律与版权信息">
+  <div class="spec-sheet legal-sheet" role="document">
+    <header class="spec-head" id="legal-head"></header>
+    <div class="spec-body legal-body" id="legal-body"></div>
   </div>
 </div>
 <div id="toast" class="toast" hidden></div>
@@ -292,7 +372,262 @@ const afInspector = $<HTMLElement>('#af-inspector');
 const specModal = $<HTMLDivElement>('#spec-modal');
 const specHead = $<HTMLElement>('#spec-head');
 const specBody = $<HTMLElement>('#spec-body');
+const legalModal = $<HTMLDivElement>('#legal-modal');
+const legalHead = $<HTMLElement>('#legal-head');
+const legalBody = $<HTMLElement>('#legal-body');
+const btnFullscreen = $<HTMLButtonElement>('#btn-fullscreen');
+const btnSound = $<HTMLButtonElement>('#btn-sound');
+const btnTheme = $<HTMLButtonElement>('#btn-theme');
+const btnLang = $<HTMLButtonElement>('#btn-lang');
 const textEncoder = new TextEncoder();
+
+// ---------------------------------------------------------------------------
+// 站点工具栏：全屏 / 界面音效 / 明暗主题 / 中英切换 + 底部法律信息
+// ---------------------------------------------------------------------------
+let audioCtx: AudioContext | null = null;
+/** Web Audio 合成轻量 UI 提示音：无外部文件、失败完全静默。 */
+function playUiSound(kind: 'tap' | 'ok' | 'error' = 'tap'): void {
+  if (!getPrefs().sound) return;
+  try {
+    const Ctor = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+    if (!Ctor) return;
+    audioCtx ??= new Ctor();
+    if (audioCtx.state === 'suspended') void audioCtx.resume().catch(() => undefined);
+    const now = audioCtx.currentTime;
+    const notes: Array<[number, number, number]> = kind === 'ok' ? [[660, 0, 0.06], [990, 0.07, 0.08]] : kind === 'error' ? [[240, 0, 0.08], [180, 0.08, 0.1]] : [[880, 0, 0.035]];
+    for (const [freq, offset, dur] of notes) {
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0.0001, now + offset);
+      gain.gain.exponentialRampToValueAtTime(kind === 'tap' ? 0.045 : 0.06, now + offset + 0.008);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + offset + dur);
+      osc.connect(gain).connect(audioCtx.destination);
+      osc.start(now + offset);
+      osc.stop(now + offset + dur + 0.02);
+    }
+  } catch {
+    /* 静默失败：不影响任何功能 */
+  }
+}
+
+function syncTopControls(): void {
+  const fs = Boolean(document.fullscreenElement);
+  btnFullscreen.setAttribute('aria-pressed', String(fs));
+  btnFullscreen.classList.toggle('is-active', fs);
+  btnFullscreen.dataset.state = fs ? 'on' : 'off';
+  const fsLabel = t(fs ? '退出全屏' : '全屏', fs ? 'Exit fullscreen' : 'Fullscreen');
+  btnFullscreen.setAttribute('aria-label', fsLabel);
+  btnFullscreen.title = fsLabel;
+
+  const sound = getPrefs().sound;
+  btnSound.setAttribute('aria-pressed', String(sound));
+  btnSound.classList.toggle('is-on', sound);
+  btnSound.dataset.state = sound ? 'on' : 'off';
+  const soundLabel = t(sound ? '界面音效：开（点击关闭）' : '界面音效：关（点击开启）', sound ? 'UI sound: on (click to mute)' : 'UI sound: off (click to unmute)');
+  btnSound.setAttribute('aria-label', soundLabel);
+  btnSound.title = soundLabel;
+
+  const light = getPrefs().theme === 'light';
+  btnTheme.dataset.state = light ? 'light' : 'dark';
+  const themeLabel = t(light ? '切换为深色主题' : '切换为浅色主题', light ? 'Switch to dark theme' : 'Switch to light theme');
+  btnTheme.setAttribute('aria-label', themeLabel);
+  btnTheme.title = themeLabel;
+
+  btnLang.textContent = isEn() ? '中' : 'EN';
+  btnLang.dataset.state = isEn() ? 'en' : 'zh';
+  const langLabel = isEn() ? 'Switch to Chinese' : 'Switch to English';
+  btnLang.setAttribute('aria-label', langLabel);
+  btnLang.title = langLabel;
+}
+
+btnFullscreen.addEventListener('click', () => {
+  playUiSound('tap');
+  const run = async (): Promise<void> => {
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else if (document.documentElement.requestFullscreen) await document.documentElement.requestFullscreen();
+      else toast(t('当前浏览器不支持全屏', 'Fullscreen is not supported in this browser'), 'error');
+    } catch {
+      toast(t('无法进入全屏（浏览器可能限制）', 'Unable to enter fullscreen (blocked by the browser)'), 'error');
+    }
+  };
+  void run();
+});
+document.addEventListener('fullscreenchange', () => syncTopControls());
+
+btnSound.addEventListener('click', () => {
+  const next = !getPrefs().sound;
+  setPrefs({ sound: next });
+  if (next) playUiSound('ok');
+  syncTopControls();
+});
+
+btnTheme.addEventListener('click', () => {
+  playUiSound('tap');
+  setPrefs({ theme: getPrefs().theme === 'light' ? 'dark' : 'light' });
+  applyDocumentTheme();
+  syncTopControls();
+});
+
+btnLang.addEventListener('click', () => {
+  playUiSound('tap');
+  setPrefs({ lang: isEn() ? 'zh' : 'en' });
+  location.reload();
+});
+
+// ---- 法律与版权弹窗 ----
+type LegalKind = 'terms' | 'privacy' | 'disclaimer' | 'copyright';
+
+interface LegalSection {
+  h: string;
+  p: string[];
+}
+
+function legalDoc(kind: LegalKind): { title: string; updated: string; sections: LegalSection[] } {
+  const en = isEn();
+  if (kind === 'terms') {
+    return en
+      ? {
+          title: 'Terms of Use',
+          updated: 'Last updated: January 1, 2027',
+          sections: [
+            { h: '1. The service', p: ['SpecForge (“造游工坊”, “we”, “this site”) is a browser-based workspace for exploring templates, configuring options, previewing and exporting web games and apps. Assembly and export run locally in your browser; files are not uploaded to us.'] },
+            { h: '2. Beta phase', p: ['The site is a Beta release. Features, templates, assets, URLs and export formats may change, malfunction or be discontinued at any time without notice. Beta versions may contain incomplete features or defects and are provided free of charge for evaluation and production testing.'] },
+            { h: '3. Acceptable use', p: ['You agree not to use the site or its exports to create or distribute unlawful, infringing, deceptive, malicious or harmful content, or to interfere with the site, its infrastructure or other users. You are solely responsible for names, text, media and configuration you enter and for any product you publish.'] },
+            { h: '4. Licenses', p: ['Template and engine source code is released under the MIT License unless stated otherwise. Assets are released under CC BY 4.0 or CC0 1.0 as marked per asset; exported bundles include the applicable license and attribution files. You must keep attribution notices intact when required.'] },
+            { h: '5. Third-party services', p: ['Downloads of asset packs, hosting and links to GitHub or other third-party services are governed by their own terms and privacy policies. We are not responsible for third-party services.'] },
+            { h: '6. Changes and termination', p: ['We may modify these terms or suspend any part of the site at any time. Continued use after changes take effect constitutes acceptance of the revised terms.'] },
+            { h: '7. General', p: ['If any provision is found unenforceable, the remaining provisions remain in full force. These terms are governed by the applicable laws of your place of residence to the extent required, without limiting mandatory consumer protections.'] },
+          ],
+        }
+      : {
+          title: '使用条款',
+          updated: '最近更新：2027 年 1 月 1 日',
+          sections: [
+            { h: '一、服务内容', p: ['SpecForge（“造游工坊”“本站”）是一个在浏览器内探索模板、调整选项、实时预览并导出网页游戏与网页应用的统一工作台。文件组装与导出全部在你的本地浏览器内完成，我们不会把你的工程文件上传到服务器。'] },
+            { h: '二、Beta 测试版', p: ['本站目前为 Beta 测试版。功能、模板、素材、链接与导出格式可能随时变更、暂时失效或下线，恕不另行通知；测试版可能存在未完成的功能或缺陷，本站按现状免费提供用于评估与生产测试。'] },
+            { h: '三、使用规范', p: ['你同意不利用本站或其导出产物制作、发布违法、侵权、欺诈、恶意或有害内容，也不干扰本站、其基础设施或其他用户的正常使用。你对你输入的名称、文案、媒体、配置以及最终发布的产品独立承担责任。'] },
+            { h: '四、开源许可', p: ['除另有说明外，模板与引擎源码以 MIT 许可发布；素材按每件标注的 CC BY 4.0 或 CC0 1.0 许可发布，导出包内随附相应许可与署名文件。需要署名的素材，你在使用、改编或再分发时必须保留署名信息。'] },
+            { h: '五、第三方服务', p: ['素材包下载、站点托管以及指向 GitHub 等第三方服务的链接，适用其各自的条款与隐私政策；我们不对第三方服务承担责任。'] },
+            { h: '六、变更与中止', p: ['我们可随时修改本条款或暂停站点的任何部分。条款更新后你继续使用本站，即视为接受修订后的条款。'] },
+            { h: '七、其他', p: ['若任一条款被认定不可执行，其余条款仍继续有效。在强制性消费者保护规定允许的范围内，本条款适用你所在地的准据法。'] },
+          ],
+        };
+  }
+  if (kind === 'privacy') {
+    return en
+      ? {
+          title: 'Privacy Notice',
+          updated: 'Last updated: January 1, 2027',
+          sections: [
+            { h: '1. No account, no uploads', p: ['The workbench does not require an account and does not upload your configuration, names or exported files to us. Preview and export run entirely in your browser.'] },
+            { h: '2. Data stored in your browser', p: ['We store your preferences (language, light/dark theme, UI sound), favorites, recent templates and last selection in localStorage on this device. This data stays in your browser and can be removed by clearing site data.'] },
+            { h: '3. Network requests', p: ['Loading the page, catalog data, preview assets and GitHub Release downloads requires network requests. Our hosting provider, CDN and GitHub may process standard technical data such as IP address, user agent, request time and requested URL as necessary to deliver content and protect the service.'] },
+            { h: '4. No advertising or tracking', p: ['We do not run advertising networks or cross-site behavioral tracking on this site. External links have their own privacy practices.'] },
+          ],
+        }
+      : {
+          title: '隐私说明',
+          updated: '最近更新：2027 年 1 月 1 日',
+          sections: [
+            { h: '一、无需账号、不上传作品', p: ['工作台无需注册账号，也不会把你的配置、名称或导出文件上传给我们。预览与导出全部在你的浏览器本地完成。'] },
+            { h: '二、保存在本机的数据', p: ['你的偏好设置（语言、明暗主题、界面音效）、收藏、最近使用的模板与上次选择会保存在本设备的 localStorage 中。这些数据只留在你的浏览器里，清除站点数据即可删除。'] },
+            { h: '三、网络请求', p: ['加载页面、目录数据、预览素材以及从 GitHub Release 下载素材包时会产生网络请求。我们的托管服务商、CDN 与 GitHub 可能为提供内容与保障服务所需，处理 IP 地址、浏览器标识、请求时间与访问地址等常规技术数据。'] },
+            { h: '四、无广告与跨站追踪', p: ['本站不接入广告网络，也不进行跨站行为追踪。外部链接适用其各自的隐私政策。'] },
+          ],
+        };
+  }
+  if (kind === 'disclaimer') {
+    return en
+      ? {
+          title: 'Disclaimer',
+          updated: 'Last updated: January 1, 2027',
+          sections: [
+            { h: '1. Provided “as is”', p: ['This site is a Beta test version provided “as is” and “as available”, without warranties of any kind, whether express or implied, including merchantability, fitness for a particular purpose, title, non-infringement, availability, accuracy, completeness, security or uninterrupted operation.'] },
+            { h: '2. Generated content and records', p: ['Templates, AI-assisted assets, GameSpec production records, quality gates and preview results are provided for reference only. They may be inaccurate, incomplete or outdated and do not constitute a guarantee of quality, legality or fitness. Please review and test outputs before publishing or commercial use.'] },
+            { h: '3. Performance and compatibility', p: ['Preview and export run in your browser; actual performance, audio playback, PWA installation and offline behavior depend on your device, browser and operating system. We do not guarantee compatibility with any specific device or platform.'] },
+            { h: '4. Third-party links and downloads', p: ['Links to GitHub, third-party licenses and other external resources are provided for convenience. We do not control and are not responsible for third-party content, availability or security.'] },
+            { h: '5. Limitation of liability', p: ['To the maximum extent permitted by law, SpecForge Contributors shall not be liable for any indirect, incidental, special, consequential or punitive damages, or for loss of data, profits, goodwill or business opportunities arising from your use of or inability to use this Beta site.'] },
+            { h: '6. Not legal advice', p: ['License summaries and compliance notes on this site are for general information only and are not legal advice. Consult a qualified professional for your specific situation.'] },
+          ],
+        }
+      : {
+          title: '免责声明',
+          updated: '最近更新：2027 年 1 月 1 日',
+          sections: [
+            { h: '一、按“现状”提供', p: ['本站为 Beta 测试版，按“现状”和“现有”基础提供，不附带任何明示或默示的担保，包括但不限于适销性、特定用途适用性、权属、不侵权、可用性、准确性、完整性、安全性或持续无故障运行。'] },
+            { h: '二、生成内容与档案', p: ['模板、AI 辅助素材、GameSpec 制作档案、门禁结果与预览效果仅供参考，可能存在不准确、不完整或过时之处，不构成对质量、合法性或适用性的保证。发布或商用前请自行审核与测试。'] },
+            { h: '三、性能与兼容性', p: ['预览与导出在你的浏览器内运行，实际性能、音频播放、PWA 安装与离线行为取决于你的设备、浏览器与操作系统。本站不保证兼容任何特定设备或平台。'] },
+            { h: '四、第三方链接与下载', p: ['指向 GitHub、第三方许可文本及其他外部资源的链接仅为方便而提供。我们无法控制也不对第三方内容、可用性或安全性负责。'] },
+            { h: '五、责任限制', p: ['在法律允许的最大范围内，SpecForge Contributors 不对因使用或无法使用本 Beta 站点而产生的任何间接、附带、特殊、后果性或惩罚性损害负责，也不对数据、利润、商誉或商业机会的损失负责。'] },
+            { h: '六、不构成法律意见', p: ['本站的许可摘要与合规提示仅为一般信息，不构成法律意见。如涉及具体情形，请咨询具备资质的专业人士。'] },
+          ],
+        };
+  }
+  return en
+    ? {
+        title: 'Copyright & Licenses',
+        updated: 'Last updated: January 1, 2027',
+        sections: [
+          { h: 'Copyright', p: ['© 2027 SpecForge Contributors. All rights reserved except where expressly licensed. “SpecForge”, “造游工坊” and the SF logo are project marks; no endorsement or trademark license is granted by use of this site.'] },
+          { h: 'Source code', p: ['Template and engine source code in the public repository is licensed under the MIT License unless a specific component states otherwise. See the LICENSE and component notices in the repository.'] },
+          { h: 'Assets', p: ['AI-generated images, music, cutscene videos and original Blender models are licensed under CC BY 4.0: credit SpecForge Contributors, link to the license and indicate if changes were made. Procedural originals are released under CC0 1.0 and require no attribution. Per-asset attribution is available as a .txt download in Asset Forge and in the bundle ATTRIBUTION files.'] },
+          { h: 'Your exports', p: ['You retain rights to original names, text and media you add. Exported bundles combine your content with open-source templates and assets, which remain under their respective licenses; keep the bundled licenses and attribution files with any redistribution.'] },
+        ],
+      }
+    : {
+        title: '版权与许可',
+        updated: '最近更新：2027 年 1 月 1 日',
+        sections: [
+          { h: '版权声明', p: ['© 2027 SpecForge Contributors。除明确许可的内容外，保留所有权利。“SpecForge”“造游工坊”及 SF 标志为项目标识，使用本站不构成对项目名义的背书或商标许可。'] },
+          { h: '源码许可', p: ['公开仓库中的模板与引擎源码除特定组件另有说明外，均以 MIT 许可发布；具体见仓库内的 LICENSE 与组件声明。'] },
+          { h: '素材许可', p: ['AI 生成的图片、音乐、过场视频与原创 Blender 模型采用 CC BY 4.0 许可：请署名 SpecForge Contributors、附许可链接并注明是否改动；纯程序化原创素材采用 CC0 1.0 公有领域贡献，无需署名。每件素材的署名文本可在素材工坊下载 .txt，并随导出包附 ATTRIBUTION 清单。'] },
+          { h: '你的导出物', p: ['你自行添加的名称、文案与媒体保留相应权利。导出包将你的内容与开源模板、素材组合在一起，后者仍适用其各自许可；再分发时请保留随包的许可与署名文件。'] },
+        ],
+      };
+}
+
+function renderLegalModal(kind: LegalKind): void {
+  const doc = legalDoc(kind);
+  legalHead.innerHTML = /* html */ `<div class="spec-head-main">
+  <div>
+    <h2>${escapeHtml(isEn() ? doc.title : `法律与版权信息 · ${doc.title}`)}</h2>
+    <code class="insp-id">${escapeHtml(isEn() ? doc.updated : doc.updated)} · ${escapeHtml(isEn() ? 'SpecForge Beta' : 'SpecForge Beta 测试版')} ${escapeHtml(SITE_VERSION)}</code>
+  </div>
+  <button type="button" class="ghost-btn" id="legal-close">${escapeHtml(isEn() ? '✕ Close' : '✕ 关闭')}</button>
+</div>`;
+  legalBody.innerHTML = doc.sections
+    .map((s) => `<section class="legal-section"><h3>${escapeHtml(s.h)}</h3>${s.p.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}</section>`)
+    .join('');
+  legalBody.scrollTop = 0;
+}
+
+function openLegalModal(kind: LegalKind): void {
+  legalModal.dataset.kind = kind;
+  renderLegalModal(kind);
+  legalModal.hidden = false;
+  document.body.dataset.legalModal = kind;
+  legalModal.querySelector<HTMLButtonElement>('#legal-close')?.focus();
+}
+
+function closeLegalModal(): void {
+  if (legalModal.hidden) return;
+  legalModal.hidden = true;
+  document.body.dataset.legalModal = 'closed';
+}
+
+legalModal.addEventListener('click', (ev) => {
+  const target = ev.target as HTMLElement;
+  if (target.id === 'legal-close' || target === legalModal) closeLegalModal();
+});
+$<HTMLElement>('#site-footer').addEventListener('click', (ev) => {
+  const target = (ev.target as HTMLElement).closest<HTMLElement>('[data-legal]');
+  if (!target) return;
+  playUiSound('tap');
+  openLegalModal(target.dataset.legal as LegalKind);
+});
 
 let toastTimer: number | undefined;
 function toast(text: string, kind: 'ok' | 'error' = 'ok'): void {
@@ -362,14 +697,21 @@ function renderCategories(): void {
   if (!seen.some((c) => c.label === state.category)) state.category = 'all';
   categoryBar.hidden = false;
   categoryBar.innerHTML =
-    `<button type="button" class="cat-chip${state.category === 'all' ? ' is-active' : ''}" data-category="all">全部题材 <i>${pool.length}</i></button>` +
-    seen.map((c) => `<button type="button" class="cat-chip${state.category === c.label ? ' is-active' : ''}" data-category="${escapeHtml(c.label)}">${escapeHtml(c.label)} <i>${c.count}</i></button>`).join('');
+    `<button type="button" class="cat-chip${state.category === 'all' ? ' is-active' : ''}" data-category="all">${t('全部题材', 'All genres')} <i>${pool.length}</i></button>` +
+    seen.map((c) => `<button type="button" class="cat-chip${state.category === c.label ? ' is-active' : ''}" data-category="${escapeHtml(c.label)}">${escapeHtml(locText(c.label))} <i>${c.count}</i></button>`).join('');
+}
+
+/** 模板角标字形：中文界面用目录自带汉字，英文界面用英文标题首字母，避免英文列表残留汉字。 */
+function glyphOf(entry: CatalogEntry): string {
+  if (entry.art.kind !== 'glyph') return '?';
+  if (!isEn()) return entry.art.glyph;
+  return Array.from((entry.titleEn || entry.title || '?').trim())[0]?.toUpperCase() ?? '?';
 }
 
 function artOf(entry: CatalogEntry): string {
   if (entry.art.kind === 'glyph') {
     // 2D 全面 AI 化：模板库优先展示每款模板的 AI 主视觉，字母字形退化为角标
-    return `<span class="tpl-art tpl-art--keyart"><img src="${keyart2dUrl(entry.slug)}" alt="" loading="lazy" decoding="async" /><em class="tpl-art-glyph" aria-hidden="true">${escapeHtml(entry.art.glyph)}</em></span>`;
+    return `<span class="tpl-art tpl-art--keyart"><img src="${keyart2dUrl(entry.slug)}" alt="" loading="lazy" decoding="async" /><em class="tpl-art-glyph" aria-hidden="true">${escapeHtml(glyphOf(entry))}</em></span>`;
   }
   return `<img class="tpl-art tpl-art--shot" src="${shot3dUrl(entry.slug)}" alt="" loading="lazy" decoding="async" />`;
 }
@@ -378,22 +720,23 @@ function renderLibrary(): void {
   renderEngineTabs();
   renderCategories();
   const list = filteredEntries();
-  libraryCount.textContent = `${list.length} / ${entries.length} 个模板`;
+  libraryCount.textContent = t(`${list.length} / ${entries.length} 个模板`, `${list.length} / ${entries.length} templates`);
   if (list.length === 0) {
-    listEl.innerHTML = `<div class="list-empty">没有匹配的模板。<br />换个关键词，或切回「全部」。</div>`;
+    listEl.innerHTML = `<div class="list-empty">${t('没有匹配的模板。', 'No matching templates.')}<br />${t('换个关键词，或切回「全部」。', 'Try another keyword or switch back to All.')}</div>`;
     return;
   }
   listEl.innerHTML = list
     .map((e) => {
       const active = e.id === state.selectedId;
       const fav = state.favorites.has(e.id);
+      const sub = isEn() ? locCategory(e) : `${e.category.label}${e.titleEn ? ` · ${e.titleEn}` : ''}`;
       return /* html */ `
 <div class="tpl-row${active ? ' is-active' : ''}">
-  <button type="button" class="tpl-card" data-entry-id="${escapeHtml(e.id)}" aria-current="${active ? 'true' : 'false'}" title="${escapeHtml(e.summary)}">
+  <button type="button" class="tpl-card" data-entry-id="${escapeHtml(e.id)}" aria-current="${active ? 'true' : 'false'}" title="${escapeHtml(locSummary(e))}">
     ${artOf(e)}
     <span class="tpl-text">
-      <span class="tpl-title">${escapeHtml(e.title)}<em class="engine-pill engine-pill--${e.engine}">${e.engine.toUpperCase()}</em></span>
-      <span class="tpl-sub">${escapeHtml(e.category.label)}${e.titleEn ? ` · ${escapeHtml(e.titleEn)}` : ''}</span>
+      <span class="tpl-title">${escapeHtml(locTitle(e))}<em class="engine-pill engine-pill--${e.engine}">${e.engine.toUpperCase()}</em></span>
+      <span class="tpl-sub">${escapeHtml(sub)}</span>
     </span>
   </button>
   <button type="button" class="tpl-star${fav ? ' is-on' : ''}" data-star="${escapeHtml(e.id)}" aria-label="${fav ? '取消收藏' : '收藏'}" aria-pressed="${fav}">${fav ? '★' : '☆'}</button>
@@ -402,9 +745,17 @@ function renderLibrary(): void {
     .join('');
 }
 
+/** 只在指定滚动容器内部滚动，避免在窄屏单列布局下把整页带到页脚。 */
+function scrollWithin(container: HTMLElement | null, el: HTMLElement | null): void {
+  if (!container || !el) return;
+  const c = container.getBoundingClientRect();
+  const r = el.getBoundingClientRect();
+  if (r.top < c.top) container.scrollTop -= c.top - r.top + 4;
+  else if (r.bottom > c.bottom) container.scrollTop += r.bottom - c.bottom + 4;
+}
+
 function scrollActiveIntoView(): void {
-  const el = listEl.querySelector<HTMLElement>('.tpl-row.is-active');
-  el?.scrollIntoView({ block: 'nearest' });
+  scrollWithin(listEl, listEl.querySelector<HTMLElement>('.tpl-row.is-active'));
 }
 
 // ---------------------------------------------------------------------------
@@ -430,13 +781,14 @@ function renderStageHead(): void {
     return;
   }
   const em = entry.engineMeta ?? {};
-  const extra = entry.engine === '2d' ? String(em.badge ?? '') : String(em.play ?? '');
+  const extra = entry.engine === '2d' ? locBadge(entry) : isEn() ? '' : String(em.play ?? '');
+  const showExtra = extra && !(isEn() && /[\u3400-\u9fff]/.test(extra));
   stageHead.innerHTML = /* html */ `
 <div class="stage-titles">
-  <h1>${escapeHtml(entry.title)}<span class="engine-pill engine-pill--${entry.engine}">${entry.engine.toUpperCase()}</span><span class="stage-cat">${escapeHtml(entry.category.label)}</span></h1>
-  <p class="stage-tagline">${escapeHtml(entry.tagline)}${entry.titleEn ? ` <span class="stage-en">${escapeHtml(entry.titleEn)}</span>` : ''}</p>
+  <h1>${escapeHtml(locTitle(entry))}<span class="engine-pill engine-pill--${entry.engine}">${entry.engine.toUpperCase()}</span><span class="stage-cat">${escapeHtml(locCategory(entry))}</span></h1>
+  <p class="stage-tagline">${escapeHtml(locTagline(entry))}${!isEn() && entry.titleEn ? ` <span class="stage-en">${escapeHtml(entry.titleEn)}</span>` : ''}</p>
 </div>
-${extra ? `<div class="stage-extra" title="${escapeHtml(extra)}">${escapeHtml(extra)}</div>` : ''}`;
+${showExtra ? `<div class="stage-extra" title="${escapeHtml(extra)}">${escapeHtml(extra)}</div>` : ''}`;
 }
 
 function layoutDevice(): void {
@@ -463,15 +815,53 @@ function schedulePreview(delay = 320): void {
   previewTimer = window.setTimeout(() => void refreshPreview(), delay);
 }
 
+/** 3D 各旗舰游戏自带的选项存档键（SafeStorage 前缀固定为 g3d:）；英文站点下预写 lang，让预览里的游戏界面也切到英文。 */
+const PREVIEW_LANG_KEYS_3D: Record<string, string> = {
+  'lane-runner': 'lane-runner:options',
+  'tilt-maze': 'options.v1',
+  'whack3d': 'options.v1',
+  'td3d': 'td3d.options.v1',
+  'rogue3d': 'rogue3d.options.v1',
+  'golf3d': 'golf3d.options.v1',
+  'kart-lap': 'kartlap.options.v1',
+  'cube-turn': 'cube-turn.options.v1',
+  'match3-3d': 'match3-3d.options.v1',
+  'sokoban3d': 'sokoban3d.options.v1',
+  'room-decor': 'roomdecor.options.v1',
+  'bowling': 'bowling.options.v1',
+  'escape-room': 'escape-room.options.v1',
+  'rhythm3d': 'rhythm3d.options.v1',
+  'pool3d': 'pool3d.options.v1',
+  'diorama': 'diorama.options.v1',
+  'idle-mine3d': 'idlemine.options.v1',
+  'hop-platform': 'hop-platform.options.v1',
+  'hoops': 'hoops.options.v1',
+  'hidden3d': 'hidden3d.options.v1',
+};
+
+function sync3dPreviewLanguage(slug: string, lang: 'zh' | 'en'): void {
+  const key = PREVIEW_LANG_KEYS_3D[slug];
+  if (!key) return;
+  try {
+    const storageKey = `g3d:${key}`;
+    const prev = JSON.parse(localStorage.getItem(storageKey) || '{}') as Record<string, unknown> | null;
+    const next = prev && typeof prev === 'object' ? { ...prev, lang } : { lang };
+    localStorage.setItem(storageKey, JSON.stringify(next));
+  } catch {
+    /* 隐私模式或存储不可用时忽略；预览仍可手动在游戏内切换语言 */
+  }
+}
+
 async function refreshPreview(): Promise<void> {
   const entry = currentEntry();
   const cfg = state.config;
   if (!entry || !cfg) return;
   const adapter = adapters[entry.engine];
   const seq = ++previewSeq;
-  setPreviewState('loading', '生成预览中…');
+  setPreviewState('loading', t('生成预览中…', 'Building preview…'));
   stageEmpty.hidden = true;
   try {
+    if (entry.engine === '3d') sync3dPreviewLanguage(entry.slug, isEn() ? 'en' : 'zh');
     const spec = await adapter.buildPreview(entry, cfg, source, { stamp: ++previewStamp });
     if (seq !== previewSeq) return;
     if (spec.kind === 'srcdoc') {
@@ -479,28 +869,28 @@ async function refreshPreview(): Promise<void> {
       openPreviewBtn.hidden = true;
       frame.removeAttribute('src');
       frame.srcdoc = spec.html;
-      setPreviewState('ready', `已更新 ${fmtTime(Date.now())} · ${fmtBytes(new Blob([spec.html]).size)}`);
+      setPreviewState('ready', t(`已更新 ${fmtTime(Date.now())} · ${fmtBytes(new Blob([spec.html]).size)}`, `Updated ${fmtTime(Date.now())} · ${fmtBytes(new Blob([spec.html]).size)}`));
     } else {
       pendingUrlSeq = seq;
       frame.removeAttribute('srcdoc');
       frame.src = spec.url;
       openPreviewBtn.hidden = false;
       openPreviewBtn.dataset.url = spec.url;
-      setPreviewState('loading', '3D 旗舰加载中…');
+      setPreviewState('loading', t('3D 旗舰加载中…', 'Loading 3D flagship…'));
     }
     document.body.dataset.previewSeq = String(seq);
-    pushEvent({ kind: 'preview', title: `生成预览 · ${entry.title}`, detail: spec.note ?? '', status: 'ok' });
+    pushEvent({ kind: 'preview', title: t(`生成预览 · ${locTitle(entry)}`, `Build preview · ${locTitle(entry)}`), detail: spec.note ?? '', status: 'ok' });
   } catch (err) {
     if (seq !== previewSeq) return;
-    setPreviewState('error', `预览失败：${errMsg(err)}`);
-    pushEvent({ kind: 'error', title: `预览失败 · ${entry.title}`, detail: errMsg(err), status: 'fail' });
+    setPreviewState('error', t(`预览失败：${errMsg(err)}`, `Preview failed: ${errMsg(err)}`));
+    pushEvent({ kind: 'error', title: t(`预览失败 · ${locTitle(entry)}`, `Preview failed · ${locTitle(entry)}`), detail: errMsg(err), status: 'fail' });
   }
 }
 
 frame.addEventListener('load', () => {
   if (pendingUrlSeq !== null && pendingUrlSeq === previewSeq) {
     pendingUrlSeq = null;
-    setPreviewState('ready', `3D 旗舰已载入 ${fmtTime(Date.now())}`);
+    setPreviewState('ready', t(`3D 旗舰已载入 ${fmtTime(Date.now())}`, `3D flagship ready ${fmtTime(Date.now())}`));
   }
 });
 
@@ -517,13 +907,15 @@ function themeSwatches(engine: string, current: string): string {
       const dark = Boolean((t as ThemeMeta & { dark?: boolean; mode?: string }).dark || (t as ThemeMeta).mode === 'dark');
       const ink = dark ? 'rgba(255,255,255,.72)' : 'rgba(255,255,255,.86)';
       const card = dark ? 'rgba(255,255,255,.13)' : 'rgba(20,24,34,.10)';
-      return /* html */ `<button type="button" class="swatch${t.id === current ? ' is-active' : ''}" data-theme-id="${escapeHtml(t.id)}" title="${escapeHtml(t.label)}${t.mood ? ` · ${escapeHtml(t.mood)}` : ''}" aria-pressed="${t.id === current}">
+      const label = locTheme(t);
+      const mood = locThemeMood(t);
+      return /* html */ `<button type="button" class="swatch${t.id === current ? ' is-active' : ''}" data-theme-id="${escapeHtml(t.id)}" title="${escapeHtml(label)}${mood ? ` · ${escapeHtml(mood)}` : ''}" aria-pressed="${t.id === current}">
   <span class="swatch-preview" style="background:${escapeHtml(t.bg)}">
     <i class="sp-card" style="background:${card}"></i>
     <i class="sp-bar" style="background:${escapeHtml(t.accent)}"></i>
     <i class="sp-dot" style="background:${escapeHtml(t.accent)};box-shadow:0 0 0 2px ${ink}33"></i>
   </span>
-  <span class="swatch-name">${escapeHtml(t.label)}</span>
+  <span class="swatch-name">${escapeHtml(label)}</span>
 </button>`;
     })
     .join('');
@@ -533,7 +925,7 @@ function assetTierCards(entry: CatalogEntry, current: AssetMode2d): string {
   const thumb = keyart2dUrl(entry.slug);
   const textureThumb = texture2dUrl(entry.slug);
   const hasTexture = entry.category.id !== 'puzzle';
-  const glyphArt = entry.art.kind === 'glyph' ? entry.art : { toneA: '#f5a623', toneB: '#ffd27d', glyph: '?' };
+  const glyphArt = entry.art.kind === 'glyph' ? { ...entry.art, glyph: glyphOf(entry) } : { toneA: '#f5a623', toneB: '#ffd27d', glyph: '?' };
   const tiers: Array<{ id: AssetMode2d; label: string; title: string; meta: string }> = [
     ...(hasTexture ? [{ id: 'rich' as AssetMode2d, label: '典藏', title: '主视觉 + 装饰底纹 + BGM', meta: '约 2.1–2.4 MB' }] : []),
     { id: 'standard', label: '标准', title: '主视觉 + 循环 BGM', meta: '约 1.8–2.3 MB' },
@@ -559,43 +951,73 @@ function assetTierCards(entry: CatalogEntry, current: AssetMode2d): string {
 function stylePackChips(current: string): string {
   return stylePacks3d
     .map(
-      (p) => /* html */ `<button type="button" class="pack-chip${p.id === current ? ' is-active' : ''}" data-stylepack="${escapeHtml(p.id)}" title="${escapeHtml(p.description ?? '')}">
-  <span class="pack-dots">${(p.swatch ?? []).map((c) => `<i style="background:${escapeHtml(c)}"></i>`).join('')}</span>${escapeHtml(p.label)}
-</button>`,
+      (p) => {
+        const en = p as StylePackMeta & { labelEn?: string };
+        const label = isEn() ? en.labelEn || translateText(p.label) : p.label;
+        const desc = isEn() ? locNote(p.description) : p.description ?? '';
+        return /* html */ `<button type="button" class="pack-chip${p.id === current ? ' is-active' : ''}" data-stylepack="${escapeHtml(p.id)}" title="${escapeHtml(desc)}">
+  <span class="pack-dots">${(p.swatch ?? []).map((c) => `<i style="background:${escapeHtml(c)}"></i>`).join('')}</span>${escapeHtml(label)}
+</button>`;
+      },
     )
     .join('');
 }
 
 function optionControl(opt: CatalogEntry['options'][number], current: string | number | boolean): string {
+  const label = locOptionLabel(opt);
+  const help = locOptionHelp(opt);
   if (opt.kind === 'toggle') {
     const on = Boolean(current);
     return /* html */ `<label class="opt-toggle">
   <input type="checkbox" data-opt-toggle="${escapeHtml(opt.key)}" ${on ? 'checked' : ''} />
   <span class="opt-track" aria-hidden="true"></span>
-  <span class="opt-label">${escapeHtml(opt.label)}</span>
-  ${opt.help ? `<small class="opt-help">${escapeHtml(opt.help)}</small>` : ''}
+  <span class="opt-label">${escapeHtml(label)}</span>
+  ${help ? `<small class="opt-help">${escapeHtml(help)}</small>` : ''}
 </label>`;
   }
   const choices = opt.choices ?? [];
-  return /* html */ `<div class="opt-choice" role="group" aria-label="${escapeHtml(opt.label)}">
-  <span class="opt-label">${escapeHtml(opt.label)}${opt.help ? `<small class="opt-help"> ${escapeHtml(opt.help)}</small>` : ''}</span>
+  return /* html */ `<div class="opt-choice" role="group" aria-label="${escapeHtml(label)}">
+  <span class="opt-label">${escapeHtml(label)}${help ? `<small class="opt-help"> ${escapeHtml(help)}</small>` : ''}</span>
   <div class="seg seg-wrap">
     ${choices
-      .map(
-        (c) => `<button type="button" class="seg-btn${String(c.value) === String(current) ? ' is-active' : ''}" data-opt-key="${escapeHtml(opt.key)}" data-opt-value="${escapeHtml(String(c.value))}" title="${escapeHtml(c.note ?? c.label)}">${escapeHtml(c.label)}</button>`,
-      )
+      .map((c) => {
+        const cLabel = locChoiceLabel(c);
+        const cNote = locChoiceNote(c);
+        return `<button type="button" class="seg-btn${String(c.value) === String(current) ? ' is-active' : ''}" data-opt-key="${escapeHtml(opt.key)}" data-opt-value="${escapeHtml(String(c.value))}" title="${escapeHtml(cNote || cLabel)}">${escapeHtml(cLabel)}</button>`;
+      })
       .join('')}
   </div>
 </div>`;
 }
 
-function licenseHtml(lic: LicenseInfo): string {
+const LICENSE_EN: Record<string, { assets: string; models: Record<string, string> }> = {
+  '2d': {
+    assets:
+      'Gameplay elements and SFX are procedural originals (CC0-1.0); L0 key art and L2 decorative textures are AI-generated (Z-Image-Turbo, Apache-2.0; released as CC BY 4.0); L1 looping BGM reuses licensed 3D tracks (AI-generated ACE-Step 1.5 XL Turbo, MIT, released as CC BY 4.0; or procedural originals CC0-1.0). Every asset is indexed independently in Asset Forge. Single-file exports inline attribution; PWA kits ship external assets/ with attribution in README and HTML comments.',
+    models: {},
+  },
+  '3d': {
+    assets:
+      'Original assets, distributed with the repository under MIT. Textures, icons and splash screens are generated with local ComfyUI (models under Apache-2.0); 3D models are original Blender 5.3 creations; audio is procedurally synthesized. Individual released assets are CC BY 4.0 or CC0 1.0 as marked in Asset Forge.',
+    models: {
+      '无生成式模型（程序化贴图 / 图标 / 音效 · CC0-1.0 · 输出无使用限制）': 'No generative models (procedural textures / icons / SFX · CC0-1.0 · no output restrictions)',
+      'ae.safetensors（Z-Image / FLUX.1 schnell VAE · Apache-2.0）': 'ae.safetensors (Z-Image / FLUX.1 schnell VAE · Apache-2.0)',
+      'qwen_3_4b.safetensors（Qwen3-4B 文本编码器 · Apache-2.0）': 'qwen_3_4b.safetensors (Qwen3-4B text encoder · Apache-2.0)',
+      'z_image_turbo_int8_convrot.safetensors（Z-Image-Turbo int8 · Apache-2.0 · 输出无限制）': 'z_image_turbo_int8_convrot.safetensors (Z-Image-Turbo int8 · Apache-2.0 · no output restrictions)',
+    },
+  },
+};
+
+function licenseHtml(lic: LicenseInfo, engine: string): string {
+  const en = isEn();
+  const assets = en ? LICENSE_EN[engine]?.assets ?? lic.assets : lic.assets;
+  const models = en ? lic.models.map((m) => LICENSE_EN[engine]?.models[m] ?? m.replace(/（/g, ' (').replace(/）/g, ')')) : lic.models;
   return /* html */ `<div class="license">
-  <div class="license-row"><span class="license-badge">${escapeHtml(lic.code)}</span><span>代码许可</span></div>
-  <p>${escapeHtml(lic.assets)}</p>
+  <div class="license-row"><span class="license-badge">${escapeHtml(lic.code)}</span><span>${t('代码许可', 'Code license')}</span></div>
+  <p>${escapeHtml(assets)}</p>
   ${
-    lic.models.length > 0
-      ? `<div class="license-models"><strong>上游模型（登记在案）</strong><ul>${lic.models.map((m) => `<li>${escapeHtml(m)}</li>`).join('')}</ul></div>`
+    models.length > 0
+      ? `<div class="license-models"><strong>${t('上游模型（登记在案）', 'Upstream models (registered)')}</strong><ul>${models.map((m) => `<li>${escapeHtml(m)}</li>`).join('')}</ul></div>`
       : ''
   }
 </div>`;
@@ -605,21 +1027,21 @@ function renderInspector(): void {
   const entry = currentEntry();
   const cfg = state.config;
   if (!entry || !cfg) {
-    inspector.innerHTML = `<div class="insp-empty">选择模板后，在这里调整名称、外观、玩法选项并导出。</div>`;
+    inspector.innerHTML = `<div class="insp-empty">${t('选择模板后，在这里调整名称、外观、玩法选项并导出。', 'Select a template to edit its name, look and gameplay options, then export.')}</div>`;
     return;
   }
   const adapter = adapters[entry.engine];
   const is3d = entry.engine === '3d';
   const lic = adapter.getLicenseInfo(entry);
   const taglineMax = is3d ? 40 : 32;
-  const taglineLabel = is3d ? '副标题' : '标语';
+  const taglineLabel = is3d ? t('副标题', 'Subtitle') : t('标语', 'Tagline');
   inspector.innerHTML = /* html */ `
 <header class="insp-head">
   <div>
-    <h2>配置</h2>
+    <h2>${t('配置', 'Configure')}</h2>
     <code class="insp-id">${escapeHtml(entry.id)}</code>
   </div>
-  <span class="engine-pill engine-pill--${entry.engine}">${escapeHtml(adapter.label)}</span>
+  <span class="engine-pill engine-pill--${entry.engine}">${escapeHtml(locText(adapter.label))}</span>
 </header>
 <div class="insp-scroll">
   <div id="validation" class="validation" hidden></div>
@@ -674,7 +1096,7 @@ function renderInspector(): void {
   }
 
   <section class="insp-block">
-    <h3>玩法选项 <small>${entry.options.length} 项</small></h3>
+    <h3>玩法选项 <small>${t(`${entry.options.length} 项`, `${entry.options.length} options`)}</small></h3>
     <div class="options">${entry.options.map((opt) => optionControl(opt, cfg.options[opt.key] ?? opt.default)).join('')}</div>
   </section>
 
@@ -692,7 +1114,7 @@ function renderInspector(): void {
 
   <section class="insp-block">
     <h3>许可</h3>
-    ${licenseHtml(lic)}
+    ${licenseHtml(lic, entry.engine)}
   </section>
 
   <section class="insp-block" id="spec-block">
@@ -713,18 +1135,21 @@ function currentSpec(): GameSpec | null {
 
 function specBlockInner(entry: CatalogEntry): string {
   const s = currentSpec();
-  if (!s) return `<h3>制作档案 <small>GameSpec</small></h3><p class="spec-hint">正在读取制作档案…</p>`;
+  if (!s) return `<h3>制作档案 <small>GameSpec</small></h3><p class="spec-hint">${t('正在读取制作档案…', 'Loading production record…')}</p>`;
   return /* html */ `<h3>制作档案 <small>GameSpec · ${escapeHtml(s.schemaVersion)}</small></h3>
   <div class="spec-stats spec-stats--compact" data-testid="spec-stats">
-    <span class="spec-stat spec-stat--ok"><b>${s.stats.verified}</b>已验证节点</span>
-    <span class="spec-stat spec-stat--gap"><b>${s.stats.unverified + s.stats.missing}</b>未验证 / 缺失</span>
-    <span class="spec-stat"><b>${s.stats.gatesPassed}/${s.stats.gates}</b>门禁通过</span>
-    <span class="spec-stat"><b>${s.stats.assets}</b>素材</span>
+    <span class="spec-stat spec-stat--ok"><b>${s.stats.verified}</b>${t('已验证节点', 'verified nodes')}</span>
+    <span class="spec-stat spec-stat--gap"><b>${s.stats.unverified + s.stats.missing}</b>${t('未验证 / 缺失', 'unverified / missing')}</span>
+    <span class="spec-stat"><b>${s.stats.gatesPassed}/${s.stats.gates}</b>${t('门禁通过', 'gates passed')}</span>
+    <span class="spec-stat"><b>${s.stats.assets}</b>${t('素材', 'assets')}</span>
   </div>
-  <p class="spec-hint">节点 ${s.stats.nodes} 个（verified ${s.stats.verified} · unverified ${s.stats.unverified} · missing ${s.stats.missing}）· 门禁 ${s.stats.gates} 项，通过 ${s.stats.gatesPassed}${s.stats.gatesFailed ? ` / 失败 ${s.stats.gatesFailed}` : ''} · 未验证声明 ${s.unverified.length} 条</p>
+  <p class="spec-hint">${t(
+    `节点 ${s.stats.nodes} 个（verified ${s.stats.verified} · unverified ${s.stats.unverified} · missing ${s.stats.missing}）· 门禁 ${s.stats.gates} 项，通过 ${s.stats.gatesPassed}${s.stats.gatesFailed ? ` / 失败 ${s.stats.gatesFailed}` : ''} · 未验证声明 ${s.unverified.length} 条`,
+    `Nodes: ${s.stats.nodes} (verified ${s.stats.verified} · unverified ${s.stats.unverified} · missing ${s.stats.missing}) · Gates: ${s.stats.gates}, passed ${s.stats.gatesPassed}${s.stats.gatesFailed ? ` / failed ${s.stats.gatesFailed}` : ''} · Unverified statements: ${s.unverified.length}`,
+  )}</p>
   <div class="spec-actions">
-    <button type="button" class="ghost-btn open-gamespec" data-testid="open-gamespec">查看完整制作档案（${s.nodes.length} 节点）</button>
-    ${entry.engine === '3d' || s.stats.assets > 0 ? `<button type="button" class="ghost-btn" data-open-assets-app="${escapeHtml(entry.slug)}">在素材工坊查看 ${s.stats.assets} 件素材</button>` : ''}
+    <button type="button" class="ghost-btn open-gamespec" data-testid="open-gamespec">${t(`查看完整制作档案（${s.nodes.length} 节点）`, `Open full production record (${s.nodes.length} nodes)`)}</button>
+    ${entry.engine === '3d' || s.stats.assets > 0 ? `<button type="button" class="ghost-btn" data-open-assets-app="${escapeHtml(entry.slug)}">${t(`在素材工坊查看 ${s.stats.assets} 件素材`, `View ${s.stats.assets} assets in Asset Forge`)}</button>` : ''}
   </div>`;
 }
 
@@ -755,8 +1180,8 @@ function refreshValidation(): void {
   const box = inspector.querySelector<HTMLElement>('#validation');
   if (box) {
     const items = [
-      ...lastValidation.errors.map((e) => `<div class="v-item v-item--error">✕ ${escapeHtml(e.message)}</div>`),
-      ...lastValidation.warnings.map((e) => `<div class="v-item v-item--warn">! ${escapeHtml(e.message)}</div>`),
+      ...lastValidation.errors.map((e) => `<div class="v-item v-item--error">✕ ${escapeHtml(locText(e.message))}</div>`),
+      ...lastValidation.warnings.map((e) => `<div class="v-item v-item--warn">! ${escapeHtml(locText(e.message))}</div>`),
     ];
     box.hidden = items.length === 0;
     box.classList.toggle('has-errors', !lastValidation.ok);
@@ -889,13 +1314,13 @@ inspector.addEventListener('click', (ev) => {
 function tierLabel(tier: SizeTier): string {
   switch (tier) {
     case 'ok':
-      return '达标';
+      return t('达标', 'Within budget');
     case 'warn':
-      return '超软目标（仍可导出）';
+      return t('超软目标（仍可导出）', 'Over soft target (export allowed)');
     case 'fail':
-      return '超出硬上限';
+      return t('超出硬上限', 'Over hard limit');
     default:
-      return '无硬性上限';
+      return t('无硬性上限', 'No hard limit');
   }
 }
 
@@ -918,22 +1343,22 @@ function showExportStatus(result: ExportResult | null, error?: string): void {
   if (error) {
     box.hidden = false;
     box.className = 'export-status export-status--error';
-    box.innerHTML = `<strong>导出失败</strong><span>${escapeHtml(error)}</span>`;
+    box.innerHTML = `<strong>${t('导出失败', 'Export failed')}</strong><span>${escapeHtml(error)}</span>`;
     return;
   }
   if (!result) {
     box.hidden = false;
     box.className = 'export-status';
-    box.innerHTML = `<strong>正在导出…</strong><span>在本地浏览器内组装文件</span>`;
+    box.innerHTML = `<strong>${t('正在导出…', 'Exporting…')}</strong><span>${t('在本地浏览器内组装文件', 'Assembling files locally in your browser')}</span>`;
     return;
   }
   box.hidden = false;
   box.className = `export-status export-status--${result.tier}`;
-  const names = result.files.map((f) => f.filename).join('、');
-  box.innerHTML = /* html */ `<strong>已导出 ${escapeHtml(names)}</strong>
-<span>${fmtBytes(result.totalBytes)} · 档位：${tierLabel(result.tier)}</span>
-${result.budgetNote ? `<small>${escapeHtml(result.budgetNote)}</small>` : ''}
-${(result.notes ?? []).map((n) => `<small>${escapeHtml(n)}</small>`).join('')}`;
+  const names = result.files.map((f) => f.filename).join(isEn() ? ', ' : '、');
+  box.innerHTML = /* html */ `<strong>${t('已导出', 'Exported')} ${escapeHtml(names)}</strong>
+<span>${fmtBytes(result.totalBytes)} · ${t('档位：', 'Tier: ')}${escapeHtml(tierLabel(result.tier))}</span>
+${result.budgetNote ? `<small>${escapeHtml(locNote(result.budgetNote) || result.budgetNote)}</small>` : ''}
+${(result.notes ?? []).map((n) => `<small>${escapeHtml(locNote(n) || n)}</small>`).join('')}`;
 }
 
 async function runExport(form: ExportForm): Promise<void> {
@@ -942,7 +1367,7 @@ async function runExport(form: ExportForm): Promise<void> {
   if (!entry || !cfg || exporting) return;
   const adapter = adapters[entry.engine];
   if (!adapter.validateConfig(entry, cfg).ok) {
-    toast('配置有误，先修正校验提示再导出', 'error');
+    toast(t('配置有误，先修正校验提示再导出', 'Fix the validation issues before exporting.'), 'error');
     return;
   }
   exporting = form;
@@ -964,19 +1389,23 @@ async function runExport(form: ExportForm): Promise<void> {
     document.body.dataset.exportBytes = String(result.totalBytes);
     document.body.dataset.exportTier = result.tier;
     document.body.dataset.exportFile = result.files[0]?.filename ?? '';
+    const exportLabel = adapter.exportFormats(entry).find((f) => f.form === form)?.label ?? form;
+    const fileNameList = result.files.map((f) => f.filename).join(isEn() ? ', ' : '、');
     pushEvent({
       kind: 'export',
-      title: `导出${adapter.exportFormats(entry).find((f) => f.form === form)?.label ?? form} · ${entry.title}`,
-      detail: `${result.files.map((f) => f.filename).join('、')} · ${fmtBytes(result.totalBytes)} · ${tierLabel(result.tier)} · ${ms} ms`,
+      title: t(`导出${locText(exportLabel)} · ${locTitle(entry)}`, `Export ${translateText(exportLabel)} · ${locTitle(entry)}`),
+      detail: `${fileNameList} · ${fmtBytes(result.totalBytes)} · ${tierLabel(result.tier)} · ${ms} ms`,
       status: result.tier === 'fail' ? 'fail' : result.tier === 'warn' ? 'warn' : 'ok',
     });
-    toast(`已导出 ${result.files.map((f) => f.filename).join('、')}（${fmtBytes(result.totalBytes)}）`);
+    playUiSound('ok');
+    toast(t(`已导出 ${fileNameList}（${fmtBytes(result.totalBytes)}）`, `Exported ${fileNameList} (${fmtBytes(result.totalBytes)})`));
   } catch (err) {
     const message = errMsg(err);
     showExportStatus(null, message);
     document.body.dataset.exportState = 'error';
-    pushEvent({ kind: 'error', title: `导出失败 · ${entry.title}`, detail: message, status: 'fail' });
-    toast(`导出失败：${message}`, 'error');
+    playUiSound('error');
+    pushEvent({ kind: 'error', title: t(`导出失败 · ${locTitle(entry)}`, `Export failed · ${locTitle(entry)}`), detail: message, status: 'fail' });
+    toast(t(`导出失败：${message}`, `Export failed: ${message}`), 'error');
   } finally {
     exporting = null;
     exportBtns.forEach((b) => b.classList.remove('is-busy'));
@@ -990,77 +1419,112 @@ async function runExport(form: ExportForm): Promise<void> {
 function factsFor(entry: CatalogEntry): Array<[string, string]> {
   const em = entry.engineMeta ?? {};
   const eng = catalog.engines[entry.engine] ?? {};
-  const rows: Array<[string, string]> = [['引擎', `${entry.engine.toUpperCase()} ${String(eng.version ?? '')} · ${String(eng.packageName ?? '')}`]];
+  const en = isEn();
+  const rows: Array<[string, string]> = [
+    [t('引擎', 'Engine'), `${entry.engine.toUpperCase()} ${String(eng.version ?? '')} · ${String(eng.packageName ?? '')}`],
+  ];
   if (entry.engine === '2d') {
-    rows.push(['内核', `${String(em.kernelFamily ?? '—')} · ${String(em.badge ?? '')}`]);
-    rows.push(['运行时', entry.runtime ?? '—']);
-    rows.push(['官方示例', entry.example ?? '—']);
-    rows.push(['素材路线', String(eng.assetPolicy ? engineAssetPolicies['2d'] || '程序化原创' : '—')]);
+    rows.push([t('内核', 'Kernel'), `${String(em.kernelFamily ?? '—')} · ${en ? locBadge(entry) : String(em.badge ?? '')}`]);
+    rows.push([t('运行时', 'Runtime'), entry.runtime ?? '—']);
+    rows.push([t('官方示例', 'Official example'), entry.example ?? '—']);
+    rows.push([t('素材路线', 'Asset pipeline'), en ? 'Standalone Asset Forge library · 2D / 3D shared · CC BY 4.0 / CC0 1.0' : String(eng.assetPolicy ? engineAssetPolicies['2d'] || '程序化原创' : '—')]);
   } else if (entry.engine === '3d') {
-    rows.push(['内核', `${String(em.kernel ?? '—')} · ${String(em.cat ?? '')}${em.wave ? ` · ${String(em.wave)}` : ''} · ${String(em.form ?? '')}`]);
-    rows.push(['镜头 / 钩子', `${String(em.camera ?? '—')} · ${String(em.hook ?? '—')}`]);
-    rows.push(['调试钩子', String(em.debugHook ?? '—')]);
-    rows.push(['导出产物', `.studio-bundles/${entry.slug}（app.js + app.css + manifest） + apps/${entry.slug}/dist`]);
+    const form = en ? translateText(String(em.form ?? '')) : String(em.form ?? '');
+    rows.push([t('内核', 'Kernel'), `${String(em.kernel ?? '—')} · ${String(em.cat ?? '')}${em.wave ? ` · ${String(em.wave)}` : ''}${form ? ` · ${form}` : ''}`]);
+    rows.push([t('镜头 / 钩子', 'Camera / hook'), en ? String(em.camera ?? '—') : `${String(em.camera ?? '—')} · ${String(em.hook ?? '—')}`]);
+    rows.push([t('调试钩子', 'Debug hook'), String(em.debugHook ?? '—')]);
+    rows.push([t('导出产物', 'Artifacts'), `.studio-bundles/${entry.slug}（app.js + app.css + manifest） + apps/${entry.slug}/dist`]);
   } else {
     // 后续扩展产线：通用兜底，仅展示目录里已有的元数据，不假设引擎内部结构
     const extra = Object.entries(em).filter(([, v]) => typeof v === 'string' || typeof v === 'number').slice(0, 4);
     for (const [k, v] of extra) rows.push([k, String(v)]);
-    rows.push(['素材路线', engineAssetPolicies[entry.engine] || '—']);
+    rows.push([t('素材路线', 'Asset pipeline'), en ? 'See Asset Forge' : engineAssetPolicies[entry.engine] || '—']);
   }
-  rows.push(['许可', entry.license ? `代码 ${entry.license.code} · ${entry.license.assets}` : '代码 MIT · 程序化原创']);
+  rows.push([t('许可', 'License'), en ? 'Code MIT · assets CC BY 4.0 / CC0 1.0' : entry.license ? `代码 ${entry.license.code} · ${entry.license.assets}` : '代码 MIT · 程序化原创']);
   const spec = currentSpec();
   rows.push(
     spec
-      ? ['制作档案', `节点 ${spec.stats.nodes}（verified ${spec.stats.verified} / unverified ${spec.stats.unverified} / missing ${spec.stats.missing}）· 门禁 ${spec.stats.gatesPassed}/${spec.stats.gates} 通过 · 素材 ${spec.stats.assets} 件 · 未验证声明 ${spec.unverified.length} 条`]
-      : ['制作档案', '读取中…'],
+      ? [
+          t('制作档案', 'Production record'),
+          t(
+            `节点 ${spec.stats.nodes}（verified ${spec.stats.verified} / unverified ${spec.stats.unverified} / missing ${spec.stats.missing}）· 门禁 ${spec.stats.gatesPassed}/${spec.stats.gates} 通过 · 素材 ${spec.stats.assets} 件 · 未验证声明 ${spec.unverified.length} 条`,
+            `Nodes ${spec.stats.nodes} (verified ${spec.stats.verified} / unverified ${spec.stats.unverified} / missing ${spec.stats.missing}) · Gates passed ${spec.stats.gatesPassed}/${spec.stats.gates} · Assets ${spec.stats.assets} · Unverified statements ${spec.unverified.length}`,
+          ),
+        ]
+      : [t('制作档案', 'Production record'), t('读取中…', 'Loading…')],
   );
   return rows;
 }
 
+function gateNameFor(g: GameSpecGate): string {
+  if (!isEn()) return g.name;
+  const byKind: Record<string, string> = {
+    unit: 'Unit tests',
+    audit: 'Catalog sync',
+    example: 'Example file',
+    probe: 'Automated checks',
+    budget: 'Size budget',
+  };
+  return byKind[g.kind] ?? `Gate · ${g.id}`;
+}
+
+function gateDetailFor(g: GameSpecGate): string {
+  if (!isEn()) return g.detail;
+  const translated = locNote(g.detail);
+  if (translated) return translated;
+  return g.status === 'pass' ? 'Passed — archived details in the full record' : g.status === 'fail' ? 'Failed — archived details in the full record' : 'Not replayed — archived details in the full record';
+}
+
 function gateMiniHtml(g: GameSpecGate): string {
   const tone = g.status === 'pass' ? 'ok' : g.status === 'fail' ? 'bad' : 'gap';
-  return `<li class="gate-mini__item gate-mini__item--${tone}" data-gate-id="${escapeHtml(g.id)}"><i></i><b>${escapeHtml(g.name)}</b><span>${escapeHtml(g.detail)}</span></li>`;
+  return `<li class="gate-mini__item gate-mini__item--${tone}" data-gate-id="${escapeHtml(g.id)}"><i></i><b>${escapeHtml(gateNameFor(g))}</b><span>${escapeHtml(gateDetailFor(g))}</span></li>`;
 }
 
 function renderPipeline(): void {
   const entry = currentEntry();
   const spec = currentSpec();
   const hint = $<HTMLSpanElement>('#drawer-hint');
-  hint.textContent = `本次会话 ${events.length} 条 · ${entry ? entry.title : '未选择模板'} · ${
-    spec ? `GameSpec 节点 ${spec.stats.nodes} · 门禁 ${spec.stats.gatesPassed}/${spec.stats.gates} · 未验证 ${spec.unverified.length} 条` : '制作档案读取中…'
-  }`;
+  hint.textContent = t(
+    `本次会话 ${events.length} 条 · ${entry ? locTitle(entry) : '未选择模板'} · ${
+      spec ? `GameSpec 节点 ${spec.stats.nodes} · 门禁 ${spec.stats.gatesPassed}/${spec.stats.gates} · 未验证 ${spec.unverified.length} 条` : '制作档案读取中…'
+    }`,
+    `${events.length} events this session · ${entry ? locTitle(entry) : 'No template selected'} · ${
+      spec ? `GameSpec nodes ${spec.stats.nodes} · gates ${spec.stats.gatesPassed}/${spec.stats.gates} · unverified ${spec.unverified.length}` : 'Loading production record…'
+    }`,
+  );
   if (drawerBody.hidden) return;
   const eventsHtml =
     events.length === 0
-      ? '<li class="ev ev--empty">还没有事件：选模板、改配置、导出都会记录在这里。</li>'
+      ? `<li class="ev ev--empty">${t('还没有事件：选模板、改配置、导出都会记录在这里。', 'No events yet — selecting templates, changing options and exporting will be logged here.')}</li>`
       : events
-          .map(
-            (ev) => `<li class="ev ev--${ev.status}"><span class="ev-time">${fmtTime(ev.at)}</span><span class="ev-dot"></span><span class="ev-body"><strong>${escapeHtml(ev.title)}</strong>${ev.detail ? `<small>${escapeHtml(ev.detail)}</small>` : ''}</span></li>`,
-          )
+          .map((ev) => {
+            const detail = isEn() ? locNote(ev.detail) : ev.detail;
+            return `<li class="ev ev--${ev.status}"><span class="ev-time">${fmtTime(ev.at)}</span><span class="ev-dot"></span><span class="ev-body"><strong>${escapeHtml(ev.title)}</strong>${detail ? `<small>${escapeHtml(detail)}</small>` : ''}</span></li>`;
+          })
           .join('');
   const factsHtml = entry
     ? factsFor(entry)
         .map(([k, v]) => `<div class="fact"><dt>${escapeHtml(k)}</dt><dd>${escapeHtml(v)}</dd></div>`)
         .join('')
-    : '<div class="fact"><dt>提示</dt><dd>选择模板后显示该模板的目录事实（内核 / 运行时 / 许可 / 产物路径）与制作档案摘要。</dd></div>';
+    : `<div class="fact"><dt>${t('提示', 'Tip')}</dt><dd>${t('选择模板后显示该模板的目录事实（内核 / 运行时 / 许可 / 产物路径）与制作档案摘要。', 'Select a template to see its catalog facts (kernel / runtime / license / output paths) and production-record summary.')}</dd></div>`;
   const specHtml = !entry
     ? ''
     : spec
       ? /* html */ `<div class="drawer-spec" id="drawer-spec" data-testid="drawer-spec">
     <h4>制作档案 <small>GameSpec · ${escapeHtml(spec.id)}@${escapeHtml(spec.version)}</small></h4>
     <div class="spec-stats spec-stats--compact">
-      <span class="spec-stat spec-stat--ok"><b>${spec.stats.verified}</b>已验证</span>
-      <span class="spec-stat spec-stat--gap"><b>${spec.stats.unverified + spec.stats.missing}</b>未验证 / 缺失</span>
-      <span class="spec-stat"><b>${spec.stats.gatesPassed}/${spec.stats.gates}</b>门禁通过</span>
-      <span class="spec-stat"><b>${spec.stats.assets}</b>素材</span>
+      <span class="spec-stat spec-stat--ok"><b>${spec.stats.verified}</b>${t('已验证', 'verified')}</span>
+      <span class="spec-stat spec-stat--gap"><b>${spec.stats.unverified + spec.stats.missing}</b>${t('未验证 / 缺失', 'unverified / missing')}</span>
+      <span class="spec-stat"><b>${spec.stats.gatesPassed}/${spec.stats.gates}</b>${t('门禁通过', 'gates passed')}</span>
+      <span class="spec-stat"><b>${spec.stats.assets}</b>${t('素材', 'assets')}</span>
     </div>
     <ul class="gate-mini">${spec.gates.map(gateMiniHtml).join('')}</ul>
     <div class="spec-actions">
-      <button type="button" class="ghost-btn open-gamespec">查看完整制作档案</button>
-      ${spec.engine === '3d' || spec.stats.assets > 0 ? `<button type="button" class="ghost-btn" data-open-assets-app="${escapeHtml(spec.slug)}">在素材工坊查看 ${spec.stats.assets} 件素材</button>` : ''}
+      <button type="button" class="ghost-btn open-gamespec">${t('查看完整制作档案', 'Open full production record')}</button>
+      ${spec.engine === '3d' || spec.stats.assets > 0 ? `<button type="button" class="ghost-btn" data-open-assets-app="${escapeHtml(spec.slug)}">${t(`在素材工坊查看 ${spec.stats.assets} 件素材`, `View ${spec.stats.assets} assets in Asset Forge`)}</button>` : ''}
     </div>
   </div>`
-      : /* html */ `<div class="drawer-spec" id="drawer-spec" data-testid="drawer-spec"><h4>制作档案 <small>GameSpec</small></h4><p class="spec-hint">正在读取制作档案…</p></div>`;
+      : /* html */ `<div class="drawer-spec" id="drawer-spec" data-testid="drawer-spec"><h4>制作档案 <small>GameSpec</small></h4><p class="spec-hint">${t('正在读取制作档案…', 'Loading production record…')}</p></div>`;
   drawerBody.innerHTML = /* html */ `
 <div class="drawer-cols">
   <div class="drawer-col">
@@ -1109,6 +1573,24 @@ const SPEC_STATUS_LABEL: Record<string, string> = { verified: '已验证', unver
 const GATE_STATUS_LABEL: Record<string, string> = { pass: '通过', fail: '失败', unknown: '未回放', missing: '缺失' };
 const GATE_KIND_LABEL: Record<string, string> = { unit: '单测', probe: '探测', budget: '预算', e2e: '端到端', audit: '审计', example: '示例', manual: '人工' };
 
+const SPEC_STATUS_LABEL_EN: Record<string, string> = { verified: 'Verified', unverified: 'Unverified', missing: 'Missing' };
+const GATE_STATUS_LABEL_EN: Record<string, string> = { pass: 'Passed', fail: 'Failed', unknown: 'Not replayed', missing: 'Missing' };
+const GATE_KIND_LABEL_EN: Record<string, string> = { unit: 'Unit test', probe: 'Probe', budget: 'Budget', e2e: 'End-to-end', audit: 'Audit', example: 'Example', manual: 'Manual' };
+const SPEC_STAGE_LABEL_EN: Record<string, string> = {
+  brief: 'Brief',
+  spec: 'Spec',
+  kernel: 'Kernel',
+  model: 'Modeling',
+  texture: 'Texture / image',
+  audio: 'Audio',
+  video: 'Video',
+  assembly: 'Assembly',
+  adapt: 'Adapt',
+  export: 'Export',
+  gate: 'Gate',
+  doc: 'Docs',
+};
+
 async function loadPipeline(entry: CatalogEntry): Promise<void> {
   const seq = ++pipelineSeq;
   document.body.dataset.specState = 'loading';
@@ -1133,8 +1615,8 @@ function gateRowHtml(g: GameSpecGate): string {
   const pill = g.status === 'pass' ? 'ok' : g.status === 'fail' ? 'bad' : 'gap';
   return `<tr class="spec-gate spec-gate--${g.status}" data-gate-id="${escapeHtml(g.id)}" data-gate-status="${g.status}">
   <td><b>${escapeHtml(g.name)}</b><code>${escapeHtml(g.id)}</code></td>
-  <td>${escapeHtml(GATE_KIND_LABEL[g.kind] ?? g.kind)}</td>
-  <td><span class="status-pill status-pill--${pill}">${GATE_STATUS_LABEL[g.status] ?? g.status}</span></td>
+  <td>${escapeHtml((isEn() ? GATE_KIND_LABEL_EN : GATE_KIND_LABEL)[g.kind] ?? g.kind)}</td>
+  <td><span class="status-pill status-pill--${pill}">${escapeHtml((isEn() ? GATE_STATUS_LABEL_EN : GATE_STATUS_LABEL)[g.status] ?? g.status)}</span></td>
   <td class="spec-gate-detail">${escapeHtml(g.detail)}</td>
   <td><code class="spec-ev">${escapeHtml(g.evidence)}</code>${g.date ? `<small>${escapeHtml(g.date)}</small>` : ''}</td>
 </tr>`;
@@ -1142,20 +1624,20 @@ function gateRowHtml(g: GameSpecGate): string {
 
 function nodeCardHtml(n: GameSpecNode): string {
   const meta: string[] = [];
-  if (n.tool) meta.push(`工具 ${n.tool}`);
-  if (n.model) meta.push(`模型 ${n.model}`);
+  if (n.tool) meta.push(t(`工具 ${n.tool}`, `Tool ${n.tool}`));
+  if (n.model) meta.push(t(`模型 ${n.model}`, `Model ${n.model}`));
   if (n.seed !== null && n.seed !== undefined) meta.push(`seed ${n.seed}`);
-  if (n.durationMs !== null) meta.push(`耗时 ${n.durationMs.toLocaleString('en-US')} ms`);
-  if (n.license) meta.push(`许可 ${n.license}`);
-  const prompt = n.prompt ? `<details class="spec-details spec-prompt"><summary>提示词 / 描述（${Array.from(n.prompt).length} 字）</summary><pre>${escapeHtml(n.prompt)}</pre></details>` : '';
+  if (n.durationMs !== null) meta.push(t(`耗时 ${n.durationMs.toLocaleString('en-US')} ms`, `Duration ${n.durationMs.toLocaleString('en-US')} ms`));
+  if (n.license) meta.push(t(`许可 ${n.license}`, `License ${n.license}`));
+  const prompt = n.prompt ? `<details class="spec-details spec-prompt"><summary>${t(`提示词 / 描述（${Array.from(n.prompt).length} 字）`, `Prompt / description (${Array.from(n.prompt).length} chars)`)}</summary><pre>${escapeHtml(n.prompt)}</pre></details>` : '';
   const outputs = n.outputs.length
-    ? `<details class="spec-details"><summary>产物 ${n.outputs.length} 件</summary><ul class="spec-outs">${n.outputs
+    ? `<details class="spec-details"><summary>${t(`产物 ${n.outputs.length} 件`, `Outputs (${n.outputs.length})`)}</summary><ul class="spec-outs">${n.outputs
         .map((o) => `<li><code>${escapeHtml(o.path)}</code><small>${fmtBytes(o.bytes)}${o.sha256 ? ` · sha256 ${o.sha256.slice(0, 12)}…` : ''}${o.note ? ` · ${escapeHtml(o.note)}` : ''}</small></li>`)
         .join('')}</ul></details>`
     : '';
-  const evidence = n.evidence.length ? `<div class="spec-node-ev">证据：${n.evidence.map((e) => `<code>${escapeHtml(e)}</code>`).join(' ')}</div>` : '';
+  const evidence = n.evidence.length ? `<div class="spec-node-ev">${t('证据：', 'Evidence: ')}${n.evidence.map((e) => `<code>${escapeHtml(e)}</code>`).join(' ')}</div>` : '';
   return `<article class="spec-node spec-node--${n.status}" data-node-id="${escapeHtml(n.id)}" data-stage="${n.stage}" data-status="${n.status}">
-  <header class="spec-node-head"><span class="spec-node-title">${escapeHtml(n.title)}</span><span class="status-pill status-pill--${n.status === 'verified' ? 'ok' : 'gap'}">${SPEC_STATUS_LABEL[n.status] ?? n.status}</span></header>
+  <header class="spec-node-head"><span class="spec-node-title">${escapeHtml(n.title)}</span><span class="status-pill status-pill--${n.status === 'verified' ? 'ok' : 'gap'}">${escapeHtml((isEn() ? SPEC_STATUS_LABEL_EN : SPEC_STATUS_LABEL)[n.status] ?? n.status)}</span></header>
   <div class="spec-node-meta">${meta.map((m) => `<span>${escapeHtml(m)}</span>`).join('')}</div>
   ${n.note ? `<p class="spec-node-note">${escapeHtml(n.note)}</p>` : ''}
   ${prompt}${outputs}${evidence}
@@ -1169,58 +1651,68 @@ function renderSpecModal(): void {
     return;
   }
   const stats = spec.stats;
+  const en = isEn();
+  const entry = currentEntry();
+  const specTitle = en ? spec.titleEn || locTitle(entry ?? entries[0]!) : spec.title;
+  const specSummary = en && entry?.id === spec.id ? locSummary(entry) : spec.summary;
+  const locale = en ? 'en-US' : 'zh-CN';
   specHead.innerHTML = /* html */ `
 <div class="spec-head-main">
   <div>
-    <h2>制作档案 · ${escapeHtml(spec.title)} <span class="engine-pill engine-pill--${spec.engine}">${spec.engine.toUpperCase()}</span></h2>
-    <code class="insp-id">${escapeHtml(spec.id)} · v${escapeHtml(spec.version)} · 引擎 ${escapeHtml(spec.engineVersion)} · ${escapeHtml(new Date(spec.generatedAt).toLocaleString('zh-CN', { hour12: false }))} 生成</code>
+    <h2>${t('制作档案', 'Production Record')} · ${escapeHtml(specTitle)} <span class="engine-pill engine-pill--${spec.engine}">${spec.engine.toUpperCase()}</span></h2>
+    <code class="insp-id">${escapeHtml(spec.id)} · v${escapeHtml(spec.version)} · ${t('引擎', 'Engine')} ${escapeHtml(spec.engineVersion)} · ${t(`${escapeHtml(new Date(spec.generatedAt).toLocaleString(locale, { hour12: false }))} 生成`, `Generated ${escapeHtml(new Date(spec.generatedAt).toLocaleString(locale, { hour12: false }))}`)}</code>
   </div>
   <div class="spec-stats" data-testid="spec-modal-stats">
-    <span class="spec-stat spec-stat--ok"><b>${stats.verified}</b>已验证节点</span>
-    <span class="spec-stat spec-stat--gap"><b>${stats.unverified}</b>未验证节点</span>
-    <span class="spec-stat spec-stat--gap"><b>${stats.missing}</b>缺失节点</span>
-    <span class="spec-stat"><b>${stats.gatesPassed}/${stats.gates}</b>门禁通过${stats.gatesFailed ? ` · 失败 ${stats.gatesFailed}` : ''}</span>
-    <span class="spec-stat"><b>${stats.assets}</b>素材${stats.assets ? ` · ${fmtBytes(stats.assetsBytes)}` : ''}</span>
+    <span class="spec-stat spec-stat--ok"><b>${stats.verified}</b>${t('已验证节点', 'verified nodes')}</span>
+    <span class="spec-stat spec-stat--gap"><b>${stats.unverified}</b>${t('未验证节点', 'unverified nodes')}</span>
+    <span class="spec-stat spec-stat--gap"><b>${stats.missing}</b>${t('缺失节点', 'missing nodes')}</span>
+    <span class="spec-stat"><b>${stats.gatesPassed}/${stats.gates}</b>${t('门禁通过', 'gates passed')}${stats.gatesFailed ? t(` · 失败 ${stats.gatesFailed}`, ` · failed ${stats.gatesFailed}`) : ''}</span>
+    <span class="spec-stat"><b>${stats.assets}</b>${t('素材', 'assets')}${stats.assets ? ` · ${fmtBytes(stats.assetsBytes)}` : ''}</span>
   </div>
-  <button type="button" class="ghost-btn" id="spec-close">✕ 关闭</button>
+  <button type="button" class="ghost-btn" id="spec-close">${t('✕ 关闭', '✕ Close')}</button>
 </div>`;
   const byStage = SPEC_STAGE_ORDER.map((stage) => ({ stage, nodes: spec.nodes.filter((n) => n.stage === stage) })).filter((g) => g.nodes.length);
   const modelsHtml = spec.licenseSummary.models.length
-    ? `<div class="spec-models"><h4>上游模型（零附加条件准入）</h4><ul>${spec.licenseSummary.models
+    ? `<div class="spec-models"><h4>${t('上游模型（零附加条件准入）', 'Upstream models (zero-conditions admission)')}</h4><ul>${spec.licenseSummary.models
         .map(
           (m) =>
-            `<li><b>${escapeHtml(m.name)}</b> <code>${escapeHtml(m.token)}</code> · ${escapeHtml(m.license)} · <span class="status-pill status-pill--${m.decision === 'approved' ? 'ok' : 'gap'}">${m.decision === 'approved' ? '已批准' : escapeHtml(m.decision)}</span>${m.commercialUse ? ` · 商用 ${escapeHtml(m.commercialUse)}` : ''}${m.outputTerms ? ` · 输出 ${escapeHtml(m.outputTerms)}` : ''}</li>`,
+            `<li><b>${escapeHtml(m.name)}</b> <code>${escapeHtml(m.token)}</code> · ${escapeHtml(m.license)} · <span class="status-pill status-pill--${m.decision === 'approved' ? 'ok' : 'gap'}">${m.decision === 'approved' ? t('已批准', 'Approved') : escapeHtml(m.decision)}</span>${m.commercialUse ? ` · ${t('商用', 'Commercial')} ${escapeHtml(m.commercialUse)}` : ''}${m.outputTerms ? ` · ${t('输出', 'Output')} ${escapeHtml(m.outputTerms)}` : ''}</li>`,
         )
         .join('')}</ul></div>`
     : '';
+  const licenseAssets = en ? LICENSE_EN[spec.engine]?.assets ?? spec.licenseSummary.assets : spec.licenseSummary.assets;
+  const outbound = en
+    ? 'Code MIT; assets CC BY 4.0 or CC0 1.0 as marked per asset in Asset Forge. Keep bundled attribution and license files with any redistribution.'
+    : spec.licenseSummary.outbound;
   specBody.innerHTML = /* html */ `
+${en ? `<p class="spec-lang-note">This page shows the production record of this template. Section labels and summary are in English; archived gate findings, node notes, source notes and unverified statements are kept in their original language.</p>` : ''}
 <section class="spec-section">
-  <h3>摘要与许可</h3>
-  <p class="spec-summary">${escapeHtml(spec.summary)}</p>
+  <h3>${t('摘要与许可', 'Summary & license')}</h3>
+  <p class="spec-summary">${escapeHtml(specSummary)}</p>
   <dl class="facts spec-license-facts">
-    <div class="fact"><dt>代码许可</dt><dd>${escapeHtml(spec.licenseSummary.code)}</dd></div>
-    <div class="fact"><dt>素材许可</dt><dd>${escapeHtml(spec.licenseSummary.assets)}</dd></div>
-    <div class="fact"><dt>对外口径</dt><dd>${escapeHtml(spec.licenseSummary.outbound)}</dd></div>
+    <div class="fact"><dt>${t('代码许可', 'Code license')}</dt><dd>${escapeHtml(spec.licenseSummary.code)}</dd></div>
+    <div class="fact"><dt>${t('素材许可', 'Asset license')}</dt><dd>${escapeHtml(licenseAssets)}</dd></div>
+    <div class="fact"><dt>${t('对外口径', 'Public-use terms')}</dt><dd>${escapeHtml(outbound)}</dd></div>
   </dl>
   ${modelsHtml}
 </section>
 <section class="spec-section spec-unverified">
-  <h3>未验证边界 / 如实声明 <small>${spec.unverified.length} 条</small></h3>
+  <h3>${t('未验证边界 / 如实声明', 'Unverified boundaries / disclosures')} <small>${t(`${spec.unverified.length} 条`, `${spec.unverified.length} items`)}</small></h3>
   <ul>${spec.unverified.map((u) => `<li>${escapeHtml(u)}</li>`).join('')}</ul>
 </section>
 <section class="spec-section">
-  <h3>门禁（gates） <small>${spec.gates.length} 项 · 通过 ${stats.gatesPassed} · 失败 ${stats.gatesFailed} · 未回放 ${spec.gates.filter((g) => g.status === 'unknown').length}</small></h3>
+  <h3>${t('门禁（gates）', 'Gates')} <small>${t(`${spec.gates.length} 项 · 通过 ${stats.gatesPassed} · 失败 ${stats.gatesFailed} · 未回放 ${spec.gates.filter((g) => g.status === 'unknown').length}`, `${spec.gates.length} gates · ${stats.gatesPassed} passed · ${stats.gatesFailed} failed · ${spec.gates.filter((g) => g.status === 'unknown').length} not replayed`)}</small></h3>
   <div class="spec-table-wrap"><table class="spec-table">
-    <thead><tr><th>门禁</th><th>类型</th><th>状态</th><th>结果说明</th><th>证据 / 日期</th></tr></thead>
+    <thead><tr><th>${t('门禁', 'Gate')}</th><th>${t('类型', 'Type')}</th><th>${t('状态', 'Status')}</th><th>${t('结果说明', 'Findings')}</th><th>${t('证据 / 日期', 'Evidence / date')}</th></tr></thead>
     <tbody>${spec.gates.map(gateRowHtml).join('')}</tbody>
   </table></div>
 </section>
 <section class="spec-section">
-  <h3>制作节点（nodes） <small>${spec.nodes.length} 个 · 按阶段排序</small></h3>
-  ${byStage.map((g) => `<div class="spec-stage"><h4>${escapeHtml(SPEC_STAGE_LABEL[g.stage] ?? g.stage)} <small>${escapeHtml(g.stage)} · ${g.nodes.length} 个</small></h4><div class="spec-stage-grid">${g.nodes.map(nodeCardHtml).join('')}</div></div>`).join('')}
+  <h3>${t('制作节点（nodes）', 'Production nodes')} <small>${t(`${spec.nodes.length} 个 · 按阶段排序`, `${spec.nodes.length} nodes · ordered by stage`)}</small></h3>
+  ${byStage.map((g) => `<div class="spec-stage"><h4>${escapeHtml((en ? SPEC_STAGE_LABEL_EN : SPEC_STAGE_LABEL)[g.stage] ?? g.stage)} <small>${escapeHtml(g.stage)} · ${t(`${g.nodes.length} 个`, `${g.nodes.length} nodes`)}</small></h4><div class="spec-stage-grid">${g.nodes.map(nodeCardHtml).join('')}</div></div>`).join('')}
 </section>
 <section class="spec-section">
-  <h3>数据来源 <small>${spec.sources.length} 个事实源</small></h3>
+  <h3>${t('数据来源', 'Data sources')} <small>${t(`${spec.sources.length} 个事实源`, `${spec.sources.length} sources`)}</small></h3>
   <ul class="spec-sources">${spec.sources.map((s) => `<li><span class="spec-src-role">${escapeHtml(s.role)}</span><code>${escapeHtml(s.path)}</code>${s.note ? `<small>${escapeHtml(s.note)}</small>` : ''}</li>`).join('')}</ul>
 </section>`;
 }
@@ -1249,7 +1741,9 @@ specModal.addEventListener('click', (ev) => {
   if (t.id === 'spec-close' || t === specModal) closeSpecModal();
 });
 window.addEventListener('keydown', (ev) => {
-  if (ev.key === 'Escape' && !specModal.hidden) closeSpecModal();
+  if (ev.key !== 'Escape') return;
+  if (!legalModal.hidden) closeLegalModal();
+  else if (!specModal.hidden) closeSpecModal();
 });
 
 // ---------------------------------------------------------------------------
@@ -1261,6 +1755,17 @@ function selectEntry(id: string, opts: { silent?: boolean } = {}): void {
   const adapter = adapters[entry.engine];
   state.selectedId = id;
   state.config = adapter.getDefaultConfig(entry);
+  if (state.config) state.config.lang = isEn() ? 'en' : 'zh';
+  if (isEn() && state.config) {
+    if (entry.engine === '2d') {
+      state.config.name = entry.titleEn || entry.title;
+      state.config.tagline = entry.taglineEn || entry.tagline;
+      state.config.description = entry.summaryEn || state.config.description;
+    } else if (entry.engine === '3d') {
+      state.config.name = String(entry.engineMeta?.sheetNameEn || entry.titleEn || entry.title);
+      if (/[\u3400-\u9fff]/.test(state.config.tagline)) state.config.tagline = 'Neon Dusk · High-Speed Chase';
+    }
+  }
   if (entry.engine === '2d') document.body.dataset.activeAssetMode = state.config.assetMode ?? 'standard';
   else delete document.body.dataset.activeAssetMode;
   state.pipeline = null;
@@ -1288,8 +1793,8 @@ function selectEntry(id: string, opts: { silent?: boolean } = {}): void {
   void loadPipeline(entry);
   pushEvent({
     kind: 'select',
-    title: `选择模板 · ${entry.title}`,
-    detail: `${entry.id} · ${adapter.label} · 默认配置已载入`,
+    title: t(`选择模板 · ${locTitle(entry)}`, `Select template · ${locTitle(entry)}`),
+    detail: `${entry.id} · ${locText(adapter.label)} · ${t('默认配置已载入', 'default configuration loaded')}`,
     status: 'ok',
   });
   if (!opts.silent) document.body.dataset.selectedId = id;
@@ -1301,6 +1806,74 @@ function selectEntry(id: string, opts: { silent?: boolean } = {}): void {
 // ---------------------------------------------------------------------------
 const AF_PAGE = 36;
 const AF_ORIGIN_LABEL: Record<string, string> = { ai: 'AI 生成', blender: 'Blender 原创建模', procedural: '程序化原创' };
+const AF_KIND_FILTER_EN: Record<string, string> = { image: 'Images', model: '3D models', audio: 'Music & SFX', video: 'Cutscene videos' };
+const AF_KIND_EN: Record<string, string> = { image: 'Image', model: '3D model', audio: 'Audio', video: 'Video' };
+const AF_TYPE_EN: Record<string, string> = { texture: 'Texture', icon: 'Icon', splash: 'Splash', model: '3D model', sfx: 'SFX', bgm: 'Background music', video: 'Cutscene video', keyart: '2D key art' };
+const AF_TYPE_PLURAL_EN: Record<string, string> = { texture: 'Textures', icon: 'Icons', splash: 'Splash screens', model: '3D models', sfx: 'SFX', bgm: 'Background music', video: 'Cutscene videos', keyart: '2D key art' };
+const AF_ORIGIN_EN: Record<string, string> = {
+  '程序化原创合成': 'Procedural original synthesis',
+  'AI 生成 · ACE-Step 1.5 XL Turbo': 'AI generated · ACE-Step 1.5 XL Turbo',
+  'AI 生成 · Wan2.2 I2V-A14B': 'AI generated · Wan2.2 I2V-A14B',
+  'AI 生成 · Z-Image-Turbo': 'AI generated · Z-Image-Turbo',
+  'Blender 原创建模': 'Original Blender modeling',
+};
+const AF_SLOT_TITLE_EN: Record<string, string> = { intro: 'Intro video', 'intro-master': 'Intro master (1280×592)', outro: 'Outro video', transition: 'Opening transition' };
+
+function afAppTitle(slug: string, fallback: string): string {
+  if (!isEn()) return fallback;
+  const entry = entryBySlug.get(slug) ?? entryById.get(slug);
+  if (entry) return locTitle(entry);
+  const app = afState.catalog?.apps[slug];
+  return app ? locText(app.title) : fallback;
+}
+function afAssetTitle(a: AssetRecord): string {
+  if (!isEn()) return a.title;
+  if (a.type === 'video') return `${afAppTitle(a.app, a.appTitle)} · ${AF_SLOT_TITLE_EN[a.sourceId] ?? 'Cutscene video'}`;
+  return a.title;
+}
+function afKindLabel(a: AssetRecord): string {
+  return isEn() ? AF_KIND_EN[a.kind] ?? a.kind : a.kindLabel;
+}
+function afTypeLabel(a: AssetRecord): string {
+  return isEn() ? AF_TYPE_EN[a.type] ?? a.type : a.typeLabel;
+}
+function afOriginLabel(a: AssetRecord): string {
+  return isEn() ? AF_ORIGIN_EN[a.originLabel] ?? locText(a.originLabel) : a.originLabel;
+}
+/** 英文模式下的素材英文摘要（原始中文生产备注保留在 assetforge/catalog.json 档案中）。 */
+function afEnglishNote(a: AssetRecord): string {
+  const parts: string[] = [];
+  if (a.type === 'video') {
+    const slot = AF_SLOT_TITLE_EN[a.sourceId] ?? 'Cutscene video';
+    parts.push(`${slot} · ${a.engine === '3d' ? '3D' : '2D'} template ${afAppTitle(a.app, a.appTitle)}`);
+    parts.push(a.sourceId === 'intro-master' ? '1280×592 H.264 MP4 · 16 fps · no audio track' : '832×384 H.264 MP4 · 16 fps · no audio track');
+    if (a.aiModels.length) parts.push(`AI video model: ${a.aiModels.map((m) => `${m.name} (${m.license})`).join(', ')}`);
+  } else if (a.origin === 'ai') {
+    parts.push(`${AF_TYPE_EN[a.type] ?? a.type} · generated locally with ${a.tool}`);
+    if (a.aiModels.length) parts.push(`models: ${a.aiModels.map((m) => `${m.name} (${m.license})`).join(', ')}`);
+  } else if (a.origin === 'blender') {
+    parts.push(`${AF_TYPE_EN[a.type] ?? a.type} · original Blender model created with ${a.tool}`);
+    if (a.file.endsWith('.glb')) parts.push('glTF binary (.glb)');
+  } else {
+    parts.push(`${AF_TYPE_EN[a.type] ?? a.type} · procedural original synthesis (${a.tool})`);
+  }
+  parts.push(isEn() ? `Source: ${a.engine.toUpperCase()} template ${afAppTitle(a.app, a.appTitle)} · ${fmtBytes(a.bytes)}` : `来源模板 ${afAppTitle(a.app, a.appTitle)} · ${fmtBytes(a.bytes)}`);
+  return parts.join(' · ');
+}
+/** 英文署名：按结构化字段生成标准 CC BY 4.0 / CC0 1.0 文本，保证可直接对外使用。 */
+function afAttributionText(a: AssetRecord): string {
+  if (!isEn()) return a.attribution;
+  const lic = a.license === 'CC-BY-4.0'
+    ? 'CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)'
+    : 'CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)';
+  const origin = a.origin === 'ai'
+    ? `AI-generated with ${a.tool}${a.aiModels.length ? ` · upstream models: ${a.aiModels.map((m) => `${m.name} (${m.license})`).join(' + ')}` : ''}`
+    : a.origin === 'blender'
+      ? 'Original Blender model (no external generative model)'
+      : 'Pure procedural original synthesis (no external model)';
+  const head = a.license === 'CC-BY-4.0' ? `“${afAssetTitle(a)}” © SpecForge Contributors` : `“${afAssetTitle(a)}” dedicated to the public domain by SpecForge Contributors`;
+  return `${head} · ${lic} · Source: SpecForge Asset Forge (${a.id}) · Unmodified · ${origin}`;
+}
 
 const afState = {
   catalog: null as AssetCatalog | null,
@@ -1382,10 +1955,13 @@ function renderAfPolicy(): void {
     return;
   }
   afPolicy.innerHTML = /* html */ `<div class="af-policy-card">
-    <h4>素材独立成库</h4>
-    <p>不挂在某个模板下：2D / 3D 共用、可单独下载。AI 生成与原创建模 <b>CC BY 4.0</b>（署名 SpecForge Contributors、注明是否改动）；程序化原创 <b>CC0 1.0</b>。</p>
-    <p class="spec-hint">上游 ${cat.upstreamModels.length} 个模型全部零附加条件（无营收门槛 / 欧美可用 / 无输出限制）；已排除 ${cat.policy.excludedModels.length} 个模型：${cat.policy.excludedModels.map((m) => escapeHtml(m.name)).join('、')}。</p>
-    <a class="ghost-btn af-attrib-all" href="${assetforgeAttributionUrl()}" download="SpecForge-ATTRIBUTION.md">↓ 全库署名清单 ATTRIBUTION.md</a>
+    <h4>${t('素材独立成库', 'Standalone asset library')}</h4>
+    <p>${t('不挂在某个模板下：2D / 3D 共用、可单独下载。AI 生成与原创建模 <b>CC BY 4.0</b>（署名 SpecForge Contributors、注明是否改动）；程序化原创 <b>CC0 1.0</b>。', 'Not tied to a single template: shared across 2D / 3D and downloadable on its own. AI-generated and original modeled assets are <b>CC BY 4.0</b> (credit SpecForge Contributors and indicate changes); procedural originals are <b>CC0 1.0</b>.')}</p>
+    <p class="spec-hint">${t(
+      `上游 ${cat.upstreamModels.length} 个模型全部零附加条件（无营收门槛 / 欧美可用 / 无输出限制）；已排除 ${cat.policy.excludedModels.length} 个模型：${cat.policy.excludedModels.map((m) => escapeHtml(m.name)).join('、')}。`,
+      `${cat.upstreamModels.length} upstream models, all zero-conditions (no revenue threshold / available in US & EU / no output restrictions); ${cat.policy.excludedModels.length} models excluded: ${cat.policy.excludedModels.map((m) => escapeHtml(m.name)).join(', ')}.`,
+    )}</p>
+    <a class="ghost-btn af-attrib-all" href="${assetforgeAttributionUrl()}" download="SpecForge-ATTRIBUTION.md">${t('↓ 全库署名清单 ATTRIBUTION.md', '↓ Full attribution list ATTRIBUTION.md')}</a>
   </div>`;
 }
 
@@ -1396,41 +1972,52 @@ function renderAfFilters(): void {
     return;
   }
   const c = cat.counts;
+  const en = isEn();
+  const kindLabel = (id: string, fallback: string): string => (en ? AF_KIND_FILTER_EN[id] ?? fallback : fallback);
+  const typeLabel = (id: string, fallback: string): string => (en ? AF_TYPE_PLURAL_EN[id] ?? fallback : fallback);
+  const licLabel = (id: string, fallback: string): string => (en ? (id === 'CC-BY-4.0' ? 'CC BY 4.0 · attribution required' : 'CC0 1.0 · no attribution required') : fallback);
+  const originLabel = (id: string): string => (en ? (id === 'ai' ? 'AI generated' : id === 'blender' ? 'Original Blender model' : 'Procedural original') : AF_ORIGIN_LABEL[id]!);
   const groups: string[] = [];
-  groups.push(`<div class="af-filter-group"><h4>类别</h4><div class="af-chips">${afChip('kind', 'all', '全部', c.published)}${cat.kinds.map((k) => afChip('kind', k.id, k.label, c.byKind[k.id] ?? 0)).join('')}</div></div>`);
+  groups.push(`<div class="af-filter-group"><h4>${t('类别', 'Category')}</h4><div class="af-chips">${afChip('kind', 'all', t('全部', 'All'), c.published)}${cat.kinds.map((k) => afChip('kind', k.id, kindLabel(k.id, k.label), c.byKind[k.id] ?? 0)).join('')}</div></div>`);
   groups.push(
-    `<div class="af-filter-group"><h4>类型</h4><div class="af-chips">${afChip('type', 'all', '全部类型', c.published)}${cat.types
-      .filter((t) => (c.byType[t.id] ?? 0) > 0)
-      .map((t) => afChip('type', t.id, t.label, c.byType[t.id] ?? 0))
+    `<div class="af-filter-group"><h4>${t('类型', 'Type')}</h4><div class="af-chips">${afChip('type', 'all', t('全部类型', 'All types'), c.published)}${cat.types
+      .filter((tt) => (c.byType[tt.id] ?? 0) > 0)
+      .map((tt) => afChip('type', tt.id, typeLabel(tt.id, tt.label), c.byType[tt.id] ?? 0))
       .join('')}</div></div>`,
   );
   const videoAssets = cat.assets.filter((a) => a.type === 'video');
   if (videoAssets.length > 0) {
     const slotCount = (id: string): number => videoAssets.filter((a) => a.sourceId === id).length;
-    groups.push(`<div class="af-filter-group"><h4>过场视频槽位</h4><div class="af-chips">${afChip('videoSlot', 'all', '全部视频', videoAssets.length)}${AF_VIDEO_SLOTS.filter((sl) => slotCount(sl.id) > 0).map((sl) => afChip('videoSlot', sl.id, sl.label, slotCount(sl.id))).join('')}</div></div>`);
+    groups.push(`<div class="af-filter-group"><h4>${t('过场视频槽位', 'Cutscene video slots')}</h4><div class="af-chips">${afChip('videoSlot', 'all', t('全部视频', 'All videos'), videoAssets.length)}${AF_VIDEO_SLOTS.filter((sl) => slotCount(sl.id) > 0).map((sl) => afChip('videoSlot', sl.id, en ? translateText(sl.label) : sl.label, slotCount(sl.id))).join('')}</div></div>`);
   }
-  groups.push(`<div class="af-filter-group"><h4>对外许可</h4><div class="af-chips">${afChip('license', 'all', '全部', c.published)}${Object.values(cat.licenses).map((l) => afChip('license', l.id, l.label, c.byLicense[l.id] ?? 0)).join('')}</div></div>`);
+  groups.push(`<div class="af-filter-group"><h4>${t('对外许可', 'Public license')}</h4><div class="af-chips">${afChip('license', 'all', t('全部', 'All'), c.published)}${Object.values(cat.licenses).map((l) => afChip('license', l.id, licLabel(l.id, l.label), c.byLicense[l.id] ?? 0)).join('')}</div></div>`);
   groups.push(
-    `<div class="af-filter-group"><h4>来源</h4><div class="af-chips">${afChip('origin', 'all', '全部', c.published)}${['ai', 'blender', 'procedural'].map((o) => afChip('origin', o, AF_ORIGIN_LABEL[o]!, c.byOrigin[o] ?? 0)).join('')}</div></div>`,
+    `<div class="af-filter-group"><h4>${t('来源', 'Origin')}</h4><div class="af-chips">${afChip('origin', 'all', t('全部', 'All'), c.published)}${['ai', 'blender', 'procedural'].map((o) => afChip('origin', o, originLabel(o), c.byOrigin[o] ?? 0)).join('')}</div></div>`,
   );
   const afAppCount = (slug: string): number => {
     const sel = entryBySlug.get(slug);
     return Object.values(cat.assets).filter((a) => a.app === slug || (sel && a.usedBy.includes(sel.id))).length;
   };
-  const appOpts = [`<option value="all">全部模板（${Object.keys(cat.apps).length} 个）</option>`, ...Object.values(cat.apps).map((ap) => `<option value="${escapeHtml(ap.slug)}"${afState.app === ap.slug ? ' selected' : ''}>${escapeHtml(ap.title)}（${afAppCount(ap.slug)}）</option>`)].join('');
-  groups.push(`<div class="af-filter-group"><h4>来源模板</h4><select id="af-app-select" class="af-select" aria-label="按来源模板筛选">${appOpts}</select></div>`);
+  const appOpts = [
+    `<option value="all">${t(`全部模板（${Object.keys(cat.apps).length} 个）`, `All templates (${Object.keys(cat.apps).length})`)}</option>`,
+    ...Object.values(cat.apps).map((ap) => `<option value="${escapeHtml(ap.slug)}"${afState.app === ap.slug ? ' selected' : ''}>${escapeHtml(afAppTitle(ap.slug, ap.title))} (${afAppCount(ap.slug)})</option>`),
+  ].join('');
+  groups.push(`<div class="af-filter-group"><h4>${t('来源模板', 'Source template')}</h4><select id="af-app-select" class="af-select" aria-label="${t('按来源模板筛选', 'Filter by source template')}">${appOpts}</select></div>`);
   afFilters.innerHTML = groups.join('');
   renderAfPolicy();
 }
 
 function renderAfHead(): void {
   const cat = afState.catalog;
+  const countPart = cat
+    ? t(`${cat.counts.published.toLocaleString('en-US')} 件 / ${fmtBytes(cat.counts.bytes)}`, `${cat.counts.published.toLocaleString('en-US')} assets / ${fmtBytes(cat.counts.bytes)}`)
+    : t('读取目录中…', 'Loading catalog…');
   afHead.innerHTML = /* html */ `<div class="stage-titles">
-  <h1>素材工坊<span class="stage-cat">Asset Forge</span></h1>
-  <p class="stage-tagline">独立素材库 · 2D / 3D 共用 · 可单独下载 · ${cat ? `${cat.counts.published.toLocaleString('en-US')} 件 / ${fmtBytes(cat.counts.bytes)}` : '读取目录中…'}</p>
+  <h1>${t('素材工坊', 'Asset Forge')}<span class="stage-cat">Asset Forge</span></h1>
+  <p class="stage-tagline">${t(`独立素材库 · 2D / 3D 共用 · 可单独下载 · ${countPart}`, `Standalone asset library · shared by 2D / 3D · individual downloads · ${countPart}`)}</p>
 </div>${
     cat
-      ? `<div class="stage-extra" title="对外许可口径">CC BY 4.0 ${cat.counts.byLicense['CC-BY-4.0'] ?? 0} 件 · CC0 1.0 ${cat.counts.byLicense['CC0-1.0'] ?? 0} 件</div>`
+      ? `<div class="stage-extra" title="${t('对外许可口径', 'Public license terms')}">${t(`CC BY 4.0 ${cat.counts.byLicense['CC-BY-4.0'] ?? 0} 件 · CC0 1.0 ${cat.counts.byLicense['CC0-1.0'] ?? 0} 件`, `CC BY 4.0: ${cat.counts.byLicense['CC-BY-4.0'] ?? 0} · CC0 1.0: ${cat.counts.byLicense['CC0-1.0'] ?? 0}`)}</div>`
       : ''
   }`;
 }
@@ -1444,11 +2031,13 @@ function afThumbHtml(a: AssetRecord): string {
 
 function afCardHtml(a: AssetRecord): string {
   const active = a.id === afState.selectedId;
-  return `<button type="button" class="af-card${active ? ' is-active' : ''}" data-asset-id="${escapeHtml(a.id)}" data-kind="${a.kind}" data-type="${a.type}" data-video-slot="${a.type === 'video' ? escapeHtml(a.sourceId) : ''}" title="${escapeHtml(a.note.slice(0, 180))}">
+  const note = isEn() ? afEnglishNote(a) : a.note;
+  const title = afAssetTitle(a);
+  return `<button type="button" class="af-card${active ? ' is-active' : ''}" data-asset-id="${escapeHtml(a.id)}" data-kind="${a.kind}" data-type="${a.type}" data-video-slot="${a.type === 'video' ? escapeHtml(a.sourceId) : ''}" title="${escapeHtml(note.slice(0, 180))}">
   <span class="af-thumb af-thumb--${a.kind}">${afThumbHtml(a)}</span>
   <span class="af-card-text">
-    <span class="af-card-title">${escapeHtml(a.title)}</span>
-    <span class="af-card-meta"><i class="af-type">${escapeHtml(a.typeLabel)}</i><span class="af-lic af-lic--${a.license === 'CC-BY-4.0' ? 'by' : 'cc0'}">${licShort(a.license)}</span><span>${fmtBytes(a.bytes)}</span></span>
+    <span class="af-card-title">${escapeHtml(title)}</span>
+    <span class="af-card-meta"><i class="af-type">${escapeHtml(afTypeLabel(a))}</i><span class="af-lic af-lic--${a.license === 'CC-BY-4.0' ? 'by' : 'cc0'}">${licShort(a.license)}</span><span>${fmtBytes(a.bytes)}</span></span>
   </span>
 </button>`;
 }
@@ -1457,17 +2046,17 @@ function renderAfGrid(): void {
   const cat = afState.catalog;
   renderAfHead();
   if (!cat) {
-    afCount.textContent = afState.loadError ? '素材目录读取失败' : '素材工坊 · 读取中…';
-    afGrid.innerHTML = `<div class="list-empty af-empty">${afState.loadError ? '素材目录读取失败：确认已运行 npm run assetforge:build，并通过 vite dev / preview 打开。' : '正在读取素材工坊目录…'}</div>`;
+    afCount.textContent = afState.loadError ? t('素材目录读取失败', 'Failed to load asset catalog') : t('素材工坊 · 读取中…', 'Asset Forge · loading…');
+    afGrid.innerHTML = `<div class="list-empty af-empty">${afState.loadError ? t('素材目录读取失败：确认已运行 npm run assetforge:build，并通过 vite dev / preview 打开。', 'Failed to load asset catalog: make sure `npm run assetforge:build` has run and open via vite dev / preview.') : t('正在读取素材工坊目录…', 'Loading Asset Forge catalog…')}</div>`;
     afMoreBtn.hidden = true;
     return;
   }
   const list = filteredAssets();
-  afCount.textContent = `${list.length.toLocaleString('en-US')} / ${cat.counts.published.toLocaleString('en-US')} 件素材`;
+  afCount.textContent = t(`${list.length.toLocaleString('en-US')} / ${cat.counts.published.toLocaleString('en-US')} 件素材`, `${list.length.toLocaleString('en-US')} / ${cat.counts.published.toLocaleString('en-US')} assets`);
   document.body.dataset.afFiltered = String(list.length);
   document.body.dataset.afApp = afState.app === 'all' ? '' : afState.app;
   if (list.length === 0) {
-    afGrid.innerHTML = `<div class="list-empty af-empty">没有匹配的素材。<br />换个关键词，或清空筛选。</div>`;
+    afGrid.innerHTML = `<div class="list-empty af-empty">${t('没有匹配的素材。', 'No matching assets.')}<br />${t('换个关键词，或清空筛选。', 'Try another keyword or clear the filters.')}</div>`;
     afGrid.dataset.shown = '0';
     afMoreBtn.hidden = true;
     return;
@@ -1476,103 +2065,138 @@ function renderAfGrid(): void {
   afGrid.innerHTML = shown.map(afCardHtml).join('');
   afGrid.dataset.shown = String(shown.length);
   afMoreBtn.hidden = list.length <= afState.limit;
-  afMoreBtn.textContent = `显示更多（还有 ${(list.length - afState.limit).toLocaleString('en-US')} 件）`;
+  const rest = (list.length - afState.limit).toLocaleString('en-US');
+  afMoreBtn.textContent = t(`显示更多（还有 ${rest} 件）`, `Show more (${rest} remaining)`);
 }
 
 function afLicenseBadge(a: AssetRecord): string {
-  return a.license === 'CC-BY-4.0' ? '<span class="af-lic af-lic--by">CC BY 4.0 · 需署名</span>' : '<span class="af-lic af-lic--cc0">CC0 1.0 · 无需署名</span>';
+  if (a.license === 'CC-BY-4.0') return `<span class="af-lic af-lic--by">${t('CC BY 4.0 · 需署名', 'CC BY 4.0 · attribution required')}</span>`;
+  return `<span class="af-lic af-lic--cc0">${t('CC0 1.0 · 无需署名', 'CC0 1.0 · no attribution required')}</span>`;
 }
 
 function afPreviewHtml(a: AssetRecord): string {
-  if (a.kind === 'image') return `<div class="af-preview af-preview--image"><img src="${escapeHtml(a.url)}" alt="${escapeHtml(a.title)}" decoding="async" /></div>`;
+  const title = afAssetTitle(a);
+  if (a.kind === 'image') return `<div class="af-preview af-preview--image"><img src="${escapeHtml(a.url)}" alt="${escapeHtml(title)}" decoding="async" /></div>`;
   if (a.kind === 'audio') {
-    return `<div class="af-preview af-preview--audio"><span class="af-preview-glyph">${a.type === 'bgm' ? '♫' : '♪'}</span><audio controls preload="metadata" src="${escapeHtml(a.url)}"></audio><small>${a.type === 'bgm' ? '背景音乐（MP3）' : '程序化音效（MP3）'} · 点击播放</small></div>`;
+    return `<div class="af-preview af-preview--audio"><span class="af-preview-glyph">${a.type === 'bgm' ? '♫' : '♪'}</span><audio controls preload="metadata" src="${escapeHtml(a.url)}"></audio><small>${a.type === 'bgm' ? t('背景音乐（MP3）', 'Background music (MP3)') : t('程序化音效（MP3）', 'Procedural SFX (MP3)')} · ${t('点击播放', 'click to play')}</small></div>`;
   }
   if (a.kind === 'video') {
     const videoLabel =
       a.sourceId === 'intro-master'
-        ? '片头高清母版（MP4 · H.264 1280×592 · 无音轨）'
+        ? t('片头高清母版（MP4 · H.264 1280×592 · 无音轨）', 'Intro master (MP4 · H.264 1280×592 · no audio)')
         : a.sourceId === 'outro'
-          ? '片尾视频（MP4 · H.264 832×384 · 无音轨）'
+          ? t('片尾视频（MP4 · H.264 832×384 · 无音轨）', 'Outro video (MP4 · H.264 832×384 · no audio)')
           : a.sourceId === 'transition'
-            ? '开局转场视频（MP4 · H.264 832×384 · 无音轨）'
-            : '片头视频（MP4 · H.264 832×384 · 无音轨）';
-    return `<div class="af-preview af-preview--video"><video controls muted playsinline preload="metadata" src="${escapeHtml(a.url)}"></video><small>${videoLabel} · 点击播放</small></div>`;
+            ? t('开局转场视频（MP4 · H.264 832×384 · 无音轨）', 'Opening transition (MP4 · H.264 832×384 · no audio)')
+            : t('片头视频（MP4 · H.264 832×384 · 无音轨）', 'Intro video (MP4 · H.264 832×384 · no audio)');
+    return `<div class="af-preview af-preview--video"><video controls muted playsinline preload="metadata" src="${escapeHtml(a.url)}"></video><small>${videoLabel} · ${t('点击播放', 'click to play')}</small></div>`;
   }
-  return `<div class="af-preview af-preview--model"><span class="af-preview-glyph">◆</span><strong>${escapeHtml(a.title)}.glb</strong><small>3D 模型原文件 · glTF 二进制（${fmtBytes(a.bytes)}）</small><button type="button" class="ghost-btn" data-open-template="${escapeHtml(a.usedBy[0] ?? `3d:${a.app}`)}">到 3D 模板查看渲染效果 →</button></div>`;
+  return `<div class="af-preview af-preview--model"><span class="af-preview-glyph">◆</span><strong>${escapeHtml(title)}.glb</strong><small>${t('3D 模型原文件 · glTF 二进制', 'Original 3D model · glTF binary')}（${fmtBytes(a.bytes)}）</small><button type="button" class="ghost-btn" data-open-template="${escapeHtml(a.usedBy[0] ?? `3d:${a.app}`)}">${t('到 3D 模板查看渲染效果 →', 'Open the 3D template to see it rendered →')}</button></div>`;
 }
 
 function renderAfInspector(): void {
   const cat = afState.catalog;
   if (!cat) {
-    afInspector.innerHTML = `<div class="insp-empty">${afState.loadError ? '素材目录读取失败。' : '正在读取素材工坊目录…'}</div>`;
+    afInspector.innerHTML = `<div class="insp-empty">${afState.loadError ? t('素材目录读取失败。', 'Failed to load asset catalog.') : t('正在读取素材工坊目录…', 'Loading Asset Forge catalog…')}</div>`;
     return;
   }
   const a = afState.selectedId ? cat.assets.find((x) => x.id === afState.selectedId) : undefined;
   if (!a) {
     afInspector.innerHTML = /* html */ `<div class="insp-empty af-insp-empty">
-  <h2>素材工坊</h2>
-  <p>${cat.counts.published.toLocaleString('en-US')} 件素材已独立成库：图片 ${cat.counts.byKind.image ?? 0} · 3D 模型 ${cat.counts.byKind.model ?? 0} · 音乐与音效 ${cat.counts.byKind.audio ?? 0} · 过场视频 ${cat.counts.byKind.video ?? 0}（片头轻量 / 片头母版 / 片尾 / 开局转场）。</p>
-  <p>点中间任意素材卡片查看大图 / 试听、上游模型与提示词，并下载原文件与署名文本。</p>
-  <ul class="af-legend">${Object.values(cat.licenses).map((l) => `<li><b>${escapeHtml(l.label)}</b> ${escapeHtml(l.summary)}</li>`).join('')}</ul>
+  <h2>${t('素材工坊', 'Asset Forge')}</h2>
+  <p>${t(
+    `${cat.counts.published.toLocaleString('en-US')} 件素材已独立成库：图片 ${cat.counts.byKind.image ?? 0} · 3D 模型 ${cat.counts.byKind.model ?? 0} · 音乐与音效 ${cat.counts.byKind.audio ?? 0} · 过场视频 ${cat.counts.byKind.video ?? 0}（片头轻量 / 片头母版 / 片尾 / 开局转场）。`,
+    `${cat.counts.published.toLocaleString('en-US')} assets in a standalone library: images ${cat.counts.byKind.image ?? 0} · 3D models ${cat.counts.byKind.model ?? 0} · music & SFX ${cat.counts.byKind.audio ?? 0} · cutscene videos ${cat.counts.byKind.video ?? 0} (intro fast / intro master / outro / opening transition).`,
+  )}</p>
+  <p>${t('点中间任意素材卡片查看大图 / 试听、上游模型与提示词，并下载原文件与署名文本。', 'Pick any asset card in the middle to preview images or play audio, inspect upstream models and prompts, and download the original file with its attribution text.')}</p>
+  <ul class="af-legend">${Object.values(cat.licenses).map((l) => `<li><b>${escapeHtml(l.label)}</b> ${escapeHtml(locText(l.summary))}</li>`).join('')}</ul>
 </div>`;
     return;
   }
   const tokens = a.aiModels.map((m) => `<span class="af-token" title="${escapeHtml(m.token)}">${escapeHtml(m.name)} <em>${escapeHtml(m.license)}</em></span>`).join('');
+  const afTitle = afAssetTitle(a);
+  const appTitle = afAppTitle(a.app, a.appTitle);
+  const en = isEn();
   afInspector.innerHTML = /* html */ `
 <header class="insp-head">
   <div>
-    <h2>${escapeHtml(a.title)}</h2>
+    <h2>${escapeHtml(afTitle)}</h2>
     <code class="insp-id">${escapeHtml(a.id)}</code>
   </div>
   <div class="af-head-pills">${afLicenseBadge(a)}<span class="engine-pill engine-pill--${a.engine}">${a.engine === '2d' ? '2D' : '3D'}</span></div>
 </header>
 <div class="insp-scroll">
   ${afPreviewHtml(a)}
-  <p class="af-note">${escapeHtml(a.note)}</p>
+  <p class="af-note">${escapeHtml(en ? afEnglishNote(a) : a.note)}</p>
   <div class="af-downloads">
-    <a class="export-btn af-download" href="${escapeHtml(a.url)}" download="${escapeHtml(a.file.split('/').pop() ?? a.title)}" data-testid="af-download">↓ 下载原文件<small>${fmtBytes(a.bytes)}</small></a>
-    ${a.loop2d ? `<a class="export-btn af-download" href="${escapeHtml(a.loop2d.url)}" download="${escapeHtml(a.loop2d.file.split('/').pop() ?? a.title)}" data-testid="af-download-loop2d">↓ 下载 2D 循环母带<small>${fmtBytes(a.loop2d.bytes)} · 派生</small></a>` : ''}
-    <button type="button" class="ghost-btn" data-af-action="download-attrib">↓ 下载署名 .txt</button>
+    <a class="export-btn af-download" href="${escapeHtml(a.url)}" download="${escapeHtml(a.file.split('/').pop() ?? afTitle)}" data-testid="af-download">${t('↓ 下载原文件', '↓ Download original')}<small>${fmtBytes(a.bytes)}</small></a>
+    ${a.loop2d ? `<a class="export-btn af-download" href="${escapeHtml(a.loop2d.url)}" download="${escapeHtml(a.loop2d.file.split('/').pop() ?? afTitle)}" data-testid="af-download-loop2d">${t('↓ 下载 2D 循环母带', '↓ Download 2D loop master')}<small>${fmtBytes(a.loop2d.bytes)} · ${t('派生', 'derived')}</small></a>` : ''}
+    <button type="button" class="ghost-btn" data-af-action="download-attrib">${t('↓ 下载署名 .txt', '↓ Download attribution .txt')}</button>
   </div>
 
   <section class="insp-block">
-    <h3>署名文本 <small>${a.license === 'CC-BY-4.0' ? '使用时请保留' : '无需署名，欢迎自愿保留'}</small></h3>
-    <textarea id="af-attribution" class="af-attrib" rows="4" readonly>${escapeHtml(a.attribution)}</textarea>
-    <div class="spec-actions"><button type="button" class="ghost-btn" data-af-action="copy-attrib">复制署名</button></div>
+    <h3>${t('署名文本', 'Attribution text')} <small>${a.license === 'CC-BY-4.0' ? t('使用时请保留', 'Keep this when you publish') : t('无需署名，欢迎自愿保留', 'Not required — you may keep it voluntarily')}</small></h3>
+    <textarea id="af-attribution" class="af-attrib" rows="4" readonly>${escapeHtml(afAttributionText(a))}</textarea>
+    <div class="spec-actions"><button type="button" class="ghost-btn" data-af-action="copy-attrib">${t('复制署名', 'Copy attribution')}</button></div>
   </section>
 
   <section class="insp-block">
-    <h3>元信息</h3>
+    <h3>${t('元信息', 'Metadata')}</h3>
     <dl class="facts af-facts">
-      <div class="fact"><dt>类型</dt><dd>${escapeHtml(a.kindLabel)} · ${escapeHtml(a.typeLabel)}</dd></div>
-      <div class="fact"><dt>来源模板</dt><dd>${escapeHtml(a.appTitle)}（${escapeHtml(a.engine)}:${escapeHtml(a.app)}）</dd></div>
-      <div class="fact"><dt>创作方式</dt><dd>${escapeHtml(a.originLabel)}</dd></div>
-      <div class="fact"><dt>工具</dt><dd>${escapeHtml(a.tool)}</dd></div>
-      ${a.model ? `<div class="fact"><dt>${a.origin === 'blender' ? '源文件' : '模型'}</dt><dd>${escapeHtml(a.model)}</dd></div>` : ''}
-      <div class="fact"><dt>对外许可</dt><dd>${escapeHtml(cat.licenses[a.license].label)} · ${escapeHtml(a.licenseUrl)}</dd></div>
-      <div class="fact"><dt>上游许可</dt><dd>${escapeHtml(a.upstreamLicense)}（零附加条件）</dd></div>
-      <div class="fact"><dt>文件</dt><dd><code>${escapeHtml(a.file)}</code></dd></div>
-      <div class="fact"><dt>大小</dt><dd>${a.bytes.toLocaleString('en-US')} 字节 · ${fmtBytes(a.bytes)}</dd></div>
+      <div class="fact"><dt>${t('类型', 'Type')}</dt><dd>${escapeHtml(afKindLabel(a))} · ${escapeHtml(afTypeLabel(a))}</dd></div>
+      <div class="fact"><dt>${t('来源模板', 'Source template')}</dt><dd>${escapeHtml(appTitle)}（${escapeHtml(a.engine)}:${escapeHtml(a.app)}）</dd></div>
+      <div class="fact"><dt>${t('创作方式', 'Creation method')}</dt><dd>${escapeHtml(afOriginLabel(a))}</dd></div>
+      <div class="fact"><dt>${t('工具', 'Tool')}</dt><dd>${escapeHtml(a.tool)}</dd></div>
+      ${a.model ? `<div class="fact"><dt>${a.origin === 'blender' ? t('源文件', 'Source file') : t('模型', 'Model')}</dt><dd>${escapeHtml(a.model)}</dd></div>` : ''}
+      <div class="fact"><dt>${t('对外许可', 'Public license')}</dt><dd>${escapeHtml(cat.licenses[a.license].label)} · ${escapeHtml(a.licenseUrl)}</dd></div>
+      <div class="fact"><dt>${t('上游许可', 'Upstream license')}</dt><dd>${escapeHtml(a.upstreamLicense)}${t('（零附加条件）', ' (zero additional conditions)')}</dd></div>
+      <div class="fact"><dt>${t('文件', 'File')}</dt><dd><code>${escapeHtml(a.file)}</code></dd></div>
+      <div class="fact"><dt>${t('大小', 'Size')}</dt><dd>${a.bytes.toLocaleString('en-US')} ${t('字节', 'bytes')} · ${fmtBytes(a.bytes)}</dd></div>
       <div class="fact"><dt>sha256</dt><dd><code>${escapeHtml(a.sha256)}</code></dd></div>
-      ${a.loop2d ? `<div class="fact"><dt>2D 循环母带</dt><dd>${fmtBytes(a.loop2d.bytes)} · ${a.loop2d.crossfadeSec}s 等功率交叠 · <code>${escapeHtml(a.loop2d.file)}</code><br>${escapeHtml(a.loop2d.attributionNote)}</dd></div>` : ''}
-      ${a.createdAt ? `<div class="fact"><dt>创建日期</dt><dd>${escapeHtml(a.createdAt)}</dd></div>` : ''}
+      ${a.loop2d ? `<div class="fact"><dt>${t('2D 循环母带', '2D loop master')}</dt><dd>${fmtBytes(a.loop2d.bytes)} · ${a.loop2d.crossfadeSec}s ${t('等功率交叠', 'equal-power crossfade')} · <code>${escapeHtml(a.loop2d.file)}</code><br>${escapeHtml(en ? locNote(a.loop2d.attributionNote) || 'Derived 2D loop master; attribution of the original track applies.' : a.loop2d.attributionNote)}</dd></div>` : ''}
+      ${a.createdAt ? `<div class="fact"><dt>${t('创建日期', 'Created')}</dt><dd>${escapeHtml(a.createdAt)}</dd></div>` : ''}
     </dl>
   </section>
 
-  ${a.aiModels.length ? `<section class="insp-block"><h3>上游模型 <small>均为零附加条件许可</small></h3><div class="af-tokens">${tokens}</div></section>` : ''}
-  ${a.prompt ? `<section class="insp-block"><h3>提示词 <small>${a.seed !== null ? `seed ${a.seed}` : ''}</small></h3><pre class="af-prompt">${escapeHtml(a.prompt)}</pre></section>` : ''}
-  ${a.workflow ? `<section class="insp-block"><h3>工作流 / 脚本</h3><code class="af-path">${escapeHtml(a.workflow)}</code></section>` : ''}
+  ${a.aiModels.length ? `<section class="insp-block"><h3>${t('上游模型', 'Upstream models')} <small>${t('均为零附加条件许可', 'All under zero-conditions licenses')}</small></h3><div class="af-tokens">${tokens}</div></section>` : ''}
+  ${en
+    ? (a.prompt || a.workflow ? `<section class="insp-block"><h3>${t('提示词', 'Prompt')} <small>${a.seed !== null ? `seed ${a.seed}` : ''}</small></h3><p class="spec-hint">${t('生成提示词以原始中文归档于素材目录（assetforge/catalog.json）；切回中文界面可查看完整原文。', 'The original generation prompt is archived in its original language in the asset catalog (assetforge/catalog.json). Switch the site language to Chinese to read the full text.')}</p></section>` : '')
+    : (a.prompt ? `<section class="insp-block"><h3>提示词 <small>${a.seed !== null ? `seed ${a.seed}` : ''}</small></h3><pre class="af-prompt">${escapeHtml(a.prompt)}</pre></section>` : '')
+  }
+  ${a.workflow ? `<section class="insp-block"><h3>${t('工作流 / 脚本', 'Workflow / script')}</h3><code class="af-path">${escapeHtml(a.workflow)}</code></section>` : ''}
 
   <section class="insp-block">
-    <h3>使用方</h3>
-    <p class="spec-hint">当前被以下模板引用：${a.usedBy.map((u) => `<code>${escapeHtml(u)}</code>`).join(' ')}。2D / 3D 共用同一素材库，后续新增产线只需在 usedBy 追加。</p>
-    <div class="spec-actions"><button type="button" class="ghost-btn" data-open-template="${escapeHtml(a.usedBy[0] ?? `${a.engine}:${a.app}`)}">在 ${a.engine === '2d' ? '2D' : '3D'} 模板中打开「${escapeHtml(a.appTitle)}」→</button></div>
+    <h3>${t('使用方', 'Used by')}</h3>
+    <p class="spec-hint">${t(`当前被以下模板引用：${a.usedBy.map((u) => `<code>${escapeHtml(u)}</code>`).join(' ')}。2D / 3D 共用同一素材库，后续新增产线只需在 usedBy 追加。`, `Referenced by these templates: ${a.usedBy.map((u) => `<code>${escapeHtml(u)}</code>`).join(' ')}. 2D / 3D share this library; future pipelines only need to append to usedBy.`)}</p>
+    <div class="spec-actions"><button type="button" class="ghost-btn" data-open-template="${escapeHtml(a.usedBy[0] ?? `${a.engine}:${a.app}`)}">${t(`在 ${a.engine === '2d' ? '2D' : '3D'} 模板中打开「${escapeHtml(afAppTitle(a.app, a.appTitle))}」→`, `Open in ${a.engine === '2d' ? '2D' : '3D'} template: “${escapeHtml(appTitle)}” →`)}</button></div>
   </section>
 </div>`;
 }
 
 function attributionTxt(a: AssetRecord): string {
+  if (isEn()) {
+    const licText = a.license === 'CC-BY-4.0'
+      ? 'CC BY 4.0 — attribution required (credit SpecForge Contributors; indicate changes)'
+      : 'CC0 1.0 — no attribution required (public-domain dedication; voluntary credit welcome)';
+    const originText = a.origin === 'ai'
+      ? `Upstream models: ${a.aiModels.map((m) => `${m.name} (${m.license})`).join(', ')} (all zero-conditions licenses)`
+      : a.origin === 'blender'
+        ? 'Creation method: original Blender model (no external generative model)'
+        : 'Creation method: pure procedural original synthesis (no external model)';
+    return [
+      afAttributionText(a),
+      '',
+      `Asset: ${a.id} (${afAppTitle(a.app, a.appTitle)} · ${afTypeLabel(a)} · ${afEngineLabel(a)})`,
+      `Public license: ${licText}`,
+      `License URL: ${a.licenseUrl}`,
+      'Source: SpecForge Asset Forge (assetforge/catalog.json)',
+      originText,
+      `Original file: ${a.file}`,
+      `Size / checksum: ${a.bytes} bytes · sha256 ${a.sha256}`,
+      ...(a.loop2d ? [`2D loop master (derived): ${a.loop2d.file}`, `Master size / checksum: ${a.loop2d.bytes} bytes · sha256 ${a.loop2d.sha256}`] : []),
+      '',
+    ].join('\n');
+  }
   const licText = a.license === 'CC-BY-4.0' ? 'CC BY 4.0 — 需署名（作者 SpecForge Contributors，须注明是否改动）' : 'CC0 1.0 — 无需署名（公有领域贡献，欢迎自愿署名）';
   const originText = a.aiModels.length
     ? `上游模型：${a.aiModels.map((m) => `${m.name}（${m.license}）`).join('、')}（均为零附加条件许可）`
@@ -1596,18 +2220,22 @@ function attributionTxt(a: AssetRecord): string {
   );
 }
 
+function afEngineLabel(a: AssetRecord): string {
+  return a.engine === '2d' ? '2D' : '3D';
+}
+
 async function handleAfAction(action: string): Promise<void> {
   const a = afState.catalog?.assets.find((x) => x.id === afState.selectedId);
   if (!a) return;
   if (action === 'download-attrib') {
     const name = `${a.app}-${a.sourceId}-LICENSE.txt`;
     downloadFile(name, textEncoder.encode(attributionTxt(a)), 'text/plain;charset=utf-8');
-    toast(`已下载署名文本 ${name}`);
+    toast(t(`已下载署名文本 ${name}`, `Downloaded attribution ${name}`));
   } else if (action === 'copy-attrib') {
     try {
-      await navigator.clipboard.writeText(a.attribution);
+      await navigator.clipboard.writeText(afAttributionText(a));
       document.body.dataset.afCopy = 'clipboard';
-      toast('署名文本已复制');
+      toast(t('署名文本已复制', 'Attribution copied'));
     } catch {
       const ta = afInspector.querySelector<HTMLTextAreaElement>('#af-attribution');
       let ok = false;
@@ -1621,7 +2249,7 @@ async function handleAfAction(action: string): Promise<void> {
         }
       }
       document.body.dataset.afCopy = ok ? 'execCommand' : 'failed';
-      toast(ok ? '署名文本已复制' : '复制失败：请手动选择文本框内容复制', ok ? 'ok' : 'error');
+      toast(ok ? t('署名文本已复制', 'Attribution copied') : t('复制失败：请手动选择文本框内容复制', 'Copy failed — select the text and copy manually'), ok ? 'ok' : 'error');
     }
   }
 }
@@ -1634,8 +2262,8 @@ function selectAsset(id: string, opts: { silent?: boolean } = {}): void {
   for (const el of afGrid.querySelectorAll<HTMLElement>('.af-card')) el.classList.toggle('is-active', el.dataset.assetId === id);
   renderAfInspector();
   if (!opts.silent) history.replaceState(null, '', `#a=${encodeURIComponent(id)}`);
-  afGrid.querySelector<HTMLElement>('.af-card.is-active')?.scrollIntoView({ block: 'nearest' });
-  pushEvent({ kind: 'select', title: `素材 · ${a.title}`, detail: `${a.id} · ${a.typeLabel} · ${licShort(a.license)} · ${fmtBytes(a.bytes)}`, status: 'ok' });
+  scrollWithin(afGrid.parentElement, afGrid.querySelector<HTMLElement>('.af-card.is-active'));
+  pushEvent({ kind: 'select', title: t(`素材 · ${afAssetTitle(a)}`, `Asset · ${afAssetTitle(a)}`), detail: `${a.id} · ${afTypeLabel(a)} · ${licShort(a.license)} · ${fmtBytes(a.bytes)}`, status: 'ok' });
 }
 
 function afterAfFilterChange(): void {
@@ -1674,7 +2302,7 @@ function setMode(mode: 'workbench' | 'assets', opts: { silent?: boolean } = {}):
   }
   if (changed) {
     searchInput.value = mode === 'assets' ? afState.query : state.query;
-    searchInput.placeholder = mode === 'assets' ? '搜索素材 / 模板 / 提示词 / 上游模型…' : '搜索模板 / 标签 / 内核…';
+    searchInput.placeholder = mode === 'assets' ? t('搜索素材 / 模板 / 提示词 / 上游模型…', 'Search assets, templates, prompts, models…') : t('搜索模板 / 标签 / 内核…', 'Search templates, tags, kernels…');
     window.clearTimeout(searchTimer);
   }
   if (mode === 'assets') {
@@ -1726,6 +2354,7 @@ function openAssetsForApp(slug: string): void {
 // ---------------------------------------------------------------------------
 app.addEventListener('click', (ev) => {
   const target = ev.target as HTMLElement;
+  if (target.closest('.mode-tab, .tpl-card, .cat-chip, .engine-tab, .ghost-btn, .seg-btn, .export-btn, .af-card, [data-star], .swatch, .pack-chip, .asset-tier, .drawer-handle, [data-af-filter], [data-open-template], [data-open-assets-app], .open-gamespec')) playUiSound('tap');
   const modeTab = target.closest<HTMLButtonElement>('.mode-tab');
   if (modeTab) {
     setMode(modeTab.dataset.mode === 'assets' ? 'assets' : 'workbench');
@@ -1874,6 +2503,8 @@ new ResizeObserver(() => layoutDevice()).observe(stageEl);
 // ---------------------------------------------------------------------------
 document.body.dataset.ready = '1';
 document.body.dataset.catalogCount = String(entries.length);
+syncTopControls();
+startI18nObserver();
 renderEngineTabs();
 renderLibrary();
 renderDeviceToggle();

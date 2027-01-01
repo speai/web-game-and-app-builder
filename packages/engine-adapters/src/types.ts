@@ -106,6 +106,8 @@ export interface EngineConfig {
   options: Record<string, string | number | boolean>;
   /** 2D 素材档位（3D 无；缺省按 standard 处理，旧配置兼容） */
   assetMode?: AssetMode2d;
+  /** 导出语言（2D 会写入 html lang / manifest lang；缺省按中文兼容） */
+  lang?: 'zh' | 'en';
 }
 
 export interface ConfigIssue {

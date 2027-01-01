@@ -218,6 +218,7 @@ export function toRuntimeConfig2d(
       themeColors: { ...THEME_COLORS },
       storagePrefix: 'games:',
     },
+    ...(config.lang === 'en' ? { htmlLang: 'en' as const } : {}),
     game: t.toGameConfig(answersOf(entry, config)),
     ...(assets ? { assets } : {}),
   };

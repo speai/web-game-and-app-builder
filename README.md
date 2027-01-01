@@ -10,6 +10,7 @@
 - **旧版 2D 试玩画廊**：<https://forge.specul.com/play/>（123 个模板的单文件在线试玩）
 - **素材下载**：[Release `assets-v1.0.0`](https://github.com/speai/web-game-and-app-builder/releases/tag/assets-v1.0.0)（1,455 件，292.84 MiB）
 - **站点运行时包**：[Release `site-runtime-v1.0.0`](https://github.com/speai/web-game-and-app-builder/releases/tag/site-runtime-v1.0.0)（GitHub Actions 部署时下载）
+- **站点版本**：**Beta 测试版 `v0.2.0-beta.1`** — 品牌名旁显示 Beta 徽标，页脚标注测试版版本号；顶部提供全屏 / 界面音效开关 / 明暗主题 / 中英切换，英文界面覆盖工作台、素材工坊、GameSpec 外壳与页脚，页脚附版权、许可、使用条款、隐私、免责声明等法律入口。
 
 > 仓库名 `web-game-and-app-builder` 由用户可搜索的日常关键词组成（web + game + app + builder）；**SpecForge / 造游工坊** 是产品品牌，域名是 **forge.specul.com**。运行时不调用在线大模型，因此仓库名不写 AI；素材确实由本地 AI 模型与 Blender 生产，逐件来源见 `assetforge/catalog.json`。
 

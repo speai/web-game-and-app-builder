@@ -2432,3 +2432,598 @@ textarea {
     max-width: calc(100vw - 24px);
   }
 }
+
+/* ==========================================================================
+   Beta 站点增强：Beta 徽标 / 顶栏工具 / 站点页脚 / 法律弹窗
+   ========================================================================== */
+.brand-name-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.beta-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 180, 84, 0.48);
+  background: rgba(255, 180, 84, 0.14);
+  color: #ffd9a0;
+  font-size: 9.5px;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex: none;
+}
+.icon-btn {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: #0e131b;
+  color: var(--ink-dim);
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.icon-btn svg {
+  width: 17px;
+  height: 17px;
+  display: block;
+}
+.icon-btn:hover {
+  color: var(--ink);
+  border-color: #3a4c6b;
+}
+.icon-btn:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 2px;
+}
+.icon-btn.is-active {
+  color: var(--accent);
+  border-color: rgba(255, 180, 84, 0.5);
+  background: rgba(255, 180, 84, 0.1);
+}
+.icon-btn--lang {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  overflow: hidden;
+  white-space: nowrap;
+}
+#btn-theme .ico-moon {
+  display: none;
+}
+#btn-theme[data-state='light'] .ico-sun,
+#btn-theme[data-state='light'] .ico-sun-rays {
+  display: none;
+}
+#btn-theme[data-state='light'] .ico-moon {
+  display: block;
+}
+#btn-sound[data-state='off'] .ico-wave {
+  display: none;
+}
+#btn-sound[data-state='on'] .ico-mute {
+  display: none;
+}
+#btn-fullscreen[data-state='on'] {
+  color: var(--accent);
+  border-color: rgba(255, 180, 84, 0.5);
+}
+
+.site-footer {
+  flex: none;
+  padding: 7px 16px 8px;
+  border-top: 1px solid var(--line);
+  background: #0f141d;
+  color: var(--ink-faint);
+  font-size: 11px;
+  line-height: 1.5;
+}
+.footer-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 3px 14px;
+}
+.footer-copy {
+  color: var(--ink-dim);
+  white-space: nowrap;
+}
+.footer-version {
+  white-space: nowrap;
+}
+.footer-version code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 10.5px;
+  color: var(--ink-dim);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--line-soft);
+  border-radius: 5px;
+  padding: 0 5px;
+}
+.footer-license {
+  white-space: nowrap;
+}
+.footer-links {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 11px;
+}
+.footer-link {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: var(--ink-dim);
+  font-size: 11px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.footer-link:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.footer-fine {
+  margin: 4px 0 0;
+  font-size: 10.5px;
+  color: var(--ink-faint);
+  line-height: 1.5;
+}
+
+/* 法律弹窗 */
+.legal-sheet {
+  width: min(800px, 100%);
+}
+.legal-body {
+  padding: 16px 24px 26px;
+}
+.legal-section {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+.legal-section:last-child {
+  border-bottom: 0;
+}
+.legal-section h3 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #dbe4f2;
+}
+.legal-section p {
+  margin: 0 0 6px;
+  color: var(--ink-dim);
+  font-size: 12.5px;
+  line-height: 1.75;
+}
+.legal-section p:last-child {
+  margin-bottom: 0;
+}
+.spec-lang-note {
+  margin: 12px 0 2px;
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(110, 168, 255, 0.08);
+  color: var(--ink-dim);
+  font-size: 11.5px;
+  line-height: 1.6;
+}
+
+@media (max-width: 1480px) {
+  .topbar {
+    gap: 9px;
+    padding: 0 12px;
+  }
+  .mode-tab,
+  .engine-tab {
+    padding: 5px 9px;
+  }
+  .search {
+    min-width: 120px;
+    max-width: 240px;
+  }
+  .chip-btn {
+    padding: 0 9px;
+  }
+}
+
+@media (max-width: 1380px) {
+  .engine-status {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .topbar {
+    align-items: center;
+  }
+  .brand {
+    order: 0;
+    flex: 0 0 auto;
+  }
+  .brand-text {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+  .brand-text small {
+    display: none;
+  }
+  .brand-name-line {
+    gap: 5px;
+  }
+  .brand-text strong {
+    font-size: 13px;
+  }
+  .beta-badge {
+    font-size: 8.5px;
+    padding: 0 4px;
+  }
+  .top-actions {
+    order: 1;
+    margin-left: auto;
+    gap: 4px;
+  }
+  .mode-tabs {
+    order: 2;
+  }
+  #fav-toggle {
+    order: 3;
+    margin-left: auto;
+  }
+  .engine-tabs {
+    order: 4;
+    flex: 1 1 100%;
+    max-width: 100%;
+    display: flex;
+  }
+  .engine-tabs .engine-tab {
+    flex: 1;
+    padding: 5px 6px;
+    text-align: center;
+  }
+  .search {
+    order: 5;
+  }
+  .icon-btn {
+    width: 30px;
+    height: 30px;
+  }
+  .site-footer {
+    padding: 8px 12px 10px;
+  }
+  .footer-row {
+    gap: 4px 10px;
+  }
+  .footer-links {
+    margin-left: 0;
+    flex-basis: 100%;
+  }
+  .footer-fine {
+    font-size: 10px;
+  }
+  .legal-body {
+    padding: 12px 14px 20px;
+  }
+}
+
+/* ==========================================================================
+   浅色主题：覆盖深色硬编码表面，保留亮色预览舞台
+   ========================================================================== */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f3efe7;
+  --panel: #fffdf8;
+  --panel-2: #f8f4ec;
+  --panel-3: #ece5d9;
+  --line: #d7cebf;
+  --line-soft: #e6ded1;
+  --ink: #1c2330;
+  --ink-dim: #4b5568;
+  --ink-faint: #7a8292;
+  --accent: #b85c0a;
+  --accent-2: #2f6fd0;
+  --ok: #158a5b;
+  --warn: #a85a08;
+  --bad: #c43c3c;
+}
+:root[data-theme='light'] body {
+  background: var(--bg);
+}
+:root[data-theme='light'] ::-webkit-scrollbar-thumb {
+  background: #c9bfaf;
+  background-clip: content-box;
+}
+:root[data-theme='light'] ::-webkit-scrollbar-thumb:hover {
+  background: #b3a794;
+  background-clip: content-box;
+}
+:root[data-theme='light'] .topbar {
+  background: linear-gradient(180deg, #fffdf9, #efe9dd);
+}
+:root[data-theme='light'] .brand-text strong {
+  color: #1c2330;
+}
+:root[data-theme='light'] .beta-badge {
+  color: #8a4300;
+  background: rgba(184, 92, 10, 0.1);
+  border-color: rgba(184, 92, 10, 0.42);
+}
+:root[data-theme='light'] .engine-tabs,
+:root[data-theme='light'] .mode-tabs,
+:root[data-theme='light'] .search,
+:root[data-theme='light'] .chip-btn,
+:root[data-theme='light'] .engine-status,
+:root[data-theme='light'] .icon-btn,
+:root[data-theme='light'] .cat-chip,
+:root[data-theme='light'] .ghost-btn,
+:root[data-theme='light'] .field input,
+:root[data-theme='light'] .field textarea,
+:root[data-theme='light'] .swatch,
+:root[data-theme='light'] .pack-chip,
+:root[data-theme='light'] .accent-row input[type='color'],
+:root[data-theme='light'] .export-status,
+:root[data-theme='light'] .spec-stat,
+:root[data-theme='light'] .spec-head .spec-stat,
+:root[data-theme='light'] .af-select,
+:root[data-theme='light'] .af-policy-card,
+:root[data-theme='light'] .af-token,
+:root[data-theme='light'] .asset-tier {
+  background: #fffaf1;
+  border-color: var(--line);
+}
+:root[data-theme='light'] .mode-tabs,
+:root[data-theme='light'] .engine-tabs {
+  background: #ebe4d7;
+}
+:root[data-theme='light'] .mode-tab.is-active {
+  background: linear-gradient(180deg, #ffffff, #f7efe1);
+  color: #1c2330;
+  box-shadow: inset 0 0 0 1px #d6c8b1;
+}
+:root[data-theme='light'] .engine-tab.is-active {
+  box-shadow: inset 0 0 0 1px #d1c2a9;
+  background: #fbf6ec;
+}
+:root[data-theme='light'] .search:focus-within,
+:root[data-theme='light'] .field input:focus,
+:root[data-theme='light'] .field textarea:focus {
+  border-color: #7f9fce;
+}
+:root[data-theme='light'] .icon-btn:hover,
+:root[data-theme='light'] .chip-btn:hover,
+:root[data-theme='light'] .cat-chip:hover,
+:root[data-theme='light'] .ghost-btn:hover,
+:root[data-theme='light'] .swatch:hover,
+:root[data-theme='light'] .pack-chip:hover,
+:root[data-theme='light'] .asset-tier:hover,
+:root[data-theme='light'] .af-card:hover {
+  border-color: #b3a48d;
+}
+:root[data-theme='light'] .icon-btn.is-active,
+:root[data-theme='light'] #btn-fullscreen[data-state='on'] {
+  color: var(--accent);
+  background: rgba(184, 92, 10, 0.09);
+  border-color: rgba(184, 92, 10, 0.42);
+}
+:root[data-theme='light'] .chip-btn.is-active {
+  color: #1a1206;
+  background: linear-gradient(135deg, #ffd27d, #ff9a3c);
+}
+:root[data-theme='light'] .cat-chip.is-active {
+  background: rgba(47, 111, 208, 0.12);
+  border-color: #8aa9d6;
+  color: #1e4f9c;
+}
+:root[data-theme='light'] .cat-chip.is-active i {
+  color: #3c6fbf;
+}
+:root[data-theme='light'] .tpl-row:hover {
+  background: #f3ebdd;
+}
+:root[data-theme='light'] .tpl-row.is-active {
+  background: linear-gradient(90deg, rgba(47, 111, 208, 0.14), rgba(47, 111, 208, 0.03));
+}
+:root[data-theme='light'] .tpl-art--shot,
+:root[data-theme='light'] .tpl-art--keyart,
+:root[data-theme='light'] .asset-tier-thumb,
+:root[data-theme='light'] .af-thumb,
+:root[data-theme='light'] .af-preview {
+  background: #eee7db;
+}
+:root[data-theme='light'] .tpl-art-glyph {
+  color: #4a2d0a;
+}
+:root[data-theme='light'] .tpl-star {
+  color: #a3947d;
+}
+:root[data-theme='light'] .stage-col {
+  background: radial-gradient(1200px 500px at 50% 0%, #fffaf1 0%, #f6f0e5 55%, #eee8dc 100%);
+}
+:root[data-theme='light'] .af-main {
+  background: radial-gradient(1000px 460px at 50% 0%, #fffaf1 0%, #f6f0e5 55%, #eee8dc 100%);
+}
+:root[data-theme='light'] .stage-cat {
+  background: #e9e0d1;
+  color: #4b5568;
+}
+:root[data-theme='light'] .stage-foot {
+  background: rgba(255, 253, 249, 0.82);
+}
+:root[data-theme='light'] .stage-extra {
+  background: #f7f0e4;
+  color: var(--ink-dim);
+}
+:root[data-theme='light'] .af-attrib {
+  background: #fbf5ea;
+  color: #2a3242;
+}
+:root[data-theme='light'] .seg {
+  background: #ebe4d7;
+}
+:root[data-theme='light'] .seg-btn.is-active {
+  box-shadow: inset 0 0 0 1px #cbbca4;
+  background: #fffaf1;
+  color: #1c2330;
+}
+:root[data-theme='light'] .insp-block h3,
+:root[data-theme='light'] .license-models strong,
+:root[data-theme='light'] .drawer-handle,
+:root[data-theme='light'] .ev-body strong,
+:root[data-theme='light'] .gate-mini__item b,
+:root[data-theme='light'] .spec-stage h4,
+:root[data-theme='light'] .af-policy-card h4,
+:root[data-theme='light'] .af-token,
+:root[data-theme='light'] .af-legend b,
+:root[data-theme='light'] .legal-section h3 {
+  color: #2a3242;
+}
+:root[data-theme='light'] .spec-section h3,
+:root[data-theme='light'] .spec-table td b,
+:root[data-theme='light'] .spec-node-title,
+:root[data-theme='light'] .af-card-title,
+:root[data-theme='light'] .af-preview--model strong,
+:root[data-theme='light'] .spec-head h2 {
+  color: #17202e;
+}
+:root[data-theme='light'] .opt-track {
+  background: #d5cbbd;
+}
+:root[data-theme='light'] .opt-track::after {
+  background: #8f8574;
+}
+:root[data-theme='light'] .opt-toggle input:checked + .opt-track::after {
+  background: #ffffff;
+}
+:root[data-theme='light'] .export-btn {
+  background: linear-gradient(180deg, #fff7e6, #ffeccd);
+  border-color: #e0c69b;
+  color: #4a2b08;
+}
+:root[data-theme='light'] .export-btn:hover {
+  border-color: #c99c5d;
+}
+:root[data-theme='light'] .toast {
+  background: #1d2330;
+  color: #fff;
+}
+:root[data-theme='light'] .toast[data-kind='error'] {
+  background: #c43c3c;
+  color: #fff;
+}
+:root[data-theme='light'] .drawer {
+  background: #f8f2e7;
+}
+:root[data-theme='light'] .drawer-handle:hover {
+  background: #efe6d7;
+}
+:root[data-theme='light'] .site-footer {
+  background: #ebe4d7;
+}
+:root[data-theme='light'] .footer-version code {
+  background: #fffaf1;
+  border-color: #d7cebf;
+}
+:root[data-theme='light'] .v-item--error,
+:root[data-theme='light'] .export-status--error strong {
+  color: #b62f2f;
+}
+:root[data-theme='light'] .preview-status[data-state='ready'] {
+  color: #11764f;
+}
+:root[data-theme='light'] .engine-pill--2d {
+  color: #146b4a;
+}
+:root[data-theme='light'] .engine-pill--3d {
+  color: #2459a6;
+}
+:root[data-theme='light'] .license-badge {
+  color: #1e4f9c;
+}
+:root[data-theme='light'] .status-pill--ok {
+  color: #126f4c;
+}
+:root[data-theme='light'] .status-pill--bad {
+  color: #b02f2f;
+}
+:root[data-theme='light'] .status-pill--gap {
+  color: #8b4d05;
+}
+:root[data-theme='light'] .spec-modal {
+  background: rgba(35, 28, 18, 0.45);
+}
+:root[data-theme='light'] .spec-sheet {
+  background: #fffdf8;
+  border-color: #d7cebf;
+  box-shadow: 0 30px 80px rgba(60, 45, 25, 0.25);
+}
+:root[data-theme='light'] .spec-head {
+  background: linear-gradient(180deg, #fffaf1, #f3eadb);
+}
+:root[data-theme='light'] .spec-head .spec-stat,
+:root[data-theme='light'] .spec-stat {
+  background: #fbf5ea;
+}
+:root[data-theme='light'] .spec-table th {
+  background: #f7efe2;
+  color: #3a4252;
+}
+:root[data-theme='light'] .spec-node {
+  background: #fbf6ec;
+  border-color: #e2d8c7;
+}
+:root[data-theme='light'] .spec-node-meta span {
+  background: #efe6d7;
+  color: #4b5568;
+}
+:root[data-theme='light'] .spec-models code,
+:root[data-theme='light'] .af-prompt {
+  background: #f1e9db;
+  color: #3a3126;
+}
+:root[data-theme='light'] .spec-src-role,
+:root[data-theme='light'] .gate-mini__item b {
+  color: #2a3242;
+}
+:root[data-theme='light'] .af-thumb--audio,
+:root[data-theme='light'] .af-preview--audio {
+  background: radial-gradient(circle at 50% 30%, #f0e3ff, #f6f0e5 72%);
+}
+:root[data-theme='light'] .af-thumb--model,
+:root[data-theme='light'] .af-preview--model {
+  background: radial-gradient(circle at 50% 30%, #dfeefa, #f6f0e5 72%);
+}
+:root[data-theme='light'] .af-preview--image {
+  background: repeating-conic-gradient(#f1e9db 0% 25%, #e5dccd 0% 50%) 50% / 18px 18px;
+}
+:root[data-theme='light'] .af-note {
+  color: #3a4252;
+}
+:root[data-theme='light'] .af-select option {
+  color: #1c2330;
+  background: #fffaf1;
+}
+
+/* 英文模式：更紧凑的顶栏与页脚微调 */
+:root[lang='en'] .brand-text strong {
+  letter-spacing: 0.01em;
+}
+:root[lang='en'] .search {
+  min-width: 190px;
+}
+:root[lang='en'] .footer-row {
+  gap: 3px 12px;
+}

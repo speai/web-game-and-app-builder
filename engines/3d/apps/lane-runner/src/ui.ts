@@ -434,7 +434,7 @@ export class AppUI {
     set('bestLabel', this.t('menu.best'));
     set('tagline', this.t('menu.tagline'));
     set('title', this.t('app.title'));
-    set('subtitle', this.lang === 'zh' ? `LANE DASH · v0.19.0` : `车道疾跑 · v0.19.0`);
+    set('subtitle', this.lang === 'zh' ? `车道疾跑 · v0.19.0` : `LANE DASH · v0.19.0`);
     set('modesLabel', this.t('menu.chooseMode'));
     set('howtoBtn', this.t('menu.howto'));
     set('langBtn', this.t('menu.langSwitch'));

@@ -1,0 +1,142 @@
+{
+  "checks": [
+    {
+      "name": "URL ?lang=en 生效：html lang=en / 默认 dark / Beta 徽标英文",
+      "ok": true,
+      "detail": "[{\"id\":\"btn-fullscreen\",\"label\":\"Fullscreen\",\"state\":\"off\",\"text\":\"\"},{\"id\":\"btn-sound\",\"label\":\"UI sound: on (click to mute)\",\"state\":\"on\",\"text\":\"\"},{\"id\":\"btn-theme\",\"label\":\"Switch to light theme\",\"state\":\"dark\",\"text\":\"\"},{\"id\":\"btn-lang\",\"label\":\"Switch to Chinese\",\"state\":\"en\",\"text\":\"中\"}]"
+    },
+    {
+      "name": "页脚：Beta 测试版版本号 + 英文版权/许可/免责声明 + 链接全英文",
+      "ok": true,
+      "detail": "Beta · v0.2.0-beta.1 | © 2027 SpecForge Contributors Beta · v0.2.0-beta.1 Code MIT · Assets CC BY 4.0 / CC0 1.0 Terms of Use Privacy Notice Disclaimer Copyright & Licenses GitHub repository | This site is a Beta release provided “as is”, without any express or implied warranty; see Terms of Use, Disclaimer, and Copyright & Licenses for full terms."
+    },
+    {
+      "name": "顶栏四控件存在且英文标签就绪",
+      "ok": true,
+      "detail": "btn-fullscreen:Fullscreen:off | btn-sound:UI sound: on (click to mute):on | btn-theme:Switch to light theme:dark | btn-lang:Switch to Chinese:en"
+    },
+    {
+      "name": "顶栏在 1440 宽不溢出、语言按钮只显示「中」不被词典误译",
+      "ok": true,
+      "detail": "topbar=1440 actionsRight=1428 langBtn=\"中\""
+    },
+    {
+      "name": "英文模式 2D 预览/导出来源写入 html lang=en 与 htmlLang=en",
+      "ok": true,
+      "detail": "previewLangEn=true"
+    },
+    {
+      "name": "英文模式首屏：模板标题/舞台/配置均英文",
+      "ok": true,
+      "detail": "N Number Merge 2D Number Merge | Number Merge 2D Number Merge Slide and merge, climb higher Grid Kernel | 143 / 143 templates"
+    },
+    {
+      "name": "布局：页脚不遮挡工作区且不溢出视口",
+      "ok": true,
+      "detail": "ws.bottom=815.109375 footer.top=847.5 footer.bottom=900"
+    },
+    {
+      "name": "英文模式工作台可见文本零中文残留",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "英文模式生成管线抽屉零中文残留",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "英文模式制作档案弹窗：标题与统计为英文",
+      "ok": true,
+      "detail": "Production Record · Number Merge 2D 2d:2048 · v0.34.0 · Engine 0.34.0 · Generated 1/1/2027, 01:50:25 8 verified nodes 0 unverified nodes 0 missing nodes 2/3 gates passed 3 assets · 1.12 MB ✕ Close"
+    },
+    {
+      "name": "明暗切换：进入浅色主题并更新按钮文案",
+      "ok": true,
+      "detail": "{\"theme\":\"light\",\"label\":\"Switch to dark theme\",\"bg\":\"rgb(243, 239, 231)\",\"topBg\":\"linear-gradient(rgb(255, 253, 249), rgb(239, 233, 221))\"}"
+    },
+    {
+      "name": "声音开关：开 → 关 → 开，状态与文案同步",
+      "ok": true,
+      "detail": "on → off (UI sound: off (click to unmute)) → on"
+    },
+    {
+      "name": "全屏按钮触发 requestFullscreen 且无未捕获异常",
+      "ok": true,
+      "detail": "{\"fs\":true,\"pressed\":\"true\",\"toast\":\"\"}"
+    },
+    {
+      "name": "英文法律弹窗：使用条款打开且除品牌中文名外全英文",
+      "ok": true,
+      "detail": "Terms of Use"
+    },
+    {
+      "name": "英文法律弹窗：privacy 除品牌中文名外全英文且有正文",
+      "ok": true,
+      "detail": "Privacy Notice (922)"
+    },
+    {
+      "name": "英文法律弹窗：disclaimer 除品牌中文名外全英文且有正文",
+      "ok": true,
+      "detail": "Disclaimer (1663)"
+    },
+    {
+      "name": "英文法律弹窗：copyright 除品牌中文名外全英文且有正文",
+      "ok": true,
+      "detail": "Copyright & Licenses (1076)"
+    },
+    {
+      "name": "英文模式 3D 模板可见界面零中文残留",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "英文素材工坊：标题/筛选/卡片英文且可见文本零中文残留",
+      "ok": true,
+      "detail": "1,455 / 1,455 assets | tex-neon-sign-a Texture CC BY 4.0 153.3 KB | []"
+    },
+    {
+      "name": "英文素材详情：英文摘要 / 英文署名可复制无中文",
+      "ok": true,
+      "detail": "“tex-neon-sign-a” © SpecForge Contributors · CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) · Source: SpecForge Asset Forge (3d:lane-runner:tex-neon-sign-a) · Unmodified · AI-generated with ComfyUI 0.50.0 · ups"
+    },
+    {
+      "name": "英文素材工坊：过场视频筛选与详情零中文残留",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "切回中文：lang=zh-CN / 保留浅色主题 / 中文界面恢复",
+      "ok": true,
+      "detail": "{\"lang\":\"zh-CN\",\"theme\":\"light\",\"btn\":\"EN\",\"badge\":\"Beta 测试版\",\"footer\":\"Beta 测试版 · v0.2.0-beta.1\",\"stage\":\"数字合并 2D 数字合并 滑动合并，向更高数字进阶 Number Merge 网格内核\"}"
+    },
+    {
+      "name": "中文法律弹窗：免责声明打开",
+      "ok": true,
+      "detail": "法律与版权信息 · 免责声明"
+    },
+    {
+      "name": "移动端 390×844：加载不跳到底部 / 无横向溢出 / 顶栏工具与品牌不重叠 / 页脚可见",
+      "ok": true,
+      "detail": "{\"scrollY\":0,\"vw\":390,\"scrollW\":390,\"bodyW\":390,\"footer\":{\"top\":3561.078125,\"h\":142.25,\"w\":390},\"topbarH\":165.6875,\"topbarW\":390,\"actionsRect\":{\"top\":1,\"left\":246,\"right\":378,\"w\":132},\"brandRect\":{\"top\":0,\"right\":158.265625,\"w\":146.265625},\"betaVisible\":true,\"theme\":\"light\"}"
+    },
+    {
+      "name": "全程零未捕获异常 / 零控制台错误",
+      "ok": true,
+      "detail": "{\"exceptions\":0,\"consoleErrors\":0,\"loadingFailed\":2,\"samples\":[]}"
+    }
+  ],
+  "console": {
+    "exceptions": 0,
+    "consoleErrors": 0,
+    "loadingFailed": 2,
+    "samples": []
+  },
+  "d3Preview": {
+    "stage": "Lane Runner 3D 3D Runner Three lanes. Three worlds. One run.",
+    "insp": "Configure 3d:lane-runner 3D Engine Brand Game name 9/20 Subtitle 28/40 Look Theme skin Cream Noir Mint Sakura Midnight Ember Color preset Natural Neon Dusk Film Brand accent Gameplay options 6 options Difficulty Base speed and traffic density Relaxed Standard ",
+    "frameText": "BEST\n0\n中文\n♪\n⛶\n⚙\nThree lanes. Three worlds. One run.\nLane Dash\nLANE DASH · v0.19.0\nCHOOSE A MODE\nEndless Dash\nBEST 0\nSpeed keeps climbing. Run till the neon ends.\nNew world gate every 420m\nPLAY\nDaily Challenge\nToday's best 0\nOne seed a day. Same road for everyone.\nJan 1 · Today best 0\nPLAY\nTime Rush\nBEST 0\nBeat the clock — coins buy you time.\n60s · +0.18s per coin\nPLAY\nHow to Play\nv0.19.0 · Neon Du"
+  },
+  "passed": 25,
+  "total": 25
+}

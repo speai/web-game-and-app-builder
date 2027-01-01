@@ -4,6 +4,8 @@
 
 SpecForge（造游工坊）已以单仓公开主仓 **`speai/web-game-and-app-builder`** 上线：<https://forge.specul.com/>；旧 `speai/2d-game-generator` 已改名（GitHub 自动 301），原 2D 历史保留并整体迁入 `engines/2d/`。素材二进制与站点运行时预构建包走 GitHub Release，`main` 推送由根 `.github/workflows/deploy-pages.yml` 自动部署 GitHub Pages。
 
+**当前站点为 Beta 测试版 `v0.2.0-beta.1`**（2027-01-01 更新）：品牌旁 Beta 徽标、页脚版本号、顶部全屏 / 界面音效 / 明暗主题 / 中英切换四控件、完整英文界面（工作台、3D 分类与 GameSpec 外壳、Asset Forge 列表与详情、页脚与法律弹窗）、页脚版权与四个法律弹窗（使用条款 / 隐私 / 免责声明 / 版权与许可）。偏好存 `localStorage["specforge:site:v1"]`，`?lang=en|zh` 可强制语言。英文模式下 3D 预览通过 `g3d:*` 选项存档自动切为英文游戏界面；2D 引擎官方只支持基础双语导出（模板名/选项/`htmlLang`），游戏内固定标签仍为中文。源码：`apps/workbench/src/site-i18n.ts`、`i18n-catalog-extra.ts`、`main.ts`、`style.css`、`index.html`、`packages/engine-adapters/src/{types,engine2d}.ts`；3D `lane-runner` 修复了中英文副标题写反的一行（`engines/3d` 独立仓库）。验收：默认中文 `npm run smoke:workbench` 37/37；Beta 专项无头探针 25/25（报告 `docs/probes/2027-01-01-beta-ui-probe.json`）。
+
 ## 1. 关键入口
 
 - 公开主仓：<https://github.com/speai/web-game-and-app-builder>
