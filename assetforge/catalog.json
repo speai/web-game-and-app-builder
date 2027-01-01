@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "name": "SpecForge Asset Forge Catalog",
-  "generatedAt": "2026-12-31T17:46:10.842Z",
+  "generatedAt": "2027-01-01T13:01:45.997Z",
   "generatedBy": "scripts/build-assetforge.mjs",
   "policy": {
     "upstream": "只收零附加条件上游的产出：AI 素材用到的每个模型都必须在 model-licenses.csv 中 decision=approved、commercial_use=allowed、output_terms=no-restrictions（无营收门槛、无地域排除、无输出限制），且账本登记的原始许可为 Apache-2.0 / MIT；不满足的只归档、不进公开素材库、不签发对外授权。",
@@ -49,7 +49,7 @@
     "total": 1455,
     "published": 1455,
     "excluded": 0,
-    "bytes": 307563898,
+    "bytes": 308697364,
     "byEngine": {
       "3d": 1243,
       "2d": 212
@@ -630,7 +630,7 @@
       "title": "立体音轨",
       "category": "音乐节奏",
       "assets": 63,
-      "bytes": 16171995
+      "bytes": 17305461
     },
     "room-decor": {
       "slug": "room-decor",
@@ -41447,8 +41447,8 @@
       "title": "bgm-cyber-drift",
       "file": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-cyber-drift.mp3",
       "url": "/forge-assets/assetforge/file/rhythm3d/assets/audio/bgm-cyber-drift.mp3",
-      "bytes": 883243,
-      "sha256": "b605c2cabf10c879a99f9e3d9b7a0f4e1ca751348e7e841699c5ef1a83682cbf",
+      "bytes": 1261484,
+      "sha256": "ec19fe91e33b01bbb2d0687fbe0edc8ccadfd2146600dbc4581583ea46b73124",
       "license": "CC0-1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "upstreamLicense": "CC0-1.0",
@@ -41461,7 +41461,7 @@
       "prompt": null,
       "seed": null,
       "createdAt": "2026-12-30",
-      "note": "原创程序化合成 BGM；61.714s；140 BPM；36 小节；333 音符谱面；复古赛博原创曲目：140 BPM 合成波鼓机 + 驱动贝斯线 + 复古主音锯齿 + 宽 pad，小调推进；src=assets-src/rhythm3d/audio/compose_tracks.py · 2D L1 循环 BGM 跨引擎复用（1 个 2D 模板，文件只保留一份） · 2D 无缝循环母带派生（— dB → 0.74 dB）",
+      "note": "原创程序化合成 BGM；61.714s；140 BPM；36 小节；333 音符谱面；复古赛博原创曲目：140 BPM 合成波鼓机 + 驱动贝斯线 + 复古主音锯齿 + 宽 pad，小调推进；src=assets-src/rhythm3d/audio/compose_tracks.py；2027-01-01 AI 代理验收：线性增益归一至约 -16 LUFS、160kbps/48kHz（原 -8.x LUFS、112kbps、44.1kHz） · 2D L1 循环 BGM 跨引擎复用（1 个 2D 模板，文件只保留一份） · 2D 无缝循环母带派生（— dB → 0.74 dB）",
       "attribution": "「bgm-cyber-drift」· CC0 1.0 公有领域贡献（https://creativecommons.org/publicdomain/zero/1.0/）· 来源：SpecForge 素材工坊（3d:rhythm3d:bgm-cyber-drift）· 未改动",
       "tags": [
         "3d",
@@ -41479,7 +41479,7 @@
         "file": "library/2d/bgm-loops/rhythm3d__bgm-cyber-drift.mp3",
         "url": "/forge-assets/assetforge/file/2d/bgm-loops/rhythm3d__bgm-cyber-drift.mp3",
         "bytes": 1183828,
-        "sha256": "f39546e0c8427876bc4d527fc71d68a7db9c469cb017f366a654464052dc410f",
+        "sha256": "0644b3819261b326cf5c4e038fad604e6f5567cc46d490f05cd9f70e3bf78cee",
         "durationSec": 59.1,
         "bitRate": 160247,
         "sampleRate": 48000,
@@ -41489,7 +41489,7 @@
         "crossfadeSec": 2.5,
         "method": "trim-fade+equal-power-crossfade+edge-fade",
         "license": "CC-BY-4.0",
-        "sourceSha256": "b605c2cabf10c879a99f9e3d9b7a0f4e1ca751348e7e841699c5ef1a83682cbf",
+        "sourceSha256": "ec19fe91e33b01bbb2d0687fbe0edc8ccadfd2146600dbc4581583ea46b73124",
         "attributionNote": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.15s–61.75s，2.5s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
       }
     },
@@ -41506,8 +41506,8 @@
       "title": "bgm-neon-pulse",
       "file": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-neon-pulse.mp3",
       "url": "/forge-assets/assetforge/file/rhythm3d/assets/audio/bgm-neon-pulse.mp3",
-      "bytes": 859106,
-      "sha256": "18d0f006fd1a15ed6212928ee8f786bc12930a29b991fd588658243f126d99bd",
+      "bytes": 1227404,
+      "sha256": "5713337b3d261b5661aa40a7b45cf4da6c5a58a0076715d0ede87ab3775c137d",
       "license": "CC0-1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "upstreamLicense": "CC0-1.0",
@@ -41520,7 +41520,7 @@
       "prompt": null,
       "seed": null,
       "createdAt": "2026-12-30",
-      "note": "原创程序化合成 BGM；60s；128 BPM；32 小节；232 音符谱面；霓虹夜店原创曲目：128 BPM 四踩迪斯科鼓 + 放克贝斯 + 合成铜管切分 + 琶音，大调明快；src=assets-src/rhythm3d/audio/compose_tracks.py · 2D L1 循环 BGM 跨引擎复用（2 个 2D 模板，文件只保留一份） · 2D 无缝循环母带派生（— dB → 0.65 dB）",
+      "note": "原创程序化合成 BGM；60s；128 BPM；32 小节；232 音符谱面；霓虹夜店原创曲目：128 BPM 四踩迪斯科鼓 + 放克贝斯 + 合成铜管切分 + 琶音，大调明快；src=assets-src/rhythm3d/audio/compose_tracks.py；2027-01-01 AI 代理验收：线性增益归一至约 -16 LUFS、160kbps/48kHz（原 -8.x LUFS、112kbps、44.1kHz） · 2D L1 循环 BGM 跨引擎复用（2 个 2D 模板，文件只保留一份） · 2D 无缝循环母带派生（— dB → 0.65 dB）",
       "attribution": "「bgm-neon-pulse」· CC0 1.0 公有领域贡献（https://creativecommons.org/publicdomain/zero/1.0/）· 来源：SpecForge 素材工坊（3d:rhythm3d:bgm-neon-pulse）· 未改动",
       "tags": [
         "3d",
@@ -41539,7 +41539,7 @@
         "file": "library/2d/bgm-loops/rhythm3d__bgm-neon-pulse.mp3",
         "url": "/forge-assets/assetforge/file/2d/bgm-loops/rhythm3d__bgm-neon-pulse.mp3",
         "bytes": 1144940,
-        "sha256": "4bf552b76c1f341e15b6662c04aabd6961fadefcfd68700422cbf77863a50d94",
+        "sha256": "ae13a1effe2739518a963ad4c2168422e8dde0de3866edd9bebdee60a3919ef1",
         "durationSec": 57.15,
         "bitRate": 160271,
         "sampleRate": 48000,
@@ -41549,7 +41549,7 @@
         "crossfadeSec": 2.75,
         "method": "trim-fade+equal-power-crossfade+edge-fade",
         "license": "CC-BY-4.0",
-        "sourceSha256": "18d0f006fd1a15ed6212928ee8f786bc12930a29b991fd588658243f126d99bd",
+        "sourceSha256": "5713337b3d261b5661aa40a7b45cf4da6c5a58a0076715d0ede87ab3775c137d",
         "attributionNote": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.15s–60.05s，2.75s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
       }
     },
@@ -41566,8 +41566,8 @@
       "title": "bgm-starlight-rush",
       "file": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-starlight-rush.mp3",
       "url": "/forge-assets/assetforge/file/rhythm3d/assets/audio/bgm-starlight-rush.mp3",
-      "bytes": 903357,
-      "sha256": "36ff4d91fa3afd42b87969c4cca3fe205c9aa3c2344906c7b964b7a885b97b62",
+      "bytes": 1290284,
+      "sha256": "d40815c78e82d99e3f71d91f43f8e0e16cffe6f37eba4d66f8fff19fcc0e4047",
       "license": "CC0-1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "upstreamLicense": "CC0-1.0",
@@ -41580,7 +41580,7 @@
       "prompt": null,
       "seed": null,
       "createdAt": "2026-12-30",
-      "note": "原创程序化合成 BGM；63.158s；152 BPM；40 小节；378 音符谱面；星门原创曲目：152 BPM 高速电子鼓 + 星光铃音琶音 + 和声铺底 + 副歌高扬，收官曲；src=assets-src/rhythm3d/audio/compose_tracks.py · 2D L1 循环 BGM 跨引擎复用（3 个 2D 模板，文件只保留一份） · 2D 无缝循环母带派生（— dB → 1.39 dB）",
+      "note": "原创程序化合成 BGM；63.158s；152 BPM；40 小节；378 音符谱面；星门原创曲目：152 BPM 高速电子鼓 + 星光铃音琶音 + 和声铺底 + 副歌高扬，收官曲；src=assets-src/rhythm3d/audio/compose_tracks.py；2027-01-01 AI 代理验收：线性增益归一至约 -16 LUFS、160kbps/48kHz（原 -8.x LUFS、112kbps、44.1kHz） · 2D L1 循环 BGM 跨引擎复用（3 个 2D 模板，文件只保留一份） · 2D 无缝循环母带派生（— dB → 1.38 dB）",
       "attribution": "「bgm-starlight-rush」· CC0 1.0 公有领域贡献（https://creativecommons.org/publicdomain/zero/1.0/）· 来源：SpecForge 素材工坊（3d:rhythm3d:bgm-starlight-rush）· 未改动",
       "tags": [
         "3d",
@@ -41600,7 +41600,7 @@
         "file": "library/2d/bgm-loops/rhythm3d__bgm-starlight-rush.mp3",
         "url": "/forge-assets/assetforge/file/2d/bgm-loops/rhythm3d__bgm-starlight-rush.mp3",
         "bytes": 1215052,
-        "sha256": "7b5ebd093297c219154ebaa93a48b8827dbcee6f8575bc06d940d6a80362faf4",
+        "sha256": "fa71fcde4f1d3e94c805a5fa5ec4edf789466e578dde4cc714a4e4b6a1595061",
         "durationSec": 60.65,
         "bitRate": 160270,
         "sampleRate": 48000,
@@ -41610,7 +41610,7 @@
         "crossfadeSec": 1.75,
         "method": "trim-fade+equal-power-crossfade+edge-fade",
         "license": "CC-BY-4.0",
-        "sourceSha256": "36ff4d91fa3afd42b87969c4cca3fe205c9aa3c2344906c7b964b7a885b97b62",
+        "sourceSha256": "d40815c78e82d99e3f71d91f43f8e0e16cffe6f37eba4d66f8fff19fcc0e4047",
         "attributionNote": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.75s–63.15s，1.75s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）"
       }
     },

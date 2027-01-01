@@ -12,7 +12,7 @@
   },
   "version": "0.34.0",
   "engineVersion": "0.34.0",
-  "generatedAt": "2027-01-01T09:56:27.538Z",
+  "generatedAt": "2027-01-01T13:02:03.077Z",
   "generatedBy": "scripts/build-gamespec.mjs",
   "summary": "每局五句原创练习文本，支持英文 / 中文与单词 / 句子 / 混合三种模式。逐字高亮正确与错误输入，完成后自动进入下一句，按每句长度与击键失误计分，最佳成绩分别保存。",
   "stats": {
@@ -24,7 +24,7 @@
     "gatesPassed": 2,
     "gatesFailed": 0,
     "assets": 3,
-    "assetsBytes": 915584
+    "assetsBytes": 1283882
   },
   "licenseSummary": {
     "code": "MIT",
@@ -278,13 +278,13 @@
       "outputs": [
         {
           "path": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-neon-pulse.mp3",
-          "bytes": 859106,
-          "sha256": "18d0f006fd1a15ed6212928ee8f786bc12930a29b991fd588658243f126d99bd"
+          "bytes": 1227404,
+          "sha256": "5713337b3d261b5661aa40a7b45cf4da6c5a58a0076715d0ede87ab3775c137d"
         },
         {
           "path": "library/2d/bgm-loops/rhythm3d__bgm-neon-pulse.mp3",
           "bytes": 1144940,
-          "sha256": "4bf552b76c1f341e15b6662c04aabd6961fadefcfd68700422cbf77863a50d94",
+          "sha256": "ae13a1effe2739518a963ad4c2168422e8dde0de3866edd9bebdee60a3919ef1",
           "label": "2D 无缝循环母带",
           "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.15s–60.05s，2.75s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）",
           "noteEn": "Change note: a 2D seamless-loop master was derived from the source track (fade trim to 0.15s–60.05s; 2.75s equal-power crossfade loop; 4 ms edge anti-click slope; 48 kHz stereo MP3 160 kbps)."
@@ -293,7 +293,7 @@
       "durationMs": null,
       "status": "verified",
       "license": "CC0-1.0",
-      "note": "L1 循环 BGM 跨引擎复用 3d:rhythm3d:bgm-neon-pulse（839.0 KB，程序化原创 · CC0 1.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.15s–60.05s + 2.75s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1118.1 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "note": "L1 循环 BGM 跨引擎复用 3d:rhythm3d:bgm-neon-pulse（1198.6 KB，程序化原创 · CC0 1.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.15s–60.05s + 2.75s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1118.1 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
       "evidence": [
         "library/2d/bgm-map.json",
         "assetforge/catalog.json",
@@ -304,7 +304,7 @@
       ],
       "titleEn": "L1 loop BGM · reused published 3D track",
       "toolEn": "Reused published 3D BGM (3d:rhythm3d:bgm-neon-pulse) → inlined by compose at runtime (standard tier)",
-      "noteEn": "L1 loop BGM reuses 3d:rhythm3d:bgm-neon-pulse cross-engine (839.0 KB, procedural original · CC0 1.0); the 3D source is stored once and was not regenerated; the 2D runtime uses a 2D-exclusive seamless-loop master (1118.1 KB; exported attribution notes the edit); inlined into exported HTML for standard / rich tiers (unlock on first gesture / loop / persisted mute / pause when backgrounded); light and none tiers omit BGM; no human listening review (objective acoustic QC only)."
+      "noteEn": "L1 loop BGM reuses 3d:rhythm3d:bgm-neon-pulse cross-engine (1198.6 KB, procedural original · CC0 1.0); the 3D source is stored once and was not regenerated; the 2D runtime uses a 2D-exclusive seamless-loop master (1118.1 KB; exported attribution notes the edit); inlined into exported HTML for standard / rich tiers (unlock on first gesture / loop / persisted mute / pause when backgrounded); light and none tiers omit BGM; no human listening review (objective acoustic QC only)."
     },
     {
       "id": "2d:quiz-typing:ai-texture",

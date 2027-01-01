@@ -92,7 +92,7 @@ test('3D 档案如实汇总账本素材、出图任务、BGM 与 20 套过场视
   assert.equal(three.reduce((s, x) => s + x.stats.assets, 0), ledgerRows);
   assert.equal(ledgerRows, 1243);
   assert.equal(three.reduce((s, x) => s + x.stats.assetsBytes, 0), ledgerBytes);
-  assert.equal(ledgerBytes, 302144142);
+  assert.equal(ledgerBytes, 303277608);
 
   let comfyNodes = 0;
   let bgmNodes = 0;

@@ -38,6 +38,26 @@ const APPS = [
   { slug: 'color-palette', title: '配色生成器', enTitle: 'Color Palette', marker: 'id="palette"' },
 ];
 
+// 触控验收：用 CDP 真实 touchStart/touchEnd 点击主控件，并读取点击前后的状态指纹（必须发生变化）。
+const TOUCH = {
+  pomodoro: { sel: '#toggle', read: "document.querySelector('#toggle').textContent.trim()" },
+  'unit-converter': { sel: '.cat[data-cat="temperature"]', read: "document.getElementById('resultUnit').textContent.trim()" },
+  flashcards: { sel: '#card', read: "document.getElementById('card').getAttribute('aria-pressed')" },
+  'event-landing': { sel: '#ctaBtn', read: "document.getElementById('rsvpDialog').open" },
+  'white-noise': { sel: '#playBtn', read: "document.getElementById('statusPill').textContent.trim()" },
+  'cover-studio': { sel: '#svgBtn', read: "document.getElementById('toast').textContent.trim()" },
+  countdown: { sel: '#shareBtn', read: "document.getElementById('toast').textContent.trim()" },
+  quiz: { sel: '#startBtn', read: "document.getElementById('startView').hidden" },
+  invitation: {
+    sel: '#rsvpBtn',
+    setup: "(() => { const set=(id,v)=>{ const el=document.getElementById(id); const proto=el.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype; Object.getOwnPropertyDescriptor(proto,'value').set.call(el,v); el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true})); }; set('rsvpName','Ada'); set('rsvpGuests','2'); return true; })()",
+    read: "document.getElementById('rsvpResult').hidden",
+  },
+  portfolio: { sel: '.filters .chip[data-filter="system"]', read: "document.querySelectorAll('#projectGrid .proj').length" },
+  'split-bill': { sel: '#plusPerson', read: "document.getElementById('peopleCount').textContent.trim()" },
+  'color-palette': { sel: '#shuffleBtn', read: "document.getElementById('baseInput').value" },
+};
+
 if (!fs.existsSync(path.join(DIST, 'index.html'))) {
   console.error('[probe-webapps] 缺少 apps/workbench/dist —— 先运行 npm run workbench:build');
   process.exit(2);
@@ -95,6 +115,7 @@ function serveZip(zipMap) {
         'Content-Type': MIME[path.extname(name).toLowerCase()] || 'application/octet-stream',
         'Content-Length': item.data.length,
         'Cache-Control': 'no-store',
+        'Connection': 'close',
       });
       res.end(item.data);
     });
@@ -103,10 +124,24 @@ function serveZip(zipMap) {
       const { port } = server.address();
       resolve({
         url: `http://127.0.0.1:${port}/index.html`,
-        close: () => new Promise((r) => server.close(() => r())),
+        close: () => new Promise((r) => { server.close(() => r()); server.closeAllConnections?.(); }),
       });
     });
   });
+}
+
+async function touchTap(page, selector) {
+  const locate = `(() => { const el = document.querySelector(${JSON.stringify(selector)}); if (!el) return { error: 'missing selector' }; el.scrollIntoView({ block: 'center', inline: 'center' }); const r = el.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width, h: r.height, vw: innerWidth, vh: innerHeight }; })()`;
+  let pos = await page.evaluate(locate);
+  if (pos?.error) throw new Error(pos.error);
+  await sleep(120);
+  pos = await page.evaluate(locate);
+  if (!(pos.x > 0 && pos.x < pos.vw && pos.y > 0 && pos.y < pos.vh)) throw new Error(`touch target off-screen: ${JSON.stringify(pos)}`);
+  await page.s('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: pos.x, y: pos.y, id: 1, radiusX: 6, radiusY: 6, force: 1 }] });
+  await sleep(45);
+  await page.s('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  await sleep(350);
+  return pos;
 }
 
 let server = null;
@@ -668,6 +703,10 @@ try {
       const exPwa = await doExport('pwa');
       const pwaPath = await waitDownload(dlDir, exPwa.file);
       const pwaBuf = await fsp.readFile(pwaPath);
+      // 稳定快照：供 probe-device-acceptance 的 --app 独立窗口 standalone 实测复用（临时目录，不进仓库）
+      const pwaSnapDir = process.env.WEBAPPS_PWA_SNAPSHOT ? path.resolve(process.env.WEBAPPS_PWA_SNAPSHOT) : path.join(os.tmpdir(), 'forge-pwa-snapshot');
+      await fsp.mkdir(pwaSnapDir, { recursive: true });
+      await fsp.copyFile(pwaPath, path.join(pwaSnapDir, `${app.slug}-pwa.zip`));
       const zipPwa = unzip(pwaBuf);
       const pwaIdx = zipPwa.get('index.html')?.data.toString('utf8') ?? '';
       const pwaManifest = JSON.parse(zipPwa.get('manifest.webmanifest')?.data.toString('utf8') || '{}');
@@ -679,14 +718,14 @@ try {
       exportInfo.pwa = { file: exPwa.file, bytes: pwaBuf.length, reported: exPwa.bytes, entries: zipPwa.size };
       add(`${app.slug} PWA 套件 ZIP：index/manifest/sw/192+512 图标/README/ATTRIBUTION 齐全；manifest standalone + 相对 start_url；index 注册本地 sw.js；SW 预缓存；图标为合法 PNG；README/ATTRIBUTION 含 MIT + CC0-1.0`,
         pwaBuf.length === exPwa.bytes && ['index.html', 'manifest.webmanifest', 'sw.js', 'icons/icon-192.png', 'icons/icon-512.png', 'README.txt', 'ATTRIBUTION.txt'].every((n) => zipPwa.has(n)) &&
-          pwaIdx.includes('serviceWorker.register("./sw.js")') && pwaIdx.includes('--bg:#f5f0e6') && pwaManifest.display === 'standalone' && pwaManifest.start_url === './index.html' && pwaManifest.icons?.length === 2 && pwaManifest.theme_color === '#c4561f' &&
+          pwaIdx.includes('serviceWorker.register("./sw.js")') && pwaIdx.includes('rel="manifest"') && pwaIdx.includes('./manifest.webmanifest') && pwaIdx.includes('name="theme-color"') && pwaIdx.includes('apple-mobile-web-app-capable') && pwaIdx.includes('--bg:#f5f0e6') && pwaManifest.display === 'standalone' && pwaManifest.start_url === './index.html' && pwaManifest.icons?.length === 2 && pwaManifest.theme_color === '#c4561f' &&
           pwaSw.includes('ASSETS') && pwaSw.includes("'./index.html'") && pwaSw.includes("'./icons/icon-512.png'") &&
           pwaIcon192 && pwaIcon192.length > 400 && pwaIcon192[0] === 0x89 && pwaIcon192.subarray(1, 4).toString('latin1') === 'PNG' &&
           pwaIcon512 && pwaIcon512.length > 1000 && pwaIcon512[0] === 0x89 &&
           pwaReadme.includes('MIT') && pwaReadme.includes('CC0-1.0') && pwaAttr.includes('MIT') && pwaAttr.includes('CC0-1.0'),
         `${exPwa.file} ${(pwaBuf.length / 1024).toFixed(1)}KB · ${zipPwa.size} 文件 · manifest="${pwaManifest.name}" theme=${pwaManifest.theme_color}`);
 
-      // PWA 真实离线复验：本地静态托管 → 等 Service Worker 接管并缓存 → CDP 断网 → 重新加载，界面仍完整可用
+      // PWA 真实离线 + 设备仿真复验：本地静态托管 → SW 接管并缓存 → Chromium 可安装性 → standalone/reduced-motion 仿真 → 断网重载 → 真实触控点击
       {
         let pwaServer = null;
         let pwaPage = null;
@@ -694,22 +733,64 @@ try {
         try {
           pwaServer = await serveZip(zipPwa);
           pwaPage = await openPage(conn, 'about:blank', { width: 390, height: 844, mobile: true, buckets: pwaBuckets });
+          await pwaPage.s('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 5 });
           await pwaPage.goto(pwaServer.url, 1200);
           await pwaPage.waitFor(`document.readyState === 'complete' && !!document.querySelector('[${app.marker}]')`, 15000, `${app.slug} PWA online`);
           const swReg = await pwaPage.evaluate(`(async () => { const reg = await navigator.serviceWorker.ready; return { scope: reg.scope, active: !!reg.active, caches: await caches.keys() }; })()`, { awaitPromise: true });
           await pwaPage.waitFor('!!navigator.serviceWorker.controller', 10000, `${app.slug} PWA SW controller`);
           const cacheInfo = await pwaPage.evaluate(`(async () => { const keys = await caches.keys(); const c = await caches.open(keys[0]); return { keys, entries: (await c.keys()).map((r) => new URL(r.url).pathname) }; })()`, { awaitPromise: true });
+
+          // Chromium 安装性 / Web App Manifest 校验（真实浏览器安装条件）
+          let installInfo = { manifestUrl: '', manifestErrors: [], installabilityErrors: [], parsedDisplay: null, error: null };
+          try {
+            const man = await pwaPage.s('Page.getAppManifest');
+            const inst = await pwaPage.s('Page.getInstallabilityErrors');
+            installInfo = {
+              manifestUrl: man.url || '',
+              manifestErrors: (man.errors || []).map((e) => e.message || e.errorType || JSON.stringify(e)).slice(0, 5),
+              installabilityErrors: (inst.installabilityErrors || []).map((e) => e.errorId).slice(0, 8),
+              parsedDisplay: (() => { try { return JSON.parse(man.data || '{}').display || null; } catch { return null; } })(),
+              error: null,
+            };
+          } catch (e) { installInfo.error = String(e).slice(0, 300); }
+          entry.pwaInstall = installInfo;
+          const okInstall = !installInfo.error && installInfo.installabilityErrors.length === 0 && installInfo.manifestErrors.length === 0 && installInfo.parsedDisplay === 'standalone' && /manifest\.webmanifest/.test(installInfo.manifestUrl);
+          add(`${app.slug} PWA 可安装性：Chromium Manifest 解析 0 错误 + getInstallabilityErrors 0 项（满足浏览器安装条件）`, okInstall,
+            `errors=${JSON.stringify(installInfo.installabilityErrors)} manifestErrors=${JSON.stringify(installInfo.manifestErrors)} display=${installInfo.parsedDisplay || '-'} ${installInfo.error || ''}`);
+
+          // prefers-reduced-motion 仿真：所有元素 animation / transition 时长降级至 ≤ 0.002s
+          await pwaPage.s('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
+          const motion = await pwaPage.evaluate(`(() => { let maxA = 0, maxT = 0; for (const el of document.querySelectorAll('*')) { for (const p of [null, '::before', '::after']) { const cs = getComputedStyle(el, p); for (const v of cs.animationDuration.split(',')) maxA = Math.max(maxA, parseFloat(v) || 0); for (const v of cs.transitionDuration.split(',')) maxT = Math.max(maxT, parseFloat(v) || 0); } } return { reduce: matchMedia('(prefers-reduced-motion: reduce)').matches, maxAnimSec: maxA, maxTransitionSec: maxT }; })()`);
+          await pwaPage.s('Emulation.setEmulatedMedia', { features: [] });
+          entry.pwaMotion = motion;
+          const okMotion = motion.reduce === true && motion.maxAnimSec <= 0.002 && motion.maxTransitionSec <= 0.002;
+          add(`${app.slug} 减少动效仿真：prefers-reduced-motion 命中，全部元素 animation / transition ≤ 0.002s`, okMotion,
+            `reduce=${motion.reduce} maxAnim=${motion.maxAnimSec}s maxTransition=${motion.maxTransitionSec}s`);
+
           await pwaPage.s('Network.emulateNetworkConditions', { offline: true, latency: 0, downloadThroughput: 0, uploadThroughput: 0 });
           await pwaPage.goto(pwaServer.url, 1000);
           await pwaPage.waitFor(`document.readyState === 'complete' && !!document.querySelector('[${app.marker}]')`, 12000, `${app.slug} PWA offline reload`);
-          const offlineState = await pwaPage.evaluate(`(() => { const nav = performance.getEntriesByType('navigation')[0]; return { online: navigator.onLine, controller: !!navigator.serviceWorker.controller, marker: !!document.querySelector('[${app.marker}]'), title: document.title, textLen: document.body.innerText.trim().length, bg: getComputedStyle(document.body).backgroundColor, transferSize: nav ? nav.transferSize : -1 }; })()`);
-          const okOffline = offlineState.online === false && offlineState.controller && offlineState.marker && offlineState.title.length > 0 && offlineState.textLen > 8 && offlineState.bg === 'rgb(245, 240, 230)' && pwaBuckets.exceptions.length === 0 && pwaBuckets.consoleErrors.length === 0;
+          const offlineState = await pwaPage.evaluate(`(() => { const nav = performance.getEntriesByType('navigation')[0]; return { online: navigator.onLine, controller: !!navigator.serviceWorker.controller, marker: !!document.querySelector('[${app.marker}]'), title: document.title, textLen: document.body.innerText.trim().length, bg: getComputedStyle(document.body).backgroundColor, transferSize: nav ? nav.transferSize : -1, dclMs: nav ? Math.round(nav.domContentLoadedEventEnd) : -1, loadMs: nav ? Math.round(nav.loadEventEnd) : -1, domNodes: document.getElementsByTagName('*').length }; })()`);
+          const okOffline = offlineState.online === false && offlineState.controller && offlineState.marker && offlineState.title.length > 0 && offlineState.textLen > 8 && offlineState.bg === 'rgb(245, 240, 230)' && offlineState.transferSize === 0 && offlineState.dclMs >= 0 && offlineState.dclMs < 3000 && pwaBuckets.exceptions.length === 0 && pwaBuckets.consoleErrors.length === 0;
           entry.pwaOffline = { ...offlineState, swScope: swReg.scope, swActive: swReg.active, cacheKeys: cacheInfo.keys, cached: cacheInfo.entries, buckets: pwaBuckets };
           add(`${app.slug} PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用（标题/主控件/纸感底色/0 异常）`, okOffline,
-            `online=${offlineState.online} controller=${offlineState.controller} title="${offlineState.title}" cached=${cacheInfo.entries.length} transferSize=${offlineState.transferSize} exceptions=${pwaBuckets.exceptions.length} consoleErrors=${pwaBuckets.consoleErrors.length}`);
+            `online=${offlineState.online} controller=${offlineState.controller} title="${offlineState.title}" cached=${cacheInfo.entries.length} transferSize=${offlineState.transferSize} dclMs=${offlineState.dclMs} exceptions=${pwaBuckets.exceptions.length} consoleErrors=${pwaBuckets.consoleErrors.length}`);
+
+          // 真实触控：CDP touchStart/touchEnd 点击主控件，状态指纹必须发生变化
+          const tcfg = TOUCH[app.slug];
+          if (!tcfg) throw new Error(`missing TOUCH config: ${app.slug}`);
+          if (tcfg.setup) await pwaPage.evaluate(tcfg.setup);
+          const before = await pwaPage.evaluate(tcfg.read);
+          const pos = await touchTap(pwaPage, tcfg.sel);
+          const after = await pwaPage.evaluate(tcfg.read);
+          const changed = JSON.stringify(before) !== JSON.stringify(after);
+          const okSize = pos.w >= 24 && pos.h >= 24;
+          entry.pwaTouch = { selector: tcfg.sel, before, after, changed, target: { w: Math.round(pos.w), h: Math.round(pos.h) }, okSize, x: Math.round(pos.x), y: Math.round(pos.y) };
+          add(`${app.slug} 真实触控：CDP touchStart/touchEnd 命中主控件，状态由 ${JSON.stringify(before)} → ${JSON.stringify(after)}（触控目标 ${Math.round(pos.w)}×${Math.round(pos.h)}）`, changed && okSize,
+            `selector=${tcfg.sel} before=${JSON.stringify(before)} after=${JSON.stringify(after)} target=${Math.round(pos.w)}×${Math.round(pos.h)} touched=(${Math.round(pos.x)},${Math.round(pos.y)})`);
         } catch (e) {
           entry.pwaOffline = { error: String(e).slice(0, 500), buckets: pwaBuckets };
-          add(`${app.slug} PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用`, false, String(e).slice(0, 300));
+          add(`${app.slug} PWA 设备仿真/离线复验`, false, String(e).slice(0, 300));
         } finally {
           try { if (pwaPage) await pwaPage.close(); } catch { /* ignore */ }
           try { if (pwaServer) await pwaServer.close(); } catch { /* ignore */ }

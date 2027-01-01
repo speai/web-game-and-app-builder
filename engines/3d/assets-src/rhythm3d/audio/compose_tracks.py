@@ -350,7 +350,7 @@ def compose(track):
 # ----------------------------------------------------------------- SFX
 
 
-def write_mp3(buf, path: Path, bitrate: str, channels: int) -> int:
+def write_mp3(buf, path: Path, bitrate: str, channels: int, out_rate: int | None = None) -> int:
     path.parent.mkdir(parents=True, exist_ok=True)
     data = np.clip(buf.T if buf.ndim == 2 else buf, -1.0, 1.0)
     pcm = (data * 32767.0).astype("<i2")
@@ -362,7 +362,8 @@ def write_mp3(buf, path: Path, bitrate: str, channels: int) -> int:
             w.setsampwidth(2)
             w.setframerate(SR)
             w.writeframes(pcm.tobytes())
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-codec:a", "libmp3lame", "-b:a", bitrate, "-ac", str(channels), str(path)], check=True)
+        rate_args = ["-ar", str(out_rate)] if out_rate else []
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, *rate_args, "-codec:a", "libmp3lame", "-b:a", bitrate, "-ac", str(channels), str(path)], check=True)
     finally:
         os.unlink(tmp)
     return path.stat().st_size
@@ -454,10 +455,16 @@ def main():
 
     if args.only in ("bgm", "all"):
         tracks_meta = []
+        # 2027-01-01 AI 代理验收：三首曲目原始母带比其余 BGM 高 7–8 dB（-8.3~-9.1 LUFS）且仅 112kbps/44.1kHz；
+        # 线性增益归一到约 -16 LUFS、真峰值 ≤ -1.3 dBFS，并输出 160kbps/48kHz，与其他 2D/3D BGM 保持一致。
+        bgm_gain_db = {"neon-pulse": -6.9, "cyber-drift": -7.5, "starlight-rush": -7.7}
         for track in TRACKS:
             buf, total, chart = compose(track)
+            gain_db = bgm_gain_db.get(track["id"], 0.0)
+            if gain_db:
+                buf = buf * (10.0 ** (gain_db / 20.0))
             path = OUT / f"bgm-{track['id']}.mp3"
-            write_mp3(buf, path, "112k", 2)
+            write_mp3(buf, path, "160k", 2, out_rate=48000)
             dur_ms = int(round(total * 1000))
             manifest["bgm"][f"bgm-{track['id']}"] = {
                 "file": path.name,

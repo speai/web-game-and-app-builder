@@ -1,8 +1,8 @@
 # SpecForge 素材工坊 · 对外署名清单（Asset Forge Attribution）
 
 > 本文件由 `scripts/build-assetforge.mjs` 从 `engines/3d/docs/assets-ledger.csv`、`library/2d/ledger.csv` 与 `assetforge/catalog.json` 自动生成，请勿手改。
-> 生成时间：2026-12-31T17:46:10.842Z
-> 素材总数：1,455 件 · CC BY 4.0 949 件 / CC0 1.0 506 件 · 合计 293.32 MB · 来源：3D 引擎素材账本（20 个模板）+ 2D 主视觉库 library/2d（212 张），2D / 3D 共用同一素材库
+> 生成时间：2027-01-01T13:01:45.997Z
+> 素材总数：1,455 件 · CC BY 4.0 949 件 / CC0 1.0 506 件 · 合计 294.40 MB · 来源：3D 引擎素材账本（20 个模板）+ 2D 主视觉库 library/2d（212 张），2D / 3D 共用同一素材库
 
 ## 怎么署名
 
@@ -910,7 +910,7 @@
 - `3d:golf3d:outro` — CC BY 4.0 — 「迷你高尔夫 · 片尾视频」© SpecForge Contributors · CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）· 来源：SpecForge 素材工坊（3d:golf3d:outro）· 未改动 · 上游模型 Wan2.2 I2V-A14B high-noise nvfp4（Apache-2.0） + Wan2.2 I2V-A14B low-noise nvfp4（Apache-2.0） + UMT5-XXL fp8 scaled (Wan text encoder)（Apache-2.0） + Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)（Apache-2.0） + CLIP ViT-H/14 vision encoder (Wan I2V)（Apache-2.0）
 - `3d:golf3d:transition` — CC BY 4.0 — 「迷你高尔夫 · 开局转场视频」© SpecForge Contributors · CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）· 来源：SpecForge 素材工坊（3d:golf3d:transition）· 未改动 · 上游模型 Wan2.2 I2V-A14B high-noise nvfp4（Apache-2.0） + Wan2.2 I2V-A14B low-noise nvfp4（Apache-2.0） + UMT5-XXL fp8 scaled (Wan text encoder)（Apache-2.0） + Wan2.1 VAE (used by Wan2.2 14B I2V/T2V)（Apache-2.0） + CLIP ViT-H/14 vision encoder (Wan I2V)（Apache-2.0）
 
-### 3D · 立体音轨（rhythm3d）— 63 件 · 15.42 MB
+### 3D · 立体音轨（rhythm3d）— 63 件 · 16.50 MB
 
 - `3d:rhythm3d:tex-rhythm3d-art-cosmic` — CC BY 4.0 — 「tex-rhythm3d-art-cosmic」© SpecForge Contributors · CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）· 来源：SpecForge 素材工坊（3d:rhythm3d:tex-rhythm3d-art-cosmic）· 未改动 · 上游模型 Z-Image-Turbo int8（Apache-2.0） + Qwen3-4B（Apache-2.0） + FLUX.1 schnell VAE / Z-Image VAE（Apache-2.0）
 - `3d:rhythm3d:tex-rhythm3d-art-cyber` — CC BY 4.0 — 「tex-rhythm3d-art-cyber」© SpecForge Contributors · CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）· 来源：SpecForge 素材工坊（3d:rhythm3d:tex-rhythm3d-art-cyber）· 未改动 · 上游模型 Z-Image-Turbo int8（Apache-2.0） + Qwen3-4B（Apache-2.0） + FLUX.1 schnell VAE / Z-Image VAE（Apache-2.0）

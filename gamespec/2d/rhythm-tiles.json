@@ -12,7 +12,7 @@
   },
   "version": "0.34.0",
   "engineVersion": "0.34.0",
-  "generatedAt": "2027-01-01T09:56:27.589Z",
+  "generatedAt": "2027-01-01T13:02:03.129Z",
   "generatedBy": "scripts/build-gamespec.mjs",
   "summary": "四轨下落式节奏游戏：极光漫游、脉冲街区、火箭跑道三首原创曲目，舒缓 / 标准 / 疾速三档流速，练习 / 挑战两种模式。支持长条长按与双押同时按键，完整结算准确率与 S–C 评级。",
   "stats": {
@@ -24,7 +24,7 @@
     "gatesPassed": 2,
     "gatesFailed": 0,
     "assets": 3,
-    "assetsBytes": 980693
+    "assetsBytes": 1367620
   },
   "licenseSummary": {
     "code": "MIT",
@@ -283,13 +283,13 @@
       "outputs": [
         {
           "path": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-starlight-rush.mp3",
-          "bytes": 903357,
-          "sha256": "36ff4d91fa3afd42b87969c4cca3fe205c9aa3c2344906c7b964b7a885b97b62"
+          "bytes": 1290284,
+          "sha256": "d40815c78e82d99e3f71d91f43f8e0e16cffe6f37eba4d66f8fff19fcc0e4047"
         },
         {
           "path": "library/2d/bgm-loops/rhythm3d__bgm-starlight-rush.mp3",
           "bytes": 1215052,
-          "sha256": "7b5ebd093297c219154ebaa93a48b8827dbcee6f8575bc06d940d6a80362faf4",
+          "sha256": "fa71fcde4f1d3e94c805a5fa5ec4edf789466e578dde4cc714a4e4b6a1595061",
           "label": "2D 无缝循环母带",
           "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.75s–63.15s，1.75s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）",
           "noteEn": "Change note: a 2D seamless-loop master was derived from the source track (fade trim to 0.75s–63.15s; 1.75s equal-power crossfade loop; 4 ms edge anti-click slope; 48 kHz stereo MP3 160 kbps)."
@@ -298,7 +298,7 @@
       "durationMs": null,
       "status": "verified",
       "license": "CC0-1.0",
-      "note": "L1 循环 BGM 跨引擎复用 3d:rhythm3d:bgm-starlight-rush（882.2 KB，程序化原创 · CC0 1.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.75s–63.15s + 1.75s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1186.6 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "note": "L1 循环 BGM 跨引擎复用 3d:rhythm3d:bgm-starlight-rush（1260.0 KB，程序化原创 · CC0 1.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.75s–63.15s + 1.75s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1186.6 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
       "evidence": [
         "library/2d/bgm-map.json",
         "assetforge/catalog.json",
@@ -309,7 +309,7 @@
       ],
       "titleEn": "L1 loop BGM · reused published 3D track",
       "toolEn": "Reused published 3D BGM (3d:rhythm3d:bgm-starlight-rush) → inlined by compose at runtime (standard tier)",
-      "noteEn": "L1 loop BGM reuses 3d:rhythm3d:bgm-starlight-rush cross-engine (882.2 KB, procedural original · CC0 1.0); the 3D source is stored once and was not regenerated; the 2D runtime uses a 2D-exclusive seamless-loop master (1186.6 KB; exported attribution notes the edit); inlined into exported HTML for standard / rich tiers (unlock on first gesture / loop / persisted mute / pause when backgrounded); light and none tiers omit BGM; no human listening review (objective acoustic QC only)."
+      "noteEn": "L1 loop BGM reuses 3d:rhythm3d:bgm-starlight-rush cross-engine (1260.0 KB, procedural original · CC0 1.0); the 3D source is stored once and was not regenerated; the 2D runtime uses a 2D-exclusive seamless-loop master (1186.6 KB; exported attribution notes the edit); inlined into exported HTML for standard / rich tiers (unlock on first gesture / loop / persisted mute / pause when backgrounded); light and none tiers omit BGM; no human listening review (objective acoustic QC only)."
     },
     {
       "id": "2d:rhythm-tiles:ai-texture",

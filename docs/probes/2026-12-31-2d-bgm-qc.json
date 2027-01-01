@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-31T17:55:28.766Z",
+  "generatedAt": "2027-01-01T13:03:33.856Z",
   "generatedBy": "scripts/qc-2d-assets.mjs（npm run qc:2d）",
   "scope": "51 首被 2D 复用的 3D 已入库 BGM 的 2D 运行时文件（39 首 2D 专属无缝循环母带 + 12 首源文件，覆盖 123 个 2D 模板）",
   "method": "ffprobe（时长/码率/采样率/声道）+ ffmpeg astats（Overall 峰值/RMS/DC offset；首尾各 0.5s RMS 差作循环能量连续性指标）+ PCM 解码（循环点相邻样本跳变比 boundaryJumpRatio）；循环母带另校验 sha256 / 字节数 / 3D 源文件哈希",
@@ -16,7 +16,7 @@
     "seamWarnings": 0,
     "tailSilent": 0,
     "totalBytes": 55050632,
-    "totalSourceBytes": 58393421
+    "totalSourceBytes": 59526887
   },
   "thresholds": {
     "durationSec": [
@@ -45,14 +45,14 @@
       "mean": 160305.2
     },
     "peakDb": {
-      "min": -7.99,
-      "max": -0.8,
-      "mean": -3.58
+      "min": -8.91,
+      "max": -1.5,
+      "mean": -4.04
     },
     "rmsDb": {
       "min": -22.1,
-      "max": -9.8,
-      "mean": -18.35
+      "max": -17.53,
+      "mean": -18.8
     },
     "dcOffset": {
       "min": 0,
@@ -342,11 +342,11 @@
       "runtimeMaster": "loop2d",
       "file": "library/2d/bgm-loops/rhythm3d__bgm-neon-pulse.mp3",
       "bytes": 1144940,
-      "sha256": "4bf552b76c1f341e15b6662c04aabd6961fadefcfd68700422cbf77863a50d94",
+      "sha256": "ae13a1effe2739518a963ad4c2168422e8dde0de3866edd9bebdee60a3919ef1",
       "sourceFile": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-neon-pulse.mp3",
-      "sourceBytes": 859106,
+      "sourceBytes": 1227404,
       "sourceSeamDiffDb": null,
-      "sourceBitRate": 112118,
+      "sourceBitRate": 160183,
       "loop": {
         "crossfadeSec": 2.75,
         "trimStartSec": 0.15,
@@ -363,14 +363,14 @@
       "sampleRate": 48000,
       "channels": 2,
       "codec": "mp3",
-      "peakDb": -0.993396,
-      "rmsDb": -10.234962,
-      "dcOffset": 0.002435,
-      "headRmsDb": -17.145829,
-      "tailRmsDb": -16.863928,
+      "peakDb": -8.317103,
+      "rmsDb": -17.577395,
+      "dcOffset": 0.001045,
+      "headRmsDb": -24.490715,
+      "tailRmsDb": -24.211048,
       "tailSilent": false,
       "seamDiffDb": 0.28,
-      "boundaryJumpRatio": 0.04
+      "boundaryJumpRatio": 0.07
     },
     {
       "bgmId": "3d:lane-runner:bgm-neon-drive",
@@ -1066,11 +1066,11 @@
       "runtimeMaster": "loop2d",
       "file": "library/2d/bgm-loops/rhythm3d__bgm-starlight-rush.mp3",
       "bytes": 1215052,
-      "sha256": "7b5ebd093297c219154ebaa93a48b8827dbcee6f8575bc06d940d6a80362faf4",
+      "sha256": "fa71fcde4f1d3e94c805a5fa5ec4edf789466e578dde4cc714a4e4b6a1595061",
       "sourceFile": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-starlight-rush.mp3",
-      "sourceBytes": 903357,
+      "sourceBytes": 1290284,
       "sourceSeamDiffDb": null,
-      "sourceBitRate": 112117,
+      "sourceBitRate": 160139,
       "loop": {
         "crossfadeSec": 1.75,
         "trimStartSec": 0.75,
@@ -1088,14 +1088,14 @@
       "sampleRate": 48000,
       "channels": 2,
       "codec": "mp3",
-      "peakDb": -0.796945,
-      "rmsDb": -9.803111,
-      "dcOffset": 0.001737,
-      "headRmsDb": -17.368206,
-      "tailRmsDb": -16.111577,
+      "peakDb": -8.90841,
+      "rmsDb": -17.707332,
+      "dcOffset": 0.000706,
+      "headRmsDb": -25.273826,
+      "tailRmsDb": -24.205513,
       "tailSilent": false,
-      "seamDiffDb": 1.26,
-      "boundaryJumpRatio": 0.22
+      "seamDiffDb": 1.07,
+      "boundaryJumpRatio": 0.05
     },
     {
       "bgmId": "3d:diorama:bgm-dusk",
@@ -1825,11 +1825,11 @@
       "runtimeMaster": "loop2d",
       "file": "library/2d/bgm-loops/rhythm3d__bgm-cyber-drift.mp3",
       "bytes": 1183828,
-      "sha256": "f39546e0c8427876bc4d527fc71d68a7db9c469cb017f366a654464052dc410f",
+      "sha256": "0644b3819261b326cf5c4e038fad604e6f5567cc46d490f05cd9f70e3bf78cee",
       "sourceFile": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-cyber-drift.mp3",
-      "sourceBytes": 883243,
+      "sourceBytes": 1261484,
       "sourceSeamDiffDb": null,
-      "sourceBitRate": 112132,
+      "sourceBitRate": 160152,
       "loop": {
         "crossfadeSec": 2.5,
         "trimStartSec": 0.15,
@@ -1845,14 +1845,14 @@
       "sampleRate": 48000,
       "channels": 2,
       "codec": "mp3",
-      "peakDb": -0.908058,
-      "rmsDb": -9.871361,
-      "dcOffset": 0.00179,
-      "headRmsDb": -17.2746,
-      "tailRmsDb": -16.679922,
+      "peakDb": -8.772848,
+      "rmsDb": -17.582948,
+      "dcOffset": 0.000717,
+      "headRmsDb": -24.987574,
+      "tailRmsDb": -24.396082,
       "tailSilent": false,
       "seamDiffDb": 0.59,
-      "boundaryJumpRatio": 0.02
+      "boundaryJumpRatio": 0.17
     },
     {
       "bgmId": "3d:kart-lap:bgm-coast-breeze",

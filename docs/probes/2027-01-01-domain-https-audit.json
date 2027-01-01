@@ -45,10 +45,14 @@
   },
   "cloudflare": {
     "apiTokenAvailable": false,
-    "credentialKeysAvailable": ["GH_DOMAIN", "GH_ACCOUNT", "GH_TOKEN"],
+    "credentialKeysAvailable": [
+      "GH_DOMAIN",
+      "GH_ACCOUNT",
+      "GH_TOKEN"
+    ],
     "dashboardAttemptAt": "2027-01-01T11:45:00.000Z",
     "dashboardAttempt": "桌面 Chrome 登录可见的 Cloudflare 账户域名概览无数据、直接访问 specul.com 404，账户无 specul.com 管理权限；登录页保存的 GitHub SSO 配置（charles@specul.com）对应 GitHub 账号被要求先更新密码，未修改密码、未提交登录表单。",
-    "note": "无 Cloudflare API Token / Global Key，且本机无法访问具备 specul.com 权限的 Cloudflare 控制台，无法自动创建 Redirect Rule 或开启 Always Use HTTPS"
+    "note": "无 Cloudflare API Token / Global Key，且本机无法访问具备 specul.com 权限的 Cloudflare 控制台，无法自动创建 Redirect Rule 或开启 Always Use HTTPS；2027-01-01 用户明确豁免这两项手工配置，不再尝试。"
   },
   "manualSteps": [
     "Cloudflare Dashboard → specul.com 站点 → Rules → Redirect Rules → 新建规则：当 Hostname equals 2dgame.specul.com 时 301 到 https://forge.specul.com/（勾选保留路径或按需映射 /play/）",
@@ -56,5 +60,10 @@
     "可选：GitHub 仓库 Settings → Pages → 勾选 Enforce HTTPS（若 GitHub 侧源站证书已签发）",
     "配置后复验：curl -I http://forge.specul.com/ 应返回 301 Location: https://forge.specul.com/；curl -I https://2dgame.specul.com/ 应返回 301 Location: https://forge.specul.com/"
   ],
-  "status": "partially_blocked_manual_cloudflare_config_required"
+  "status": "waived_by_user_manual_cloudflare_config_ignored",
+  "userWaiver": {
+    "date": "2027-01-01",
+    "decision": "用户明确指示：Cloudflare 的「旧域名 301」「Always Use HTTPS」两项手工配置直接无视、不再处理。",
+    "effect": "两项不再列为验收缺口或待办，不纳入后续复验；文件仅保留事实留档。"
+  }
 }

@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generatedAt": "2027-01-01T11:08:05.599Z",
+    "generatedAt": "2027-01-01T13:07:17.216Z",
     "status": "PASS",
     "total": 123,
     "passed": 123,
@@ -8,8 +8,8 @@
     "filtered": null,
     "dictSize": 490,
     "ruleCount": 52,
-    "residualTexts": 832,
-    "residualAttrs": 1324,
+    "residualTexts": 831,
+    "residualAttrs": 1325,
     "fixedViolations": 0,
     "entriesWithResidual": 123,
     "note": "fixed labels = shared chrome / stat labels / buttons / modal actions / mode & count labels; residual CJK = per-template gameplay hints, item names, quiz content (kept as content, not machine-translated)"
@@ -105,16 +105,16 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "hole is-up",
+          "cls": "hole",
           "a": "aria-label",
-          "v": "地鼠"
+          "v": "空洞"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "hole",
+          "cls": "hole is-up",
           "a": "aria-label",
-          "v": "空洞"
+          "v": "地鼠"
         }
       ],
       "fixedTexts": [],
@@ -748,11 +748,11 @@
       "chromeCjk": [],
       "texts": [
         "这个释义说的是哪个成语？",
-        "做了多余的事，反而把事情弄糟。",
-        "画蛇添足",
-        "举一反三",
-        "精卫填海",
-        "精益求精",
+        "死守经验，不知变通，妄想不劳而获。",
+        "破釜沉舟",
+        "温故知新",
+        "韦编三绝",
+        "守株待兔",
         "看释义选出对应的成语 · 答对连击 · 共 10 题",
         "入门题库 · 10 题"
       ],
@@ -760,7 +760,7 @@
       "fixedTexts": [],
       "fixedAttrs": [],
       "sampleFails": [],
-      "bodyLen": 300
+      "bodyLen": 302
     },
     {
       "slug": "link",
@@ -792,35 +792,35 @@
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 1, Column 1, 葡萄"
+          "v": "Row 1, Column 1, 猕猴桃"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 1, Column 2, 猕猴桃"
+          "v": "Row 1, Column 2, 桃子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 1, Column 3, 猕猴桃"
+          "v": "Row 1, Column 3, 桃子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 1, Column 4, 樱桃"
+          "v": "Row 1, Column 4, 苹果"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 1, Column 5, 桃子"
+          "v": "Row 1, Column 5, 橙子"
         },
         {
           "tag": "BUTTON",
@@ -834,63 +834,63 @@
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 1, Column 7, 草莓"
+          "v": "Row 1, Column 7, 樱桃"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 1, Column 8, 椰子"
+          "v": "Row 1, Column 8, 葡萄"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 2, Column 1, 苹果"
+          "v": "Row 2, Column 1, 樱桃"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 2, Column 2, 橙子"
+          "v": "Row 2, Column 2, 苹果"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 2, Column 3, 椰子"
+          "v": "Row 2, Column 3, 橙子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 2, Column 4, 橙子"
+          "v": "Row 2, Column 4, 椰子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 2, Column 5, 苹果"
+          "v": "Row 2, Column 5, 椰子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 2, Column 6, 菠萝"
+          "v": "Row 2, Column 6, 猕猴桃"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 2, Column 7, 猕猴桃"
+          "v": "Row 2, Column 7, 草莓"
         },
         {
           "tag": "BUTTON",
@@ -904,161 +904,161 @@
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 3, Column 1, 葡萄"
+          "v": "Row 3, Column 1, 草莓"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 3, Column 2, 葡萄"
+          "v": "Row 3, Column 2, 桃子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 3, Column 3, 柠檬"
+          "v": "Row 3, Column 3, 草莓"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 3, Column 4, 樱桃"
+          "v": "Row 3, Column 4, 椰子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 3, Column 5, 苹果"
+          "v": "Row 3, Column 5, 桃子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 3, Column 6, 桃子"
+          "v": "Row 3, Column 6, 猕猴桃"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 3, Column 7, 苹果"
+          "v": "Row 3, Column 7, 桃子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 3, Column 8, 椰子"
+          "v": "Row 3, Column 8, 柠檬"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 4, Column 1, 苹果"
+          "v": "Row 4, Column 1, 葡萄"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 4, Column 2, 草莓"
+          "v": "Row 4, Column 2, 葡萄"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 4, Column 3, 樱桃"
+          "v": "Row 4, Column 3, 草莓"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 4, Column 4, 柠檬"
+          "v": "Row 4, Column 4, 葡萄"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 4, Column 5, 椰子"
+          "v": "Row 4, Column 5, 苹果"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 4, Column 6, 柠檬"
+          "v": "Row 4, Column 6, 椰子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 4, Column 7, 猕猴桃"
+          "v": "Row 4, Column 7, 柠檬"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 4, Column 8, 桃子"
+          "v": "Row 4, Column 8, 椰子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 5, Column 1, 柠檬"
+          "v": "Row 5, Column 1, 橙子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 5, Column 2, 草莓"
+          "v": "Row 5, Column 2, 猕猴桃"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 5, Column 3, 橙子"
+          "v": "Row 5, Column 3, 草莓"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 5, Column 4, 猕猴桃"
+          "v": "Row 5, Column 4, 葡萄"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 5, Column 5, 樱桃"
+          "v": "Row 5, Column 5, 橙子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 5, Column 6, 桃子"
+          "v": "Row 5, Column 6, 菠萝"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 5, Column 7, 草莓"
+          "v": "Row 5, Column 7, 椰子"
         },
         {
           "tag": "BUTTON",
@@ -1072,14 +1072,14 @@
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 6, Column 1, 猕猴桃"
+          "v": "Row 6, Column 1, 橙子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 6, Column 2, 橙子"
+          "v": "Row 6, Column 2, 苹果"
         },
         {
           "tag": "BUTTON",
@@ -1093,7 +1093,7 @@
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 6, Column 4, 桃子"
+          "v": "Row 6, Column 4, 樱桃"
         },
         {
           "tag": "BUTTON",
@@ -1107,14 +1107,14 @@
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 6, Column 6, 葡萄"
+          "v": "Row 6, Column 6, 柠檬"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 6, Column 7, 草莓"
+          "v": "Row 6, Column 7, 柠檬"
         },
         {
           "tag": "BUTTON",
@@ -1128,14 +1128,14 @@
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 7, Column 1, 柠檬"
+          "v": "Row 7, Column 1, 樱桃"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 7, Column 2, 桃子"
+          "v": "Row 7, Column 2, 猕猴桃"
         },
         {
           "tag": "BUTTON",
@@ -1156,35 +1156,35 @@
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 7, Column 5, 苹果"
+          "v": "Row 7, Column 5, 桃子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 7, Column 6, 草莓"
+          "v": "Row 7, Column 6, 樱桃"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 7, Column 7, 桃子"
+          "v": "Row 7, Column 7, 菠萝"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 7, Column 8, 柠檬"
+          "v": "Row 7, Column 8, 苹果"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 8, Column 1, 菠萝"
+          "v": "Row 8, Column 1, 柠檬"
         },
         {
           "tag": "BUTTON",
@@ -1198,7 +1198,7 @@
           "id": "",
           "cls": "ltile",
           "a": "aria-label",
-          "v": "Row 8, Column 3, 菠萝"
+          "v": "Row 8, Column 3, 柠檬"
         }
       ],
       "fixedTexts": [],
@@ -1219,18 +1219,18 @@
       "bgmLabel": "Background music: click to mute",
       "chromeCjk": [],
       "texts": [
-        "在北半球，通常哪个季节白天最长？",
-        "秋季",
-        "春季",
-        "冬季",
-        "夏季",
+        "一天有多少小时？",
+        "18 小时",
+        "36 小时",
+        "24 小时",
+        "12 小时",
         "四选一 · 连对模式连续答对有加成 · 键盘 1-4 选择，回车下一题"
       ],
       "attrs": [],
       "fixedTexts": [],
       "fixedAttrs": [],
       "sampleFails": [],
-      "bodyLen": 317
+      "bodyLen": 321
     },
     {
       "slug": "solitaire",
@@ -1928,30 +1928,30 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c2",
-          "a": "aria-label",
-          "v": "Row 1, Column 1, 琥珀方"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
           "cls": "m3cell m3c4",
           "a": "aria-label",
-          "v": "Row 1, Column 2, 晴空六边"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "m3cell m3c1",
-          "a": "aria-label",
-          "v": "Row 1, Column 3, 珊瑚圆"
+          "v": "Row 1, Column 1, 晴空六边"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "m3cell m3c6",
           "a": "aria-label",
-          "v": "Row 1, Column 4, 玫瑰水滴"
+          "v": "Row 1, Column 2, 玫瑰水滴"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "m3cell m3c2",
+          "a": "aria-label",
+          "v": "Row 1, Column 3, 琥珀方"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "m3cell m3c3",
+          "a": "aria-label",
+          "v": "Row 1, Column 4, 薄荷三角"
         },
         {
           "tag": "BUTTON",
@@ -1963,16 +1963,16 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c5",
+          "cls": "m3cell m3c1",
           "a": "aria-label",
-          "v": "Row 1, Column 6, 紫晶星"
+          "v": "Row 1, Column 6, 珊瑚圆"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c2",
+          "cls": "m3cell m3c1",
           "a": "aria-label",
-          "v": "Row 1, Column 7, 琥珀方"
+          "v": "Row 1, Column 7, 珊瑚圆"
         },
         {
           "tag": "BUTTON",
@@ -1984,23 +1984,23 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c2",
-          "a": "aria-label",
-          "v": "Row 2, Column 2, 琥珀方"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
           "cls": "m3cell m3c5",
           "a": "aria-label",
-          "v": "Row 2, Column 3, 紫晶星"
+          "v": "Row 2, Column 2, 紫晶星"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c1",
+          "cls": "m3cell m3c3",
           "a": "aria-label",
-          "v": "Row 2, Column 4, 珊瑚圆"
+          "v": "Row 2, Column 3, 薄荷三角"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "m3cell m3c6",
+          "a": "aria-label",
+          "v": "Row 2, Column 4, 玫瑰水滴"
         },
         {
           "tag": "BUTTON",
@@ -2012,9 +2012,9 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c6",
+          "cls": "m3cell m3c2",
           "a": "aria-label",
-          "v": "Row 2, Column 6, 玫瑰水滴"
+          "v": "Row 2, Column 6, 琥珀方"
         },
         {
           "tag": "BUTTON",
@@ -2026,30 +2026,30 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c6",
+          "cls": "m3cell m3c1",
           "a": "aria-label",
-          "v": "Row 3, Column 1, 玫瑰水滴"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "m3cell m3c4",
-          "a": "aria-label",
-          "v": "Row 3, Column 2, 晴空六边"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "m3cell m3c3",
-          "a": "aria-label",
-          "v": "Row 3, Column 3, 薄荷三角"
+          "v": "Row 3, Column 1, 珊瑚圆"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "m3cell m3c6",
           "a": "aria-label",
-          "v": "Row 3, Column 4, 玫瑰水滴"
+          "v": "Row 3, Column 2, 玫瑰水滴"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "m3cell m3c6",
+          "a": "aria-label",
+          "v": "Row 3, Column 3, 玫瑰水滴"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "m3cell m3c5",
+          "a": "aria-label",
+          "v": "Row 3, Column 4, 紫晶星"
         },
         {
           "tag": "BUTTON",
@@ -2061,37 +2061,37 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c5",
+          "cls": "m3cell m3c1",
           "a": "aria-label",
-          "v": "Row 3, Column 6, 紫晶星"
+          "v": "Row 3, Column 6, 珊瑚圆"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c4",
+          "cls": "m3cell m3c6",
           "a": "aria-label",
-          "v": "Row 3, Column 7, 晴空六边"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "m3cell m3c2",
-          "a": "aria-label",
-          "v": "Row 4, Column 1, 琥珀方"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "m3cell m3c2",
-          "a": "aria-label",
-          "v": "Row 4, Column 2, 琥珀方"
+          "v": "Row 3, Column 7, 玫瑰水滴"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "m3cell m3c3",
           "a": "aria-label",
-          "v": "Row 4, Column 3, 薄荷三角"
+          "v": "Row 4, Column 1, 薄荷三角"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "m3cell m3c6",
+          "a": "aria-label",
+          "v": "Row 4, Column 2, 玫瑰水滴"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "m3cell m3c2",
+          "a": "aria-label",
+          "v": "Row 4, Column 3, 琥珀方"
         },
         {
           "tag": "BUTTON",
@@ -2103,72 +2103,72 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c3",
+          "cls": "m3cell m3c2",
           "a": "aria-label",
-          "v": "Row 4, Column 5, 薄荷三角"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "m3cell m3c4",
-          "a": "aria-label",
-          "v": "Row 4, Column 6, 晴空六边"
+          "v": "Row 4, Column 5, 琥珀方"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "m3cell m3c6",
           "a": "aria-label",
-          "v": "Row 4, Column 7, 玫瑰水滴"
+          "v": "Row 4, Column 6, 玫瑰水滴"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "m3cell m3c2",
           "a": "aria-label",
-          "v": "Row 5, Column 1, 琥珀方"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "m3cell m3c1",
-          "a": "aria-label",
-          "v": "Row 5, Column 2, 珊瑚圆"
+          "v": "Row 4, Column 7, 琥珀方"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "m3cell m3c5",
           "a": "aria-label",
-          "v": "Row 5, Column 3, 紫晶星"
+          "v": "Row 5, Column 1, 紫晶星"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "m3cell m3c5",
+          "a": "aria-label",
+          "v": "Row 5, Column 2, 紫晶星"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "m3cell m3c3",
           "a": "aria-label",
-          "v": "Row 5, Column 4, 薄荷三角"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "m3cell m3c3",
-          "a": "aria-label",
-          "v": "Row 5, Column 5, 薄荷三角"
+          "v": "Row 5, Column 3, 薄荷三角"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "m3cell m3c6",
           "a": "aria-label",
-          "v": "Row 5, Column 6, 玫瑰水滴"
+          "v": "Row 5, Column 4, 玫瑰水滴"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c6",
+          "cls": "m3cell m3c1",
           "a": "aria-label",
-          "v": "Row 5, Column 7, 玫瑰水滴"
+          "v": "Row 5, Column 5, 珊瑚圆"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "m3cell m3c1",
+          "a": "aria-label",
+          "v": "Row 5, Column 6, 珊瑚圆"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "m3cell m3c5",
+          "a": "aria-label",
+          "v": "Row 5, Column 7, 紫晶星"
         },
         {
           "tag": "BUTTON",
@@ -2180,51 +2180,51 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c2",
-          "a": "aria-label",
-          "v": "Row 6, Column 2, 琥珀方"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
           "cls": "m3cell m3c3",
           "a": "aria-label",
-          "v": "Row 6, Column 3, 薄荷三角"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "m3cell m3c4",
-          "a": "aria-label",
-          "v": "Row 6, Column 4, 晴空六边"
+          "v": "Row 6, Column 2, 薄荷三角"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "m3cell m3c6",
           "a": "aria-label",
-          "v": "Row 6, Column 5, 玫瑰水滴"
+          "v": "Row 6, Column 3, 玫瑰水滴"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "m3cell m3c5",
           "a": "aria-label",
-          "v": "Row 6, Column 6, 紫晶星"
+          "v": "Row 6, Column 4, 紫晶星"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c3",
+          "cls": "m3cell m3c1",
           "a": "aria-label",
-          "v": "Row 6, Column 7, 薄荷三角"
+          "v": "Row 6, Column 5, 珊瑚圆"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "m3cell m3c6",
+          "a": "aria-label",
+          "v": "Row 6, Column 6, 玫瑰水滴"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "m3cell m3c2",
           "a": "aria-label",
-          "v": "Row 7, Column 1, 琥珀方"
+          "v": "Row 6, Column 7, 琥珀方"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "m3cell m3c6",
+          "a": "aria-label",
+          "v": "Row 7, Column 1, 玫瑰水滴"
         },
         {
           "tag": "BUTTON",
@@ -2236,37 +2236,37 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c6",
+          "cls": "m3cell m3c1",
           "a": "aria-label",
-          "v": "Row 7, Column 3, 玫瑰水滴"
+          "v": "Row 7, Column 3, 珊瑚圆"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c3",
+          "cls": "m3cell m3c1",
           "a": "aria-label",
-          "v": "Row 7, Column 4, 薄荷三角"
+          "v": "Row 7, Column 4, 珊瑚圆"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "m3cell m3c4",
+          "cls": "m3cell m3c2",
           "a": "aria-label",
-          "v": "Row 7, Column 5, 晴空六边"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "m3cell m3c4",
-          "a": "aria-label",
-          "v": "Row 7, Column 6, 晴空六边"
+          "v": "Row 7, Column 5, 琥珀方"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "m3cell m3c5",
           "a": "aria-label",
-          "v": "Row 7, Column 7, 紫晶星"
+          "v": "Row 7, Column 6, 紫晶星"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "m3cell m3c2",
+          "a": "aria-label",
+          "v": "Row 7, Column 7, 琥珀方"
         }
       ],
       "fixedTexts": [],
@@ -2589,9 +2589,9 @@
         "意图：攻击 7",
         "抽 5 · 弃 0",
         "战斗胜利 · 选择一项奖励",
-        "造成 10 点伤害",
         "造成 6 点伤害",
         "获得 5 点护盾",
+        "造成 10 点伤害",
         "点手牌出牌 · 护盾可抵消敌人本回合伤害 · 结束回合后敌人行动",
         "战士 · 普通"
       ],
@@ -2614,7 +2614,7 @@
       "fixedTexts": [],
       "fixedAttrs": [],
       "sampleFails": [],
-      "bodyLen": 344
+      "bodyLen": 343
     },
     {
       "slug": "idle-miner",
@@ -3051,14 +3051,14 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "memory-pad",
+          "cls": "memory-pad is-lit",
           "a": "aria-label",
           "v": "音块 1"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "memory-pad is-lit",
+          "cls": "memory-pad",
           "a": "aria-label",
           "v": "音块 2"
         },
@@ -3248,14 +3248,14 @@
         "外带窗口",
         "Lv.0 · +1/秒",
         "升级咖啡机 · 30",
-        "拿",
-        "拿铁 · 客人订单",
+        "美",
+        "美式 · 客人订单",
         "浓缩",
-        "牛奶",
-        "奶泡",
+        "热水",
         "排队",
         "暂无",
-        "热水",
+        "牛奶",
+        "奶泡",
         "可可粉",
         "棉花糖",
         "按配方顺序点原料",
@@ -3296,7 +3296,7 @@
       "fixedTexts": [],
       "fixedAttrs": [],
       "sampleFails": [],
-      "bodyLen": 287
+      "bodyLen": 284
     },
     {
       "slug": "board-reversi",
@@ -4903,65 +4903,58 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "gl-cell is-wall",
+          "cls": "gl-cell is-beam",
           "a": "aria-label",
-          "v": "Row 1, Column 3, 固定墙"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "gl-cell is-target",
-          "a": "aria-label",
-          "v": "Row 1, Column 5, 目标"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "gl-cell is-wall",
-          "a": "aria-label",
-          "v": "Row 1, Column 6, 固定墙"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "gl-cell is-wall",
-          "a": "aria-label",
-          "v": "Row 1, Column 7, 固定墙"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "gl-cell is-wall",
-          "a": "aria-label",
-          "v": "Row 4, Column 8, 固定墙，光束经过"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "gl-cell is-wall",
-          "a": "aria-label",
-          "v": "Row 5, Column 2, 固定墙"
+          "v": "Row 1, Column 8, 空格，光束经过"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gl-cell is-beam",
           "a": "aria-label",
-          "v": "Row 5, Column 8, 空格，光束经过"
+          "v": "Row 2, Column 8, 空格，光束经过"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gl-cell is-wall",
           "a": "aria-label",
-          "v": "Row 6, Column 4, 固定墙"
+          "v": "Row 3, Column 3, 固定墙"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gl-cell is-source is-mirror orient-b is-",
           "a": "aria-label",
-          "v": "Row 6, Column 8, 光源"
+          "v": "Row 3, Column 8, 光源"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "gl-cell is-mirror orient-b",
+          "a": "aria-label",
+          "v": "Row 4, Column 5, 镜子，当前朝向反斜杠"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "gl-cell is-mirror orient-b",
+          "a": "aria-label",
+          "v": "Row 4, Column 8, 镜子，当前朝向反斜杠"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "gl-cell is-wall",
+          "a": "aria-label",
+          "v": "Row 5, Column 7, 固定墙"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "gl-cell is-wall",
+          "a": "aria-label",
+          "v": "Row 6, Column 8, 固定墙"
         },
         {
           "tag": "BUTTON",
@@ -4973,16 +4966,30 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "gl-cell is-mirror orient-a",
+          "cls": "gl-cell is-wall",
           "a": "aria-label",
-          "v": "Row 8, Column 5, 镜子，当前朝向斜杠"
+          "v": "Row 8, Column 2, 固定墙"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "gl-cell is-mirror orient-b",
+          "cls": "gl-cell is-wall",
           "a": "aria-label",
-          "v": "Row 8, Column 8, 镜子，当前朝向反斜杠"
+          "v": "Row 8, Column 3, 固定墙"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "gl-cell is-target",
+          "a": "aria-label",
+          "v": "Row 8, Column 5, 目标"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "gl-cell is-wall",
+          "a": "aria-label",
+          "v": "Row 8, Column 8, 固定墙"
         }
       ],
       "fixedTexts": [],
@@ -5295,77 +5302,70 @@
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 1, Column 1, 向下箭头"
+          "v": "Row 1, Column 1, 向左箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 1, Column 2, 向右箭头"
+          "v": "Row 1, Column 2, 向上箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 1, Column 3, 向右箭头"
+          "v": "Row 1, Column 3, 向左箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 1, Column 5, 向右箭头"
+          "v": "Row 1, Column 4, 向上箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 1, Column 6, 向右箭头"
+          "v": "Row 1, Column 5, 向上箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 2, Column 2, 向下箭头"
+          "v": "Row 1, Column 6, 向上箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 2, Column 3, 向右箭头"
+          "v": "Row 2, Column 2, 向左箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 2, Column 6, 向下箭头"
+          "v": "Row 3, Column 1, 向上箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 3, Column 1, 向左箭头"
+          "v": "Row 3, Column 4, 向右箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 3, Column 2, 向下箭头"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "ga-cell is-arrow",
-          "a": "aria-label",
-          "v": "Row 3, Column 6, 向左箭头"
+          "v": "Row 3, Column 5, 向上箭头"
         },
         {
           "tag": "BUTTON",
@@ -5379,7 +5379,21 @@
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 4, Column 3, 向右箭头"
+          "v": "Row 4, Column 2, 向上箭头"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "ga-cell is-arrow",
+          "a": "aria-label",
+          "v": "Row 4, Column 3, 向上箭头"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "ga-cell is-arrow",
+          "a": "aria-label",
+          "v": "Row 4, Column 4, 向右箭头"
         },
         {
           "tag": "BUTTON",
@@ -5393,63 +5407,56 @@
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 4, Column 6, 向右箭头"
+          "v": "Row 5, Column 1, 向右箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 5, Column 3, 向右箭头"
+          "v": "Row 5, Column 3, 向上箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 5, Column 4, 向下箭头"
+          "v": "Row 5, Column 4, 向上箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 5, Column 5, 向下箭头"
+          "v": "Row 5, Column 6, 向上箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 5, Column 6, 向右箭头"
+          "v": "Row 6, Column 2, 向左箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 6, Column 1, 向右箭头"
+          "v": "Row 6, Column 3, 向左箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 6, Column 2, 向右箭头"
+          "v": "Row 6, Column 4, 向左箭头"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ga-cell is-arrow",
           "a": "aria-label",
-          "v": "Row 6, Column 3, 向右箭头"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "ga-cell is-arrow",
-          "a": "aria-label",
-          "v": "Row 6, Column 5, 向右箭头"
+          "v": "Row 6, Column 5, 向左箭头"
         }
       ],
       "fixedTexts": [],
@@ -5492,58 +5499,58 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c3",
-          "a": "aria-label",
-          "v": "Row 1, Column 1, 紫色块"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "pop-cell is-c0",
-          "a": "aria-label",
-          "v": "Row 1, Column 2, 红色块"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
           "cls": "pop-cell is-c1",
           "a": "aria-label",
-          "v": "Row 1, Column 3, 黄色块"
+          "v": "Row 1, Column 1, 黄色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "pop-cell is-c2",
           "a": "aria-label",
-          "v": "Row 1, Column 4, 青色块"
+          "v": "Row 1, Column 2, 青色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "pop-cell is-c3",
           "a": "aria-label",
-          "v": "Row 1, Column 5, 紫色块"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "pop-cell is-c1",
-          "a": "aria-label",
-          "v": "Row 1, Column 6, 黄色块"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "pop-cell is-c1",
-          "a": "aria-label",
-          "v": "Row 1, Column 7, 黄色块"
+          "v": "Row 1, Column 3, 紫色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "pop-cell is-c0",
           "a": "aria-label",
-          "v": "Row 1, Column 8, 红色块"
+          "v": "Row 1, Column 4, 红色块"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "pop-cell is-c2",
+          "a": "aria-label",
+          "v": "Row 1, Column 5, 青色块"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "pop-cell is-c2",
+          "a": "aria-label",
+          "v": "Row 1, Column 6, 青色块"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "pop-cell is-c3",
+          "a": "aria-label",
+          "v": "Row 1, Column 7, 紫色块"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "pop-cell is-c1",
+          "a": "aria-label",
+          "v": "Row 1, Column 8, 黄色块"
         },
         {
           "tag": "BUTTON",
@@ -5555,9 +5562,9 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c2",
+          "cls": "pop-cell is-c1",
           "a": "aria-label",
-          "v": "Row 2, Column 1, 青色块"
+          "v": "Row 2, Column 1, 黄色块"
         },
         {
           "tag": "BUTTON",
@@ -5569,9 +5576,9 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c0",
+          "cls": "pop-cell is-c3",
           "a": "aria-label",
-          "v": "Row 2, Column 3, 红色块"
+          "v": "Row 2, Column 3, 紫色块"
         },
         {
           "tag": "BUTTON",
@@ -5583,16 +5590,16 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c0",
+          "cls": "pop-cell is-c3",
           "a": "aria-label",
-          "v": "Row 2, Column 5, 红色块"
+          "v": "Row 2, Column 5, 紫色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c3",
+          "cls": "pop-cell is-c1",
           "a": "aria-label",
-          "v": "Row 2, Column 6, 紫色块"
+          "v": "Row 2, Column 6, 黄色块"
         },
         {
           "tag": "BUTTON",
@@ -5604,9 +5611,9 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c0",
+          "cls": "pop-cell is-c3",
           "a": "aria-label",
-          "v": "Row 2, Column 8, 红色块"
+          "v": "Row 2, Column 8, 紫色块"
         },
         {
           "tag": "BUTTON",
@@ -5618,9 +5625,9 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c3",
+          "cls": "pop-cell is-c2",
           "a": "aria-label",
-          "v": "Row 3, Column 1, 紫色块"
+          "v": "Row 3, Column 1, 青色块"
         },
         {
           "tag": "BUTTON",
@@ -5632,30 +5639,30 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c0",
-          "a": "aria-label",
-          "v": "Row 3, Column 3, 红色块"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "pop-cell is-c2",
-          "a": "aria-label",
-          "v": "Row 3, Column 4, 青色块"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
           "cls": "pop-cell is-c3",
           "a": "aria-label",
-          "v": "Row 3, Column 5, 紫色块"
+          "v": "Row 3, Column 3, 紫色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "pop-cell is-c1",
           "a": "aria-label",
-          "v": "Row 3, Column 6, 黄色块"
+          "v": "Row 3, Column 4, 黄色块"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "pop-cell is-c0",
+          "a": "aria-label",
+          "v": "Row 3, Column 5, 红色块"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "pop-cell is-c0",
+          "a": "aria-label",
+          "v": "Row 3, Column 6, 红色块"
         },
         {
           "tag": "BUTTON",
@@ -5667,9 +5674,9 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c1",
+          "cls": "pop-cell is-c2",
           "a": "aria-label",
-          "v": "Row 3, Column 8, 黄色块"
+          "v": "Row 3, Column 8, 青色块"
         },
         {
           "tag": "BUTTON",
@@ -5681,100 +5688,100 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c0",
+          "cls": "pop-cell is-c1",
           "a": "aria-label",
-          "v": "Row 4, Column 1, 红色块"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "pop-cell is-c3",
-          "a": "aria-label",
-          "v": "Row 4, Column 2, 紫色块"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "pop-cell is-c0",
-          "a": "aria-label",
-          "v": "Row 4, Column 3, 红色块"
+          "v": "Row 4, Column 1, 黄色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "pop-cell is-c1",
           "a": "aria-label",
-          "v": "Row 4, Column 4, 黄色块"
+          "v": "Row 4, Column 2, 黄色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c3",
+          "cls": "pop-cell is-c1",
           "a": "aria-label",
-          "v": "Row 4, Column 5, 紫色块"
+          "v": "Row 4, Column 3, 黄色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "pop-cell is-c0",
           "a": "aria-label",
-          "v": "Row 4, Column 6, 红色块"
+          "v": "Row 4, Column 4, 红色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "pop-cell is-c1",
           "a": "aria-label",
-          "v": "Row 4, Column 7, 黄色块"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "pop-cell is-c1",
-          "a": "aria-label",
-          "v": "Row 4, Column 8, 黄色块"
+          "v": "Row 4, Column 5, 黄色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "pop-cell is-c2",
           "a": "aria-label",
-          "v": "Row 4, Column 9, 青色块"
+          "v": "Row 4, Column 6, 青色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c1",
+          "cls": "pop-cell is-c0",
           "a": "aria-label",
-          "v": "Row 5, Column 1, 黄色块"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "pop-cell is-c1",
-          "a": "aria-label",
-          "v": "Row 5, Column 2, 黄色块"
+          "v": "Row 4, Column 7, 红色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "pop-cell is-c2",
           "a": "aria-label",
-          "v": "Row 5, Column 3, 青色块"
+          "v": "Row 4, Column 8, 青色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "pop-cell is-c3",
           "a": "aria-label",
-          "v": "Row 5, Column 4, 紫色块"
+          "v": "Row 4, Column 9, 紫色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c1",
+          "cls": "pop-cell is-c3",
           "a": "aria-label",
-          "v": "Row 5, Column 5, 黄色块"
+          "v": "Row 5, Column 1, 紫色块"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "pop-cell is-c2",
+          "a": "aria-label",
+          "v": "Row 5, Column 2, 青色块"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "pop-cell is-c3",
+          "a": "aria-label",
+          "v": "Row 5, Column 3, 紫色块"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "pop-cell is-c0",
+          "a": "aria-label",
+          "v": "Row 5, Column 4, 红色块"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "pop-cell is-c2",
+          "a": "aria-label",
+          "v": "Row 5, Column 5, 青色块"
         },
         {
           "tag": "BUTTON",
@@ -5793,23 +5800,23 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c0",
+          "cls": "pop-cell is-c2",
           "a": "aria-label",
-          "v": "Row 5, Column 8, 红色块"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "pop-cell is-c3",
-          "a": "aria-label",
-          "v": "Row 5, Column 9, 紫色块"
+          "v": "Row 5, Column 8, 青色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "pop-cell is-c0",
           "a": "aria-label",
-          "v": "Row 6, Column 1, 红色块"
+          "v": "Row 5, Column 9, 红色块"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "pop-cell is-c1",
+          "a": "aria-label",
+          "v": "Row 6, Column 1, 黄色块"
         },
         {
           "tag": "BUTTON",
@@ -5821,9 +5828,9 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c3",
+          "cls": "pop-cell is-c2",
           "a": "aria-label",
-          "v": "Row 6, Column 3, 紫色块"
+          "v": "Row 6, Column 3, 青色块"
         },
         {
           "tag": "BUTTON",
@@ -5835,9 +5842,9 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c3",
+          "cls": "pop-cell is-c1",
           "a": "aria-label",
-          "v": "Row 6, Column 5, 紫色块"
+          "v": "Row 6, Column 5, 黄色块"
         },
         {
           "tag": "BUTTON",
@@ -5863,37 +5870,37 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c1",
+          "cls": "pop-cell is-c0",
           "a": "aria-label",
-          "v": "Row 6, Column 9, 黄色块"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "pop-cell is-c1",
-          "a": "aria-label",
-          "v": "Row 7, Column 1, 黄色块"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "pop-cell is-c1",
-          "a": "aria-label",
-          "v": "Row 7, Column 2, 黄色块"
+          "v": "Row 6, Column 9, 红色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "pop-cell is-c3",
           "a": "aria-label",
-          "v": "Row 7, Column 3, 紫色块"
+          "v": "Row 7, Column 1, 紫色块"
         },
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "pop-cell is-c3",
+          "cls": "pop-cell is-c2",
           "a": "aria-label",
-          "v": "Row 7, Column 4, 紫色块"
+          "v": "Row 7, Column 2, 青色块"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "pop-cell is-c0",
+          "a": "aria-label",
+          "v": "Row 7, Column 3, 红色块"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "pop-cell is-c1",
+          "a": "aria-label",
+          "v": "Row 7, Column 4, 黄色块"
         }
       ],
       "fixedTexts": [],
@@ -6375,14 +6382,14 @@
       "chromeCjk": [],
       "texts": [
         "先点一件物品，再点对应的收纳格",
+        "橡皮",
+        "直尺",
+        "记号笔",
         "便签本",
         "练习本",
-        "记号笔",
         "笔记本",
         "订书机",
-        "直尺",
         "钢笔",
-        "橡皮",
         "书写",
         "本册",
         "工具",
@@ -6417,6 +6424,27 @@
           "id": "",
           "cls": "oitem",
           "a": "aria-label",
+          "v": "橡皮"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "oitem",
+          "a": "aria-label",
+          "v": "直尺"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "oitem",
+          "a": "aria-label",
+          "v": "记号笔"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "oitem",
+          "a": "aria-label",
           "v": "便签本"
         },
         {
@@ -6425,13 +6453,6 @@
           "cls": "oitem",
           "a": "aria-label",
           "v": "练习本"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "oitem",
-          "a": "aria-label",
-          "v": "记号笔"
         },
         {
           "tag": "BUTTON",
@@ -6452,21 +6473,7 @@
           "id": "",
           "cls": "oitem",
           "a": "aria-label",
-          "v": "直尺"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "oitem",
-          "a": "aria-label",
           "v": "钢笔"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "oitem",
-          "a": "aria-label",
-          "v": "橡皮"
         },
         {
           "tag": "DIV",
@@ -7236,8 +7243,8 @@
       "chromeCjk": [],
       "texts": [
         "点按 3 个相连的同阶物品合成更高一级",
-        "嫩芽",
         "花苞",
+        "嫩芽",
         "花朵",
         "果实",
         "星辉",
@@ -7271,252 +7278,252 @@
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 1 行第 1 列"
+          "v": "花苞，第 1 行第 1 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "花苞，第 1 行第 2 列"
+          "v": "嫩芽，第 1 行第 2 列"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "花苞，第 1 行第 3 列"
+          "v": "嫩芽，第 1 行第 3 列"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 1 行第 4 列，可合成，共 20 个"
+          "v": "花苞，第 1 行第 4 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 1 行第 5 列，可合成，共 20 个"
+          "v": "花苞，第 1 行第 5 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 1 行第 6 列，可合成，共 20 个"
+          "v": "花苞，第 1 行第 6 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "花苞，第 2 行第 1 列"
+          "v": "花苞，第 2 行第 1 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 2 行第 2 列"
+          "v": "花苞，第 2 行第 2 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "花朵，第 2 行第 3 列"
+          "v": "花苞，第 2 行第 3 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 2 行第 4 列，可合成，共 20 个"
+          "v": "花苞，第 2 行第 4 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "花苞，第 2 行第 5 列"
+          "v": "嫩芽，第 2 行第 5 列，可合成，共 5 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 2 行第 6 列，可合成，共 20 个"
+          "v": "嫩芽，第 2 行第 6 列，可合成，共 5 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 3 行第 1 列，可合成，共 20 个"
+          "v": "嫩芽，第 3 行第 1 列，可合成，共 3 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "花苞，第 3 行第 2 列，可合成，共 4 个"
+          "v": "嫩芽，第 3 行第 2 列，可合成，共 3 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "花苞，第 3 行第 3 列，可合成，共 4 个"
+          "v": "花苞，第 3 行第 3 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 3 行第 4 列，可合成，共 20 个"
+          "v": "嫩芽，第 3 行第 4 列，可合成，共 5 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "花苞，第 3 行第 5 列"
+          "v": "嫩芽，第 3 行第 5 列，可合成，共 5 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 3 行第 6 列，可合成，共 20 个"
+          "v": "嫩芽，第 3 行第 6 列，可合成，共 5 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 4 行第 1 列，可合成，共 20 个"
+          "v": "嫩芽，第 4 行第 1 列，可合成，共 3 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 4 行第 2 列，可合成，共 20 个"
+          "v": "花苞，第 4 行第 2 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "花苞，第 4 行第 3 列，可合成，共 4 个"
+          "v": "花苞，第 4 行第 3 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "花苞，第 4 行第 4 列，可合成，共 4 个"
+          "v": "花苞，第 4 行第 4 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 4 行第 5 列，可合成，共 20 个"
+          "v": "花苞，第 4 行第 5 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 4 行第 6 列，可合成，共 20 个"
+          "v": "花苞，第 4 行第 6 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "花苞，第 5 行第 1 列"
+          "v": "花朵，第 5 行第 1 列"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 5 行第 2 列，可合成，共 20 个"
+          "v": "嫩芽，第 5 行第 2 列，可合成，共 5 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 5 行第 3 列，可合成，共 20 个"
+          "v": "嫩芽，第 5 行第 3 列，可合成，共 5 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 5 行第 4 列，可合成，共 20 个"
+          "v": "嫩芽，第 5 行第 4 列，可合成，共 5 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 5 行第 5 列，可合成，共 20 个"
+          "v": "花苞，第 5 行第 5 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 5 行第 6 列，可合成，共 20 个"
+          "v": "花朵，第 5 行第 6 列"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "花苞，第 6 行第 1 列"
+          "v": "花朵，第 6 行第 1 列"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 6 行第 2 列，可合成，共 20 个"
+          "v": "嫩芽，第 6 行第 2 列，可合成，共 5 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 6 行第 3 列，可合成，共 20 个"
+          "v": "嫩芽，第 6 行第 3 列，可合成，共 5 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "花苞，第 6 行第 4 列"
+          "v": "花苞，第 6 行第 4 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "嫩芽，第 6 行第 5 列，可合成，共 20 个"
+          "v": "花苞，第 6 行第 5 列，可合成，共 18 个"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gt-tile",
           "a": "aria-label",
-          "v": "花苞，第 6 行第 6 列"
+          "v": "花苞，第 6 行第 6 列，可合成，共 18 个"
         },
         {
           "tag": "ASIDE",
@@ -7586,16 +7593,16 @@
         {
           "tag": "SPAN",
           "id": "cur-dot",
-          "cls": "gl-dot gl-dot--1",
+          "cls": "gl-dot gl-dot--2",
           "a": "aria-label",
-          "v": "当前颜色：珊瑚"
+          "v": "当前颜色：琥珀"
         },
         {
           "tag": "SPAN",
           "id": "next-dot",
-          "cls": "gl-dot gl-dot--4",
+          "cls": "gl-dot gl-dot--1",
           "a": "aria-label",
-          "v": "下一颗颜色：湖蓝"
+          "v": "下一颗颜色：珊瑚"
         }
       ],
       "fixedTexts": [],
@@ -7680,49 +7687,49 @@
           "id": "",
           "cls": "mo-cell",
           "a": "aria-label",
-          "v": "2 方块，第 1 行第 4 列"
+          "v": "2 方块，第 2 行第 1 列"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "mo-cell",
           "a": "aria-label",
-          "v": "4 方块，第 2 行第 1 列"
+          "v": "4 方块，第 2 行第 2 列"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "mo-cell",
           "a": "aria-label",
-          "v": "2 方块，第 2 行第 2 列"
+          "v": "2 方块，第 2 行第 3 列"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "mo-cell",
           "a": "aria-label",
-          "v": "4 方块，第 2 行第 4 列"
+          "v": "2 方块，第 2 行第 4 列"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "mo-cell",
           "a": "aria-label",
-          "v": "2 方块，第 3 行第 3 列"
+          "v": "4 方块，第 3 行第 2 列"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "mo-cell",
           "a": "aria-label",
-          "v": "2 方块，第 4 行第 1 列"
+          "v": "2 方块，第 3 行第 4 列"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "mo-cell",
           "a": "aria-label",
-          "v": "2 方块，第 4 行第 2 列"
+          "v": "4 方块，第 4 行第 2 列"
         },
         {
           "tag": "BUTTON",
@@ -7761,6 +7768,7 @@
         "从下方选择一块拼块，再点按棋盘上的高亮锚点",
         "弯三 · 3格",
         "连二 · 2格",
+        "直三 · 3格",
         "填满任意一条完整轴向直线（三个方向、4 至 9 格）即可消除；连续落子消除叠加倍率，没有拼块可放时结束。",
         "先点下方拼块，再点棋盘高亮锚点放置 · 填满任意完整轴向直线即消除 · 连续消除倍率叠加 · 无处可放结束 · R 重开",
         "半径 3 棋盘（37 格） · 基础形状包"
@@ -8072,7 +8080,7 @@
           "id": "",
           "cls": "ghb-piece ghb-piece--c3",
           "a": "aria-label",
-          "v": "拼块 3：弯三，3 格"
+          "v": "拼块 3：直三，3 格"
         }
       ],
       "fixedTexts": [],
@@ -8229,42 +8237,42 @@
           "id": "",
           "cls": "gd-cell",
           "a": "aria-label",
-          "v": "Row 1, Column 5, 珊瑚圆点"
+          "v": "Row 1, Column 1, 翡翠圆点"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gd-cell",
           "a": "aria-label",
-          "v": "Row 2, Column 4, 琥珀圆点"
+          "v": "Row 2, Column 1, 琥珀圆点"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gd-cell",
           "a": "aria-label",
-          "v": "Row 3, Column 4, 珊瑚圆点"
+          "v": "Row 2, Column 2, 翡翠圆点"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gd-cell",
           "a": "aria-label",
-          "v": "Row 4, Column 2, 翡翠圆点"
+          "v": "Row 4, Column 3, 珊瑚圆点"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gd-cell",
           "a": "aria-label",
-          "v": "Row 5, Column 1, 翡翠圆点"
+          "v": "Row 4, Column 4, 琥珀圆点"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gd-cell",
           "a": "aria-label",
-          "v": "Row 5, Column 2, 琥珀圆点"
+          "v": "Row 5, Column 5, 珊瑚圆点"
         }
       ],
       "fixedTexts": [],
@@ -8289,7 +8297,7 @@
         "点选两座同行或同列的小岛，在它们之间搭桥",
         "每座岛上的桥数要正好等于数字 · 同一对岛最多搭 2 座桥 · 横桥与竖桥不能交叉 · 所有小岛连成一片即过关。",
         "点选两座同行/同列小岛搭桥，重复点按 1 座 → 2 座 → 拆掉 · 每岛桥数等于数字 · 桥不交叉且全连通即过关 · R 重开",
-        "6×6 棋盘 · 标准难度 · 7 座小岛 · 第 1 题"
+        "6×6 棋盘 · 标准难度 · 7 座小岛 · 第 2 题"
       ],
       "attrs": [
         {
@@ -8318,42 +8326,21 @@
           "id": "",
           "cls": "glp-island",
           "a": "aria-label",
-          "v": "数字 3 的小岛，第 2 行第 1 列，尚未搭桥"
+          "v": "数字 1 的小岛，第 3 行第 6 列，尚未搭桥"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "glp-island",
           "a": "aria-label",
-          "v": "数字 3 的小岛，第 2 行第 5 列，尚未搭桥"
+          "v": "数字 1 的小岛，第 4 行第 2 列，尚未搭桥"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "glp-island",
           "a": "aria-label",
-          "v": "数字 2 的小岛，第 3 行第 1 列，尚未搭桥"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "glp-island",
-          "a": "aria-label",
-          "v": "数字 1 的小岛，第 3 行第 3 列，尚未搭桥"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "glp-island",
-          "a": "aria-label",
-          "v": "数字 2 的小岛，第 4 行第 4 列，尚未搭桥"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "glp-island",
-          "a": "aria-label",
-          "v": "数字 3 的小岛，第 5 行第 4 列，尚未搭桥"
+          "v": "数字 3 的小岛，第 5 行第 2 列，尚未搭桥"
         },
         {
           "tag": "BUTTON",
@@ -8361,6 +8348,27 @@
           "cls": "glp-island",
           "a": "aria-label",
           "v": "数字 2 的小岛，第 5 行第 5 列，尚未搭桥"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "glp-island",
+          "a": "aria-label",
+          "v": "数字 1 的小岛，第 6 行第 2 列，尚未搭桥"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "glp-island",
+          "a": "aria-label",
+          "v": "数字 3 的小岛，第 6 行第 5 列，尚未搭桥"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "glp-island",
+          "a": "aria-label",
+          "v": "数字 3 的小岛，第 6 行第 6 列，尚未搭桥"
         }
       ],
       "fixedTexts": [],
@@ -8405,7 +8413,7 @@
       "fixedTexts": [],
       "fixedAttrs": [],
       "sampleFails": [],
-      "bodyLen": 400
+      "bodyLen": 401
     },
     {
       "slug": "cards-24",
@@ -8508,7 +8516,7 @@
       "fixedTexts": [],
       "fixedAttrs": [],
       "sampleFails": [],
-      "bodyLen": 455
+      "bodyLen": 456
     },
     {
       "slug": "quiz-cards",
@@ -8526,8 +8534,8 @@
         "先在心里回想答案，再点“翻看答案”",
         "第 1/8 张",
         "自然科学 · 翻卡记忆",
-        "成年人身体通常有多少块骨头？",
-        "206 块",
+        "声音能在真空中传播吗？",
+        "不能",
         "想好后翻卡，看看自己记得多少",
         "翻卡记忆：先回想再翻卡，按“认识 / 模糊 / 不认识”评价，不认识的卡片会在本轮再出现一次 · 选择题：选出正确答案后进入下一题 · 熟练度保存在本机。",
         "翻卡：Space/Enter 翻答案，1 不认识 · 2 模糊 · 3 认识；测验：1–4 选答案，Enter 下一题 · R 重开",
@@ -8559,7 +8567,7 @@
       "fixedTexts": [],
       "fixedAttrs": [],
       "sampleFails": [],
-      "bodyLen": 423
+      "bodyLen": 420
     },
     {
       "slug": "quiz-typing",
@@ -8609,7 +8617,7 @@
           "id": "prompt",
           "cls": "qt-prompt",
           "a": "aria-label",
-          "v": "目标文字：window"
+          "v": "目标文字：orange"
         },
         {
           "tag": "INPUT",
@@ -8652,9 +8660,9 @@
         "下面哪个成语能以「",
         "顺",
         "」开头？",
-        "老当益壮",
-        "成竹在胸",
-        "壮志凌云",
+        "收放自如",
+        "地大物博",
+        "博古通今",
         "顺风顺水",
         "读一读当前成语的最后一个字，再接下一句",
         "每关 8 步，答对继续下一回合；答错会排除该选项并清空连击 · 60/90 秒内完成 · 最佳成绩保存在本机。",
@@ -8702,21 +8710,21 @@
           "id": "",
           "cls": "qch-opt",
           "a": "aria-label",
-          "v": "选项 1：老当益壮"
+          "v": "选项 1：收放自如"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "qch-opt",
           "a": "aria-label",
-          "v": "选项 2：成竹在胸"
+          "v": "选项 2：地大物博"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "qch-opt",
           "a": "aria-label",
-          "v": "选项 3：壮志凌云"
+          "v": "选项 3：博古通今"
         },
         {
           "tag": "BUTTON",
@@ -8747,29 +8755,29 @@
         "按直线依次点选相邻的字，拼出词表里的词语",
         "0/8 已找",
         "自然风物 · 8×8",
-        "春",
-        "云",
-        "雨",
-        "明",
-        "石",
-        "月",
-        "风",
         "星",
-        "天",
         "海",
-        "日",
-        "光",
-        "水",
-        "草",
-        "河",
-        "白",
         "江",
         "绿",
         "花",
-        "青",
+        "月",
+        "风",
+        "石",
+        "木",
+        "水",
+        "河",
+        "雨",
         "山",
-        "落",
+        "云",
+        "光",
         "湖",
+        "日",
+        "落",
+        "春",
+        "天",
+        "白",
+        "青",
+        "明",
         "春风",
         "明月",
         "青山",
@@ -8818,210 +8826,210 @@
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 1, Column 1, 春"
+          "v": "Row 1, Column 1, 星"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 1, Column 2, 云"
+          "v": "Row 1, Column 2, 海"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 1, Column 3, 雨"
+          "v": "Row 1, Column 3, 江"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 1, Column 4, 云"
+          "v": "Row 1, Column 4, 星"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 1, Column 5, 云"
+          "v": "Row 1, Column 5, 绿"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 1, Column 6, 明"
+          "v": "Row 1, Column 6, 花"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 1, Column 7, 石"
+          "v": "Row 1, Column 7, 月"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 1, Column 8, 月"
+          "v": "Row 1, Column 8, 风"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 2, Column 1, 雨"
+          "v": "Row 2, Column 1, 月"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 2, Column 2, 风"
+          "v": "Row 2, Column 2, 石"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 2, Column 3, 星"
+          "v": "Row 2, Column 3, 月"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 2, Column 4, 天"
+          "v": "Row 2, Column 4, 木"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 2, Column 5, 月"
+          "v": "Row 2, Column 5, 开"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 2, Column 6, 月"
+          "v": "Row 2, Column 6, 水"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 2, Column 7, 海"
+          "v": "Row 2, Column 7, 河"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 2, Column 8, 日"
+          "v": "Row 2, Column 8, 水"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 3, Column 1, 石"
+          "v": "Row 3, Column 1, 雨"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 3, Column 2, 光"
+          "v": "Row 3, Column 2, 山"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 3, Column 3, 日"
+          "v": "Row 3, Column 3, 山"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 3, Column 4, 海"
+          "v": "Row 3, Column 4, 水"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 3, Column 5, 石"
+          "v": "Row 3, Column 5, 云"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 3, Column 6, 雨"
+          "v": "Row 3, Column 6, 光"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 3, Column 7, 日"
+          "v": "Row 3, Column 7, 湖"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 3, Column 8, 雨"
+          "v": "Row 3, Column 8, 木"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 4, Column 1, 水"
+          "v": "Row 4, Column 1, 云"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 4, Column 2, 草"
+          "v": "Row 4, Column 2, 雨"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 4, Column 3, 日"
+          "v": "Row 4, Column 3, 石"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 4, Column 4, 草"
+          "v": "Row 4, Column 4, 云"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 4, Column 5, 月"
+          "v": "Row 4, Column 5, 光"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 4, Column 6, 河"
+          "v": "Row 4, Column 6, 海"
         },
         {
           "tag": "BUTTON",
@@ -9035,161 +9043,161 @@
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 4, Column 8, 天"
+          "v": "Row 4, Column 8, 日"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 5, Column 1, 星"
+          "v": "Row 5, Column 1, 落"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 5, Column 2, 白"
+          "v": "Row 5, Column 2, 石"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 5, Column 3, 光"
+          "v": "Row 5, Column 3, 月"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 5, Column 4, 石"
+          "v": "Row 5, Column 4, 云"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 5, Column 5, 江"
+          "v": "Row 5, Column 5, 河"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 5, Column 6, 风"
+          "v": "Row 5, Column 6, 星"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 5, Column 7, 星"
+          "v": "Row 5, Column 7, 春"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 5, Column 8, 草"
+          "v": "Row 5, Column 8, 海"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 6, Column 1, 云"
+          "v": "Row 6, Column 1, 水"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 6, Column 2, 星"
+          "v": "Row 6, Column 2, 日"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 6, Column 3, 河"
+          "v": "Row 6, Column 3, 湖"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 6, Column 4, 绿"
+          "v": "Row 6, Column 4, 天"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 6, Column 5, 天"
+          "v": "Row 6, Column 5, 河"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 6, Column 6, 河"
+          "v": "Row 6, Column 6, 风"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 6, Column 7, 星"
+          "v": "Row 6, Column 7, 天"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 6, Column 8, 光"
+          "v": "Row 6, Column 8, 江"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 7, Column 1, 花"
+          "v": "Row 7, Column 1, 云"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 7, Column 2, 青"
+          "v": "Row 7, Column 2, 山"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 7, Column 3, 水"
+          "v": "Row 7, Column 3, 河"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 7, Column 4, 山"
+          "v": "Row 7, Column 4, 云"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 7, Column 5, 水"
+          "v": "Row 7, Column 5, 河"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 7, Column 6, 雨"
+          "v": "Row 7, Column 6, 白"
         },
         {
           "tag": "BUTTON",
@@ -9203,7 +9211,7 @@
           "id": "",
           "cls": "ws-cell",
           "a": "aria-label",
-          "v": "Row 7, Column 8, 天"
+          "v": "Row 7, Column 8, 青"
         }
       ],
       "fixedTexts": [],
@@ -9236,11 +9244,11 @@
         "风和雨",
         "雨和露水，喻恩泽",
         "清晨凝在地面的小水珠",
-        "露",
+        "光",
         "风",
         "雨",
-        "蜂",
-        "马",
+        "露",
+        "河",
         "点线索或字格选中词条，再从候选字库点字填入",
         "入门 4 词含 2 个预填字，挑战 6 词无预填 · 填满一个词会自动核对，正确锁定并连击加分，错误会清空该词可编辑格 · 提示直接揭晓当前词条 · 最佳成绩保存在本机。",
         "点线索或字格选词 · 点候选字填入 · Backspace 擦除 · H 提示 · R 重开",
@@ -9315,28 +9323,7 @@
           "id": "",
           "cls": "wc-key",
           "a": "aria-label",
-          "v": "填入 露"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "wc-key",
-          "a": "aria-label",
-          "v": "填入 风"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "wc-key",
-          "a": "aria-label",
-          "v": "填入 雨"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "wc-key",
-          "a": "aria-label",
-          "v": "填入 水"
+          "v": "填入 光"
         },
         {
           "tag": "BUTTON",
@@ -9350,14 +9337,35 @@
           "id": "",
           "cls": "wc-key",
           "a": "aria-label",
-          "v": "填入 蜂"
+          "v": "填入 风"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "wc-key",
           "a": "aria-label",
-          "v": "填入 马"
+          "v": "填入 水"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "wc-key",
+          "a": "aria-label",
+          "v": "填入 雨"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "wc-key",
+          "a": "aria-label",
+          "v": "填入 露"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "wc-key",
+          "a": "aria-label",
+          "v": "填入 河"
         }
       ],
       "fixedTexts": [],
@@ -9382,9 +9390,9 @@
         "第 1/8 轮",
         "形近字 · 入门",
         "找出字阵中唯一不同的字",
-        "除一个外，其余格子里都是「日」",
-        "日",
-        "曰",
+        "除一个外，其余格子里都是「乌」",
+        "乌",
+        "鸟",
         "提示 · 排除两个干扰项",
         "仔细看清每一笔，找出不一样的那个字",
         "形近字：从重复字阵里找出唯一不同的字 · 偏旁组字：给偏旁和释义，选出能拼成新字的部件 · 点错会排除该选项并清空连击 · 每局 8 轮 · 最佳成绩保存在本机。",
@@ -9601,63 +9609,63 @@
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 3，未叫到"
+          "v": "号码 1，未叫到"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 17，未叫到"
+          "v": "号码 16，未叫到"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 34，未叫到"
+          "v": "号码 36，未叫到"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 47，未叫到"
+          "v": "号码 50，未叫到"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 66，未叫到"
+          "v": "号码 64，未叫到"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 5，未叫到"
+          "v": "号码 2，未叫到"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 18，未叫到"
+          "v": "号码 23，未叫到"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 40，未叫到"
+          "v": "号码 37，未叫到"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 52，未叫到"
+          "v": "号码 51，未叫到"
         },
         {
           "tag": "BUTTON",
@@ -9671,14 +9679,14 @@
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 6，未叫到"
+          "v": "号码 8，未叫到"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 20，未叫到"
+          "v": "号码 24，未叫到"
         },
         {
           "tag": "BUTTON",
@@ -9692,63 +9700,28 @@
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 57，未叫到"
+          "v": "号码 54，未叫到"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 69，未叫到"
+          "v": "号码 68，未叫到"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 7，未叫到"
+          "v": "号码 10，未叫到"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 21，未叫到"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "bng-cell bng-cell--idle",
-          "a": "aria-label",
-          "v": "号码 43，未叫到"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "bng-cell bng-cell--idle",
-          "a": "aria-label",
-          "v": "号码 59，未叫到"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "bng-cell bng-cell--idle",
-          "a": "aria-label",
-          "v": "号码 71，未叫到"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "bng-cell bng-cell--idle",
-          "a": "aria-label",
-          "v": "号码 11，未叫到"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "bng-cell bng-cell--idle",
-          "a": "aria-label",
-          "v": "号码 22，未叫到"
+          "v": "号码 27，未叫到"
         },
         {
           "tag": "BUTTON",
@@ -9762,6 +9735,41 @@
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
+          "v": "号码 58，未叫到"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "bng-cell bng-cell--idle",
+          "a": "aria-label",
+          "v": "号码 69，未叫到"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "bng-cell bng-cell--idle",
+          "a": "aria-label",
+          "v": "号码 15，未叫到"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "bng-cell bng-cell--idle",
+          "a": "aria-label",
+          "v": "号码 29，未叫到"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "bng-cell bng-cell--idle",
+          "a": "aria-label",
+          "v": "号码 45，未叫到"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "bng-cell bng-cell--idle",
+          "a": "aria-label",
           "v": "号码 60，未叫到"
         },
         {
@@ -9769,13 +9777,13 @@
           "id": "",
           "cls": "bng-cell bng-cell--idle",
           "a": "aria-label",
-          "v": "号码 74，未叫到"
+          "v": "号码 73，未叫到"
         }
       ],
       "fixedTexts": [],
       "fixedAttrs": [],
       "sampleFails": [],
-      "bodyLen": 381
+      "bodyLen": 382
     },
     {
       "slug": "grid-sort",
@@ -9792,7 +9800,7 @@
       "texts": [
         "看规则，把当前物品投进正确的分类箱",
         "按颜色 · 悠闲 60 秒",
-        "下一件：红色三角 · 3 点",
+        "下一件：红色三角 · 1 点",
         "本局规则",
         "按颜色",
         "红色 / 黄色 / 蓝色",
@@ -9830,7 +9838,7 @@
           "id": "item",
           "cls": "gst-item",
           "a": "aria-label",
-          "v": "当前物品：黄色圆形 · 2 点"
+          "v": "当前物品：蓝色圆形 · 1 点"
         },
         {
           "tag": "DIV",
@@ -9997,11 +10005,11 @@
         "玩家 1 先答题，同屏轮流作答",
         "自然常识 · 6 题",
         "玩家 1 的回合",
-        "向日葵幼嫩的花盘通常会朝向哪里？",
-        "太阳",
-        "月亮",
-        "北方",
-        "地心",
+        "北半球一年中白昼最长的节气是？",
+        "春分",
+        "夏至",
+        "秋分",
+        "冬至",
         "双方轮流答题，答对得 100 分，连对还有加成",
         "每题作答后会给出简短解析",
         "两位玩家同屏轮流作答 · 答对 +100 分，连对每次再加 10% · 全部题目答完后总分高者获胜，同分比答对题数 · 最高分记录保存在本机",
@@ -10042,34 +10050,34 @@
           "id": "",
           "cls": "qdu-opt",
           "a": "aria-label",
-          "v": "选项 1：太阳"
+          "v": "选项 1：春分"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "qdu-opt",
           "a": "aria-label",
-          "v": "选项 2：月亮"
+          "v": "选项 2：夏至"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "qdu-opt",
           "a": "aria-label",
-          "v": "选项 3：北方"
+          "v": "选项 3：秋分"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "qdu-opt",
           "a": "aria-label",
-          "v": "选项 4：地心"
+          "v": "选项 4：冬至"
         }
       ],
       "fixedTexts": [],
       "fixedAttrs": [],
       "sampleFails": [],
-      "bodyLen": 453
+      "bodyLen": 452
     },
     {
       "slug": "arcade-grow",
@@ -10319,34 +10327,34 @@
           "id": "",
           "cls": "kmt-opt",
           "a": "aria-label",
-          "v": "选项 1：6"
+          "v": "选项 1：9"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "kmt-opt",
           "a": "aria-label",
-          "v": "选项 2：1"
+          "v": "选项 2：5"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "kmt-opt",
           "a": "aria-label",
-          "v": "选项 3：4"
+          "v": "选项 3：6"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "kmt-opt",
           "a": "aria-label",
-          "v": "选项 4：16"
+          "v": "选项 4：7"
         }
       ],
       "fixedTexts": [],
       "fixedAttrs": [],
       "sampleFails": [],
-      "bodyLen": 327
+      "bodyLen": 326
     },
     {
       "slug": "rhythm-tap",
@@ -11169,7 +11177,7 @@
         "选择正确释义，连击越高得分越多",
         "英语 · 进阶",
         "看义选词",
-        "狗",
+        "雨",
         "选出与释义对应的外语单词",
         "点选项作答，答错会失去一颗心",
         "每局 8 题 · 3 颗心 · 连击越高得分越多 · 结束按正确率评 1–3 星",
@@ -11209,7 +11217,7 @@
       "fixedTexts": [],
       "fixedAttrs": [],
       "sampleFails": [],
-      "bodyLen": 435
+      "bodyLen": 433
     },
     {
       "slug": "arcade-racer",
@@ -12062,9 +12070,6 @@
         "斩",
         "斩击",
         "造成 6 点伤害",
-        "回",
-        "回风斩",
-        "造成 13 点伤害",
         "选择一张手牌开始战斗",
         "点手牌出牌（点 1–5 也能出牌），能量用完或想收手就点「结束回合」· 看敌人意图决定格挡还是抢攻 · 击败后三选一加牌，逐层深入 · 右上角 ↻ 重开",
         "剑侍 · 3 层 — 稳健近战 · 攻守兼备",
@@ -12109,16 +12114,16 @@
         {
           "tag": "BUTTON",
           "id": "",
-          "cls": "gcd-card is-skill",
+          "cls": "gcd-card is-attack",
           "a": "aria-label",
-          "v": "架势，费用 1，获得 5 点护盾"
+          "v": "斩击，费用 1，造成 6 点伤害"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gcd-card is-attack",
           "a": "aria-label",
-          "v": "回风斩，费用 2，造成 13 点伤害"
+          "v": "斩击，费用 1，造成 6 点伤害"
         },
         {
           "tag": "BUTTON",
@@ -12131,7 +12136,7 @@
       "fixedTexts": [],
       "fixedAttrs": [],
       "sampleFails": [],
-      "bodyLen": 411
+      "bodyLen": 409
     },
     {
       "slug": "gadget-room",
@@ -12304,9 +12309,9 @@
         "听音",
         "点我听一听",
         "听一段旋律，猜猜它是谁？",
+        "花朵",
+        "蜜蜂",
         "雨点",
-        "树叶",
-        "松树",
         "青蛙",
         "听完或看完线索后，从四个选项里选出答案。",
         "1–4 选答案 · P 重播 · H 提示 · Enter 下一题 · R 重开",
@@ -12347,21 +12352,21 @@
           "id": "",
           "cls": "qm-opt",
           "a": "aria-label",
-          "v": "选项 1：雨点"
+          "v": "选项 1：花朵"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "qm-opt",
           "a": "aria-label",
-          "v": "选项 2：树叶"
+          "v": "选项 2：蜜蜂"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "qm-opt",
           "a": "aria-label",
-          "v": "选项 3：松树"
+          "v": "选项 3：雨点"
         },
         {
           "tag": "BUTTON",
@@ -12391,12 +12396,12 @@
       "texts": [
         "生活脑洞",
         "先读题，再开脑洞",
-        "文字",
-        "妈妈把“一把雨伞”放进冰箱，第二天拿出来却一点不冷，为什么？",
-        "她放进去的是写着“雨伞”的便签",
-        "她把另一把伞拿出来了",
-        "雨伞穿了厚毛衣",
-        "冰箱那天恰好没通电",
+        "观察",
+        "小刚把一只空玻璃杯倒扣着按进一盆水，杯子里却没有进水，为什么？",
+        "整盆水被冻住了",
+        "杯里有空气，挡住了水",
+        "杯子偷偷加了盖子",
+        "杯底破了一个洞",
         "读一读谜面，从四个选项里开个脑洞。",
         "1–4 选答案 · H 提示 · Enter 下一题 · R 重开",
         "生活脑洞 · 悠闲思考 · 8 道脑洞"
@@ -12442,34 +12447,34 @@
           "id": "",
           "cls": "gb-opt",
           "a": "aria-label",
-          "v": "选项 1：她放进去的是写着“雨伞”的便签"
+          "v": "选项 1：整盆水被冻住了"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gb-opt",
           "a": "aria-label",
-          "v": "选项 2：她把另一把伞拿出来了"
+          "v": "选项 2：杯里有空气，挡住了水"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gb-opt",
           "a": "aria-label",
-          "v": "选项 3：雨伞穿了厚毛衣"
+          "v": "选项 3：杯子偷偷加了盖子"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "gb-opt",
           "a": "aria-label",
-          "v": "选项 4：冰箱那天恰好没通电"
+          "v": "选项 4：杯底破了一个洞"
         }
       ],
       "fixedTexts": [],
       "fixedAttrs": [],
       "sampleFails": [],
-      "bodyLen": 374
+      "bodyLen": 366
     },
     {
       "slug": "kids-literacy",
@@ -12489,9 +12494,9 @@
         "拼音启蒙",
         "第 1 / 8 个字",
         "这幅图里的字念什么？",
-        "石",
         "火",
-        "木",
+        "日",
+        "田",
         "拼音在旁边帮忙，看图选出对应的字。",
         "1–3 选汉字 · H 提示 · Enter 下一题 · R 重开",
         "自然启蒙 · 拼音启蒙 · 8 个字"
@@ -12530,7 +12535,7 @@
           "id": "kl-art",
           "cls": "kl-art",
           "a": "aria-label",
-          "v": "图画：木头"
+          "v": "图画：日出"
         },
         {
           "tag": "DIV",
@@ -12544,21 +12549,21 @@
           "id": "",
           "cls": "kl-opt",
           "a": "aria-label",
-          "v": "选项 1：石"
+          "v": "选项 1：火"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "kl-opt",
           "a": "aria-label",
-          "v": "选项 2：火"
+          "v": "选项 2：日"
         },
         {
           "tag": "BUTTON",
           "id": "",
           "cls": "kl-opt",
           "a": "aria-label",
-          "v": "选项 3：木"
+          "v": "选项 3：田"
         }
       ],
       "fixedTexts": [],
@@ -12583,9 +12588,10 @@
         "先点彩色图形，再点它的剪影槽位",
         "第 1/2 组",
         "每局 4 对",
-        "六边形",
-        "三角形",
         "菱形",
+        "五角星",
+        "正方形",
+        "圆形",
         "先点彩色图形，再点对应剪影 · H 提示 · Enter 下一组 · R 重开",
         "形状乐园 · 4 对 × 2 组"
       ],
@@ -12665,20 +12671,6 @@
           "id": "",
           "cls": "kp-traybtn",
           "a": "aria-label",
-          "v": "图形：六边形"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "kp-traybtn",
-          "a": "aria-label",
-          "v": "图形：三角形"
-        },
-        {
-          "tag": "BUTTON",
-          "id": "",
-          "cls": "kp-traybtn",
-          "a": "aria-label",
           "v": "图形：菱形"
         },
         {
@@ -12686,13 +12678,27 @@
           "id": "",
           "cls": "kp-traybtn",
           "a": "aria-label",
-          "v": "图形：爱心"
+          "v": "图形：五角星"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "kp-traybtn",
+          "a": "aria-label",
+          "v": "图形：正方形"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "cls": "kp-traybtn",
+          "a": "aria-label",
+          "v": "图形：圆形"
         }
       ],
       "fixedTexts": [],
       "fixedAttrs": [],
       "sampleFails": [],
-      "bodyLen": 283
+      "bodyLen": 279
     }
   ]
 }

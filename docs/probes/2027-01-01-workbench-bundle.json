@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "dist": "apps/workbench/dist",
-  "generatedAt": "2027-01-01T11:08:38.576Z",
+  "generatedAt": "2027-01-01T13:03:05.890Z",
   "budgets": {
     "entryJsGzipBytes": 327680,
     "lazyJsGzipBytes": 65536,
@@ -9,55 +9,55 @@
     "totalJsGzipBytes": 393216
   },
   "entry": {
-    "file": "assets/index--v6A3wGF.js",
-    "rawBytes": 1092789,
-    "gzipBytes": 293489
+    "file": "assets/index-CL_u6xy4.js",
+    "rawBytes": 1093396,
+    "gzipBytes": 293683
   },
   "lazy": [
     {
-      "file": "assets/render-Dwce54hj.js",
+      "file": "assets/render-DZYrcKvE.js",
       "rawBytes": 223448,
-      "gzipBytes": 64031
+      "gzipBytes": 64033
     }
   ],
   "css": [
     {
-      "file": "assets/index-CEe3VoPS.css",
-      "rawBytes": 53577,
-      "gzipBytes": 10533
+      "file": "assets/index-DYiYQGQH.css",
+      "rawBytes": 54270,
+      "gzipBytes": 10670
     }
   ],
   "linkedCss": [
     {
-      "file": "assets/index-CEe3VoPS.css",
-      "rawBytes": 53577,
-      "gzipBytes": 10533
+      "file": "assets/index-DYiYQGQH.css",
+      "rawBytes": 54270,
+      "gzipBytes": 10670
     }
   ],
-  "totalJsGzipBytes": 357520,
+  "totalJsGzipBytes": 357716,
   "checks": [
     {
       "id": "entry-js-gzip",
       "ok": true,
-      "actual": 293489,
+      "actual": 293683,
       "budget": 327680
     },
     {
-      "id": "lazy-js-gzip:assets/render-Dwce54hj.js",
+      "id": "lazy-js-gzip:assets/render-DZYrcKvE.js",
       "ok": true,
-      "actual": 64031,
+      "actual": 64033,
       "budget": 65536
     },
     {
-      "id": "css-gzip:assets/index-CEe3VoPS.css",
+      "id": "css-gzip:assets/index-DYiYQGQH.css",
       "ok": true,
-      "actual": 10533,
+      "actual": 10670,
       "budget": 20480
     },
     {
       "id": "total-js-gzip",
       "ok": true,
-      "actual": 357520,
+      "actual": 357716,
       "budget": 393216
     }
   ],

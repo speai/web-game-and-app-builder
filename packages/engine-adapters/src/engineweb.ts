@@ -80,13 +80,25 @@ function attrEscape(s: string): string {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
-/** PWA 版 index.html：在单文件成品末尾追加本地 sw.js 注册（仅 http/https 生效，file:// 自动跳过）。 */
-export function withServiceWorker(html: string): string {
+/** PWA 版 index.html：注入 manifest / theme-color / iOS standalone 元信息，并在末尾追加本地 sw.js 注册（仅 http/https 生效，file:// 自动跳过）。 */
+export function withServiceWorker(html: string, themeColor = '#c4561f'): string {
+  const themeMeta = `<meta name="theme-color" content="${attrEscape(themeColor)}">`;
+  let out = html;
+  const hadThemeMeta = /<meta name="theme-color"[^>]*>/i.test(out);
+  if (hadThemeMeta) out = out.replace(/<meta name="theme-color"[^>]*>/i, themeMeta);
+  const headTags =
+    `<link rel="manifest" href="./manifest.webmanifest">\n` +
+    (hadThemeMeta ? '' : `${themeMeta}\n`) +
+    `<meta name="mobile-web-app-capable" content="yes">\n` +
+    `<meta name="apple-mobile-web-app-capable" content="yes">\n` +
+    `<link rel="apple-touch-icon" href="./icons/icon-192.png">\n`;
+  const headIdx = out.indexOf('</head>');
+  if (headIdx !== -1) out = out.slice(0, headIdx) + headTags + out.slice(headIdx);
   const snippet =
     '<script>if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) { window.addEventListener("load", function () { navigator.serviceWorker.register("./sw.js").catch(function () {}); }); }</script>\n';
-  const idx = html.lastIndexOf('</body>');
-  if (idx === -1) return html + snippet;
-  return html.slice(0, idx) + snippet + html.slice(idx);
+  const idx = out.lastIndexOf('</body>');
+  if (idx === -1) return out + snippet;
+  return out.slice(0, idx) + snippet + out.slice(idx);
 }
 
 function pwaManifestJson(entry: CatalogEntry, cfg: WebAppConfig, id: string): string {
@@ -350,7 +362,7 @@ export function createAdapterWeb(catalog: CatalogFile): EngineAdapter {
         iconList.push({ name: `icons/icon-${size}.png`, data: png });
       }
       const files: ZipFile[] = [
-        { name: 'index.html', data: bytes(form === 'pwa' ? withServiceWorker(html) : html) },
+        { name: 'index.html', data: bytes(form === 'pwa' ? withServiceWorker(html, theme.accent) : html) },
         { name: 'manifest.webmanifest', data: bytes(pwaManifestJson(entry, cfg, id)) },
         ...iconList,
       ];

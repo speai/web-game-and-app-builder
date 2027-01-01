@@ -12,7 +12,7 @@
   },
   "version": "1.1.0",
   "engineVersion": "1.1.0",
-  "generatedAt": "2027-01-01T09:56:28.035Z",
+  "generatedAt": "2027-01-01T13:02:03.590Z",
   "generatedBy": "scripts/build-gamespec.mjs",
   "summary": "霓虹夜店、复古赛博与星门舞台三座三维节奏舞台：音符沿三条发光音轨向判定线滑落，在恰当时机点击收下 Perfect / Great / Good，连续命中点燃连击、EQ 光柱、射灯光束与粒子；金音符额外加分。三模式（曲目挑战 3 首原创曲 / 每日曲目按日期生成谱面 / 无尽冲分 90 秒）、3–5 命或无限命、四档速度、三档判定、延迟校准与触感反馈；Blender 5.3 程序化建模 13 个 GLB、本地 ComfyUI（Z-Image Turbo）15 张 1024² 主题贴图与 9 张法线贴图、程序化合成 3 首原创曲目 BGM 与 16 个原创音效。",
   "stats": {
@@ -24,7 +24,7 @@
     "gatesPassed": 9,
     "gatesFailed": 0,
     "assets": 63,
-    "assetsBytes": 16171995
+    "assetsBytes": 17305461
   },
   "licenseSummary": {
     "code": "MIT",
@@ -940,20 +940,20 @@
       "outputs": [
         {
           "path": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-neon-pulse.mp3",
-          "bytes": 859106,
-          "sha256": "18d0f006fd1a15ed6212928ee8f786bc12930a29b991fd588658243f126d99bd",
+          "bytes": 1227404,
+          "sha256": "5713337b3d261b5661aa40a7b45cf4da6c5a58a0076715d0ede87ab3775c137d",
           "label": "bgm-neon-pulse"
         },
         {
           "path": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-cyber-drift.mp3",
-          "bytes": 883243,
-          "sha256": "b605c2cabf10c879a99f9e3d9b7a0f4e1ca751348e7e841699c5ef1a83682cbf",
+          "bytes": 1261484,
+          "sha256": "ec19fe91e33b01bbb2d0687fbe0edc8ccadfd2146600dbc4581583ea46b73124",
           "label": "bgm-cyber-drift"
         },
         {
           "path": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-starlight-rush.mp3",
-          "bytes": 903357,
-          "sha256": "36ff4d91fa3afd42b87969c4cca3fe205c9aa3c2344906c7b964b7a885b97b62",
+          "bytes": 1290284,
+          "sha256": "d40815c78e82d99e3f71d91f43f8e0e16cffe6f37eba4d66f8fff19fcc0e4047",
           "label": "bgm-starlight-rush"
         },
         {

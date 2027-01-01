@@ -1199,25 +1199,24 @@
       "bgmId": "3d:rhythm3d:bgm-cyber-drift",
       "sourceId": "bgm-cyber-drift",
       "sourceFile": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-cyber-drift.mp3",
-      "sourceBytes": 883243,
-      "sourceSha256": "b605c2cabf10c879a99f9e3d9b7a0f4e1ca751348e7e841699c5ef1a83682cbf",
-      "sourceBitRate": 112132,
+      "sourceBytes": 1261484,
+      "sourceSha256": "ec19fe91e33b01bbb2d0687fbe0edc8ccadfd2146600dbc4581583ea46b73124",
+      "sourceBitRate": 160152,
       "sourceMetrics": {
-        "headRmsDb": -17.36,
+        "headRmsDb": -25.31,
         "tailRmsDb": null,
         "seamDiffDb": null,
-        "rmsDb": -9.37,
-        "peakDb": -0.3,
-        "boundaryJumpRatio": 0.04
+        "rmsDb": -17.31,
+        "peakDb": -8.37,
+        "boundaryJumpRatio": 0.03
       },
       "trigger": [
-        "tailSilent",
-        "bitRate=112132<128000"
+        "tailSilent"
       ],
       "loopFile": "library/2d/bgm-loops/rhythm3d__bgm-cyber-drift.mp3",
       "url": "/forge-assets/assetforge/file/2d/bgm-loops/rhythm3d__bgm-cyber-drift.mp3",
       "bytes": 1183828,
-      "sha256": "f39546e0c8427876bc4d527fc71d68a7db9c469cb017f366a654464052dc410f",
+      "sha256": "0644b3819261b326cf5c4e038fad604e6f5567cc46d490f05cd9f70e3bf78cee",
       "bitRate": 160247,
       "sampleRate": 48000,
       "channels": 2,
@@ -1226,19 +1225,19 @@
       "trimmedDurationSec": 61.6,
       "crossfadeSec": 2.5,
       "loopDurationSec": 59.1,
-      "gainDb": -0.23,
+      "gainDb": 0,
       "envelope": {
         "frameSec": 0.1,
-        "medianDb": -9.78,
-        "thresholdDb": -15.78
+        "medianDb": -17.73,
+        "thresholdDb": -23.73
       },
       "metrics": {
-        "headRmsDb": -17.27,
-        "tailRmsDb": -16.54,
+        "headRmsDb": -24.99,
+        "tailRmsDb": -24.25,
         "seamDiffDb": 0.74,
-        "rmsDb": -9.87,
-        "peakDb": -0.91,
-        "boundaryJumpRatio": 0.02
+        "rmsDb": -17.58,
+        "peakDb": -8.77,
+        "boundaryJumpRatio": 0.17
       },
       "usedBy2d": [
         "rhythm-tap"
@@ -1248,25 +1247,24 @@
       "bgmId": "3d:rhythm3d:bgm-neon-pulse",
       "sourceId": "bgm-neon-pulse",
       "sourceFile": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-neon-pulse.mp3",
-      "sourceBytes": 859106,
-      "sourceSha256": "18d0f006fd1a15ed6212928ee8f786bc12930a29b991fd588658243f126d99bd",
-      "sourceBitRate": 112118,
+      "sourceBytes": 1227404,
+      "sourceSha256": "5713337b3d261b5661aa40a7b45cf4da6c5a58a0076715d0ede87ab3775c137d",
+      "sourceBitRate": 160183,
       "sourceMetrics": {
-        "headRmsDb": -17.34,
+        "headRmsDb": -24.68,
         "tailRmsDb": null,
         "seamDiffDb": null,
-        "rmsDb": -9.97,
-        "peakDb": -0.66,
-        "boundaryJumpRatio": 0.17
+        "rmsDb": -17.31,
+        "peakDb": -7.87,
+        "boundaryJumpRatio": 0.11
       },
       "trigger": [
-        "tailSilent",
-        "bitRate=112118<128000"
+        "tailSilent"
       ],
       "loopFile": "library/2d/bgm-loops/rhythm3d__bgm-neon-pulse.mp3",
       "url": "/forge-assets/assetforge/file/2d/bgm-loops/rhythm3d__bgm-neon-pulse.mp3",
       "bytes": 1144940,
-      "sha256": "4bf552b76c1f341e15b6662c04aabd6961fadefcfd68700422cbf77863a50d94",
+      "sha256": "ae13a1effe2739518a963ad4c2168422e8dde0de3866edd9bebdee60a3919ef1",
       "bitRate": 160271,
       "sampleRate": 48000,
       "channels": 2,
@@ -1278,16 +1276,16 @@
       "gainDb": 0,
       "envelope": {
         "frameSec": 0.1,
-        "medianDb": -10.43,
-        "thresholdDb": -16.43
+        "medianDb": -17.77,
+        "thresholdDb": -23.77
       },
       "metrics": {
-        "headRmsDb": -17.15,
-        "tailRmsDb": -16.5,
+        "headRmsDb": -24.49,
+        "tailRmsDb": -23.84,
         "seamDiffDb": 0.65,
-        "rmsDb": -10.23,
-        "peakDb": -0.99,
-        "boundaryJumpRatio": 0.04
+        "rmsDb": -17.58,
+        "peakDb": -8.32,
+        "boundaryJumpRatio": 0.07
       },
       "usedBy2d": [
         "snake",
@@ -1298,25 +1296,24 @@
       "bgmId": "3d:rhythm3d:bgm-starlight-rush",
       "sourceId": "bgm-starlight-rush",
       "sourceFile": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-starlight-rush.mp3",
-      "sourceBytes": 903357,
-      "sourceSha256": "36ff4d91fa3afd42b87969c4cca3fe205c9aa3c2344906c7b964b7a885b97b62",
-      "sourceBitRate": 112117,
+      "sourceBytes": 1290284,
+      "sourceSha256": "d40815c78e82d99e3f71d91f43f8e0e16cffe6f37eba4d66f8fff19fcc0e4047",
+      "sourceBitRate": 160139,
       "sourceMetrics": {
-        "headRmsDb": -17.27,
+        "headRmsDb": -25.41,
         "tailRmsDb": null,
         "seamDiffDb": null,
-        "rmsDb": -9.3,
-        "peakDb": -0.3,
-        "boundaryJumpRatio": 0.2
+        "rmsDb": -17.44,
+        "peakDb": -8.35,
+        "boundaryJumpRatio": 0.09
       },
       "trigger": [
-        "tailSilent",
-        "bitRate=112117<128000"
+        "tailSilent"
       ],
       "loopFile": "library/2d/bgm-loops/rhythm3d__bgm-starlight-rush.mp3",
       "url": "/forge-assets/assetforge/file/2d/bgm-loops/rhythm3d__bgm-starlight-rush.mp3",
       "bytes": 1215052,
-      "sha256": "7b5ebd093297c219154ebaa93a48b8827dbcee6f8575bc06d940d6a80362faf4",
+      "sha256": "fa71fcde4f1d3e94c805a5fa5ec4edf789466e578dde4cc714a4e4b6a1595061",
       "bitRate": 160270,
       "sampleRate": 48000,
       "channels": 2,
@@ -1325,19 +1322,19 @@
       "trimmedDurationSec": 62.4,
       "crossfadeSec": 1.75,
       "loopDurationSec": 60.65,
-      "gainDb": -0.24,
+      "gainDb": 0,
       "envelope": {
         "frameSec": 0.1,
-        "medianDb": -9.61,
-        "thresholdDb": -15.61
+        "medianDb": -17.75,
+        "thresholdDb": -23.75
       },
       "metrics": {
-        "headRmsDb": -17.37,
-        "tailRmsDb": -15.98,
-        "seamDiffDb": 1.39,
-        "rmsDb": -9.8,
-        "peakDb": -0.8,
-        "boundaryJumpRatio": 0.22
+        "headRmsDb": -25.27,
+        "tailRmsDb": -23.89,
+        "seamDiffDb": 1.38,
+        "rmsDb": -17.71,
+        "peakDb": -8.91,
+        "boundaryJumpRatio": 0.05
       },
       "usedBy2d": [
         "rhythm-memory",

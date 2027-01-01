@@ -33,7 +33,7 @@ jobs:
           curl -L --fail --retry 3 --retry-delay 2 \
             -o "$RUNNER_TEMP/site-runtime.zip" \
             "https://github.com/speai/web-game-and-app-builder/releases/download/site-runtime-v1.0.1/specforge-site-runtime-1.0.1.zip"
-          echo "d0678e7a8758f4c4ab65980b983e22fa01a545ecff4a45ea11ce8b9e1279b08b  $RUNNER_TEMP/site-runtime.zip" | sha256sum -c -
+          echo "65db92afbf055223dfa3419aaa5055e008c4aee66104fcfb89548f7c3f413b4b  $RUNNER_TEMP/site-runtime.zip" | sha256sum -c -
           mkdir -p dist-site
           unzip -q "$RUNNER_TEMP/site-runtime.zip" -d dist-site
           cp -R apps/workbench/dist/. dist-site/

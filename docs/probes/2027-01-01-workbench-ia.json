@@ -1,5 +1,5 @@
 {
-  "startedAt": "2027-01-01T11:08:42.684Z",
+  "startedAt": "2027-01-01T13:03:58.636Z",
   "baseUrl": "http://127.0.0.1:5192/",
   "checks": [
     {
@@ -190,7 +190,7 @@
     {
       "name": "28. 390×844：无横向溢出（scrollWidth==innerWidth），顶栏不遮工作区，一级切换可见，触控目标 ≥ 40px，首屏可见模板列表",
       "ok": true,
-      "detail": "scroll=390/390 topbarBottom=177 workspaceTop=177 kindH=40 chipH=40 firstRow=254"
+      "detail": "scroll=390/390 topbarBottom=193 workspaceTop=193 kindH=40 chipH=40 firstRow=270"
     },
     {
       "name": "29. 390×844 应用标签：无横向溢出、12 条应用、能力按钮 ≥ 40px、一级分类可横向滑动",
@@ -512,7 +512,7 @@
       "net::ERR_ABORTED Document"
     ]
   },
-  "finishedAt": "2027-01-01T11:09:06.598Z",
+  "finishedAt": "2027-01-01T13:04:22.135Z",
   "total": 42,
   "passed": 42,
   "failed": 0

@@ -31,9 +31,9 @@ test('assetforge 基线：3D 1,243 件（含 80 条过场视频：片头轻量/�
   assert.equal(cat.assets.length, 1455);
   assert.deepEqual(cat.counts.byEngine, { '2d': 212, '3d': 1243 });
   const bytes3d = a3d.reduce((s, a) => s + a.bytes, 0);
-  assert.equal(bytes3d, 302144142);
+  assert.equal(bytes3d, 303277608);
   assert.equal(cat.counts.bytes, bytes3d + a2d.reduce((s, a) => s + a.bytes, 0));
-  assert.equal(cat.counts.bytes, 307563898);
+  assert.equal(cat.counts.bytes, 308697364);
   assert.equal(cat.counts.byLicense['CC-BY-4.0'], 657 + 80 + 212);
   assert.equal(cat.counts.byLicense['CC0-1.0'], 506);
   assert.deepEqual(cat.counts.byOrigin, { ai: 308 + 80 + 212, blender: 349, procedural: 506 });

@@ -12,7 +12,7 @@
   },
   "version": "0.34.0",
   "engineVersion": "0.34.0",
-  "generatedAt": "2027-01-01T09:56:27.564Z",
+  "generatedAt": "2027-01-01T13:02:03.104Z",
   "generatedBy": "scripts/build-gamespec.mjs",
   "summary": "四轨下落式音乐节奏游戏：跟着节拍用 A S D F 或方向键敲击，长条音符要按住到尾部。三首原创合成曲目（晨光 92 / 潮汐 104 / 星火 118 BPM）配三档难度，实时判定完美、不错、还行，曲终结算准确率、最高连击与 S–C 评级。",
   "stats": {
@@ -24,7 +24,7 @@
     "gatesPassed": 2,
     "gatesFailed": 0,
     "assets": 3,
-    "assetsBytes": 947957
+    "assetsBytes": 1326198
   },
   "licenseSummary": {
     "code": "MIT",
@@ -278,13 +278,13 @@
       "outputs": [
         {
           "path": "engines/3d/apps/rhythm3d/public/assets/audio/bgm-cyber-drift.mp3",
-          "bytes": 883243,
-          "sha256": "b605c2cabf10c879a99f9e3d9b7a0f4e1ca751348e7e841699c5ef1a83682cbf"
+          "bytes": 1261484,
+          "sha256": "ec19fe91e33b01bbb2d0687fbe0edc8ccadfd2146600dbc4581583ea46b73124"
         },
         {
           "path": "library/2d/bgm-loops/rhythm3d__bgm-cyber-drift.mp3",
           "bytes": 1183828,
-          "sha256": "f39546e0c8427876bc4d527fc71d68a7db9c469cb017f366a654464052dc410f",
+          "sha256": "0644b3819261b326cf5c4e038fad604e6f5567cc46d490f05cd9f70e3bf78cee",
           "label": "2D 无缝循环母带",
           "note": "改动说明：已由原曲派生 2D 无缝循环母带（裁去首尾淡入淡出至 0.15s–61.75s，2.5s 等功率交叠循环，首尾 4ms 抗毛刺微坡，48 kHz 立体声 MP3 160 kbps）",
           "noteEn": "Change note: a 2D seamless-loop master was derived from the source track (fade trim to 0.15s–61.75s; 2.5s equal-power crossfade loop; 4 ms edge anti-click slope; 48 kHz stereo MP3 160 kbps)."
@@ -293,7 +293,7 @@
       "durationMs": null,
       "status": "verified",
       "license": "CC0-1.0",
-      "note": "L1 循环 BGM 跨引擎复用 3d:rhythm3d:bgm-cyber-drift（862.5 KB，程序化原创 · CC0 1.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.15s–61.75s + 2.5s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1156.1 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
+      "note": "L1 循环 BGM 跨引擎复用 3d:rhythm3d:bgm-cyber-drift（1231.9 KB，程序化原创 · CC0 1.0）；3D 源文件只保留一份、未重复生成；2D 运行时使用 2D 专属无缝循环母带（裁去首尾淡入淡出至 0.15s–61.75s + 2.5s 等功率交叠 + 首尾 4ms 抗毛刺微坡，1156.1 KB，导出署名已注明改动）；standard / rich 档位内联进导出 HTML（首手势解锁 / 循环 / 静音持久化 / 切后台暂停），light 与 none 档位不含 BGM；未人工听审（沿用客观声学 QC）。",
       "evidence": [
         "library/2d/bgm-map.json",
         "assetforge/catalog.json",
@@ -304,7 +304,7 @@
       ],
       "titleEn": "L1 loop BGM · reused published 3D track",
       "toolEn": "Reused published 3D BGM (3d:rhythm3d:bgm-cyber-drift) → inlined by compose at runtime (standard tier)",
-      "noteEn": "L1 loop BGM reuses 3d:rhythm3d:bgm-cyber-drift cross-engine (862.5 KB, procedural original · CC0 1.0); the 3D source is stored once and was not regenerated; the 2D runtime uses a 2D-exclusive seamless-loop master (1156.1 KB; exported attribution notes the edit); inlined into exported HTML for standard / rich tiers (unlock on first gesture / loop / persisted mute / pause when backgrounded); light and none tiers omit BGM; no human listening review (objective acoustic QC only)."
+      "noteEn": "L1 loop BGM reuses 3d:rhythm3d:bgm-cyber-drift cross-engine (1231.9 KB, procedural original · CC0 1.0); the 3D source is stored once and was not regenerated; the 2D runtime uses a 2D-exclusive seamless-loop master (1156.1 KB; exported attribution notes the edit); inlined into exported HTML for standard / rich tiers (unlock on first gesture / loop / persisted mute / pause when backgrounded); light and none tiers omit BGM; no human listening review (objective acoustic QC only)."
     },
     {
       "id": "2d:rhythm-tap:ai-texture",
