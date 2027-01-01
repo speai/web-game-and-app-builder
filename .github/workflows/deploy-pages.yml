@@ -24,6 +24,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Build 3D studio-core package (workbench dependency)
+        run: npx tsc -b engines/3d/packages/studio-core
       - run: npm run workbench:build
       - name: Fetch site runtime pack (Release site-runtime-v1.0.0)
         run: |
