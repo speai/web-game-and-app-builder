@@ -11,7 +11,7 @@ SpecForge（造游工坊）已以单仓公开主仓 **`speai/web-game-and-app-bu
 - 公开主仓：<https://github.com/speai/web-game-and-app-builder>
 - 线上站点：<https://forge.specul.com/>（工作台 + 素材工坊）；旧版试玩画廊：<https://forge.specul.com/play/>
 - 素材 Release：`assets-v1.0.0`（`specforge-assets-1.0.0.zip` 292.84 MiB + SHA256SUMS + ATTRIBUTION.md）
-- 运行时 Release：`site-runtime-v1.0.0`（`specforge-site-runtime-1.0.0.zip` 631.45 MiB，供 Actions 部署）
+- 运行时 Release：`site-runtime-v1.0.1`（`specforge-site-runtime-1.0.1.zip` 662,123,820 B，sha256 `d0678e7a8758f4c4ab65980b983e22fa01a545ecff4a45ea11ce8b9e1279b08b`，供 Actions 部署；含修正后的 3D `lane-runner` 构建）；上一版 `site-runtime-v1.0.0` 保留但不再被 workflow 引用
 - 凭据：`C:\Users\chenhua\.config\gh_api_env\specul.com.env`（`GH_ACCOUNT=speai`，40 位 token；勿提交、勿打印）。本机默认 Git 凭据是 `jingnanqizi`，对 `speai` 无权限，push 需使用该 env 中 token。
 
 ## 2. 架构（单仓 + 外置素材）
@@ -19,7 +19,7 @@ SpecForge（造游工坊）已以单仓公开主仓 **`speai/web-game-and-app-bu
 - 统一层：`apps/workbench`、`packages/engine-adapters`、`catalog`、`gamespec`、`assetforge`、`schemas`、`scripts`、`tests`、`docs`。
 - 引擎源码：`engines/2d`（v0.34.0，123 模板）、`engines/3d`（v1.1.0 / 1.2.0-βrc 素材库，20 旗舰）。
 - 二进制素材不进 Git：`library/2d` 二进制与 `engines/3d/apps/*/public` 媒体、`docs/probes` 媒体、`docs/shots` 大矩阵、`examples/`、`assets-src` 的 blend/参考图都由 `.gitignore` 排除；下载 `assets-v1.0.0` 的 zip 解压覆盖到仓库根即可恢复素材。
-- 站点部署：Actions `npm ci` → `workbench:build` → 下载 `site-runtime-v1.0.0` zip → 解压并叠加工作台壳 → `dist-site/`（`CNAME=forge.specul.com`）→ `deploy-pages`。
+- 站点部署：Actions `npm ci` → `workbench:build` → 下载 `site-runtime-v1.0.1` zip → 解压并叠加工作台壳 → `dist-site/`（`CNAME=forge.specul.com`）→ `deploy-pages`。
 - 本地站点构建：`node scripts/build-site.mjs`（需要本地 3D studio dist 与 2D dist-pages；公开源码首次重建见 README）；`node scripts/serve-site.mjs` 本地静态服务器；`SITE_URL=http://127.0.0.1:5198/ npm run smoke:workbench` 对静态站点跑 37 项冒烟。
 
 ## 3. 已完成基线（2027-01-01）

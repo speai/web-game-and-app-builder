@@ -27,13 +27,13 @@ jobs:
       - name: Build 3D studio-core package (workbench dependency)
         run: npx tsc -b engines/3d/packages/studio-core
       - run: npm run workbench:build
-      - name: Fetch site runtime pack (Release site-runtime-v1.0.0)
+      - name: Fetch site runtime pack (Release site-runtime-v1.0.1)
         run: |
           set -euo pipefail
           curl -L --fail --retry 3 --retry-delay 2 \
             -o "$RUNNER_TEMP/site-runtime.zip" \
-            "https://github.com/speai/web-game-and-app-builder/releases/download/site-runtime-v1.0.0/specforge-site-runtime-1.0.0.zip"
-          echo "cd012f6e399588f04619b15a0eeb409ad78357b09556ee433d9e535b31c69cb9  $RUNNER_TEMP/site-runtime.zip" | sha256sum -c -
+            "https://github.com/speai/web-game-and-app-builder/releases/download/site-runtime-v1.0.1/specforge-site-runtime-1.0.1.zip"
+          echo "d0678e7a8758f4c4ab65980b983e22fa01a545ecff4a45ea11ce8b9e1279b08b  $RUNNER_TEMP/site-runtime.zip" | sha256sum -c -
           mkdir -p dist-site
           unzip -q "$RUNNER_TEMP/site-runtime.zip" -d dist-site
           cp -R apps/workbench/dist/. dist-site/
