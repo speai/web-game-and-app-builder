@@ -48,7 +48,7 @@ web-game-and-app-builder/
 ```text
 GitHub push main
   └─ .github/workflows/deploy-pages.yml
-       ├─ npm ci（根） → npm run workbench:build → apps/workbench/dist
+       ├─ npm ci（根） → npx tsc -b engines/3d/packages/studio-core → npm run workbench:build → apps/workbench/dist
        ├─ 下载 Release site-runtime-v1.0.0 / specforge-site-runtime-1.0.0.zip
        │    （forge-assets/2d、forge-assets/3d、gamespec、assetforge 文件、play/）
        ├─ 叠加工作台壳 → dist-site/（CNAME = forge.specul.com）
