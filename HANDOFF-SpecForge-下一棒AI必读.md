@@ -14,8 +14,8 @@ SpecForge（造游工坊）以单仓公开主仓 **`speai/web-game-and-app-build
 
 - 公开主仓：<https://github.com/speai/web-game-and-app-builder>
 - 线上站点：<https://forge.specul.com/>（工作台 + 素材工坊）；旧版试玩画廊：<https://forge.specul.com/play/>
-- 素材 Release：`assets-v1.0.0`（`specforge-assets-1.0.0.zip` 292.84 MiB + SHA256SUMS + ATTRIBUTION.md）
-- 运行时 Release：`site-runtime-v1.0.1`（`specforge-site-runtime-1.0.1.zip` 662,123,820 B，sha256 `d0678e7a8758f4c4ab65980b983e22fa01a545ecff4a45ea11ce8b9e1279b08b`，供 Actions 部署；含修正后的 3D `lane-runner` 构建）；上一版 `site-runtime-v1.0.0` 保留但不再被 workflow 引用
+- 素材 Release：`assets-v1.0.0`（`specforge-assets-1.0.0.zip` **308,180,648 B / 293.90 MiB**，sha256 `94a890e968874111d311cbc4ed7aee3c00dfa01c122f2c8dc672ea50e22790f8` + SHA256SUMS + ATTRIBUTION.md；2027-01-01 BGM 归一后已更新附件）
+- 运行时 Release：`site-runtime-v1.0.1`（`specforge-site-runtime-1.0.1.zip` **664,696,758 B / 633.90 MiB**，sha256 `65db92afbf055223dfa3419aaa5055e008c4aee66104fcfb89548f7c3f413b4b`，供 Actions 部署；含修正后的 3D `lane-runner` 构建与归一后的 rhythm3d BGM）；上一版 `site-runtime-v1.0.0` 保留但不再被 workflow 引用
 - 凭据：`C:\Users\chenhua\.config\gh_api_env\specul.com.env`（`GH_ACCOUNT=speai`，40 位 token；勿提交、勿打印）。本机默认 Git 凭据是 `jingnanqizi`，对 `speai` 无权限，push 需使用该 env 中 token。**Cloudflare 两项手工配置（旧域名 301、Always Use HTTPS）已由用户 2027-01-01 明确豁免、不再处理**（本机仍无 Cloudflare API Token；现状只留档 `docs/probes/2027-01-01-domain-https-audit.json`）。
 
 ## 2. 架构（单仓 + 外置素材）
@@ -35,6 +35,7 @@ SpecForge（造游工坊）以单仓公开主仓 **`speai/web-game-and-app-build
 - 第六轮收口：根 `fbfab17`、3D `db8bbe2`（3D 独立仓历史；源码已快照进公开仓）；2D 0.34.0 的 48 项 dirty 在本轮仍原样保留、不提交。
 - 素材：1,455 件 / 294.40 MiB（CC BY 949 / CC0 506）；游戏 GameSpec 143 份；80 条 Wan2.2 过场视频；3D Studio 7 项外观槽位全 20 模板。3D 独立仓 `db8bbe2` → 本轮 `8d9fbb4`。
 - 历史发布：公开快照 `38105ef`（v0.3.0-alpha.1）已部署线上（Actions run `53123452442` 成功），线上 smoke 37/37、英文专项 7/7、线上 Web 应用 62/62，记录见 `docs/05` §8。本轮 `v0.3.0-beta.1`：代码快照 **`bc17aed4cfca96c2edf96b104e2db7b7a5e5b494`**（父 `f850771`）已推送 `main`，Actions run **`53131110048`** 成功；文档/探针补充快照 **`bfd1a5f8450ec72a3daa71af5f70bd41edfeba83`**（父 `bc17aed`，tree `14950f943977ac06367282fbe66655c404c53cb8`）已推送，Actions run **`53134450521`** 成功。线上 `index--v6A3wGF.js` 与本地 dist 字节一致，线上 `probe:live` **7/7**、`smoke:workbench` **37/37**、`probe:webapps` **142/142**（含从线上导出 PWA 的真实 Service Worker 离线复验 12/12），记录见 `docs/05` §9。
+- **2027-01-01 AI 代理验收收尾发布**：根仓最终提交 **`d15f03717ecbaa34cc8684e7f1df0f91c8efee42`**；公开代码 / 验收快照 **`e373231e9e211c656444c38a79716fc9ce235a0e`**（tree `ab513329a370b6d04ffe8d46103da4fcdcd9d38b`，父 `8c476b5`）已推送 `main`，Actions run **`53145110926`** 成功；线上入口 `assets/index-CL_u6xy4.js`（1,093,396 B，sha256 `716b61a320e846dd6ce7a0cc4349a0848aa7db3a35a6335583f79f891d2497e0`，与本地 dist 字节一致）；线上 `probe:live` **7/7**、`smoke:workbench` **37/37**、`probe:webapps` **178/178**（12 应用 PWA manifest 可安装性 + Service Worker 离线复验），0 异常 0 控制台错误；线上 `assetforge/catalog.json` 3,024,289 B、`bgm-cyber-drift.mp3` 1,261,484 B。文档回填提交随后推送（只改文档与探针报告，不改产物）。
 
 ## 4. 仍未验证 / 待办
 
