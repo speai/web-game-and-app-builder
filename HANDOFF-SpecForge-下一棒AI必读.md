@@ -8,7 +8,7 @@ SpecForge（造游工坊）以单仓公开主仓 **`speai/web-game-and-app-build
 - 目录 **155 条**：2D 游戏 123 + 3D 旗舰 20 + **Web 应用 12**（原 6：番茄钟、单位换算、闪卡记忆、活动落地页、白噪音机、封面排版器；新增 6：倒计时与纪念日、随堂测验、电子邀请函、作品集、分账器、配色生成器）。`engines/web` 纯前端零远程，可导出单文件 HTML / PWA ZIP / 静态 ZIP，Web AppSpec 双语，每个应用 manifest 声明能力并由三层门禁验证（**12/12 pass**）。
 - 工作台顶部一级 **`游戏 143` / `应用 12`**；左侧游戏 `全部游戏 / 2D / 3D 旗舰` + 题材，应用 `全部应用 + 7 family` + 能力筛选；URL（`tab/runtime/family/cat/cap/q/app/lang`）与旧 `localStorage` v1 兼容；英文界面 **82 步审计 0 中文残留**（`?lang=en|zh` 强制语言）。
 - **2D 固定标签英文（M3）**：根仓 `packages/engine-adapters/src/i18n-2d.ts`（490 条词典 + 52 条动态规则）由 `engine2d.ts` 在英文预览 / 单文件 / PWA 拼装前注入；DOM 文本与属性、Canvas 文字、MutationObserver 全覆盖；`probe:2d-en` **123/123 通过、固定标签违规 0**，`probe:2d` 全量 **492 单文件 + 212 PWA failures=0**。玩法提示、物品名、题库/成语/汉字等内容型中文不做机翻（初始画面残留 832 文本 / 1324 属性，报告已如实统计）。
-- 自动门禁全绿：`npm test` 目录 **21/21** + vitest **95/95**；`catalog:check` 155 / `gamespec:check` 143 / `assetforge:check` 1,455；`probe:workbench-ia` **42/42**、`probe:webapps` **130/130**、`smoke:workbench` **37/37**、`probe:beta` **25/25**、`audit:en` **82 步 0 findings**、`probe:2d-en` **123/123**、`audit:bundle` **PASS**（入口 **286.6 KB gzip** / JS 合计 349.1 KB gzip，预算 320 / 384）；报告 / 截图在 `docs/probes/`，详细交付与偏差见 `docs/07` §14。
+- 自动门禁全绿：`npm test` 目录 **21/21** + vitest **95/95**；`catalog:check` 155 / `gamespec:check` 143 / `assetforge:check` 1,455；`probe:workbench-ia` **42/42**、`probe:webapps` **142/142**（含 12 个 Web 应用 PWA 真实 Service Worker 离线复验）、`smoke:workbench` **37/37**、`probe:beta` **25/25**、`audit:en` **82 步 0 findings**、`probe:2d-en` **123/123**、`audit:bundle` **PASS**（入口 **286.6 KB gzip** / JS 合计 **349.1 KB gzip**，预算 320 / 384）；报告 / 截图在 `docs/probes/`，详细交付与偏差见 `docs/07` §14。
 
 ## 1. 关键入口
 
@@ -28,17 +28,17 @@ SpecForge（造游工坊）以单仓公开主仓 **`speai/web-game-and-app-build
 
 ## 3. 已完成基线（2027-01-01）
 
-- **M2 应用扩容**：新增 6 个 Web 模板与 6 个 manifest（version 0.3.0-beta.1），catalog 155 条（123 / 20 / 12）；family 7 类全部非空；能力声明门禁 `audit:web-capabilities` 12/12 + `tests/web-capabilities.test.mjs` 3 项；`probe-webapps` 130/130；Web AppSpec 4 门禁（含 `capabilities`）。版本统一 `0.3.0-beta.1`。
+- **M2 应用扩容**：新增 6 个 Web 模板与 6 个 manifest（version 0.3.0-beta.1），catalog 155 条（123 / 20 / 12）；family 7 类全部非空；能力声明门禁 `audit:web-capabilities` 12/12 + `tests/web-capabilities.test.mjs` 3 项；`probe-webapps` 142/142（含 PWA 真实离线 12/12）；Web AppSpec 4 门禁（含 `capabilities`）。版本统一 `0.3.0-beta.1`。
 - **M3 2D 固定标签英文**：`packages/engine-adapters/src/i18n-2d.ts`（490 词典 + 52 动态规则 + DOM/属性/Canvas 翻译层）；`engine2d.ts` 三类产出（preview / single / PWA）均接入；`scripts/probe-2d-en.mjs` 正式门禁 123/123；`engine2d.test.ts` 增 2 条英文翻译层用例。
-- **M2 旧探针/测试同步**：`smoke-workbench` 37、`probe-workbench-ia` 42、`probe-beta-ui` 25、`audit-en` 82 步、`probe-live-beta`、`probe-webapps` 130 及 `catalog-filter.test.ts` 58 均更新到 155/12。
+- **M2 旧探针/测试同步**：`smoke-workbench` 37、`probe-workbench-ia` 42、`probe-beta-ui` 25、`audit-en` 82 步、`probe-live-beta`、`probe-webapps` 142（含 12 个 PWA 真实离线用例）及 `catalog-filter.test.ts` 58 均更新到 155/12。
 - 第六轮收口：根 `fbfab17`、3D `db8bbe2`（3D 独立仓历史；源码已快照进公开仓）；2D 0.34.0 的 48 项 dirty 在本轮仍原样保留、不提交。
 - 素材：1,455 件 / 293.32 MiB（CC BY 949 / CC0 506）；游戏 GameSpec 143 份；80 条 Wan2.2 过场视频；3D Studio 7 项外观槽位全 20 模板。
-- 历史发布：公开快照 `38105ef`（v0.3.0-alpha.1）已部署线上（Actions run `53123452442` 成功），线上 smoke 37/37、英文专项 7/7、线上 Web 应用 62/62，记录见 `docs/05` §8。本轮 `v0.3.0-beta.1` 发布快照与线上复验见 `docs/05` §9。
+- 历史发布：公开快照 `38105ef`（v0.3.0-alpha.1）已部署线上（Actions run `53123452442` 成功），线上 smoke 37/37、英文专项 7/7、线上 Web 应用 62/62，记录见 `docs/05` §8。本轮 `v0.3.0-beta.1`：公开快照 **`bc17aed4cfca96c2edf96b104e2db7b7a5e5b494`**（父 `f850771`）已推送 `main`，Actions run **`53131110048`** 成功；线上 `index--v6A3wGF.js` 与本地 dist 字节一致，线上 `probe:live` **7/7**、`smoke:workbench` **37/37**、`probe:webapps` **142/142**（含从线上导出 PWA 的真实 Service Worker 离线复验 12/12），记录见 `docs/05` §9。
 
 ## 4. 仍未验证 / 待办
 
-- **M4 收尾（需人工 / 外部控制台）**：① Cloudflare Dashboard → `specul.com` 站点 → Rules → Redirect Rules 新增 `2dgame.specul.com` → 301 到 `https://forge.specul.com/`（保留路径按需）；② SSL/TLS → Edge Certificates → 开启 **Always Use HTTPS**（并确认 Automatic HTTPS Rewrites 开启），让 `http://forge.specul.com` 返回 301 → HTTPS；本机无 Cloudflare API Token，无法自动操作，现状证据见 `docs/probes/2027-01-01-domain-https-audit.json`。可选：GitHub Pages 源站启用 Enforce HTTPS（需先通过 GitHub API 检查证书状态）。
-- 人工审美 / BGM 听审；真机 iOS Safari / Android Chrome / PWA standalone、触屏安全区、硬件帧率与发热实测；新增 6 个 Web 应用的独立 PWA 安装与真机离线未实测。
+- **M4 收尾（需人工 / 外部控制台）**：① Cloudflare Dashboard → `specul.com` 站点 → Rules → Redirect Rules 新增 `2dgame.specul.com` → 301 到 `https://forge.specul.com/`（保留路径按需）；② SSL/TLS → Edge Certificates → 开启 **Always Use HTTPS**（并确认 Automatic HTTPS Rewrites 开启），让 `http://forge.specul.com` 返回 301 → HTTPS；本机无 Cloudflare API Token，无法自动操作，现状证据见 `docs/probes/2027-01-01-domain-https-audit.json`。2027-01-01 复测：桌面 Chrome 可登录的 Cloudflare 账户没有 `specul.com`；登录页保存的 GitHub SSO 配置（`charles@specul.com`）所需 GitHub 账号被要求先更新密码，未修改密码、未提交登录表单。需有 `specul.com` 管理权限的账号人工完成。可选：GitHub Pages 源站启用 Enforce HTTPS（需先通过 GitHub API 检查证书状态）。
+- 人工审美 / BGM 听审；真机 iOS Safari / Android Chrome / PWA standalone、触屏安全区、硬件帧率与发热实测。Web 应用 PWA 已在无头 Edge 做真实 Service Worker 离线复验（12/12，本地与线上导出包均通过），但独立 PWA 安装图标 / standalone 启动 / 真机离线仍未实测。
 - 2D 英文模式仅固定标签英文化；玩法提示、物品/食材/宝石名、题库、成语/汉字/知识问答等内容层中文保留中文（不做机翻），若后续需要全英文内容，可逐模板补内容词典。
 - 入口 JS 286.6 KB gzip（较旧版约 +40 KB，仍低于 320 KB 硬预算；`docs/07` §8 的 +3 KB 目标未达，`audit:bundle` 已记录偏差）；通用 ConfigPanel 与 Asset Forge `usedBy` 对 Web 模板的联动仍为后续项。
 - 3D `outro`/`transition` 仅 fast 832×384；`intro-master` 1280×592 无音轨未补帧/未混音；非视频外观槽位每模板 1 套；每模板 `unit` 门禁 unknown；catalog 版本仍 v1.1.0。

@@ -1,5 +1,5 @@
 {
-  "startedAt": "2027-01-01T11:10:20.819Z",
+  "startedAt": "2027-01-01T11:42:19.739Z",
   "baseUrl": "http://127.0.0.1:5193/",
   "apps": {
     "pomodoro": {
@@ -35,7 +35,7 @@
       },
       "interaction": {
         "time0": "25:00",
-        "time1": "24:58",
+        "time1": "24:59",
         "labelRunning": "暂停",
         "ariaRunning": "暂停计时",
         "labelPaused": "开始",
@@ -69,6 +69,32 @@
           "bytes": 46005,
           "reported": 46005,
           "entries": 6
+        }
+      },
+      "pwaOffline": {
+        "online": false,
+        "controller": true,
+        "marker": true,
+        "title": "番茄钟",
+        "textLen": 147,
+        "bg": "rgb(245, 240, 230)",
+        "transferSize": 0,
+        "swScope": "http://127.0.0.1:62402/",
+        "swActive": true,
+        "cacheKeys": [
+          "sfweb-sf-pomodoro-7f378c-v1"
+        ],
+        "cached": [
+          "/",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/icons/icon-192.png",
+          "/icons/icon-512.png"
+        ],
+        "buckets": {
+          "exceptions": [],
+          "consoleErrors": [],
+          "loadingFailed": []
         }
       },
       "english": {
@@ -192,6 +218,32 @@
           "entries": 6
         }
       },
+      "pwaOffline": {
+        "online": false,
+        "controller": true,
+        "marker": true,
+        "title": "单位换算",
+        "textLen": 313,
+        "bg": "rgb(245, 240, 230)",
+        "transferSize": 0,
+        "swScope": "http://127.0.0.1:59053/",
+        "swActive": true,
+        "cacheKeys": [
+          "sfweb-sf-unit-converter-0e794f-v1"
+        ],
+        "cached": [
+          "/",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/icons/icon-192.png",
+          "/icons/icon-512.png"
+        ],
+        "buckets": {
+          "exceptions": [],
+          "consoleErrors": [],
+          "loadingFailed": []
+        }
+      },
       "english": {
         "iframeLang": "en",
         "iframeTitle": "Unit Converter",
@@ -252,7 +304,7 @@
         "title": "闪卡记忆",
         "lang": "zh-CN",
         "h1": 1,
-        "bodyLen": 182,
+        "bodyLen": 184,
         "overflow": {
           "iw": 390,
           "ih": 844,
@@ -273,15 +325,15 @@
         "hasMarker": true
       },
       "interaction": {
-        "front0": "CSS 控制什么？",
+        "front0": "什么是 SVG？",
         "pressed0": "false",
         "pressed1": "true",
-        "backText": "视觉表现：颜色、字体、间距与布局。",
+        "backText": "基于 XML、可无损缩放的矢量图形格式。",
         "mastery1": "1 / 12",
-        "front1": "什么是 DOM？",
+        "front1": "无障碍（a11y）是什么意思？",
         "note1": "2 / 12",
-        "frontBack": "CSS 控制什么？",
-        "noteShuffle": "1 / 12 · 已掌握",
+        "frontBack": "什么是 SVG？",
+        "noteShuffle": "1 / 12",
         "masteryReset": "0 / 12",
         "dailyReset": "0 / 10"
       },
@@ -318,6 +370,32 @@
           "entries": 6
         }
       },
+      "pwaOffline": {
+        "online": false,
+        "controller": true,
+        "marker": true,
+        "title": "闪卡记忆",
+        "textLen": 188,
+        "bg": "rgb(245, 240, 230)",
+        "transferSize": 0,
+        "swScope": "http://127.0.0.1:65336/",
+        "swActive": true,
+        "cacheKeys": [
+          "sfweb-sf-flashcards-9fc56b-v1"
+        ],
+        "cached": [
+          "/",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/icons/icon-192.png",
+          "/icons/icon-512.png"
+        ],
+        "buckets": {
+          "exceptions": [],
+          "consoleErrors": [],
+          "loadingFailed": []
+        }
+      },
       "english": {
         "iframeLang": "en",
         "iframeTitle": "Flashcards",
@@ -337,7 +415,7 @@
           "sw": 390,
           "sh": 844,
           "title": "闪卡记忆",
-          "textLen": 206,
+          "textLen": 204,
           "h1": "闪卡记忆",
           "crash": ""
         },
@@ -357,7 +435,7 @@
           "sw": 1440,
           "sh": 900,
           "title": "闪卡记忆",
-          "textLen": 215,
+          "textLen": 194,
           "h1": "闪卡记忆",
           "crash": ""
         }
@@ -399,7 +477,7 @@
         "hasMarker": true
       },
       "interaction": {
-        "cdD": "168",
+        "cdD": "167",
         "cdGridHidden": false,
         "ctaText": "Reserve a seat →",
         "openAfterCta": true,
@@ -420,15 +498,41 @@
         },
         "pwa": {
           "file": "sf-event-landing-3be8c2-pwa.zip",
-          "bytes": 52777,
-          "reported": 52777,
+          "bytes": 52734,
+          "reported": 52734,
           "entries": 7
         },
         "static": {
           "file": "sf-event-landing-3be8c2-static.zip",
-          "bytes": 51265,
-          "reported": 51265,
+          "bytes": 51222,
+          "reported": 51222,
           "entries": 6
+        }
+      },
+      "pwaOffline": {
+        "online": false,
+        "controller": true,
+        "marker": true,
+        "title": "活动落地页",
+        "textLen": 318,
+        "bg": "rgb(245, 240, 230)",
+        "transferSize": 0,
+        "swScope": "http://127.0.0.1:62943/",
+        "swActive": true,
+        "cacheKeys": [
+          "sfweb-sf-event-landing-3be8c2-v1"
+        ],
+        "cached": [
+          "/",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/icons/icon-192.png",
+          "/icons/icon-512.png"
+        ],
+        "buckets": {
+          "exceptions": [],
+          "consoleErrors": [],
+          "loadingFailed": []
         }
       },
       "english": {
@@ -553,6 +657,32 @@
           "entries": 6
         }
       },
+      "pwaOffline": {
+        "online": false,
+        "controller": true,
+        "marker": true,
+        "title": "白噪音机",
+        "textLen": 226,
+        "bg": "rgb(245, 240, 230)",
+        "transferSize": 0,
+        "swScope": "http://127.0.0.1:53019/",
+        "swActive": true,
+        "cacheKeys": [
+          "sfweb-sf-white-noise-563659-v1"
+        ],
+        "cached": [
+          "/",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/icons/icon-192.png",
+          "/icons/icon-512.png"
+        ],
+        "buckets": {
+          "exceptions": [],
+          "consoleErrors": [],
+          "loadingFailed": []
+        }
+      },
       "english": {
         "iframeLang": "en",
         "iframeTitle": "White Noise Mixer",
@@ -654,15 +784,41 @@
         },
         "pwa": {
           "file": "sf-cover-studio-faac51-pwa.zip",
-          "bytes": 42556,
-          "reported": 42556,
+          "bytes": 42566,
+          "reported": 42566,
           "entries": 7
         },
         "static": {
           "file": "sf-cover-studio-faac51-static.zip",
-          "bytes": 41045,
-          "reported": 41045,
+          "bytes": 41055,
+          "reported": 41055,
           "entries": 6
+        }
+      },
+      "pwaOffline": {
+        "online": false,
+        "controller": true,
+        "marker": true,
+        "title": "封面排版器",
+        "textLen": 238,
+        "bg": "rgb(245, 240, 230)",
+        "transferSize": 0,
+        "swScope": "http://127.0.0.1:59424/",
+        "swActive": true,
+        "cacheKeys": [
+          "sfweb-sf-cover-studio-faac51-v1"
+        ],
+        "cached": [
+          "/",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/icons/icon-192.png",
+          "/icons/icon-512.png"
+        ],
+        "buckets": {
+          "exceptions": [],
+          "consoleErrors": [],
+          "loadingFailed": []
         }
       },
       "english": {
@@ -754,7 +910,7 @@
         "empty0": false,
         "label1": "Summer Trip",
         "list1": 2,
-        "activeId": "mmycw6vwvpc",
+        "activeId": "mmycxckoegd",
         "msg": "已添加纪念日",
         "empty1": true,
         "storedKeys": [
@@ -788,6 +944,32 @@
           "bytes": 48238,
           "reported": 48238,
           "entries": 6
+        }
+      },
+      "pwaOffline": {
+        "online": false,
+        "controller": true,
+        "marker": true,
+        "title": "Launch Day",
+        "textLen": 209,
+        "bg": "rgb(245, 240, 230)",
+        "transferSize": 0,
+        "swScope": "http://127.0.0.1:53941/",
+        "swActive": true,
+        "cacheKeys": [
+          "sfweb-sf-countdown-9f93c3-v1"
+        ],
+        "cached": [
+          "/",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/icons/icon-192.png",
+          "/icons/icon-512.png"
+        ],
+        "buckets": {
+          "exceptions": [],
+          "consoleErrors": [],
+          "loadingFailed": []
         }
       },
       "english": {
@@ -873,7 +1055,7 @@
       "interaction": {
         "startHidden": true,
         "qCounter0": "第 1 / 5",
-        "qText0": "在 HTML 中，哪个元素最适合包裹页面的主导航？",
+        "qText0": "在 CSS Grid 或 Flexbox 中，gap 属性用来做什么？",
         "steps": 5,
         "resultHidden": false,
         "score": "100%",
@@ -910,6 +1092,32 @@
           "bytes": 51236,
           "reported": 51236,
           "entries": 6
+        }
+      },
+      "pwaOffline": {
+        "online": false,
+        "controller": true,
+        "marker": true,
+        "title": "随堂测验",
+        "textLen": 154,
+        "bg": "rgb(245, 240, 230)",
+        "transferSize": 0,
+        "swScope": "http://127.0.0.1:59260/",
+        "swActive": true,
+        "cacheKeys": [
+          "sfweb-sf-quiz-a2c67a-v1"
+        ],
+        "cached": [
+          "/",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/icons/icon-192.png",
+          "/icons/icon-512.png"
+        ],
+        "buckets": {
+          "exceptions": [],
+          "consoleErrors": [],
+          "loadingFailed": []
         }
       },
       "english": {
@@ -1031,6 +1239,32 @@
           "bytes": 41340,
           "reported": 41340,
           "entries": 6
+        }
+      },
+      "pwaOffline": {
+        "online": false,
+        "controller": true,
+        "marker": true,
+        "title": "电子邀请函",
+        "textLen": 291,
+        "bg": "rgb(245, 240, 230)",
+        "transferSize": 0,
+        "swScope": "http://127.0.0.1:53558/",
+        "swActive": true,
+        "cacheKeys": [
+          "sfweb-sf-invitation-6319fb-v1"
+        ],
+        "cached": [
+          "/",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/icons/icon-192.png",
+          "/icons/icon-512.png"
+        ],
+        "buckets": {
+          "exceptions": [],
+          "consoleErrors": [],
+          "loadingFailed": []
         }
       },
       "english": {
@@ -1160,6 +1394,32 @@
           "entries": 6
         }
       },
+      "pwaOffline": {
+        "online": false,
+        "controller": true,
+        "marker": true,
+        "title": "作品集",
+        "textLen": 417,
+        "bg": "rgb(245, 240, 230)",
+        "transferSize": 0,
+        "swScope": "http://127.0.0.1:63383/",
+        "swActive": true,
+        "cacheKeys": [
+          "sfweb-sf-portfolio-8bb436-v1"
+        ],
+        "cached": [
+          "/",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/icons/icon-192.png",
+          "/icons/icon-512.png"
+        ],
+        "buckets": {
+          "exceptions": [],
+          "consoleErrors": [],
+          "loadingFailed": []
+        }
+      },
       "english": {
         "iframeLang": "en",
         "iframeTitle": "Portfolio",
@@ -1286,6 +1546,32 @@
           "entries": 6
         }
       },
+      "pwaOffline": {
+        "online": false,
+        "controller": true,
+        "marker": true,
+        "title": "分账器",
+        "textLen": 268,
+        "bg": "rgb(245, 240, 230)",
+        "transferSize": 0,
+        "swScope": "http://127.0.0.1:58704/",
+        "swActive": true,
+        "cacheKeys": [
+          "sfweb-sf-split-bill-752047-v1"
+        ],
+        "cached": [
+          "/",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/icons/icon-192.png",
+          "/icons/icon-512.png"
+        ],
+        "buckets": {
+          "exceptions": [],
+          "consoleErrors": [],
+          "loadingFailed": []
+        }
+      },
       "english": {
         "iframeLang": "en",
         "iframeTitle": "Split Bill",
@@ -1379,13 +1665,13 @@
         "chips0": "配色规则: 邻近色 | 5 色 | 格式: HEX",
         "contrast0": 5,
         "copyToast": "色值：#69E8F0",
-        "base1": "#DF1CB5",
+        "base1": "#8C48E6",
         "hex1": [
-          "#9B26E4",
-          "#C21AD1",
-          "#DF1CB5",
-          "#D11A73",
-          "#E42649"
+          "#556EE8",
+          "#513BE4",
+          "#8C48E6",
+          "#B63BE4",
+          "#E855E3"
         ],
         "changed": true,
         "base2": "#FF0000",
@@ -1425,6 +1711,32 @@
           "bytes": 44856,
           "reported": 44856,
           "entries": 6
+        }
+      },
+      "pwaOffline": {
+        "online": false,
+        "controller": true,
+        "marker": true,
+        "title": "配色生成器",
+        "textLen": 317,
+        "bg": "rgb(245, 240, 230)",
+        "transferSize": 0,
+        "swScope": "http://127.0.0.1:62745/",
+        "swActive": true,
+        "cacheKeys": [
+          "sfweb-sf-color-palette-9e7f3e-v1"
+        ],
+        "cached": [
+          "/",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/icons/icon-192.png",
+          "/icons/icon-512.png"
+        ],
+        "buckets": {
+          "exceptions": [],
+          "consoleErrors": [],
+          "loadingFailed": []
         }
       },
       "english": {
@@ -1486,7 +1798,7 @@
     {
       "name": "番茄钟交互：初始 25:00 → 开始后倒计时减少且按钮变“暂停” → 暂停恢复“开始” → 跳过到短休息 05:00 → 重置归零当前阶段",
       "ok": true,
-      "detail": "{\"time0\":\"25:00\",\"time1\":\"24:58\",\"labelRunning\":\"暂停\",\"ariaRunning\":\"暂停计时\",\"labelPaused\":\"开始\",\"phase\":\"short\",\"timeSkip\":\"05:00\",\"pill\":\"短休息\",\"timeReset\":\"05:00\"}"
+      "detail": "{\"time0\":\"25:00\",\"time1\":\"24:59\",\"labelRunning\":\"暂停\",\"ariaRunning\":\"暂停计时\",\"labelPaused\":\"开始\",\"phase\":\"short\",\"timeSkip\":\"05:00\",\"pill\":\"短休息\",\"timeReset\":\"05:00\"}"
     },
     {
       "name": "pomodoro 本地存储：真实交互后写入 sfweb:pomodoro: 命名空间（1 个键）",
@@ -1507,6 +1819,11 @@
       "name": "pomodoro PWA 套件 ZIP：index/manifest/sw/192+512 图标/README/ATTRIBUTION 齐全；manifest standalone + 相对 start_url；index 注册本地 sw.js；SW 预缓存；图标为合法 PNG；README/ATTRIBUTION 含 MIT + CC0-1.0",
       "ok": true,
       "detail": "sf-pomodoro-7f378c-pwa.zip 46.4KB · 7 文件 · manifest=\"番茄钟\" theme=#c4561f"
+    },
+    {
+      "name": "pomodoro PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用（标题/主控件/纸感底色/0 异常）",
+      "ok": true,
+      "detail": "online=false controller=true title=\"番茄钟\" cached=5 transferSize=0 exceptions=0 consoleErrors=0"
     },
     {
       "name": "pomodoro 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
@@ -1554,6 +1871,11 @@
       "detail": "sf-unit-converter-0e794f-pwa.zip 44.2KB · 7 文件 · manifest=\"单位换算\" theme=#c4561f"
     },
     {
+      "name": "unit-converter PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用（标题/主控件/纸感底色/0 异常）",
+      "ok": true,
+      "detail": "online=false controller=true title=\"单位换算\" cached=5 transferSize=0 exceptions=0 consoleErrors=0"
+    },
+    {
       "name": "unit-converter 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
       "ok": true,
       "detail": "sf-unit-converter-0e794f-static.zip 42.7KB · 6 文件"
@@ -1581,7 +1903,7 @@
     {
       "name": "闪卡记忆交互：翻面 aria-pressed=true → 标记认识掌握度 1/12 且自动进入下一张 → 上一张返回 → 洗牌 → 重置归零 0/12 与今日 0/10",
       "ok": true,
-      "detail": "{\"front0\":\"CSS 控制什么？\",\"pressed0\":\"false\",\"pressed1\":\"true\",\"backText\":\"视觉表现：颜色、字体、间距与布局。\",\"mastery1\":\"1 / 12\",\"front1\":\"什么是 DOM？\",\"note1\":\"2 / 12\",\"frontBack\":\"CSS 控制什么？\",\"noteShuffle\":\"1 / 12 · 已掌握\",\"masteryReset\":\"0 / 12\",\"dailyReset\":\"0 / 10\"}"
+      "detail": "{\"front0\":\"什么是 SVG？\",\"pressed0\":\"false\",\"pressed1\":\"true\",\"backText\":\"基于 XML、可无损缩放的矢量图形格式。\",\"mastery1\":\"1 / 12\",\"front1\":\"无障碍（a11y）是什么意思？\",\"note1\":\"2 / 12\",\"frontBack\":\"什么是 SVG？\",\"noteShuffle\":\"1 / 12\",\"masteryReset\":\"0 / 12\",\"dailyReset\":\"0 / 10\"}"
     },
     {
       "name": "闪卡记忆 CSV 导出：真实下载 13 行（表头 + 12 张卡）、UTF-8 BOM、含 mastered 列、提示“卡组已导出为 CSV”",
@@ -1609,6 +1931,11 @@
       "detail": "sf-flashcards-9fc56b-pwa.zip 49.8KB · 7 文件 · manifest=\"闪卡记忆\" theme=#c4561f"
     },
     {
+      "name": "flashcards PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用（标题/主控件/纸感底色/0 异常）",
+      "ok": true,
+      "detail": "online=false controller=true title=\"闪卡记忆\" cached=5 transferSize=0 exceptions=0 consoleErrors=0"
+    },
+    {
       "name": "flashcards 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
       "ok": true,
       "detail": "sf-flashcards-9fc56b-static.zip 48.4KB · 6 文件"
@@ -1621,7 +1948,7 @@
     {
       "name": "flashcards 导出单文件离线 file:// 三视口（390×844 / 768×1024 / 1440×900）：无横向溢出、标题与正文渲染、无崩溃文案、0 异常",
       "ok": true,
-      "detail": "{\"390\":{\"iw\":390,\"ih\":844,\"sw\":390,\"sh\":844,\"title\":\"闪卡记忆\",\"textLen\":206,\"h1\":\"闪卡记忆\",\"crash\":\"\"},\"768\":{\"iw\":768,\"ih\":1024,\"sw\":768,\"sh\":1024,\"title\":\"闪卡记忆\",\"textLen\":213,\"h1\":\"闪卡记忆\",\"crash\":\"\"},\"1440\":{\"iw\":1440,\"ih\":900,\"sw\":1440,\"sh\":900,\"title\":\"闪卡记忆\",\"textLen\":215,\"h1\":\"闪卡记忆\",\"crash\":\"\"}} ex=0 ce=0"
+      "detail": "{\"390\":{\"iw\":390,\"ih\":844,\"sw\":390,\"sh\":844,\"title\":\"闪卡记忆\",\"textLen\":204,\"h1\":\"闪卡记忆\",\"crash\":\"\"},\"768\":{\"iw\":768,\"ih\":1024,\"sw\":768,\"sh\":1024,\"title\":\"闪卡记忆\",\"textLen\":213,\"h1\":\"闪卡记忆\",\"crash\":\"\"},\"1440\":{\"iw\":1440,\"ih\":900,\"sw\":1440,\"sh\":900,\"title\":\"闪卡记忆\",\"textLen\":194,\"h1\":\"闪卡记忆\",\"crash\":\"\"}} ex=0 ce=0"
     },
     {
       "name": "flashcards 全程 0 未捕获异常 / 0 控制台错误",
@@ -1636,7 +1963,7 @@
     {
       "name": "活动落地页交互：倒计时数字正常显示 → 点击 CTA 打开报名弹窗（含标题）→ 关闭按钮收起 → 议程 ≥ 3 条",
       "ok": true,
-      "detail": "{\"cdD\":\"168\",\"cdGridHidden\":false,\"ctaText\":\"Reserve a seat →\",\"openAfterCta\":true,\"dialogTitle\":\"分享这场活动\",\"openAfterClose\":false,\"agendaItems\":3}"
+      "detail": "{\"cdD\":\"167\",\"cdGridHidden\":false,\"ctaText\":\"Reserve a seat →\",\"openAfterCta\":true,\"dialogTitle\":\"分享这场活动\",\"openAfterClose\":false,\"agendaItems\":3}"
     },
     {
       "name": "活动落地页 ICS 日历下载：含 VCALENDAR / VEVENT / DTSTART:20270618T193000 / 场地",
@@ -1664,9 +1991,14 @@
       "detail": "sf-event-landing-3be8c2-pwa.zip 51.5KB · 7 文件 · manifest=\"活动落地页\" theme=#c4561f"
     },
     {
+      "name": "event-landing PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用（标题/主控件/纸感底色/0 异常）",
+      "ok": true,
+      "detail": "online=false controller=true title=\"活动落地页\" cached=5 transferSize=0 exceptions=0 consoleErrors=0"
+    },
+    {
       "name": "event-landing 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
       "ok": true,
-      "detail": "sf-event-landing-3be8c2-static.zip 50.1KB · 6 文件"
+      "detail": "sf-event-landing-3be8c2-static.zip 50.0KB · 6 文件"
     },
     {
       "name": "event-landing 英文模式（?lang=en）：应用 html lang=en、标题/署名英文，应用内 / 舞台 / 配置面板 / 模板列表 0 中文残留",
@@ -1712,6 +2044,11 @@
       "name": "white-noise PWA 套件 ZIP：index/manifest/sw/192+512 图标/README/ATTRIBUTION 齐全；manifest standalone + 相对 start_url；index 注册本地 sw.js；SW 预缓存；图标为合法 PNG；README/ATTRIBUTION 含 MIT + CC0-1.0",
       "ok": true,
       "detail": "sf-white-noise-563659-pwa.zip 43.8KB · 7 文件 · manifest=\"白噪音机\" theme=#c4561f"
+    },
+    {
+      "name": "white-noise PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用（标题/主控件/纸感底色/0 异常）",
+      "ok": true,
+      "detail": "online=false controller=true title=\"白噪音机\" cached=5 transferSize=0 exceptions=0 consoleErrors=0"
     },
     {
       "name": "white-noise 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
@@ -1769,6 +2106,11 @@
       "detail": "sf-cover-studio-faac51-pwa.zip 41.6KB · 7 文件 · manifest=\"封面排版器\" theme=#c4561f"
     },
     {
+      "name": "cover-studio PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用（标题/主控件/纸感底色/0 异常）",
+      "ok": true,
+      "detail": "online=false controller=true title=\"封面排版器\" cached=5 transferSize=0 exceptions=0 consoleErrors=0"
+    },
+    {
       "name": "cover-studio 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
       "ok": true,
       "detail": "sf-cover-studio-faac51-static.zip 40.1KB · 6 文件"
@@ -1796,7 +2138,7 @@
     {
       "name": "倒计时与纪念日交互：主日期实时倒数（天/时）→ 添加“Summer Trip”后切为当前并写入本地存储 → 切回主日期 → 分享文案给出明确提示",
       "ok": true,
-      "detail": "{\"label0\":\"Launch Day\",\"days0\":\"364\",\"hours0\":\"04\",\"targetText\":\"目标时间: 2027年12月31日 23:59\",\"list0\":1,\"empty0\":false,\"label1\":\"Summer Trip\",\"list1\":2,\"activeId\":\"mmycw6vwvpc\",\"msg\":\"已添加纪念日\",\"empty1\":true,\"storedKeys\":[\"sfweb:countdown:countdown:倒计时与纪念日\"],\"label2\":\"Launch Day\",\"shareToast\":\"分享文案已生成，请从下方提示中复制: Launch Day — 2027年12月31日 23:59 · 还有 364 天\"}"
+      "detail": "{\"label0\":\"Launch Day\",\"days0\":\"364\",\"hours0\":\"04\",\"targetText\":\"目标时间: 2027年12月31日 23:59\",\"list0\":1,\"empty0\":false,\"label1\":\"Summer Trip\",\"list1\":2,\"activeId\":\"mmycxckoegd\",\"msg\":\"已添加纪念日\",\"empty1\":true,\"storedKeys\":[\"sfweb:countdown:countdown:倒计时与纪念日\"],\"label2\":\"Launch Day\",\"shareToast\":\"分享文案已生成，请从下方提示中复制: Launch Day — 2027年12月31日 23:59 · 还有 364 天\"}"
     },
     {
       "name": "countdown 本地存储：真实交互后写入 sfweb:countdown: 命名空间（1 个键）",
@@ -1817,6 +2159,11 @@
       "name": "countdown PWA 套件 ZIP：index/manifest/sw/192+512 图标/README/ATTRIBUTION 齐全；manifest standalone + 相对 start_url；index 注册本地 sw.js；SW 预缓存；图标为合法 PNG；README/ATTRIBUTION 含 MIT + CC0-1.0",
       "ok": true,
       "detail": "sf-countdown-9f93c3-pwa.zip 48.6KB · 7 文件 · manifest=\"倒计时与纪念日\" theme=#c4561f"
+    },
+    {
+      "name": "countdown PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用（标题/主控件/纸感底色/0 异常）",
+      "ok": true,
+      "detail": "online=false controller=true title=\"Launch Day\" cached=5 transferSize=0 exceptions=0 consoleErrors=0"
     },
     {
       "name": "countdown 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
@@ -1846,7 +2193,7 @@
     {
       "name": "随堂测验交互：开始后进入第 1 / 5 题 → 连答 5 题正确 → 结果页 100% 已通过、5 / 5、5 条回顾、历史最佳与本地存储写入",
       "ok": true,
-      "detail": "{\"startHidden\":true,\"qCounter0\":\"第 1 / 5\",\"qText0\":\"在 HTML 中，哪个元素最适合包裹页面的主导航？\",\"steps\":5,\"resultHidden\":false,\"score\":\"100%\",\"verdict\":\"已通过\",\"detail\":\"5 / 5 题正确 · 及格线 60%\",\"review\":5,\"best\":\"历史最佳: 100% · 1 次作答\",\"storedKeys\":[\"sfweb:quiz:quiz:随堂测验\"]}"
+      "detail": "{\"startHidden\":true,\"qCounter0\":\"第 1 / 5\",\"qText0\":\"在 CSS Grid 或 Flexbox 中，gap 属性用来做什么？\",\"steps\":5,\"resultHidden\":false,\"score\":\"100%\",\"verdict\":\"已通过\",\"detail\":\"5 / 5 题正确 · 及格线 60%\",\"review\":5,\"best\":\"历史最佳: 100% · 1 次作答\",\"storedKeys\":[\"sfweb:quiz:quiz:随堂测验\"]}"
     },
     {
       "name": "随堂测验 CSV 导出：真实下载 6 行（表头 + 5 题）、UTF-8 BOM、含 is_correct 列且 5 题全为 yes",
@@ -1877,6 +2224,11 @@
       "name": "quiz PWA 套件 ZIP：index/manifest/sw/192+512 图标/README/ATTRIBUTION 齐全；manifest standalone + 相对 start_url；index 注册本地 sw.js；SW 预缓存；图标为合法 PNG；README/ATTRIBUTION 含 MIT + CC0-1.0",
       "ok": true,
       "detail": "sf-quiz-a2c67a-pwa.zip 51.5KB · 7 文件 · manifest=\"随堂测验\" theme=#c4561f"
+    },
+    {
+      "name": "quiz PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用（标题/主控件/纸感底色/0 异常）",
+      "ok": true,
+      "detail": "online=false controller=true title=\"随堂测验\" cached=5 transferSize=0 exceptions=0 consoleErrors=0"
     },
     {
       "name": "quiz 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
@@ -1934,6 +2286,11 @@
       "detail": "sf-invitation-6319fb-pwa.zip 41.8KB · 7 文件 · manifest=\"电子邀请函\" theme=#c4561f"
     },
     {
+      "name": "invitation PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用（标题/主控件/纸感底色/0 异常）",
+      "ok": true,
+      "detail": "online=false controller=true title=\"电子邀请函\" cached=5 transferSize=0 exceptions=0 consoleErrors=0"
+    },
+    {
       "name": "invitation 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
       "ok": true,
       "detail": "sf-invitation-6319fb-static.zip 40.4KB · 6 文件"
@@ -1982,6 +2339,11 @@
       "name": "portfolio PWA 套件 ZIP：index/manifest/sw/192+512 图标/README/ATTRIBUTION 齐全；manifest standalone + 相对 start_url；index 注册本地 sw.js；SW 预缓存；图标为合法 PNG；README/ATTRIBUTION 含 MIT + CC0-1.0",
       "ok": true,
       "detail": "sf-portfolio-8bb436-pwa.zip 45.9KB · 7 文件 · manifest=\"作品集\" theme=#c4561f"
+    },
+    {
+      "name": "portfolio PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用（标题/主控件/纸感底色/0 异常）",
+      "ok": true,
+      "detail": "online=false controller=true title=\"作品集\" cached=5 transferSize=0 exceptions=0 consoleErrors=0"
     },
     {
       "name": "portfolio 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
@@ -2039,6 +2401,11 @@
       "detail": "sf-split-bill-752047-pwa.zip 51.4KB · 7 文件 · manifest=\"分账器\" theme=#c4561f"
     },
     {
+      "name": "split-bill PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用（标题/主控件/纸感底色/0 异常）",
+      "ok": true,
+      "detail": "online=false controller=true title=\"分账器\" cached=5 transferSize=0 exceptions=0 consoleErrors=0"
+    },
+    {
       "name": "split-bill 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
       "ok": true,
       "detail": "sf-split-bill-752047-static.zip 50.0KB · 6 文件"
@@ -2066,7 +2433,7 @@
     {
       "name": "配色生成器交互：默认 5 色、#5B8DEF、邻近色 / 5 色 / HEX 标记、5 组对比度 → 点击色块复制提示 → 随机换色后色板变化 → 应用 #FF0000 必含纯红且仍 5 色 → 非法值保留原色板并提示 → 分享链接提示",
       "ok": true,
-      "detail": "{\"count0\":5,\"hex0\":[\"#69E8F0\",\"#4DB3EE\",\"#5B8DEF\",\"#4D53EE\",\"#8C69F0\"],\"base0\":\"#5B8DEF\",\"chips0\":\"配色规则: 邻近色 | 5 色 | 格式: HEX\",\"contrast0\":5,\"copyToast\":\"色值：#69E8F0\",\"base1\":\"#DF1CB5\",\"hex1\":[\"#9B26E4\",\"#C21AD1\",\"#DF1CB5\",\"#D11A73\",\"#E42649\"],\"changed\":true,\"base2\":\"#FF0000\",\"hex2\":[\"#EE209C\",\"#DF114F\",\"#FF0000\",\"#DF4F11\",\"#EE9C20\"],\"count2\":5,\"contrast1\":5,\"invalidToast\":\"请输入十六进制色值，例如 #5b8def，已保留上一个颜色\",\"count3\":5,\"baseAfterInvalid\":\"oops\",\"shareToast\":\"分享链接已生成： #palette=%23FF"
+      "detail": "{\"count0\":5,\"hex0\":[\"#69E8F0\",\"#4DB3EE\",\"#5B8DEF\",\"#4D53EE\",\"#8C69F0\"],\"base0\":\"#5B8DEF\",\"chips0\":\"配色规则: 邻近色 | 5 色 | 格式: HEX\",\"contrast0\":5,\"copyToast\":\"色值：#69E8F0\",\"base1\":\"#8C48E6\",\"hex1\":[\"#556EE8\",\"#513BE4\",\"#8C48E6\",\"#B63BE4\",\"#E855E3\"],\"changed\":true,\"base2\":\"#FF0000\",\"hex2\":[\"#EE209C\",\"#DF114F\",\"#FF0000\",\"#DF4F11\",\"#EE9C20\"],\"count2\":5,\"contrast1\":5,\"invalidToast\":\"请输入十六进制色值，例如 #5b8def，已保留上一个颜色\",\"count3\":5,\"baseAfterInvalid\":\"oops\",\"shareToast\":\"分享链接已生成： #palette=%23FF"
     },
     {
       "name": "配色生成器 SVG 导出：真实文件含 <svg / viewBox 1200×460 / #F... 色块 / RGB 标注 / 内联样式",
@@ -2092,6 +2459,11 @@
       "name": "color-palette PWA 套件 ZIP：index/manifest/sw/192+512 图标/README/ATTRIBUTION 齐全；manifest standalone + 相对 start_url；index 注册本地 sw.js；SW 预缓存；图标为合法 PNG；README/ATTRIBUTION 含 MIT + CC0-1.0",
       "ok": true,
       "detail": "sf-color-palette-9e7f3e-pwa.zip 45.3KB · 7 文件 · manifest=\"配色生成器\" theme=#c4561f"
+    },
+    {
+      "name": "color-palette PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用（标题/主控件/纸感底色/0 异常）",
+      "ok": true,
+      "detail": "online=false controller=true title=\"配色生成器\" cached=5 transferSize=0 exceptions=0 consoleErrors=0"
     },
     {
       "name": "color-palette 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
@@ -2134,8 +2506,8 @@
     "exceptions": [],
     "consoleErrors": []
   },
-  "finishedAt": "2027-01-01T11:12:20.119Z",
-  "total": 130,
-  "passed": 130,
+  "finishedAt": "2027-01-01T11:45:07.759Z",
+  "total": 142,
+  "passed": 142,
   "failed": 0
 }

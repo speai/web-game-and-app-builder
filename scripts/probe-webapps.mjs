@@ -2,12 +2,14 @@
 // - 工作台内 srcdoc 实时预览（zh）：标题/语言/无横向溢出/无障碍基本项/零远程引用/署名
 // - 每个应用的真实交互（计时、换算、翻卡、活动弹窗+ICS+海报、白噪音播放、封面 SVG+PNG、倒计时、测验、邀请函、作品集、分账、配色）
 // - 预览与导出同源：single HTML / PWA ZIP / 静态站点 ZIP 三种交付物真实下载并解包核对
+// - PWA 真实离线（无头 Edge，非真机）：托管 PWA ZIP → Service Worker 接管并缓存 → CDP 断网重新加载仍完整渲染
 // - 英文模式（?lang=en）：应用内 0 中文残留
 // - 导出单文件离线（file://）三视口 390×844 / 768×1024 / 1440×900：无横向溢出、可渲染
 // - Web AppSpec 制作档案（zh/en 双语、6 节点、4 门禁、2 条未验证声明、无“归档保留原文”提示）
 // 用法：npm run workbench:build && node scripts/probe-webapps.mjs
 import fs from 'node:fs';
 import fsp from 'node:fs/promises';
+import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -63,6 +65,48 @@ async function waitDownload(dir, filename, timeoutMs = 30000) {
     await sleep(120);
   }
   throw new Error(`下载超时：${filename}（目录：${(await fsp.readdir(dir).catch(() => [])).join(', ') || '空'}）`);
+}
+
+// 把解包后的 PWA 套件按真实静态站点方式托管在 127.0.0.1 随机端口，用于无头浏览器离线复验。
+const MIME = {
+  '.html': 'text/html; charset=utf-8',
+  '.webmanifest': 'application/manifest+json; charset=utf-8',
+  '.js': 'text/javascript; charset=utf-8',
+  '.png': 'image/png',
+  '.txt': 'text/plain; charset=utf-8',
+};
+function serveZip(zipMap) {
+  return new Promise((resolve, reject) => {
+    const server = http.createServer((req, res) => {
+      let name = decodeURIComponent(new URL(req.url, 'http://127.0.0.1').pathname).replace(/^\/+/, '');
+      if (!name) name = 'index.html';
+      if (name === 'favicon.ico') {
+        res.writeHead(204);
+        res.end();
+        return;
+      }
+      const item = zipMap.get(name);
+      if (!item) {
+        res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
+        res.end('not found');
+        return;
+      }
+      res.writeHead(200, {
+        'Content-Type': MIME[path.extname(name).toLowerCase()] || 'application/octet-stream',
+        'Content-Length': item.data.length,
+        'Cache-Control': 'no-store',
+      });
+      res.end(item.data);
+    });
+    server.on('error', reject);
+    server.listen(0, '127.0.0.1', () => {
+      const { port } = server.address();
+      resolve({
+        url: `http://127.0.0.1:${port}/index.html`,
+        close: () => new Promise((r) => server.close(() => r())),
+      });
+    });
+  });
 }
 
 let server = null;
@@ -641,6 +685,36 @@ try {
           pwaIcon512 && pwaIcon512.length > 1000 && pwaIcon512[0] === 0x89 &&
           pwaReadme.includes('MIT') && pwaReadme.includes('CC0-1.0') && pwaAttr.includes('MIT') && pwaAttr.includes('CC0-1.0'),
         `${exPwa.file} ${(pwaBuf.length / 1024).toFixed(1)}KB · ${zipPwa.size} 文件 · manifest="${pwaManifest.name}" theme=${pwaManifest.theme_color}`);
+
+      // PWA 真实离线复验：本地静态托管 → 等 Service Worker 接管并缓存 → CDP 断网 → 重新加载，界面仍完整可用
+      {
+        let pwaServer = null;
+        let pwaPage = null;
+        const pwaBuckets = { exceptions: [], consoleErrors: [], loadingFailed: [] };
+        try {
+          pwaServer = await serveZip(zipPwa);
+          pwaPage = await openPage(conn, 'about:blank', { width: 390, height: 844, mobile: true, buckets: pwaBuckets });
+          await pwaPage.goto(pwaServer.url, 1200);
+          await pwaPage.waitFor(`document.readyState === 'complete' && !!document.querySelector('[${app.marker}]')`, 15000, `${app.slug} PWA online`);
+          const swReg = await pwaPage.evaluate(`(async () => { const reg = await navigator.serviceWorker.ready; return { scope: reg.scope, active: !!reg.active, caches: await caches.keys() }; })()`, { awaitPromise: true });
+          await pwaPage.waitFor('!!navigator.serviceWorker.controller', 10000, `${app.slug} PWA SW controller`);
+          const cacheInfo = await pwaPage.evaluate(`(async () => { const keys = await caches.keys(); const c = await caches.open(keys[0]); return { keys, entries: (await c.keys()).map((r) => new URL(r.url).pathname) }; })()`, { awaitPromise: true });
+          await pwaPage.s('Network.emulateNetworkConditions', { offline: true, latency: 0, downloadThroughput: 0, uploadThroughput: 0 });
+          await pwaPage.goto(pwaServer.url, 1000);
+          await pwaPage.waitFor(`document.readyState === 'complete' && !!document.querySelector('[${app.marker}]')`, 12000, `${app.slug} PWA offline reload`);
+          const offlineState = await pwaPage.evaluate(`(() => { const nav = performance.getEntriesByType('navigation')[0]; return { online: navigator.onLine, controller: !!navigator.serviceWorker.controller, marker: !!document.querySelector('[${app.marker}]'), title: document.title, textLen: document.body.innerText.trim().length, bg: getComputedStyle(document.body).backgroundColor, transferSize: nav ? nav.transferSize : -1 }; })()`);
+          const okOffline = offlineState.online === false && offlineState.controller && offlineState.marker && offlineState.title.length > 0 && offlineState.textLen > 8 && offlineState.bg === 'rgb(245, 240, 230)' && pwaBuckets.exceptions.length === 0 && pwaBuckets.consoleErrors.length === 0;
+          entry.pwaOffline = { ...offlineState, swScope: swReg.scope, swActive: swReg.active, cacheKeys: cacheInfo.keys, cached: cacheInfo.entries, buckets: pwaBuckets };
+          add(`${app.slug} PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用（标题/主控件/纸感底色/0 异常）`, okOffline,
+            `online=${offlineState.online} controller=${offlineState.controller} title="${offlineState.title}" cached=${cacheInfo.entries.length} transferSize=${offlineState.transferSize} exceptions=${pwaBuckets.exceptions.length} consoleErrors=${pwaBuckets.consoleErrors.length}`);
+        } catch (e) {
+          entry.pwaOffline = { error: String(e).slice(0, 500), buckets: pwaBuckets };
+          add(`${app.slug} PWA 真实离线：Service Worker 接管并缓存 → 断网重新加载仍渲染完整应用`, false, String(e).slice(0, 300));
+        } finally {
+          try { if (pwaPage) await pwaPage.close(); } catch { /* ignore */ }
+          try { if (pwaServer) await pwaServer.close(); } catch { /* ignore */ }
+        }
+      }
 
       const exStatic = await doExport('static');
       const staticPath = await waitDownload(dlDir, exStatic.file);

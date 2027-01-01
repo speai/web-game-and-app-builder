@@ -1,6 +1,6 @@
 # SpecForge — Web Game & App Builder（造游工坊）
 
-**No-code App Forge for web games and apps.** 149 个可玩 / 可用模板（2D 游戏 123 + 3D 旗舰 20 + Web 应用 6），选模板、调玩法 / 主题 / 素材、实时预览，一键导出 **HTML5 单文件 / PWA / 静态站点**；内置 **1,455 件 CC BY 4.0 / CC0 素材库**与可追溯的 **GameSpec / AppSpec 制作档案**。以应用为核心：游戏是应用的一类，音乐 / 图片 / 视频是应用素材与应用能力 / 副产物。
+**No-code App Forge for web games and apps.** 155 个可玩 / 可用模板（2D 游戏 123 + 3D 旗舰 20 + Web 应用 12），选模板、调玩法 / 主题 / 素材、实时预览，一键导出 **HTML5 单文件 / PWA / 静态站点**；内置 **1,455 件 CC BY 4.0 / CC0 素材库**与可追溯的 **GameSpec / AppSpec 制作档案**。以应用为核心：游戏是应用的一类，音乐 / 图片 / 视频是应用素材与应用能力 / 副产物。
 
 [![Live](https://img.shields.io/badge/live-forge.specul.com-ffb454)](https://forge.specul.com/)
 [![Repo](https://img.shields.io/badge/github-speai%2Fweb--game--and--app--builder-181717)](https://github.com/speai/web-game-and-app-builder)
@@ -10,18 +10,18 @@
 - **旧版 2D 试玩画廊**：<https://forge.specul.com/play/>（123 个模板的单文件在线试玩）
 - **素材下载**：[Release `assets-v1.0.0`](https://github.com/speai/web-game-and-app-builder/releases/tag/assets-v1.0.0)（1,455 件，292.84 MiB）
 - **站点运行时包**：[Release `site-runtime-v1.0.1`](https://github.com/speai/web-game-and-app-builder/releases/tag/site-runtime-v1.0.1)（GitHub Actions 部署时下载；`site-runtime-v1.0.0` 为上一版）
-- **站点版本**：**Beta 测试版 `v0.3.0-alpha.1`（应用工坊预览）** — 品牌名旁 Beta 徽标、页脚 `Beta 测试版 · v0.3.0-alpha.1`；顶部提供全屏 / 界面音效开关 / 明暗主题 / 中英切换；工作台顶部一级只分 `游戏 143` / `应用 6`，2D / 3D 与题材下沉左侧，应用按 7 个分类 + 能力筛选；英文界面覆盖工作台、6 个 Web 应用内、GameSpec / AppSpec、素材工坊、页脚与四个法律弹窗。
+- **站点版本**：**Beta 测试版 `v0.3.0-beta.1`（应用工坊扩容 + 2D 固定标签英文）** — 品牌名旁 Beta 徽标、页脚 `Beta 测试版 · v0.3.0-beta.1`；顶部提供全屏 / 界面音效开关 / 明暗主题 / 中英切换（`?lang=en|zh`）；工作台顶部一级只分 `游戏 143` / `应用 12`，2D / 3D 与题材下沉左侧，应用按 7 个分类 + 能力筛选；英文界面覆盖工作台、12 个 Web 应用内、GameSpec / AppSpec、素材工坊、页脚与四个法律弹窗，2D 游戏内固定标签已英文化（玩法提示 / 物品 / 题库等内容型中文按设计保留）。
 
 > 仓库名 `web-game-and-app-builder` 由用户可搜索的日常关键词组成（web + game + app + builder）；**SpecForge / 造游工坊** 是产品品牌，域名是 **forge.specul.com**。运行时不调用在线大模型，因此仓库名不写 AI；素材确实由本地 AI 模型与 Blender 生产，逐件来源见 `assetforge/catalog.json`。
 
 ## 能做什么
 
-- **统一工作台（`apps/workbench`）**：三栏式「模板库 → 预览舞台 → 配置 / 导出」，149 条目录（游戏 143 / 应用 6）；顶部 `游戏 | 应用` 一级切换，左侧游戏 `全部 / 2D / 3D 旗舰` + 题材两级筛选、应用 `全部 + 7 分类` + 能力筛选面板；单行滚动芯片、跨标签搜索 / 收藏提示、URL 状态直达（`?tab=apps&family=tool&cap=offline&app=web:pomodoro`）与旧 `localStorage` 迁移；2D 用同源 srcdoc 单文件实时预览，3D 用 iframe 白标运行时实时预览，Web 应用用 srcdoc 实时预览并可导出单文件 / PWA / 静态 ZIP。
-- **Web 应用运行时（`engines/web`，v0.3.0-alpha.1，6 模板）**：番茄钟、单位换算、闪卡记忆、活动落地页、白噪音机、封面排版器；零远程请求、纯前端、双语界面、三套主题（midnight / paper / forest）；支持导出单文件 HTML、PWA 套件 ZIP、静态站点 ZIP，每份导出附 README 与 ATTRIBUTION（MIT + CC0 1.0）；Web AppSpec 6 节点 / 3 门禁 / 2 条未验证声明双语可查。
+- **统一工作台（`apps/workbench`）**：三栏式「模板库 → 预览舞台 → 配置 / 导出」，155 条目录（2D 123 + 3D 20 + Web 应用 12；游戏 143 / 应用 12）；顶部 `游戏 | 应用` 一级切换，左侧游戏 `全部 / 2D / 3D 旗舰` + 题材两级筛选、应用 `全部 + 7 分类` + 能力筛选面板；单行滚动芯片、跨标签搜索 / 收藏提示、URL 状态直达（`?tab=apps&family=tool&cap=offline&app=web:pomodoro`）与旧 `localStorage` 迁移；2D 用同源 srcdoc 单文件实时预览，3D 用 iframe 白标运行时实时预览，Web 应用用 srcdoc 实时预览并可导出单文件 / PWA / 静态 ZIP。
+- **Web 应用运行时（`engines/web`，v0.3.0-beta.1，12 模板）**：原 6 个（番茄钟、单位换算、闪卡记忆、活动落地页、白噪音机、封面排版器）+ 新增 6 个（倒计时与纪念日 `countdown`、随堂测验 `quiz`、电子邀请函 `invitation`、作品集 `portfolio`、分账器 `split-bill`、配色生成器 `color-palette`）；零远程请求、纯前端、双语界面、三套主题（midnight / paper / forest）；支持导出单文件 HTML、PWA 套件 ZIP、静态站点 ZIP，每份导出附 README 与 ATTRIBUTION（MIT + CC0 1.0）；Web AppSpec 6 节点 / 4 门禁（含能力声明 `capabilities`）/ 2 条未验证声明双语可查，能力声明三层门禁 12/12 pass。
 - **2D 轻量引擎（`engines/2d`，v0.34.0，123 模板）**：单文件 HTML / PWA 安装套件；4 档素材（rich 典藏 / standard 标准 / light 轻量 / none 极简）；L0 主视觉 123 张、L1 循环 BGM 51 首（其中 39 首 2D 无缝循环母带）、L2 装饰底纹 89 张。
 - **3D 旗舰引擎（`engines/3d`，v1.1.0 / 1.2.0-βrc 素材库，20 旗舰）**：Three.js 0.188；单文件 HTML / PWA ZIP / 静态 ZIP；可玩预览与导出共用同一套白标运行时；8 个素材槽位（配乐 + 图标 / 启动屏 / 片头两档 / 片尾 / 开局转场 / 主题底纹 / 3D 摆件），80 条 Wan2.2 过场视频。
 - **素材工坊（Asset Forge，1,455 件 / 293.32 MiB）**：图片 / 建模 / 音乐 / 音效 / 视频独立成库，2D / 3D 共用，可单独预览、下载原文件、复制署名；**CC BY 4.0 949 件 / CC0 506 件**；上游 12 个模型全部零附加条件（Apache-2.0 / MIT，无营收门槛、欧美可用、无输出限制）。
-- **制作档案（GameSpec 143 份 + Web AppSpec 6 份）**：每个模板的提示词 / 模型 / 工具 / 代码 / 许可 / 门禁 / 未验证项全链路可追溯（2D 950 节点全 verified；3D 453 节点全 verified · missing 0 · 201 门禁 pass 181 / fail 0 / 20 unit unknown；143 份 GameSpec 含英文层 `summaryEn / titleEn / noteEn / gate nameEn·detailEn` 等，英文界面 0 中文残留）。
+- **制作档案（GameSpec 143 份 + Web AppSpec 12 份）**：每个模板的提示词 / 模型 / 工具 / 代码 / 许可 / 门禁 / 未验证项全链路可追溯（2D 950 节点全 verified；3D 453 节点全 verified · missing 0 · 201 门禁 pass 181 / fail 0 / 20 unit unknown；143 份 GameSpec 含英文层 `summaryEn / titleEn / noteEn / gate nameEn·detailEn` 等，英文界面 0 中文残留）。
 - **扩展性**：`EngineId` 开放、`AdapterRegistry` 可注册新适配器、视图注册表 + 模板目录驱动；后续互动 H5、教育互动、互动故事、3D 展示、轻量 PWA 应用可沿用同一底座。
 
 ## 目录结构
@@ -30,15 +30,15 @@
 web-game-and-app-builder/
 ├─ apps/workbench/            统一工作台（Vite + 原生 TS，无框架）
 ├─ packages/engine-adapters/  EngineAdapter 契约 + 2D / 3D / Web 适配器 + 资源路径解析
-├─ engines/web/                Web 应用运行时（6 模板：番茄钟 / 单位换算 / 闪卡 / 活动页 / 白噪音 / 封面）
-├─ catalog/catalog.json       149 条统一模板目录（游戏 143 + Web 应用 6）
+├─ engines/web/                Web 应用运行时（12 模板：原 6 + 倒计时 / 测验 / 邀请函 / 作品集 / 分账 / 配色）
+├─ catalog/catalog.json       155 条统一模板目录（2D 123 + 3D 20 + Web 应用 12）
 ├─ gamespec/                  143 份游戏 GameSpec（index + 2d/ + 3d/，含英文层）
 ├─ assetforge/                catalog.json + ATTRIBUTION.md（素材元数据与全库署名）
 ├─ library/2d/                2D 素材元数据（二进制由 Release assets-v1.0.0 提供）
 ├─ engines/2d/                2D 轻量引擎源码与文档（v0.34.0；保留原 2D 仓提交历史）
 ├─ engines/3d/                3D 旗舰引擎源码与文档（v1.1.0；素材二进制由 Release 提供）
 ├─ scripts/                   build-site / serve-site / build-release-assets / 门禁与探针
-├─ tests/                     目录 / 素材库 / GameSpec 测试
+├─ tests/                     目录 / 素材库 / GameSpec / Web 能力声明测试
 ├─ docs/                      总规划、核验报告、公开发布记录、探针报告
 ├─ .github/workflows/         GitHub Pages 部署（deploy-pages.yml）
 └─ LICENSE / THIRD_PARTY_NOTICES.md / README.md
@@ -83,7 +83,7 @@ npm run workbench:build    # 构建工作台静态壳
 npm run workbench:preview  # 预览构建产物
 npm run smoke:workbench    # 37 项无头 Edge 端到端冒烟（本地 Vite preview）
 npm run probe:workbench-ia # 42 项工作台 IA / 筛选 / URL / 双语 / 移动端探针
-npm run probe:webapps      # 130 项 12 个 Web 应用交互 / 导出 / 英文 / 离线探针
+npm run probe:webapps      # 142 项 12 个 Web 应用交互 / 导出 / 英文 / 真实 Service Worker 离线探针
 npm run probe:2d-en        # 123 个 2D 模板英文固定标签探针（固定标签 0 违规）
 npm run probe:beta         # 25 项 Beta 界面探针（英文 / 主题 / 四控件 / 法律 / 移动端）
 npm run audit:en           # 82 步英文界面审计（0 中文残留，含 2D/3D/Web 制作档案）
@@ -130,13 +130,13 @@ npm run smoke:workbench
 - **应用工坊扩到 12 个 Web 应用**：目录 **155 条**（2D 123 + 3D 20 + Web 应用 12）。新增 6 个零远程纯前端应用：倒计时与纪念日 `countdown`、随堂测验 `quiz`、电子邀请函 `invitation`、作品集 `portfolio`、分账器 `split-bill`、配色生成器 `color-palette`；原有 6 个为番茄钟 / 单位换算 / 闪卡记忆 / 活动落地页 / 白噪音机 / 封面排版器。7 个应用 family 全部非空（工具 3 / 学习 2 / 活动与营销 2 / 展示 1 / 创意生活 1 / 数据 1 / 生成器 2）。
 - **Web 应用能力声明门禁**：`scripts/audit-web-capabilities.mjs` 三层检查（声明层已知能力、强制 `offline`+`pwa`、双语/许可；实现层 `appShell`/无远程/本地存储/Canvas PNG/SVG/CSV/剪贴板/音频、skip-link + 唯一 h1、`@media`；探针层登记与真实断言），**12/12 pass**；`tests/web-capabilities.test.mjs` 3 项通过；Web AppSpec 升为 4 道门禁（新增 `capabilities`）。
 - **2D 游戏内固定标签英文化（M3）**：不改独立仓 `engines/2d`，在根仓 `packages/engine-adapters/src/i18n-2d.ts` 维护英文固定标签词典（490 条）与 52 条动态规则，由 `engine2d.ts` 在英文模式的预览 / 单文件 / PWA ZIP 拼装前注入自包含脚本（DOM 文本、`aria-label/title/placeholder/alt`、Canvas `fillText/strokeText/measureText`，`MutationObserver` 覆盖动态内容）。`probe:2d-en` **123/123 通过、固定标签违规 0**；`probe:2d` 全量导出 **492 单文件 + 212 PWA failures=0**。各模板独有的玩法提示、物品名、题库/成语/汉字等**内容型中文不做机翻**，在报告中如实统计（初始画面 832 条文本 / 1324 条属性，详见 `docs/probes/2027-01-01-2d-en.json`）。
-- **自动门禁全绿**：`typecheck` 通过；`npm test` 目录 21/21 + vitest **95/95**；`catalog:check` 155 / `gamespec:check` 143 / `assetforge:check` 1,455；`probe:workbench-ia` **42/42**；`probe:webapps` **130/130**；`smoke:workbench` **37/37**；`probe:beta` **25/25**；`audit:en` **82 步 0 findings**；`probe:2d-en` **123/123**；`audit:bundle` **PASS**（入口 **286.6 KB gzip** / 1,067 KB raw，JS 合计 349.1 KB gzip，预算 320 / 384）；报告与截图在 `docs/probes/`。
-- **版本与发布**：根 `package.json` / `package-lock.json` / `engines/web` / 12 个 Web manifest / `SITE_VERSION` 统一 `0.3.0-beta.1`；首页 meta/og 改 155 模板；`docs/05` §9、`docs/06` §11、`docs/07` §14、本 README 与 `HANDOFF` 已同步本轮；发布快照与线上复验见 `docs/05` §9。
+- **自动门禁全绿**：`typecheck` 通过；`npm test` 目录 21/21 + vitest **95/95**；`catalog:check` 155 / `gamespec:check` 143 / `assetforge:check` 1,455；`probe:workbench-ia` **42/42**；`probe:webapps` **142/142**（含 12 个 Web 应用 PWA 真实 Service Worker 离线复验）；`smoke:workbench` **37/37**；`probe:beta` **25/25**；`audit:en` **82 步 0 findings**；`probe:2d-en` **123/123**；`audit:bundle` **PASS**（入口 **286.6 KB gzip** / 1,067 KB raw，JS 合计 349.1 KB gzip，预算 320 / 384）；报告与截图在 `docs/probes/`。
+- **版本与发布**：根 `package.json` / `package-lock.json` / `engines/web` / 12 个 Web manifest / `SITE_VERSION` 统一 `0.3.0-beta.1`；首页 meta/og 改 155 模板；`docs/05` §9、`docs/06` §11、`docs/07` §14、本 README 与 `HANDOFF` 已同步本轮；公开快照 `bc17aed` 已发布（Actions `53131110048` 成功），线上复验 `probe:live` **7/7**、`smoke:workbench` **37/37**、`probe:webapps` **142/142**（含线上导出 PWA 真实离线，见 `docs/05` §9）。
 - **历史基线**：第六轮收口与公开发布记录见 [`docs/04-全量核验报告-2026-12-31.md`](docs/04-全量核验报告-2026-12-31.md)、[`docs/05-公开发布与上线-2027-01-01.md`](docs/05-公开发布与上线-2027-01-01.md)。
 
 ### 未验证边界（如实保留）
 
-- 无人工审美 / BGM 听审；无真机 iOS Safari / Android Chrome / PWA standalone、触屏安全区、硬件帧率与发热实测；2D / 3D / Web 应用的音频解锁、静音持久化、切后台暂停、PWA 离线只在无头 Edge 与探针做静态 / DOM 断言。12 个 Web 应用中新增 6 个已重新生成 1440×900 截图并目检（invitation / portfolio / split-bill / color-palette），人工审美评价仍保留未验证。
+- 无人工审美 / BGM 听审；无真机 iOS Safari / Android Chrome / PWA standalone、触屏安全区、硬件帧率与发热实测。Web 应用的 PWA 已在无头 Edge 中完成真实 Service Worker 接管、缓存、断网重载复验（12/12，本地与线上导出包均通过）；真机安装与独立 standalone 启动仍未验证。2D / 3D 音频解锁、静音持久化、切后台暂停、PWA 离线仍只在无头 Edge 与探针做静态 / DOM 断言。12 个 Web 应用中新增 6 个已重新生成 1440×900 截图并目检（invitation / portfolio / split-bill / color-palette），人工审美评价仍保留未验证。
 - 2D 英文模式：共享固定标签（工具栏、统计标签、按钮、弹窗动作、模式与计数、坐标/数字动态标签、Canvas 文字）已英文化；玩法提示、物品/食材/宝石名、题库与成语/汉字/知识问答等**内容层中文**按设计保留中文原文，不做逐字机翻（`docs/07` §14 已登记统计口径）。
 - 3D 导出单文件不读取工作台语言存档（游戏内可手动切 EN）；中文生成提示词保留在中文 GameSpec，英文界面显示英文说明而非逐字机翻；两份中文文档路径在英文界面以英文文献引用显示。
 - Cloudflare 边缘配置未自动化：旧域名 `2dgame.specul.com` 的 301 跳转、`http://forge.specul.com` → HTTPS 的 Always Use HTTPS 需要在 Cloudflare 控制台手工配置（本机凭据仅有 GitHub 域名/账号/Token，无 Cloudflare API Token）；现状与手工步骤见 `docs/probes/2027-01-01-domain-https-audit.json` 与 `docs/05` §9。入口 JS 为 286.6 KB gzip（较旧版约 +40 KB，仍低于 320 KB 硬预算，`audit:bundle` 已记录偏差）。
