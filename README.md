@@ -141,7 +141,7 @@ npm run smoke:workbench
 - **AI 模拟真机 / AI 代理验收，不是真人真机**：无真机与人工验收条件，本轮以 Chromium 无头多视口、CDP 触控、安全区仿真、`--app` 独立窗口、4× CPU + Fast 3G 节流模拟真机，以自动探针 + 拼版目检替代人工验收（沿用 `docs/08` 口径）。iOS Safari / Android Chrome 真机上的安装图标、standalone 启动、触屏硬件、帧率 / 发热 / 音频路由未实测；人类审美与 BGM 听审未做。
 - AI 目检范围：48 个新应用 1440 桌面全量 + 12 个招牌 390 移动拼版；其余 36 个新应用 390 / 768 版面由 `probe:curio-apps` / `probe:webapps` 自动断言（无横向溢出、主控件 ≥44 px、无截断文案），未逐张人工目检。
 - 工作台在 390 宽手机把逻辑 390 宽预览 iframe 等比缩放到约 344 px 设备框（`scaleX ≈ 0.883`，逻辑 336×44 主按钮显示约 297×39）；触控探针已按缩放换算坐标并断言 `elementFromPoint` 命中主按钮。
-- 线上发布与复验：若本轮已推送公开快照，记录见 `docs/05` §11；否则待发布。
+- **线上发布与复验（2027-01-01）**：根仓 `bd62105` → 公开快照 `56dfaf0`（tree `0d800ef`，父 `a48c596`）已推送 `main`，Actions run `53166136545` build + deploy 成功；线上入口 `assets/index-CEXeAIhh.js`（561,432 B，sha256 `9591d729…13ec4`，与本地 dist 字节一致）；线上 `probe:live` **8/8**（`docs/probes/2027-01-01-live-beta-v0.7.0.json`）、`smoke:workbench` **37/37**、**`probe:webapps` 954/954**（`docs/probes/2027-01-01-webapps-live-v0.7.0.json`，60 应用、0 失败、0 异常、0 控制台错误）；记录见 `docs/05` §11。
 
 ## 当前状态（2027-01-01，v0.3.0-beta.1 应用工坊）
 
