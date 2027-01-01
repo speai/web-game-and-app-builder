@@ -1,21 +1,20 @@
 /**
- * Web 应用适配器：把 engines/web 的 6 个纯前端应用模板接入统一工作台。
+ * Web 应用适配器：把 engines/web 的 60 个纯前端应用模板（12 经典 + 48 奇趣）接入统一工作台。
  * - 预览与导出同源（同一 renderWebApp 生成的单文件 HTML）；
  * - 支持 single / pwa / static 三种交付形态；
  * - PWA 套件复用 2D 引擎已验证的 ZIP 写入与图标渲染实现（无远程资源）；
- * - 制作档案（AppSpec）由模板清单 + 运行时契约即时生成，不依赖外部 JSON 文件。
+ * - 制作档案（AppSpec）由目录条目（CatalogEntry，含富字段与 curio 元数据）+ 运行时契约即时生成。
  */
 import {
   WEB_CAPABILITIES,
-  WEB_MANIFESTS,
   WEB_THEMES,
   defaultWebOptions,
   resolveWebOptions,
   themeOf,
   webCapabilityLabel,
-  webManifest,
   type WebAppConfig,
   type WebManifest,
+  type WebManifestOption,
 } from '../../../engines/web/src/meta';
 
 /** 模板运行时体积较大（~1 MB 源码），仅在预览 / 导出时按需加载，避免拖慢工作台首屏。 */
@@ -59,16 +58,43 @@ export function webAppId(slug: string, name: string): string {
   return brandIdFor2d(slug, name.trim() || slug);
 }
 
+/** 由统一目录条目派生 manifest 视图：目录是唯一事实源，60 份 manifest 不再进工作台主包。 */
+export function manifestOfEntry(entry: CatalogEntry): WebManifest {
+  const version = String(entry.engineMeta?.version ?? '0.7.0');
+  const lic = entry.license as { code?: string; assets?: string; assetsEn?: string; models?: string[] } | undefined;
+  return {
+    slug: entry.slug,
+    title: entry.title,
+    titleEn: entry.titleEn ?? entry.title,
+    tagline: entry.tagline,
+    taglineEn: entry.taglineEn ?? entry.tagline,
+    summary: entry.summary,
+    summaryEn: entry.summaryEn ?? entry.summary,
+    appFamily: entry.appFamily ?? 'tool',
+    capabilities: [...(entry.capabilities ?? [])],
+    tags: [...(entry.tags ?? [])],
+    glyph: entry.art?.kind === 'glyph' ? entry.art.glyph : '◆',
+    tone: entry.art?.kind === 'glyph' ? [entry.art.toneA, entry.art.toneB] : ['#8aa4ff', '#5eead4'],
+    version,
+    license: {
+      code: lic?.code ?? 'MIT',
+      assets: lic?.assets ?? '界面图形与音频为程序化原创（CC0-1.0），不使用任何外部素材。',
+      assetsEn: lic?.assetsEn ?? 'Procedural originals (CC0-1.0); no external assets.',
+      models: [...(lic?.models ?? [])],
+    },
+    options: entry.options as unknown as WebManifestOption[],
+  };
+}
+
 export function toWebAppConfig(entry: CatalogEntry, config: EngineConfig): WebAppConfig {
-  const m = webManifest(entry.slug);
-  if (!m) throw new RangeError(`未知的 Web 应用模板：${entry.slug}`);
+  const m = manifestOfEntry(entry);
   return {
     name: config.name.trim() || m.title,
     tagline: config.tagline.trim() || m.tagline,
     description: (config.description ?? '').trim() || m.summary,
     theme: themeOf(config.theme).id,
     lang: config.lang === 'en' ? 'en' : 'zh',
-    options: resolveWebOptions(entry.slug, config.options),
+    options: resolveWebOptions(entry.options, config.options),
   };
 }
 
@@ -173,7 +199,7 @@ function readmeText(entry: CatalogEntry, cfg: WebAppConfig, id: string, form: 'p
 
 Template : ${entry.slug} (${entry.titleEn ?? entry.title})
 App ID   : ${id}
-Version  : ${String(webManifest(entry.slug)?.version ?? '0.3.0-beta.1')}
+Version  : ${manifestOfEntry(entry).version}
 Language : English
 Theme    : ${themeOf(cfg.theme).id}
 
@@ -202,7 +228,7 @@ Generated with SpecForge — App Forge.
 
 模板     : ${entry.slug}（${entry.title}）
 应用 ID  : ${id}
-版本     : ${String(webManifest(entry.slug)?.version ?? '0.3.0-beta.1')}
+版本     : ${manifestOfEntry(entry).version}
 语言     : 简体中文
 主题     : ${themeOf(cfg.theme).label}
 
@@ -229,7 +255,7 @@ ${form === 'pwa' ? '如需作为 PWA 安装并验证离线缓存，请用任意�
 
 function attributionText(entry: CatalogEntry, cfg: WebAppConfig): string {
   const en = cfg.lang === 'en';
-  const m = webManifest(entry.slug);
+  const m = manifestOfEntry(entry);
   if (en) {
     return `Attribution & License
 ====================
@@ -269,26 +295,22 @@ export function createAdapterWeb(catalog: CatalogFile): EngineAdapter {
     },
 
     getDefaultConfig(entry: CatalogEntry): EngineConfig {
-      const m = webManifest(entry.slug);
+      const m = manifestOfEntry(entry);
       return {
         engine: 'web',
         slug: entry.slug,
-        name: m?.title ?? entry.title,
-        tagline: m?.tagline ?? entry.tagline,
-        description: m?.summary ?? entry.summary,
+        name: entry.title,
+        tagline: entry.tagline,
+        description: entry.summary,
         theme: 'midnight',
-        options: defaultWebOptions(entry.slug),
+        options: defaultWebOptions(entry.options),
       };
     },
 
     validateConfig(entry: CatalogEntry, config: EngineConfig): ValidateResult {
       const errors: ValidateResult['errors'] = [];
       const warnings: ValidateResult['warnings'] = [];
-      const m = webManifest(entry.slug);
-      if (!m) {
-        errors.push({ path: 'slug', message: `未知的 Web 应用模板：${entry.slug}` });
-        return { ok: false, errors, warnings };
-      }
+      const m = manifestOfEntry(entry);
       const name = config.name.trim();
       if (!name) errors.push({ path: 'name', message: '应用名称不能为空' });
       else if (Array.from(name).length > LIMITS_WEB.name) errors.push({ path: 'name', message: `应用名称最多 ${LIMITS_WEB.name} 个字` });
@@ -302,20 +324,43 @@ export function createAdapterWeb(catalog: CatalogFile): EngineAdapter {
 
       for (const opt of m.options) {
         const raw = config.options[opt.key];
+        const p = `options.${opt.key}`;
+        const maxLen = opt.maxLength ?? (opt.kind === 'textarea' ? 600 : 120);
         if (opt.kind === 'choice') {
-          const v = String(raw ?? '');
-          if (!opt.choices?.some((c) => c.value === v)) errors.push({ path: `options.${opt.key}`, message: `${opt.label} 取值不合法：${v}` });
+          if (typeof raw !== 'string' || !opt.choices?.some((c) => c.value === raw)) errors.push({ path: p, message: `${opt.label} 取值不合法：${String(raw)}` });
         } else if (opt.kind === 'toggle') {
-          if (typeof raw !== 'boolean') errors.push({ path: `options.${opt.key}`, message: `${opt.label} 必须是开 / 关布尔值` });
-        } else if (opt.kind === 'number') {
+          if (typeof raw !== 'boolean') errors.push({ path: p, message: `${opt.label} 必须是开 / 关布尔值` });
+        } else if (opt.kind === 'number' || opt.kind === 'range') {
           const n = typeof raw === 'number' ? raw : typeof raw === 'string' && raw.trim() !== '' ? Number(raw) : NaN;
-          if (!Number.isFinite(n)) errors.push({ path: `options.${opt.key}`, message: `${opt.label} 必须是数字` });
+          if (!Number.isFinite(n)) errors.push({ path: p, message: `${opt.label} 必须是数字` });
           else if ((opt.min !== undefined && n < opt.min) || (opt.max !== undefined && n > opt.max)) {
-            errors.push({ path: `options.${opt.key}`, message: `${opt.label} 需在 ${opt.min ?? '-∞'}–${opt.max ?? '+∞'} 之间` });
+            errors.push({ path: p, message: `${opt.label} 需在 ${opt.min ?? '-∞'}–${opt.max ?? '+∞'} 之间` });
           }
-        } else if (opt.kind === 'text') {
-          if (typeof raw !== 'string') errors.push({ path: `options.${opt.key}`, message: `${opt.label} 必须是文本` });
-          else if (Array.from(raw).length > (opt.maxLength ?? 120)) errors.push({ path: `options.${opt.key}`, message: `${opt.label} 最多 ${opt.maxLength ?? 120} 个字` });
+        } else if (opt.kind === 'text' || opt.kind === 'textarea') {
+          if (typeof raw !== 'string') errors.push({ path: p, message: `${opt.label} 必须是文本` });
+          else if (Array.from(raw).length > maxLen) errors.push({ path: p, message: `${opt.label} 最多 ${maxLen} 个字` });
+        } else if (opt.kind === 'color') {
+          if (typeof raw !== 'string' || !/^#[0-9a-f]{6}$/i.test(raw)) errors.push({ path: p, message: `${opt.label} 需为 #rrggbb 颜色` });
+        } else if (opt.kind === 'date') {
+          if (typeof raw !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(raw) || Number.isNaN(Date.parse(raw + 'T00:00:00'))) errors.push({ path: p, message: `${opt.label} 需为 YYYY-MM-DD 日期` });
+        } else if (opt.kind === 'time') {
+          if (typeof raw !== 'string' || !/^([01]\d|2[0-3]):[0-5]\d$/.test(raw)) errors.push({ path: p, message: `${opt.label} 需为 HH:MM 时间` });
+        } else if (opt.kind === 'url') {
+          if (typeof raw !== 'string' || (raw !== '' && !/^https?:\/\//i.test(raw))) errors.push({ path: p, message: `${opt.label} 需为 http(s) 网址或留空` });
+          else if (raw.length > (opt.maxLength ?? 300)) errors.push({ path: p, message: `${opt.label} 最多 ${opt.maxLength ?? 300} 个字符` });
+        } else if (opt.kind === 'list') {
+          const arr = Array.isArray(raw) ? raw : typeof raw === 'string' ? raw.split(/\r?\n|\|/) : null;
+          if (!arr) errors.push({ path: p, message: `${opt.label} 必须是列表` });
+          else {
+            if (arr.length > (opt.maxItems ?? 20)) errors.push({ path: p, message: `${opt.label} 最多 ${opt.maxItems ?? 20} 条` });
+            if (arr.some((x: unknown) => typeof x !== 'string' || x.length > (opt.maxLength ?? 80))) errors.push({ path: p, message: `${opt.label} 每条最多 ${opt.maxLength ?? 80} 字` });
+          }
+        } else if (opt.kind === 'select-multi') {
+          const allowed = new Set((opt.choices ?? []).map((c) => c.value));
+          if (!Array.isArray(raw) || raw.some((x: unknown) => typeof x !== 'string' || !allowed.has(x))) errors.push({ path: p, message: `${opt.label} 含非法选项` });
+          else if (raw.length > (opt.maxItems ?? opt.choices?.length ?? 10)) errors.push({ path: p, message: `${opt.label} 选择过多` });
+        } else {
+          errors.push({ path: p, message: `${opt.label} 使用了未知字段类型` });
         }
       }
       return { ok: errors.length === 0, errors, warnings };
@@ -382,16 +427,16 @@ export function createAdapterWeb(catalog: CatalogFile): EngineAdapter {
     },
 
     getLicenseInfo(entry: CatalogEntry): LicenseInfo {
-      const m = webManifest(entry.slug);
+      const m = manifestOfEntry(entry);
       return {
         code: 'MIT',
-        assets: m?.license.assets ?? '界面图形与音频为程序化原创（CC0-1.0），不使用任何外部素材；导出物在 README / ATTRIBUTION 中随附许可说明。',
+        assets: m.license.assets,
         models: [],
       };
     },
 
     async getPipeline(entry: CatalogEntry): Promise<GameSpec | null> {
-      const m = webManifest(entry.slug);
+      const m = manifestOfEntry(entry);
       if (!m) return null;
       const theme = themeOf('midnight');
       const nodes: GameSpecNode[] = [
@@ -416,8 +461,8 @@ export function createAdapterWeb(catalog: CatalogFile): EngineAdapter {
         {
           id: 'spec-config',
           stage: 'spec',
-          title: '配置 schema（通用 ConfigPanel：choice / toggle / number / text）',
-          titleEn: 'Config schema (shared ConfigPanel: choice / toggle / number / text)',
+          title: '配置 schema（App Kit 2.0：choice / toggle / number / text / textarea / range / color / date / list / time / url / select-multi）',
+          titleEn: 'Config schema (App Kit 2.0: choice / toggle / number / text / textarea / range / color / date / list / time / url / select-multi)',
           tool: 'packages/engine-adapters/src/engineweb.ts',
           model: null,
           prompt: null,
@@ -436,7 +481,7 @@ export function createAdapterWeb(catalog: CatalogFile): EngineAdapter {
           stage: 'kernel',
           title: '应用运行时（纯前端单文件生成，预览与导出同源）',
           titleEn: 'App runtime (pure front-end single-file generation; preview and export share one source)',
-          tool: 'engines/web/src/templates/' + entry.slug + '.ts',
+          tool: entry.curioType ? 'engines/web/src/templates/' + entry.slug + '.ts + engines/web/src/curio.ts' : 'engines/web/src/templates/' + entry.slug + '.ts',
           model: null,
           prompt: null,
           seed: null,
@@ -481,8 +526,8 @@ export function createAdapterWeb(catalog: CatalogFile): EngineAdapter {
           durationMs: null,
           status: 'verified',
           license: 'MIT',
-          note: `由 npm run probe:webapps 覆盖全部 Web 模板（${WEB_MANIFESTS.length}/${WEB_MANIFESTS.length}），能力声明由 scripts/audit-web-capabilities.mjs 门禁校验`,
-          noteEn: `Covered by npm run probe:webapps across all ${WEB_MANIFESTS.length} Web templates (${WEB_MANIFESTS.length}/${WEB_MANIFESTS.length}); declared capabilities are gated by scripts/audit-web-capabilities.mjs`,
+          note: `由 npm run probe:webapps 覆盖全部 Web 模板（${entries.length}/${entries.length}），能力声明由 scripts/audit-web-capabilities.mjs 门禁校验`,
+          noteEn: `Covered by npm run probe:webapps across all ${entries.length} Web templates (${entries.length}/${entries.length}); declared capabilities are gated by scripts/audit-web-capabilities.mjs`,
           evidence: ['scripts/probe-webapps.mjs', 'scripts/audit-web-capabilities.mjs'],
         },
         {
@@ -567,5 +612,5 @@ export function createAdapterWeb(catalog: CatalogFile): EngineAdapter {
   return adapter;
 }
 
-export { WEB_CAPABILITIES, WEB_MANIFESTS, WEB_THEMES, webCapabilityLabel };
+export { WEB_CAPABILITIES, WEB_THEMES, webCapabilityLabel };
 export type { WebAppConfig, WebManifest };

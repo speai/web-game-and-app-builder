@@ -1,0 +1,95 @@
+{
+  "slug": "nonsense-bureau",
+  "title": "一本正经办事处",
+  "titleEn": "Deadpan Nonsense Bureau",
+  "tagline": "把鸡毛蒜皮办成一份像模像样的公文",
+  "taglineEn": "Turn tiny nonsense into an impressively official notice",
+  "summary": "选一种公文类型、填事由与期限，生成带文号、签发人与“虚构，仅供娱乐”水印的公文；可导出 PNG、PDF 或分享链接。",
+  "summaryEn": "Pick a notice type, enter the reason and deadline, and get a numbered official-looking document marked “Fiction, for fun”. Export PNG, PDF or a share link.",
+  "appFamily": "generator",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage",
+    "print",
+    "share-link"
+  ],
+  "tags": [
+    "公文",
+    "生成器",
+    "幽默",
+    "notice",
+    "generator",
+    "fictional"
+  ],
+  "glyph": "▤",
+  "tone": [
+    "#f87171",
+    "#fdba74"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 1,
+  "takeaway": "一份虚构公文 PNG / PDF",
+  "takeawayEn": "A fictional notice PNG/PDF",
+  "options": [
+    {
+      "key": "docType",
+      "kind": "choice",
+      "label": "公文类型",
+      "labelEn": "Document type",
+      "default": "notice",
+      "choices": [
+        {
+          "value": "notice",
+          "label": "关于……的通知",
+          "labelEn": "Notice"
+        },
+        {
+          "value": "certificate",
+          "label": "奇想资格证书",
+          "labelEn": "Certificate"
+        },
+        {
+          "value": "permit",
+          "label": "临时准许证",
+          "labelEn": "Permit"
+        }
+      ]
+    },
+    {
+      "key": "matter",
+      "kind": "text",
+      "label": "事由",
+      "labelEn": "Matter",
+      "default": "批准自己周末睡到自然醒",
+      "maxLength": 50,
+      "defaultEn": "Approve my own plan to sleep in on weekends"
+    },
+    {
+      "key": "signer",
+      "kind": "text",
+      "label": "签发人",
+      "labelEn": "Signer",
+      "default": "时间管理局（虚构）",
+      "maxLength": 30,
+      "defaultEn": "Bureau of Time (Fictional)"
+    },
+    {
+      "key": "deadline",
+      "kind": "date",
+      "label": "有效期至",
+      "labelEn": "Valid until",
+      "default": "2027-12-31"
+    }
+  ]
+}

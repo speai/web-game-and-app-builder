@@ -1,0 +1,97 @@
+{
+  "slug": "subscription-monsters",
+  "title": "订阅怪兽饲养员",
+  "titleEn": "Subscription Monster Keeper",
+  "tagline": "每个自动续费，都是一只悄悄长大的小怪兽",
+  "taglineEn": "Every auto-renewal is a little monster quietly growing",
+  "summary": "按行输入订阅服务与月费，怪兽会按扣费金额长大；统计月支出并导出怪兽合照 PNG、账单 CSV 与 JSON。",
+  "summaryEn": "Enter subscription services and monthly fees; monsters grow with the cost. See monthly totals and export a monster group PNG, bill CSV and JSON.",
+  "appFamily": "data",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "csv-export",
+    "json-export",
+    "storage"
+  ],
+  "tags": [
+    "订阅",
+    "账单",
+    "怪兽",
+    "subscription",
+    "budget",
+    "data"
+  ],
+  "glyph": "☃",
+  "tone": [
+    "#fca5a5",
+    "#93c5fd"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 4,
+  "takeaway": "一张订阅怪兽合照 PNG + CSV / JSON 账单",
+  "takeawayEn": "Monster group PNG + CSV/JSON bill",
+  "options": [
+    {
+      "key": "subs",
+      "kind": "list",
+      "label": "订阅（名称 月费）",
+      "labelEn": "Subscriptions (name price)",
+      "default": [
+        "视频会员 25",
+        "云盘 12",
+        "音乐会员 15",
+        "笔记软件 28"
+      ],
+      "maxItems": 16,
+      "maxLength": 30,
+      "defaultEn": [
+        "Video membership 25",
+        "Cloud storage 12",
+        "Music membership 15",
+        "Notes app 28"
+      ]
+    },
+    {
+      "key": "currency",
+      "kind": "choice",
+      "label": "货币",
+      "labelEn": "Currency",
+      "default": "cny",
+      "choices": [
+        {
+          "value": "cny",
+          "label": "人民币 ¥",
+          "labelEn": "CNY ¥"
+        },
+        {
+          "value": "usd",
+          "label": "美元 $",
+          "labelEn": "USD $"
+        },
+        {
+          "value": "eur",
+          "label": "欧元 €",
+          "labelEn": "EUR €"
+        }
+      ]
+    },
+    {
+      "key": "cute",
+      "kind": "toggle",
+      "label": "圆润怪兽风",
+      "labelEn": "Round monsters",
+      "default": true
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
-  "startedAt": "2027-01-01T13:03:58.636Z",
+  "startedAt": "2027-01-01T15:44:55.082Z",
   "baseUrl": "http://127.0.0.1:5192/",
   "checks": [
     {
-      "name": "1. 默认进入 games，选中 2d:2048，顶部仅 游戏(143)/应用(12) 两个一级标签",
+      "name": "1. 默认进入 games，选中 2d:2048，顶部仅 游戏(143)/应用(60) 两个一级标签；游戏态隐藏场景入口 / 货架 / 摇一个",
       "ok": true,
-      "detail": "[{\"kind\":\"games\",\"text\":\"游戏 143\",\"active\":true,\"hidden\":false,\"sel\":\"true\"},{\"kind\":\"apps\",\"text\":\"应用 12\",\"active\":false,\"hidden\":false,\"sel\":\"false\"}]"
+      "detail": "[{\"kind\":\"games\",\"text\":\"游戏 143\",\"active\":true,\"hidden\":false,\"sel\":\"true\"},{\"kind\":\"apps\",\"text\":\"应用 60\",\"active\":false,\"hidden\":false,\"sel\":\"false\"}]"
     },
     {
       "name": "1b. 游戏左侧第一级为 全部游戏 143 / 2D 123 / 3D 旗舰 20（role=tab + aria-selected），计数为全池",
@@ -33,34 +33,59 @@
       "detail": "cards=20"
     },
     {
-      "name": "5. 应用标签：12 个应用 + 一级 全部应用 + 7 个分类（共 8 chip），7 类全部非空，显示 12 / 12 个应用，能力筛选按钮出现",
+      "name": "5. 应用标签：60 个应用 + 一级 全部应用 + 10 个家族（共 11 chip），10 类全部非空，显示 60 / 60 个应用，能力筛选按钮出现",
       "ok": true,
-      "detail": "12 / 12 个应用 | 全部应用 12 / 工具 3 / 学习 2 / 活动与营销 2 / 展示 1 / 创意生活 1 / 数据 1 / 生成器 2"
+      "detail": "60 / 60 个应用 | 全部应用 60 / 工具 6 / 学习 10 / 活动与营销 4 / 展示 3 / 创意生活 8 / 数据 4 / 生成器 6 / 奇趣互动 6 / 生活仪式 7 / 模拟沙盘 6"
     },
     {
-      "name": "6. 应用分类 工具：3 个应用（番茄钟 / 单位换算 / 倒计时与纪念日），计数 3 / 12 个应用",
+      "name": "5b. 奇趣发现壳：场景入口 8 个（+不限=9 chip，按心情开始）+ 奇趣实验室货架 12 个招牌 + 摇一个按钮 + 卡片徽标 奇想 29 / 巧用 19 / Curio 12",
       "ok": true,
-      "detail": "3 / 12 个应用"
+      "detail": "scenes=不限/☁想发呆/✎想搞点创作/◈想学点东西/✺想整点活/◷记录今天/▤开个会/❂办一场聚会/▣给游戏做宣传 | shelf=12 | tags={\"whimsy\":29,\"clever\":19,\"flag\":12}"
     },
     {
-      "name": "6b. 展示分类：1 个应用（作品集），计数 1 / 12 个应用，展示空分类已补齐不再为空",
+      "name": "6. 应用分类 工具：6 个应用（含骰子塔 / 会议动物园 / 倒放日），计数 6 / 60 个应用",
       "ok": true,
-      "detail": "1 / 12 个应用"
+      "detail": "6 / 60 个应用"
     },
     {
-      "name": "6c. 切回全部应用：恢复 12 个应用",
+      "name": "6b. 展示分类：3 个应用（作品集 / 人类使用说明书 / 秘密基地门禁卡），计数 3 / 60 个应用",
       "ok": true,
-      "detail": "12 / 12 个应用"
+      "detail": "3 / 60 个应用"
     },
     {
-      "name": "7. 能力筛选面板：打开可见、aria-expanded=true、选项为目录真实出现的能力（8 项，按字典顺序），焦点进入面板",
+      "name": "6c. 切回全部应用：恢复 60 个应用",
       "ok": true,
-      "detail": "options=offline,pwa,audio,image-export,svg-export,storage,share-link,csv-export"
+      "detail": "60 / 60 个应用"
     },
     {
-      "name": "8. 能力面板：勾选后点“取消”不生效（仍 12 条、无已选 chips）",
+      "name": "6d. 点场景「办一场聚会」：state.scene=party、URL 写入 scene=party、可见列表收窄且非空、chip aria-pressed=true",
       "ok": true,
-      "detail": "12 caps="
+      "detail": "cards=5 url=?tab=apps&scene=party"
+    },
+    {
+      "name": "6e. 点「不限」清除场景：恢复 60 个应用、scene=all 且 URL 不再带 scene=",
+      "ok": true,
+      "detail": "cards=60 url=?tab=apps"
+    },
+    {
+      "name": "6f. 点货架招牌卡片：直接选中对应 Curio 应用并在 inspector 打开（不改变当前筛选）",
+      "ok": true,
+      "detail": "selected=web:sound-garden insp=web:sound-garden"
+    },
+    {
+      "name": "6g. 点「摇一个」：在当前 60 个应用里随机切到一个未选中的应用，并 toast 提示",
+      "ok": true,
+      "detail": "web:sound-garden → web:echo-cave | toast=摇到了「回声洞穴」"
+    },
+    {
+      "name": "7. 能力筛选面板：打开可见、aria-expanded=true、选项为目录真实出现的 15 项能力（按字典顺序，含 WebM / MIDI / 打印 / 导入导出），焦点进入面板",
+      "ok": true,
+      "detail": "options=offline,pwa,audio,image-export,svg-export,audio-export,storage,share-link,csv-export,json-export,json-import,file-import,webm-export,midi-export,print"
+    },
+    {
+      "name": "8. 能力面板：勾选后点“取消”不生效（仍 60 条、无已选 chips）",
+      "ok": true,
+      "detail": "60 caps="
     },
     {
       "name": "8b. 能力面板：Esc 关闭且不应用改动，焦点归还 #cap-filter-btn",
@@ -68,29 +93,29 @@
       "detail": "focus=cap-filter-btn"
     },
     {
-      "name": "9. 能力筛选 AND（可离线 + 声音）应用生效：2 个应用（番茄钟 / 白噪音机）、2 个已选 chip、按钮显示 已选 2 项、URL 同步 cap=",
+      "name": "9. 能力筛选 AND（可离线 + 声音）应用生效：13 个应用、2 个已选 chip、按钮显示 已选 2 项、URL 同步 cap=",
       "ok": true,
-      "detail": "2 / 12 个应用 caps=offline,audio chips=可离线 × + 声音 × | ?tab=apps&cap=offline%2Caudio"
+      "detail": "13 / 60 个应用 caps=offline,audio chips=可离线 × + 声音 × | ?tab=apps&cap=offline%2Caudio"
     },
     {
-      "name": "10. 已选 chips 单个 × 移除（移除 声音）：恢复只按 可离线 过滤（12 条）并保留 1 个 chip",
+      "name": "10. 已选 chips 单个 × 移除（移除 声音）：恢复只按 可离线 过滤（60 条）并保留 1 个 chip",
       "ok": true,
-      "detail": "caps=offline cards=12"
+      "detail": "caps=offline cards=60"
     },
     {
-      "name": "10b. 面板“清空”+“应用筛选”：恢复 12 条、无已选 chips",
+      "name": "10b. 面板“清空”+“应用筛选”：恢复 60 条、无已选 chips",
       "ok": true,
-      "detail": "12 / 12 个应用 caps="
+      "detail": "60 / 60 个应用 caps="
     },
     {
       "name": "11. 应用标签搜索“番茄”：命中 1 条（番茄钟）",
       "ok": true,
-      "detail": "1 / 12 个应用"
+      "detail": "1 / 60 个应用"
     },
     {
       "name": "11b. 应用标签搜索英文 Pomodoro（大小写不敏感）：命中 1 条",
       "ok": true,
-      "detail": "1 / 12 个应用"
+      "detail": "1 / 60 个应用"
     },
     {
       "name": "12. 游戏标签搜索“番茄钟”：0 结果并显示跨标签提示“应用里有 1 个匹配结果”",
@@ -120,7 +145,7 @@
     {
       "name": "17. 当前选中 2d:2048 被 3D 筛选排除：列表仅 20 条，但选中/舞台/预览保持 2d:2048 不重载",
       "ok": true,
-      "detail": "selected=2d:2048 seq=8→8 cards=20"
+      "detail": "selected=2d:2048 seq=11→11 cards=20"
     },
     {
       "name": "18. 点击列表另一模板 3d:lane-runner：舞台/配置/选中同步切换",
@@ -128,9 +153,9 @@
       "detail": "title=车道疾跑3D跑酷"
     },
     {
-      "name": "19. URL ?tab=apps&family=tool 直达：应用标签 + 工具分类 + 3 条 + 计数 3 / 12",
+      "name": "19. URL ?tab=apps&family=tool 直达：应用标签 + 工具分类 + 6 条 + 计数 6 / 60",
       "ok": true,
-      "detail": "selected=web:pomodoro 3 / 12 个应用"
+      "detail": "selected=web:pomodoro 6 / 60 个应用"
     },
     {
       "name": "20. URL ?tab=games&runtime=3d&cat=3d-runner&app=3d:lane-runner：标签/平台/题材/选中完整恢复",
@@ -140,7 +165,7 @@
     {
       "name": "20b. 无效 URL 参数：逐项回退（apps/bogus→family=all，app=missing 回退首个应用），不报错不空白",
       "ok": true,
-      "detail": "family=all selected=web:pomodoro 12 / 12 个应用"
+      "detail": "family=all selected=web:pomodoro 60 / 60 个应用"
     },
     {
       "name": "21. 修改筛选后 URL 同步（replaceState，不堆历史）：family=learning，历史长度不变",
@@ -148,9 +173,9 @@
       "detail": "?tab=apps&family=learning"
     },
     {
-      "name": "22. 英文模式 URL ?lang=en&tab=apps&family=tool：保留 tab/family 与 3 条列表，一级/分类/计数/能力按钮/占位符全英文且列表与舞台无中文",
+      "name": "22. 英文模式 URL ?lang=en&tab=apps&family=tool：保留 tab/family 与 6 条列表，一级/分类/计数/能力按钮/占位符全英文且列表与舞台无中文",
       "ok": true,
-      "detail": "{\"kindTabs\":[\"Games 143\",\"Apps 12\"],\"primary\":[\"All apps 12\",\"Tools 3\",\"Learning 2\",\"Events & Marketing 2\",\"Showcase 1\",\"Creative & Life 1\",\"Data 1\",\"Generators 2\"],\"count\":\"3 / 12 apps\",\"capBtn\":\"Capability filter\",\"searchPh\":\"Search apps, names, capabilities…\",\"brand\":\"SpecForge\\nBeta\",\"cjkInList\":false,\"cjkInMain\":false}"
+      "detail": "{\"kindTabs\":[\"Games 143\",\"Apps 60\"],\"primary\":[\"All apps 60\",\"Tools 6\",\"Learning 10\",\"Events & Marketing 4\",\"Showcase 3\",\"Creative & Life 8\",\"Data 4\",\"Generators 6\",\"Curio Play 6\",\"Daily Ritual 7\",\"Sandbox & Sim 6\"],\"count\":\"6 / 60 apps\",\"capBtn\":\"Capability filter\",\"searchPh\":\"Search apps, names, capabilities…\",\"brand\":\"SpecForge\\nBeta\",\"cjkInList\":false,\"cjkInMain\":false,\"cjkMain\":[]}"
     },
     {
       "name": "23. 键盘：游戏标签聚焦后按 → 切到应用并移动焦点；按 ← 可切回游戏",
@@ -193,19 +218,19 @@
       "detail": "scroll=390/390 topbarBottom=193 workspaceTop=193 kindH=40 chipH=40 firstRow=270"
     },
     {
-      "name": "29. 390×844 应用标签：无横向溢出、12 条应用、能力按钮 ≥ 40px、一级分类可横向滑动",
+      "name": "29. 390×844 应用标签：无横向溢出、60 条应用、能力按钮 ≥ 40px、一级分类可横向滑动、场景入口可横向滑动",
       "ok": true,
-      "detail": "{\"sw\":390,\"iw\":390,\"cards\":12,\"capH\":40,\"primSw\":587,\"primCw\":390}"
+      "detail": "{\"sw\":390,\"iw\":390,\"cards\":60,\"capH\":40,\"primSw\":839,\"primCw\":390}"
     },
     {
       "name": "30. 390×844 能力面板为底部抽屉：贴底、左右贴边、不溢出视口",
       "ok": true,
-      "detail": "{\"open\":true,\"top\":387,\"bottom\":844,\"ih\":844,\"left\":0,\"right\":390,\"iw\":390}"
+      "detail": "{\"open\":true,\"top\":253,\"bottom\":844,\"ih\":844,\"left\":0,\"right\":390,\"iw\":390}"
     },
     {
-      "name": "30b. 768×1024：无横向溢出，应用列表 12 条",
+      "name": "30b. 768×1024：无横向溢出，应用列表 60 条",
       "ok": true,
-      "detail": "{\"sw\":768,\"iw\":768,\"cards\":12}"
+      "detail": "{\"sw\":768,\"iw\":768,\"cards\":60}"
     },
     {
       "name": "31. 全程零未捕获异常、零控制台错误",
@@ -375,7 +400,7 @@
         },
         {
           "kind": "apps",
-          "text": "应用 12",
+          "text": "应用 60",
           "active": false,
           "hidden": false,
           "sel": "false"
@@ -395,7 +420,20 @@
       "specModal": false,
       "title": "数字合并2D数字合并",
       "inspId": "2d:2048",
-      "lang": "zh-CN"
+      "lang": "zh-CN",
+      "scene": "all",
+      "sceneChips": [],
+      "sceneHidden": true,
+      "shelfHidden": true,
+      "shelf": [],
+      "diceHidden": true,
+      "diceText": "⚄ 摇一个",
+      "curioTags": {
+        "whimsy": 0,
+        "clever": 0,
+        "flag": 0
+      },
+      "toast": null
     },
     "appsBoot": {
       "kind": "apps",
@@ -403,64 +441,85 @@
       "family": "all",
       "category": "all",
       "caps": "",
-      "visible": 12,
-      "pool": 12,
+      "visible": 60,
+      "pool": 60,
       "selected": "web:pomodoro",
-      "cards": 12,
-      "count": "12 / 12 个应用",
+      "cards": 60,
+      "count": "60 / 60 个应用",
       "primary": [
         {
           "id": "all",
-          "text": "全部应用 12",
+          "text": "全部应用 60",
           "active": true,
           "role": "tab",
           "sel": "true"
         },
         {
           "id": "tool",
-          "text": "工具 3",
+          "text": "工具 6",
           "active": false,
           "role": "tab",
           "sel": "false"
         },
         {
           "id": "learning",
-          "text": "学习 2",
+          "text": "学习 10",
           "active": false,
           "role": "tab",
           "sel": "false"
         },
         {
           "id": "marketing",
-          "text": "活动与营销 2",
+          "text": "活动与营销 4",
           "active": false,
           "role": "tab",
           "sel": "false"
         },
         {
           "id": "showcase",
-          "text": "展示 1",
+          "text": "展示 3",
           "active": false,
           "role": "tab",
           "sel": "false"
         },
         {
           "id": "creative",
-          "text": "创意生活 1",
+          "text": "创意生活 8",
           "active": false,
           "role": "tab",
           "sel": "false"
         },
         {
           "id": "data",
-          "text": "数据 1",
+          "text": "数据 4",
           "active": false,
           "role": "tab",
           "sel": "false"
         },
         {
           "id": "generator",
-          "text": "生成器 2",
+          "text": "生成器 6",
+          "active": false,
+          "role": "tab",
+          "sel": "false"
+        },
+        {
+          "id": "play",
+          "text": "奇趣互动 6",
+          "active": false,
+          "role": "tab",
+          "sel": "false"
+        },
+        {
+          "id": "ritual",
+          "text": "生活仪式 7",
+          "active": false,
+          "role": "tab",
+          "sel": "false"
+        },
+        {
+          "id": "sim",
+          "text": "模拟沙盘 6",
           "active": false,
           "role": "tab",
           "sel": "false"
@@ -477,7 +536,7 @@
         },
         {
           "kind": "apps",
-          "text": "应用 12",
+          "text": "应用 60",
           "active": true,
           "hidden": false,
           "sel": "true"
@@ -497,7 +556,136 @@
       "specModal": false,
       "title": "番茄钟WEB工具",
       "inspId": "web:pomodoro",
-      "lang": "zh-CN"
+      "lang": "zh-CN",
+      "scene": "all",
+      "sceneChips": [
+        {
+          "id": "all",
+          "text": "不限",
+          "active": true,
+          "pressed": "true"
+        },
+        {
+          "id": "zone-out",
+          "text": "☁想发呆",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "id": "create",
+          "text": "✎想搞点创作",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "id": "learn",
+          "text": "◈想学点东西",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "id": "mischief",
+          "text": "✺想整点活",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "id": "record",
+          "text": "◷记录今天",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "id": "meeting",
+          "text": "▤开个会",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "id": "party",
+          "text": "❂办一场聚会",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "id": "promo",
+          "text": "▣给游戏做宣传",
+          "active": false,
+          "pressed": "false"
+        }
+      ],
+      "sceneHidden": false,
+      "shelfHidden": false,
+      "shelf": [
+        {
+          "id": "web:sound-garden",
+          "text": "✿ 声音花园种下音符，长出一小段旋律 Curio",
+          "active": false
+        },
+        {
+          "id": "web:paper-theater",
+          "text": "⌂ 纸片剧场三张纸片，六秒钟的一出小戏 Curio",
+          "active": false
+        },
+        {
+          "id": "web:word-aquarium",
+          "text": "◈ 词海水族馆把词语放进水里，它们会游成鱼群 Curio",
+          "active": false
+        },
+        {
+          "id": "web:dream-luggage",
+          "text": "▣ 梦境寄存处把昨晚的梦存进柜台，明天再来取 Curio",
+          "active": false
+        },
+        {
+          "id": "web:ink-observatory",
+          "text": "◉ 墨滴观察室滴一滴墨，看它用七百颗粒子慢慢散开 Curio",
+          "active": false
+        },
+        {
+          "id": "web:hanzi-autopsy",
+          "text": "字 汉字解剖台把常用字拆开看它的骨头与器官 Curio",
+          "active": false
+        },
+        {
+          "id": "web:type-walk",
+          "text": "彳 字在散步让每个字长出小短腿，排着队走起来 Curio",
+          "active": false
+        },
+        {
+          "id": "web:marble-records",
+          "text": "● 弹珠唱片店让弹珠滚过钉板，替你把旋律敲出来 Curio",
+          "active": false
+        },
+        {
+          "id": "web:monster-tailor",
+          "text": "☹ 怪兽裁缝铺拼一只会呼吸、会眨眼的小怪兽 Curio",
+          "active": false
+        },
+        {
+          "id": "web:ant-trails",
+          "text": "⌘ 蚁路工坊画一道墙，放一点糖，看蚂蚁自己找路 Curio",
+          "active": false
+        },
+        {
+          "id": "web:cymatics-sand",
+          "text": "∷ 声波沙盘调一个频率，让沙粒自己走向节线 Curio",
+          "active": false
+        },
+        {
+          "id": "web:echo-cave",
+          "text": "◎ 回声洞穴全黑的洞里，你只能靠一声回声记住路 Curio",
+          "active": false
+        }
+      ],
+      "diceHidden": false,
+      "diceText": "⚄ 摇一个",
+      "curioTags": {
+        "whimsy": 29,
+        "clever": 19,
+        "flag": 12
+      },
+      "toast": null
     }
   },
   "browser": "Edg/159.0.4402.78",
@@ -512,8 +700,8 @@
       "net::ERR_ABORTED Document"
     ]
   },
-  "finishedAt": "2027-01-01T13:04:22.135Z",
-  "total": 42,
-  "passed": 42,
+  "finishedAt": "2027-01-01T15:45:21.757Z",
+  "total": 47,
+  "passed": 47,
   "failed": 0
 }

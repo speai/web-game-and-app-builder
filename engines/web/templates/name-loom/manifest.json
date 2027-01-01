@@ -1,0 +1,92 @@
+{
+  "slug": "name-loom",
+  "title": "名字织带机",
+  "titleEn": "Name Loom",
+  "tagline": "把名字织成一条可以收藏的带子",
+  "taglineEn": "Weave a name into a keepable band",
+  "summary": "输入名字、选配色与织法，生出带字母纹理的织带，可反复换线重织；导出 PNG、可缩放 SVG 或分享链接。",
+  "summaryEn": "Enter a name, pick colors and weave style to produce a patterned name band. Re-weave for variations and export PNG, scalable SVG or a share link.",
+  "appFamily": "generator",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "svg-export",
+    "storage",
+    "share-link"
+  ],
+  "tags": [
+    "名字",
+    "织带",
+    "图案",
+    "name",
+    "loom",
+    "pattern"
+  ],
+  "glyph": "≋",
+  "tone": [
+    "#fb7185",
+    "#fbbf24"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 3,
+  "takeaway": "一条名字织带 PNG / SVG",
+  "takeawayEn": "A name band PNG/SVG",
+  "options": [
+    {
+      "key": "name",
+      "kind": "text",
+      "label": "要织的名字",
+      "labelEn": "Name to weave",
+      "default": "MOMO",
+      "maxLength": 14
+    },
+    {
+      "key": "weave",
+      "kind": "choice",
+      "label": "织法",
+      "labelEn": "Weave",
+      "default": "twill",
+      "choices": [
+        {
+          "value": "plain",
+          "label": "平纹",
+          "labelEn": "Plain"
+        },
+        {
+          "value": "twill",
+          "label": "斜纹",
+          "labelEn": "Twill"
+        },
+        {
+          "value": "chevron",
+          "label": "人字纹",
+          "labelEn": "Chevron"
+        }
+      ]
+    },
+    {
+      "key": "a",
+      "kind": "color",
+      "label": "经线颜色",
+      "labelEn": "Warp color",
+      "default": "#fb7185"
+    },
+    {
+      "key": "b",
+      "kind": "color",
+      "label": "纬线颜色",
+      "labelEn": "Weft color",
+      "default": "#fde68a"
+    }
+  ]
+}

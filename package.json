@@ -1,9 +1,9 @@
 {
   "name": "specforge",
-  "version": "0.3.0-beta.1",
+  "version": "0.7.0",
   "private": true,
   "type": "module",
-  "description": "SpecForge — App Forge builder for web games and apps: 155 templates (123 2D + 20 3D games + 12 Web apps), live preview, export HTML5 / PWA / static, 1,455 CC BY / CC0 assets, GameSpec / AppSpec provenance.",
+  "description": "SpecForge — App Forge builder for web games and apps: 203 templates (123 2D + 20 3D games + 60 Web apps), live preview, export HTML5 / PWA / static, 1,455 CC BY / CC0 assets, GameSpec / AppSpec provenance.",
   "license": "MIT",
   "keywords": [
     "specforge",
@@ -60,7 +60,9 @@
     "audit:web-capabilities": "node scripts/audit-web-capabilities.mjs",
     "engines:status": "node scripts/engines.mjs status",
     "engines:typecheck": "node scripts/engines.mjs typecheck",
-    "engines:test": "node scripts/engines.mjs test"
+    "engines:test": "node scripts/engines.mjs test",
+    "probe:curio-device": "node scripts/probe-curio-device.mjs",
+    "probe:app-relay": "node scripts/probe-app-relay.mjs"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

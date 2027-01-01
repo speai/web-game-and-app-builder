@@ -1,0 +1,90 @@
+{
+  "slug": "biased-dice",
+  "title": "偏心骰子实验室",
+  "titleEn": "Biased Dice Lab",
+  "tagline": "把骰子灌铅，再亲眼看偏差如何出现",
+  "taglineEn": "Load a die and watch bias emerge before your eyes",
+  "summary": "选一面作为“偏心面”并调灌铅程度，模拟 100 / 1000 / 10000 次投掷；直方图对比理论分布，导出实验图。",
+  "summaryEn": "Pick a favored face and a load level, simulate 100 / 1000 / 10000 rolls, compare histogram with theory and export the chart.",
+  "appFamily": "learning",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage"
+  ],
+  "tags": [
+    "概率",
+    "骰子",
+    "实验",
+    "probability",
+    "dice",
+    "simulation"
+  ],
+  "glyph": "⚁",
+  "tone": [
+    "#fdba74",
+    "#f472b6"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 2,
+  "takeaway": "一张偏心骰子实验图",
+  "takeawayEn": "A biased-dice experiment chart",
+  "options": [
+    {
+      "key": "biasFace",
+      "kind": "range",
+      "label": "偏心面",
+      "labelEn": "Biased face",
+      "default": 6,
+      "min": 1,
+      "max": 6,
+      "step": 1
+    },
+    {
+      "key": "load",
+      "kind": "range",
+      "label": "灌铅程度",
+      "labelEn": "Load level",
+      "default": 35,
+      "min": 0,
+      "max": 90,
+      "step": 5,
+      "unit": "%",
+      "unitEn": "%"
+    },
+    {
+      "key": "rolls",
+      "kind": "choice",
+      "label": "模拟次数",
+      "labelEn": "Rolls",
+      "default": "1000",
+      "choices": [
+        {
+          "value": "100",
+          "label": "100 次",
+          "labelEn": "100 rolls"
+        },
+        {
+          "value": "1000",
+          "label": "1000 次",
+          "labelEn": "1,000 rolls"
+        },
+        {
+          "value": "10000",
+          "label": "10000 次",
+          "labelEn": "10,000 rolls"
+        }
+      ]
+    }
+  ]
+}

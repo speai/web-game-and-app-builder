@@ -13,6 +13,9 @@ import { withEdge, openPage, sleep } from '../engines/3d/scripts/studio-harness.
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..');
 const OUT = path.join(ROOT, 'docs', 'probes', '2027-01-01-en-audit.json');
+const CATALOG = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog', 'catalog.json'), 'utf8'));
+const WEB_APPS = CATALOG.entries.filter((e) => e.engine === 'web');
+const CJK_CONTENT_APPS = new Set(['hanzi-autopsy', 'measure-zoo', 'poem-vending']);
 const DIST = path.join(ROOT, 'apps', 'workbench', 'dist');
 if (!fs.existsSync(path.join(DIST, 'index.html'))) {
   console.error('[audit-en] 缺少 apps/workbench/dist —— 先运行 npm run workbench:build');
@@ -61,14 +64,25 @@ try {
     const page = await openPage(conn, 'about:blank', { width: 1440, height: 900, deviceScaleFactor: 1, buckets });
     const step = async (name) => {
       await sleep(260);
-      const f = await page.evalJson(scanExpr);
+      let f = await page.evalJson(scanExpr);
+      // hanzi-autopsy 的配置项 char 是「被解剖的汉字」内容本身（明 / 休 / 森 / 看），
+      // 与 iframe 内契约放行的汉字内容同口径；其余 chrome / 配置面板标签仍必须英文。
+      if (/hanzi-autopsy/.test(name) && f.length) {
+        const allowed = new Set(['明', '休', '森', '看']);
+        const cleaned = [];
+        for (const item of f) {
+          if (item.items) { item.items = item.items.filter((x) => !(x.tag === 'BUTTON' && String(x.cls || '').includes('seg-btn') && allowed.has(x.text) && (x.kind === 'text' || x.kind === 'title'))); if (item.items.length) cleaned.push(item); }
+          else if (!(item.tag === 'BUTTON' && String(item.cls || '').includes('seg-btn') && allowed.has(item.text))) cleaned.push(item);
+        }
+        f = cleaned;
+      }
       report.steps += 1;
       if (f.length) report.findings.push({ step: name, items: f });
     };
     const click = (sel) => page.evaluate(`(() => { const el = document.querySelector(${JSON.stringify(sel)}); if (!el) return false; el.click(); return true; })()`);
     const goto = async (q) => {
       await page.goto(base + q);
-      await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '155' && document.documentElement.lang === 'en'", 25000, `ready ${q}`);
+      await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '203' && document.documentElement.lang === 'en'", 25000, `ready ${q}`);
       await sleep(350);
     };
 
@@ -147,14 +161,15 @@ try {
     if (hint) await step('cross-tab-jump-apps');
     await setSearch('');
 
-    // 12 个 Web 应用预览 + Web AppSpec
-    for (const slug of ['pomodoro', 'unit-converter', 'flashcards', 'event-landing', 'white-noise', 'cover-studio', 'countdown', 'quiz', 'invitation', 'portfolio', 'split-bill', 'color-palette']) {
+    // 全部 60 个 Web 应用预览 + Web AppSpec（含 48 个 Curio，按目录 slug 遍历）
+    for (const { slug } of WEB_APPS) {
       await goto(`?lang=en&tab=apps&app=web%3A${slug}`);
       await page.waitFor("document.body.dataset.previewState === 'ready'", 25000, `web ${slug} preview`);
       await sleep(300);
       await step(`webapp-${slug}`);
       const cjk = await page.evalJson(`(() => { const d = document.querySelector('#preview-frame').contentDocument; const t = d.body.innerText || ''; const m = t.match(/[\\u3400-\\u9fff]+/g); return { lang: d.documentElement.lang, samples: (m || []).slice(0, 8) }; })()`);
-      if (cjk.lang !== 'en' || cjk.samples.length) report.iframeFindings.push({ app: slug, ...cjk });
+      if (cjk.lang !== 'en' || (cjk.samples.length && !CJK_CONTENT_APPS.has(slug))) report.iframeFindings.push({ app: slug, ...cjk });
+      else if (cjk.samples.length && CJK_CONTENT_APPS.has(slug)) report.cjkContentAllowed = [...(report.cjkContentAllowed || []), slug];
       await page.waitFor("document.body.dataset.specState === 'ready'", 15000, `web ${slug} spec`);
       await click('[data-testid="open-gamespec"]');
       await page.waitFor("document.body.dataset.specModal === 'open'", 5000, `web ${slug} spec open`);

@@ -4,7 +4,9 @@
  * 素材工坊：1,455 件独立素材（筛选 / 搜索 / 预览 / 署名复制与下载 / 原文件下载 / 跳回来源模板；含 80 条过场视频：20 片头轻量 + 20 片头母版 + 20 片尾 + 20 开局转场）。
  * 所有引擎差异都收在 packages/engine-adapters 后面，这里只认 EngineAdapter 契约与预生成的只读 JSON（GameSpec / AssetCatalog）。
  */
-import catalogText from '../../../catalog/catalog.json?raw';
+// 2027-01-01 扩容：目录（2D/3D/60 应用）不再内联进入口 JS，而是作为独立数据 chunk 按需加载
+// （Vite 自动分包），入口代码只保留 UI / 适配器逻辑；首屏关键路径口径见 audit-bundle 2.0。
+// 顶层 await 保证后续同步初始化拿到的仍是完整目录，不改变任何既有调用路径。
 import {
   createAdapters,
   fetchAssetCatalog,
@@ -24,11 +26,13 @@ import {
   type GameSpecGate,
   type GameSpecNode,
   type LicenseInfo,
+  type OptionValue,
   type SizeTier,
   type ValidateResult,
 } from '../../../packages/engine-adapters/src/index';
 import { createFetchSource } from '../../../packages/engine-adapters/src/source-fetch';
 import { enabledViews } from './view-registry';
+import { applyRelay, relayLinksFrom, relayTo, type RelayPayload } from './relay';
 import {
   CAPABILITY_LABELS,
   DEFAULT_GAME_ID,
@@ -45,6 +49,7 @@ import {
   pickInitialState,
   primaryOptions,
   reconcileCategory,
+  SCENES,
   tabCounts,
   type KindFilter,
   type PersistedWorkbench,
@@ -69,7 +74,7 @@ import './style.css';
 applyDocumentTheme();
 applyDocumentLang();
 
-const catalog = JSON.parse(catalogText) as CatalogFile;
+const catalog = (await import('../../../catalog/catalog.json')).default as unknown as CatalogFile;
 const adapters = createAdapters(catalog);
 const entries = catalog.entries;
 const entryById = new Map(entries.map((e) => [e.id, e] as const));
@@ -148,6 +153,7 @@ const state = {
   capabilities: legacyHashId ? [] : [...initialPure.capabilities],
   query: legacyHashId ? '' : initialPure.query,
   favOnly: legacyHashId ? false : initialPure.favOnly,
+  scene: legacyHashId ? 'all' : (initialPure.scene ?? 'all'),
   categoryByRuntime,
   /** 每个一级标签各自记住的上次选中 */
   selectedByKind: {
@@ -301,7 +307,10 @@ app.innerHTML = /* html */ `
     <aside class="library" aria-label="${t('模板库', 'Template library')}">
       <div class="library-head">
         <span id="library-count" class="library-count" data-testid="library-count" aria-live="polite" aria-atomic="true"></span>
+        <button type="button" id="dice-btn" class="dice-btn" data-testid="dice-btn" hidden title="${t('在当前筛选结果里摇一个应用', 'Shake a random app from the current results')}">⚄ <span>${t('摇一个', 'Shake one')}</span></button>
       </div>
+      <div id="scene-row" class="scene-row" data-testid="scene-row" hidden></div>
+      <div id="curio-shelf" class="curio-shelf" data-testid="curio-shelf" hidden></div>
       <div id="primary-filter" class="primary-filter" role="tablist" aria-label="${t('内容分类', 'Content categories')}" data-testid="primary-filter"></div>
       <div id="category-bar" class="category-bar" data-testid="category-bar"></div>
       <div id="cap-row" class="cap-row" hidden>
@@ -409,6 +418,9 @@ const $ = <T extends Element>(sel: string): T => {
 };
 
 const listEl = $<HTMLDivElement>('#template-list');
+const diceBtn = $<HTMLButtonElement>('#dice-btn');
+const sceneRow = $<HTMLDivElement>('#scene-row');
+const curioShelf = $<HTMLDivElement>('#curio-shelf');
 const categoryBar = $<HTMLDivElement>('#category-bar');
 const primaryFilter = $<HTMLDivElement>('#primary-filter');
 const capRow = $<HTMLDivElement>('#cap-row');
@@ -879,7 +891,10 @@ function renderCategories(): void {
 
 /** 模板角标字形：中文界面用目录自带汉字，英文界面用英文标题首字母，避免英文列表残留汉字；Web 应用使用中性符号字形。 */
 function glyphOf(entry: CatalogEntry): string {
-  if (entry.engine === 'web') return entry.art.kind === 'glyph' ? entry.art.glyph : '✦';
+  if (entry.engine === 'web') {
+    const g = entry.art.kind === 'glyph' ? entry.art.glyph : '✦';
+    return isEn() && /[\u3400-\u9fff]/.test(g) ? '✦' : g;
+  }
   if (entry.art.kind !== 'glyph') return '?';
   if (!isEn()) return entry.art.glyph;
   return Array.from((entry.titleEn || entry.title || '?').trim())[0]?.toUpperCase() ?? '?';
@@ -908,8 +923,45 @@ function scrollActiveChipIntoView(row: HTMLElement): void {
   else if (r.right > c.right) row.scrollLeft += r.right - c.right + 8;
 }
 
+function renderSceneRow(): void {
+  const show = state.kindFilter === 'apps';
+  diceBtn.hidden = !show;
+  sceneRow.hidden = !show;
+  curioShelf.hidden = !show;
+  if (!show) {
+    sceneRow.innerHTML = '';
+    curioShelf.innerHTML = '';
+    return;
+  }
+  const cur = state.scene ?? 'all';
+  sceneRow.innerHTML =
+    `<span class="scene-label">${t('按心情开始', 'Start by mood')}</span>` +
+    `<button type="button" class="scene-chip${cur === 'all' ? ' is-active' : ''}" data-scene="all" aria-pressed="${cur === 'all'}">${t('不限', 'Any')}</button>` +
+    SCENES.map((s) => {
+      const label = isEn() ? s.labelEn : s.label;
+      const on = cur === s.id;
+      return `<button type="button" class="scene-chip${on ? ' is-active' : ''}" data-scene="${escapeHtml(s.id)}" aria-pressed="${on}"><i aria-hidden="true">${escapeHtml(s.icon)}</i>${escapeHtml(label)}</button>`;
+    }).join('');
+  const shelf = entries.filter((e) => e.engine === 'web' && e.flagship === true);
+  curioShelf.innerHTML = `<div class="shelf-head"><b>✦ Curio · ${t('奇趣实验室', 'Curio Lab')}</b><span>${t('12 个镇店招牌，点开就能玩', '12 signature curios — tap to play')}</span></div>
+  <div class="shelf-scroll" role="list">${shelf
+    .map((e) => {
+      const on = e.id === state.selectedId;
+      const line = isEn() ? e.taglineEn || e.tagline : e.tagline;
+      const rawGlyph = e.art?.kind === 'glyph' ? e.art.glyph : '✦';
+      const glyph = isEn() && /[\u3400-\u9fff]/.test(rawGlyph) ? '✦' : rawGlyph;
+      return `<button type="button" role="listitem" class="shelf-card${on ? ' is-active' : ''}" data-shelf-id="${escapeHtml(e.id)}" title="${escapeHtml(line)}">
+    <span class="shelf-glyph" aria-hidden="true">${escapeHtml(glyph)}</span>
+    <span class="shelf-text"><strong>${escapeHtml(locTitle(e))}</strong><small>${escapeHtml(line)}</small></span>
+    <em class="shelf-curio">Curio</em>
+  </button>`;
+    })
+    .join('')}</div>`;
+}
+
 function renderLibrary(): void {
   renderKindTabs();
+  renderSceneRow();
   renderPrimaryFilter();
   renderCategories();
   scrollActiveChipIntoView(primaryFilter);
@@ -920,6 +972,7 @@ function renderLibrary(): void {
   document.body.dataset.kindLabel = kindLabel(state.kindFilter, 'en');
   document.body.dataset.runtimeFilter = state.runtimeFilter;
   document.body.dataset.familyFilter = state.familyFilter;
+  document.body.dataset.scene = state.scene ?? 'all';
   document.body.dataset.categoryId = state.categoryId ?? 'all';
   document.body.dataset.capabilities = state.capabilities.join(',');
   const list = filteredEntries();
@@ -969,12 +1022,18 @@ function renderLibrary(): void {
       const sub = isEn() ? locCategory(e) : `${e.category.label}${e.titleEn ? ` · ${e.titleEn}` : ''}`;
       const pill = e.engine === 'web' ? t('应用', 'App') : e.engine.toUpperCase();
       const kind = entryKind(e);
+      const curioTag =
+        e.engine === 'web' && e.curioType
+          ? `<em class="curio-tag curio-tag--${e.curioType}">${e.curioType === 'whimsy' ? t('奇想', 'Whimsy') : t('巧用', 'Clever')}</em>`
+          : '';
+      const flagTag = e.flagship ? `<em class="curio-tag curio-tag--flag">Curio</em>` : '';
+      const take = e.takeaway ? ` · ${t('带走', 'Takeaway')}：${isEn() ? e.takeawayEn || e.takeaway : e.takeaway}` : '';
       return /* html */ `
 <div class="tpl-row${active ? ' is-active' : ''}" data-row-kind="${kind}">
-  <button type="button" class="tpl-card" data-entry-id="${escapeHtml(e.id)}" data-entry-kind="${kind}" aria-current="${active ? 'true' : 'false'}" title="${escapeHtml(locSummary(e))}">
+  <button type="button" class="tpl-card" data-entry-id="${escapeHtml(e.id)}" data-entry-kind="${kind}" aria-current="${active ? 'true' : 'false'}" title="${escapeHtml(locSummary(e) + take)}">
     ${artOf(e)}
     <span class="tpl-text">
-      <span class="tpl-title">${escapeHtml(locTitle(e))}<em class="engine-pill engine-pill--${e.engine}">${escapeHtml(pill)}</em></span>
+      <span class="tpl-title">${escapeHtml(locTitle(e))}<em class="engine-pill engine-pill--${e.engine}">${escapeHtml(pill)}</em>${curioTag}${flagTag}</span>
       <span class="tpl-sub">${escapeHtml(sub)}</span>
     </span>
   </button>
@@ -1221,9 +1280,10 @@ function stylePackChips(current: string): string {
     .join('');
 }
 
-function optionControl(opt: CatalogEntry['options'][number], current: string | number | boolean): string {
+function optionControl(opt: CatalogEntry['options'][number], current: OptionValue): string {
   const label = locOptionLabel(opt);
   const help = locOptionHelp(opt);
+  const head = `${escapeHtml(label)}${help ? `<small class="opt-help"> ${escapeHtml(help)}</small>` : ''}`;
   if (opt.kind === 'toggle') {
     const on = Boolean(current);
     return /* html */ `<label class="opt-toggle">
@@ -1233,25 +1293,78 @@ function optionControl(opt: CatalogEntry['options'][number], current: string | n
   ${help ? `<small class="opt-help">${escapeHtml(help)}</small>` : ''}
 </label>`;
   }
-  if (opt.kind === 'number') {
+  if (opt.kind === 'number' || opt.kind === 'range') {
     const unit = isEn() ? opt.unitEn || opt.unit || '' : opt.unit || '';
     const min = opt.min ?? undefined;
     const max = opt.max ?? undefined;
     const step = opt.step ?? 1;
+    const numVal = typeof current === 'number' && Number.isFinite(current) ? current : Number(current) || Number(opt.default) || 0;
+    if (opt.kind === 'range') {
+      return /* html */ `<label class="field opt-range">
+  <span class="field-label opt-label">${head} <output data-opt-range-out="${escapeHtml(opt.key)}">${escapeHtml(String(numVal))}${unit ? ` ${escapeHtml(unit)}` : ''}</output></span>
+  <input type="range" data-opt-range="${escapeHtml(opt.key)}" value="${escapeHtml(String(numVal))}"${min !== undefined ? ` min="${min}"` : ''}${max !== undefined ? ` max="${max}"` : ''} step="${step}" aria-label="${escapeHtml(label)}" />
+</label>`;
+    }
     return /* html */ `<div class="opt-number" role="group" aria-label="${escapeHtml(label)}">
   <span class="opt-label">${escapeHtml(label)}${help ? `<small class="opt-help"> ${escapeHtml(help)}</small>` : ''}</span>
   <span class="opt-number-row">
-    <input type="number" data-opt-number="${escapeHtml(opt.key)}" value="${escapeHtml(String(current))}"${min !== undefined ? ` min="${min}"` : ''}${max !== undefined ? ` max="${max}"` : ''} step="${step}" inputmode="decimal" autocomplete="off" aria-label="${escapeHtml(label)}" />
+    <input type="number" data-opt-number="${escapeHtml(opt.key)}" value="${escapeHtml(String(numVal))}"${min !== undefined ? ` min="${min}"` : ''}${max !== undefined ? ` max="${max}"` : ''} step="${step}" inputmode="decimal" autocomplete="off" aria-label="${escapeHtml(label)}" />
     ${unit ? `<span class="opt-unit">${escapeHtml(unit)}</span>` : ''}
   </span>
 </div>`;
   }
-  if (opt.kind === 'text') {
-    const maxLen = opt.maxLength ?? 120;
+  if (opt.kind === 'text' || opt.kind === 'url') {
+    const maxLen = opt.maxLength ?? (opt.kind === 'url' ? 300 : 120);
+    const inputType = opt.kind === 'url' ? 'url' : 'text';
     return /* html */ `<label class="field opt-text">
-  <span class="field-label opt-label">${escapeHtml(label)}${help ? `<small class="opt-help"> ${escapeHtml(help)}</small>` : ''}</span>
-  <input type="text" data-opt-text="${escapeHtml(opt.key)}" maxlength="${maxLen}" autocomplete="off" spellcheck="false" value="${escapeHtml(String(current ?? ''))}" />
+  <span class="field-label opt-label">${head}</span>
+  <input type="${inputType}" data-opt-text="${escapeHtml(opt.key)}" maxlength="${maxLen}" autocomplete="off" spellcheck="false" value="${escapeHtml(String(current ?? ''))}"${opt.kind === 'url' ? ' placeholder="https://"' : ''} />
 </label>`;
+  }
+  if (opt.kind === 'textarea') {
+    const maxLen = opt.maxLength ?? 600;
+    return /* html */ `<label class="field opt-text">
+  <span class="field-label opt-label">${head}</span>
+  <textarea data-opt-area="${escapeHtml(opt.key)}" rows="3" maxlength="${maxLen}">${escapeHtml(String(current ?? ''))}</textarea>
+</label>`;
+  }
+  if (opt.kind === 'list') {
+    const arr = Array.isArray(current) ? current : [];
+    return /* html */ `<label class="field opt-text">
+  <span class="field-label opt-label">${head}<small class="opt-help"> ${t('每行一条', 'One per line')}</small></span>
+  <textarea data-opt-list="${escapeHtml(opt.key)}" rows="3" spellcheck="false">${escapeHtml(arr.join('\n'))}</textarea>
+</label>`;
+  }
+  if (opt.kind === 'color') {
+    const hex = /^#[0-9a-f]{6}$/i.test(String(current)) ? String(current) : String(opt.default);
+    return /* html */ `<label class="field opt-text opt-color">
+  <span class="field-label opt-label">${head}</span>
+  <span class="opt-color-row"><input type="color" data-opt-color="${escapeHtml(opt.key)}" value="${escapeHtml(hex)}" aria-label="${escapeHtml(label)}" /><code>${escapeHtml(hex)}</code></span>
+</label>`;
+  }
+  if (opt.kind === 'date' || opt.kind === 'time') {
+    const attr = opt.kind === 'date' ? 'data-opt-date' : 'data-opt-time';
+    return /* html */ `<label class="field opt-text">
+  <span class="field-label opt-label">${head}</span>
+  <input type="${opt.kind}" ${attr}="${escapeHtml(opt.key)}" value="${escapeHtml(String(current ?? ''))}" aria-label="${escapeHtml(label)}" />
+</label>`;
+  }
+  if (opt.kind === 'select-multi') {
+    const arr = Array.isArray(current) ? current.map(String) : [];
+    const choices = opt.choices ?? [];
+    return /* html */ `<div class="opt-choice" role="group" aria-label="${escapeHtml(label)}">
+  <span class="opt-label">${head}</span>
+  <div class="seg seg-wrap">
+    ${choices
+      .map((c) => {
+        const cLabel = locChoiceLabel(c);
+        const cNote = locChoiceNote(c);
+        const on = arr.includes(String(c.value));
+        return `<button type="button" class="seg-btn${on ? ' is-active' : ''}" data-opt-multi="${escapeHtml(opt.key)}" data-opt-value="${escapeHtml(String(c.value))}" aria-pressed="${on}" title="${escapeHtml(cNote || cLabel)}">${escapeHtml(cLabel)}</button>`;
+      })
+      .join('')}
+  </div>
+</div>`;
   }
   const choices = opt.choices ?? [];
   return /* html */ `<div class="opt-choice" role="group" aria-label="${escapeHtml(label)}">
@@ -1324,6 +1437,7 @@ function renderInspector(): void {
   const is3d = entry.engine === '3d';
   const isWeb = entry.engine === 'web';
   const is2d = entry.engine === '2d';
+  const relayLinks = isWeb ? relayLinksFrom(entry.slug) : [];
   const limits = fieldLimits(entry);
   const lic = adapter.getLicenseInfo(entry);
   const taglineLabel = is2d ? t('标语', 'Tagline') : t('副标题', 'Subtitle');
@@ -1393,8 +1507,25 @@ function renderInspector(): void {
 
   <section class="insp-block">
     <h3>${isWeb ? t('应用选项', 'App options') : t('玩法选项', 'Gameplay options')} <small>${t(`${entry.options.length} 项`, `${entry.options.length} options`)}</small></h3>
-    <div class="options">${entry.options.map((opt) => optionControl(opt, cfg.options[opt.key] ?? opt.default)).join('')}</div>
+    <div class="options">${entry.options.map((opt) => optionControl(opt, cfg.options[opt.key] ?? (isEn() && opt.defaultEn !== undefined ? opt.defaultEn : opt.default))).join('')}</div>
   </section>
+
+  ${
+    relayLinks.length
+      ? `<section class="insp-block" id="relay-block">
+    <h3>${t('应用接力', 'App Relay')} <small>${t('把这份设置递给下一个应用', 'Hand this setting to the next app')}</small></h3>
+    <div class="export-btns relay-btns">
+      ${relayLinks
+        .map(
+          (l) =>
+            `<button type="button" class="export-btn relay-btn" data-relay-to="${escapeHtml(l.to)}" title="${escapeHtml(isEn() ? l.hintEn : l.hintZh)}">${escapeHtml(isEn() ? l.labelEn : l.labelZh)}<small>${escapeHtml(isEn() ? l.hintEn : l.hintZh)}</small></button>`,
+        )
+        .join('')}
+    </div>
+    <p class="export-note">${t('纯本地：配置编码为 4 KB 以内的 App Relay 载荷，写入同源 sfweb:relay 临时槽并自动校验，不上传。', 'Local only: the config is encoded as an App Relay payload under 4 KB, stored in the same-origin sfweb:relay slot and validated — nothing is uploaded.')}</p>
+  </section>`
+      : ''
+  }
 
   <section class="insp-block">
     <h3>导出</h3>
@@ -1569,6 +1700,32 @@ inspector.addEventListener('input', (ev) => {
       } else if (target instanceof HTMLInputElement && target.dataset.optText) {
         cfg.options[target.dataset.optText] = target.value;
         onConfigChanged(300);
+      } else if (target instanceof HTMLInputElement && target.dataset.optRange) {
+        const n = Number(target.value);
+        if (Number.isFinite(n)) {
+          cfg.options[target.dataset.optRange] = n;
+          const out = inspector.querySelector<HTMLOutputElement>(`[data-opt-range-out="${CSS.escape(target.dataset.optRange)}"]`);
+          if (out) {
+            const opt = entry.options.find((o) => o.key === target.dataset.optRange);
+            const unit = isEn() ? opt?.unitEn || opt?.unit || '' : opt?.unit || '';
+            out.textContent = `${n}${unit ? ` ${unit}` : ''}`;
+          }
+          onConfigChanged(220);
+        }
+      } else if (target instanceof HTMLInputElement && (target.dataset.optColor || target.dataset.optDate || target.dataset.optTime)) {
+        const key = target.dataset.optColor || target.dataset.optDate || target.dataset.optTime!;
+        cfg.options[key] = target.value;
+        if (target.dataset.optColor) {
+          const code = target.parentElement?.querySelector('code');
+          if (code) code.textContent = target.value;
+        }
+        onConfigChanged(300);
+      } else if (target instanceof HTMLTextAreaElement && target.dataset.optArea) {
+        cfg.options[target.dataset.optArea] = target.value;
+        onConfigChanged(320);
+      } else if (target instanceof HTMLTextAreaElement && target.dataset.optList) {
+        cfg.options[target.dataset.optList] = target.value.split(/\r?\n/).map((s) => s.trim()).filter(Boolean);
+        onConfigChanged(320);
       }
   }
 });
@@ -1605,12 +1762,60 @@ inspector.addEventListener('click', (ev) => {
     onConfigChanged(180);
     return;
   }
+  const multiBtn = target.closest<HTMLButtonElement>('[data-opt-multi]');
+  if (multiBtn) {
+    const key = multiBtn.dataset.optMulti!;
+    const value = multiBtn.dataset.optValue ?? '';
+    const opt = entry.options.find((o) => o.key === key);
+    const cur = Array.isArray(cfg.options[key]) ? [...(cfg.options[key] as string[])] : [];
+    const next = cur.includes(value) ? cur.filter((v) => v !== value) : [...cur, value];
+    cfg.options[key] = next;
+    for (const b of inspector.querySelectorAll<HTMLButtonElement>(`[data-opt-multi="${CSS.escape(key)}"]`)) {
+      const on = next.includes(b.dataset.optValue ?? '');
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', String(on));
+    }
+    // 至少保留一项，避免 select-multi 全空导致渲染端无法取默认
+    if (next.length === 0 && opt) {
+      const def = Array.isArray(opt.default) ? opt.default.map(String) : [];
+      cfg.options[key] = def;
+      for (const b of inspector.querySelectorAll<HTMLButtonElement>(`[data-opt-multi="${CSS.escape(key)}"]`)) {
+        const on = def.includes(b.dataset.optValue ?? '');
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', String(on));
+      }
+      toast(t('至少保留一项', 'Keep at least one option'), 'error');
+    }
+    onConfigChanged(260);
+    return;
+  }
   const optBtn = target.closest<HTMLButtonElement>('[data-opt-key]');
   if (optBtn) {
     const key = optBtn.dataset.optKey!;
     cfg.options[key] = numOrString(entry, key, optBtn.dataset.optValue ?? '');
     for (const b of inspector.querySelectorAll<HTMLButtonElement>(`[data-opt-key="${CSS.escape(key)}"]`)) b.classList.toggle('is-active', b === optBtn);
     onConfigChanged(260);
+    return;
+  }
+  const relayBtn = target.closest<HTMLButtonElement>('[data-relay-to]');
+  if (relayBtn && entry.engine === 'web') {
+    const toSlug = relayBtn.dataset.relayTo ?? '';
+    const targetId = `web:${toSlug}`;
+    const targetEntry = entryById.get(targetId);
+    if (!targetEntry || targetEntry.engine !== 'web') {
+      toast(t('接力目标不存在', 'Relay target not found'), 'error');
+      return;
+    }
+    const targetAdapter = adapters[targetEntry.engine];
+    const previewCfg = targetAdapter.getDefaultConfig(targetEntry);
+    previewCfg.lang = isEn() ? 'en' : 'zh';
+    const outcome = relayTo(entry.slug, toSlug, cfg, targetEntry, previewCfg, { en: isEn() });
+    if (!outcome.ok || !outcome.payload) {
+      toast(t('这次接力没有可用的设置', 'Nothing to relay from this configuration'), 'error');
+      return;
+    }
+    selectEntry(targetId, { relay: outcome.payload });
+    toast(t(`已接力到「${locTitle(targetEntry)}」：${outcome.written.join('、')}`, `Relayed to “${locTitle(targetEntry)}”: ${outcome.written.join(', ')}`));
     return;
   }
   const exportBtn = target.closest<HTMLButtonElement>('[data-export]');
@@ -2159,6 +2364,7 @@ function setKind(kind: KindFilter): void {
   if (kind === 'games') {
     state.familyFilter = 'all';
     state.capabilities = [];
+    state.scene = 'all';
     state.runtimeFilter = 'all';
     state.categoryId = reconcileCategory(entries, 'all', state.categoryByRuntime.all);
     state.categoryByRuntime.all = state.categoryId;
@@ -2167,6 +2373,7 @@ function setKind(kind: KindFilter): void {
     state.categoryId = null;
     state.familyFilter = 'all';
     state.capabilities = [];
+    state.scene = 'all';
   }
   syncFavToggle();
   const remembered = state.selectedByKind[kind];
@@ -2186,6 +2393,7 @@ function goToEntry(id: string, opts: { silent?: boolean; reason?: string } = {})
     if (kind === 'games') {
       state.familyFilter = 'all';
       state.capabilities = [];
+      state.scene = 'all';
       state.runtimeFilter = 'all';
       state.categoryId = reconcileCategory(entries, 'all', state.categoryByRuntime.all);
       state.categoryByRuntime.all = state.categoryId;
@@ -2194,6 +2402,7 @@ function goToEntry(id: string, opts: { silent?: boolean; reason?: string } = {})
       state.categoryId = null;
       state.familyFilter = 'all';
       state.capabilities = [];
+      state.scene = 'all';
     }
     state.query = '';
     searchInput.value = '';
@@ -2210,6 +2419,7 @@ function goToEntry(id: string, opts: { silent?: boolean; reason?: string } = {})
   }
   if (!visible() && kind === 'apps') {
     if (state.familyFilter !== 'all' && entryFamily(entry) !== state.familyFilter) state.familyFilter = 'all';
+    if (state.scene && state.scene !== 'all') state.scene = 'all';
     const caps = new Set(entry.capabilities ?? []);
     if (state.capabilities.length && !state.capabilities.every((c) => caps.has(c))) state.capabilities = [];
   }
@@ -2225,7 +2435,7 @@ function goToEntry(id: string, opts: { silent?: boolean; reason?: string } = {})
   selectEntry(id, { silent: opts.silent });
 }
 
-function selectEntry(id: string, opts: { silent?: boolean } = {}): void {
+function selectEntry(id: string, opts: { silent?: boolean; relay?: RelayPayload } = {}): void {
   const entry = entryById.get(id);
   if (!entry) return;
   const adapter = adapters[entry.engine];
@@ -2245,8 +2455,16 @@ function selectEntry(id: string, opts: { silent?: boolean } = {}): void {
       state.config.name = entry.titleEn || entry.title;
       state.config.tagline = entry.taglineEn || entry.tagline;
       state.config.description = entry.summaryEn || state.config.description;
+      // 英文默认内容（文本 / 列表选项）：仅替换仍等于中文默认值且仍使用中文默认的实例值
+      for (const opt of entry.options ?? []) {
+        if (opt.defaultEn !== undefined && JSON.stringify(state.config.options[opt.key]) === JSON.stringify(opt.default)) {
+          state.config.options[opt.key] = JSON.parse(JSON.stringify(opt.defaultEn)) as typeof opt.default;
+        }
+      }
     }
   }
+  // 应用接力（App Relay）：只接受已校验的载荷；不适用时静默保留目标默认配置
+  if (opts.relay && entry.engine === 'web' && state.config) applyRelay(entry, state.config, opts.relay, isEn());
   if (entry.engine === '2d') document.body.dataset.activeAssetMode = state.config.assetMode ?? 'standard';
   else delete document.body.dataset.activeAssetMode;
   state.pipeline = null;
@@ -2884,7 +3102,41 @@ app.addEventListener('click', (ev) => {
     setKind(kindTab.dataset.kind === 'apps' ? 'apps' : 'games');
     return;
   }
-  // ---- 左侧第一级：游戏（全部 / 2D / 3D 旗舰）或应用（全部 + 7 类） ----
+  // ---- 场景入口（奇趣应用）：按心情开始 ----
+  const sceneChip = target.closest<HTMLButtonElement>('.scene-chip[data-scene]');
+  if (sceneChip) {
+    const next = sceneChip.dataset.scene || 'all';
+    if (next !== (state.scene ?? 'all')) {
+      state.scene = next;
+      afterFilterChange();
+    }
+    return;
+  }
+  // ---- 摇一个：在当前可见应用里随机抽一个未选中的 ----
+  if (target.closest('#dice-btn')) {
+    const pool = filteredEntries();
+    if (pool.length === 0) {
+      toast(t('当前筛选没有应用，先松开筛选再摇。', 'No apps match the current filters — loosen them first.'), 'error');
+      return;
+    }
+    const candidates = pool.length > 1 ? pool.filter((e) => e.id !== state.selectedId) : pool;
+    const arr = typeof crypto !== 'undefined' && crypto.getRandomValues ? crypto.getRandomValues(new Uint32Array(1)) : null;
+    const idx = arr ? arr[0]! % candidates.length : Math.floor(Math.random() * candidates.length);
+    const pick = candidates[idx]!;
+    diceBtn.classList.remove('is-rolling');
+    void diceBtn.offsetWidth;
+    diceBtn.classList.add('is-rolling');
+    goToEntry(pick.id);
+    toast(t(`摇到了「${locTitle(pick)}」`, `Shook out “${locTitle(pick)}”`));
+    return;
+  }
+  // ---- 奇趣实验室货架：点卡片直接打开 ----
+  const shelfCard = target.closest<HTMLButtonElement>('[data-shelf-id]');
+  if (shelfCard) {
+    goToEntry(shelfCard.dataset.shelfId!);
+    return;
+  }
+  // ---- 左侧第一级：游戏（全部 / 2D / 3D 旗舰）或应用（全部 + 10 类） ----
   const primaryBtn = target.closest<HTMLButtonElement>('[data-runtime], [data-family]');
   if (primaryBtn) {
     const rt = primaryBtn.dataset.runtime;
@@ -2957,6 +3209,7 @@ app.addEventListener('click', (ev) => {
     state.categoryByRuntime[state.runtimeFilter] = null;
     state.familyFilter = 'all';
     state.capabilities = [];
+    state.scene = 'all';
     const list = filterEntries(entries, state, { favorites: state.favorites });
     const first = list[0];
     if (first) {
@@ -2970,6 +3223,7 @@ app.addEventListener('click', (ev) => {
   if (target.closest('[data-reset-apps]')) {
     state.familyFilter = 'all';
     state.capabilities = [];
+    state.scene = 'all';
     state.query = '';
     searchInput.value = '';
     afterFilterChange();
@@ -2983,6 +3237,7 @@ app.addEventListener('click', (ev) => {
     } else {
       state.familyFilter = 'all';
       state.capabilities = [];
+      state.scene = 'all';
     }
     state.query = '';
     if (state.favOnly) {

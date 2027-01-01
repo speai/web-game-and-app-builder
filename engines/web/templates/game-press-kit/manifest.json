@@ -1,0 +1,107 @@
+{
+  "slug": "game-press-kit",
+  "title": "游戏 Press Kit",
+  "titleEn": "Game Press Kit",
+  "tagline": "把一款游戏装进一页可发给媒体的资料包",
+  "taglineEn": "Fit a whole game into a one-page press kit",
+  "summary": "填游戏名、类型、平台与三段卖点，生成一页版式整洁的 Press Kit；可导出 PNG 与打印 PDF，附标准新闻资料结构。",
+  "summaryEn": "Fill in title, genre, platforms and three selling points to generate a clean one-page press kit with standard fact-sheet structure. Export PNG or print PDF.",
+  "appFamily": "marketing",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage",
+    "print"
+  ],
+  "tags": [
+    "press kit",
+    "媒体包",
+    "营销",
+    "game",
+    "marketing",
+    "one-pager"
+  ],
+  "glyph": "▣",
+  "tone": [
+    "#6366f1",
+    "#22d3ee"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "A",
+  "flagship": false,
+  "season": 4,
+  "takeaway": "一页游戏 Press Kit PNG / PDF",
+  "takeawayEn": "A one-page game press kit PNG/PDF",
+  "options": [
+    {
+      "key": "title",
+      "kind": "text",
+      "label": "游戏名",
+      "labelEn": "Game title",
+      "default": "纸月亮快递",
+      "maxLength": 30,
+      "defaultEn": "Paper Moon Express"
+    },
+    {
+      "key": "genre",
+      "kind": "text",
+      "label": "类型",
+      "labelEn": "Genre",
+      "default": "治愈系纸艺平台跳跃",
+      "maxLength": 40,
+      "defaultEn": "Cozy paper-craft platformer"
+    },
+    {
+      "key": "platforms",
+      "kind": "select-multi",
+      "label": "平台",
+      "labelEn": "Platforms",
+      "default": [
+        "web",
+        "pc"
+      ],
+      "choices": [
+        {
+          "value": "web",
+          "label": "Web",
+          "labelEn": "Web"
+        },
+        {
+          "value": "pc",
+          "label": "PC",
+          "labelEn": "PC"
+        },
+        {
+          "value": "mobile",
+          "label": "手机",
+          "labelEn": "Mobile"
+        }
+      ]
+    },
+    {
+      "key": "hook",
+      "kind": "textarea",
+      "label": "一句话卖点",
+      "labelEn": "One-line hook",
+      "default": "把一封迟到了十年的信，送到月亮背面。",
+      "maxLength": 120,
+      "defaultEn": "Deliver a letter ten years late to the far side of the Moon."
+    },
+    {
+      "key": "site",
+      "kind": "url",
+      "label": "官网",
+      "labelEn": "Website",
+      "default": "https://example.com/paper-moon",
+      "maxLength": 120
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "string-art",
+  "title": "弦丝画工作室",
+  "titleEn": "String Art Studio",
+  "tagline": "钉一圈钉子，用一根线绕出一幅几何画",
+  "taglineEn": "Ring a frame with pins and weave geometry from one thread",
+  "summary": "选钉子数量、绕线层数、种子与配色，生成一幅程序化弦丝画；可再点一次换一版，并导出 PNG。",
+  "summaryEn": "Pick pin count, thread layers, seed and colors to generate a procedural string-art piece, re-roll for a new version and export PNG.",
+  "appFamily": "creative",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage"
+  ],
+  "tags": [
+    "弦丝画",
+    "几何",
+    "生成",
+    "string art",
+    "geometry",
+    "generative"
+  ],
+  "glyph": "✳",
+  "tone": [
+    "#fdba74",
+    "#7dd3fc"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 3,
+  "takeaway": "一张弦丝画 PNG",
+  "takeawayEn": "A string-art PNG",
+  "options": [
+    {
+      "key": "pins",
+      "kind": "range",
+      "label": "钉子数量",
+      "labelEn": "Pins",
+      "default": 48,
+      "min": 24,
+      "max": 96,
+      "step": 4
+    },
+    {
+      "key": "layers",
+      "kind": "range",
+      "label": "绕线层数",
+      "labelEn": "Thread layers",
+      "default": 6,
+      "min": 2,
+      "max": 12,
+      "step": 1
+    },
+    {
+      "key": "seed",
+      "kind": "text",
+      "label": "随机种子",
+      "labelEn": "Seed",
+      "default": "woven",
+      "maxLength": 20
+    }
+  ]
+}

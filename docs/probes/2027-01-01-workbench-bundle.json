@@ -1,70 +1,855 @@
 {
   "date": "2027-01-01",
+  "version": "2.0",
   "dist": "apps/workbench/dist",
-  "generatedAt": "2027-01-01T13:03:05.890Z",
+  "generatedAt": "2027-01-01T16:09:46.749Z",
   "budgets": {
-    "entryJsGzipBytes": 327680,
-    "lazyJsGzipBytes": 65536,
+    "entryJsGzipBytes": 307200,
+    "entryJsGzipHardBytes": 327680,
+    "firstScreenCriticalGzipBytes": 348160,
+    "appLazyGzipBytes": 35840,
+    "flagshipLazyGzipBytes": 51200,
     "cssGzipBytes": 20480,
-    "totalJsGzipBytes": 393216
+    "totalJsGzipInfoBytes": 393216
   },
   "entry": {
-    "file": "assets/index-CL_u6xy4.js",
-    "rawBytes": 1093396,
-    "gzipBytes": 293683
+    "file": "assets/index-CEXeAIhh.js",
+    "rawBytes": 561432,
+    "gzipBytes": 187050
   },
-  "lazy": [
+  "catalogChunk": {
+    "file": "assets/catalog-Bdr3hmm2.js",
+    "rawBytes": 442784,
+    "gzipBytes": 121203
+  },
+  "preloadChunks": [
     {
-      "file": "assets/render-DZYrcKvE.js",
-      "rawBytes": 223448,
-      "gzipBytes": 64033
+      "file": "assets/preload-helper-PPVm8Dsz.js",
+      "rawBytes": 1232,
+      "gzipBytes": 714
     }
   ],
   "css": [
     {
-      "file": "assets/index-DYiYQGQH.css",
-      "rawBytes": 54270,
-      "gzipBytes": 10670
+      "file": "assets/index-htWEYAwc.css",
+      "rawBytes": 59286,
+      "gzipBytes": 11725
     }
   ],
   "linkedCss": [
     {
-      "file": "assets/index-DYiYQGQH.css",
-      "rawBytes": 54270,
-      "gzipBytes": 10670
+      "file": "assets/index-htWEYAwc.css",
+      "rawBytes": 59286,
+      "gzipBytes": 11725
     }
   ],
-  "totalJsGzipBytes": 357716,
+  "firstScreen": {
+    "files": [
+      {
+        "file": "assets/index-CEXeAIhh.js",
+        "gzipBytes": 187050
+      },
+      {
+        "file": "assets/catalog-Bdr3hmm2.js",
+        "gzipBytes": 121203
+      },
+      {
+        "file": "assets/preload-helper-PPVm8Dsz.js",
+        "gzipBytes": 714
+      },
+      {
+        "file": "assets/index-htWEYAwc.css",
+        "gzipBytes": 11725
+      }
+    ],
+    "gzipBytes": 320692
+  },
+  "appChunks": [
+    {
+      "slug": "ant-trails",
+      "file": "assets/ant-trails-BTbiqDRS.js",
+      "gzipBytes": 4584,
+      "flagship": true
+    },
+    {
+      "slug": "awkward-museum",
+      "file": "assets/awkward-museum-DR0_c_Du.js",
+      "gzipBytes": 2834,
+      "flagship": false
+    },
+    {
+      "slug": "beat-blocks",
+      "file": "assets/beat-blocks-m5NjzuqV.js",
+      "gzipBytes": 3924,
+      "flagship": false
+    },
+    {
+      "slug": "biased-dice",
+      "file": "assets/biased-dice-CRua1j1G.js",
+      "gzipBytes": 2597,
+      "flagship": false
+    },
+    {
+      "slug": "breath-conductor",
+      "file": "assets/breath-conductor-fHiRPi9F.js",
+      "gzipBytes": 3096,
+      "flagship": false
+    },
+    {
+      "slug": "cellular-loom",
+      "file": "assets/cellular-loom-BV9q6sNN.js",
+      "gzipBytes": 3183,
+      "flagship": false
+    },
+    {
+      "slug": "chord-compass",
+      "file": "assets/chord-compass-CoXWuFSd.js",
+      "gzipBytes": 2572,
+      "flagship": false
+    },
+    {
+      "slug": "color-palette",
+      "file": "assets/color-palette-B_-zzhMo.js",
+      "gzipBytes": 6410,
+      "flagship": false
+    },
+    {
+      "slug": "cosmic-lost-found",
+      "file": "assets/cosmic-lost-found-DFnKtlGj.js",
+      "gzipBytes": 3447,
+      "flagship": false
+    },
+    {
+      "slug": "countdown",
+      "file": "assets/countdown-BhZWxJIZ.js",
+      "gzipBytes": 5613,
+      "flagship": false
+    },
+    {
+      "slug": "cover-studio",
+      "file": "assets/cover-studio-B1-teLgO.js",
+      "gzipBytes": 6142,
+      "flagship": false
+    },
+    {
+      "slug": "cymatics-sand",
+      "file": "assets/cymatics-sand-CFF-sP0R.js",
+      "gzipBytes": 3201,
+      "flagship": true
+    },
+    {
+      "slug": "dice-tower",
+      "file": "assets/dice-tower-Dn0Msed9.js",
+      "gzipBytes": 2316,
+      "flagship": false
+    },
+    {
+      "slug": "dream-luggage",
+      "file": "assets/dream-luggage-DOl6O2Bb.js",
+      "gzipBytes": 3933,
+      "flagship": true
+    },
+    {
+      "slug": "echo-cave",
+      "file": "assets/echo-cave-CLN4TmRW.js",
+      "gzipBytes": 4263,
+      "flagship": true
+    },
+    {
+      "slug": "event-landing",
+      "file": "assets/event-landing-CYQ1aMPR.js",
+      "gzipBytes": 6973,
+      "flagship": false
+    },
+    {
+      "slug": "flashcards",
+      "file": "assets/flashcards-DFyMt7nl.js",
+      "gzipBytes": 8517,
+      "flagship": false
+    },
+    {
+      "slug": "function-garden",
+      "file": "assets/function-garden-BsfhxDib.js",
+      "gzipBytes": 2601,
+      "flagship": false
+    },
+    {
+      "slug": "game-press-kit",
+      "file": "assets/game-press-kit-D-4v0AcI.js",
+      "gzipBytes": 3562,
+      "flagship": false
+    },
+    {
+      "slug": "gravity-paint",
+      "file": "assets/gravity-paint-CRWHCxuQ.js",
+      "gzipBytes": 3313,
+      "flagship": false
+    },
+    {
+      "slug": "hanzi-autopsy",
+      "file": "assets/hanzi-autopsy-Dafi2koB.js",
+      "gzipBytes": 5523,
+      "flagship": true
+    },
+    {
+      "slug": "human-manual",
+      "file": "assets/human-manual-Cz1Npbq4.js",
+      "gzipBytes": 3118,
+      "flagship": false
+    },
+    {
+      "slug": "ink-observatory",
+      "file": "assets/ink-observatory-DJKICufp.js",
+      "gzipBytes": 3425,
+      "flagship": true
+    },
+    {
+      "slug": "invitation",
+      "file": "assets/invitation-F0I4-uur.js",
+      "gzipBytes": 6523,
+      "flagship": false
+    },
+    {
+      "slug": "kaleido",
+      "file": "assets/kaleido-D8KaljL-.js",
+      "gzipBytes": 2825,
+      "flagship": false
+    },
+    {
+      "slug": "life-nutrition",
+      "file": "assets/life-nutrition-e3rGHFnc.js",
+      "gzipBytes": 3958,
+      "flagship": false
+    },
+    {
+      "slug": "marble-records",
+      "file": "assets/marble-records-CZZfbrbr.js",
+      "gzipBytes": 3870,
+      "flagship": true
+    },
+    {
+      "slug": "measure-zoo",
+      "file": "assets/measure-zoo-CCViu8cC.js",
+      "gzipBytes": 2738,
+      "flagship": false
+    },
+    {
+      "slug": "meeting-zoo",
+      "file": "assets/meeting-zoo-B-cejcQa.js",
+      "gzipBytes": 2734,
+      "flagship": false
+    },
+    {
+      "slug": "memory-palace",
+      "file": "assets/memory-palace-CP-7J_Pz.js",
+      "gzipBytes": 2551,
+      "flagship": false
+    },
+    {
+      "slug": "monster-tailor",
+      "file": "assets/monster-tailor-y22buSoK.js",
+      "gzipBytes": 3710,
+      "flagship": true
+    },
+    {
+      "slug": "mood-weather",
+      "file": "assets/mood-weather-DT4ntI47.js",
+      "gzipBytes": 2831,
+      "flagship": false
+    },
+    {
+      "slug": "name-loom",
+      "file": "assets/name-loom-Cy_MZE9A.js",
+      "gzipBytes": 3101,
+      "flagship": false
+    },
+    {
+      "slug": "neologism-forge",
+      "file": "assets/neologism-forge-CotxApDh.js",
+      "gzipBytes": 3261,
+      "flagship": false
+    },
+    {
+      "slug": "nonsense-bureau",
+      "file": "assets/nonsense-bureau-BmdGVHGM.js",
+      "gzipBytes": 2977,
+      "flagship": false
+    },
+    {
+      "slug": "paper-theater",
+      "file": "assets/paper-theater-B3iofzCz.js",
+      "gzipBytes": 3419,
+      "flagship": true
+    },
+    {
+      "slug": "party-badge",
+      "file": "assets/party-badge-D7JH2GaV.js",
+      "gzipBytes": 4035,
+      "flagship": false
+    },
+    {
+      "slug": "pixel-atelier",
+      "file": "assets/pixel-atelier-I46sq5rG.js",
+      "gzipBytes": 3060,
+      "flagship": false
+    },
+    {
+      "slug": "pocket-galaxy",
+      "file": "assets/pocket-galaxy-Batu_0Sw.js",
+      "gzipBytes": 2929,
+      "flagship": false
+    },
+    {
+      "slug": "poem-vending",
+      "file": "assets/poem-vending-CYWhTcUt.js",
+      "gzipBytes": 4051,
+      "flagship": false
+    },
+    {
+      "slug": "pomodoro",
+      "file": "assets/pomodoro-wLZklCwZ.js",
+      "gzipBytes": 5300,
+      "flagship": false
+    },
+    {
+      "slug": "portfolio",
+      "file": "assets/portfolio-D19x8OE8.js",
+      "gzipBytes": 7634,
+      "flagship": false
+    },
+    {
+      "slug": "quiz",
+      "file": "assets/quiz-B1PIk3lh.js",
+      "gzipBytes": 7026,
+      "flagship": false
+    },
+    {
+      "slug": "reverse-day",
+      "file": "assets/reverse-day-DWfNUBPh.js",
+      "gzipBytes": 2637,
+      "flagship": false
+    },
+    {
+      "slug": "rubber-band",
+      "file": "assets/rubber-band-BhrstoRD.js",
+      "gzipBytes": 3155,
+      "flagship": false
+    },
+    {
+      "slug": "secret-base",
+      "file": "assets/secret-base-CFA98oQV.js",
+      "gzipBytes": 4043,
+      "flagship": false
+    },
+    {
+      "slug": "sentence-herbarium",
+      "file": "assets/sentence-herbarium-CCUhboSb.js",
+      "gzipBytes": 3034,
+      "flagship": false
+    },
+    {
+      "slug": "sound-garden",
+      "file": "assets/sound-garden-BtB4p4Xg.js",
+      "gzipBytes": 3530,
+      "flagship": true
+    },
+    {
+      "slug": "split-bill",
+      "file": "assets/split-bill-BX7PD53q.js",
+      "gzipBytes": 5807,
+      "flagship": false
+    },
+    {
+      "slug": "string-art",
+      "file": "assets/string-art-Cwy2yLEu.js",
+      "gzipBytes": 2315,
+      "flagship": false
+    },
+    {
+      "slug": "subscription-monsters",
+      "file": "assets/subscription-monsters-C49JU6Me.js",
+      "gzipBytes": 3641,
+      "flagship": false
+    },
+    {
+      "slug": "sundial",
+      "file": "assets/sundial-BAdj-O7K.js",
+      "gzipBytes": 3851,
+      "flagship": false
+    },
+    {
+      "slug": "today-cinema",
+      "file": "assets/today-cinema-DafOLvn1.js",
+      "gzipBytes": 5253,
+      "flagship": false
+    },
+    {
+      "slug": "type-walk",
+      "file": "assets/type-walk-BcpDk3PE.js",
+      "gzipBytes": 3052,
+      "flagship": true
+    },
+    {
+      "slug": "unit-converter",
+      "file": "assets/unit-converter-BjAolmTm.js",
+      "gzipBytes": 6566,
+      "flagship": false
+    },
+    {
+      "slug": "weathering-type",
+      "file": "assets/weathering-type-C9FZ-uZU.js",
+      "gzipBytes": 2885,
+      "flagship": false
+    },
+    {
+      "slug": "weekday8",
+      "file": "assets/weekday8-CqXTrC4f.js",
+      "gzipBytes": 2893,
+      "flagship": false
+    },
+    {
+      "slug": "white-noise",
+      "file": "assets/white-noise-D67JkrF9.js",
+      "gzipBytes": 6830,
+      "flagship": false
+    },
+    {
+      "slug": "wish-freezer",
+      "file": "assets/wish-freezer-BkNwJaI7.js",
+      "gzipBytes": 2712,
+      "flagship": false
+    },
+    {
+      "slug": "word-aquarium",
+      "file": "assets/word-aquarium-CsmUQeeV.js",
+      "gzipBytes": 3200,
+      "flagship": true
+    }
+  ],
+  "sharedChunks": [
+    {
+      "file": "assets/curio-BM6OxoO6.js",
+      "gzipBytes": 6547
+    },
+    {
+      "file": "assets/render-C7L9IcXK.js",
+      "gzipBytes": 3914
+    }
+  ],
+  "lazyCount": 62,
+  "totalJsGzipBytes": 558512,
+  "totalJsGzipOldBudget": 393216,
+  "totalJsWithinOldBudget": false,
   "checks": [
     {
-      "id": "entry-js-gzip",
+      "id": "entry-js-gzip<=300",
       "ok": true,
-      "actual": 293683,
+      "actual": 187050,
+      "budget": 307200
+    },
+    {
+      "id": "entry-js-gzip<=320-hard",
+      "ok": true,
+      "actual": 187050,
       "budget": 327680
     },
     {
-      "id": "lazy-js-gzip:assets/render-DZYrcKvE.js",
+      "id": "first-screen-critical-js-css",
       "ok": true,
-      "actual": 64033,
-      "budget": 65536
+      "actual": 320692,
+      "budget": 348160
     },
     {
-      "id": "css-gzip:assets/index-DYiYQGQH.css",
+      "id": "css-gzip",
       "ok": true,
-      "actual": 10670,
+      "actual": 11725,
       "budget": 20480
     },
     {
-      "id": "total-js-gzip",
+      "id": "app-chunk-gzip:ant-trails(flagship)",
       "ok": true,
-      "actual": 357716,
-      "budget": 393216
+      "actual": 4584,
+      "budget": 51200
+    },
+    {
+      "id": "app-chunk-gzip:awkward-museum",
+      "ok": true,
+      "actual": 2834,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:beat-blocks",
+      "ok": true,
+      "actual": 3924,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:biased-dice",
+      "ok": true,
+      "actual": 2597,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:breath-conductor",
+      "ok": true,
+      "actual": 3096,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:cellular-loom",
+      "ok": true,
+      "actual": 3183,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:chord-compass",
+      "ok": true,
+      "actual": 2572,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:color-palette",
+      "ok": true,
+      "actual": 6410,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:cosmic-lost-found",
+      "ok": true,
+      "actual": 3447,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:countdown",
+      "ok": true,
+      "actual": 5613,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:cover-studio",
+      "ok": true,
+      "actual": 6142,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:cymatics-sand(flagship)",
+      "ok": true,
+      "actual": 3201,
+      "budget": 51200
+    },
+    {
+      "id": "app-chunk-gzip:dice-tower",
+      "ok": true,
+      "actual": 2316,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:dream-luggage(flagship)",
+      "ok": true,
+      "actual": 3933,
+      "budget": 51200
+    },
+    {
+      "id": "app-chunk-gzip:echo-cave(flagship)",
+      "ok": true,
+      "actual": 4263,
+      "budget": 51200
+    },
+    {
+      "id": "app-chunk-gzip:event-landing",
+      "ok": true,
+      "actual": 6973,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:flashcards",
+      "ok": true,
+      "actual": 8517,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:function-garden",
+      "ok": true,
+      "actual": 2601,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:game-press-kit",
+      "ok": true,
+      "actual": 3562,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:gravity-paint",
+      "ok": true,
+      "actual": 3313,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:hanzi-autopsy(flagship)",
+      "ok": true,
+      "actual": 5523,
+      "budget": 51200
+    },
+    {
+      "id": "app-chunk-gzip:human-manual",
+      "ok": true,
+      "actual": 3118,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:ink-observatory(flagship)",
+      "ok": true,
+      "actual": 3425,
+      "budget": 51200
+    },
+    {
+      "id": "app-chunk-gzip:invitation",
+      "ok": true,
+      "actual": 6523,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:kaleido",
+      "ok": true,
+      "actual": 2825,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:life-nutrition",
+      "ok": true,
+      "actual": 3958,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:marble-records(flagship)",
+      "ok": true,
+      "actual": 3870,
+      "budget": 51200
+    },
+    {
+      "id": "app-chunk-gzip:measure-zoo",
+      "ok": true,
+      "actual": 2738,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:meeting-zoo",
+      "ok": true,
+      "actual": 2734,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:memory-palace",
+      "ok": true,
+      "actual": 2551,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:monster-tailor(flagship)",
+      "ok": true,
+      "actual": 3710,
+      "budget": 51200
+    },
+    {
+      "id": "app-chunk-gzip:mood-weather",
+      "ok": true,
+      "actual": 2831,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:name-loom",
+      "ok": true,
+      "actual": 3101,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:neologism-forge",
+      "ok": true,
+      "actual": 3261,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:nonsense-bureau",
+      "ok": true,
+      "actual": 2977,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:paper-theater(flagship)",
+      "ok": true,
+      "actual": 3419,
+      "budget": 51200
+    },
+    {
+      "id": "app-chunk-gzip:party-badge",
+      "ok": true,
+      "actual": 4035,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:pixel-atelier",
+      "ok": true,
+      "actual": 3060,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:pocket-galaxy",
+      "ok": true,
+      "actual": 2929,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:poem-vending",
+      "ok": true,
+      "actual": 4051,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:pomodoro",
+      "ok": true,
+      "actual": 5300,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:portfolio",
+      "ok": true,
+      "actual": 7634,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:quiz",
+      "ok": true,
+      "actual": 7026,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:reverse-day",
+      "ok": true,
+      "actual": 2637,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:rubber-band",
+      "ok": true,
+      "actual": 3155,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:secret-base",
+      "ok": true,
+      "actual": 4043,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:sentence-herbarium",
+      "ok": true,
+      "actual": 3034,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:sound-garden(flagship)",
+      "ok": true,
+      "actual": 3530,
+      "budget": 51200
+    },
+    {
+      "id": "app-chunk-gzip:split-bill",
+      "ok": true,
+      "actual": 5807,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:string-art",
+      "ok": true,
+      "actual": 2315,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:subscription-monsters",
+      "ok": true,
+      "actual": 3641,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:sundial",
+      "ok": true,
+      "actual": 3851,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:today-cinema",
+      "ok": true,
+      "actual": 5253,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:type-walk(flagship)",
+      "ok": true,
+      "actual": 3052,
+      "budget": 51200
+    },
+    {
+      "id": "app-chunk-gzip:unit-converter",
+      "ok": true,
+      "actual": 6566,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:weathering-type",
+      "ok": true,
+      "actual": 2885,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:weekday8",
+      "ok": true,
+      "actual": 2893,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:white-noise",
+      "ok": true,
+      "actual": 6830,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:wish-freezer",
+      "ok": true,
+      "actual": 2712,
+      "budget": 35840
+    },
+    {
+      "id": "app-chunk-gzip:word-aquarium(flagship)",
+      "ok": true,
+      "actual": 3200,
+      "budget": 51200
+    },
+    {
+      "id": "shared-chunk-gzip:curio-BM6OxoO6.js",
+      "ok": true,
+      "actual": 6547,
+      "budget": 35840
+    },
+    {
+      "id": "shared-chunk-gzip:render-C7L9IcXK.js",
+      "ok": true,
+      "actual": 3914,
+      "budget": 35840
+    },
+    {
+      "id": "all-apps-have-own-chunk",
+      "ok": true,
+      "actual": 0,
+      "budget": 0,
+      "missing": []
     }
   ],
   "ok": true,
   "notes": [
-    "docs/07 §8 性能目标为“新逻辑 gzip 增量 ≤ 3KB（旧入口 246KB）”；实际入口 gzip 约 287KB（v0.3.0-beta.1 实测入口 gzip 286.6KB），主要来自 155 条统一目录、12 个 Web 应用适配器/元数据、两级 IA 逻辑与 2D 固定标签英文字典/翻译层（约 +8KB），仍低于 320KB 入口预算与 384KB 总预算。",
-    "模板运行时已拆分为独立懒加载 chunk（render-*.js，gzip 约 33KB），不进入首屏入口；工作台无远程请求、无运行时框架依赖。",
-    "本审计以硬预算防回退：入口 ≤ 320KB、单个懒加载 chunk ≤ 64KB、CSS ≤ 20KB、JS 合计 ≤ 384KB。"
+    "docs/09 §6.1 新口径：入口 JS ≤300 KiB gzip（硬上限 320）；首屏关键路径（入口 + 首屏必需 chunk + CSS）≤340 KiB gzip；单应用懒加载 chunk ≤35 KiB、旗舰 ≤50 KiB；任何单 chunk 不得吞并多个应用。",
+    "2027-01-01 扩容落地：目录 catalog.json 不再内联进入口，而是 Vite 独立数据 chunk（顶层 await import），首屏关键路径计入它；入口只保留 UI / 适配器逻辑，约 184 KiB gzip。",
+    "60 个应用各自动态 import 为独立 chunk（旧 12 + 新 48）；共享运行时（render / curio / kit）作为共享 chunk 记录，均 ≤35 KiB。",
+    "旧「全站 JS 合计 ≤384 KiB」不再作为硬口径（60 个应用 + 203 条目录必然超过），仅作信息项登记；防回退由入口 / 首屏 / 单应用三层硬预算承担。"
   ]
 }

@@ -1,0 +1,96 @@
+{
+  "slug": "today-cinema",
+  "title": "今日放映厅",
+  "titleEn": "Today’s Cinema",
+  "tagline": "把今天的心情排成一场只映一次的露天电影",
+  "taglineEn": "Program today’s mood as a one-night open-air screening",
+  "summary": "选今日心情、日期与开映时间，放映厅会生成片名、短评与一张手绘电影票；可导出 PNG 或分享给朋友。",
+  "summaryEn": "Pick today’s mood, date and showtime; the cinema invents a film title, blurb and hand-drawn ticket. Export PNG or share a link.",
+  "appFamily": "ritual",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage",
+    "share-link"
+  ],
+  "tags": [
+    "电影票",
+    "今天",
+    "仪式",
+    "cinema",
+    "ticket",
+    "ritual"
+  ],
+  "glyph": "▭",
+  "tone": [
+    "#f97316",
+    "#7c3aed"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 4,
+  "takeaway": "一张今日放映电影票 PNG",
+  "takeawayEn": "A Today’s Cinema ticket PNG",
+  "options": [
+    {
+      "key": "mood",
+      "kind": "choice",
+      "label": "今日心情",
+      "labelEn": "Mood",
+      "default": "calm",
+      "choices": [
+        {
+          "value": "calm",
+          "label": "平静",
+          "labelEn": "Calm"
+        },
+        {
+          "value": "restless",
+          "label": "躁动",
+          "labelEn": "Restless"
+        },
+        {
+          "value": "soft",
+          "label": "柔软",
+          "labelEn": "Soft"
+        },
+        {
+          "value": "brave",
+          "label": "想冒险",
+          "labelEn": "Brave"
+        }
+      ]
+    },
+    {
+      "key": "date",
+      "kind": "date",
+      "label": "放映日期",
+      "labelEn": "Date",
+      "default": "2027-01-01"
+    },
+    {
+      "key": "time",
+      "kind": "time",
+      "label": "开映时间",
+      "labelEn": "Showtime",
+      "default": "19:30"
+    },
+    {
+      "key": "seed",
+      "kind": "text",
+      "label": "票根编号",
+      "labelEn": "Ticket code",
+      "default": "0101",
+      "maxLength": 12
+    }
+  ]
+}

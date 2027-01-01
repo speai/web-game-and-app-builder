@@ -1,0 +1,96 @@
+{
+  "slug": "marble-records",
+  "title": "弹珠唱片店",
+  "titleEn": "Marble Records",
+  "tagline": "让弹珠滚过钉板，替你把旋律敲出来",
+  "taglineEn": "Let a marble roll down pegs and play your record",
+  "summary": "在钉板上摆放斜坡、反弹钉与音阶块，放下弹珠看它滚落并敲出音符；可录成 8 小节合成 WAV、唱片封套 PNG 与台面 JSON（弹珠≤12、物件≤60）。",
+  "summaryEn": "Place ramps, pegs and note blocks, then drop a marble to bounce out a melody. Record an 8-bar synthesized WAV, a record-sleeve PNG and table JSON. Up to 12 marbles and 60 objects.",
+  "appFamily": "play",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "audio",
+    "audio-export",
+    "midi-export",
+    "image-export",
+    "json-export",
+    "storage"
+  ],
+  "tags": [
+    "弹珠",
+    "物理",
+    "音乐",
+    "marble",
+    "records",
+    "physics"
+  ],
+  "glyph": "●",
+  "tone": [
+    "#f97316",
+    "#f43f5e"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "A",
+  "flagship": true,
+  "season": 3,
+  "takeaway": "一张唱片封套 PNG + 台面 JSON + 旋律 WAV/MIDI",
+  "takeawayEn": "Record-sleeve PNG + table JSON + melody WAV/MIDI",
+  "options": [
+    {
+      "key": "scale",
+      "kind": "choice",
+      "label": "音阶",
+      "labelEn": "Scale",
+      "default": "pentatonic",
+      "choices": [
+        {
+          "value": "pentatonic",
+          "label": "五声音阶",
+          "labelEn": "Pentatonic"
+        },
+        {
+          "value": "major",
+          "label": "大调",
+          "labelEn": "Major"
+        },
+        {
+          "value": "minor",
+          "label": "小调",
+          "labelEn": "Minor"
+        }
+      ]
+    },
+    {
+      "key": "bpm",
+      "kind": "range",
+      "label": "录制速度",
+      "labelEn": "Recording tempo",
+      "default": 100,
+      "min": 70,
+      "max": 140,
+      "step": 5,
+      "unit": "BPM",
+      "unitEn": "BPM"
+    },
+    {
+      "key": "releaseX",
+      "kind": "range",
+      "label": "落球位置",
+      "labelEn": "Drop position",
+      "default": 50,
+      "min": 15,
+      "max": 85,
+      "step": 5,
+      "unit": "%",
+      "unitEn": "%"
+    }
+  ]
+}

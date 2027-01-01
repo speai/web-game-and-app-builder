@@ -7,11 +7,28 @@
   "summary": "一个开箱即用的随堂测验应用：内置一组可用的双语题库，支持随机出题、即时解析、及格线与答题回顾，并可把成绩单导出为 CSV。",
   "summaryEn": "A ready-to-run quiz app with a built-in bilingual question bank, optional shuffling, instant explanations, a pass mark, an answer review and CSV score export.",
   "appFamily": "learning",
-  "capabilities": ["offline", "pwa", "storage", "csv-export"],
-  "tags": ["测验", "答题", "学习", "题库", "quiz", "trivia", "practice", "learning"],
+  "capabilities": [
+    "offline",
+    "pwa",
+    "storage",
+    "csv-export"
+  ],
+  "tags": [
+    "测验",
+    "答题",
+    "学习",
+    "题库",
+    "quiz",
+    "trivia",
+    "practice",
+    "learning"
+  ],
   "glyph": "✎",
-  "tone": ["#34d399", "#0ea5e9"],
-  "version": "0.3.0-beta.1",
+  "tone": [
+    "#34d399",
+    "#0ea5e9"
+  ],
+  "version": "0.7.0",
   "license": {
     "code": "MIT",
     "assets": "程序化原创（CC0-1.0）：题库与界面为本应用原创内容，不使用任何外部素材或远程资源。",

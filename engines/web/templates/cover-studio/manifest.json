@@ -7,11 +7,28 @@
   "summary": "面向文章、播客与社交媒体的封面排版器：四种画幅比例、四种配色、三种排版风格，实时矢量渲染，可一键导出 PNG 或 SVG，并复制带配置的分享链接。",
   "summaryEn": "A cover typesetter for articles, podcasts and social media: four aspect ratios, four palettes, three typographic styles, live vector rendering, one-click PNG or SVG export and a shareable link that carries the design.",
   "appFamily": "generator",
-  "capabilities": ["offline", "pwa", "image-export", "svg-export"],
-  "tags": ["封面", "排版", "设计", "海报", "导出", "cover", "typography", "generator"],
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "svg-export"
+  ],
+  "tags": [
+    "封面",
+    "排版",
+    "设计",
+    "海报",
+    "导出",
+    "cover",
+    "typography",
+    "generator"
+  ],
   "glyph": "▤",
-  "tone": ["#f472b6", "#8aa4ff"],
-  "version": "0.3.0-beta.1",
+  "tone": [
+    "#f472b6",
+    "#8aa4ff"
+  ],
+  "version": "0.7.0",
   "license": {
     "code": "MIT",
     "assets": "程序化原创（CC0-1.0）：封面图形、光斑与纹理均由 SVG 实时绘制，不使用任何外部素材或字体文件。",
@@ -26,10 +43,26 @@
       "labelEn": "Aspect ratio",
       "default": "4:5",
       "choices": [
-        { "value": "1:1", "label": "方形 1:1", "labelEn": "Square 1:1" },
-        { "value": "4:5", "label": "竖版 4:5", "labelEn": "Portrait 4:5" },
-        { "value": "16:9", "label": "横版 16:9", "labelEn": "Wide 16:9" },
-        { "value": "9:16", "label": "故事 9:16", "labelEn": "Story 9:16" }
+        {
+          "value": "1:1",
+          "label": "方形 1:1",
+          "labelEn": "Square 1:1"
+        },
+        {
+          "value": "4:5",
+          "label": "竖版 4:5",
+          "labelEn": "Portrait 4:5"
+        },
+        {
+          "value": "16:9",
+          "label": "横版 16:9",
+          "labelEn": "Wide 16:9"
+        },
+        {
+          "value": "9:16",
+          "label": "故事 9:16",
+          "labelEn": "Story 9:16"
+        }
       ]
     },
     {
@@ -49,10 +82,26 @@
       "labelEn": "Palette",
       "default": "aurora",
       "choices": [
-        { "value": "aurora", "label": "极光", "labelEn": "Aurora" },
-        { "value": "sunset", "label": "落日", "labelEn": "Sunset" },
-        { "value": "mono", "label": "黑白", "labelEn": "Mono" },
-        { "value": "forest", "label": "森林", "labelEn": "Forest" }
+        {
+          "value": "aurora",
+          "label": "极光",
+          "labelEn": "Aurora"
+        },
+        {
+          "value": "sunset",
+          "label": "落日",
+          "labelEn": "Sunset"
+        },
+        {
+          "value": "mono",
+          "label": "黑白",
+          "labelEn": "Mono"
+        },
+        {
+          "value": "forest",
+          "label": "森林",
+          "labelEn": "Forest"
+        }
       ]
     },
     {
@@ -62,9 +111,21 @@
       "labelEn": "Type style",
       "default": "editorial",
       "choices": [
-        { "value": "editorial", "label": "杂志", "labelEn": "Editorial" },
-        { "value": "bold", "label": "醒目", "labelEn": "Bold" },
-        { "value": "minimal", "label": "极简", "labelEn": "Minimal" }
+        {
+          "value": "editorial",
+          "label": "杂志",
+          "labelEn": "Editorial"
+        },
+        {
+          "value": "bold",
+          "label": "醒目",
+          "labelEn": "Bold"
+        },
+        {
+          "value": "minimal",
+          "label": "极简",
+          "labelEn": "Minimal"
+        }
       ]
     },
     {
@@ -74,8 +135,16 @@
       "labelEn": "Alignment",
       "default": "left",
       "choices": [
-        { "value": "left", "label": "左对齐", "labelEn": "Left" },
-        { "value": "center", "label": "居中", "labelEn": "Center" }
+        {
+          "value": "left",
+          "label": "左对齐",
+          "labelEn": "Left"
+        },
+        {
+          "value": "center",
+          "label": "居中",
+          "labelEn": "Center"
+        }
       ]
     },
     {

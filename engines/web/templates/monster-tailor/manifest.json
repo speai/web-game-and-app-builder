@@ -1,0 +1,133 @@
+{
+  "slug": "monster-tailor",
+  "title": "怪兽裁缝铺",
+  "titleEn": "Monster Tailor",
+  "tagline": "拼一只会呼吸、会眨眼的小怪兽",
+  "taglineEn": "Stitch a little monster that breathes and blinks",
+  "summary": "从布身、眼睛、角、翅膀、尾巴和花纹里挑选零件，缝出一只会呼吸、会眨眼的怪兽，给它起名；可导出档案卡 PNG 与角色 JSON。",
+  "summaryEn": "Choose body cloth, eyes, horns, wings, tail and pattern to sew a breathing, blinking monster, then name it. Export a profile card PNG and character JSON.",
+  "appFamily": "creative",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "json-export",
+    "storage"
+  ],
+  "tags": [
+    "怪兽",
+    "换装",
+    "角色",
+    "monster",
+    "tailor",
+    "character"
+  ],
+  "glyph": "☹",
+  "tone": [
+    "#a78bfa",
+    "#34d399"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "A",
+  "flagship": true,
+  "season": 3,
+  "takeaway": "一张怪兽档案卡 PNG + 角色 JSON",
+  "takeawayEn": "Monster profile card PNG + character JSON",
+  "options": [
+    {
+      "key": "name",
+      "kind": "text",
+      "label": "怪兽名字",
+      "labelEn": "Monster name",
+      "default": "毛球阿呜",
+      "maxLength": 24,
+      "defaultEn": "Fuzzball Awu"
+    },
+    {
+      "key": "body",
+      "kind": "color",
+      "label": "布身颜色",
+      "labelEn": "Body color",
+      "default": "#8b5cf6"
+    },
+    {
+      "key": "eyes",
+      "kind": "choice",
+      "label": "眼睛",
+      "labelEn": "Eyes",
+      "default": "three",
+      "choices": [
+        {
+          "value": "two",
+          "label": "两只圆眼",
+          "labelEn": "Two round"
+        },
+        {
+          "value": "three",
+          "label": "三只小眼",
+          "labelEn": "Three dot"
+        },
+        {
+          "value": "sleepy",
+          "label": "困困眼",
+          "labelEn": "Sleepy"
+        }
+      ]
+    },
+    {
+      "key": "horns",
+      "kind": "choice",
+      "label": "角与翅膀",
+      "labelEn": "Horns & wings",
+      "default": "wing-horn",
+      "choices": [
+        {
+          "value": "none",
+          "label": "光溜溜",
+          "labelEn": "None"
+        },
+        {
+          "value": "horn",
+          "label": "小角",
+          "labelEn": "Horns"
+        },
+        {
+          "value": "wing-horn",
+          "label": "角与翅",
+          "labelEn": "Horns & wings"
+        }
+      ]
+    },
+    {
+      "key": "pattern",
+      "kind": "choice",
+      "label": "花纹",
+      "labelEn": "Pattern",
+      "default": "spots",
+      "choices": [
+        {
+          "value": "plain",
+          "label": "素布",
+          "labelEn": "Plain"
+        },
+        {
+          "value": "spots",
+          "label": "圆点",
+          "labelEn": "Spots"
+        },
+        {
+          "value": "stripes",
+          "label": "条纹",
+          "labelEn": "Stripes"
+        }
+      ]
+    }
+  ]
+}

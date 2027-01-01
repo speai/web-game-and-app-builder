@@ -1,0 +1,87 @@
+{
+  "slug": "cosmic-lost-found",
+  "title": "宇宙失物招领处",
+  "titleEn": "Cosmic Lost & Found",
+  "tagline": "你丢掉的东西，也许被某个星系捡到了",
+  "taglineEn": "What you lost may have been picked up by a galaxy",
+  "summary": "写下丢失的东西与最后出现的地点，系统会匹配一个“拾获星系”并生成失物招领回执；可导出 PNG 或分享链接。",
+  "summaryEn": "Describe what you lost and where you last saw it; the office matches it to a galaxy and issues a found-property receipt. Export PNG or share a link.",
+  "appFamily": "generator",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage",
+    "share-link"
+  ],
+  "tags": [
+    "失物",
+    "宇宙",
+    "生成",
+    "lost and found",
+    "cosmic",
+    "fictional"
+  ],
+  "glyph": "✧",
+  "tone": [
+    "#312e81",
+    "#818cf8"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 3,
+  "takeaway": "一张宇宙失物招领回执 PNG",
+  "takeawayEn": "A cosmic lost-and-found receipt PNG",
+  "options": [
+    {
+      "key": "item",
+      "kind": "text",
+      "label": "丢失的东西",
+      "labelEn": "Lost item",
+      "default": "一只总也找不到的袜子",
+      "maxLength": 40,
+      "defaultEn": "A sock that never finds its mate"
+    },
+    {
+      "key": "place",
+      "kind": "text",
+      "label": "最后出现地点",
+      "labelEn": "Last seen place",
+      "default": "洗衣机深处",
+      "maxLength": 40,
+      "defaultEn": "Deep inside the washing machine"
+    },
+    {
+      "key": "galaxy",
+      "kind": "choice",
+      "label": "匹配星系",
+      "labelEn": "Matched galaxy",
+      "default": "orb",
+      "choices": [
+        {
+          "value": "orb",
+          "label": "风车星系",
+          "labelEn": "Pinwheel"
+        },
+        {
+          "value": "whirl",
+          "label": "旋涡星系",
+          "labelEn": "Whirlpool"
+        },
+        {
+          "value": "dust",
+          "label": "尘埃带",
+          "labelEn": "Dust lane"
+        }
+      ]
+    }
+  ]
+}

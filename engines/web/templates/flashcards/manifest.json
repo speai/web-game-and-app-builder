@@ -7,11 +7,28 @@
   "summary": "自带三套可立即学习的卡组（网页基础、英语核心词、世界首都），支持翻面、打乱、掌握标记、每日目标与进度保存，并可把当前卡组导出为 CSV。",
   "summaryEn": "Three ready-to-study decks (Web Basics, Core English Words, World Capitals) with card flipping, shuffle, known-marking, a daily goal and saved progress — plus CSV export of the active deck.",
   "appFamily": "learning",
-  "capabilities": ["offline", "pwa", "storage", "csv-export"],
-  "tags": ["学习", "记忆", "闪卡", "词汇", "复习", "flashcards", "study", "vocabulary"],
+  "capabilities": [
+    "offline",
+    "pwa",
+    "storage",
+    "csv-export"
+  ],
+  "tags": [
+    "学习",
+    "记忆",
+    "闪卡",
+    "词汇",
+    "复习",
+    "flashcards",
+    "study",
+    "vocabulary"
+  ],
   "glyph": "▣",
-  "tone": ["#a78bfa", "#f472b6"],
-  "version": "0.3.0-beta.1",
+  "tone": [
+    "#a78bfa",
+    "#f472b6"
+  ],
+  "version": "0.7.0",
   "license": {
     "code": "MIT",
     "assets": "程序化原创（CC0-1.0）：卡组内容为本项目原创编写，界面无外部素材。",
@@ -28,9 +45,21 @@
       "helpEn": "Pick a built-in deck to study",
       "default": "web",
       "choices": [
-        { "value": "web", "label": "网页基础", "labelEn": "Web Basics" },
-        { "value": "words", "label": "英语核心词", "labelEn": "Core English Words" },
-        { "value": "capitals", "label": "世界首都", "labelEn": "World Capitals" }
+        {
+          "value": "web",
+          "label": "网页基础",
+          "labelEn": "Web Basics"
+        },
+        {
+          "value": "words",
+          "label": "英语核心词",
+          "labelEn": "Core English Words"
+        },
+        {
+          "value": "capitals",
+          "label": "世界首都",
+          "labelEn": "World Capitals"
+        }
       ]
     },
     {

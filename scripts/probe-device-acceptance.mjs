@@ -127,7 +127,7 @@ try {
     const gotoApps = async (vp, query = '?lang=zh&tab=apps') => {
       await applyViewport(page, vp);
       await page.goto(baseUrl + query);
-      await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '155'", 30000, `ready ${vp.id}`);
+      await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '203'", 30000, `ready ${vp.id}`);
       await sleep(500);
     };
 
@@ -149,7 +149,7 @@ try {
       const okText = m.clippedCritical.length === 0;
       add(`${vp.id} ${vp.label}：无横向溢出、顶栏/工作区不重叠、游戏/应用标签与舞台在视口内`, okLayout, `scroll=${m.sw}/${m.vw} topbarBottom=${m.topbarBottom} wsTop=${m.wsTop} ws=${m.wsLeft}..${m.wsRight} lib=${m.library?.w} stage=${m.stage?.w} dpr=${m.dpr} ${m.orientation}`);
       add(`${vp.id}：可见主控件触控目标全部 ≥24×24（WCAG 2.2 AA，共 ${m.controls} 个），关键文字无截断`, okTouch && okText && okKind, `small=${JSON.stringify(m.small)} under36=${JSON.stringify(m.under36)} clippedCritical=${JSON.stringify(m.clippedCritical)} clippedOther=${JSON.stringify(m.clippedOther)} kind=${m.kindTabs.map((t) => t.w + '×' + t.h).join(',')}`);
-      add(`${vp.id}：应用标签 12 条可用、预览就绪、安全区 CSS 生效、0 异常 0 控制台错误`, m.kind === 'apps' && m.previewState === 'ready' && m.metaViewport.includes('viewport-fit=cover') && m.safeRules >= 1 && m.exceptions === 0 && m.consoleErrors === 0, `kind=${m.kind} preview=${m.previewState} stageTitle=${m.stageTitle} meta="${m.metaViewport}" safeRules=${m.safeRules} exc=${m.exceptions} cerr=${m.consoleErrors}`);
+      add(`${vp.id}：应用标签 60 条可用、预览就绪、安全区 CSS 生效、0 异常 0 控制台错误`, m.kind === 'apps' && m.previewState === 'ready' && m.metaViewport.includes('viewport-fit=cover') && m.safeRules >= 1 && m.exceptions === 0 && m.consoleErrors === 0, `kind=${m.kind} preview=${m.previewState} stageTitle=${m.stageTitle} meta="${m.metaViewport}" safeRules=${m.safeRules} exc=${m.exceptions} cerr=${m.consoleErrors}`);
 
       if (vp.touch) {
         // 每个触屏视口都做一次真实触控：游戏 → 应用标签
@@ -159,7 +159,7 @@ try {
         add(`${vp.id}：CDP 真实触控点击“游戏”标签 → 切换成功（${tapped.cards} 条游戏）`, m.touch === true && tapped.kind === 'games' && tapped.cards === 143, JSON.stringify({ pos: tabPos, kind: tapped.kind, cards: tapped.cards }));
         await touchTap(page, '.kind-tab[data-kind="apps"]', { scroll: false });
         const back = await page.evalJson(`({ kind: document.body.dataset.kind, cards: document.querySelectorAll('#template-list .tpl-card').length })`);
-        add(`${vp.id}：CDP 真实触控点击“应用”标签 → 切回 12 个应用`, back.kind === 'apps' && back.cards === 12, JSON.stringify(back));
+        add(`${vp.id}：CDP 真实触控点击“应用”标签 → 切回 60 个应用`, back.kind === 'apps' && back.cards === 60, JSON.stringify(back));
       }
     }
 
@@ -215,7 +215,7 @@ try {
       await page.s('Emulation.setCPUThrottlingRate', { rate: 4 });
       const t0 = Date.now();
       await page.goto(baseUrl + '?lang=zh&tab=apps');
-      await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '155'", 90000, 'throttled ready');
+      await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '203'", 90000, 'throttled ready');
       const wall = Date.now() - t0;
       await sleep(500);
       const perf = await page.evalJson(`(() => { const n = performance.getEntriesByType('navigation')[0]; const res = performance.getEntriesByType('resource'); return { readyWallMs: ${wall}, dclMs: Math.round(n?.domContentLoadedEventEnd || 0), loadMs: Math.round(n?.loadEventEnd || 0), nowMs: Math.round(performance.now()), resources: res.length, transferKB: Math.round(res.reduce((a, r) => a + (r.transferSize || 0), 0) / 1024), encodedKB: Math.round(res.reduce((a, r) => a + (r.encodedBodySize || 0), 0) / 1024), jsHeapMB: performance.memory ? +(performance.memory.usedJSHeapSize / 1048576).toFixed(1) : null, domNodes: document.querySelectorAll('*').length }; })()`);
@@ -249,7 +249,7 @@ function findPwaSnapshotDir() {
 
 async function extractPwaSet() {
   const snapDir = findPwaSnapshotDir();
-  if (!snapDir) throw new Error('找不到 12 个 PWA ZIP 快照（先运行 npm run probe:webapps，或设置 WEBAPPS_PWA_SNAPSHOT）');
+  if (!snapDir) throw new Error('找不到 12 个经典应用 PWA ZIP 快照（先运行 npm run probe:webapps，或设置 WEBAPPS_PWA_SNAPSHOT）');
   const outRoot = await fsp.mkdtemp(path.join(os.tmpdir(), 'forge-standalone-'));
   for (const slug of APPS) {
     const dir = path.join(outRoot, slug);

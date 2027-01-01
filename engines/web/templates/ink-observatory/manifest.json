@@ -1,0 +1,87 @@
+{
+  "slug": "ink-observatory",
+  "title": "墨滴观察室",
+  "titleEn": "Ink Drop Observatory",
+  "tagline": "滴一滴墨，看它用七百颗粒子慢慢散开",
+  "taglineEn": "Drop ink and watch 700 particles slowly bloom",
+  "summary": "在清水里滴墨、按住拖动搅出水流、开启“长时间曝光”让扩散定格成画；可带走墨图 PNG、墨方 JSON（可再导入），粒子上限 700。",
+  "summaryEn": "Drop ink into water, drag to stir currents and switch on long exposure to let diffusion settle into art. Export PNG or an importable ink recipe JSON; capped at 700 particles.",
+  "appFamily": "sim",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "json-export",
+    "json-import",
+    "storage"
+  ],
+  "tags": [
+    "墨",
+    "流体",
+    "观察",
+    "ink",
+    "fluid",
+    "simulation"
+  ],
+  "glyph": "◉",
+  "tone": [
+    "#94a3b8",
+    "#60a5fa"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "A",
+  "flagship": true,
+  "season": 1,
+  "takeaway": "一张墨图 PNG + 可回放墨方 JSON",
+  "takeawayEn": "Ink artwork PNG + replayable recipe JSON",
+  "options": [
+    {
+      "key": "inkColor",
+      "kind": "color",
+      "label": "墨色",
+      "labelEn": "Ink color",
+      "default": "#2563eb"
+    },
+    {
+      "key": "viscosity",
+      "kind": "choice",
+      "label": "水流黏度",
+      "labelEn": "Viscosity",
+      "default": "medium",
+      "choices": [
+        {
+          "value": "light",
+          "label": "清",
+          "labelEn": "Light"
+        },
+        {
+          "value": "medium",
+          "label": "适中",
+          "labelEn": "Medium"
+        },
+        {
+          "value": "thick",
+          "label": "浓",
+          "labelEn": "Thick"
+        }
+      ]
+    },
+    {
+      "key": "drops",
+      "kind": "range",
+      "label": "初始墨滴",
+      "labelEn": "Initial drops",
+      "default": 5,
+      "min": 1,
+      "max": 10,
+      "step": 1
+    }
+  ]
+}

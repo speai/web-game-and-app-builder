@@ -1,0 +1,97 @@
+{
+  "slug": "dream-luggage",
+  "title": "梦境寄存处",
+  "titleEn": "Dream Left-Luggage",
+  "tagline": "把昨晚的梦存进柜台，明天再来取",
+  "taglineEn": "Check last night’s dream at the counter and pick it up tomorrow",
+  "summary": "写下梦境、挑一种梦境天气封存成行李牌；次日按本地日期取件并补一句“带回了什么”，可导出 PNG、JSON 或无头 PDF 打印。分享默认脱敏。",
+  "summaryEn": "Write down a dream, choose its weather and seal it as a luggage tag. Pick it up the next day by local date, add what you brought back, and export PNG, JSON or a print-ready PDF. Sharing is redacted by default.",
+  "appFamily": "ritual",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "json-export",
+    "storage",
+    "print"
+  ],
+  "tags": [
+    "梦境",
+    "寄存",
+    "仪式",
+    "dream",
+    "luggage",
+    "journal"
+  ],
+  "glyph": "▣",
+  "tone": [
+    "#c084fc",
+    "#f9a8d4"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "B",
+  "flagship": true,
+  "season": 1,
+  "takeaway": "梦境行李牌 PNG / PDF + 梦境 JSON",
+  "takeawayEn": "Dream tag PNG/PDF + dream JSON",
+  "options": [
+    {
+      "key": "dream",
+      "kind": "textarea",
+      "label": "默认梦境",
+      "labelEn": "Default dream",
+      "default": "I rode a night bus pulled by whales through a breathing tunnel.",
+      "maxLength": 300
+    },
+    {
+      "key": "weather",
+      "kind": "choice",
+      "label": "梦境天气",
+      "labelEn": "Dream weather",
+      "default": "fog",
+      "choices": [
+        {
+          "value": "fog",
+          "label": "起雾",
+          "labelEn": "Fog"
+        },
+        {
+          "value": "star",
+          "label": "星雨",
+          "labelEn": "Star rain"
+        },
+        {
+          "value": "wind",
+          "label": "逆风",
+          "labelEn": "Headwind"
+        },
+        {
+          "value": "snow",
+          "label": "无声雪",
+          "labelEn": "Silent snow"
+        }
+      ]
+    },
+    {
+      "key": "date",
+      "kind": "date",
+      "label": "寄存日期",
+      "labelEn": "Drop-off date",
+      "default": "2027-01-01"
+    },
+    {
+      "key": "mask",
+      "kind": "toggle",
+      "label": "分享时脱敏",
+      "labelEn": "Redact on share",
+      "default": true
+    }
+  ]
+}

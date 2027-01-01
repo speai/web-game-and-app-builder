@@ -1,0 +1,72 @@
+{
+  "slug": "wish-freezer",
+  "title": "愿望冷静柜",
+  "titleEn": "Wish Cooler",
+  "tagline": "先冻起来，过几天还想要再拿出来",
+  "taglineEn": "Freeze it first; thaw it later if you still want it",
+  "summary": "把冲动愿望写下来封进“冰块”，设定冷静天数；到期后按本地日期解冻，决定“还想要”还是“算了”，并保存几块冰的图。",
+  "summaryEn": "Write an impulsive wish, freeze it in a block of ice and set a cooling period. When it thaws, decide whether you still want it; export an image of your ice blocks.",
+  "appFamily": "ritual",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage"
+  ],
+  "tags": [
+    "愿望",
+    "冷静",
+    "消费",
+    "wish",
+    "cool down",
+    "ritual"
+  ],
+  "glyph": "❄",
+  "tone": [
+    "#bae6fd",
+    "#93c5fd"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 2,
+  "takeaway": "一张愿望冰块图",
+  "takeawayEn": "A wish-in-ice image",
+  "options": [
+    {
+      "key": "wish",
+      "kind": "textarea",
+      "label": "想冻住的愿望",
+      "labelEn": "Wish to freeze",
+      "default": "买一台只会做吐司的机器。",
+      "maxLength": 160,
+      "defaultEn": "A toaster that only makes toast"
+    },
+    {
+      "key": "days",
+      "kind": "range",
+      "label": "冷静天数",
+      "labelEn": "Cooling days",
+      "default": 3,
+      "min": 1,
+      "max": 14,
+      "step": 1,
+      "unit": "天",
+      "unitEn": "days"
+    },
+    {
+      "key": "unlock",
+      "kind": "date",
+      "label": "解冻日期",
+      "labelEn": "Thaw date",
+      "default": "2027-01-04"
+    }
+  ]
+}

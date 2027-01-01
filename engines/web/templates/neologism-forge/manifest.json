@@ -1,0 +1,88 @@
+{
+  "slug": "neologism-forge",
+  "title": "生词制造局",
+  "titleEn": "Neologism Forge",
+  "tagline": "把三个词根焊成一个字典里还没有的词",
+  "taglineEn": "Weld three roots into a word no dictionary owns",
+  "summary": "从词头、词根、词尾三列里挑零件，锻造一个新词，自动生成读音、释义和例句；可收藏成短语录并导出词卡。",
+  "summaryEn": "Pick a prefix, root and suffix to forge a new word with pronunciation, definition and example. Collect it in a lexicon and export a word card.",
+  "appFamily": "creative",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage",
+    "share-link"
+  ],
+  "tags": [
+    "造词",
+    "语言",
+    "生成",
+    "neologism",
+    "word",
+    "forge"
+  ],
+  "glyph": "✦",
+  "tone": [
+    "#f0abfc",
+    "#c4b5fd"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 1,
+  "takeaway": "一张生词词卡",
+  "takeawayEn": "A new-word card",
+  "options": [
+    {
+      "key": "style",
+      "kind": "choice",
+      "label": "词感",
+      "labelEn": "Flavor",
+      "default": "poetic",
+      "choices": [
+        {
+          "value": "poetic",
+          "label": "诗性",
+          "labelEn": "Poetic"
+        },
+        {
+          "value": "technical",
+          "label": "技术感",
+          "labelEn": "Technical"
+        },
+        {
+          "value": "cozy",
+          "label": "生活感",
+          "labelEn": "Cozy"
+        }
+      ]
+    },
+    {
+      "key": "seed",
+      "kind": "text",
+      "label": "灵感种子",
+      "labelEn": "Seed",
+      "default": "月光",
+      "maxLength": 24,
+      "defaultEn": "Moonlight"
+    },
+    {
+      "key": "count",
+      "kind": "range",
+      "label": "候选数量",
+      "labelEn": "Candidates",
+      "default": 3,
+      "min": 1,
+      "max": 5,
+      "step": 1
+    }
+  ]
+}

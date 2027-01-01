@@ -7,11 +7,27 @@
   "summary": "日常与工程场景都够用的多类别单位换算器：实时换算、小数位可调、公式可见、结果一键复制，并可将当前换算编码为分享链接。",
   "summaryEn": "A multi-category converter for everyday and engineering use: live conversion, adjustable precision, visible formula, one-tap copy and a shareable link that encodes the current conversion.",
   "appFamily": "tool",
-  "capabilities": ["offline", "pwa", "share-link"],
-  "tags": ["换算", "计算", "长度", "温度", "工具", "converter", "calculator", "units"],
+  "capabilities": [
+    "offline",
+    "pwa",
+    "share-link"
+  ],
+  "tags": [
+    "换算",
+    "计算",
+    "长度",
+    "温度",
+    "工具",
+    "converter",
+    "calculator",
+    "units"
+  ],
   "glyph": "⇄",
-  "tone": ["#4ecdc4", "#8aa4ff"],
-  "version": "0.3.0-beta.1",
+  "tone": [
+    "#4ecdc4",
+    "#8aa4ff"
+  ],
+  "version": "0.7.0",
   "license": {
     "code": "MIT",
     "assets": "程序化原创（CC0-1.0）：界面与图标均由代码实时绘制，不使用任何外部素材。",
@@ -28,12 +44,36 @@
       "helpEn": "Conversion category selected when the app opens",
       "default": "length",
       "choices": [
-        { "value": "length", "label": "长度", "labelEn": "Length" },
-        { "value": "mass", "label": "质量", "labelEn": "Mass" },
-        { "value": "temperature", "label": "温度", "labelEn": "Temperature" },
-        { "value": "volume", "label": "体积", "labelEn": "Volume" },
-        { "value": "data", "label": "数据", "labelEn": "Data" },
-        { "value": "speed", "label": "速度", "labelEn": "Speed" }
+        {
+          "value": "length",
+          "label": "长度",
+          "labelEn": "Length"
+        },
+        {
+          "value": "mass",
+          "label": "质量",
+          "labelEn": "Mass"
+        },
+        {
+          "value": "temperature",
+          "label": "温度",
+          "labelEn": "Temperature"
+        },
+        {
+          "value": "volume",
+          "label": "体积",
+          "labelEn": "Volume"
+        },
+        {
+          "value": "data",
+          "label": "数据",
+          "labelEn": "Data"
+        },
+        {
+          "value": "speed",
+          "label": "速度",
+          "labelEn": "Speed"
+        }
       ]
     },
     {

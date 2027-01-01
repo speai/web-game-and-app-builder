@@ -1,0 +1,84 @@
+{
+  "slug": "sentence-herbarium",
+  "title": "句子标本馆",
+  "titleEn": "Sentence Herbarium",
+  "tagline": "把一句话压成一片会开花的标本",
+  "taglineEn": "Press a sentence into a specimen that blooms",
+  "summary": "输入句子并“压制”，每个句子会按字词哈希长出独特的叶片与花；可挂在标本馆里并导出标本卡 PNG。",
+  "summaryEn": "Type a sentence and press it; its words’ hash grows a unique leaf-and-flower specimen. Collect them and export a specimen card PNG.",
+  "appFamily": "data",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage"
+  ],
+  "tags": [
+    "句子",
+    "标本",
+    "植物",
+    "sentence",
+    "herbarium",
+    "generator"
+  ],
+  "glyph": "❀",
+  "tone": [
+    "#86efac",
+    "#fde68a"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 3,
+  "takeaway": "一张句子标本卡 PNG",
+  "takeawayEn": "A sentence specimen card PNG",
+  "options": [
+    {
+      "key": "sentence",
+      "kind": "textarea",
+      "label": "要收藏的句子",
+      "labelEn": "Sentence to keep",
+      "default": "傍晚的风把窗帘吹成了一面小帆。",
+      "maxLength": 120,
+      "defaultEn": "The evening breeze blew the curtain into a little sail."
+    },
+    {
+      "key": "leaf",
+      "kind": "choice",
+      "label": "叶片形状",
+      "labelEn": "Leaf shape",
+      "default": "lance",
+      "choices": [
+        {
+          "value": "lance",
+          "label": "披针形",
+          "labelEn": "Lance"
+        },
+        {
+          "value": "round",
+          "label": "圆叶",
+          "labelEn": "Round"
+        },
+        {
+          "value": "fern",
+          "label": "羽状",
+          "labelEn": "Fern"
+        }
+      ]
+    },
+    {
+      "key": "ink",
+      "kind": "color",
+      "label": "标本墨色",
+      "labelEn": "Specimen ink",
+      "default": "#15803d"
+    }
+  ]
+}

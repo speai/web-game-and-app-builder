@@ -1,0 +1,93 @@
+{
+  "slug": "poem-vending",
+  "title": "诗句自动售货机",
+  "titleEn": "Poem Vending Machine",
+  "tagline": "投一枚灵感硬币，掉出一张刚封装的诗句",
+  "taglineEn": "Insert an inspiration coin and get a freshly sealed poem",
+  "summary": "选一个主题与“投币”按钮，售货机会从词池里滚出一张短诗小票并伴随清脆提示音；可导出小票 PNG 或分享链接。",
+  "summaryEn": "Choose a theme, press the coin button and the machine dispenses a short poem ticket with a bright chime. Export ticket PNG or share link.",
+  "appFamily": "creative",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "audio",
+    "image-export",
+    "storage",
+    "share-link"
+  ],
+  "tags": [
+    "诗",
+    "自动售货机",
+    "生成",
+    "poem",
+    "vending",
+    "generator"
+  ],
+  "glyph": "▥",
+  "tone": [
+    "#fda4af",
+    "#fcd34d"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 3,
+  "takeaway": "一张诗句小票 PNG",
+  "takeawayEn": "A poem ticket PNG",
+  "options": [
+    {
+      "key": "theme",
+      "kind": "choice",
+      "label": "主题",
+      "labelEn": "Theme",
+      "default": "night",
+      "choices": [
+        {
+          "value": "night",
+          "label": "夜色",
+          "labelEn": "Night"
+        },
+        {
+          "value": "city",
+          "label": "城市",
+          "labelEn": "City"
+        },
+        {
+          "value": "sea",
+          "label": "海风",
+          "labelEn": "Sea"
+        },
+        {
+          "value": "absurd",
+          "label": "荒诞",
+          "labelEn": "Absurd"
+        }
+      ]
+    },
+    {
+      "key": "lines",
+      "kind": "range",
+      "label": "行数",
+      "labelEn": "Lines",
+      "default": 4,
+      "min": 2,
+      "max": 6,
+      "step": 1
+    },
+    {
+      "key": "seed",
+      "kind": "text",
+      "label": "硬币编号",
+      "labelEn": "Coin code",
+      "default": "A-1027",
+      "maxLength": 16
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "function-garden",
+  "title": "函数花园",
+  "titleEn": "Function Garden",
+  "tagline": "每一条函数曲线，都是一株会长大的植物",
+  "taglineEn": "Every function curve grows like a plant",
+  "summary": "选函数家族并拖动参数 a、b、c，画布会实时生长出带花瓣与叶片的曲线，标出零点与顶点；可保存成函数花园 PNG。",
+  "summaryEn": "Choose a function family and drag a, b, c; the canvas grows a curve with petals and leaves, marks roots and vertices, and exports a function-garden PNG.",
+  "appFamily": "learning",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage"
+  ],
+  "tags": [
+    "函数",
+    "图像",
+    "数学",
+    "function",
+    "math",
+    "garden"
+  ],
+  "glyph": "ƒ",
+  "tone": [
+    "#4ade80",
+    "#facc15"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "A",
+  "flagship": false,
+  "season": 2,
+  "takeaway": "一张函数花园图",
+  "takeawayEn": "A function garden image",
+  "options": [
+    {
+      "key": "fn",
+      "kind": "choice",
+      "label": "函数家族",
+      "labelEn": "Function family",
+      "default": "poly",
+      "choices": [
+        {
+          "value": "poly",
+          "label": "二次函数",
+          "labelEn": "Quadratic"
+        },
+        {
+          "value": "sin",
+          "label": "正弦波",
+          "labelEn": "Sine"
+        },
+        {
+          "value": "exp",
+          "label": "指数曲线",
+          "labelEn": "Exponential"
+        },
+        {
+          "value": "abs",
+          "label": "绝对值",
+          "labelEn": "Absolute value"
+        }
+      ]
+    },
+    {
+      "key": "a",
+      "kind": "range",
+      "label": "参数 a",
+      "labelEn": "Parameter a",
+      "default": 1,
+      "min": -3,
+      "max": 3,
+      "step": 0.1
+    },
+    {
+      "key": "b",
+      "kind": "range",
+      "label": "参数 b",
+      "labelEn": "Parameter b",
+      "default": 0,
+      "min": -3,
+      "max": 3,
+      "step": 0.1
+    },
+    {
+      "key": "c",
+      "kind": "range",
+      "label": "参数 c",
+      "labelEn": "Parameter c",
+      "default": 0,
+      "min": -3,
+      "max": 3,
+      "step": 0.1
+    }
+  ]
+}

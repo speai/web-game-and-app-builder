@@ -7,11 +7,29 @@
   "summary": "一个面向设计与开发者的配色工具：支持邻近、互补、三角、单色四种配色规则，实时生成 3–6 色色板，可随机换色、点击复制色值，并导出 SVG 或 PNG。",
   "summaryEn": "A palette tool for designers and developers: analogous, complementary, triadic and monochrome harmonies generate 3–6 swatches in real time, with shuffle, click-to-copy values and SVG or PNG export.",
   "appFamily": "generator",
-  "capabilities": ["offline", "pwa", "image-export", "svg-export", "share-link"],
-  "tags": ["配色", "色板", "调色板", "设计", "palette", "color", "design", "generator"],
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "svg-export",
+    "share-link"
+  ],
+  "tags": [
+    "配色",
+    "色板",
+    "调色板",
+    "设计",
+    "palette",
+    "color",
+    "design",
+    "generator"
+  ],
   "glyph": "◐",
-  "tone": ["#e879f9", "#38bdf8"],
-  "version": "0.3.0-beta.1",
+  "tone": [
+    "#e879f9",
+    "#38bdf8"
+  ],
+  "version": "0.7.0",
   "license": {
     "code": "MIT",
     "assets": "程序化原创（CC0-1.0）：色板与导出图形由浏览器实时生成，不使用任何外部素材或远程资源。",
@@ -36,10 +54,26 @@
       "labelEn": "Harmony rule",
       "default": "analogous",
       "choices": [
-        { "value": "analogous", "label": "邻近色", "labelEn": "Analogous" },
-        { "value": "complementary", "label": "互补色", "labelEn": "Complementary" },
-        { "value": "triadic", "label": "三角配色", "labelEn": "Triadic" },
-        { "value": "monochrome", "label": "单色阶", "labelEn": "Monochrome" }
+        {
+          "value": "analogous",
+          "label": "邻近色",
+          "labelEn": "Analogous"
+        },
+        {
+          "value": "complementary",
+          "label": "互补色",
+          "labelEn": "Complementary"
+        },
+        {
+          "value": "triadic",
+          "label": "三角配色",
+          "labelEn": "Triadic"
+        },
+        {
+          "value": "monochrome",
+          "label": "单色阶",
+          "labelEn": "Monochrome"
+        }
       ]
     },
     {
@@ -61,8 +95,16 @@
       "labelEn": "Value format",
       "default": "hex",
       "choices": [
-        { "value": "hex", "label": "HEX", "labelEn": "HEX" },
-        { "value": "rgb", "label": "RGB", "labelEn": "RGB" }
+        {
+          "value": "hex",
+          "label": "HEX",
+          "labelEn": "HEX"
+        },
+        {
+          "value": "rgb",
+          "label": "RGB",
+          "labelEn": "RGB"
+        }
       ]
     },
     {

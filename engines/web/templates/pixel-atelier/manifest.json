@@ -1,0 +1,108 @@
+{
+  "slug": "pixel-atelier",
+  "title": "像素画工坊",
+  "titleEn": "Pixel Atelier",
+  "tagline": "十六乘十六的格子，刚好够画一只怪东西",
+  "taglineEn": "A 16×16 grid is just enough for one odd little thing",
+  "summary": "在 16×16 像素画布上落笔、擦除、填色与镜像，实时保存到本地；可导出 PNG 或矢量 SVG 像素图。",
+  "summaryEn": "Draw, erase, fill and mirror on a 16×16 pixel canvas with local autosave. Export a PNG or vector SVG pixel artwork.",
+  "appFamily": "creative",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "svg-export",
+    "storage"
+  ],
+  "tags": [
+    "像素画",
+    "绘图",
+    "创作",
+    "pixel",
+    "drawing",
+    "svg"
+  ],
+  "glyph": "▦",
+  "tone": [
+    "#f472b6",
+    "#38bdf8"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 3,
+  "takeaway": "一张像素画 PNG / SVG",
+  "takeawayEn": "A pixel artwork PNG/SVG",
+  "options": [
+    {
+      "key": "palette",
+      "kind": "select-multi",
+      "label": "可用色板",
+      "labelEn": "Palette",
+      "default": [
+        "#f8fafc",
+        "#f472b6",
+        "#38bdf8",
+        "#facc15",
+        "#4ade80",
+        "#111827"
+      ],
+      "choices": [
+        {
+          "value": "#f8fafc",
+          "label": "雪白",
+          "labelEn": "Snow"
+        },
+        {
+          "value": "#f472b6",
+          "label": "莓粉",
+          "labelEn": "Berry"
+        },
+        {
+          "value": "#38bdf8",
+          "label": "晴蓝",
+          "labelEn": "Sky"
+        },
+        {
+          "value": "#facc15",
+          "label": "柠黄",
+          "labelEn": "Lemon"
+        },
+        {
+          "value": "#4ade80",
+          "label": "芽绿",
+          "labelEn": "Sprout"
+        },
+        {
+          "value": "#111827",
+          "label": "墨黑",
+          "labelEn": "Ink"
+        }
+      ]
+    },
+    {
+      "key": "mirror",
+      "kind": "toggle",
+      "label": "左右镜像落笔",
+      "labelEn": "Mirror strokes",
+      "default": false
+    },
+    {
+      "key": "grid",
+      "kind": "range",
+      "label": "画布边长",
+      "labelEn": "Canvas side",
+      "default": 16,
+      "min": 8,
+      "max": 24,
+      "step": 4
+    }
+  ]
+}

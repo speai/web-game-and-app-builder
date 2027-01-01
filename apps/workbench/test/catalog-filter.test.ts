@@ -5,6 +5,7 @@ import type { CatalogEntry, CatalogFile } from '../../../packages/engine-adapter
 import {
   APP_FAMILY_ORDER,
   DEFAULT_GAME_ID,
+  SCENES,
   buildWorkbenchSearch,
   capabilityOptions,
   categoryOptions,
@@ -16,6 +17,7 @@ import {
   filterEntries,
   kindLabel,
   matchesQuery,
+  matchesScene,
   mergePersisted,
   parseWorkbenchUrl,
   pickInitialState,
@@ -35,11 +37,12 @@ const base: WorkbenchState = {
   capabilities: [],
   query: '',
   favOnly: false,
+  scene: 'all',
 };
 
 describe('catalog-filter：目录分桶与标签计数', () => {
-  it('tabCounts 按 appKind 分桶：143 游戏 / 12 应用', () => {
-    expect(tabCounts(entries)).toEqual({ games: 143, apps: 12 });
+  it('tabCounts 按 appKind 分桶：143 游戏 / 60 应用', () => {
+    expect(tabCounts(entries)).toEqual({ games: 143, apps: 60 });
   });
 
   it('entryKind 对缺 appKind 的旧条目兜底：2d/3d → games，其他 → apps', () => {
@@ -63,7 +66,7 @@ describe('catalog-filter：目录分桶与标签计数', () => {
 
   it('entriesForTab 返回当前标签的全部条目', () => {
     expect(entriesForTab(entries, 'games')).toHaveLength(143);
-    expect(entriesForTab(entries, 'apps')).toHaveLength(12);
+    expect(entriesForTab(entries, 'apps')).toHaveLength(60);
     expect(entriesForTab(entries, 'apps').every((e) => e.engine === 'web')).toBe(true);
   });
 
@@ -76,14 +79,22 @@ describe('catalog-filter：目录分桶与标签计数', () => {
     expect(opts[2].label).toBe('3D 旗舰');
   });
 
-  it('primaryOptions(应用) = 全部应用 + 7 个 family（7 类全部非空）', () => {
+  it('primaryOptions(应用) = 全部应用 + 10 个家族（10 类全部非空）', () => {
     const opts = primaryOptions(entries, 'apps');
     expect(opts.map((o) => o.id)).toEqual(['all', ...APP_FAMILY_ORDER]);
-    expect(opts).toHaveLength(8);
+    expect(opts).toHaveLength(11);
     const byId = Object.fromEntries(opts.map((o) => [o.id, o.count]));
-    expect(byId).toEqual({ all: 12, tool: 3, learning: 2, marketing: 2, showcase: 1, creative: 1, data: 1, generator: 2 });
+    expect(byId).toEqual({ all: 60, tool: 6, learning: 10, marketing: 4, showcase: 3, creative: 8, data: 4, generator: 6, play: 6, ritual: 7, sim: 6 });
+    expect(opts.find((o) => o.id === 'play')!.label).toBe('奇趣互动');
+    expect(opts.find((o) => o.id === 'play')!.labelEn).toBe('Curio Play');
+    expect(opts.find((o) => o.id === 'ritual')!.labelEn).toBe('Daily Ritual');
+    expect(opts.find((o) => o.id === 'sim')!.labelEn).toBe('Sandbox & Sim');
     expect(opts.find((o) => o.id === 'showcase')!.label).toBe('展示');
     expect(opts.find((o) => o.id === 'showcase')!.labelEn).toBe('Showcase');
+  });
+
+  it('家族顺序按用户动机：旧 7 类在前，新增奇趣互动 / 生活仪式 / 模拟沙盘在后', () => {
+    expect([...APP_FAMILY_ORDER]).toEqual(['tool', 'learning', 'marketing', 'showcase', 'creative', 'data', 'generator', 'play', 'ritual', 'sim']);
   });
 
   it('kindLabel 中英双语', () => {
@@ -130,19 +141,44 @@ describe('catalog-filter：第二级分类与能力', () => {
     expect(reconcileCategory(entries, '2d', 'nope')).toBeNull();
   });
 
-  it('capabilityOptions 只列出应用实际出现的能力，按固定顺序并带计数', () => {
+  it('capabilityOptions 列出 15 项能力，按固定顺序并带计数', () => {
     const caps = capabilityOptions(entries);
-    expect(caps.map((c) => c.key)).toEqual(['offline', 'pwa', 'audio', 'image-export', 'svg-export', 'storage', 'share-link', 'csv-export']);
+    expect(caps.map((c) => c.key)).toEqual([
+      'offline',
+      'pwa',
+      'audio',
+      'image-export',
+      'svg-export',
+      'audio-export',
+      'storage',
+      'share-link',
+      'csv-export',
+      'json-export',
+      'json-import',
+      'file-import',
+      'webm-export',
+      'midi-export',
+      'print',
+    ]);
     const byKey = Object.fromEntries(caps.map((c) => [c.key, c.count]));
-    expect(byKey.offline).toBe(12);
-    expect(byKey.pwa).toBe(12);
-    expect(byKey.audio).toBe(2);
-    expect(byKey['image-export']).toBe(4);
-    expect(byKey['svg-export']).toBe(2);
-    expect(byKey.storage).toBe(8);
-    expect(byKey['share-link']).toBe(6);
-    expect(byKey['csv-export']).toBe(3);
+    expect(byKey.offline).toBe(60);
+    expect(byKey.pwa).toBe(60);
+    expect(byKey.audio).toBe(13);
+    expect(byKey['image-export']).toBe(50);
+    expect(byKey['svg-export']).toBe(5);
+    expect(byKey['audio-export']).toBe(4);
+    expect(byKey.storage).toBe(56);
+    expect(byKey['share-link']).toBe(20);
+    expect(byKey['csv-export']).toBe(5);
+    expect(byKey['json-export']).toBe(12);
+    expect(byKey['json-import']).toBe(2);
+    expect(byKey['file-import']).toBe(1);
+    expect(byKey['webm-export']).toBe(2);
+    expect(byKey['midi-export']).toBe(2);
+    expect(byKey.print).toBe(5);
     expect(caps.every((c) => c.label && c.labelEn)).toBe(true);
+    expect(caps.find((c) => c.key === 'webm-export')!.label).toContain('WebM');
+    expect(caps.find((c) => c.key === 'midi-export')!.labelEn).toContain('MIDI');
   });
 
   it('capabilityOptions 的英文标签为全英文', () => {
@@ -174,35 +210,54 @@ describe('catalog-filter：filterEntries 与搜索', () => {
     expect(list).toHaveLength(17);
   });
 
-  it('应用：family=tool 得 3（倒计时与纪念日 + 番茄钟 + 单位换算）', () => {
+  it('应用：family=tool 得 6（旧 3 个 + 骰子塔 / 会议动物园 / 倒放日）', () => {
     const list = filterEntries(entries, { ...base, kindFilter: 'apps', familyFilter: 'tool' });
-    expect(list.map((e) => e.id).sort()).toEqual(['web:countdown', 'web:pomodoro', 'web:unit-converter']);
+    expect(list.map((e) => e.id).sort()).toEqual(['web:countdown', 'web:dice-tower', 'web:meeting-zoo', 'web:pomodoro', 'web:reverse-day', 'web:unit-converter']);
   });
 
-  it('应用：原空分类已补齐（showcase=作品集，data=分账器）', () => {
-    expect(filterEntries(entries, { ...base, kindFilter: 'apps', familyFilter: 'showcase' }).map((e) => e.id)).toEqual(['web:portfolio']);
-    expect(filterEntries(entries, { ...base, kindFilter: 'apps', familyFilter: 'data' }).map((e) => e.id)).toEqual(['web:split-bill']);
+  it('应用：原空分类已补齐（showcase 含作品集 / 人类使用说明书 / 秘密基地门禁卡；data 含分账器等 4 个）', () => {
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', familyFilter: 'showcase' }).map((e) => e.id)).toEqual(['web:portfolio', 'web:human-manual', 'web:secret-base']);
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', familyFilter: 'data' }).map((e) => e.id)).toEqual(['web:split-bill', 'web:sentence-herbarium', 'web:subscription-monsters', 'web:life-nutrition']);
   });
 
-  it('应用：单能力 audio 得 2（番茄钟 + 白噪音）', () => {
+  it('应用：单能力 audio 得 13（含声音花园 / 节拍积木 / 和弦罗盘等）', () => {
     const list = filterEntries(entries, { ...base, kindFilter: 'apps', capabilities: ['audio'] });
-    expect(list.map((e) => e.id).sort()).toEqual(['web:pomodoro', 'web:white-noise']);
+    expect(list).toHaveLength(13);
+    for (const id of ['web:pomodoro', 'web:white-noise', 'web:sound-garden', 'web:beat-blocks', 'web:chord-compass']) {
+      expect(list.some((e) => e.id === id)).toBe(true);
+    }
   });
 
-  it('应用：多能力为 AND 关系（audio + storage 为番茄钟与白噪音）', () => {
+  it('应用：多能力为 AND 关系（audio + storage 13 个；audio + share-link = 心情天气 / 诗歌贩卖机 / 声音花园）', () => {
     const list = filterEntries(entries, { ...base, kindFilter: 'apps', capabilities: ['audio', 'storage'] });
-    expect(list.map((e) => e.id).sort()).toEqual(['web:pomodoro', 'web:white-noise']);
-    expect(filterEntries(entries, { ...base, kindFilter: 'apps', capabilities: ['audio', 'share-link'] })).toHaveLength(0);
+    expect(list).toHaveLength(13);
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', capabilities: ['audio', 'share-link'] }).map((e) => e.id).sort()).toEqual(['web:mood-weather', 'web:poem-vending', 'web:sound-garden']);
   });
 
-  it('应用：capabilities 同时含 image-export 与 svg-export 命中封面排版器与配色生成器', () => {
+  it('应用：capabilities 同时含 image-export 与 svg-export 命中 5 个', () => {
     const list = filterEntries(entries, { ...base, kindFilter: 'apps', capabilities: ['image-export', 'svg-export'] });
-    expect(list.map((e) => e.id)).toEqual(['web:cover-studio', 'web:color-palette']);
+    expect(list.map((e) => e.id).sort()).toEqual(['web:color-palette', 'web:cover-studio', 'web:name-loom', 'web:party-badge', 'web:pixel-atelier']);
   });
 
-  it('应用：family 与 capabilities 叠加', () => {
-    expect(filterEntries(entries, { ...base, kindFilter: 'apps', familyFilter: 'creative', capabilities: ['audio'] })).toHaveLength(1);
-    expect(filterEntries(entries, { ...base, kindFilter: 'apps', familyFilter: 'learning', capabilities: ['audio'] })).toHaveLength(0);
+  it('应用：family 与 capabilities 叠加（creative+audio=2；learning+audio=2）', () => {
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', familyFilter: 'creative', capabilities: ['audio'] }).map((e) => e.id).sort()).toEqual(['web:poem-vending', 'web:white-noise']);
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', familyFilter: 'learning', capabilities: ['audio'] }).map((e) => e.id).sort()).toEqual(['web:chord-compass', 'web:rubber-band']);
+  });
+
+  it('新能力筛选：webm / midi / print / json-import / file-import', () => {
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', capabilities: ['webm-export'] }).map((e) => e.id).sort()).toEqual(['web:paper-theater', 'web:type-walk']);
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', capabilities: ['midi-export'] }).map((e) => e.id).sort()).toEqual(['web:marble-records', 'web:rubber-band']);
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', capabilities: ['print'] })).toHaveLength(5);
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', capabilities: ['json-import'] }).map((e) => e.id).sort()).toEqual(['web:ink-observatory', 'web:paper-theater']);
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', capabilities: ['file-import'] }).map((e) => e.id)).toEqual(['web:word-aquarium']);
+  });
+
+  it('奇想 / 巧用 / Curio 搜索同义词命中', () => {
+    const whimsy = filterEntries(entries, { ...base, kindFilter: 'apps', query: '奇想' });
+    expect(whimsy).toHaveLength(29);
+    const clever = filterEntries(entries, { ...base, kindFilter: 'apps', query: '巧用' });
+    expect(clever).toHaveLength(19);
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', query: '招牌' })).toHaveLength(12);
   });
 
   it('搜索：中文标题、英文标题、标签、大小写与多词 AND', () => {
@@ -480,3 +535,59 @@ describe('catalog-filter：持久化与初始状态', () => {
     expect(r.selectedId).toBe('3d:lane-runner');
   });
 });
+
+describe('catalog-filter：场景入口与奇趣发现', () => {
+  it('8 个场景入口（想发呆 / 想搞点创作 / 想学点东西 / 想整点活 / 记录今天 / 开个会 / 办一场聚会 / 给游戏做宣传）', () => {
+    expect(SCENES).toHaveLength(8);
+    expect(SCENES.map((s) => s.id)).toEqual(['zone-out', 'create', 'learn', 'mischief', 'record', 'meeting', 'party', 'promo']);
+    expect(SCENES.map((s) => s.label)).toEqual(['想发呆', '想搞点创作', '想学点东西', '想整点活', '记录今天', '开个会', '办一场聚会', '给游戏做宣传']);
+    for (const s of SCENES) {
+      expect(s.labelEn).toMatch(/^[\x20-\x7e]+$/);
+      expect(s.icon.length).toBeGreaterThan(0);
+    }
+  });
+
+  it('每个场景入口都能筛出非空应用集合（数据来自 family / tags，不硬编码列表）', () => {
+    for (const s of SCENES) {
+      const list = filterEntries(entries, { ...base, kindFilter: 'apps', scene: s.id });
+      expect(list.length, `场景 ${s.id} 没有命中任何应用`).toBeGreaterThan(0);
+      expect(list.every((e) => e.appKind === 'app')).toBe(true);
+    }
+  });
+
+  it('scene=all / 缺省不过滤，且只在应用标签生效（游戏不受 scene 影响）', () => {
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', scene: 'all' })).toHaveLength(60);
+    expect(filterEntries(entries, { ...base, kindFilter: 'apps', scene: undefined })).toHaveLength(60);
+    expect(filterEntries(entries, { ...base, kindFilter: 'games', scene: 'party' })).toHaveLength(143);
+  });
+
+  it('matchesScene 未知场景 id 安全回退为全部命中', () => {
+    const pomo = entries.find((e) => e.id === 'web:pomodoro')!;
+    expect(matchesScene(pomo, 'all')).toBe(true);
+    expect(matchesScene(pomo, 'nope')).toBe(true);
+    expect(matchesScene(pomo, 'meeting')).toBe(true);
+  });
+
+  it('scene 与 family / capabilities / 搜索叠加为 AND', () => {
+    const partyRitual = filterEntries(entries, { ...base, kindFilter: 'apps', scene: 'party', familyFilter: 'marketing' });
+    expect(partyRitual.length).toBeGreaterThan(0);
+    expect(partyRitual.every((e) => e.appFamily === 'marketing')).toBe(true);
+    const withCap = filterEntries(entries, { ...base, kindFilter: 'apps', scene: 'mischief', capabilities: ['audio'] });
+    expect(withCap.every((e) => entryCapabilities(e).includes('audio'))).toBe(true);
+  });
+
+  it('scene 进 URL 且往返一致；非法 scene 回退 all；游戏标签下忽略 scene', () => {
+    const st: WorkbenchState = { ...base, kindFilter: 'apps', scene: 'party' };
+    const s = buildWorkbenchSearch(st, 'web:party-badge', 'web:pomodoro');
+    expect(new URLSearchParams(s).get('scene')).toBe('party');
+    const p = parseWorkbenchUrl(s, entries);
+    expect(p.kindFilter).toBe('apps');
+    const r = pickInitialState(entries, s);
+    expect(r.state.scene).toBe('party');
+    expect(r.selectedId).toBe('web:party-badge');
+    expect(pickInitialState(entries, '?tab=apps&scene=nope').state.scene).toBe('all');
+    expect(pickInitialState(entries, '?scene=party').state.kindFilter).toBe('apps');
+    expect(pickInitialState(entries, '?tab=games&scene=party').state.scene).toBe('all');
+  });
+});
+

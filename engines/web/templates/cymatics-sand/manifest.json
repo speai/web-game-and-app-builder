@@ -1,0 +1,94 @@
+{
+  "slug": "cymatics-sand",
+  "title": "声波沙盘",
+  "titleEn": "Cymatics Sand Table",
+  "tagline": "调一个频率，让沙粒自己走向节线",
+  "taglineEn": "Tune a frequency and let sand gather on nodal lines",
+  "summary": "调频率、振幅与激励点，最多 800 粒沙会向振动节线聚集形成克拉尼图形；可播放纯音，导出沙画 PNG 与配方 JSON。",
+  "summaryEn": "Adjust frequency, amplitude and drive point; up to 800 sand grains drift toward nodal lines into Chladni figures. Play a pure tone, export sand art PNG and recipe JSON.",
+  "appFamily": "sim",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "audio",
+    "image-export",
+    "json-export",
+    "storage"
+  ],
+  "tags": [
+    "声波",
+    "克拉尼",
+    "沙",
+    "cymatics",
+    "chladni",
+    "simulation"
+  ],
+  "glyph": "∷",
+  "tone": [
+    "#f9a8d4",
+    "#fef08a"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "A",
+  "flagship": true,
+  "season": 4,
+  "takeaway": "一张声波沙画 PNG + 配方 JSON",
+  "takeawayEn": "Cymatics sand PNG + recipe JSON",
+  "options": [
+    {
+      "key": "freq",
+      "kind": "range",
+      "label": "频率（相对值）",
+      "labelEn": "Frequency (relative)",
+      "default": 432,
+      "min": 110,
+      "max": 880,
+      "step": 1,
+      "unit": "Hz",
+      "unitEn": "Hz"
+    },
+    {
+      "key": "amp",
+      "kind": "range",
+      "label": "振幅",
+      "labelEn": "Amplitude",
+      "default": 70,
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "unitEn": "%"
+    },
+    {
+      "key": "drive",
+      "kind": "choice",
+      "label": "激励点",
+      "labelEn": "Drive point",
+      "default": "center",
+      "choices": [
+        {
+          "value": "center",
+          "label": "中心",
+          "labelEn": "Center"
+        },
+        {
+          "value": "edge",
+          "label": "边缘",
+          "labelEn": "Edge"
+        },
+        {
+          "value": "corner",
+          "label": "角落",
+          "labelEn": "Corner"
+        }
+      ]
+    }
+  ]
+}

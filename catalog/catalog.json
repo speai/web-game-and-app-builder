@@ -1,33 +1,36 @@
 {
   "schemaVersion": 1,
   "name": "SpecForge Catalog",
-  "generatedAt": "2027-01-01T10:36:32.347Z",
+  "generatedAt": "2027-01-01T15:34:59.512Z",
   "generatedBy": "scripts/build-catalog.mjs",
   "counts": {
-    "total": 155,
+    "total": 203,
     "byEngine": {
       "2d": 123,
       "3d": 20,
-      "web": 12
+      "web": 60
     },
     "byRuntime": {
       "2d": 123,
       "3d": 20,
-      "web": 12
+      "web": 60
     },
     "byKind": {
       "game": 143,
-      "app": 12
+      "app": 60
     },
     "byFamily": {
       "game": 143,
-      "tool": 3,
-      "learning": 2,
-      "marketing": 2,
-      "showcase": 1,
-      "creative": 1,
-      "data": 1,
-      "generator": 2
+      "tool": 6,
+      "learning": 10,
+      "marketing": 4,
+      "showcase": 3,
+      "creative": 8,
+      "data": 4,
+      "generator": 6,
+      "play": 6,
+      "ritual": 7,
+      "sim": 6
     },
     "byCategory": {
       "2d": {
@@ -57,13 +60,16 @@
         "动作肉鸽": 1
       },
       "web": {
-        "tool": 3,
-        "learning": 2,
-        "marketing": 2,
-        "showcase": 1,
-        "creative": 1,
-        "data": 1,
-        "generator": 2
+        "tool": 6,
+        "learning": 10,
+        "marketing": 4,
+        "showcase": 3,
+        "creative": 8,
+        "data": 4,
+        "generator": 6,
+        "play": 6,
+        "ritual": 7,
+        "sim": 6
       }
     }
   },
@@ -414,51 +420,69 @@
       "labelEn": "Web App Engine",
       "repoDir": "engines/web",
       "packageName": "@specforge/web-apps",
-      "version": "0.3.0-beta.1",
-      "description": "纯前端 Web 应用运行时：无远程依赖、可离线、可导出单文件 HTML / PWA 套件 / 静态站点包；配置面板支持选项、开关、数字与文本。",
-      "templateCount": 12,
+      "version": "0.7.0",
+      "description": "纯前端 Web 应用运行时（60 个：12 经典 + 48 奇趣实验室）：无远程依赖、可离线、可安装 PWA，支持 15 项能力（离线 / PWA / 声音 / 图片・SVG・音频・CSV・JSON・MIDI・WebM 导出 / 分享 / 存储 / 导入 / 打印）与 12 种富配置字段。",
+      "templateCount": 60,
       "categories": [
         {
           "id": "tool",
           "label": "工具",
           "labelEn": "Tools",
-          "count": 3
+          "count": 6
         },
         {
           "id": "learning",
           "label": "学习",
           "labelEn": "Learning",
-          "count": 2
+          "count": 10
         },
         {
           "id": "marketing",
           "label": "活动与营销",
           "labelEn": "Events & Marketing",
-          "count": 2
+          "count": 4
         },
         {
           "id": "showcase",
           "label": "展示",
           "labelEn": "Showcase",
-          "count": 1
+          "count": 3
         },
         {
           "id": "creative",
           "label": "创意生活",
           "labelEn": "Creative & Life",
-          "count": 1
+          "count": 8
         },
         {
           "id": "data",
           "label": "数据",
           "labelEn": "Data",
-          "count": 1
+          "count": 4
         },
         {
           "id": "generator",
           "label": "生成器",
           "labelEn": "Generators",
-          "count": 2
+          "count": 6
+        },
+        {
+          "id": "play",
+          "label": "奇趣互动",
+          "labelEn": "Curio Play",
+          "count": 6
+        },
+        {
+          "id": "ritual",
+          "label": "生活仪式",
+          "labelEn": "Daily Ritual",
+          "count": 7
+        },
+        {
+          "id": "sim",
+          "label": "模拟沙盘",
+          "labelEn": "Sandbox & Sim",
+          "count": 6
         }
       ],
       "themes": [
@@ -503,7 +527,13 @@
         "audio-export",
         "storage",
         "share-link",
-        "csv-export"
+        "csv-export",
+        "json-export",
+        "json-import",
+        "file-import",
+        "webm-export",
+        "midi-export",
+        "print"
       ],
       "exportFormats": [
         "single-html",
@@ -15366,7 +15396,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "tool",
-        "version": "0.3.0-beta.1",
+        "version": "0.7.0",
         "manifest": "engines/web/templates/pomodoro/manifest.json"
       }
     },
@@ -15497,7 +15527,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "tool",
-        "version": "0.3.0-beta.1",
+        "version": "0.7.0",
         "manifest": "engines/web/templates/unit-converter/manifest.json"
       }
     },
@@ -15614,7 +15644,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "learning",
-        "version": "0.3.0-beta.1",
+        "version": "0.7.0",
         "manifest": "engines/web/templates/flashcards/manifest.json"
       }
     },
@@ -15745,7 +15775,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "marketing",
-        "version": "0.3.0-beta.1",
+        "version": "0.7.0",
         "manifest": "engines/web/templates/event-landing/manifest.json"
       }
     },
@@ -15928,7 +15958,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "creative",
-        "version": "0.3.0-beta.1",
+        "version": "0.7.0",
         "manifest": "engines/web/templates/white-noise/manifest.json"
       }
     },
@@ -16107,7 +16137,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "generator",
-        "version": "0.3.0-beta.1",
+        "version": "0.7.0",
         "manifest": "engines/web/templates/cover-studio/manifest.json"
       }
     },
@@ -16219,7 +16249,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "tool",
-        "version": "0.3.0-beta.1",
+        "version": "0.7.0",
         "manifest": "engines/web/templates/countdown/manifest.json"
       }
     },
@@ -16324,7 +16354,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "learning",
-        "version": "0.3.0-beta.1",
+        "version": "0.7.0",
         "manifest": "engines/web/templates/quiz/manifest.json"
       }
     },
@@ -16453,7 +16483,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "marketing",
-        "version": "0.3.0-beta.1",
+        "version": "0.7.0",
         "manifest": "engines/web/templates/invitation/manifest.json"
       }
     },
@@ -16578,7 +16608,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "showcase",
-        "version": "0.3.0-beta.1",
+        "version": "0.7.0",
         "manifest": "engines/web/templates/portfolio/manifest.json"
       }
     },
@@ -16708,7 +16738,7 @@
       "engineMeta": {
         "badge": "Web",
         "family": "data",
-        "version": "0.3.0-beta.1",
+        "version": "0.7.0",
         "manifest": "engines/web/templates/split-bill/manifest.json"
       }
     },
@@ -16847,8 +16877,5353 @@
       "engineMeta": {
         "badge": "Web",
         "family": "generator",
-        "version": "0.3.0-beta.1",
+        "version": "0.7.0",
         "manifest": "engines/web/templates/color-palette/manifest.json"
+      }
+    },
+    {
+      "id": "web:sound-garden",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "play",
+      "curioType": "whimsy",
+      "difficulty": "A",
+      "flagship": true,
+      "season": 1,
+      "takeaway": "一段 8 小节旋律 WAV + 花园图",
+      "takeawayEn": "8-bar melody WAV + garden image",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "audio-export",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "slug": "sound-garden",
+      "order": 13,
+      "title": "声音花园",
+      "titleEn": "Sound Garden",
+      "tagline": "种下音符，长出一小段旋律",
+      "taglineEn": "Plant notes and grow a tiny melody",
+      "summary": "在方格花园里点下音符种子，看它们长成会发光的花；一键把花园的 8 小节循环合成 WAV，并带走花园图与种子链接。",
+      "summaryEn": "Plant note seeds in a grid garden, watch them bloom into glowing flowers, then render the 8-bar loop to WAV and take home a garden image and seed link.",
+      "category": {
+        "id": "play",
+        "label": "奇趣互动",
+        "labelEn": "Curio Play"
+      },
+      "tags": [
+        "音乐",
+        "花园",
+        "生成",
+        "声音",
+        "music",
+        "garden",
+        "loop"
+      ],
+      "sourceDir": "engines/web/templates/sound-garden",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "✿",
+        "toneA": "#7dd3fc",
+        "toneB": "#86efac"
+      },
+      "options": [
+        {
+          "key": "scale",
+          "kind": "choice",
+          "label": "音阶",
+          "labelEn": "Scale",
+          "default": "pentatonic",
+          "choices": [
+            {
+              "value": "pentatonic",
+              "label": "五声音阶",
+              "labelEn": "Pentatonic"
+            },
+            {
+              "value": "major",
+              "label": "大调",
+              "labelEn": "Major"
+            },
+            {
+              "value": "minor",
+              "label": "小调",
+              "labelEn": "Minor"
+            }
+          ]
+        },
+        {
+          "key": "tempo",
+          "kind": "range",
+          "label": "速度",
+          "labelEn": "Tempo",
+          "default": 96,
+          "min": 60,
+          "max": 144,
+          "step": 4,
+          "unit": "BPM",
+          "unitEn": "BPM"
+        },
+        {
+          "key": "gridSize",
+          "kind": "range",
+          "label": "花园边长",
+          "labelEn": "Garden side",
+          "default": 5,
+          "min": 4,
+          "max": 7,
+          "step": 1
+        },
+        {
+          "key": "bg",
+          "kind": "color",
+          "label": "夜色底色",
+          "labelEn": "Night color",
+          "default": "#101a2c"
+        }
+      ],
+      "optionCount": 4,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "play",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/sound-garden/manifest.json"
+      }
+    },
+    {
+      "id": "web:mood-weather",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "ritual",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 1,
+      "takeaway": "一张心情天气明信片",
+      "takeawayEn": "A mood-weather postcard",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "slug": "mood-weather",
+      "order": 14,
+      "title": "心情天气瓶",
+      "titleEn": "Mood Weather Bottle",
+      "tagline": "把今天的心情装进一只会起雾的瓶子",
+      "taglineEn": "Bottle today’s mood as its own tiny weather",
+      "summary": "选一种心情天气、写一句备注、摇一摇瓶子；瓶中的云雨会按你的心情变化，并能保存成一张可寄出的天气明信片。",
+      "summaryEn": "Pick a mood weather, leave a note and shake the bottle. The clouds and rain inside respond to your mood; keep it as a postcard to send.",
+      "category": {
+        "id": "ritual",
+        "label": "生活仪式",
+        "labelEn": "Daily Ritual"
+      },
+      "tags": [
+        "心情",
+        "天气",
+        "仪式",
+        "mood",
+        "weather",
+        "bottle"
+      ],
+      "sourceDir": "engines/web/templates/mood-weather",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "☁",
+        "toneA": "#a5b4fc",
+        "toneB": "#f0abfc"
+      },
+      "options": [
+        {
+          "key": "mood",
+          "kind": "choice",
+          "label": "默认天气",
+          "labelEn": "Default weather",
+          "default": "cloudy",
+          "choices": [
+            {
+              "value": "sunny",
+              "label": "晴",
+              "labelEn": "Sunny"
+            },
+            {
+              "value": "cloudy",
+              "label": "多云",
+              "labelEn": "Cloudy"
+            },
+            {
+              "value": "rainy",
+              "label": "小雨",
+              "labelEn": "Rainy"
+            },
+            {
+              "value": "storm",
+              "label": "雷雨",
+              "labelEn": "Storm"
+            },
+            {
+              "value": "snow",
+              "label": "初雪",
+              "labelEn": "Snow"
+            }
+          ]
+        },
+        {
+          "key": "intensity",
+          "kind": "range",
+          "label": "情绪浓度",
+          "labelEn": "Intensity",
+          "default": 55,
+          "min": 10,
+          "max": 100,
+          "step": 5,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "key": "note",
+          "kind": "textarea",
+          "label": "瓶身备注",
+          "labelEn": "Bottle note",
+          "default": "今天像一杯放凉了的乌龙茶。",
+          "defaultEn": "Today feels like a cup of oolong tea gone cold.",
+          "maxLength": 180
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "ritual",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/mood-weather/manifest.json"
+      }
+    },
+    {
+      "id": "web:paper-theater",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "play",
+      "curioType": "whimsy",
+      "difficulty": "S",
+      "flagship": true,
+      "season": 1,
+      "takeaway": "一段 6 秒纸偶戏 WebM + 海报 + 场景 JSON",
+      "takeawayEn": "6-second WebM + poster + scene JSON",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "json-import",
+        "storage",
+        "webm-export"
+      ],
+      "slug": "paper-theater",
+      "order": 15,
+      "title": "纸片剧场",
+      "titleEn": "Paper Theater",
+      "tagline": "三张纸片，六秒钟的一出小戏",
+      "taglineEn": "Three paper cutouts, one six-second play",
+      "summary": "拖动纸片角色并打关键帧，灯光与幕布会跟着走；可录 6 秒 WebM，也能导出海报与场景 JSON（不支持录制时自动降级为三张关键帧）。",
+      "summaryEn": "Drag paper actors and set keyframes while lights and curtains follow. Record a 6-second WebM, or export a poster and scene JSON with a keyframe fallback.",
+      "category": {
+        "id": "play",
+        "label": "奇趣互动",
+        "labelEn": "Curio Play"
+      },
+      "tags": [
+        "纸偶",
+        "动画",
+        "剧场",
+        "paper",
+        "theater",
+        "animation"
+      ],
+      "sourceDir": "engines/web/templates/paper-theater",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "⌂",
+        "toneA": "#fb7185",
+        "toneB": "#fbbf24"
+      },
+      "options": [
+        {
+          "key": "playTitle",
+          "kind": "text",
+          "label": "剧目名",
+          "labelEn": "Play title",
+          "default": "月台与纸月亮",
+          "defaultEn": "The Platform and the Paper Moon",
+          "maxLength": 32
+        },
+        {
+          "key": "paperTone",
+          "kind": "color",
+          "label": "纸片主色",
+          "labelEn": "Paper tint",
+          "default": "#f4d8a8"
+        },
+        {
+          "key": "curtain",
+          "kind": "choice",
+          "label": "幕布",
+          "labelEn": "Curtain",
+          "default": "crimson",
+          "choices": [
+            {
+              "value": "crimson",
+              "label": "绛红",
+              "labelEn": "Crimson"
+            },
+            {
+              "value": "midnight",
+              "label": "夜蓝",
+              "labelEn": "Midnight"
+            },
+            {
+              "value": "moss",
+              "label": "苔绿",
+              "labelEn": "Moss"
+            }
+          ]
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "play",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/paper-theater/manifest.json"
+      }
+    },
+    {
+      "id": "web:word-aquarium",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "play",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": true,
+      "season": 1,
+      "takeaway": "一张水族馆图 + 词库 JSON",
+      "takeawayEn": "Aquarium PNG + word-library JSON",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "file-import",
+        "storage",
+        "share-link"
+      ],
+      "slug": "word-aquarium",
+      "order": 16,
+      "title": "词海水族馆",
+      "titleEn": "Word Aquarium",
+      "tagline": "把词语放进水里，它们会游成鱼群",
+      "taglineEn": "Drop words into water and watch them swim as fish",
+      "summary": "输入词语，每个词会按字符哈希长成一条字母鱼；可以投喂、种水草、翻图鉴，把整缸鱼带走成 PNG、词库 JSON 或分享链接。",
+      "summaryEn": "Each word becomes a letter-fish shaped by its own hash. Feed them, plant kelp, browse the field guide and take the tank home as PNG, word-library JSON or a share link.",
+      "category": {
+        "id": "play",
+        "label": "奇趣互动",
+        "labelEn": "Curio Play"
+      },
+      "tags": [
+        "词语",
+        "水族馆",
+        "鱼群",
+        "word",
+        "aquarium",
+        "fish"
+      ],
+      "sourceDir": "engines/web/templates/word-aquarium",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "◈",
+        "toneA": "#38bdf8",
+        "toneB": "#2dd4bf"
+      },
+      "options": [
+        {
+          "key": "words",
+          "kind": "list",
+          "label": "鱼群词表（每行一个）",
+          "labelEn": "Fish words (one per line)",
+          "default": [
+            "月光的背面",
+            "会飞的鲸",
+            "凌晨三点",
+            "纸做的海",
+            "慢速流星"
+          ],
+          "defaultEn": [
+            "Moonlight's Far Side",
+            "The Flying Whale",
+            "3 A.M.",
+            "A Sea of Paper",
+            "Slow Shooting Star"
+          ],
+          "maxLength": 24,
+          "maxItems": 16
+        },
+        {
+          "key": "feed",
+          "kind": "range",
+          "label": "默认鱼食量",
+          "labelEn": "Default feed",
+          "default": 3,
+          "min": 1,
+          "max": 6,
+          "step": 1
+        },
+        {
+          "key": "tone",
+          "kind": "color",
+          "label": "海水主色",
+          "labelEn": "Water color",
+          "default": "#0ea5e9"
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "play",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/word-aquarium/manifest.json"
+      }
+    },
+    {
+      "id": "web:dream-luggage",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "ritual",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": true,
+      "season": 1,
+      "takeaway": "梦境行李牌 PNG / PDF + 梦境 JSON",
+      "takeawayEn": "Dream tag PNG/PDF + dream JSON",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "storage",
+        "print"
+      ],
+      "slug": "dream-luggage",
+      "order": 17,
+      "title": "梦境寄存处",
+      "titleEn": "Dream Left-Luggage",
+      "tagline": "把昨晚的梦存进柜台，明天再来取",
+      "taglineEn": "Check last night’s dream at the counter and pick it up tomorrow",
+      "summary": "写下梦境、挑一种梦境天气封存成行李牌；次日按本地日期取件并补一句“带回了什么”，可导出 PNG、JSON 或无头 PDF 打印。分享默认脱敏。",
+      "summaryEn": "Write down a dream, choose its weather and seal it as a luggage tag. Pick it up the next day by local date, add what you brought back, and export PNG, JSON or a print-ready PDF. Sharing is redacted by default.",
+      "category": {
+        "id": "ritual",
+        "label": "生活仪式",
+        "labelEn": "Daily Ritual"
+      },
+      "tags": [
+        "梦境",
+        "寄存",
+        "仪式",
+        "dream",
+        "luggage",
+        "journal"
+      ],
+      "sourceDir": "engines/web/templates/dream-luggage",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "▣",
+        "toneA": "#c084fc",
+        "toneB": "#f9a8d4"
+      },
+      "options": [
+        {
+          "key": "dream",
+          "kind": "textarea",
+          "label": "默认梦境",
+          "labelEn": "Default dream",
+          "default": "I rode a night bus pulled by whales through a breathing tunnel.",
+          "maxLength": 300
+        },
+        {
+          "key": "weather",
+          "kind": "choice",
+          "label": "梦境天气",
+          "labelEn": "Dream weather",
+          "default": "fog",
+          "choices": [
+            {
+              "value": "fog",
+              "label": "起雾",
+              "labelEn": "Fog"
+            },
+            {
+              "value": "star",
+              "label": "星雨",
+              "labelEn": "Star rain"
+            },
+            {
+              "value": "wind",
+              "label": "逆风",
+              "labelEn": "Headwind"
+            },
+            {
+              "value": "snow",
+              "label": "无声雪",
+              "labelEn": "Silent snow"
+            }
+          ]
+        },
+        {
+          "key": "date",
+          "kind": "date",
+          "label": "寄存日期",
+          "labelEn": "Drop-off date",
+          "default": "2027-01-01"
+        },
+        {
+          "key": "mask",
+          "kind": "toggle",
+          "label": "分享时脱敏",
+          "labelEn": "Redact on share",
+          "default": true
+        }
+      ],
+      "optionCount": 4,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "ritual",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/dream-luggage/manifest.json"
+      }
+    },
+    {
+      "id": "web:dice-tower",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "tool",
+      "curioType": "clever",
+      "difficulty": "A",
+      "flagship": false,
+      "season": 1,
+      "takeaway": "一张骰子塔结构图",
+      "takeawayEn": "A dice-tower structure image",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "image-export",
+        "storage"
+      ],
+      "slug": "dice-tower",
+      "order": 18,
+      "title": "骰子塔",
+      "titleEn": "Dice Tower",
+      "tagline": "把今天的选择叠成一座摇摇欲坠的塔",
+      "taglineEn": "Stack today’s choices into a wobbling tower",
+      "summary": "选骰子数量与面数，掷出后按点数一层层叠塔；历史记录会保存你的“塔高纪录”，塔身可导出一张结构图。",
+      "summaryEn": "Choose dice count and sides, roll and stack the results into a tower. A local record keeps your tallest tower, and you can export the structure as an image.",
+      "category": {
+        "id": "tool",
+        "label": "工具",
+        "labelEn": "Tools"
+      },
+      "tags": [
+        "骰子",
+        "随机",
+        "决策",
+        "dice",
+        "random",
+        "tower"
+      ],
+      "sourceDir": "engines/web/templates/dice-tower",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "⚄",
+        "toneA": "#fbbf24",
+        "toneB": "#fb923c"
+      },
+      "options": [
+        {
+          "key": "dice",
+          "kind": "range",
+          "label": "骰子数量",
+          "labelEn": "Dice count",
+          "default": 5,
+          "min": 3,
+          "max": 8,
+          "step": 1
+        },
+        {
+          "key": "sides",
+          "kind": "choice",
+          "label": "骰子面数",
+          "labelEn": "Dice sides",
+          "default": "d6",
+          "choices": [
+            {
+              "value": "d6",
+              "label": "六面骰",
+              "labelEn": "d6"
+            },
+            {
+              "value": "d8",
+              "label": "八面骰",
+              "labelEn": "d8"
+            },
+            {
+              "value": "d12",
+              "label": "十二面骰",
+              "labelEn": "d12"
+            },
+            {
+              "value": "d20",
+              "label": "二十面骰",
+              "labelEn": "d20"
+            }
+          ]
+        },
+        {
+          "key": "question",
+          "kind": "text",
+          "label": "待决定的问题",
+          "labelEn": "Question to decide",
+          "default": "今晚吃什么？",
+          "defaultEn": "What’s for dinner tonight?",
+          "maxLength": 40
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "tool",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/dice-tower/manifest.json"
+      }
+    },
+    {
+      "id": "web:human-manual",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "showcase",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 1,
+      "takeaway": "人类使用说明书 PNG / PDF",
+      "takeawayEn": "Owner’s manual PNG/PDF",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "print"
+      ],
+      "slug": "human-manual",
+      "order": 19,
+      "title": "人类使用说明书",
+      "titleEn": "Human Owner’s Manual",
+      "tagline": "给一个人类写一页正经又离谱的说明书",
+      "taglineEn": "A deadpan manual for one very human human",
+      "summary": "选型号、填名称、挑几条“出厂特性”，生成一页带安全警告、保养建议与故障排查的纸质说明书；支持 PNG 与可打印 PDF。",
+      "summaryEn": "Pick a model, name the human and choose factory traits to produce a paper manual with warnings, care tips and troubleshooting. Export PNG or a print-ready PDF.",
+      "category": {
+        "id": "showcase",
+        "label": "展示",
+        "labelEn": "Showcase"
+      },
+      "tags": [
+        "说明书",
+        "人类",
+        "幽默",
+        "manual",
+        "human",
+        "fictional"
+      ],
+      "sourceDir": "engines/web/templates/human-manual",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "☰",
+        "toneA": "#fde68a",
+        "toneB": "#fca5a5"
+      },
+      "options": [
+        {
+          "key": "owner",
+          "kind": "text",
+          "label": "人类名称",
+          "labelEn": "Human name",
+          "default": "小陈",
+          "defaultEn": "Xiao Chen",
+          "maxLength": 20
+        },
+        {
+          "key": "model",
+          "kind": "choice",
+          "label": "型号",
+          "labelEn": "Model",
+          "default": "night-owl",
+          "choices": [
+            {
+              "value": "night-owl",
+              "label": "夜猫型 N-7",
+              "labelEn": "Night Owl N-7"
+            },
+            {
+              "value": "sunny",
+              "label": "晨光型 S-2",
+              "labelEn": "Sunny S-2"
+            },
+            {
+              "value": "snack",
+              "label": "零食驱动型 E-9",
+              "labelEn": "Snack-powered E-9"
+            }
+          ]
+        },
+        {
+          "key": "traits",
+          "kind": "select-multi",
+          "label": "出厂特性",
+          "labelEn": "Factory traits",
+          "default": [
+            "overthinking",
+            "naps",
+            "snacks"
+          ],
+          "choices": [
+            {
+              "value": "overthinking",
+              "label": "爱想太多",
+              "labelEn": "Overthinking"
+            },
+            {
+              "value": "naps",
+              "label": "随时待机",
+              "labelEn": "Instant naps"
+            },
+            {
+              "value": "snacks",
+              "label": "零食续航",
+              "labelEn": "Snack powered"
+            },
+            {
+              "value": "plants",
+              "label": "会和植物说话",
+              "labelEn": "Talks to plants"
+            }
+          ]
+        },
+        {
+          "key": "note",
+          "kind": "textarea",
+          "label": "特别警告",
+          "labelEn": "Special warning",
+          "default": "请勿在凌晨两点打开购物软件。",
+          "defaultEn": "Do not open shopping apps at 2 a.m.",
+          "maxLength": 140
+        }
+      ],
+      "optionCount": 4,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "showcase",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/human-manual/manifest.json"
+      }
+    },
+    {
+      "id": "web:nonsense-bureau",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "generator",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 1,
+      "takeaway": "一份虚构公文 PNG / PDF",
+      "takeawayEn": "A fictional notice PNG/PDF",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "print",
+        "share-link"
+      ],
+      "slug": "nonsense-bureau",
+      "order": 20,
+      "title": "一本正经办事处",
+      "titleEn": "Deadpan Nonsense Bureau",
+      "tagline": "把鸡毛蒜皮办成一份像模像样的公文",
+      "taglineEn": "Turn tiny nonsense into an impressively official notice",
+      "summary": "选一种公文类型、填事由与期限，生成带文号、签发人与“虚构，仅供娱乐”水印的公文；可导出 PNG、PDF 或分享链接。",
+      "summaryEn": "Pick a notice type, enter the reason and deadline, and get a numbered official-looking document marked “Fiction, for fun”. Export PNG, PDF or a share link.",
+      "category": {
+        "id": "generator",
+        "label": "生成器",
+        "labelEn": "Generators"
+      },
+      "tags": [
+        "公文",
+        "生成器",
+        "幽默",
+        "notice",
+        "generator",
+        "fictional"
+      ],
+      "sourceDir": "engines/web/templates/nonsense-bureau",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "▤",
+        "toneA": "#f87171",
+        "toneB": "#fdba74"
+      },
+      "options": [
+        {
+          "key": "docType",
+          "kind": "choice",
+          "label": "公文类型",
+          "labelEn": "Document type",
+          "default": "notice",
+          "choices": [
+            {
+              "value": "notice",
+              "label": "关于……的通知",
+              "labelEn": "Notice"
+            },
+            {
+              "value": "certificate",
+              "label": "奇想资格证书",
+              "labelEn": "Certificate"
+            },
+            {
+              "value": "permit",
+              "label": "临时准许证",
+              "labelEn": "Permit"
+            }
+          ]
+        },
+        {
+          "key": "matter",
+          "kind": "text",
+          "label": "事由",
+          "labelEn": "Matter",
+          "default": "批准自己周末睡到自然醒",
+          "defaultEn": "Approve my own plan to sleep in on weekends",
+          "maxLength": 50
+        },
+        {
+          "key": "signer",
+          "kind": "text",
+          "label": "签发人",
+          "labelEn": "Signer",
+          "default": "时间管理局（虚构）",
+          "defaultEn": "Bureau of Time (Fictional)",
+          "maxLength": 30
+        },
+        {
+          "key": "deadline",
+          "kind": "date",
+          "label": "有效期至",
+          "labelEn": "Valid until",
+          "default": "2027-12-31"
+        }
+      ],
+      "optionCount": 4,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "generator",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/nonsense-bureau/manifest.json"
+      }
+    },
+    {
+      "id": "web:pocket-galaxy",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "sim",
+      "curioType": "clever",
+      "difficulty": "A",
+      "flagship": false,
+      "season": 1,
+      "takeaway": "一张星系轨道图",
+      "takeawayEn": "A galaxy orbit image",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "slug": "pocket-galaxy",
+      "order": 21,
+      "title": "指尖星系",
+      "titleEn": "Pocket Galaxy",
+      "tagline": "在掌心拖出一团会记住轨迹的小星系",
+      "taglineEn": "Drag a tiny galaxy that remembers its orbits",
+      "summary": "在画布上添加或拖动恒星与行星，实时看到相互引力下的轨道尾迹；自带三组轨道预设与 PNG 快照。",
+      "summaryEn": "Add or drag stars and planets and watch trails form under live gravity. Includes three orbit presets and PNG snapshots.",
+      "category": {
+        "id": "sim",
+        "label": "模拟沙盘",
+        "labelEn": "Sandbox & Sim"
+      },
+      "tags": [
+        "引力",
+        "星系",
+        "沙盒",
+        "galaxy",
+        "gravity",
+        "sandbox"
+      ],
+      "sourceDir": "engines/web/templates/pocket-galaxy",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "◌",
+        "toneA": "#818cf8",
+        "toneB": "#38bdf8"
+      },
+      "options": [
+        {
+          "key": "preset",
+          "kind": "choice",
+          "label": "初始星系",
+          "labelEn": "Starting system",
+          "default": "binary",
+          "choices": [
+            {
+              "value": "binary",
+              "label": "双星港湾",
+              "labelEn": "Binary harbor"
+            },
+            {
+              "value": "ring",
+              "label": "行星环舞",
+              "labelEn": "Ring dance"
+            },
+            {
+              "value": "solo",
+              "label": "孤星与彗星",
+              "labelEn": "Lone star & comet"
+            }
+          ]
+        },
+        {
+          "key": "gravity",
+          "kind": "range",
+          "label": "引力强度",
+          "labelEn": "Gravity strength",
+          "default": 60,
+          "min": 20,
+          "max": 100,
+          "step": 5,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "key": "trails",
+          "kind": "toggle",
+          "label": "显示轨迹",
+          "labelEn": "Show trails",
+          "default": true
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "sim",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/pocket-galaxy/manifest.json"
+      }
+    },
+    {
+      "id": "web:breath-conductor",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "ritual",
+      "curioType": "clever",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 1,
+      "takeaway": "一张呼吸谱卡",
+      "takeawayEn": "A breath score card",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "image-export",
+        "storage"
+      ],
+      "slug": "breath-conductor",
+      "order": 22,
+      "title": "呼吸指挥家",
+      "titleEn": "Breath Conductor",
+      "tagline": "跟着一颗会伸缩的圆，把呼吸排成乐句",
+      "taglineEn": "Shape your breath into phrases with a breathing orb",
+      "summary": "选 4-7-8、盒式呼吸或自定义节奏，圆环随吸气、屏息、呼气伸缩并轻响提示音；完成后保存一张呼吸谱卡。",
+      "summaryEn": "Choose 4-7-8, box breathing or a custom rhythm. The orb expands and contracts with soft cues, then saves a breath score card.",
+      "category": {
+        "id": "ritual",
+        "label": "生活仪式",
+        "labelEn": "Daily Ritual"
+      },
+      "tags": [
+        "呼吸",
+        "放松",
+        "节奏",
+        "breath",
+        "calm",
+        "ritual"
+      ],
+      "sourceDir": "engines/web/templates/breath-conductor",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "◯",
+        "toneA": "#5eead4",
+        "toneB": "#a7f3d0"
+      },
+      "options": [
+        {
+          "key": "pattern",
+          "kind": "choice",
+          "label": "呼吸法",
+          "labelEn": "Pattern",
+          "default": "478",
+          "choices": [
+            {
+              "value": "478",
+              "label": "4-7-8 放松",
+              "labelEn": "4-7-8 unwind"
+            },
+            {
+              "value": "box",
+              "label": "4-4-4-4 盒式",
+              "labelEn": "Box 4-4-4-4"
+            },
+            {
+              "value": "custom",
+              "label": "自定义",
+              "labelEn": "Custom"
+            }
+          ]
+        },
+        {
+          "key": "cycles",
+          "kind": "range",
+          "label": "练习轮数",
+          "labelEn": "Cycles",
+          "default": 4,
+          "min": 2,
+          "max": 8,
+          "step": 1
+        },
+        {
+          "key": "inhale",
+          "kind": "range",
+          "label": "吸气秒数（自定义）",
+          "labelEn": "Inhale seconds (custom)",
+          "default": 4,
+          "min": 2,
+          "max": 8,
+          "step": 1
+        },
+        {
+          "key": "exhale",
+          "kind": "range",
+          "label": "呼气秒数（自定义）",
+          "labelEn": "Exhale seconds (custom)",
+          "default": 6,
+          "min": 3,
+          "max": 12,
+          "step": 1
+        }
+      ],
+      "optionCount": 4,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "ritual",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/breath-conductor/manifest.json"
+      }
+    },
+    {
+      "id": "web:neologism-forge",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "creative",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 1,
+      "takeaway": "一张生词词卡",
+      "takeawayEn": "A new-word card",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "slug": "neologism-forge",
+      "order": 23,
+      "title": "生词制造局",
+      "titleEn": "Neologism Forge",
+      "tagline": "把三个词根焊成一个字典里还没有的词",
+      "taglineEn": "Weld three roots into a word no dictionary owns",
+      "summary": "从词头、词根、词尾三列里挑零件，锻造一个新词，自动生成读音、释义和例句；可收藏成短语录并导出词卡。",
+      "summaryEn": "Pick a prefix, root and suffix to forge a new word with pronunciation, definition and example. Collect it in a lexicon and export a word card.",
+      "category": {
+        "id": "creative",
+        "label": "创意生活",
+        "labelEn": "Creative & Life"
+      },
+      "tags": [
+        "造词",
+        "语言",
+        "生成",
+        "neologism",
+        "word",
+        "forge"
+      ],
+      "sourceDir": "engines/web/templates/neologism-forge",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "✦",
+        "toneA": "#f0abfc",
+        "toneB": "#c4b5fd"
+      },
+      "options": [
+        {
+          "key": "style",
+          "kind": "choice",
+          "label": "词感",
+          "labelEn": "Flavor",
+          "default": "poetic",
+          "choices": [
+            {
+              "value": "poetic",
+              "label": "诗性",
+              "labelEn": "Poetic"
+            },
+            {
+              "value": "technical",
+              "label": "技术感",
+              "labelEn": "Technical"
+            },
+            {
+              "value": "cozy",
+              "label": "生活感",
+              "labelEn": "Cozy"
+            }
+          ]
+        },
+        {
+          "key": "seed",
+          "kind": "text",
+          "label": "灵感种子",
+          "labelEn": "Seed",
+          "default": "月光",
+          "defaultEn": "Moonlight",
+          "maxLength": 24
+        },
+        {
+          "key": "count",
+          "kind": "range",
+          "label": "候选数量",
+          "labelEn": "Candidates",
+          "default": 3,
+          "min": 1,
+          "max": 5,
+          "step": 1
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "creative",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/neologism-forge/manifest.json"
+      }
+    },
+    {
+      "id": "web:ink-observatory",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "sim",
+      "curioType": "whimsy",
+      "difficulty": "A",
+      "flagship": true,
+      "season": 1,
+      "takeaway": "一张墨图 PNG + 可回放墨方 JSON",
+      "takeawayEn": "Ink artwork PNG + replayable recipe JSON",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "json-import",
+        "storage"
+      ],
+      "slug": "ink-observatory",
+      "order": 24,
+      "title": "墨滴观察室",
+      "titleEn": "Ink Drop Observatory",
+      "tagline": "滴一滴墨，看它用七百颗粒子慢慢散开",
+      "taglineEn": "Drop ink and watch 700 particles slowly bloom",
+      "summary": "在清水里滴墨、按住拖动搅出水流、开启“长时间曝光”让扩散定格成画；可带走墨图 PNG、墨方 JSON（可再导入），粒子上限 700。",
+      "summaryEn": "Drop ink into water, drag to stir currents and switch on long exposure to let diffusion settle into art. Export PNG or an importable ink recipe JSON; capped at 700 particles.",
+      "category": {
+        "id": "sim",
+        "label": "模拟沙盘",
+        "labelEn": "Sandbox & Sim"
+      },
+      "tags": [
+        "墨",
+        "流体",
+        "观察",
+        "ink",
+        "fluid",
+        "simulation"
+      ],
+      "sourceDir": "engines/web/templates/ink-observatory",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "◉",
+        "toneA": "#94a3b8",
+        "toneB": "#60a5fa"
+      },
+      "options": [
+        {
+          "key": "inkColor",
+          "kind": "color",
+          "label": "墨色",
+          "labelEn": "Ink color",
+          "default": "#2563eb"
+        },
+        {
+          "key": "viscosity",
+          "kind": "choice",
+          "label": "水流黏度",
+          "labelEn": "Viscosity",
+          "default": "medium",
+          "choices": [
+            {
+              "value": "light",
+              "label": "清",
+              "labelEn": "Light"
+            },
+            {
+              "value": "medium",
+              "label": "适中",
+              "labelEn": "Medium"
+            },
+            {
+              "value": "thick",
+              "label": "浓",
+              "labelEn": "Thick"
+            }
+          ]
+        },
+        {
+          "key": "drops",
+          "kind": "range",
+          "label": "初始墨滴",
+          "labelEn": "Initial drops",
+          "default": 5,
+          "min": 1,
+          "max": 10,
+          "step": 1
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "sim",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/ink-observatory/manifest.json"
+      }
+    },
+    {
+      "id": "web:hanzi-autopsy",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "learning",
+      "curioType": "whimsy",
+      "difficulty": "A",
+      "flagship": true,
+      "season": 2,
+      "takeaway": "汉字解剖卡 PNG + 收藏 JSON",
+      "takeawayEn": "Character dissection card PNG + collection JSON",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "storage"
+      ],
+      "slug": "hanzi-autopsy",
+      "order": 25,
+      "title": "汉字解剖台",
+      "titleEn": "Hanzi Dissection Table",
+      "tagline": "把常用字拆开看它的骨头与器官",
+      "taglineEn": "Take common characters apart, bone by bone",
+      "summary": "从 32 个常用字里挑一个，按部件拆开再拼回去；拖拽部件可验证正误，展示拼音、义项与词例，并导出解剖卡与收藏 JSON（拆解数据经人工审校）。",
+      "summaryEn": "Pick one of 32 common characters, take its components apart and rebuild it. Drag components to check your answer, see pinyin, meaning and words, then export a dissection card and collection JSON (decomposition data reviewed by hand).",
+      "category": {
+        "id": "learning",
+        "label": "学习",
+        "labelEn": "Learning"
+      },
+      "tags": [
+        "汉字",
+        "部件",
+        "学习",
+        "hanzi",
+        "character",
+        "learning"
+      ],
+      "sourceDir": "engines/web/templates/hanzi-autopsy",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "字",
+        "toneA": "#fbbf24",
+        "toneB": "#f87171"
+      },
+      "options": [
+        {
+          "key": "char",
+          "kind": "choice",
+          "label": "默认汉字",
+          "labelEn": "Default character",
+          "default": "明",
+          "choices": [
+            {
+              "value": "明",
+              "label": "明",
+              "labelEn": "明"
+            },
+            {
+              "value": "休",
+              "label": "休",
+              "labelEn": "休"
+            },
+            {
+              "value": "森",
+              "label": "森",
+              "labelEn": "森"
+            },
+            {
+              "value": "看",
+              "label": "看",
+              "labelEn": "看"
+            }
+          ]
+        },
+        {
+          "key": "showPinyin",
+          "kind": "toggle",
+          "label": "显示拼音",
+          "labelEn": "Show pinyin",
+          "default": true
+        },
+        {
+          "key": "showWords",
+          "kind": "toggle",
+          "label": "显示词例",
+          "labelEn": "Show example words",
+          "default": true
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "learning",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/hanzi-autopsy/manifest.json"
+      }
+    },
+    {
+      "id": "web:chord-compass",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "learning",
+      "curioType": "clever",
+      "difficulty": "A",
+      "flagship": false,
+      "season": 2,
+      "takeaway": "一张和弦罗盘图",
+      "takeawayEn": "A chord compass chart",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "image-export",
+        "storage"
+      ],
+      "slug": "chord-compass",
+      "order": 26,
+      "title": "和弦罗盘",
+      "titleEn": "Chord Compass",
+      "tagline": "转动五度圈，把和弦关系听出来",
+      "taglineEn": "Turn the circle of fifths and hear chord relationships",
+      "summary": "在五度圈上选根音与大小调，罗盘会高亮级数、列出和弦音并弹奏分解和弦；可导出带指板提示的 PNG 和弦图。",
+      "summaryEn": "Pick a root and major/minor mode on the circle of fifths; the compass highlights scale degrees, lists chord tones and plays an arpeggio. Export a PNG chord chart with voicing hints.",
+      "category": {
+        "id": "learning",
+        "label": "学习",
+        "labelEn": "Learning"
+      },
+      "tags": [
+        "和弦",
+        "五度圈",
+        "音乐",
+        "chord",
+        "music",
+        "circle of fifths"
+      ],
+      "sourceDir": "engines/web/templates/chord-compass",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "◎",
+        "toneA": "#f472b6",
+        "toneB": "#fbbf24"
+      },
+      "options": [
+        {
+          "key": "root",
+          "kind": "choice",
+          "label": "根音",
+          "labelEn": "Root",
+          "default": "C",
+          "choices": [
+            {
+              "value": "C",
+              "label": "C",
+              "labelEn": "C"
+            },
+            {
+              "value": "G",
+              "label": "G",
+              "labelEn": "G"
+            },
+            {
+              "value": "D",
+              "label": "D",
+              "labelEn": "D"
+            },
+            {
+              "value": "A",
+              "label": "A",
+              "labelEn": "A"
+            },
+            {
+              "value": "F",
+              "label": "F",
+              "labelEn": "F"
+            },
+            {
+              "value": "Bb",
+              "label": "降B",
+              "labelEn": "B♭"
+            },
+            {
+              "value": "Eb",
+              "label": "降E",
+              "labelEn": "E♭"
+            },
+            {
+              "value": "Ab",
+              "label": "降A",
+              "labelEn": "A♭"
+            }
+          ]
+        },
+        {
+          "key": "mode",
+          "kind": "choice",
+          "label": "调式",
+          "labelEn": "Mode",
+          "default": "major",
+          "choices": [
+            {
+              "value": "major",
+              "label": "大调",
+              "labelEn": "Major"
+            },
+            {
+              "value": "minor",
+              "label": "小调",
+              "labelEn": "Minor"
+            }
+          ]
+        },
+        {
+          "key": "seventh",
+          "kind": "toggle",
+          "label": "加入七音",
+          "labelEn": "Include sevenths",
+          "default": true
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "learning",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/chord-compass/manifest.json"
+      }
+    },
+    {
+      "id": "web:function-garden",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "learning",
+      "curioType": "clever",
+      "difficulty": "A",
+      "flagship": false,
+      "season": 2,
+      "takeaway": "一张函数花园图",
+      "takeawayEn": "A function garden image",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "slug": "function-garden",
+      "order": 27,
+      "title": "函数花园",
+      "titleEn": "Function Garden",
+      "tagline": "每一条函数曲线，都是一株会长大的植物",
+      "taglineEn": "Every function curve grows like a plant",
+      "summary": "选函数家族并拖动参数 a、b、c，画布会实时生长出带花瓣与叶片的曲线，标出零点与顶点；可保存成函数花园 PNG。",
+      "summaryEn": "Choose a function family and drag a, b, c; the canvas grows a curve with petals and leaves, marks roots and vertices, and exports a function-garden PNG.",
+      "category": {
+        "id": "learning",
+        "label": "学习",
+        "labelEn": "Learning"
+      },
+      "tags": [
+        "函数",
+        "图像",
+        "数学",
+        "function",
+        "math",
+        "garden"
+      ],
+      "sourceDir": "engines/web/templates/function-garden",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "ƒ",
+        "toneA": "#4ade80",
+        "toneB": "#facc15"
+      },
+      "options": [
+        {
+          "key": "fn",
+          "kind": "choice",
+          "label": "函数家族",
+          "labelEn": "Function family",
+          "default": "poly",
+          "choices": [
+            {
+              "value": "poly",
+              "label": "二次函数",
+              "labelEn": "Quadratic"
+            },
+            {
+              "value": "sin",
+              "label": "正弦波",
+              "labelEn": "Sine"
+            },
+            {
+              "value": "exp",
+              "label": "指数曲线",
+              "labelEn": "Exponential"
+            },
+            {
+              "value": "abs",
+              "label": "绝对值",
+              "labelEn": "Absolute value"
+            }
+          ]
+        },
+        {
+          "key": "a",
+          "kind": "range",
+          "label": "参数 a",
+          "labelEn": "Parameter a",
+          "default": 1,
+          "min": -3,
+          "max": 3,
+          "step": 0.1
+        },
+        {
+          "key": "b",
+          "kind": "range",
+          "label": "参数 b",
+          "labelEn": "Parameter b",
+          "default": 0,
+          "min": -3,
+          "max": 3,
+          "step": 0.1
+        },
+        {
+          "key": "c",
+          "kind": "range",
+          "label": "参数 c",
+          "labelEn": "Parameter c",
+          "default": 0,
+          "min": -3,
+          "max": 3,
+          "step": 0.1
+        }
+      ],
+      "optionCount": 4,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "learning",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/function-garden/manifest.json"
+      }
+    },
+    {
+      "id": "web:biased-dice",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "learning",
+      "curioType": "clever",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 2,
+      "takeaway": "一张偏心骰子实验图",
+      "takeawayEn": "A biased-dice experiment chart",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "slug": "biased-dice",
+      "order": 28,
+      "title": "偏心骰子实验室",
+      "titleEn": "Biased Dice Lab",
+      "tagline": "把骰子灌铅，再亲眼看偏差如何出现",
+      "taglineEn": "Load a die and watch bias emerge before your eyes",
+      "summary": "选一面作为“偏心面”并调灌铅程度，模拟 100 / 1000 / 10000 次投掷；直方图对比理论分布，导出实验图。",
+      "summaryEn": "Pick a favored face and a load level, simulate 100 / 1000 / 10000 rolls, compare histogram with theory and export the chart.",
+      "category": {
+        "id": "learning",
+        "label": "学习",
+        "labelEn": "Learning"
+      },
+      "tags": [
+        "概率",
+        "骰子",
+        "实验",
+        "probability",
+        "dice",
+        "simulation"
+      ],
+      "sourceDir": "engines/web/templates/biased-dice",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "⚁",
+        "toneA": "#fdba74",
+        "toneB": "#f472b6"
+      },
+      "options": [
+        {
+          "key": "biasFace",
+          "kind": "range",
+          "label": "偏心面",
+          "labelEn": "Biased face",
+          "default": 6,
+          "min": 1,
+          "max": 6,
+          "step": 1
+        },
+        {
+          "key": "load",
+          "kind": "range",
+          "label": "灌铅程度",
+          "labelEn": "Load level",
+          "default": 35,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "key": "rolls",
+          "kind": "choice",
+          "label": "模拟次数",
+          "labelEn": "Rolls",
+          "default": "1000",
+          "choices": [
+            {
+              "value": "100",
+              "label": "100 次",
+              "labelEn": "100 rolls"
+            },
+            {
+              "value": "1000",
+              "label": "1000 次",
+              "labelEn": "1,000 rolls"
+            },
+            {
+              "value": "10000",
+              "label": "10000 次",
+              "labelEn": "10,000 rolls"
+            }
+          ]
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "learning",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/biased-dice/manifest.json"
+      }
+    },
+    {
+      "id": "web:memory-palace",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "learning",
+      "curioType": "whimsy",
+      "difficulty": "A",
+      "flagship": false,
+      "season": 2,
+      "takeaway": "一张记忆宫殿图",
+      "takeawayEn": "A memory palace image",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "slug": "memory-palace",
+      "order": 29,
+      "title": "记忆宫殿建造师",
+      "titleEn": "Memory Palace Builder",
+      "tagline": "把十个词挂进六间房，再闭眼走一遍",
+      "taglineEn": "Hang ten words in six rooms, then walk them blind",
+      "summary": "在六间房里摆放图标与词条，生成一条穿越房间的记忆路线；随后隐藏词条进行回访测试，可导出宫殿图与卡片。",
+      "summaryEn": "Place icons and words across six rooms, generate a memory route, then hide the labels and take a recall walk. Export the palace image.",
+      "category": {
+        "id": "learning",
+        "label": "学习",
+        "labelEn": "Learning"
+      },
+      "tags": [
+        "记忆",
+        "宫殿",
+        "学习",
+        "memory",
+        "palace",
+        "recall"
+      ],
+      "sourceDir": "engines/web/templates/memory-palace",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "⌗",
+        "toneA": "#c4b5fd",
+        "toneB": "#67e8f9"
+      },
+      "options": [
+        {
+          "key": "items",
+          "kind": "list",
+          "label": "记忆词条（每行一个）",
+          "labelEn": "Memory items (one per line)",
+          "default": [
+            "钥匙",
+            "鲸鱼",
+            "灯塔",
+            "橘子",
+            "月亮",
+            "梯子"
+          ],
+          "defaultEn": [
+            "Key",
+            "Whale",
+            "Lighthouse",
+            "Orange",
+            "Moon",
+            "Ladder"
+          ],
+          "maxLength": 16,
+          "maxItems": 12
+        },
+        {
+          "key": "theme",
+          "kind": "choice",
+          "label": "宫殿风格",
+          "labelEn": "Palace style",
+          "default": "attic",
+          "choices": [
+            {
+              "value": "attic",
+              "label": "阁楼",
+              "labelEn": "Attic"
+            },
+            {
+              "value": "museum",
+              "label": "博物馆",
+              "labelEn": "Museum"
+            },
+            {
+              "value": "garden",
+              "label": "温室",
+              "labelEn": "Greenhouse"
+            }
+          ]
+        },
+        {
+          "key": "hide",
+          "kind": "toggle",
+          "label": "先隐藏词条",
+          "labelEn": "Start hidden",
+          "default": false
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "learning",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/memory-palace/manifest.json"
+      }
+    },
+    {
+      "id": "web:rubber-band",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "learning",
+      "curioType": "whimsy",
+      "difficulty": "A",
+      "flagship": false,
+      "season": 2,
+      "takeaway": "一段橡皮筋 riff WAV + MIDI",
+      "takeawayEn": "A rubber-band riff WAV + MIDI",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "audio-export",
+        "midi-export",
+        "storage"
+      ],
+      "slug": "rubber-band",
+      "order": 30,
+      "title": "橡皮筋琴房",
+      "titleEn": "Rubber Band Studio",
+      "tagline": "拨动屏幕上的橡皮筋，录下一小段 riff",
+      "taglineEn": "Pluck on-screen rubber bands and record a riff",
+      "summary": "在琴枕与琴桥之间拨动橡皮筋，用 Karplus-Strong 物理建模发声；可录一段并导出 WAV 与 MIDI，音高与张力可调。",
+      "summaryEn": "Pluck rubber bands stretched between nut and bridge with Karplus-Strong synthesis. Record a phrase and export WAV and MIDI, with adjustable pitch and tension.",
+      "category": {
+        "id": "learning",
+        "label": "学习",
+        "labelEn": "Learning"
+      },
+      "tags": [
+        "橡皮筋",
+        "物理建模",
+        "音乐",
+        "rubber band",
+        "pluck",
+        "midi"
+      ],
+      "sourceDir": "engines/web/templates/rubber-band",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "∿",
+        "toneA": "#fda4af",
+        "toneB": "#fcd34d"
+      },
+      "options": [
+        {
+          "key": "tuning",
+          "kind": "choice",
+          "label": "定弦",
+          "labelEn": "Tuning",
+          "default": "pentatonic",
+          "choices": [
+            {
+              "value": "pentatonic",
+              "label": "五声音阶",
+              "labelEn": "Pentatonic"
+            },
+            {
+              "value": "major",
+              "label": "大调",
+              "labelEn": "Major"
+            },
+            {
+              "value": "blues",
+              "label": "蓝调",
+              "labelEn": "Blues"
+            }
+          ]
+        },
+        {
+          "key": "tension",
+          "kind": "range",
+          "label": "皮筋张力",
+          "labelEn": "Tension",
+          "default": 55,
+          "min": 20,
+          "max": 85,
+          "step": 5,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "key": "bands",
+          "kind": "range",
+          "label": "皮筋数量",
+          "labelEn": "Bands",
+          "default": 5,
+          "min": 4,
+          "max": 8,
+          "step": 1
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "learning",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/rubber-band/manifest.json"
+      }
+    },
+    {
+      "id": "web:measure-zoo",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "learning",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 2,
+      "takeaway": "一张量词动物园门票",
+      "takeawayEn": "A measure-word zoo ticket",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "slug": "measure-zoo",
+      "order": 31,
+      "title": "量词动物园",
+      "titleEn": "Measure-Word Zoo",
+      "tagline": "一只猫、一峰骆驼、一尾鱼：量词用错，动物会抗议",
+      "taglineEn": "One cat, one camel, one fish: wrong classifiers make animals protest",
+      "summary": "选动物与数量，答对量词才能把它请进园区；动物会按量词变化表情，可攒出一张 Zoo 门票 PNG 或分享链接。",
+      "summaryEn": "Pick an animal and quantity, choose the right Chinese measure word to welcome it in. Animals react, and you can collect a Zoo ticket PNG or share link.",
+      "category": {
+        "id": "learning",
+        "label": "学习",
+        "labelEn": "Learning"
+      },
+      "tags": [
+        "量词",
+        "动物",
+        "中文",
+        "measure word",
+        "zoo",
+        "quiz"
+      ],
+      "sourceDir": "engines/web/templates/measure-zoo",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "☺",
+        "toneA": "#fb923c",
+        "toneB": "#bef264"
+      },
+      "options": [
+        {
+          "key": "animal",
+          "kind": "choice",
+          "label": "默认动物",
+          "labelEn": "Default animal",
+          "default": "cat",
+          "choices": [
+            {
+              "value": "cat",
+              "label": "猫",
+              "labelEn": "Cat"
+            },
+            {
+              "value": "horse",
+              "label": "马",
+              "labelEn": "Horse"
+            },
+            {
+              "value": "fish",
+              "label": "鱼",
+              "labelEn": "Fish"
+            },
+            {
+              "value": "camel",
+              "label": "骆驼",
+              "labelEn": "Camel"
+            },
+            {
+              "value": "bird",
+              "label": "鸟",
+              "labelEn": "Bird"
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "kind": "range",
+          "label": "数量",
+          "labelEn": "Count",
+          "default": 1,
+          "min": 1,
+          "max": 9,
+          "step": 1
+        },
+        {
+          "key": "cjk",
+          "kind": "toggle",
+          "label": "显示汉字提示",
+          "labelEn": "Show Hanzi hints",
+          "default": true
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "learning",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/measure-zoo/manifest.json"
+      }
+    },
+    {
+      "id": "web:awkward-museum",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "ritual",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 2,
+      "takeaway": "一张展品标签 PNG",
+      "takeawayEn": "A museum label PNG",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "slug": "awkward-museum",
+      "order": 32,
+      "title": "社死博物馆",
+      "titleEn": "Museum of Awkward Moments",
+      "tagline": "把尴尬瞬间装裱起来，它就没那么尴尬了",
+      "taglineEn": "Frame an awkward moment and it loses its grip",
+      "summary": "写下一件小尴尬，选展厅和年份，生成带展签、策展人按语的博物馆藏品卡；可保存并通过链接分享，默认脱敏。",
+      "summaryEn": "Write a small awkward moment, pick a gallery and year, and generate a museum label with curator notes. Save or share a redacted link.",
+      "category": {
+        "id": "ritual",
+        "label": "生活仪式",
+        "labelEn": "Daily Ritual"
+      },
+      "tags": [
+        "社死",
+        "博物馆",
+        "幽默",
+        "awkward",
+        "museum",
+        "fictional"
+      ],
+      "sourceDir": "engines/web/templates/awkward-museum",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "▧",
+        "toneA": "#fda4af",
+        "toneB": "#c4b5fd"
+      },
+      "options": [
+        {
+          "key": "story",
+          "kind": "textarea",
+          "label": "尴尬瞬间",
+          "labelEn": "Awkward moment",
+          "default": "在电梯里对陌生人喊了一声“妈”。",
+          "defaultEn": "Called a stranger “Mom” in the elevator.",
+          "maxLength": 220
+        },
+        {
+          "key": "hall",
+          "kind": "choice",
+          "label": "展厅",
+          "labelEn": "Gallery",
+          "default": "daily",
+          "choices": [
+            {
+              "value": "daily",
+              "label": "日常失误厅",
+              "labelEn": "Daily Mishaps"
+            },
+            {
+              "value": "public",
+              "label": "公共场合厅",
+              "labelEn": "Public Places"
+            },
+            {
+              "value": "digital",
+              "label": "互联网考古厅",
+              "labelEn": "Internet Relics"
+            }
+          ]
+        },
+        {
+          "key": "year",
+          "kind": "text",
+          "label": "年份",
+          "labelEn": "Year",
+          "default": "2026",
+          "maxLength": 8
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "ritual",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/awkward-museum/manifest.json"
+      }
+    },
+    {
+      "id": "web:wish-freezer",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "ritual",
+      "curioType": "clever",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 2,
+      "takeaway": "一张愿望冰块图",
+      "takeawayEn": "A wish-in-ice image",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "slug": "wish-freezer",
+      "order": 33,
+      "title": "愿望冷静柜",
+      "titleEn": "Wish Cooler",
+      "tagline": "先冻起来，过几天还想要再拿出来",
+      "taglineEn": "Freeze it first; thaw it later if you still want it",
+      "summary": "把冲动愿望写下来封进“冰块”，设定冷静天数；到期后按本地日期解冻，决定“还想要”还是“算了”，并保存几块冰的图。",
+      "summaryEn": "Write an impulsive wish, freeze it in a block of ice and set a cooling period. When it thaws, decide whether you still want it; export an image of your ice blocks.",
+      "category": {
+        "id": "ritual",
+        "label": "生活仪式",
+        "labelEn": "Daily Ritual"
+      },
+      "tags": [
+        "愿望",
+        "冷静",
+        "消费",
+        "wish",
+        "cool down",
+        "ritual"
+      ],
+      "sourceDir": "engines/web/templates/wish-freezer",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "❄",
+        "toneA": "#bae6fd",
+        "toneB": "#93c5fd"
+      },
+      "options": [
+        {
+          "key": "wish",
+          "kind": "textarea",
+          "label": "想冻住的愿望",
+          "labelEn": "Wish to freeze",
+          "default": "买一台只会做吐司的机器。",
+          "defaultEn": "A toaster that only makes toast",
+          "maxLength": 160
+        },
+        {
+          "key": "days",
+          "kind": "range",
+          "label": "冷静天数",
+          "labelEn": "Cooling days",
+          "default": 3,
+          "min": 1,
+          "max": 14,
+          "step": 1,
+          "unit": "天",
+          "unitEn": "days"
+        },
+        {
+          "key": "unlock",
+          "kind": "date",
+          "label": "解冻日期",
+          "labelEn": "Thaw date",
+          "default": "2027-01-04"
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "ritual",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/wish-freezer/manifest.json"
+      }
+    },
+    {
+      "id": "web:reverse-day",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "tool",
+      "curioType": "clever",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 2,
+      "takeaway": "一张倒放日程卡",
+      "takeawayEn": "A reversed-day card",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "audio"
+      ],
+      "slug": "reverse-day",
+      "order": 34,
+      "title": "倒放一天",
+      "titleEn": "Day in Reverse",
+      "tagline": "把今天的日程倒过来演一遍，看看哪里最荒诞",
+      "taglineEn": "Play today’s schedule backwards and spot the absurdity",
+      "summary": "按行输入今天的日程，工具会倒序生成一条“倒放时间线”，配上一段倒退提示音与可导出的倒放日程卡。",
+      "summaryEn": "Enter your day’s schedule line by line to get a reversed timeline with a rewinding sound cue and an exportable card.",
+      "category": {
+        "id": "tool",
+        "label": "工具",
+        "labelEn": "Tools"
+      },
+      "tags": [
+        "日程",
+        "倒放",
+        "时间",
+        "reverse",
+        "schedule",
+        "tool"
+      ],
+      "sourceDir": "engines/web/templates/reverse-day",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "◀",
+        "toneA": "#fdba74",
+        "toneB": "#93c5fd"
+      },
+      "options": [
+        {
+          "key": "startTime",
+          "kind": "time",
+          "label": "开始时间",
+          "labelEn": "Start time",
+          "default": "09:00"
+        },
+        {
+          "key": "items",
+          "kind": "list",
+          "label": "今日日程（每行一项）",
+          "labelEn": "Today’s schedule (one per line)",
+          "default": [
+            "09:00 开会",
+            "11:00 改方案",
+            "14:00 喝咖啡",
+            "18:30 回家",
+            "23:00 刷手机"
+          ],
+          "defaultEn": [
+            "09:00 Meeting",
+            "11:00 Revise the proposal",
+            "14:00 Coffee break",
+            "18:30 Head home",
+            "23:00 Scroll on the phone"
+          ],
+          "maxLength": 40,
+          "maxItems": 16
+        },
+        {
+          "key": "sound",
+          "kind": "toggle",
+          "label": "播放倒退提示音",
+          "labelEn": "Play rewind tone",
+          "default": true
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "tool",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/reverse-day/manifest.json"
+      }
+    },
+    {
+      "id": "web:meeting-zoo",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "tool",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 2,
+      "takeaway": "一张会议动物园座次图",
+      "takeawayEn": "A meeting-zoo seating chart",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "slug": "meeting-zoo",
+      "order": 35,
+      "title": "会议动物园",
+      "titleEn": "Meeting Zoo",
+      "tagline": "把会议里的每种角色认成一只动物",
+      "taglineEn": "Map every meeting role to its inner animal",
+      "summary": "输入参会者名字，系统会按顺序分配会议动物角色（猫头鹰、狐狸、鹦鹉、树懒……），生成一张草原座次图 PNG。",
+      "summaryEn": "Enter attendee names and assign each a meeting animal (owl, fox, parrot, sloth and more), then export a savanna seating chart PNG.",
+      "category": {
+        "id": "tool",
+        "label": "工具",
+        "labelEn": "Tools"
+      },
+      "tags": [
+        "会议",
+        "角色",
+        "幽默",
+        "meeting",
+        "zoo",
+        "roles"
+      ],
+      "sourceDir": "engines/web/templates/meeting-zoo",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "♞",
+        "toneA": "#f9a8d4",
+        "toneB": "#fde68a"
+      },
+      "options": [
+        {
+          "key": "people",
+          "kind": "list",
+          "label": "参会者（每行一个）",
+          "labelEn": "Attendees (one per line)",
+          "default": [
+            "阿青",
+            "小周",
+            "陈总",
+            "Lily",
+            "老吴"
+          ],
+          "defaultEn": [
+            "A-Qing",
+            "Xiao Zhou",
+            "Director Chen",
+            "Lily",
+            "Old Wu"
+          ],
+          "maxLength": 18,
+          "maxItems": 12
+        },
+        {
+          "key": "meeting",
+          "kind": "text",
+          "label": "会议名称",
+          "labelEn": "Meeting name",
+          "default": "周一早会",
+          "defaultEn": "Monday morning stand-up",
+          "maxLength": 30
+        }
+      ],
+      "optionCount": 2,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "tool",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/meeting-zoo/manifest.json"
+      }
+    },
+    {
+      "id": "web:weekday8",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "ritual",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 2,
+      "takeaway": "一张星期八存单 PNG",
+      "takeawayEn": "A Weekday Eight certificate",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "slug": "weekday8",
+      "order": 36,
+      "title": "星期八交易所",
+      "titleEn": "Weekday Eight Exchange",
+      "tagline": "用攒下的空闲小时，换一点星期八",
+      "taglineEn": "Trade saved idle hours for a little Weekday Eight",
+      "summary": "把“早睡半小时”“少刷十分钟”存进时间账本，兑换成只在日历之外的“星期八”额度；生成一张可分享的星期八存单 PNG。",
+      "summaryEn": "Deposit small wins like “asleep 30 minutes early” into a time ledger and trade them for Weekday Eight credits. Export a shareable certificate PNG.",
+      "category": {
+        "id": "ritual",
+        "label": "生活仪式",
+        "labelEn": "Daily Ritual"
+      },
+      "tags": [
+        "星期八",
+        "时间",
+        "仪式",
+        "weekday",
+        "ledger",
+        "fictional"
+      ],
+      "sourceDir": "engines/web/templates/weekday8",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "8",
+        "toneA": "#fcd34d",
+        "toneB": "#f472b6"
+      },
+      "options": [
+        {
+          "key": "balance",
+          "kind": "range",
+          "label": "初始星期八额度",
+          "labelEn": "Starting credits",
+          "default": 2,
+          "min": 0,
+          "max": 12,
+          "step": 0.5
+        },
+        {
+          "key": "deposit",
+          "kind": "range",
+          "label": "本次存入（分钟）",
+          "labelEn": "Deposit (minutes)",
+          "default": 30,
+          "min": 5,
+          "max": 120,
+          "step": 5
+        },
+        {
+          "key": "memo",
+          "kind": "text",
+          "label": "存入备注",
+          "labelEn": "Deposit note",
+          "default": "早睡半小时",
+          "defaultEn": "Lights out half an hour earlier",
+          "maxLength": 32
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "ritual",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/weekday8/manifest.json"
+      }
+    },
+    {
+      "id": "web:pixel-atelier",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "creative",
+      "curioType": "clever",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 3,
+      "takeaway": "一张像素画 PNG / SVG",
+      "takeawayEn": "A pixel artwork PNG/SVG",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "svg-export",
+        "storage"
+      ],
+      "slug": "pixel-atelier",
+      "order": 37,
+      "title": "像素画工坊",
+      "titleEn": "Pixel Atelier",
+      "tagline": "十六乘十六的格子，刚好够画一只怪东西",
+      "taglineEn": "A 16×16 grid is just enough for one odd little thing",
+      "summary": "在 16×16 像素画布上落笔、擦除、填色与镜像，实时保存到本地；可导出 PNG 或矢量 SVG 像素图。",
+      "summaryEn": "Draw, erase, fill and mirror on a 16×16 pixel canvas with local autosave. Export a PNG or vector SVG pixel artwork.",
+      "category": {
+        "id": "creative",
+        "label": "创意生活",
+        "labelEn": "Creative & Life"
+      },
+      "tags": [
+        "像素画",
+        "绘图",
+        "创作",
+        "pixel",
+        "drawing",
+        "svg"
+      ],
+      "sourceDir": "engines/web/templates/pixel-atelier",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "▦",
+        "toneA": "#f472b6",
+        "toneB": "#38bdf8"
+      },
+      "options": [
+        {
+          "key": "palette",
+          "kind": "select-multi",
+          "label": "可用色板",
+          "labelEn": "Palette",
+          "default": [
+            "#f8fafc",
+            "#f472b6",
+            "#38bdf8",
+            "#facc15",
+            "#4ade80",
+            "#111827"
+          ],
+          "choices": [
+            {
+              "value": "#f8fafc",
+              "label": "雪白",
+              "labelEn": "Snow"
+            },
+            {
+              "value": "#f472b6",
+              "label": "莓粉",
+              "labelEn": "Berry"
+            },
+            {
+              "value": "#38bdf8",
+              "label": "晴蓝",
+              "labelEn": "Sky"
+            },
+            {
+              "value": "#facc15",
+              "label": "柠黄",
+              "labelEn": "Lemon"
+            },
+            {
+              "value": "#4ade80",
+              "label": "芽绿",
+              "labelEn": "Sprout"
+            },
+            {
+              "value": "#111827",
+              "label": "墨黑",
+              "labelEn": "Ink"
+            }
+          ]
+        },
+        {
+          "key": "mirror",
+          "kind": "toggle",
+          "label": "左右镜像落笔",
+          "labelEn": "Mirror strokes",
+          "default": false
+        },
+        {
+          "key": "grid",
+          "kind": "range",
+          "label": "画布边长",
+          "labelEn": "Canvas side",
+          "default": 16,
+          "min": 8,
+          "max": 24,
+          "step": 4
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "creative",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/pixel-atelier/manifest.json"
+      }
+    },
+    {
+      "id": "web:type-walk",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "creative",
+      "curioType": "whimsy",
+      "difficulty": "S",
+      "flagship": true,
+      "season": 3,
+      "takeaway": "一段 5 秒字在散步 WebM + 海报 PNG + 编排 JSON",
+      "takeawayEn": "5-second WebM + poster PNG + choreography JSON",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "storage",
+        "webm-export"
+      ],
+      "slug": "type-walk",
+      "order": 38,
+      "title": "字在散步",
+      "titleEn": "Type Walk",
+      "tagline": "让每个字长出小短腿，排着队走起来",
+      "taglineEn": "Give every letter little legs and send them walking",
+      "summary": "输入一句话，每个字会长出程序化的腿与眼睛，按自己的节奏排成一队；可录 5 秒 WebM、导出海报 PNG 与编排 JSON（录制不可用时降级关键帧）。",
+      "summaryEn": "Enter a line of text; each glyph grows procedural legs and eyes and walks in its own rhythm. Record a 5-second WebM, or export poster PNG and choreography JSON with keyframe fallback.",
+      "category": {
+        "id": "creative",
+        "label": "创意生活",
+        "labelEn": "Creative & Life"
+      },
+      "tags": [
+        "文字",
+        "动画",
+        "角色",
+        "type",
+        "walk",
+        "animation"
+      ],
+      "sourceDir": "engines/web/templates/type-walk",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "彳",
+        "toneA": "#fbbf24",
+        "toneB": "#34d399"
+      },
+      "options": [
+        {
+          "key": "text",
+          "kind": "text",
+          "label": "散步的字",
+          "labelEn": "Walking text",
+          "default": "今天也慢慢走",
+          "defaultEn": "Slow walk today",
+          "maxLength": 18
+        },
+        {
+          "key": "walkSpeed",
+          "kind": "range",
+          "label": "步速",
+          "labelEn": "Walking speed",
+          "default": 45,
+          "min": 15,
+          "max": 90,
+          "step": 5,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "key": "ink",
+          "kind": "color",
+          "label": "字色",
+          "labelEn": "Ink color",
+          "default": "#fef3c7"
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "creative",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/type-walk/manifest.json"
+      }
+    },
+    {
+      "id": "web:marble-records",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "play",
+      "curioType": "whimsy",
+      "difficulty": "A",
+      "flagship": true,
+      "season": 3,
+      "takeaway": "一张唱片封套 PNG + 台面 JSON + 旋律 WAV/MIDI",
+      "takeawayEn": "Record-sleeve PNG + table JSON + melody WAV/MIDI",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "audio-export",
+        "midi-export",
+        "image-export",
+        "json-export",
+        "storage"
+      ],
+      "slug": "marble-records",
+      "order": 39,
+      "title": "弹珠唱片店",
+      "titleEn": "Marble Records",
+      "tagline": "让弹珠滚过钉板，替你把旋律敲出来",
+      "taglineEn": "Let a marble roll down pegs and play your record",
+      "summary": "在钉板上摆放斜坡、反弹钉与音阶块，放下弹珠看它滚落并敲出音符；可录成 8 小节合成 WAV、唱片封套 PNG 与台面 JSON（弹珠≤12、物件≤60）。",
+      "summaryEn": "Place ramps, pegs and note blocks, then drop a marble to bounce out a melody. Record an 8-bar synthesized WAV, a record-sleeve PNG and table JSON. Up to 12 marbles and 60 objects.",
+      "category": {
+        "id": "play",
+        "label": "奇趣互动",
+        "labelEn": "Curio Play"
+      },
+      "tags": [
+        "弹珠",
+        "物理",
+        "音乐",
+        "marble",
+        "records",
+        "physics"
+      ],
+      "sourceDir": "engines/web/templates/marble-records",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "●",
+        "toneA": "#f97316",
+        "toneB": "#f43f5e"
+      },
+      "options": [
+        {
+          "key": "scale",
+          "kind": "choice",
+          "label": "音阶",
+          "labelEn": "Scale",
+          "default": "pentatonic",
+          "choices": [
+            {
+              "value": "pentatonic",
+              "label": "五声音阶",
+              "labelEn": "Pentatonic"
+            },
+            {
+              "value": "major",
+              "label": "大调",
+              "labelEn": "Major"
+            },
+            {
+              "value": "minor",
+              "label": "小调",
+              "labelEn": "Minor"
+            }
+          ]
+        },
+        {
+          "key": "bpm",
+          "kind": "range",
+          "label": "录制速度",
+          "labelEn": "Recording tempo",
+          "default": 100,
+          "min": 70,
+          "max": 140,
+          "step": 5,
+          "unit": "BPM",
+          "unitEn": "BPM"
+        },
+        {
+          "key": "releaseX",
+          "kind": "range",
+          "label": "落球位置",
+          "labelEn": "Drop position",
+          "default": 50,
+          "min": 15,
+          "max": 85,
+          "step": 5,
+          "unit": "%",
+          "unitEn": "%"
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "play",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/marble-records/manifest.json"
+      }
+    },
+    {
+      "id": "web:monster-tailor",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "creative",
+      "curioType": "whimsy",
+      "difficulty": "A",
+      "flagship": true,
+      "season": 3,
+      "takeaway": "一张怪兽档案卡 PNG + 角色 JSON",
+      "takeawayEn": "Monster profile card PNG + character JSON",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "storage"
+      ],
+      "slug": "monster-tailor",
+      "order": 40,
+      "title": "怪兽裁缝铺",
+      "titleEn": "Monster Tailor",
+      "tagline": "拼一只会呼吸、会眨眼的小怪兽",
+      "taglineEn": "Stitch a little monster that breathes and blinks",
+      "summary": "从布身、眼睛、角、翅膀、尾巴和花纹里挑选零件，缝出一只会呼吸、会眨眼的怪兽，给它起名；可导出档案卡 PNG 与角色 JSON。",
+      "summaryEn": "Choose body cloth, eyes, horns, wings, tail and pattern to sew a breathing, blinking monster, then name it. Export a profile card PNG and character JSON.",
+      "category": {
+        "id": "creative",
+        "label": "创意生活",
+        "labelEn": "Creative & Life"
+      },
+      "tags": [
+        "怪兽",
+        "换装",
+        "角色",
+        "monster",
+        "tailor",
+        "character"
+      ],
+      "sourceDir": "engines/web/templates/monster-tailor",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "☹",
+        "toneA": "#a78bfa",
+        "toneB": "#34d399"
+      },
+      "options": [
+        {
+          "key": "name",
+          "kind": "text",
+          "label": "怪兽名字",
+          "labelEn": "Monster name",
+          "default": "毛球阿呜",
+          "defaultEn": "Fuzzball Awu",
+          "maxLength": 24
+        },
+        {
+          "key": "body",
+          "kind": "color",
+          "label": "布身颜色",
+          "labelEn": "Body color",
+          "default": "#8b5cf6"
+        },
+        {
+          "key": "eyes",
+          "kind": "choice",
+          "label": "眼睛",
+          "labelEn": "Eyes",
+          "default": "three",
+          "choices": [
+            {
+              "value": "two",
+              "label": "两只圆眼",
+              "labelEn": "Two round"
+            },
+            {
+              "value": "three",
+              "label": "三只小眼",
+              "labelEn": "Three dot"
+            },
+            {
+              "value": "sleepy",
+              "label": "困困眼",
+              "labelEn": "Sleepy"
+            }
+          ]
+        },
+        {
+          "key": "horns",
+          "kind": "choice",
+          "label": "角与翅膀",
+          "labelEn": "Horns & wings",
+          "default": "wing-horn",
+          "choices": [
+            {
+              "value": "none",
+              "label": "光溜溜",
+              "labelEn": "None"
+            },
+            {
+              "value": "horn",
+              "label": "小角",
+              "labelEn": "Horns"
+            },
+            {
+              "value": "wing-horn",
+              "label": "角与翅",
+              "labelEn": "Horns & wings"
+            }
+          ]
+        },
+        {
+          "key": "pattern",
+          "kind": "choice",
+          "label": "花纹",
+          "labelEn": "Pattern",
+          "default": "spots",
+          "choices": [
+            {
+              "value": "plain",
+              "label": "素布",
+              "labelEn": "Plain"
+            },
+            {
+              "value": "spots",
+              "label": "圆点",
+              "labelEn": "Spots"
+            },
+            {
+              "value": "stripes",
+              "label": "条纹",
+              "labelEn": "Stripes"
+            }
+          ]
+        }
+      ],
+      "optionCount": 5,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "creative",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/monster-tailor/manifest.json"
+      }
+    },
+    {
+      "id": "web:poem-vending",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "creative",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 3,
+      "takeaway": "一张诗句小票 PNG",
+      "takeawayEn": "A poem ticket PNG",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "slug": "poem-vending",
+      "order": 41,
+      "title": "诗句自动售货机",
+      "titleEn": "Poem Vending Machine",
+      "tagline": "投一枚灵感硬币，掉出一张刚封装的诗句",
+      "taglineEn": "Insert an inspiration coin and get a freshly sealed poem",
+      "summary": "选一个主题与“投币”按钮，售货机会从词池里滚出一张短诗小票并伴随清脆提示音；可导出小票 PNG 或分享链接。",
+      "summaryEn": "Choose a theme, press the coin button and the machine dispenses a short poem ticket with a bright chime. Export ticket PNG or share link.",
+      "category": {
+        "id": "creative",
+        "label": "创意生活",
+        "labelEn": "Creative & Life"
+      },
+      "tags": [
+        "诗",
+        "自动售货机",
+        "生成",
+        "poem",
+        "vending",
+        "generator"
+      ],
+      "sourceDir": "engines/web/templates/poem-vending",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "▥",
+        "toneA": "#fda4af",
+        "toneB": "#fcd34d"
+      },
+      "options": [
+        {
+          "key": "theme",
+          "kind": "choice",
+          "label": "主题",
+          "labelEn": "Theme",
+          "default": "night",
+          "choices": [
+            {
+              "value": "night",
+              "label": "夜色",
+              "labelEn": "Night"
+            },
+            {
+              "value": "city",
+              "label": "城市",
+              "labelEn": "City"
+            },
+            {
+              "value": "sea",
+              "label": "海风",
+              "labelEn": "Sea"
+            },
+            {
+              "value": "absurd",
+              "label": "荒诞",
+              "labelEn": "Absurd"
+            }
+          ]
+        },
+        {
+          "key": "lines",
+          "kind": "range",
+          "label": "行数",
+          "labelEn": "Lines",
+          "default": 4,
+          "min": 2,
+          "max": 6,
+          "step": 1
+        },
+        {
+          "key": "seed",
+          "kind": "text",
+          "label": "硬币编号",
+          "labelEn": "Coin code",
+          "default": "A-1027",
+          "maxLength": 16
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "creative",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/poem-vending/manifest.json"
+      }
+    },
+    {
+      "id": "web:weathering-type",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "generator",
+      "curioType": "whimsy",
+      "difficulty": "A",
+      "flagship": false,
+      "season": 3,
+      "takeaway": "一张风化字样 PNG",
+      "takeawayEn": "A weathered type specimen PNG",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "slug": "weathering-type",
+      "order": 42,
+      "title": "风化字厂",
+      "titleEn": "Weathering Type Foundry",
+      "tagline": "让一场雨，把字吹出缺角与锈迹",
+      "taglineEn": "Let rain chip and rust the letters over time",
+      "summary": "输入文字、选择风化方式（雨、风、锈、苔），逐轮让字体边缘被侵蚀与附着；可保存与导出一张风化字样 PNG。",
+      "summaryEn": "Enter text, choose weathering (rain, wind, rust, moss) and advance erosion round by round. Save and export a weathered type specimen PNG.",
+      "category": {
+        "id": "generator",
+        "label": "生成器",
+        "labelEn": "Generators"
+      },
+      "tags": [
+        "字体",
+        "风化",
+        "生成",
+        "weathering",
+        "type",
+        "texture"
+      ],
+      "sourceDir": "engines/web/templates/weathering-type",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "▒",
+        "toneA": "#94a3b8",
+        "toneB": "#fbbf24"
+      },
+      "options": [
+        {
+          "key": "text",
+          "kind": "text",
+          "label": "要风化的字",
+          "labelEn": "Text to weather",
+          "default": "SHIGURE",
+          "maxLength": 12
+        },
+        {
+          "key": "weather",
+          "kind": "choice",
+          "label": "风化方式",
+          "labelEn": "Weathering",
+          "default": "rain",
+          "choices": [
+            {
+              "value": "rain",
+              "label": "雨蚀",
+              "labelEn": "Rain"
+            },
+            {
+              "value": "wind",
+              "label": "风磨",
+              "labelEn": "Wind"
+            },
+            {
+              "value": "rust",
+              "label": "铁锈",
+              "labelEn": "Rust"
+            },
+            {
+              "value": "moss",
+              "label": "青苔",
+              "labelEn": "Moss"
+            }
+          ]
+        },
+        {
+          "key": "rounds",
+          "kind": "range",
+          "label": "风化轮数",
+          "labelEn": "Rounds",
+          "default": 12,
+          "min": 4,
+          "max": 24,
+          "step": 2
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "generator",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/weathering-type/manifest.json"
+      }
+    },
+    {
+      "id": "web:cosmic-lost-found",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "generator",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 3,
+      "takeaway": "一张宇宙失物招领回执 PNG",
+      "takeawayEn": "A cosmic lost-and-found receipt PNG",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "slug": "cosmic-lost-found",
+      "order": 43,
+      "title": "宇宙失物招领处",
+      "titleEn": "Cosmic Lost & Found",
+      "tagline": "你丢掉的东西，也许被某个星系捡到了",
+      "taglineEn": "What you lost may have been picked up by a galaxy",
+      "summary": "写下丢失的东西与最后出现的地点，系统会匹配一个“拾获星系”并生成失物招领回执；可导出 PNG 或分享链接。",
+      "summaryEn": "Describe what you lost and where you last saw it; the office matches it to a galaxy and issues a found-property receipt. Export PNG or share a link.",
+      "category": {
+        "id": "generator",
+        "label": "生成器",
+        "labelEn": "Generators"
+      },
+      "tags": [
+        "失物",
+        "宇宙",
+        "生成",
+        "lost and found",
+        "cosmic",
+        "fictional"
+      ],
+      "sourceDir": "engines/web/templates/cosmic-lost-found",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "✧",
+        "toneA": "#312e81",
+        "toneB": "#818cf8"
+      },
+      "options": [
+        {
+          "key": "item",
+          "kind": "text",
+          "label": "丢失的东西",
+          "labelEn": "Lost item",
+          "default": "一只总也找不到的袜子",
+          "defaultEn": "A sock that never finds its mate",
+          "maxLength": 40
+        },
+        {
+          "key": "place",
+          "kind": "text",
+          "label": "最后出现地点",
+          "labelEn": "Last seen place",
+          "default": "洗衣机深处",
+          "defaultEn": "Deep inside the washing machine",
+          "maxLength": 40
+        },
+        {
+          "key": "galaxy",
+          "kind": "choice",
+          "label": "匹配星系",
+          "labelEn": "Matched galaxy",
+          "default": "orb",
+          "choices": [
+            {
+              "value": "orb",
+              "label": "风车星系",
+              "labelEn": "Pinwheel"
+            },
+            {
+              "value": "whirl",
+              "label": "旋涡星系",
+              "labelEn": "Whirlpool"
+            },
+            {
+              "value": "dust",
+              "label": "尘埃带",
+              "labelEn": "Dust lane"
+            }
+          ]
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "generator",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/cosmic-lost-found/manifest.json"
+      }
+    },
+    {
+      "id": "web:sentence-herbarium",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "data",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 3,
+      "takeaway": "一张句子标本卡 PNG",
+      "takeawayEn": "A sentence specimen card PNG",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "slug": "sentence-herbarium",
+      "order": 44,
+      "title": "句子标本馆",
+      "titleEn": "Sentence Herbarium",
+      "tagline": "把一句话压成一片会开花的标本",
+      "taglineEn": "Press a sentence into a specimen that blooms",
+      "summary": "输入句子并“压制”，每个句子会按字词哈希长出独特的叶片与花；可挂在标本馆里并导出标本卡 PNG。",
+      "summaryEn": "Type a sentence and press it; its words’ hash grows a unique leaf-and-flower specimen. Collect them and export a specimen card PNG.",
+      "category": {
+        "id": "data",
+        "label": "数据",
+        "labelEn": "Data"
+      },
+      "tags": [
+        "句子",
+        "标本",
+        "植物",
+        "sentence",
+        "herbarium",
+        "generator"
+      ],
+      "sourceDir": "engines/web/templates/sentence-herbarium",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "❀",
+        "toneA": "#86efac",
+        "toneB": "#fde68a"
+      },
+      "options": [
+        {
+          "key": "sentence",
+          "kind": "textarea",
+          "label": "要收藏的句子",
+          "labelEn": "Sentence to keep",
+          "default": "傍晚的风把窗帘吹成了一面小帆。",
+          "defaultEn": "The evening breeze blew the curtain into a little sail.",
+          "maxLength": 120
+        },
+        {
+          "key": "leaf",
+          "kind": "choice",
+          "label": "叶片形状",
+          "labelEn": "Leaf shape",
+          "default": "lance",
+          "choices": [
+            {
+              "value": "lance",
+              "label": "披针形",
+              "labelEn": "Lance"
+            },
+            {
+              "value": "round",
+              "label": "圆叶",
+              "labelEn": "Round"
+            },
+            {
+              "value": "fern",
+              "label": "羽状",
+              "labelEn": "Fern"
+            }
+          ]
+        },
+        {
+          "key": "ink",
+          "kind": "color",
+          "label": "标本墨色",
+          "labelEn": "Specimen ink",
+          "default": "#15803d"
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "data",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/sentence-herbarium/manifest.json"
+      }
+    },
+    {
+      "id": "web:string-art",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "creative",
+      "curioType": "clever",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 3,
+      "takeaway": "一张弦丝画 PNG",
+      "takeawayEn": "A string-art PNG",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "slug": "string-art",
+      "order": 45,
+      "title": "弦丝画工作室",
+      "titleEn": "String Art Studio",
+      "tagline": "钉一圈钉子，用一根线绕出一幅几何画",
+      "taglineEn": "Ring a frame with pins and weave geometry from one thread",
+      "summary": "选钉子数量、绕线层数、种子与配色，生成一幅程序化弦丝画；可再点一次换一版，并导出 PNG。",
+      "summaryEn": "Pick pin count, thread layers, seed and colors to generate a procedural string-art piece, re-roll for a new version and export PNG.",
+      "category": {
+        "id": "creative",
+        "label": "创意生活",
+        "labelEn": "Creative & Life"
+      },
+      "tags": [
+        "弦丝画",
+        "几何",
+        "生成",
+        "string art",
+        "geometry",
+        "generative"
+      ],
+      "sourceDir": "engines/web/templates/string-art",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "✳",
+        "toneA": "#fdba74",
+        "toneB": "#7dd3fc"
+      },
+      "options": [
+        {
+          "key": "pins",
+          "kind": "range",
+          "label": "钉子数量",
+          "labelEn": "Pins",
+          "default": 48,
+          "min": 24,
+          "max": 96,
+          "step": 4
+        },
+        {
+          "key": "layers",
+          "kind": "range",
+          "label": "绕线层数",
+          "labelEn": "Thread layers",
+          "default": 6,
+          "min": 2,
+          "max": 12,
+          "step": 1
+        },
+        {
+          "key": "seed",
+          "kind": "text",
+          "label": "随机种子",
+          "labelEn": "Seed",
+          "default": "woven",
+          "maxLength": 20
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "creative",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/string-art/manifest.json"
+      }
+    },
+    {
+      "id": "web:beat-blocks",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "play",
+      "curioType": "clever",
+      "difficulty": "A",
+      "flagship": false,
+      "season": 3,
+      "takeaway": "一段 4 小节节拍 WAV",
+      "takeawayEn": "A 4-bar beat WAV",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "audio-export",
+        "storage"
+      ],
+      "slug": "beat-blocks",
+      "order": 46,
+      "title": "节拍积木",
+      "titleEn": "Beat Blocks",
+      "tagline": "四层积木叠一叠，鼓点就来了",
+      "taglineEn": "Stack four rows of blocks and there is your beat",
+      "summary": "在 4×8 步进格上点亮底鼓、军鼓、踩镲与合成音色，实时循环播放并导出 4 小节 WAV；格子状态自动保存。",
+      "summaryEn": "Light up kick, snare, hat and synth steps on a 4×8 grid, play the loop live and export a 4-bar WAV. Your pattern autosaves.",
+      "category": {
+        "id": "play",
+        "label": "奇趣互动",
+        "labelEn": "Curio Play"
+      },
+      "tags": [
+        "节拍",
+        "鼓机",
+        "音乐",
+        "beat",
+        "sequencer",
+        "blocks"
+      ],
+      "sourceDir": "engines/web/templates/beat-blocks",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "▚",
+        "toneA": "#22d3ee",
+        "toneB": "#f472b6"
+      },
+      "options": [
+        {
+          "key": "bpm",
+          "kind": "range",
+          "label": "速度",
+          "labelEn": "Tempo",
+          "default": 104,
+          "min": 70,
+          "max": 150,
+          "step": 2,
+          "unit": "BPM",
+          "unitEn": "BPM"
+        },
+        {
+          "key": "kit",
+          "kind": "choice",
+          "label": "鼓组",
+          "labelEn": "Kit",
+          "default": "lofi",
+          "choices": [
+            {
+              "value": "lofi",
+              "label": "低保真",
+              "labelEn": "Lo-fi"
+            },
+            {
+              "value": "electro",
+              "label": "电子",
+              "labelEn": "Electro"
+            },
+            {
+              "value": "toy",
+              "label": "玩具",
+              "labelEn": "Toy"
+            }
+          ]
+        },
+        {
+          "key": "swing",
+          "kind": "range",
+          "label": "摇摆",
+          "labelEn": "Swing",
+          "default": 10,
+          "min": 0,
+          "max": 40,
+          "step": 5,
+          "unit": "%",
+          "unitEn": "%"
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "play",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/beat-blocks/manifest.json"
+      }
+    },
+    {
+      "id": "web:name-loom",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "generator",
+      "curioType": "clever",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 3,
+      "takeaway": "一条名字织带 PNG / SVG",
+      "takeawayEn": "A name band PNG/SVG",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "svg-export",
+        "storage",
+        "share-link"
+      ],
+      "slug": "name-loom",
+      "order": 47,
+      "title": "名字织带机",
+      "titleEn": "Name Loom",
+      "tagline": "把名字织成一条可以收藏的带子",
+      "taglineEn": "Weave a name into a keepable band",
+      "summary": "输入名字、选配色与织法，生出带字母纹理的织带，可反复换线重织；导出 PNG、可缩放 SVG 或分享链接。",
+      "summaryEn": "Enter a name, pick colors and weave style to produce a patterned name band. Re-weave for variations and export PNG, scalable SVG or a share link.",
+      "category": {
+        "id": "generator",
+        "label": "生成器",
+        "labelEn": "Generators"
+      },
+      "tags": [
+        "名字",
+        "织带",
+        "图案",
+        "name",
+        "loom",
+        "pattern"
+      ],
+      "sourceDir": "engines/web/templates/name-loom",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "≋",
+        "toneA": "#fb7185",
+        "toneB": "#fbbf24"
+      },
+      "options": [
+        {
+          "key": "name",
+          "kind": "text",
+          "label": "要织的名字",
+          "labelEn": "Name to weave",
+          "default": "MOMO",
+          "maxLength": 14
+        },
+        {
+          "key": "weave",
+          "kind": "choice",
+          "label": "织法",
+          "labelEn": "Weave",
+          "default": "twill",
+          "choices": [
+            {
+              "value": "plain",
+              "label": "平纹",
+              "labelEn": "Plain"
+            },
+            {
+              "value": "twill",
+              "label": "斜纹",
+              "labelEn": "Twill"
+            },
+            {
+              "value": "chevron",
+              "label": "人字纹",
+              "labelEn": "Chevron"
+            }
+          ]
+        },
+        {
+          "key": "a",
+          "kind": "color",
+          "label": "经线颜色",
+          "labelEn": "Warp color",
+          "default": "#fb7185"
+        },
+        {
+          "key": "b",
+          "kind": "color",
+          "label": "纬线颜色",
+          "labelEn": "Weft color",
+          "default": "#fde68a"
+        }
+      ],
+      "optionCount": 4,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "generator",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/name-loom/manifest.json"
+      }
+    },
+    {
+      "id": "web:kaleido",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "creative",
+      "curioType": "clever",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 3,
+      "takeaway": "一张万花筒 PNG",
+      "takeawayEn": "A kaleidoscope PNG",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "slug": "kaleido",
+      "order": 48,
+      "title": "万花筒工坊",
+      "titleEn": "Kaleido Workshop",
+      "tagline": "随手画一笔，镜子把它变成一朵花",
+      "taglineEn": "Draw one stroke; mirrors turn it into a flower",
+      "summary": "在画布上拖动落笔，图形会按 6/8/12 重径向对称复制；颜色与笔触可调，一键保存 PNG 万花筒。",
+      "summaryEn": "Drag to paint and every stroke mirrors across 6, 8 or 12 radial sectors. Adjust colors and brush, then save a kaleidoscope PNG.",
+      "category": {
+        "id": "creative",
+        "label": "创意生活",
+        "labelEn": "Creative & Life"
+      },
+      "tags": [
+        "万花筒",
+        "对称",
+        "绘图",
+        "kaleidoscope",
+        "draw",
+        "symmetry"
+      ],
+      "sourceDir": "engines/web/templates/kaleido",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "❖",
+        "toneA": "#e879f9",
+        "toneB": "#22d3ee"
+      },
+      "options": [
+        {
+          "key": "sectors",
+          "kind": "range",
+          "label": "对称瓣数",
+          "labelEn": "Mirror sectors",
+          "default": 8,
+          "min": 4,
+          "max": 16,
+          "step": 2
+        },
+        {
+          "key": "brush",
+          "kind": "range",
+          "label": "笔触粗细",
+          "labelEn": "Brush size",
+          "default": 6,
+          "min": 1,
+          "max": 16,
+          "step": 1
+        },
+        {
+          "key": "ink",
+          "kind": "color",
+          "label": "起始笔色",
+          "labelEn": "Starting ink",
+          "default": "#f0abfc"
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "creative",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/kaleido/manifest.json"
+      }
+    },
+    {
+      "id": "web:ant-trails",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "sim",
+      "curioType": "whimsy",
+      "difficulty": "S",
+      "flagship": true,
+      "season": 4,
+      "takeaway": "一张蚁路图 PNG + 地图 JSON",
+      "takeawayEn": "Ant-trail PNG + map JSON",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "storage"
+      ],
+      "slug": "ant-trails",
+      "order": 49,
+      "title": "蚁路工坊",
+      "titleEn": "Ant Trails",
+      "tagline": "画一道墙，放一点糖，看蚂蚁自己找路",
+      "taglineEn": "Draw a wall, drop some sugar and watch ants find a way",
+      "summary": "在网格上画墙、食物与蚁巢，蚂蚁用信息素找路并逐渐强化最短路径（上限 300 只）；可导出蚁路图与地图 JSON。",
+      "summaryEn": "Draw walls, food and a nest on a grid; up to 300 ants find trails via pheromone and reinforce shorter paths. Export the trail image and map JSON.",
+      "category": {
+        "id": "sim",
+        "label": "模拟沙盘",
+        "labelEn": "Sandbox & Sim"
+      },
+      "tags": [
+        "蚂蚁",
+        "信息素",
+        "模拟",
+        "ant",
+        "pheromone",
+        "simulation"
+      ],
+      "sourceDir": "engines/web/templates/ant-trails",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "⌘",
+        "toneA": "#a16207",
+        "toneB": "#86efac"
+      },
+      "options": [
+        {
+          "key": "tool",
+          "kind": "choice",
+          "label": "默认画笔",
+          "labelEn": "Default brush",
+          "default": "wall",
+          "choices": [
+            {
+              "value": "wall",
+              "label": "画墙",
+              "labelEn": "Wall"
+            },
+            {
+              "value": "food",
+              "label": "放食物",
+              "labelEn": "Food"
+            },
+            {
+              "value": "nest",
+              "label": "搬蚁巢",
+              "labelEn": "Nest"
+            },
+            {
+              "value": "erase",
+              "label": "擦除",
+              "labelEn": "Erase"
+            }
+          ]
+        },
+        {
+          "key": "ants",
+          "kind": "range",
+          "label": "蚂蚁数量",
+          "labelEn": "Ant count",
+          "default": 120,
+          "min": 20,
+          "max": 300,
+          "step": 20
+        },
+        {
+          "key": "speed",
+          "kind": "range",
+          "label": "模拟速度",
+          "labelEn": "Simulation speed",
+          "default": 3,
+          "min": 1,
+          "max": 6,
+          "step": 1
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "sim",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/ant-trails/manifest.json"
+      }
+    },
+    {
+      "id": "web:cymatics-sand",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "sim",
+      "curioType": "whimsy",
+      "difficulty": "A",
+      "flagship": true,
+      "season": 4,
+      "takeaway": "一张声波沙画 PNG + 配方 JSON",
+      "takeawayEn": "Cymatics sand PNG + recipe JSON",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "image-export",
+        "json-export",
+        "storage"
+      ],
+      "slug": "cymatics-sand",
+      "order": 50,
+      "title": "声波沙盘",
+      "titleEn": "Cymatics Sand Table",
+      "tagline": "调一个频率，让沙粒自己走向节线",
+      "taglineEn": "Tune a frequency and let sand gather on nodal lines",
+      "summary": "调频率、振幅与激励点，最多 800 粒沙会向振动节线聚集形成克拉尼图形；可播放纯音，导出沙画 PNG 与配方 JSON。",
+      "summaryEn": "Adjust frequency, amplitude and drive point; up to 800 sand grains drift toward nodal lines into Chladni figures. Play a pure tone, export sand art PNG and recipe JSON.",
+      "category": {
+        "id": "sim",
+        "label": "模拟沙盘",
+        "labelEn": "Sandbox & Sim"
+      },
+      "tags": [
+        "声波",
+        "克拉尼",
+        "沙",
+        "cymatics",
+        "chladni",
+        "simulation"
+      ],
+      "sourceDir": "engines/web/templates/cymatics-sand",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "∷",
+        "toneA": "#f9a8d4",
+        "toneB": "#fef08a"
+      },
+      "options": [
+        {
+          "key": "freq",
+          "kind": "range",
+          "label": "频率（相对值）",
+          "labelEn": "Frequency (relative)",
+          "default": 432,
+          "min": 110,
+          "max": 880,
+          "step": 1,
+          "unit": "Hz",
+          "unitEn": "Hz"
+        },
+        {
+          "key": "amp",
+          "kind": "range",
+          "label": "振幅",
+          "labelEn": "Amplitude",
+          "default": 70,
+          "min": 20,
+          "max": 100,
+          "step": 5,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "key": "drive",
+          "kind": "choice",
+          "label": "激励点",
+          "labelEn": "Drive point",
+          "default": "center",
+          "choices": [
+            {
+              "value": "center",
+              "label": "中心",
+              "labelEn": "Center"
+            },
+            {
+              "value": "edge",
+              "label": "边缘",
+              "labelEn": "Edge"
+            },
+            {
+              "value": "corner",
+              "label": "角落",
+              "labelEn": "Corner"
+            }
+          ]
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "sim",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/cymatics-sand/manifest.json"
+      }
+    },
+    {
+      "id": "web:echo-cave",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "play",
+      "curioType": "whimsy",
+      "difficulty": "A",
+      "flagship": true,
+      "season": 4,
+      "takeaway": "一张回声洞穴明信片",
+      "takeawayEn": "An Echo Cave postcard",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "slug": "echo-cave",
+      "order": 51,
+      "title": "回声洞穴",
+      "titleEn": "Echo Cave",
+      "tagline": "全黑的洞里，你只能靠一声回声记住路",
+      "taglineEn": "In a pitch-black cave, one echo is all you get to remember the way",
+      "summary": "点击发出脉冲，波纹会短暂照亮石壁、果子与出口；靠记忆与方向键/屏幕按钮走出洞穴，无需声音也能玩，可导出洞穴地图明信片。",
+      "summaryEn": "Click to send a pulse that briefly lights walls, berries and the exit. Find your way out by memory with keys or on-screen controls (no sound needed) and export a cave postcard.",
+      "category": {
+        "id": "play",
+        "label": "奇趣互动",
+        "labelEn": "Curio Play"
+      },
+      "tags": [
+        "洞穴",
+        "回声",
+        "探索",
+        "echo",
+        "cave",
+        "memory"
+      ],
+      "sourceDir": "engines/web/templates/echo-cave",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "◎",
+        "toneA": "#0f172a",
+        "toneB": "#60a5fa"
+      },
+      "options": [
+        {
+          "key": "layout",
+          "kind": "choice",
+          "label": "洞穴地图",
+          "labelEn": "Cave layout",
+          "default": "spiral",
+          "choices": [
+            {
+              "value": "spiral",
+              "label": "回旋洞",
+              "labelEn": "Spiral"
+            },
+            {
+              "value": "fork",
+              "label": "岔路洞",
+              "labelEn": "Fork"
+            },
+            {
+              "value": "lake",
+              "label": "地下湖",
+              "labelEn": "Underground lake"
+            }
+          ]
+        },
+        {
+          "key": "pulseRadius",
+          "kind": "range",
+          "label": "回声半径",
+          "labelEn": "Echo radius",
+          "default": 55,
+          "min": 35,
+          "max": 80,
+          "step": 5,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "key": "showMapHint",
+          "kind": "toggle",
+          "label": "显示罗盘方向",
+          "labelEn": "Show compass hint",
+          "default": true
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "play",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/echo-cave/manifest.json"
+      }
+    },
+    {
+      "id": "web:gravity-paint",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "sim",
+      "curioType": "clever",
+      "difficulty": "A",
+      "flagship": false,
+      "season": 4,
+      "takeaway": "一张重力流彩 PNG",
+      "takeawayEn": "A gravity paint PNG",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "slug": "gravity-paint",
+      "order": 52,
+      "title": "重力画室",
+      "titleEn": "Gravity Paint",
+      "tagline": "把颜色挤在画布上方，让重力替你画",
+      "taglineEn": "Squeeze color onto the canvas and let gravity paint",
+      "summary": "在画布上方点击或拖动挤出颜料，颜料团会受重力下落并留下堆叠色带；可清空重来并导出 PNG。",
+      "summaryEn": "Click or drag along the top to squeeze paint blobs that fall and leave stacked color bands. Clear and export PNG.",
+      "category": {
+        "id": "sim",
+        "label": "模拟沙盘",
+        "labelEn": "Sandbox & Sim"
+      },
+      "tags": [
+        "重力",
+        "颜料",
+        "生成",
+        "gravity",
+        "paint",
+        "simulation"
+      ],
+      "sourceDir": "engines/web/templates/gravity-paint",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "≋",
+        "toneA": "#fb7185",
+        "toneB": "#38bdf8"
+      },
+      "options": [
+        {
+          "key": "palette",
+          "kind": "choice",
+          "label": "颜料盘",
+          "labelEn": "Palette",
+          "default": "candy",
+          "choices": [
+            {
+              "value": "candy",
+              "label": "糖果",
+              "labelEn": "Candy"
+            },
+            {
+              "value": "ocean",
+              "label": "海洋",
+              "labelEn": "Ocean"
+            },
+            {
+              "value": "ember",
+              "label": "余烬",
+              "labelEn": "Ember"
+            }
+          ]
+        },
+        {
+          "key": "viscosity",
+          "kind": "range",
+          "label": "黏稠度",
+          "labelEn": "Viscosity",
+          "default": 55,
+          "min": 20,
+          "max": 90,
+          "step": 5,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "key": "gravity",
+          "kind": "range",
+          "label": "重力",
+          "labelEn": "Gravity",
+          "default": 65,
+          "min": 30,
+          "max": 100,
+          "step": 5,
+          "unit": "%",
+          "unitEn": "%"
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "sim",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/gravity-paint/manifest.json"
+      }
+    },
+    {
+      "id": "web:cellular-loom",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "sim",
+      "curioType": "clever",
+      "difficulty": "A",
+      "flagship": false,
+      "season": 4,
+      "takeaway": "一张细胞织纹 PNG",
+      "takeawayEn": "A cellular weave PNG",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "slug": "cellular-loom",
+      "order": 53,
+      "title": "细胞织机",
+      "titleEn": "Cellular Loom",
+      "tagline": "让一格生三格，织出一块会自己长的布",
+      "taglineEn": "One cell births three and the cloth weaves itself",
+      "summary": "可选“生命游戏 / 珊瑚 / 织纹”三种规则，点击播种并播放演化；可单步、清空与导出 PNG。",
+      "summaryEn": "Choose Life, Coral or Weave rules, click to seed cells and play the evolution. Step, clear and export PNG.",
+      "category": {
+        "id": "sim",
+        "label": "模拟沙盘",
+        "labelEn": "Sandbox & Sim"
+      },
+      "tags": [
+        "元胞自动机",
+        "织纹",
+        "模拟",
+        "cellular",
+        "automata",
+        "weave"
+      ],
+      "sourceDir": "engines/web/templates/cellular-loom",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "▩",
+        "toneA": "#5eead4",
+        "toneB": "#c084fc"
+      },
+      "options": [
+        {
+          "key": "rule",
+          "kind": "choice",
+          "label": "演化规则",
+          "labelEn": "Rule",
+          "default": "life",
+          "choices": [
+            {
+              "value": "life",
+              "label": "生命游戏",
+              "labelEn": "Life"
+            },
+            {
+              "value": "coral",
+              "label": "珊瑚生长",
+              "labelEn": "Coral"
+            },
+            {
+              "value": "weave",
+              "label": "织物网格",
+              "labelEn": "Weave"
+            }
+          ]
+        },
+        {
+          "key": "cell",
+          "kind": "range",
+          "label": "格子大小",
+          "labelEn": "Cell size",
+          "default": 10,
+          "min": 6,
+          "max": 16,
+          "step": 2
+        },
+        {
+          "key": "speed",
+          "kind": "range",
+          "label": "演化速度",
+          "labelEn": "Speed",
+          "default": 6,
+          "min": 2,
+          "max": 12,
+          "step": 2
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "sim",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/cellular-loom/manifest.json"
+      }
+    },
+    {
+      "id": "web:subscription-monsters",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "data",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 4,
+      "takeaway": "一张订阅怪兽合照 PNG + CSV / JSON 账单",
+      "takeawayEn": "Monster group PNG + CSV/JSON bill",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "csv-export",
+        "json-export",
+        "storage"
+      ],
+      "slug": "subscription-monsters",
+      "order": 54,
+      "title": "订阅怪兽饲养员",
+      "titleEn": "Subscription Monster Keeper",
+      "tagline": "每个自动续费，都是一只悄悄长大的小怪兽",
+      "taglineEn": "Every auto-renewal is a little monster quietly growing",
+      "summary": "按行输入订阅服务与月费，怪兽会按扣费金额长大；统计月支出并导出怪兽合照 PNG、账单 CSV 与 JSON。",
+      "summaryEn": "Enter subscription services and monthly fees; monsters grow with the cost. See monthly totals and export a monster group PNG, bill CSV and JSON.",
+      "category": {
+        "id": "data",
+        "label": "数据",
+        "labelEn": "Data"
+      },
+      "tags": [
+        "订阅",
+        "账单",
+        "怪兽",
+        "subscription",
+        "budget",
+        "data"
+      ],
+      "sourceDir": "engines/web/templates/subscription-monsters",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "☃",
+        "toneA": "#fca5a5",
+        "toneB": "#93c5fd"
+      },
+      "options": [
+        {
+          "key": "subs",
+          "kind": "list",
+          "label": "订阅（名称 月费）",
+          "labelEn": "Subscriptions (name price)",
+          "default": [
+            "视频会员 25",
+            "云盘 12",
+            "音乐会员 15",
+            "笔记软件 28"
+          ],
+          "defaultEn": [
+            "Video membership 25",
+            "Cloud storage 12",
+            "Music membership 15",
+            "Notes app 28"
+          ],
+          "maxLength": 30,
+          "maxItems": 16
+        },
+        {
+          "key": "currency",
+          "kind": "choice",
+          "label": "货币",
+          "labelEn": "Currency",
+          "default": "cny",
+          "choices": [
+            {
+              "value": "cny",
+              "label": "人民币 ¥",
+              "labelEn": "CNY ¥"
+            },
+            {
+              "value": "usd",
+              "label": "美元 $",
+              "labelEn": "USD $"
+            },
+            {
+              "value": "eur",
+              "label": "欧元 €",
+              "labelEn": "EUR €"
+            }
+          ]
+        },
+        {
+          "key": "cute",
+          "kind": "toggle",
+          "label": "圆润怪兽风",
+          "labelEn": "Round monsters",
+          "default": true
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "data",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/subscription-monsters/manifest.json"
+      }
+    },
+    {
+      "id": "web:life-nutrition",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "data",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 4,
+      "takeaway": "一张今日成分表 PNG + CSV / JSON",
+      "takeawayEn": "A Today’s Label PNG + CSV/JSON",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "csv-export",
+        "json-export",
+        "storage"
+      ],
+      "slug": "life-nutrition",
+      "order": 55,
+      "title": "今日成分表",
+      "titleEn": "Today’s Nutrition Label",
+      "tagline": "把今天做过的事，写成一张“人生成分表”",
+      "taglineEn": "Turn today’s little doings into a life nutrition label",
+      "summary": "按行输入今天做过的事，系统会按关键词估算“快乐、专注、混乱、松弛”等虚构成分百分比，生成成分表 PNG/CSV/JSON，并醒目标注“虚构，仅供娱乐”。",
+      "summaryEn": "Enter what you did today; keywords estimate fictional percentages for joy, focus, chaos and calm. Export a nutrition-style label PNG/CSV/JSON marked “Fiction, for fun”.",
+      "category": {
+        "id": "data",
+        "label": "数据",
+        "labelEn": "Data"
+      },
+      "tags": [
+        "成分表",
+        "生活",
+        "数据",
+        "nutrition",
+        "life",
+        "fictional"
+      ],
+      "sourceDir": "engines/web/templates/life-nutrition",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "▥",
+        "toneA": "#bef264",
+        "toneB": "#fcd34d"
+      },
+      "options": [
+        {
+          "key": "events",
+          "kind": "list",
+          "label": "今天做过的事（每行一件）",
+          "labelEn": "Today’s doings (one per line)",
+          "default": [
+            "早起喝了一杯咖啡",
+            "专注工作三小时",
+            "和朋友吃午饭",
+            "散步二十分钟",
+            "刷手机一小时"
+          ],
+          "defaultEn": [
+            "Coffee right after waking",
+            "Three hours of deep focus",
+            "Lunch with a friend",
+            "A twenty-minute walk",
+            "An hour of scrolling"
+          ],
+          "maxLength": 36,
+          "maxItems": 16
+        },
+        {
+          "key": "date",
+          "kind": "date",
+          "label": "日期",
+          "labelEn": "Date",
+          "default": "2027-01-01"
+        },
+        {
+          "key": "joy",
+          "kind": "range",
+          "label": "今日快乐基数",
+          "labelEn": "Joy baseline",
+          "default": 60,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "unit": "%",
+          "unitEn": "%"
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "data",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/life-nutrition/manifest.json"
+      }
+    },
+    {
+      "id": "web:sundial",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "learning",
+      "curioType": "clever",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 4,
+      "takeaway": "一张日晷庭院图",
+      "takeawayEn": "A sundial courtyard PNG",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "slug": "sundial",
+      "order": 56,
+      "title": "日晷庭院",
+      "titleEn": "Sundial Courtyard",
+      "tagline": "选一个纬度与日期，看影子在石盘上走时刻",
+      "taglineEn": "Pick a latitude and date and watch the shadow keep time",
+      "summary": "调整纬度、日期与时间，画布会画出庭院日晷的晷针与影子，标出真太阳时；可导出日晷图 PNG。",
+      "summaryEn": "Adjust latitude, date and time; the canvas draws a courtyard sundial with gnomon and shadow marking solar time. Export PNG.",
+      "category": {
+        "id": "learning",
+        "label": "学习",
+        "labelEn": "Learning"
+      },
+      "tags": [
+        "日晷",
+        "天文",
+        "时间",
+        "sundial",
+        "astronomy",
+        "learning"
+      ],
+      "sourceDir": "engines/web/templates/sundial",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "☼",
+        "toneA": "#fcd34d",
+        "toneB": "#fb923c"
+      },
+      "options": [
+        {
+          "key": "latitude",
+          "kind": "range",
+          "label": "纬度",
+          "labelEn": "Latitude",
+          "default": 31,
+          "min": -60,
+          "max": 60,
+          "step": 1,
+          "unit": "°",
+          "unitEn": "°"
+        },
+        {
+          "key": "date",
+          "kind": "date",
+          "label": "日期",
+          "labelEn": "Date",
+          "default": "2027-06-21"
+        },
+        {
+          "key": "time",
+          "kind": "time",
+          "label": "时间",
+          "labelEn": "Time",
+          "default": "14:30"
+        }
+      ],
+      "optionCount": 3,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "learning",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/sundial/manifest.json"
+      }
+    },
+    {
+      "id": "web:secret-base",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "showcase",
+      "curioType": "whimsy",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 4,
+      "takeaway": "一张虚构门禁卡 PNG / PDF",
+      "takeawayEn": "A fictional access card PNG/PDF",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "print"
+      ],
+      "slug": "secret-base",
+      "order": 57,
+      "title": "秘密基地门禁卡",
+      "titleEn": "Secret Base Access Card",
+      "tagline": "给自己发一张只有好朋友能进的门禁卡",
+      "taglineEn": "Issue an access card only your best friends can enter with",
+      "summary": "填代号、职责与权限等级，生成带徽章、条码与“虚构，仅供娱乐”字样的门禁卡；可导出 PNG 或打印用 PDF，不冒用任何真实机构。",
+      "summaryEn": "Enter a codename, role and clearance to make an access card with an emblem, barcode and “Fiction, for fun” label. Export PNG or print-ready PDF without imitating real organizations.",
+      "category": {
+        "id": "showcase",
+        "label": "展示",
+        "labelEn": "Showcase"
+      },
+      "tags": [
+        "门禁卡",
+        "秘密基地",
+        "角色",
+        "access card",
+        "secret base",
+        "fictional"
+      ],
+      "sourceDir": "engines/web/templates/secret-base",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "▣",
+        "toneA": "#34d399",
+        "toneB": "#0ea5e9"
+      },
+      "options": [
+        {
+          "key": "codename",
+          "kind": "text",
+          "label": "代号",
+          "labelEn": "Codename",
+          "default": "夜航员",
+          "defaultEn": "Night Voyager",
+          "maxLength": 16
+        },
+        {
+          "key": "role",
+          "kind": "choice",
+          "label": "职责",
+          "labelEn": "Role",
+          "default": "builder",
+          "choices": [
+            {
+              "value": "builder",
+              "label": "基地建造师",
+              "labelEn": "Base builder"
+            },
+            {
+              "value": "scout",
+              "label": "屋顶侦察员",
+              "labelEn": "Rooftop scout"
+            },
+            {
+              "value": "snack",
+              "label": "零食管理员",
+              "labelEn": "Snack keeper"
+            }
+          ]
+        },
+        {
+          "key": "level",
+          "kind": "choice",
+          "label": "权限等级",
+          "labelEn": "Clearance",
+          "default": "B",
+          "choices": [
+            {
+              "value": "A",
+              "label": "A 级 · 可开灯",
+              "labelEn": "Level A · lights"
+            },
+            {
+              "value": "B",
+              "label": "B 级 · 可进客厅",
+              "labelEn": "Level B · lounge"
+            },
+            {
+              "value": "C",
+              "label": "C 级 · 可带朋友",
+              "labelEn": "Level C · bring friends"
+            }
+          ]
+        },
+        {
+          "key": "expires",
+          "kind": "date",
+          "label": "有效期",
+          "labelEn": "Expires",
+          "default": "2028-01-01"
+        }
+      ],
+      "optionCount": 4,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "showcase",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/secret-base/manifest.json"
+      }
+    },
+    {
+      "id": "web:party-badge",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "marketing",
+      "curioType": "clever",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 4,
+      "takeaway": "一枚派对角色徽章 PNG / SVG",
+      "takeawayEn": "A party badge PNG/SVG",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "svg-export",
+        "storage",
+        "share-link"
+      ],
+      "slug": "party-badge",
+      "order": 58,
+      "title": "派对角色徽章",
+      "titleEn": "Party Role Badge",
+      "tagline": "给每个来的朋友发一枚好玩的角色徽章",
+      "taglineEn": "Hand every guest a playful role badge",
+      "summary": "填名字、选角色与一句口号，生成带几何头像花纹的派对徽章；可导出 PNG / SVG 与分享链接。",
+      "summaryEn": "Enter a name, pick a role and a slogan to design a party badge with a geometric avatar. Export PNG, SVG or share a link.",
+      "category": {
+        "id": "marketing",
+        "label": "活动与营销",
+        "labelEn": "Events & Marketing"
+      },
+      "tags": [
+        "派对",
+        "徽章",
+        "活动",
+        "party",
+        "badge",
+        "marketing"
+      ],
+      "sourceDir": "engines/web/templates/party-badge",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "✪",
+        "toneA": "#fb923c",
+        "toneB": "#c084fc"
+      },
+      "options": [
+        {
+          "key": "guest",
+          "kind": "text",
+          "label": "来宾名字",
+          "labelEn": "Guest name",
+          "default": "小满",
+          "defaultEn": "Xiaoman",
+          "maxLength": 18
+        },
+        {
+          "key": "role",
+          "kind": "choice",
+          "label": "角色",
+          "labelEn": "Role",
+          "default": "dj",
+          "choices": [
+            {
+              "value": "dj",
+              "label": "点歌台台长",
+              "labelEn": "DJ"
+            },
+            {
+              "value": "chef",
+              "label": "冷盘指挥",
+              "labelEn": "Snack chief"
+            },
+            {
+              "value": "host",
+              "label": "气氛组组长",
+              "labelEn": "Vibe captain"
+            },
+            {
+              "value": "photographer",
+              "label": "抓拍摄影师",
+              "labelEn": "Candid photographer"
+            }
+          ]
+        },
+        {
+          "key": "slogan",
+          "kind": "text",
+          "label": "一句口号",
+          "labelEn": "Slogan",
+          "default": "今晚不许早退",
+          "defaultEn": "No leaving early tonight",
+          "maxLength": 30
+        },
+        {
+          "key": "tone",
+          "kind": "color",
+          "label": "徽章主色",
+          "labelEn": "Accent",
+          "default": "#fb923c"
+        }
+      ],
+      "optionCount": 4,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "marketing",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/party-badge/manifest.json"
+      }
+    },
+    {
+      "id": "web:game-press-kit",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "marketing",
+      "curioType": "clever",
+      "difficulty": "A",
+      "flagship": false,
+      "season": 4,
+      "takeaway": "一页游戏 Press Kit PNG / PDF",
+      "takeawayEn": "A one-page game press kit PNG/PDF",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "print"
+      ],
+      "slug": "game-press-kit",
+      "order": 59,
+      "title": "游戏 Press Kit",
+      "titleEn": "Game Press Kit",
+      "tagline": "把一款游戏装进一页可发给媒体的资料包",
+      "taglineEn": "Fit a whole game into a one-page press kit",
+      "summary": "填游戏名、类型、平台与三段卖点，生成一页版式整洁的 Press Kit；可导出 PNG 与打印 PDF，附标准新闻资料结构。",
+      "summaryEn": "Fill in title, genre, platforms and three selling points to generate a clean one-page press kit with standard fact-sheet structure. Export PNG or print PDF.",
+      "category": {
+        "id": "marketing",
+        "label": "活动与营销",
+        "labelEn": "Events & Marketing"
+      },
+      "tags": [
+        "press kit",
+        "媒体包",
+        "营销",
+        "game",
+        "marketing",
+        "one-pager"
+      ],
+      "sourceDir": "engines/web/templates/game-press-kit",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "▣",
+        "toneA": "#6366f1",
+        "toneB": "#22d3ee"
+      },
+      "options": [
+        {
+          "key": "title",
+          "kind": "text",
+          "label": "游戏名",
+          "labelEn": "Game title",
+          "default": "纸月亮快递",
+          "defaultEn": "Paper Moon Express",
+          "maxLength": 30
+        },
+        {
+          "key": "genre",
+          "kind": "text",
+          "label": "类型",
+          "labelEn": "Genre",
+          "default": "治愈系纸艺平台跳跃",
+          "defaultEn": "Cozy paper-craft platformer",
+          "maxLength": 40
+        },
+        {
+          "key": "platforms",
+          "kind": "select-multi",
+          "label": "平台",
+          "labelEn": "Platforms",
+          "default": [
+            "web",
+            "pc"
+          ],
+          "choices": [
+            {
+              "value": "web",
+              "label": "Web",
+              "labelEn": "Web"
+            },
+            {
+              "value": "pc",
+              "label": "PC",
+              "labelEn": "PC"
+            },
+            {
+              "value": "mobile",
+              "label": "手机",
+              "labelEn": "Mobile"
+            }
+          ]
+        },
+        {
+          "key": "hook",
+          "kind": "textarea",
+          "label": "一句话卖点",
+          "labelEn": "One-line hook",
+          "default": "把一封迟到了十年的信，送到月亮背面。",
+          "defaultEn": "Deliver a letter ten years late to the far side of the Moon.",
+          "maxLength": 120
+        },
+        {
+          "key": "site",
+          "kind": "url",
+          "label": "官网",
+          "labelEn": "Website",
+          "default": "https://example.com/paper-moon",
+          "maxLength": 120
+        }
+      ],
+      "optionCount": 5,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "marketing",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/game-press-kit/manifest.json"
+      }
+    },
+    {
+      "id": "web:today-cinema",
+      "engine": "web",
+      "appKind": "app",
+      "appFamily": "ritual",
+      "curioType": "clever",
+      "difficulty": "B",
+      "flagship": false,
+      "season": 4,
+      "takeaway": "一张今日放映电影票 PNG",
+      "takeawayEn": "A Today’s Cinema ticket PNG",
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "slug": "today-cinema",
+      "order": 60,
+      "title": "今日放映厅",
+      "titleEn": "Today’s Cinema",
+      "tagline": "把今天的心情排成一场只映一次的露天电影",
+      "taglineEn": "Program today’s mood as a one-night open-air screening",
+      "summary": "选今日心情、日期与开映时间，放映厅会生成片名、短评与一张手绘电影票；可导出 PNG 或分享给朋友。",
+      "summaryEn": "Pick today’s mood, date and showtime; the cinema invents a film title, blurb and hand-drawn ticket. Export PNG or share a link.",
+      "category": {
+        "id": "ritual",
+        "label": "生活仪式",
+        "labelEn": "Daily Ritual"
+      },
+      "tags": [
+        "电影票",
+        "今天",
+        "仪式",
+        "cinema",
+        "ticket",
+        "ritual"
+      ],
+      "sourceDir": "engines/web/templates/today-cinema",
+      "runtime": null,
+      "example": null,
+      "art": {
+        "kind": "glyph",
+        "glyph": "▭",
+        "toneA": "#f97316",
+        "toneB": "#7c3aed"
+      },
+      "options": [
+        {
+          "key": "mood",
+          "kind": "choice",
+          "label": "今日心情",
+          "labelEn": "Mood",
+          "default": "calm",
+          "choices": [
+            {
+              "value": "calm",
+              "label": "平静",
+              "labelEn": "Calm"
+            },
+            {
+              "value": "restless",
+              "label": "躁动",
+              "labelEn": "Restless"
+            },
+            {
+              "value": "soft",
+              "label": "柔软",
+              "labelEn": "Soft"
+            },
+            {
+              "value": "brave",
+              "label": "想冒险",
+              "labelEn": "Brave"
+            }
+          ]
+        },
+        {
+          "key": "date",
+          "kind": "date",
+          "label": "放映日期",
+          "labelEn": "Date",
+          "default": "2027-01-01"
+        },
+        {
+          "key": "time",
+          "kind": "time",
+          "label": "开映时间",
+          "labelEn": "Showtime",
+          "default": "19:30"
+        },
+        {
+          "key": "seed",
+          "kind": "text",
+          "label": "票根编号",
+          "labelEn": "Ticket code",
+          "default": "0101",
+          "maxLength": 12
+        }
+      ],
+      "optionCount": 4,
+      "license": {
+        "code": "MIT",
+        "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+        "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+        "models": []
+      },
+      "engineMeta": {
+        "badge": "Web",
+        "family": "ritual",
+        "version": "0.7.0",
+        "manifest": "engines/web/templates/today-cinema/manifest.json"
       }
     }
   ]

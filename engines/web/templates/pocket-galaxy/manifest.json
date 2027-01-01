@@ -1,0 +1,87 @@
+{
+  "slug": "pocket-galaxy",
+  "title": "指尖星系",
+  "titleEn": "Pocket Galaxy",
+  "tagline": "在掌心拖出一团会记住轨迹的小星系",
+  "taglineEn": "Drag a tiny galaxy that remembers its orbits",
+  "summary": "在画布上添加或拖动恒星与行星，实时看到相互引力下的轨道尾迹；自带三组轨道预设与 PNG 快照。",
+  "summaryEn": "Add or drag stars and planets and watch trails form under live gravity. Includes three orbit presets and PNG snapshots.",
+  "appFamily": "sim",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage"
+  ],
+  "tags": [
+    "引力",
+    "星系",
+    "沙盒",
+    "galaxy",
+    "gravity",
+    "sandbox"
+  ],
+  "glyph": "◌",
+  "tone": [
+    "#818cf8",
+    "#38bdf8"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "A",
+  "flagship": false,
+  "season": 1,
+  "takeaway": "一张星系轨道图",
+  "takeawayEn": "A galaxy orbit image",
+  "options": [
+    {
+      "key": "preset",
+      "kind": "choice",
+      "label": "初始星系",
+      "labelEn": "Starting system",
+      "default": "binary",
+      "choices": [
+        {
+          "value": "binary",
+          "label": "双星港湾",
+          "labelEn": "Binary harbor"
+        },
+        {
+          "value": "ring",
+          "label": "行星环舞",
+          "labelEn": "Ring dance"
+        },
+        {
+          "value": "solo",
+          "label": "孤星与彗星",
+          "labelEn": "Lone star & comet"
+        }
+      ]
+    },
+    {
+      "key": "gravity",
+      "kind": "range",
+      "label": "引力强度",
+      "labelEn": "Gravity strength",
+      "default": 60,
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "unitEn": "%"
+    },
+    {
+      "key": "trails",
+      "kind": "toggle",
+      "label": "显示轨迹",
+      "labelEn": "Show trails",
+      "default": true
+    }
+  ]
+}

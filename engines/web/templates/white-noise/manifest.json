@@ -7,11 +7,28 @@
   "summary": "完全在浏览器里合成的环境声混音器：五种主声源与可选叠层、三档音量、定时关闭与淡出，不使用任何音频文件，断网也能安心专注或入睡。",
   "summaryEn": "An ambient sound mixer synthesized entirely in your browser: five primary sources plus an optional layer, three volume levels, a sleep timer and fade-out — no audio files, fully offline.",
   "appFamily": "creative",
-  "capabilities": ["offline", "pwa", "audio", "storage"],
-  "tags": ["白噪音", "专注", "睡眠", "放松", "环境声", "white noise", "ambient", "focus"],
+  "capabilities": [
+    "offline",
+    "pwa",
+    "audio",
+    "storage"
+  ],
+  "tags": [
+    "白噪音",
+    "专注",
+    "睡眠",
+    "放松",
+    "环境声",
+    "white noise",
+    "ambient",
+    "focus"
+  ],
   "glyph": "♪",
-  "tone": ["#5eead4", "#60a5fa"],
-  "version": "0.3.0-beta.1",
+  "tone": [
+    "#5eead4",
+    "#60a5fa"
+  ],
+  "version": "0.7.0",
   "license": {
     "code": "MIT",
     "assets": "程序化音频原创（CC0-1.0）：全部环境声由 Web Audio API 实时合成，无任何录音或外部素材。",
@@ -28,11 +45,31 @@
       "helpEn": "Ambient sound selected when the app opens",
       "default": "rain",
       "choices": [
-        { "value": "rain", "label": "雨声", "labelEn": "Rain" },
-        { "value": "ocean", "label": "海浪", "labelEn": "Ocean" },
-        { "value": "wind", "label": "风声", "labelEn": "Wind" },
-        { "value": "fire", "label": "炉火", "labelEn": "Fire" },
-        { "value": "brown", "label": "棕色噪音", "labelEn": "Brown noise" }
+        {
+          "value": "rain",
+          "label": "雨声",
+          "labelEn": "Rain"
+        },
+        {
+          "value": "ocean",
+          "label": "海浪",
+          "labelEn": "Ocean"
+        },
+        {
+          "value": "wind",
+          "label": "风声",
+          "labelEn": "Wind"
+        },
+        {
+          "value": "fire",
+          "label": "炉火",
+          "labelEn": "Fire"
+        },
+        {
+          "value": "brown",
+          "label": "棕色噪音",
+          "labelEn": "Brown noise"
+        }
       ]
     },
     {
@@ -44,12 +81,36 @@
       "helpEn": "Mix a second ambient layer over the primary sound",
       "default": "none",
       "choices": [
-        { "value": "none", "label": "不叠加", "labelEn": "None" },
-        { "value": "rain", "label": "雨声", "labelEn": "Rain" },
-        { "value": "ocean", "label": "海浪", "labelEn": "Ocean" },
-        { "value": "wind", "label": "风声", "labelEn": "Wind" },
-        { "value": "fire", "label": "炉火", "labelEn": "Fire" },
-        { "value": "brown", "label": "棕色噪音", "labelEn": "Brown noise" }
+        {
+          "value": "none",
+          "label": "不叠加",
+          "labelEn": "None"
+        },
+        {
+          "value": "rain",
+          "label": "雨声",
+          "labelEn": "Rain"
+        },
+        {
+          "value": "ocean",
+          "label": "海浪",
+          "labelEn": "Ocean"
+        },
+        {
+          "value": "wind",
+          "label": "风声",
+          "labelEn": "Wind"
+        },
+        {
+          "value": "fire",
+          "label": "炉火",
+          "labelEn": "Fire"
+        },
+        {
+          "value": "brown",
+          "label": "棕色噪音",
+          "labelEn": "Brown noise"
+        }
       ]
     },
     {
@@ -59,9 +120,21 @@
       "labelEn": "Volume",
       "default": "medium",
       "choices": [
-        { "value": "low", "label": "轻", "labelEn": "Low" },
-        { "value": "medium", "label": "中", "labelEn": "Medium" },
-        { "value": "high", "label": "高", "labelEn": "High" }
+        {
+          "value": "low",
+          "label": "轻",
+          "labelEn": "Low"
+        },
+        {
+          "value": "medium",
+          "label": "中",
+          "labelEn": "Medium"
+        },
+        {
+          "value": "high",
+          "label": "高",
+          "labelEn": "High"
+        }
       ]
     },
     {

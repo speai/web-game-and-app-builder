@@ -7,11 +7,28 @@
   "summary": "一个可收藏多个重要日期的倒计时应用：大号数字实时倒数天、时、分、秒，可添加纪念日、切换当前目标、本地保存并一键复制分享文案。",
   "summaryEn": "A countdown app for every date that matters: a large live timer for days, hours, minutes and seconds, plus milestones you can add, switch, keep in local storage and share as text.",
   "appFamily": "tool",
-  "capabilities": ["offline", "pwa", "storage", "share-link"],
-  "tags": ["倒计时", "纪念日", "日期", "提醒", "countdown", "milestone", "timer", "date"],
+  "capabilities": [
+    "offline",
+    "pwa",
+    "storage",
+    "share-link"
+  ],
+  "tags": [
+    "倒计时",
+    "纪念日",
+    "日期",
+    "提醒",
+    "countdown",
+    "milestone",
+    "timer",
+    "date"
+  ],
   "glyph": "⏳",
-  "tone": ["#7c9cff", "#c084fc"],
-  "version": "0.3.0-beta.1",
+  "tone": [
+    "#7c9cff",
+    "#c084fc"
+  ],
+  "version": "0.7.0",
   "license": {
     "code": "MIT",
     "assets": "程序化原创（CC0-1.0）：全部界面与图形由浏览器实时生成，不使用任何外部素材或远程资源。",
@@ -46,9 +63,21 @@
       "labelEn": "Visual style",
       "default": "digital",
       "choices": [
-        { "value": "digital", "label": "数字仪表", "labelEn": "Digital" },
-        { "value": "calm", "label": "柔和卡片", "labelEn": "Calm" },
-        { "value": "bold", "label": "高对比海报", "labelEn": "Bold" }
+        {
+          "value": "digital",
+          "label": "数字仪表",
+          "labelEn": "Digital"
+        },
+        {
+          "value": "calm",
+          "label": "柔和卡片",
+          "labelEn": "Calm"
+        },
+        {
+          "value": "bold",
+          "label": "高对比海报",
+          "labelEn": "Bold"
+        }
       ]
     },
     {

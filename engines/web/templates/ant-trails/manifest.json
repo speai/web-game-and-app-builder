@@ -1,0 +1,94 @@
+{
+  "slug": "ant-trails",
+  "title": "蚁路工坊",
+  "titleEn": "Ant Trails",
+  "tagline": "画一道墙，放一点糖，看蚂蚁自己找路",
+  "taglineEn": "Draw a wall, drop some sugar and watch ants find a way",
+  "summary": "在网格上画墙、食物与蚁巢，蚂蚁用信息素找路并逐渐强化最短路径（上限 300 只）；可导出蚁路图与地图 JSON。",
+  "summaryEn": "Draw walls, food and a nest on a grid; up to 300 ants find trails via pheromone and reinforce shorter paths. Export the trail image and map JSON.",
+  "appFamily": "sim",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "json-export",
+    "storage"
+  ],
+  "tags": [
+    "蚂蚁",
+    "信息素",
+    "模拟",
+    "ant",
+    "pheromone",
+    "simulation"
+  ],
+  "glyph": "⌘",
+  "tone": [
+    "#a16207",
+    "#86efac"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "S",
+  "flagship": true,
+  "season": 4,
+  "takeaway": "一张蚁路图 PNG + 地图 JSON",
+  "takeawayEn": "Ant-trail PNG + map JSON",
+  "options": [
+    {
+      "key": "tool",
+      "kind": "choice",
+      "label": "默认画笔",
+      "labelEn": "Default brush",
+      "default": "wall",
+      "choices": [
+        {
+          "value": "wall",
+          "label": "画墙",
+          "labelEn": "Wall"
+        },
+        {
+          "value": "food",
+          "label": "放食物",
+          "labelEn": "Food"
+        },
+        {
+          "value": "nest",
+          "label": "搬蚁巢",
+          "labelEn": "Nest"
+        },
+        {
+          "value": "erase",
+          "label": "擦除",
+          "labelEn": "Erase"
+        }
+      ]
+    },
+    {
+      "key": "ants",
+      "kind": "range",
+      "label": "蚂蚁数量",
+      "labelEn": "Ant count",
+      "default": 120,
+      "min": 20,
+      "max": 300,
+      "step": 20
+    },
+    {
+      "key": "speed",
+      "kind": "range",
+      "label": "模拟速度",
+      "labelEn": "Simulation speed",
+      "default": 3,
+      "min": 1,
+      "max": 6,
+      "step": 1
+    }
+  ]
+}

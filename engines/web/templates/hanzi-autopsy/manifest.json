@@ -1,0 +1,88 @@
+{
+  "slug": "hanzi-autopsy",
+  "title": "汉字解剖台",
+  "titleEn": "Hanzi Dissection Table",
+  "tagline": "把常用字拆开看它的骨头与器官",
+  "taglineEn": "Take common characters apart, bone by bone",
+  "summary": "从 32 个常用字里挑一个，按部件拆开再拼回去；拖拽部件可验证正误，展示拼音、义项与词例，并导出解剖卡与收藏 JSON（拆解数据经人工审校）。",
+  "summaryEn": "Pick one of 32 common characters, take its components apart and rebuild it. Drag components to check your answer, see pinyin, meaning and words, then export a dissection card and collection JSON (decomposition data reviewed by hand).",
+  "appFamily": "learning",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "json-export",
+    "storage"
+  ],
+  "tags": [
+    "汉字",
+    "部件",
+    "学习",
+    "hanzi",
+    "character",
+    "learning"
+  ],
+  "glyph": "字",
+  "tone": [
+    "#fbbf24",
+    "#f87171"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "A",
+  "flagship": true,
+  "season": 2,
+  "takeaway": "汉字解剖卡 PNG + 收藏 JSON",
+  "takeawayEn": "Character dissection card PNG + collection JSON",
+  "options": [
+    {
+      "key": "char",
+      "kind": "choice",
+      "label": "默认汉字",
+      "labelEn": "Default character",
+      "default": "明",
+      "choices": [
+        {
+          "value": "明",
+          "label": "明",
+          "labelEn": "明"
+        },
+        {
+          "value": "休",
+          "label": "休",
+          "labelEn": "休"
+        },
+        {
+          "value": "森",
+          "label": "森",
+          "labelEn": "森"
+        },
+        {
+          "value": "看",
+          "label": "看",
+          "labelEn": "看"
+        }
+      ]
+    },
+    {
+      "key": "showPinyin",
+      "kind": "toggle",
+      "label": "显示拼音",
+      "labelEn": "Show pinyin",
+      "default": true
+    },
+    {
+      "key": "showWords",
+      "kind": "toggle",
+      "label": "显示词例",
+      "labelEn": "Show example words",
+      "default": true
+    }
+  ]
+}

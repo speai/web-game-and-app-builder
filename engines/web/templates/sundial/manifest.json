@@ -1,0 +1,70 @@
+{
+  "slug": "sundial",
+  "title": "日晷庭院",
+  "titleEn": "Sundial Courtyard",
+  "tagline": "选一个纬度与日期，看影子在石盘上走时刻",
+  "taglineEn": "Pick a latitude and date and watch the shadow keep time",
+  "summary": "调整纬度、日期与时间，画布会画出庭院日晷的晷针与影子，标出真太阳时；可导出日晷图 PNG。",
+  "summaryEn": "Adjust latitude, date and time; the canvas draws a courtyard sundial with gnomon and shadow marking solar time. Export PNG.",
+  "appFamily": "learning",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage"
+  ],
+  "tags": [
+    "日晷",
+    "天文",
+    "时间",
+    "sundial",
+    "astronomy",
+    "learning"
+  ],
+  "glyph": "☼",
+  "tone": [
+    "#fcd34d",
+    "#fb923c"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 4,
+  "takeaway": "一张日晷庭院图",
+  "takeawayEn": "A sundial courtyard PNG",
+  "options": [
+    {
+      "key": "latitude",
+      "kind": "range",
+      "label": "纬度",
+      "labelEn": "Latitude",
+      "default": 31,
+      "min": -60,
+      "max": 60,
+      "step": 1,
+      "unit": "°",
+      "unitEn": "°"
+    },
+    {
+      "key": "date",
+      "kind": "date",
+      "label": "日期",
+      "labelEn": "Date",
+      "default": "2027-06-21"
+    },
+    {
+      "key": "time",
+      "kind": "time",
+      "label": "时间",
+      "labelEn": "Time",
+      "default": "14:30"
+    }
+  ]
+}

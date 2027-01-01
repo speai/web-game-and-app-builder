@@ -1,0 +1,88 @@
+{
+  "slug": "cellular-loom",
+  "title": "细胞织机",
+  "titleEn": "Cellular Loom",
+  "tagline": "让一格生三格，织出一块会自己长的布",
+  "taglineEn": "One cell births three and the cloth weaves itself",
+  "summary": "可选“生命游戏 / 珊瑚 / 织纹”三种规则，点击播种并播放演化；可单步、清空与导出 PNG。",
+  "summaryEn": "Choose Life, Coral or Weave rules, click to seed cells and play the evolution. Step, clear and export PNG.",
+  "appFamily": "sim",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage"
+  ],
+  "tags": [
+    "元胞自动机",
+    "织纹",
+    "模拟",
+    "cellular",
+    "automata",
+    "weave"
+  ],
+  "glyph": "▩",
+  "tone": [
+    "#5eead4",
+    "#c084fc"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "A",
+  "flagship": false,
+  "season": 4,
+  "takeaway": "一张细胞织纹 PNG",
+  "takeawayEn": "A cellular weave PNG",
+  "options": [
+    {
+      "key": "rule",
+      "kind": "choice",
+      "label": "演化规则",
+      "labelEn": "Rule",
+      "default": "life",
+      "choices": [
+        {
+          "value": "life",
+          "label": "生命游戏",
+          "labelEn": "Life"
+        },
+        {
+          "value": "coral",
+          "label": "珊瑚生长",
+          "labelEn": "Coral"
+        },
+        {
+          "value": "weave",
+          "label": "织物网格",
+          "labelEn": "Weave"
+        }
+      ]
+    },
+    {
+      "key": "cell",
+      "kind": "range",
+      "label": "格子大小",
+      "labelEn": "Cell size",
+      "default": 10,
+      "min": 6,
+      "max": 16,
+      "step": 2
+    },
+    {
+      "key": "speed",
+      "kind": "range",
+      "label": "演化速度",
+      "labelEn": "Speed",
+      "default": 6,
+      "min": 2,
+      "max": 12,
+      "step": 2
+    }
+  ]
+}

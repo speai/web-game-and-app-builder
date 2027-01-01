@@ -7,11 +7,28 @@
   "summary": "一个可定制的个人作品集应用：网格或杂志式双布局、三种强调色、可筛选的项目卡片、项目详情弹窗、收藏夹、联系方式复制与分享文案。",
   "summaryEn": "A customizable personal portfolio with grid or editorial layouts, three accent colors, filterable project cards, detail dialogs, saved projects, contact copy and share text.",
   "appFamily": "showcase",
-  "capabilities": ["offline", "pwa", "storage", "share-link"],
-  "tags": ["作品集", "简历", "展示", "个人主页", "portfolio", "showcase", "resume", "personal"],
+  "capabilities": [
+    "offline",
+    "pwa",
+    "storage",
+    "share-link"
+  ],
+  "tags": [
+    "作品集",
+    "简历",
+    "展示",
+    "个人主页",
+    "portfolio",
+    "showcase",
+    "resume",
+    "personal"
+  ],
   "glyph": "◈",
-  "tone": ["#60a5fa", "#a78bfa"],
-  "version": "0.3.0-beta.1",
+  "tone": [
+    "#60a5fa",
+    "#a78bfa"
+  ],
+  "version": "0.7.0",
   "license": {
     "code": "MIT",
     "assets": "程序化原创（CC0-1.0）：示例项目文案、几何封面与图标均为本应用原创，不使用任何外部素材或远程资源。",
@@ -42,8 +59,16 @@
       "labelEn": "Layout",
       "default": "grid",
       "choices": [
-        { "value": "grid", "label": "网格卡片", "labelEn": "Grid cards" },
-        { "value": "editorial", "label": "杂志编排", "labelEn": "Editorial" }
+        {
+          "value": "grid",
+          "label": "网格卡片",
+          "labelEn": "Grid cards"
+        },
+        {
+          "value": "editorial",
+          "label": "杂志编排",
+          "labelEn": "Editorial"
+        }
       ]
     },
     {
@@ -53,9 +78,21 @@
       "labelEn": "Accent color",
       "default": "cobalt",
       "choices": [
-        { "value": "cobalt", "label": "钴蓝", "labelEn": "Cobalt" },
-        { "value": "ember", "label": "余烬橙", "labelEn": "Ember" },
-        { "value": "mint", "label": "薄荷绿", "labelEn": "Mint" }
+        {
+          "value": "cobalt",
+          "label": "钴蓝",
+          "labelEn": "Cobalt"
+        },
+        {
+          "value": "ember",
+          "label": "余烬橙",
+          "labelEn": "Ember"
+        },
+        {
+          "value": "mint",
+          "label": "薄荷绿",
+          "labelEn": "Mint"
+        }
       ]
     },
     {

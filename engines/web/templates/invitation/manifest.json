@@ -7,11 +7,29 @@
   "summary": "一个精致的电子邀请函应用：三种仪式风格、实时日期倒数、在线回复表单、本地保存回复，并可把邀请函导出为 PNG 海报。",
   "summaryEn": "A polished digital invitation with three ceremonial styles, a live countdown, an RSVP form saved locally and a PNG poster export.",
   "appFamily": "marketing",
-  "capabilities": ["offline", "pwa", "storage", "image-export", "share-link"],
-  "tags": ["邀请函", "婚礼", "派对", "请柬", "invitation", "rsvp", "wedding", "party"],
+  "capabilities": [
+    "offline",
+    "pwa",
+    "storage",
+    "image-export",
+    "share-link"
+  ],
+  "tags": [
+    "邀请函",
+    "婚礼",
+    "派对",
+    "请柬",
+    "invitation",
+    "rsvp",
+    "wedding",
+    "party"
+  ],
   "glyph": "✉",
-  "tone": ["#f472b6", "#fbbf24"],
-  "version": "0.3.0-beta.1",
+  "tone": [
+    "#f472b6",
+    "#fbbf24"
+  ],
+  "version": "0.7.0",
   "license": {
     "code": "MIT",
     "assets": "程序化原创（CC0-1.0）：全部花纹、渐变与海报均由浏览器实时生成，不使用任何外部素材或远程资源。",
@@ -62,9 +80,21 @@
       "labelEn": "Ceremony style",
       "default": "floral",
       "choices": [
-        { "value": "floral", "label": "花园花卉", "labelEn": "Garden floral" },
-        { "value": "midnight", "label": "午夜鎏金", "labelEn": "Midnight gold" },
-        { "value": "minimal", "label": "极简留白", "labelEn": "Minimal whitespace" }
+        {
+          "value": "floral",
+          "label": "花园花卉",
+          "labelEn": "Garden floral"
+        },
+        {
+          "value": "midnight",
+          "label": "午夜鎏金",
+          "labelEn": "Midnight gold"
+        },
+        {
+          "value": "minimal",
+          "label": "极简留白",
+          "labelEn": "Minimal whitespace"
+        }
       ]
     },
     {

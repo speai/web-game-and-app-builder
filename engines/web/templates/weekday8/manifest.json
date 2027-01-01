@@ -1,0 +1,74 @@
+{
+  "slug": "weekday8",
+  "title": "星期八交易所",
+  "titleEn": "Weekday Eight Exchange",
+  "tagline": "用攒下的空闲小时，换一点星期八",
+  "taglineEn": "Trade saved idle hours for a little Weekday Eight",
+  "summary": "把“早睡半小时”“少刷十分钟”存进时间账本，兑换成只在日历之外的“星期八”额度；生成一张可分享的星期八存单 PNG。",
+  "summaryEn": "Deposit small wins like “asleep 30 minutes early” into a time ledger and trade them for Weekday Eight credits. Export a shareable certificate PNG.",
+  "appFamily": "ritual",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage",
+    "share-link"
+  ],
+  "tags": [
+    "星期八",
+    "时间",
+    "仪式",
+    "weekday",
+    "ledger",
+    "fictional"
+  ],
+  "glyph": "8",
+  "tone": [
+    "#fcd34d",
+    "#f472b6"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 2,
+  "takeaway": "一张星期八存单 PNG",
+  "takeawayEn": "A Weekday Eight certificate",
+  "options": [
+    {
+      "key": "balance",
+      "kind": "range",
+      "label": "初始星期八额度",
+      "labelEn": "Starting credits",
+      "default": 2,
+      "min": 0,
+      "max": 12,
+      "step": 0.5
+    },
+    {
+      "key": "deposit",
+      "kind": "range",
+      "label": "本次存入（分钟）",
+      "labelEn": "Deposit (minutes)",
+      "default": 30,
+      "min": 5,
+      "max": 120,
+      "step": 5
+    },
+    {
+      "key": "memo",
+      "kind": "text",
+      "label": "存入备注",
+      "labelEn": "Deposit note",
+      "default": "早睡半小时",
+      "maxLength": 32,
+      "defaultEn": "Lights out half an hour earlier"
+    }
+  ]
+}

@@ -33,7 +33,7 @@ const OUT = join(ROOT, 'catalog', 'catalog.json');
 
 const SCHEMA_VERSION = 1;
 /** 目录规模基线：引擎模板数变化时必须同步更新这里（防静默漂移）。 */
-const EXPECTED = { total: 155, '2d': 123, '3d': 20, web: 12 };
+const EXPECTED = { total: 203, '2d': 123, '3d': 20, web: 60 };
 
 /** 2D 题材英文名（2D 源头 CATEGORIES 只有中文 label；统一目录补齐双语）。 */
 const CAT_EN_2D = {
@@ -65,7 +65,7 @@ const GENRE_ID_3D = {
   动作肉鸽: '3d-roguelike',
 };
 
-/** 应用家族（7 类非游戏应用）：顺序即工作台一级分类 chip 的顺序，全部保留（计数可为 0，用于空态指引）。 */
+/** 应用家族（10 类非游戏应用）：顺序即工作台一级分类 chip 的顺序，全部保留（计数可为 0，用于空态指引）。 */
 const WEB_FAMILIES = [
   { id: 'tool', label: '工具', labelEn: 'Tools' },
   { id: 'learning', label: '学习', labelEn: 'Learning' },
@@ -74,10 +74,21 @@ const WEB_FAMILIES = [
   { id: 'creative', label: '创意生活', labelEn: 'Creative & Life' },
   { id: 'data', label: '数据', labelEn: 'Data' },
   { id: 'generator', label: '生成器', labelEn: 'Generators' },
+  { id: 'play', label: '奇趣互动', labelEn: 'Curio Play' },
+  { id: 'ritual', label: '生活仪式', labelEn: 'Daily Ritual' },
+  { id: 'sim', label: '模拟沙盘', labelEn: 'Sandbox & Sim' },
 ];
 const WEB_FAMILY_MAP = new Map(WEB_FAMILIES.map((f) => [f.id, f]));
-const WEB_SLUG_ORDER = ['pomodoro', 'unit-converter', 'flashcards', 'event-landing', 'white-noise', 'cover-studio', 'countdown', 'quiz', 'invitation', 'portfolio', 'split-bill', 'color-palette'];
-const WEB_CAPABILITY_KEYS = new Set(['offline', 'pwa', 'audio', 'image-export', 'svg-export', 'audio-export', 'storage', 'share-link', 'csv-export']);
+const LEGACY_WEB_SLUGS = ['pomodoro', 'unit-converter', 'flashcards', 'event-landing', 'white-noise', 'cover-studio', 'countdown', 'quiz', 'invitation', 'portfolio', 'split-bill', 'color-palette'];
+const CURIO_SLUG_ORDER = [
+  'sound-garden', 'mood-weather', 'paper-theater', 'word-aquarium', 'dream-luggage', 'dice-tower', 'human-manual', 'nonsense-bureau', 'pocket-galaxy', 'breath-conductor', 'neologism-forge', 'ink-observatory',
+  'hanzi-autopsy', 'chord-compass', 'function-garden', 'biased-dice', 'memory-palace', 'rubber-band', 'measure-zoo', 'awkward-museum', 'wish-freezer', 'reverse-day', 'meeting-zoo', 'weekday8',
+  'pixel-atelier', 'type-walk', 'marble-records', 'monster-tailor', 'poem-vending', 'weathering-type', 'cosmic-lost-found', 'sentence-herbarium', 'string-art', 'beat-blocks', 'name-loom', 'kaleido',
+  'ant-trails', 'cymatics-sand', 'echo-cave', 'gravity-paint', 'cellular-loom', 'subscription-monsters', 'life-nutrition', 'sundial', 'secret-base', 'party-badge', 'game-press-kit', 'today-cinema',
+];
+const WEB_SLUG_ORDER = [...LEGACY_WEB_SLUGS, ...CURIO_SLUG_ORDER];
+const WEB_CAPABILITY_KEYS = new Set(['offline', 'pwa', 'audio', 'image-export', 'svg-export', 'audio-export', 'storage', 'share-link', 'csv-export', 'json-export', 'json-import', 'file-import', 'webm-export', 'midi-export', 'print']);
+const WEB_OPTION_KINDS = new Set(['choice', 'toggle', 'number', 'text', 'textarea', 'range', 'color', 'date', 'list', 'time', 'url', 'select-multi']);
 const WEB_THEMES = [
   { id: 'midnight', label: '午夜', labelEn: 'Midnight', bg: '#0d1020', surface: '#171c33', ink: '#f3f5ff', accent: '#8aa4ff', dark: true },
   { id: 'paper', label: '纸白', labelEn: 'Paper', bg: '#f5f0e6', surface: '#fffdf8', ink: '#231d15', accent: '#c4561f', dark: false },
@@ -379,15 +390,21 @@ function normalizeWebOption(slug, o) {
     labelEn: o.labelEn,
     ...(o.help ? { help: o.help } : {}),
     ...(o.helpEn ? { helpEn: o.helpEn } : {}),
-    default: o.default,
+    default: Array.isArray(o.default) ? [...o.default] : o.default,
+    ...(o.defaultEn !== undefined ? { defaultEn: Array.isArray(o.defaultEn) ? [...o.defaultEn] : o.defaultEn } : {}),
   };
-  if (o.kind === 'choice') {
+  if (!WEB_OPTION_KINDS.has(o.kind)) problems.push(`Web 模板 ${slug} 的配置项 ${o.key} 使用了未知 kind：${o.kind}`);
+  if (o.kind === 'choice' || o.kind === 'select-multi') {
     base.choices = (o.choices ?? []).map((ch) => ({ value: ch.value, label: ch.label, labelEn: ch.labelEn }));
-  } else if (o.kind === 'number') {
+    if (o.maxItems !== undefined) base.maxItems = o.maxItems;
+  }
+  if (o.kind === 'number' || o.kind === 'range') {
     for (const k of ['min', 'max', 'step', 'unit', 'unitEn']) if (o[k] !== undefined) base[k] = o[k];
-  } else if (o.kind === 'text') {
+  }
+  if (o.kind === 'text' || o.kind === 'textarea' || o.kind === 'url' || o.kind === 'list') {
     if (o.maxLength !== undefined) base.maxLength = o.maxLength;
   }
+  if (o.kind === 'list' && o.maxItems !== undefined) base.maxItems = o.maxItems;
   if (!base.labelEn) problems.push(`Web 模板 ${slug} 的配置项 ${o.key} 缺 labelEn`);
   return base;
 }
@@ -414,12 +431,21 @@ function buildWebEntries({ manifests }) {
     for (const cap of m.capabilities ?? []) {
       if (!WEB_CAPABILITY_KEYS.has(cap)) problems.push(`Web 模板 ${slug} 含未知能力：${cap}`);
     }
+    const curio = m.curioType !== undefined || m.season !== undefined || m.flagship !== undefined;
+    if (curio) {
+      if (!['whimsy', 'clever'].includes(m.curioType)) problems.push(`Web 模板 ${slug} curioType 不合法：${m.curioType}`);
+      if (!['S', 'A', 'B'].includes(m.difficulty)) problems.push(`Web 模板 ${slug} difficulty 不合法：${m.difficulty}`);
+      if (typeof m.flagship !== 'boolean') problems.push(`Web 模板 ${slug} flagship 不是布尔`);
+      if (![1, 2, 3, 4].includes(m.season)) problems.push(`Web 模板 ${slug} season 不合法：${m.season}`);
+      if (!m.takeaway || !m.takeawayEn) problems.push(`Web 模板 ${slug} 缺 takeaway / takeawayEn`);
+    }
     if (!m.license?.assetsEn) problems.push(`Web 模板 ${slug} 缺英文许可说明 license.assetsEn`);
     return {
       id: `web:${slug}`,
       engine: 'web',
       appKind: 'app',
       appFamily: m.appFamily,
+      ...(curio ? { curioType: m.curioType, difficulty: m.difficulty, flagship: m.flagship === true, season: m.season, takeaway: m.takeaway, takeawayEn: m.takeawayEn } : {}),
       capabilities: [...(m.capabilities ?? [])],
       slug,
       order: i + 1,
@@ -522,7 +548,7 @@ function buildEngines({ pkg2, c, pkg3, s, pkgWeb, entries2d, entries3d, entriesW
       repoDir: 'engines/web',
       packageName: pkgWeb.name,
       version: pkgWeb.version,
-      description: '纯前端 Web 应用运行时：无远程依赖、可离线、可导出单文件 HTML / PWA 套件 / 静态站点包；配置面板支持选项、开关、数字与文本。',
+      description: '纯前端 Web 应用运行时（60 个：12 经典 + 48 奇趣实验室）：无远程依赖、可离线、可安装 PWA，支持 15 项能力（离线 / PWA / 声音 / 图片・SVG・音频・CSV・JSON・MIDI・WebM 导出 / 分享 / 存储 / 导入 / 打印）与 12 种富配置字段。',
       templateCount: entriesWeb.length,
       categories: WEB_FAMILIES.map((f) => ({ id: f.id, label: f.label, labelEn: f.labelEn, count: countWeb.get(f.id) ?? 0 })),
       themes: WEB_THEMES,
@@ -581,6 +607,7 @@ function validate(catalog) {
       if (!o.key || o.key !== o.key.trim()) errs.push(`option key 不合法：${e.id} → ${o.key}`);
       if (o.default === undefined || o.default === null || o.default === '') errs.push(`option ${e.id}.${o.key} 缺默认值`);
       if (e.engine === 'web' && !o.labelEn) errs.push(`option 缺 labelEn：${e.id}.${o.key}`);
+      if (e.engine === 'web' && !WEB_OPTION_KINDS.has(o.kind)) errs.push(`Web option 使用了未知 kind：${e.id}.${o.key} → ${o.kind}`);
       if (o.kind === 'choice') {
         if (!Array.isArray(o.choices) || o.choices.length < 2) errs.push(`choice 选项过少：${e.id}.${o.key}`);
         if (!o.choices?.some((ch) => ch.value === o.default)) {
@@ -589,20 +616,40 @@ function validate(catalog) {
         for (const ch of o.choices ?? []) {
           if (e.engine === 'web' && !ch.labelEn) errs.push(`choice 缺 labelEn：${e.id}.${o.key}.${ch.value}`);
         }
+      } else if (o.kind === 'select-multi') {
+        if (!Array.isArray(o.choices) || o.choices.length < 2) errs.push(`select-multi 选项过少：${e.id}.${o.key}`);
+        if (!Array.isArray(o.default) || o.default.some((v) => !o.choices?.some((ch) => ch.value === v))) {
+          errs.push(`select-multi 默认值不在候选中：${e.id}.${o.key}`);
+        }
+        for (const ch of o.choices ?? []) {
+          if (e.engine === 'web' && !ch.labelEn) errs.push(`choice 缺 labelEn：${e.id}.${o.key}.${ch.value}`);
+        }
+      } else if (o.kind === 'list') {
+        if (!Array.isArray(o.default) || o.default.some((v) => typeof v !== 'string')) errs.push(`list 默认值不是字符串数组：${e.id}.${o.key}`);
+        if (e.engine === 'web' && !(o.maxLength >= 1)) errs.push(`Web list 选项缺 maxLength：${e.id}.${o.key}`);
+        if (Array.isArray(o.default) && o.maxItems !== undefined && o.default.length > o.maxItems) errs.push(`list 默认值超过 maxItems：${e.id}.${o.key}`);
       } else if (o.kind === 'toggle') {
         if (typeof o.default !== 'boolean') errs.push(`toggle 默认值不是布尔：${e.id}.${o.key}`);
-      } else if (o.kind === 'number') {
-        if (typeof o.default !== 'number' || !Number.isFinite(o.default)) errs.push(`number 默认值不是数字：${e.id}.${o.key}`);
-        if (o.min !== undefined && o.max !== undefined && o.min > o.max) errs.push(`number 范围非法：${e.id}.${o.key}`);
-        if (o.min !== undefined && o.default < o.min) errs.push(`number 默认值低于 min：${e.id}.${o.key}`);
-        if (o.max !== undefined && o.default > o.max) errs.push(`number 默认值高于 max：${e.id}.${o.key}`);
-        if (e.engine === 'web' && !o.unit && !o.unitEn) errs.push(`Web number 选项缺单位：${e.id}.${o.key}`);
-      } else if (o.kind === 'text') {
-        if (typeof o.default !== 'string') errs.push(`text 默认值不是字符串：${e.id}.${o.key}`);
+      } else if (o.kind === 'number' || o.kind === 'range') {
+        if (typeof o.default !== 'number' || !Number.isFinite(o.default)) errs.push(`${o.kind} 默认值不是数字：${e.id}.${o.key}`);
+        if (o.min !== undefined && o.max !== undefined && o.min > o.max) errs.push(`${o.kind} 范围非法：${e.id}.${o.key}`);
+        if (o.min !== undefined && o.default < o.min) errs.push(`${o.kind} 默认值低于 min：${e.id}.${o.key}`);
+        if (o.max !== undefined && o.default > o.max) errs.push(`${o.kind} 默认值高于 max：${e.id}.${o.key}`);
+        if (e.engine === 'web' && o.kind === 'number' && !o.unit && !o.unitEn) errs.push(`Web number 选项缺单位：${e.id}.${o.key}`);
+      } else if (o.kind === 'text' || o.kind === 'textarea') {
+        if (typeof o.default !== 'string') errs.push(`${o.kind} 默认值不是字符串：${e.id}.${o.key}`);
+        if (e.engine === 'web' && !(o.maxLength >= 1)) errs.push(`Web ${o.kind} 选项缺 maxLength：${e.id}.${o.key}`);
         if (typeof o.default === 'string' && o.maxLength !== undefined && Array.from(o.default).length > o.maxLength) {
-          errs.push(`text 默认值超过 maxLength：${e.id}.${o.key}`);
+          errs.push(`${o.kind} 默认值超过 maxLength：${e.id}.${o.key}`);
         }
-        if (e.engine === 'web' && !(o.maxLength >= 1)) errs.push(`Web text 选项缺 maxLength：${e.id}.${o.key}`);
+      } else if (o.kind === 'color') {
+        if (typeof o.default !== 'string' || !/^#[0-9a-f]{6}$/i.test(o.default)) errs.push(`color 默认值不合法：${e.id}.${o.key}`);
+      } else if (o.kind === 'date') {
+        if (typeof o.default !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(o.default)) errs.push(`date 默认值不合法：${e.id}.${o.key}`);
+      } else if (o.kind === 'time') {
+        if (typeof o.default !== 'string' || !/^([01]\d|2[0-3]):[0-5]\d$/.test(o.default)) errs.push(`time 默认值不合法：${e.id}.${o.key}`);
+      } else if (o.kind === 'url') {
+        if (typeof o.default !== 'string' || (o.default !== '' && !/^https?:\/\//i.test(o.default))) errs.push(`url 默认值不合法：${e.id}.${o.key}`);
       } else errs.push(`未知 option kind：${e.id}.${o.key} → ${o.kind}`);
     }
     if (e.optionCount !== e.options?.length) errs.push(`optionCount 不一致：${e.id}`);

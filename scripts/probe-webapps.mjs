@@ -15,6 +15,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { preview } from 'vite';
 import { withEdge, openPage, sleep, unzip } from '../engines/3d/scripts/studio-harness.mjs';
+import { loadCurioContracts, runCurioApp } from './lib/webapps-harness.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(HERE, '..');
@@ -853,6 +854,13 @@ try {
       entry.errors = { exceptions: [...buckets.exceptions], consoleErrors: [...buckets.consoleErrors] };
       add(`${app.slug} 全程 0 未捕获异常 / 0 控制台错误`, buckets.exceptions.length === 0 && buckets.consoleErrors.length === 0, `ex=${buckets.exceptions.length} ce=${buckets.consoleErrors.length}${buckets.exceptions.concat(buckets.consoleErrors).slice(0, 2).join(' | ')}`);
     }
+
+    // ── 48 个 Curio 应用（数据驱动通用 harness，与旧 12 同一报告/同一浏览器）──
+    // 统一 PWA ZIP 快照目录：默认写到系统临时目录，供 probe-curio-device 的 --app standalone 实测复用
+    if (!process.env.WEBAPPS_PWA_SNAPSHOT) process.env.WEBAPPS_PWA_SNAPSHOT = path.join(os.tmpdir(), 'forge-pwa-snapshot');
+    const curioContracts = await loadCurioContracts(REPO_ROOT);
+    const curioCtx = { page, appPage, conn, baseUrl, shotsDir: SHOTS_DIR, add, report, openPage, unzip, sleep, buckets, appBuckets, dlDir, waitDownload, serveZip, touchTap };
+    for (const contract of curioContracts) await runCurioApp(curioCtx, contract);
 
     // Web AppSpec 制作档案（中文 + 英文）
     console.log('\n=== AppSpec (web) ===');

@@ -7,7 +7,7 @@ import type { AppFamily, CatalogEntry, CatalogFile } from '../../../packages/eng
 export type KindFilter = 'games' | 'apps';
 export type RuntimeFilter = 'all' | '2d' | '3d';
 
-export const APP_FAMILY_ORDER: readonly AppFamily[] = ['tool', 'learning', 'marketing', 'showcase', 'creative', 'data', 'generator'];
+export const APP_FAMILY_ORDER: readonly AppFamily[] = ['tool', 'learning', 'marketing', 'showcase', 'creative', 'data', 'generator', 'play', 'ritual', 'sim'];
 export const APP_FAMILY_FALLBACK: Record<string, { label: string; labelEn: string }> = {
   tool: { label: '工具', labelEn: 'Tools' },
   learning: { label: '学习', labelEn: 'Learning' },
@@ -16,6 +16,9 @@ export const APP_FAMILY_FALLBACK: Record<string, { label: string; labelEn: strin
   creative: { label: '创意生活', labelEn: 'Creative & Life' },
   data: { label: '数据', labelEn: 'Data' },
   generator: { label: '生成器', labelEn: 'Generators' },
+  play: { label: '奇趣互动', labelEn: 'Curio Play' },
+  ritual: { label: '生活仪式', labelEn: 'Daily Ritual' },
+  sim: { label: '模拟沙盘', labelEn: 'Sandbox & Sim' },
 };
 export const CAPABILITY_ORDER: readonly string[] = [
   'offline',
@@ -27,6 +30,12 @@ export const CAPABILITY_ORDER: readonly string[] = [
   'storage',
   'share-link',
   'csv-export',
+  'json-export',
+  'json-import',
+  'file-import',
+  'webm-export',
+  'midi-export',
+  'print',
 ];
 export const CAPABILITY_LABELS: Record<string, { label: string; labelEn: string }> = {
   offline: { label: '可离线', labelEn: 'Works offline' },
@@ -38,7 +47,43 @@ export const CAPABILITY_LABELS: Record<string, { label: string; labelEn: string 
   storage: { label: '本地存储', labelEn: 'Local storage' },
   'share-link': { label: '分享链接', labelEn: 'Share link' },
   'csv-export': { label: '可导出 CSV', labelEn: 'CSV export' },
+  'json-export': { label: '可导出 JSON', labelEn: 'JSON export' },
+  'json-import': { label: '可导入 JSON', labelEn: 'JSON import' },
+  'file-import': { label: '可导入本地文件', labelEn: 'File import' },
+  'webm-export': { label: '可导出视频（WebM）', labelEn: 'WebM video export' },
+  'midi-export': { label: '可导出 MIDI', labelEn: 'MIDI export' },
+  print: { label: '可打印 / 导出 PDF', labelEn: 'Print / PDF' },
 };
+
+/** 按心情 / 场景开始的快捷入口：映射到家族与标签（数据驱动，不硬编码条目列表）。 */
+export interface SceneOption {
+  id: string;
+  label: string;
+  labelEn: string;
+  icon: string;
+  families: string[];
+  tags: string[];
+  caps: string[];
+}
+export const SCENES: readonly SceneOption[] = [
+  { id: 'zone-out', label: '想发呆', labelEn: 'Zone out', icon: '☁', families: ['ritual', 'sim', 'play'], tags: ['放松', '墨', '呼吸', '声波', '梦境'], caps: [] },
+  { id: 'create', label: '想搞点创作', labelEn: 'Make something', icon: '✎', families: ['creative', 'generator'], tags: ['创作', '绘图', '生成', '文字'], caps: [] },
+  { id: 'learn', label: '想学点东西', labelEn: 'Learn a thing', icon: '◈', families: ['learning'], tags: [], caps: [] },
+  { id: 'mischief', label: '想整点活', labelEn: 'Cause mischief', icon: '✺', families: ['play'], tags: ['幽默', '派对', '造词', '社死', '怪兽', '整活'], caps: [] },
+  { id: 'record', label: '记录今天', labelEn: 'Log today', icon: '◷', families: ['ritual', 'data'], tags: ['今天', '心情', '愿望', '句子', '成分表', '电影票'], caps: [] },
+  { id: 'meeting', label: '开个会', labelEn: 'Run a meeting', icon: '▤', families: ['tool'], tags: ['会议', '日程', '决策', '公文'], caps: [] },
+  { id: 'party', label: '办一场聚会', labelEn: 'Throw a party', icon: '❂', families: ['marketing'], tags: ['派对', '邀请', '活动', '徽章'], caps: [] },
+  { id: 'promo', label: '给游戏做宣传', labelEn: 'Promote a game', icon: '▣', families: ['marketing', 'showcase'], tags: ['press kit', '媒体包', '宣传', '展示', '封面'], caps: [] },
+];
+export const SCENE_MAP = new Map(SCENES.map((s) => [s.id, s] as const));
+export function matchesScene(e: CatalogEntry, sceneId: string): boolean {
+  if (!sceneId || sceneId === 'all') return true;
+  const s = SCENE_MAP.get(sceneId);
+  if (!s) return true;
+  if (s.families.includes(entryFamily(e))) return true;
+  const hay = `${e.title} ${e.tags?.join(' ') ?? ''} ${e.summary}`.toLowerCase();
+  return s.tags.some((t) => hay.includes(t.toLowerCase()));
+}
 
 export const DEFAULT_GAME_ID = '2d:2048';
 
@@ -50,6 +95,8 @@ export interface WorkbenchState {
   capabilities: string[];
   query: string;
   favOnly: boolean;
+  /** 场景入口（想发呆 / 想整点活…），空或 all 表示不限。 */
+  scene?: string;
 }
 
 export interface PrimaryOption {
@@ -123,7 +170,7 @@ export function entriesForTab(entries: readonly CatalogEntry[], kind: KindFilter
   return entries.filter((e) => entryKind(e) === kind);
 }
 
-/** 左侧第一级：游戏 = 全部游戏 / 2D / 3D 旗舰；应用 = 全部应用 + 7 个分类（计数为 0 也保留，用于空态引导）。 */
+/** 左侧第一级：游戏 = 全部游戏 / 2D / 3D 旗舰；应用 = 全部应用 + 10 个家族（计数为 0 也保留，用于空态引导）。 */
 export function primaryOptions(entries: readonly CatalogEntry[], kind: KindFilter): PrimaryOption[] {
   const pool = entriesForTab(entries, kind);
   if (kind === 'games') {
@@ -140,9 +187,6 @@ export function primaryOptions(entries: readonly CatalogEntry[], kind: KindFilte
   }
   const opts: PrimaryOption[] = [{ id: 'all', label: '全部应用', labelEn: 'All apps', count: pool.length }];
   for (const f of APP_FAMILY_ORDER) {
-    if (!counts.has(f) && !pool.some((e) => entryFamily(e) === f)) {
-      // 保留全部 7 类（0 计数也显示）
-    }
     const fb = APP_FAMILY_FALLBACK[f] ?? { label: f, labelEn: f };
     opts.push({ id: f, label: fb.label, labelEn: fb.labelEn, count: counts.get(f) ?? 0 });
   }
@@ -179,6 +223,12 @@ export function capabilityOptions(entries: readonly CatalogEntry[]): CapabilityO
 }
 
 function haystack(e: CatalogEntry): string {
+  const extras: string[] = [];
+  if ((e.tags ?? []).some((t) => ['放松', '墨', '流体', '声波', '呼吸'].includes(t)) || e.slug === 'ink-observatory' || e.slug === 'cymatics-sand' || e.slug === 'breath-conductor') extras.push('解压 放松');
+  if ((e.tags ?? []).some((t) => ['音乐', '声音', '声波', '节拍', '鼓机'].includes(t))) extras.push('声音 音乐');
+  if (e.curioType === 'whimsy') extras.push('奇想 奇趣 怪 奇 好玩 curious whimsy');
+  else if (e.curioType === 'clever') extras.push('巧用 巧思 clever');
+  if (e.flagship) extras.push('招牌 镇店 flagship signature');
   return [
     e.title,
     e.titleEn ?? '',
@@ -193,6 +243,7 @@ function haystack(e: CatalogEntry): string {
     entryFamily(e),
     ...(Array.isArray(e.tags) ? e.tags : []),
     ...entryCapabilities(e),
+    ...extras,
   ]
     .join('\n')
     .toLowerCase();
@@ -219,6 +270,7 @@ export function filterEntries(entries: readonly CatalogEntry[], state: Workbench
       if (state.categoryId && (e.category?.id ?? '') !== state.categoryId) return false;
     } else {
       if (state.familyFilter !== 'all' && entryFamily(e) !== state.familyFilter) return false;
+      if (state.scene && state.scene !== 'all' && !matchesScene(e, state.scene)) return false;
       if (state.capabilities.length) {
         const caps = new Set(entryCapabilities(e));
         if (!state.capabilities.every((c) => caps.has(c))) return false;
@@ -316,6 +368,7 @@ export function buildWorkbenchSearch(state: WorkbenchState, selectedId?: string 
     if (state.categoryId) p.set('cat', state.categoryId);
   } else {
     if (state.familyFilter !== 'all') p.set('family', state.familyFilter);
+    if (state.scene && state.scene !== 'all') p.set('scene', state.scene);
     if (state.capabilities.length) p.set('cap', state.capabilities.join(','));
   }
   const q = state.query.trim();
@@ -409,10 +462,12 @@ export function pickInitialState(entries: readonly CatalogEntry[], search: strin
   const defaultGameId = opts.defaultGameId ?? DEFAULT_GAME_ID;
   const counts = tabCounts(entries);
   const p = new URLSearchParams(search.startsWith('?') ? search.slice(1) : search);
-  const urlDriven = ['tab', 'app', 'runtime', 'family', 'cat', 'cap'].some((k) => p.has(k));
+  const urlDriven = ['tab', 'app', 'runtime', 'family', 'cat', 'cap', 'scene'].some((k) => p.has(k));
   const usePersisted = !urlDriven;
   let kindFilter: KindFilter = urlDriven ? parsed.kindFilter : persisted.kindFilter;
   if (kindFilter === 'apps' && counts.apps === 0) kindFilter = 'games';
+  // 场景入口只对应用有意义：仅带 ?scene= 打开时自动切到应用标签（显式 tab / 游戏参数优先）。
+  if (!p.has('tab') && !p.has('app') && !p.has('runtime') && !p.has('cat') && p.has('scene') && counts.apps > 0) kindFilter = 'apps';
 
   // 游戏筛选
   let runtimeFilter: RuntimeFilter = 'all';
@@ -447,9 +502,12 @@ export function pickInitialState(entries: readonly CatalogEntry[], search: strin
     }
   }
 
+  const rawScene = p.get('scene');
+  const scene = rawScene && SCENE_MAP.has(rawScene) ? rawScene : 'all';
   const query = parsed.query;
   const favOnly = parsed.favOnly;
-  const state: WorkbenchState = { kindFilter, runtimeFilter, familyFilter, categoryId, capabilities, query, favOnly };
+  const state: WorkbenchState = { kindFilter, runtimeFilter, familyFilter, categoryId, capabilities, query, favOnly, scene: kindFilter === 'apps' ? scene : 'all' };
+  const selectedScene = state.scene ?? 'all';
 
   // 当前选中：URL app > 该标签上次选中 > 默认游戏 / 该标签第一个条目
   const pool = entriesForTab(entries, kindFilter);

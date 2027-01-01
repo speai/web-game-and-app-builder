@@ -1,11 +1,104 @@
 {
-  "generatedAt": "2027-01-01T13:02:55.233Z",
-  "total": 12,
-  "passed": 12,
+  "generatedAt": "2027-01-01T16:09:43.375Z",
+  "total": 60,
+  "passed": 60,
   "failed": 0,
+  "capabilityCount": 15,
+  "legacy": 12,
+  "curio": 48,
   "apps": [
     {
+      "slug": "ant-trails",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "awkward-museum",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "beat-blocks",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "audio-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "biased-dice",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "breath-conductor",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "cellular-loom",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "chord-compass",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
       "slug": "color-palette",
+      "kind": "legacy",
       "ok": true,
       "capabilities": [
         "offline",
@@ -17,7 +110,21 @@
       "problems": []
     },
     {
+      "slug": "cosmic-lost-found",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "problems": []
+    },
+    {
       "slug": "countdown",
+      "kind": "legacy",
       "ok": true,
       "capabilities": [
         "offline",
@@ -29,6 +136,7 @@
     },
     {
       "slug": "cover-studio",
+      "kind": "legacy",
       "ok": true,
       "capabilities": [
         "offline",
@@ -39,7 +147,62 @@
       "problems": []
     },
     {
+      "slug": "cymatics-sand",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "image-export",
+        "json-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "dice-tower",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "dream-luggage",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "storage",
+        "print"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "echo-cave",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "problems": []
+    },
+    {
       "slug": "event-landing",
+      "kind": "legacy",
       "ok": true,
       "capabilities": [
         "offline",
@@ -51,6 +214,7 @@
     },
     {
       "slug": "flashcards",
+      "kind": "legacy",
       "ok": true,
       "capabilities": [
         "offline",
@@ -61,7 +225,85 @@
       "problems": []
     },
     {
+      "slug": "function-garden",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "game-press-kit",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "print"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "gravity-paint",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "hanzi-autopsy",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "human-manual",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "print"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "ink-observatory",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "json-import",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
       "slug": "invitation",
+      "kind": "legacy",
       "ok": true,
       "capabilities": [
         "offline",
@@ -73,7 +315,223 @@
       "problems": []
     },
     {
+      "slug": "kaleido",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "life-nutrition",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "csv-export",
+        "json-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "marble-records",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "audio-export",
+        "midi-export",
+        "image-export",
+        "json-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "measure-zoo",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "meeting-zoo",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "memory-palace",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "monster-tailor",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "mood-weather",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "name-loom",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "svg-export",
+        "storage",
+        "share-link"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "neologism-forge",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "nonsense-bureau",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "print",
+        "share-link"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "paper-theater",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "json-import",
+        "storage",
+        "webm-export"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "party-badge",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "svg-export",
+        "storage",
+        "share-link"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "pixel-atelier",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "svg-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "pocket-galaxy",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "poem-vending",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "problems": []
+    },
+    {
       "slug": "pomodoro",
+      "kind": "legacy",
       "ok": true,
       "capabilities": [
         "offline",
@@ -85,6 +543,7 @@
     },
     {
       "slug": "portfolio",
+      "kind": "legacy",
       "ok": true,
       "capabilities": [
         "offline",
@@ -96,17 +555,86 @@
     },
     {
       "slug": "quiz",
+      "kind": "legacy",
       "ok": true,
       "capabilities": [
         "offline",
         "pwa",
         "storage",
         "csv-export"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "reverse-day",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "audio"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "rubber-band",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "audio-export",
+        "midi-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "secret-base",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "print"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "sentence-herbarium",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "sound-garden",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "audio",
+        "audio-export",
+        "image-export",
+        "storage",
+        "share-link"
       ],
       "problems": []
     },
     {
       "slug": "split-bill",
+      "kind": "legacy",
       "ok": true,
       "capabilities": [
         "offline",
@@ -117,7 +645,73 @@
       "problems": []
     },
     {
+      "slug": "string-art",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "subscription-monsters",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "csv-export",
+        "json-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "sundial",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "today-cinema",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "type-walk",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "storage",
+        "webm-export"
+      ],
+      "problems": []
+    },
+    {
       "slug": "unit-converter",
+      "kind": "legacy",
       "ok": true,
       "capabilities": [
         "offline",
@@ -127,13 +721,66 @@
       "problems": []
     },
     {
+      "slug": "weathering-type",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "weekday8",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage",
+        "share-link"
+      ],
+      "problems": []
+    },
+    {
       "slug": "white-noise",
+      "kind": "legacy",
       "ok": true,
       "capabilities": [
         "offline",
         "pwa",
         "audio",
         "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "wish-freezer",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "storage"
+      ],
+      "problems": []
+    },
+    {
+      "slug": "word-aquarium",
+      "kind": "curio",
+      "ok": true,
+      "capabilities": [
+        "offline",
+        "pwa",
+        "image-export",
+        "json-export",
+        "file-import",
+        "storage",
+        "share-link"
       ],
       "problems": []
     }

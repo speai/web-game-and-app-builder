@@ -1,0 +1,87 @@
+{
+  "slug": "life-nutrition",
+  "title": "今日成分表",
+  "titleEn": "Today’s Nutrition Label",
+  "tagline": "把今天做过的事，写成一张“人生成分表”",
+  "taglineEn": "Turn today’s little doings into a life nutrition label",
+  "summary": "按行输入今天做过的事，系统会按关键词估算“快乐、专注、混乱、松弛”等虚构成分百分比，生成成分表 PNG/CSV/JSON，并醒目标注“虚构，仅供娱乐”。",
+  "summaryEn": "Enter what you did today; keywords estimate fictional percentages for joy, focus, chaos and calm. Export a nutrition-style label PNG/CSV/JSON marked “Fiction, for fun”.",
+  "appFamily": "data",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "csv-export",
+    "json-export",
+    "storage"
+  ],
+  "tags": [
+    "成分表",
+    "生活",
+    "数据",
+    "nutrition",
+    "life",
+    "fictional"
+  ],
+  "glyph": "▥",
+  "tone": [
+    "#bef264",
+    "#fcd34d"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 4,
+  "takeaway": "一张今日成分表 PNG + CSV / JSON",
+  "takeawayEn": "A Today’s Label PNG + CSV/JSON",
+  "options": [
+    {
+      "key": "events",
+      "kind": "list",
+      "label": "今天做过的事（每行一件）",
+      "labelEn": "Today’s doings (one per line)",
+      "default": [
+        "早起喝了一杯咖啡",
+        "专注工作三小时",
+        "和朋友吃午饭",
+        "散步二十分钟",
+        "刷手机一小时"
+      ],
+      "maxItems": 16,
+      "maxLength": 36,
+      "defaultEn": [
+        "Coffee right after waking",
+        "Three hours of deep focus",
+        "Lunch with a friend",
+        "A twenty-minute walk",
+        "An hour of scrolling"
+      ]
+    },
+    {
+      "key": "date",
+      "kind": "date",
+      "label": "日期",
+      "labelEn": "Date",
+      "default": "2027-01-01"
+    },
+    {
+      "key": "joy",
+      "kind": "range",
+      "label": "今日快乐基数",
+      "labelEn": "Joy baseline",
+      "default": 60,
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "unitEn": "%"
+    }
+  ]
+}

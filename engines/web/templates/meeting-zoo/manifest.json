@@ -1,0 +1,75 @@
+{
+  "slug": "meeting-zoo",
+  "title": "会议动物园",
+  "titleEn": "Meeting Zoo",
+  "tagline": "把会议里的每种角色认成一只动物",
+  "taglineEn": "Map every meeting role to its inner animal",
+  "summary": "输入参会者名字，系统会按顺序分配会议动物角色（猫头鹰、狐狸、鹦鹉、树懒……），生成一张草原座次图 PNG。",
+  "summaryEn": "Enter attendee names and assign each a meeting animal (owl, fox, parrot, sloth and more), then export a savanna seating chart PNG.",
+  "appFamily": "tool",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage"
+  ],
+  "tags": [
+    "会议",
+    "角色",
+    "幽默",
+    "meeting",
+    "zoo",
+    "roles"
+  ],
+  "glyph": "♞",
+  "tone": [
+    "#f9a8d4",
+    "#fde68a"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 2,
+  "takeaway": "一张会议动物园座次图",
+  "takeawayEn": "A meeting-zoo seating chart",
+  "options": [
+    {
+      "key": "people",
+      "kind": "list",
+      "label": "参会者（每行一个）",
+      "labelEn": "Attendees (one per line)",
+      "default": [
+        "阿青",
+        "小周",
+        "陈总",
+        "Lily",
+        "老吴"
+      ],
+      "maxItems": 12,
+      "maxLength": 18,
+      "defaultEn": [
+        "A-Qing",
+        "Xiao Zhou",
+        "Director Chen",
+        "Lily",
+        "Old Wu"
+      ]
+    },
+    {
+      "key": "meeting",
+      "kind": "text",
+      "label": "会议名称",
+      "labelEn": "Meeting name",
+      "default": "周一早会",
+      "maxLength": 30,
+      "defaultEn": "Monday morning stand-up"
+    }
+  ]
+}

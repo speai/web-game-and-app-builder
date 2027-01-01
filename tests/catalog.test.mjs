@@ -8,30 +8,48 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const catalog = JSON.parse(readFileSync(join(ROOT, 'catalog', 'catalog.json'), 'utf8'));
 
-test('catalog 基线数量：155 = 游戏 143（2D 123 + 3D 20）+ Web 应用 12', () => {
-  assert.equal(catalog.counts.total, 155);
+test('catalog 基线数量：203 = 游戏 143（2D 123 + 3D 20）+ Web 应用 60（旧 12 + Curio 48）', () => {
+  assert.equal(catalog.counts.total, 203);
   assert.equal(catalog.counts.byEngine['2d'], 123);
   assert.equal(catalog.counts.byEngine['3d'], 20);
-  assert.equal(catalog.counts.byEngine.web, 12);
+  assert.equal(catalog.counts.byEngine.web, 60);
   assert.equal(catalog.counts.byKind.game, 143);
-  assert.equal(catalog.counts.byKind.app, 12);
+  assert.equal(catalog.counts.byKind.app, 60);
   assert.deepEqual(catalog.counts.byFamily, {
     game: 143,
-    tool: 3,
-    learning: 2,
-    marketing: 2,
-    showcase: 1,
-    creative: 1,
-    data: 1,
-    generator: 2,
+    tool: 6,
+    learning: 10,
+    marketing: 4,
+    showcase: 3,
+    creative: 8,
+    data: 4,
+    generator: 6,
+    play: 6,
+    ritual: 7,
+    sim: 6,
   });
-  assert.equal(catalog.entries.length, 155);
+  assert.equal(Object.keys(catalog.counts.byFamily).length, 11); // game + 10 个应用家族
+  assert.equal(catalog.entries.length, 203);
   assert.equal(catalog.entries.filter((e) => e.engine === '2d').length, 123);
   assert.equal(catalog.entries.filter((e) => e.engine === '3d').length, 20);
-  assert.equal(catalog.entries.filter((e) => e.engine === 'web').length, 12);
+  assert.equal(catalog.entries.filter((e) => e.engine === 'web').length, 60);
   for (const id of ['web:countdown', 'web:quiz', 'web:invitation', 'web:portfolio', 'web:split-bill', 'web:color-palette']) {
-    assert.ok(catalog.entries.some((e) => e.id === id), `缺少新增 Web 应用：${id}`);
+    assert.ok(catalog.entries.some((e) => e.id === id), `缺少旧基线 Web 应用：${id}`);
   }
+  for (const id of ['web:sound-garden', 'web:paper-theater', 'web:secret-base', 'web:today-cinema']) {
+    assert.ok(catalog.entries.some((e) => e.id === id), `缺少新增 Curio 应用：${id}`);
+  }
+  const web = catalog.entries.filter((e) => e.engine === 'web');
+  const curio = web.filter((e) => e.curioType);
+  assert.equal(curio.length, 48, 'Curio 新应用应为 48 个');
+  assert.equal(curio.filter((e) => e.curioType === 'whimsy').length, 29, '奇想型应为 29 个');
+  assert.equal(curio.filter((e) => e.curioType === 'clever').length, 19, '巧用型应为 19 个');
+  assert.equal(curio.filter((e) => e.flagship).length, 12, '奇趣实验室招牌应为 12 个');
+  assert.equal(curio.filter((e) => e.flagship && e.curioType !== 'whimsy').length, 0, '12 个招牌必须全为奇想型');
+  for (const season of [1, 2, 3, 4]) {
+    assert.equal(curio.filter((e) => e.season === season).length, 12, `第 ${season} 季应为 12 个`);
+  }
+  assert.equal(catalog.engines.web.capabilities.length, 15, '能力字典应为 15 项');
 });
 
 test('id 唯一且格式为 engine:slug', () => {
@@ -42,7 +60,7 @@ test('id 唯一且格式为 engine:slug', () => {
     assert.ok(!ids.has(e.id), `重复 id: ${e.id}`);
     ids.add(e.id);
   }
-  assert.equal(ids.size, 155);
+  assert.equal(ids.size, 203);
 });
 
 test('每条都能定位到真实源码目录', () => {
@@ -60,12 +78,27 @@ test('每条都有可调选项且默认值合法', () => {
         assert.ok(o.choices.some((c) => c.value === o.default), `${e.id}.${o.key} 默认值不在候选中`);
       } else if (o.kind === 'toggle') {
         assert.equal(typeof o.default, 'boolean', `${e.id}.${o.key} toggle 默认值不是布尔`);
-      } else if (o.kind === 'number') {
-        assert.equal(typeof o.default, 'number', `${e.id}.${o.key} number 默认值不是数字`);
-        assert.ok(o.default >= o.min && o.default <= o.max, `${e.id}.${o.key} 默认值越界`);
-      } else if (o.kind === 'text') {
-        assert.equal(typeof o.default, 'string', `${e.id}.${o.key} text 默认值不是字符串`);
-        assert.ok(Array.from(o.default).length <= (o.maxLength ?? 120), `${e.id}.${o.key} 默认值超长`);
+      } else if (o.kind === 'number' || o.kind === 'range') {
+        assert.equal(typeof o.default, 'number', `${e.id}.${o.key} ${o.kind} 默认值不是数字`);
+        if (o.min !== undefined) assert.ok(o.default >= o.min, `${e.id}.${o.key} 默认值低于 min`);
+        if (o.max !== undefined) assert.ok(o.default <= o.max, `${e.id}.${o.key} 默认值超过 max`);
+      } else if (o.kind === 'text' || o.kind === 'textarea' || o.kind === 'url') {
+        assert.equal(typeof o.default, 'string', `${e.id}.${o.key} ${o.kind} 默认值不是字符串`);
+        assert.ok(Array.from(o.default).length <= (o.maxLength ?? 4000), `${e.id}.${o.key} 默认值超长`);
+      } else if (o.kind === 'color') {
+        assert.match(o.default, /^#[0-9a-fA-F]{6}$/, `${e.id}.${o.key} color 默认值应为 #rrggbb`);
+      } else if (o.kind === 'date') {
+        assert.match(o.default, /^\d{4}-\d{2}-\d{2}$/, `${e.id}.${o.key} date 默认值格式错误`);
+      } else if (o.kind === 'time') {
+        assert.match(o.default, /^\d{2}:\d{2}$/, `${e.id}.${o.key} time 默认值格式错误`);
+      } else if (o.kind === 'list') {
+        assert.ok(Array.isArray(o.default), `${e.id}.${o.key} list 默认值应为字符串数组`);
+        for (const item of o.default) assert.equal(typeof item, 'string', `${e.id}.${o.key} list 项应为字符串`);
+      } else if (o.kind === 'select-multi') {
+        assert.ok(Array.isArray(o.default), `${e.id}.${o.key} select-multi 默认值应为数组`);
+        const values = new Set((o.choices ?? []).map((c) => c.value));
+        assert.ok(o.default.length >= 1, `${e.id}.${o.key} select-multi 默认值至少选一项`);
+        for (const v of o.default) assert.ok(values.has(v), `${e.id}.${o.key} select-multi 默认值 ${v} 不在候选中`);
       } else {
         assert.fail(`${e.id}.${o.key} 未知 option kind: ${o.kind}`);
       }
@@ -95,7 +128,7 @@ test('Web 应用条目：完整双语元信息、能力标签与 manifest，无�
   const caps = new Set(catalog.engines.web.capabilities);
   for (const e of catalog.entries.filter((x) => x.engine === 'web')) {
     assert.equal(e.appKind, 'app');
-    assert.ok(catalog.counts.byFamily[e.appFamily] !== undefined, `${e.id} appFamily 不在 7 类中`);
+    assert.ok(catalog.counts.byFamily[e.appFamily] !== undefined, `${e.id} appFamily 不在 10 类中`);
     assert.ok(Array.isArray(e.capabilities) && e.capabilities.length > 0, `${e.id} 缺 capabilities`);
     for (const c of e.capabilities) assert.ok(caps.has(c), `${e.id} 未知能力 ${c}`);
     for (const k of ['title', 'titleEn', 'tagline', 'taglineEn', 'summary', 'summaryEn']) {

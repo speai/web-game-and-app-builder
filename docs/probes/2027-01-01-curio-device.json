@@ -1,0 +1,2339 @@
+{
+  "startedAt": "2027-01-01T16:04:29.751Z",
+  "kind": "AI 模拟真机验收 — Curio 48 专场抽检（Chromium 无头 + 9 视口 / CDP 触控 / 安全区 / 4× CPU + Fast 3G / --app standalone；非真机、非真人实测）",
+  "samples": [
+    {
+      "season": 1,
+      "slug": "paper-theater",
+      "name": "纸片剧场",
+      "flagship": true
+    },
+    {
+      "season": 1,
+      "slug": "sound-garden",
+      "name": "声音花园",
+      "flagship": true
+    },
+    {
+      "season": 2,
+      "slug": "hanzi-autopsy",
+      "name": "汉字解剖台",
+      "flagship": true
+    },
+    {
+      "season": 2,
+      "slug": "chord-compass",
+      "name": "和弦罗盘",
+      "flagship": false
+    },
+    {
+      "season": 3,
+      "slug": "type-walk",
+      "name": "字在散步",
+      "flagship": true
+    },
+    {
+      "season": 3,
+      "slug": "marble-records",
+      "name": "弹珠唱片店",
+      "flagship": true
+    },
+    {
+      "season": 4,
+      "slug": "ant-trails",
+      "name": "蚁路工坊",
+      "flagship": true
+    },
+    {
+      "season": 4,
+      "slug": "cymatics-sand",
+      "name": "声波沙盘",
+      "flagship": true
+    }
+  ],
+  "viewports": {},
+  "apps": {
+    "paper-theater": {
+      "season": 1,
+      "name": "纸片剧场",
+      "flagship": true,
+      "viewports": {
+        "phone-320x568": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 189,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-375x667": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 189,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-390x844": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 189,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-430x932": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 189,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-landscape-844x390": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 189,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-768x1024": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 189,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-1024x768": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 189,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1440x900": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 189,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1920x1080": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 189,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        }
+      },
+      "touch": {
+        "pos": {
+          "x": 195,
+          "y": 236,
+          "bx": 27,
+          "by": 189,
+          "bw": 336,
+          "bh": 44,
+          "shownW": 297,
+          "shownH": 39,
+          "scaleX": 0.8829,
+          "scaleY": 0.8829,
+          "hitId": "primaryBtn",
+          "hitInPrimary": true,
+          "fw": 344,
+          "fh": 745,
+          "vw": 390,
+          "vh": 844
+        },
+        "inside": true,
+        "tapped": true,
+        "before": {
+          "snapshot": "{\"takes\":0,\"plays\":0,\"playing\":false,\"actors\":[[0.25,0.68],[0.5,0.56],[0.74,0.7]],\"title\":\"月台与纸月亮\"}",
+          "status": "幕布升起。挪动纸片角色，然后按试演。"
+        },
+        "after": {
+          "snapshot": "{\"takes\":0,\"plays\":1,\"playing\":true,\"actors\":[[0.25,0.68],[0.5,0.56],[0.74,0.7]],\"title\":\"月台与纸月亮\"}",
+          "status": "正在试演 6 秒纸偶戏……",
+          "saved": "1",
+          "audio": "1"
+        },
+        "changed": true
+      }
+    },
+    "sound-garden": {
+      "season": 1,
+      "name": "声音花园",
+      "flagship": true,
+      "viewports": {
+        "phone-320x568": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 489,
+            "w": 102,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-375x667": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 489,
+            "w": 102,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-390x844": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 489,
+            "w": 102,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-430x932": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 489,
+            "w": 102,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-landscape-844x390": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 489,
+            "w": 102,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-768x1024": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 489,
+            "w": 102,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-1024x768": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 489,
+            "w": 102,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1440x900": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 489,
+            "w": 102,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1920x1080": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 489,
+            "w": 102,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        }
+      },
+      "touch": {
+        "pos": {
+          "x": 92,
+          "y": 501,
+          "bx": 27,
+          "by": 489,
+          "bw": 102,
+          "bh": 44,
+          "shownW": 90,
+          "shownH": 39,
+          "scaleX": 0.8829,
+          "scaleY": 0.8829,
+          "hitId": "primaryBtn",
+          "hitInPrimary": true,
+          "fw": 344,
+          "fh": 745,
+          "vw": 390,
+          "vh": 844
+        },
+        "inside": true,
+        "tapped": true,
+        "before": {
+          "snapshot": "{\"growCount\":0,\"playCount\":0,\"planted\":0,\"levels\":\"0000000000000000000000000\"}",
+          "status": "一座安静的花园，等你种下第一个音。"
+        },
+        "after": {
+          "snapshot": "{\"growCount\":1,\"playCount\":1,\"planted\":5,\"levels\":\"0100100100100100000000000\"}",
+          "status": "花园长高了一轮，奏响 5 个音",
+          "saved": "1",
+          "audio": "1"
+        },
+        "changed": true
+      }
+    },
+    "hanzi-autopsy": {
+      "season": 2,
+      "name": "汉字解剖台",
+      "flagship": true,
+      "viewports": {
+        "phone-320x568": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 382,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-375x667": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 382,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-390x844": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 382,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-430x932": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 382,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-landscape-844x390": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 382,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-768x1024": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 382,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-1024x768": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 382,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1440x900": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 382,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1920x1080": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 382,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        }
+      },
+      "touch": {
+        "pos": {
+          "x": 195,
+          "y": 406,
+          "bx": 27,
+          "by": 382,
+          "bw": 336,
+          "bh": 44,
+          "shownW": 297,
+          "shownH": 39,
+          "scaleX": 0.8829,
+          "scaleY": 0.8829,
+          "hitId": "primaryBtn",
+          "hitInPrimary": true,
+          "fw": 344,
+          "fh": 745,
+          "vw": 390,
+          "vh": 844
+        },
+        "inside": true,
+        "tapped": true,
+        "before": {
+          "snapshot": "{\"char\":\"明\",\"assembled\":\"\",\"attempts\":0,\"correct\":false,\"score\":0,\"collection\":0}",
+          "status": "已选中「明」，把它拼回原样"
+        },
+        "after": {
+          "snapshot": "{\"char\":\"明\",\"assembled\":\"\",\"attempts\":1,\"correct\":false,\"score\":0,\"collection\":0}",
+          "status": "还不对。这个字需要 2 个部件。",
+          "saved": "1",
+          "audio": ""
+        },
+        "changed": true
+      }
+    },
+    "chord-compass": {
+      "season": 2,
+      "name": "和弦罗盘",
+      "flagship": false,
+      "viewports": {
+        "phone-320x568": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-375x667": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-390x844": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-430x932": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-landscape-844x390": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-768x1024": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-1024x768": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1440x900": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1920x1080": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        }
+      },
+      "touch": {
+        "pos": {
+          "x": 195,
+          "y": 167,
+          "bx": 27,
+          "by": 111,
+          "bw": 336,
+          "bh": 44,
+          "shownW": 297,
+          "shownH": 39,
+          "scaleX": 0.8829,
+          "scaleY": 0.8829,
+          "hitId": "primaryBtn",
+          "hitInPrimary": true,
+          "fw": 344,
+          "fh": 745,
+          "vw": 390,
+          "vh": 844
+        },
+        "inside": true,
+        "tapped": true,
+        "before": {
+          "snapshot": "{\"root\":\"C\",\"mode\":\"major\",\"seventh\":true,\"plays\":0,\"chord\":\"C,E,G,B\"}",
+          "status": "罗盘停在 C 大调。按弹奏听听它的颜色。"
+        },
+        "after": {
+          "snapshot": "{\"root\":\"C\",\"mode\":\"major\",\"seventh\":true,\"plays\":1,\"chord\":\"C,E,G,B\"}",
+          "status": "分解和弦：C → E → G → B · 第 1 次",
+          "saved": "1",
+          "audio": "1"
+        },
+        "changed": true
+      }
+    },
+    "type-walk": {
+      "season": 3,
+      "name": "字在散步",
+      "flagship": true,
+      "viewports": {
+        "phone-320x568": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-375x667": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-390x844": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-430x932": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-landscape-844x390": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-768x1024": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-1024x768": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1440x900": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1920x1080": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        }
+      },
+      "touch": {
+        "pos": {
+          "x": 195,
+          "y": 167,
+          "bx": 27,
+          "by": 111,
+          "bw": 336,
+          "bh": 44,
+          "shownW": 297,
+          "shownH": 39,
+          "scaleX": 0.8829,
+          "scaleY": 0.8829,
+          "hitId": "primaryBtn",
+          "hitInPrimary": true,
+          "fw": 344,
+          "fh": 745,
+          "vw": 390,
+          "vh": 844
+        },
+        "inside": true,
+        "tapped": true,
+        "before": {
+          "snapshot": "{\"walks\":0,\"text\":\"今天也慢慢走\",\"chars\":6,\"speed\":0.45,\"ink\":\"#fef3c7\"}",
+          "status": "字们正在活动腿脚。点“重新出发”让它们再走一遍。"
+        },
+        "after": {
+          "snapshot": "{\"walks\":1,\"text\":\"今天也慢慢走\",\"chars\":6,\"speed\":0.45,\"ink\":\"#fef3c7\"}",
+          "status": "出发——第 1 次散步",
+          "saved": "1",
+          "audio": ""
+        },
+        "changed": true
+      }
+    },
+    "marble-records": {
+      "season": 3,
+      "name": "弹珠唱片店",
+      "flagship": true,
+      "viewports": {
+        "phone-320x568": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-375x667": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-390x844": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-430x932": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-landscape-844x390": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-768x1024": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-1024x768": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1440x900": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1920x1080": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        }
+      },
+      "touch": {
+        "pos": {
+          "x": 195,
+          "y": 167,
+          "bx": 27,
+          "by": 111,
+          "bw": 336,
+          "bh": 44,
+          "shownW": 297,
+          "shownH": 39,
+          "scaleX": 0.8829,
+          "scaleY": 0.8829,
+          "hitId": "primaryBtn",
+          "hitInPrimary": true,
+          "fw": 344,
+          "fh": 745,
+          "vw": 390,
+          "vh": 844
+        },
+        "inside": true,
+        "tapped": true,
+        "before": {
+          "snapshot": "{\"takes\":0,\"notes\":0,\"last\":0,\"scale\":\"pentatonic\",\"bpm\":100}",
+          "status": "木质弹珠轨道静悄悄。放一颗弹珠，听音条响起来。"
+        },
+        "after": {
+          "snapshot": "{\"takes\":1,\"notes\":0,\"last\":0,\"scale\":\"pentatonic\",\"bpm\":100}",
+          "status": "三颗弹珠出发——第 1 次录制",
+          "saved": "1",
+          "audio": "1"
+        },
+        "changed": true
+      }
+    },
+    "ant-trails": {
+      "season": 4,
+      "name": "蚁路工坊",
+      "flagship": true,
+      "viewports": {
+        "phone-320x568": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 177,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-375x667": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 177,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-390x844": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 177,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-430x932": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 177,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-landscape-844x390": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 177,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-768x1024": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 177,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-1024x768": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 177,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1440x900": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 177,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1920x1080": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 177,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        }
+      },
+      "touch": {
+        "pos": {
+          "x": 195,
+          "y": 226,
+          "bx": 27,
+          "by": 177,
+          "bw": 336,
+          "bh": 44,
+          "shownW": 297,
+          "shownH": 39,
+          "scaleX": 0.8829,
+          "scaleY": 0.8829,
+          "hitId": "primaryBtn",
+          "hitInPrimary": true,
+          "fw": 344,
+          "fh": 745,
+          "vw": 390,
+          "vh": 844
+        },
+        "inside": true,
+        "tapped": true,
+        "before": {
+          "snapshot": "{\"delivered\":0,\"feeds\":0,\"tool\":\"wall\",\"ants\":120,\"foodCells\":65,\"nest\":{\"x\":10.5,\"y\":36.5}}",
+          "status": "蚁群正在醒来。选一支画笔，或者先撒点食物。"
+        },
+        "after": {
+          "snapshot": "{\"delivered\":0,\"feeds\":1,\"tool\":\"wall\",\"ants\":120,\"foodCells\":100,\"nest\":{\"x\":10.5,\"y\":36.5}}",
+          "status": "天降食物 · 第 1 次投喂",
+          "saved": "1",
+          "audio": ""
+        },
+        "changed": true
+      }
+    },
+    "cymatics-sand": {
+      "season": 4,
+      "name": "声波沙盘",
+      "flagship": true,
+      "viewports": {
+        "phone-320x568": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-375x667": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-390x844": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-430x932": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "phone-landscape-844x390": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-768x1024": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "tablet-1024x768": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1440x900": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        },
+        "desktop-1920x1080": {
+          "ok": true,
+          "iframeW": 390,
+          "iframeSW": 390,
+          "primary": {
+            "x": 27,
+            "y": 111,
+            "w": 336,
+            "h": 44
+          },
+          "primaryMin44": true,
+          "docOverflow": false,
+          "workbenchOverflow": false,
+          "exceptions": 0,
+          "consoleErrors": 0
+        }
+      },
+      "touch": {
+        "pos": {
+          "x": 195,
+          "y": 167,
+          "bx": 27,
+          "by": 111,
+          "bw": 336,
+          "bh": 44,
+          "shownW": 297,
+          "shownH": 39,
+          "scaleX": 0.8829,
+          "scaleY": 0.8829,
+          "hitId": "primaryBtn",
+          "hitInPrimary": true,
+          "fw": 344,
+          "fh": 745,
+          "vw": 390,
+          "vh": 844
+        },
+        "inside": true,
+        "tapped": true,
+        "before": {
+          "snapshot": "{\"strikes\":0,\"freq\":432,\"amp\":70,\"drive\":\"center\",\"mode\":\"2:5\",\"grains\":1400}",
+          "status": "金属板很安静。敲一下，等沙粒自己排好队。"
+        },
+        "after": {
+          "snapshot": "{\"strikes\":1,\"freq\":432,\"amp\":70,\"drive\":\"center\",\"mode\":\"2:5\",\"grains\":1400}",
+          "status": "敲击 432 Hz · 第 1 次共振",
+          "saved": "1",
+          "audio": "1"
+        },
+        "changed": true
+      }
+    }
+  },
+  "safeArea": {
+    "paper-theater": {
+      "supported": true,
+      "topbarH": 240,
+      "padTop": "55px",
+      "wsPadLeft": "12px",
+      "iframeW": 390,
+      "iframeSW": 390,
+      "docOverflow": false,
+      "workbenchOverflow": false,
+      "primaryMin44": true
+    },
+    "sound-garden": {
+      "supported": true,
+      "topbarH": 240,
+      "padTop": "55px",
+      "wsPadLeft": "12px",
+      "iframeW": 390,
+      "iframeSW": 390,
+      "docOverflow": false,
+      "workbenchOverflow": false,
+      "primaryMin44": true
+    },
+    "hanzi-autopsy": {
+      "supported": true,
+      "topbarH": 240,
+      "padTop": "55px",
+      "wsPadLeft": "12px",
+      "iframeW": 390,
+      "iframeSW": 390,
+      "docOverflow": false,
+      "workbenchOverflow": false,
+      "primaryMin44": true
+    },
+    "chord-compass": {
+      "supported": true,
+      "topbarH": 240,
+      "padTop": "55px",
+      "wsPadLeft": "12px",
+      "iframeW": 390,
+      "iframeSW": 390,
+      "docOverflow": false,
+      "workbenchOverflow": false,
+      "primaryMin44": true
+    },
+    "type-walk": {
+      "supported": true,
+      "topbarH": 240,
+      "padTop": "55px",
+      "wsPadLeft": "12px",
+      "iframeW": 390,
+      "iframeSW": 390,
+      "docOverflow": false,
+      "workbenchOverflow": false,
+      "primaryMin44": true
+    },
+    "marble-records": {
+      "supported": true,
+      "topbarH": 240,
+      "padTop": "55px",
+      "wsPadLeft": "12px",
+      "iframeW": 390,
+      "iframeSW": 390,
+      "docOverflow": false,
+      "workbenchOverflow": false,
+      "primaryMin44": true
+    },
+    "ant-trails": {
+      "supported": true,
+      "topbarH": 240,
+      "padTop": "55px",
+      "wsPadLeft": "12px",
+      "iframeW": 390,
+      "iframeSW": 390,
+      "docOverflow": false,
+      "workbenchOverflow": false,
+      "primaryMin44": true
+    },
+    "cymatics-sand": {
+      "supported": true,
+      "topbarH": 240,
+      "padTop": "55px",
+      "wsPadLeft": "12px",
+      "iframeW": 390,
+      "iframeSW": 390,
+      "docOverflow": false,
+      "workbenchOverflow": false,
+      "primaryMin44": true
+    }
+  },
+  "performance": {
+    "paper-theater": {
+      "wallMs": 2746,
+      "profile": "390×844@3 + 4× CPU + Fast 3G（150ms / 1.6Mbps）"
+    },
+    "sound-garden": {
+      "wallMs": 2676,
+      "profile": "390×844@3 + 4× CPU + Fast 3G（150ms / 1.6Mbps）"
+    },
+    "hanzi-autopsy": {
+      "wallMs": 2774,
+      "profile": "390×844@3 + 4× CPU + Fast 3G（150ms / 1.6Mbps）"
+    },
+    "chord-compass": {
+      "wallMs": 2704,
+      "profile": "390×844@3 + 4× CPU + Fast 3G（150ms / 1.6Mbps）"
+    },
+    "type-walk": {
+      "wallMs": 2721,
+      "profile": "390×844@3 + 4× CPU + Fast 3G（150ms / 1.6Mbps）"
+    },
+    "marble-records": {
+      "wallMs": 2733,
+      "profile": "390×844@3 + 4× CPU + Fast 3G（150ms / 1.6Mbps）"
+    },
+    "ant-trails": {
+      "wallMs": 2773,
+      "profile": "390×844@3 + 4× CPU + Fast 3G（150ms / 1.6Mbps）"
+    },
+    "cymatics-sand": {
+      "wallMs": 2745,
+      "profile": "390×844@3 + 4× CPU + Fast 3G（150ms / 1.6Mbps）"
+    }
+  },
+  "standalone": {
+    "paper-theater": {
+      "href": "http://127.0.0.1:53753/paper-theater/index.html",
+      "title": "纸片剧场 · 三张纸片，六秒钟的一出小戏",
+      "standalone": true,
+      "browser": false,
+      "sw": true,
+      "manifestHref": "http://127.0.0.1:53753/paper-theater/manifest.webmanifest",
+      "themeColor": "#c4561f",
+      "appleCapable": "yes",
+      "ready": "1",
+      "appReady": true,
+      "swInfo": {
+        "controller": true,
+        "scope": "http://127.0.0.1:53753/paper-theater/",
+        "active": true
+      },
+      "exceptions": 0,
+      "consoleErrors": 0
+    },
+    "sound-garden": {
+      "href": "http://127.0.0.1:53753/sound-garden/index.html",
+      "title": "声音花园 · 种下音符，长出一小段旋律",
+      "standalone": true,
+      "browser": false,
+      "sw": true,
+      "manifestHref": "http://127.0.0.1:53753/sound-garden/manifest.webmanifest",
+      "themeColor": "#c4561f",
+      "appleCapable": "yes",
+      "ready": "1",
+      "appReady": true,
+      "swInfo": {
+        "controller": true,
+        "scope": "http://127.0.0.1:53753/sound-garden/",
+        "active": true
+      },
+      "exceptions": 0,
+      "consoleErrors": 0
+    },
+    "hanzi-autopsy": {
+      "href": "http://127.0.0.1:53753/hanzi-autopsy/index.html",
+      "title": "汉字解剖台 · 把常用字拆开看它的骨头与器官",
+      "standalone": true,
+      "browser": false,
+      "sw": true,
+      "manifestHref": "http://127.0.0.1:53753/hanzi-autopsy/manifest.webmanifest",
+      "themeColor": "#c4561f",
+      "appleCapable": "yes",
+      "ready": "1",
+      "appReady": true,
+      "swInfo": {
+        "controller": true,
+        "scope": "http://127.0.0.1:53753/hanzi-autopsy/",
+        "active": true
+      },
+      "exceptions": 0,
+      "consoleErrors": 0
+    },
+    "chord-compass": {
+      "href": "http://127.0.0.1:53753/chord-compass/index.html",
+      "title": "和弦罗盘 · 转动五度圈，把和弦关系听出来",
+      "standalone": true,
+      "browser": false,
+      "sw": true,
+      "manifestHref": "http://127.0.0.1:53753/chord-compass/manifest.webmanifest",
+      "themeColor": "#c4561f",
+      "appleCapable": "yes",
+      "ready": "1",
+      "appReady": true,
+      "swInfo": {
+        "controller": true,
+        "scope": "http://127.0.0.1:53753/chord-compass/",
+        "active": true
+      },
+      "exceptions": 0,
+      "consoleErrors": 0
+    },
+    "type-walk": {
+      "href": "http://127.0.0.1:53753/type-walk/index.html",
+      "title": "字在散步 · 让每个字长出小短腿，排着队走起来",
+      "standalone": true,
+      "browser": false,
+      "sw": true,
+      "manifestHref": "http://127.0.0.1:53753/type-walk/manifest.webmanifest",
+      "themeColor": "#c4561f",
+      "appleCapable": "yes",
+      "ready": "1",
+      "appReady": true,
+      "swInfo": {
+        "controller": true,
+        "scope": "http://127.0.0.1:53753/type-walk/",
+        "active": true
+      },
+      "exceptions": 0,
+      "consoleErrors": 0
+    },
+    "marble-records": {
+      "href": "http://127.0.0.1:53753/marble-records/index.html",
+      "title": "弹珠唱片店 · 让弹珠滚过钉板，替你把旋律敲出来",
+      "standalone": true,
+      "browser": false,
+      "sw": true,
+      "manifestHref": "http://127.0.0.1:53753/marble-records/manifest.webmanifest",
+      "themeColor": "#c4561f",
+      "appleCapable": "yes",
+      "ready": "1",
+      "appReady": true,
+      "swInfo": {
+        "controller": true,
+        "scope": "http://127.0.0.1:53753/marble-records/",
+        "active": true
+      },
+      "exceptions": 0,
+      "consoleErrors": 0
+    },
+    "ant-trails": {
+      "href": "http://127.0.0.1:53753/ant-trails/index.html",
+      "title": "蚁路工坊 · 画一道墙，放一点糖，看蚂蚁自己找路",
+      "standalone": true,
+      "browser": false,
+      "sw": true,
+      "manifestHref": "http://127.0.0.1:53753/ant-trails/manifest.webmanifest",
+      "themeColor": "#c4561f",
+      "appleCapable": "yes",
+      "ready": "1",
+      "appReady": true,
+      "swInfo": {
+        "controller": true,
+        "scope": "http://127.0.0.1:53753/ant-trails/",
+        "active": true
+      },
+      "exceptions": 0,
+      "consoleErrors": 0
+    },
+    "cymatics-sand": {
+      "href": "http://127.0.0.1:53753/cymatics-sand/index.html",
+      "title": "声波沙盘 · 调一个频率，让沙粒自己走向节线",
+      "standalone": true,
+      "browser": false,
+      "sw": true,
+      "manifestHref": "http://127.0.0.1:53753/cymatics-sand/manifest.webmanifest",
+      "themeColor": "#c4561f",
+      "appleCapable": "yes",
+      "ready": "1",
+      "appReady": true,
+      "swInfo": {
+        "controller": true,
+        "scope": "http://127.0.0.1:53753/cymatics-sand/",
+        "active": true
+      },
+      "exceptions": 0,
+      "consoleErrors": 0
+    }
+  },
+  "checks": [
+    {
+      "name": "paper-theater · phone-320x568 小屏手机 320×568 @2x（iPhone SE 1 代）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":189,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "paper-theater · phone-375x667 手机 375×667 @2x（iPhone SE 2/3）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":189,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "paper-theater · phone-390x844 手机 390×844 @3x（iPhone 14/15）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":189,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "paper-theater · phone-430x932 大屏手机 430×932 @3x（iPhone 15 Pro Max）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":189,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "paper-theater · phone-landscape-844x390 手机横屏 844×390 @3x（iPhone 14 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":189,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "paper-theater · tablet-768x1024 平板竖屏 768×1024 @2x（iPad）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":189,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "paper-theater · tablet-1024x768 平板横屏 1024×768 @2x（iPad 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":189,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "paper-theater · desktop-1440x900 桌面 1440×900 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":189,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "paper-theater · desktop-1920x1080 宽屏桌面 1920×1080 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":189,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "paper-theater · 手机 390×844 CDP 真实触控点击主按钮「逻辑 336×44 / 显示 297×39」→ 命中主按钮且状态/快照变化或写入",
+      "ok": true,
+      "detail": "{\"pos\":{\"x\":195,\"y\":236,\"bx\":27,\"by\":189,\"bw\":336,\"bh\":44,\"shownW\":297,\"shownH\":39,\"scaleX\":0.8829,\"scaleY\":0.8829,\"hitId\":\"primaryBtn\",\"hitInPrimary\":true,\"fw\":344,\"fh\":745,\"vw\":390,\"vh\":844},\"inside\":true,\"tapped\":true,\"before\":{\"snapshot\":\"{\\\"takes\\\":0,\\\"plays\\\":0,\\\"playing\\\":false,\\\"actors\\\":[[0.25,0.68],[0.5,0.56],[0.74,0.7]],\\\"title\\\":\\\"月台与纸月亮\\\"}\",\"status\":\"幕布升起。挪动纸片角色，然后按试演。\"},\"after\":{\"snapshot\":\"{\\\"takes\\\":0,\\\"plays\\\":1,\\\"playing\\\":true,\\\"actors\\\":[[0.25,0.68],[0.5,0.56],[0.74,0.7]],\\\"title\\\":\\\"月台与纸月亮\\\"}\",\"status\":\"正在试演 6 秒纸偶戏……\",\"saved\":\"1\",\"audio\":\"1\"},\"changed\":true}"
+    },
+    {
+      "name": "paper-theater · 刘海/底部安全区仿真（top=47 / bottom=34 / left=12 / right=12）：顶栏与工作区内边距让位、预览无溢出、主按钮 ≥44×44",
+      "ok": true,
+      "detail": "{\"supported\":true,\"topbarH\":240,\"padTop\":\"55px\",\"wsPadLeft\":\"12px\",\"iframeW\":390,\"iframeSW\":390,\"docOverflow\":false,\"workbenchOverflow\":false,\"primaryMin44\":true}"
+    },
+    {
+      "name": "paper-theater · 4× CPU + Fast 3G 节流：从导航到 Curio 预览 __sfApp.ready 可交互 ≤5000ms",
+      "ok": true,
+      "detail": "wall=2746ms"
+    },
+    {
+      "name": "sound-garden · phone-320x568 小屏手机 320×568 @2x（iPhone SE 1 代）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":489,\"w\":102,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "sound-garden · phone-375x667 手机 375×667 @2x（iPhone SE 2/3）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":489,\"w\":102,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "sound-garden · phone-390x844 手机 390×844 @3x（iPhone 14/15）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":489,\"w\":102,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "sound-garden · phone-430x932 大屏手机 430×932 @3x（iPhone 15 Pro Max）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":489,\"w\":102,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "sound-garden · phone-landscape-844x390 手机横屏 844×390 @3x（iPhone 14 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":489,\"w\":102,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "sound-garden · tablet-768x1024 平板竖屏 768×1024 @2x（iPad）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":489,\"w\":102,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "sound-garden · tablet-1024x768 平板横屏 1024×768 @2x（iPad 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":489,\"w\":102,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "sound-garden · desktop-1440x900 桌面 1440×900 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":489,\"w\":102,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "sound-garden · desktop-1920x1080 宽屏桌面 1920×1080 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":489,\"w\":102,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "sound-garden · 手机 390×844 CDP 真实触控点击主按钮「逻辑 102×44 / 显示 90×39」→ 命中主按钮且状态/快照变化或写入",
+      "ok": true,
+      "detail": "{\"pos\":{\"x\":92,\"y\":501,\"bx\":27,\"by\":489,\"bw\":102,\"bh\":44,\"shownW\":90,\"shownH\":39,\"scaleX\":0.8829,\"scaleY\":0.8829,\"hitId\":\"primaryBtn\",\"hitInPrimary\":true,\"fw\":344,\"fh\":745,\"vw\":390,\"vh\":844},\"inside\":true,\"tapped\":true,\"before\":{\"snapshot\":\"{\\\"growCount\\\":0,\\\"playCount\\\":0,\\\"planted\\\":0,\\\"levels\\\":\\\"0000000000000000000000000\\\"}\",\"status\":\"一座安静的花园，等你种下第一个音。\"},\"after\":{\"snapshot\":\"{\\\"growCount\\\":1,\\\"playCount\\\":1,\\\"planted\\\":5,\\\"levels\\\":\\\"0100100100100100000000000\\\"}\",\"status\":\"花园长高了一轮，奏响 5 个音\",\"saved\":\"1\",\"audio\":\"1\"},\"changed\":true}"
+    },
+    {
+      "name": "sound-garden · 刘海/底部安全区仿真（top=47 / bottom=34 / left=12 / right=12）：顶栏与工作区内边距让位、预览无溢出、主按钮 ≥44×44",
+      "ok": true,
+      "detail": "{\"supported\":true,\"topbarH\":240,\"padTop\":\"55px\",\"wsPadLeft\":\"12px\",\"iframeW\":390,\"iframeSW\":390,\"docOverflow\":false,\"workbenchOverflow\":false,\"primaryMin44\":true}"
+    },
+    {
+      "name": "sound-garden · 4× CPU + Fast 3G 节流：从导航到 Curio 预览 __sfApp.ready 可交互 ≤5000ms",
+      "ok": true,
+      "detail": "wall=2676ms"
+    },
+    {
+      "name": "hanzi-autopsy · phone-320x568 小屏手机 320×568 @2x（iPhone SE 1 代）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":382,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "hanzi-autopsy · phone-375x667 手机 375×667 @2x（iPhone SE 2/3）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":382,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "hanzi-autopsy · phone-390x844 手机 390×844 @3x（iPhone 14/15）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":382,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "hanzi-autopsy · phone-430x932 大屏手机 430×932 @3x（iPhone 15 Pro Max）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":382,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "hanzi-autopsy · phone-landscape-844x390 手机横屏 844×390 @3x（iPhone 14 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":382,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "hanzi-autopsy · tablet-768x1024 平板竖屏 768×1024 @2x（iPad）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":382,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "hanzi-autopsy · tablet-1024x768 平板横屏 1024×768 @2x（iPad 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":382,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "hanzi-autopsy · desktop-1440x900 桌面 1440×900 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":382,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "hanzi-autopsy · desktop-1920x1080 宽屏桌面 1920×1080 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":382,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "hanzi-autopsy · 手机 390×844 CDP 真实触控点击主按钮「逻辑 336×44 / 显示 297×39」→ 命中主按钮且状态/快照变化或写入",
+      "ok": true,
+      "detail": "{\"pos\":{\"x\":195,\"y\":406,\"bx\":27,\"by\":382,\"bw\":336,\"bh\":44,\"shownW\":297,\"shownH\":39,\"scaleX\":0.8829,\"scaleY\":0.8829,\"hitId\":\"primaryBtn\",\"hitInPrimary\":true,\"fw\":344,\"fh\":745,\"vw\":390,\"vh\":844},\"inside\":true,\"tapped\":true,\"before\":{\"snapshot\":\"{\\\"char\\\":\\\"明\\\",\\\"assembled\\\":\\\"\\\",\\\"attempts\\\":0,\\\"correct\\\":false,\\\"score\\\":0,\\\"collection\\\":0}\",\"status\":\"已选中「明」，把它拼回原样\"},\"after\":{\"snapshot\":\"{\\\"char\\\":\\\"明\\\",\\\"assembled\\\":\\\"\\\",\\\"attempts\\\":1,\\\"correct\\\":false,\\\"score\\\":0,\\\"collection\\\":0}\",\"status\":\"还不对。这个字需要 2 个部件。\",\"saved\":\"1\",\"audio\":\"\"},\"changed\":true}"
+    },
+    {
+      "name": "hanzi-autopsy · 刘海/底部安全区仿真（top=47 / bottom=34 / left=12 / right=12）：顶栏与工作区内边距让位、预览无溢出、主按钮 ≥44×44",
+      "ok": true,
+      "detail": "{\"supported\":true,\"topbarH\":240,\"padTop\":\"55px\",\"wsPadLeft\":\"12px\",\"iframeW\":390,\"iframeSW\":390,\"docOverflow\":false,\"workbenchOverflow\":false,\"primaryMin44\":true}"
+    },
+    {
+      "name": "hanzi-autopsy · 4× CPU + Fast 3G 节流：从导航到 Curio 预览 __sfApp.ready 可交互 ≤5000ms",
+      "ok": true,
+      "detail": "wall=2774ms"
+    },
+    {
+      "name": "chord-compass · phone-320x568 小屏手机 320×568 @2x（iPhone SE 1 代）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "chord-compass · phone-375x667 手机 375×667 @2x（iPhone SE 2/3）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "chord-compass · phone-390x844 手机 390×844 @3x（iPhone 14/15）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "chord-compass · phone-430x932 大屏手机 430×932 @3x（iPhone 15 Pro Max）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "chord-compass · phone-landscape-844x390 手机横屏 844×390 @3x（iPhone 14 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "chord-compass · tablet-768x1024 平板竖屏 768×1024 @2x（iPad）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "chord-compass · tablet-1024x768 平板横屏 1024×768 @2x（iPad 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "chord-compass · desktop-1440x900 桌面 1440×900 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "chord-compass · desktop-1920x1080 宽屏桌面 1920×1080 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "chord-compass · 手机 390×844 CDP 真实触控点击主按钮「逻辑 336×44 / 显示 297×39」→ 命中主按钮且状态/快照变化或写入",
+      "ok": true,
+      "detail": "{\"pos\":{\"x\":195,\"y\":167,\"bx\":27,\"by\":111,\"bw\":336,\"bh\":44,\"shownW\":297,\"shownH\":39,\"scaleX\":0.8829,\"scaleY\":0.8829,\"hitId\":\"primaryBtn\",\"hitInPrimary\":true,\"fw\":344,\"fh\":745,\"vw\":390,\"vh\":844},\"inside\":true,\"tapped\":true,\"before\":{\"snapshot\":\"{\\\"root\\\":\\\"C\\\",\\\"mode\\\":\\\"major\\\",\\\"seventh\\\":true,\\\"plays\\\":0,\\\"chord\\\":\\\"C,E,G,B\\\"}\",\"status\":\"罗盘停在 C 大调。按弹奏听听它的颜色。\"},\"after\":{\"snapshot\":\"{\\\"root\\\":\\\"C\\\",\\\"mode\\\":\\\"major\\\",\\\"seventh\\\":true,\\\"plays\\\":1,\\\"chord\\\":\\\"C,E,G,B\\\"}\",\"status\":\"分解和弦：C → E → G → B · 第 1 次\",\"saved\":\"1\",\"audio\":\"1\"},\"changed\":true}"
+    },
+    {
+      "name": "chord-compass · 刘海/底部安全区仿真（top=47 / bottom=34 / left=12 / right=12）：顶栏与工作区内边距让位、预览无溢出、主按钮 ≥44×44",
+      "ok": true,
+      "detail": "{\"supported\":true,\"topbarH\":240,\"padTop\":\"55px\",\"wsPadLeft\":\"12px\",\"iframeW\":390,\"iframeSW\":390,\"docOverflow\":false,\"workbenchOverflow\":false,\"primaryMin44\":true}"
+    },
+    {
+      "name": "chord-compass · 4× CPU + Fast 3G 节流：从导航到 Curio 预览 __sfApp.ready 可交互 ≤5000ms",
+      "ok": true,
+      "detail": "wall=2704ms"
+    },
+    {
+      "name": "type-walk · phone-320x568 小屏手机 320×568 @2x（iPhone SE 1 代）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "type-walk · phone-375x667 手机 375×667 @2x（iPhone SE 2/3）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "type-walk · phone-390x844 手机 390×844 @3x（iPhone 14/15）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "type-walk · phone-430x932 大屏手机 430×932 @3x（iPhone 15 Pro Max）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "type-walk · phone-landscape-844x390 手机横屏 844×390 @3x（iPhone 14 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "type-walk · tablet-768x1024 平板竖屏 768×1024 @2x（iPad）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "type-walk · tablet-1024x768 平板横屏 1024×768 @2x（iPad 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "type-walk · desktop-1440x900 桌面 1440×900 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "type-walk · desktop-1920x1080 宽屏桌面 1920×1080 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "type-walk · 手机 390×844 CDP 真实触控点击主按钮「逻辑 336×44 / 显示 297×39」→ 命中主按钮且状态/快照变化或写入",
+      "ok": true,
+      "detail": "{\"pos\":{\"x\":195,\"y\":167,\"bx\":27,\"by\":111,\"bw\":336,\"bh\":44,\"shownW\":297,\"shownH\":39,\"scaleX\":0.8829,\"scaleY\":0.8829,\"hitId\":\"primaryBtn\",\"hitInPrimary\":true,\"fw\":344,\"fh\":745,\"vw\":390,\"vh\":844},\"inside\":true,\"tapped\":true,\"before\":{\"snapshot\":\"{\\\"walks\\\":0,\\\"text\\\":\\\"今天也慢慢走\\\",\\\"chars\\\":6,\\\"speed\\\":0.45,\\\"ink\\\":\\\"#fef3c7\\\"}\",\"status\":\"字们正在活动腿脚。点“重新出发”让它们再走一遍。\"},\"after\":{\"snapshot\":\"{\\\"walks\\\":1,\\\"text\\\":\\\"今天也慢慢走\\\",\\\"chars\\\":6,\\\"speed\\\":0.45,\\\"ink\\\":\\\"#fef3c7\\\"}\",\"status\":\"出发——第 1 次散步\",\"saved\":\"1\",\"audio\":\"\"},\"changed\":true}"
+    },
+    {
+      "name": "type-walk · 刘海/底部安全区仿真（top=47 / bottom=34 / left=12 / right=12）：顶栏与工作区内边距让位、预览无溢出、主按钮 ≥44×44",
+      "ok": true,
+      "detail": "{\"supported\":true,\"topbarH\":240,\"padTop\":\"55px\",\"wsPadLeft\":\"12px\",\"iframeW\":390,\"iframeSW\":390,\"docOverflow\":false,\"workbenchOverflow\":false,\"primaryMin44\":true}"
+    },
+    {
+      "name": "type-walk · 4× CPU + Fast 3G 节流：从导航到 Curio 预览 __sfApp.ready 可交互 ≤5000ms",
+      "ok": true,
+      "detail": "wall=2721ms"
+    },
+    {
+      "name": "marble-records · phone-320x568 小屏手机 320×568 @2x（iPhone SE 1 代）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "marble-records · phone-375x667 手机 375×667 @2x（iPhone SE 2/3）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "marble-records · phone-390x844 手机 390×844 @3x（iPhone 14/15）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "marble-records · phone-430x932 大屏手机 430×932 @3x（iPhone 15 Pro Max）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "marble-records · phone-landscape-844x390 手机横屏 844×390 @3x（iPhone 14 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "marble-records · tablet-768x1024 平板竖屏 768×1024 @2x（iPad）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "marble-records · tablet-1024x768 平板横屏 1024×768 @2x（iPad 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "marble-records · desktop-1440x900 桌面 1440×900 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "marble-records · desktop-1920x1080 宽屏桌面 1920×1080 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "marble-records · 手机 390×844 CDP 真实触控点击主按钮「逻辑 336×44 / 显示 297×39」→ 命中主按钮且状态/快照变化或写入",
+      "ok": true,
+      "detail": "{\"pos\":{\"x\":195,\"y\":167,\"bx\":27,\"by\":111,\"bw\":336,\"bh\":44,\"shownW\":297,\"shownH\":39,\"scaleX\":0.8829,\"scaleY\":0.8829,\"hitId\":\"primaryBtn\",\"hitInPrimary\":true,\"fw\":344,\"fh\":745,\"vw\":390,\"vh\":844},\"inside\":true,\"tapped\":true,\"before\":{\"snapshot\":\"{\\\"takes\\\":0,\\\"notes\\\":0,\\\"last\\\":0,\\\"scale\\\":\\\"pentatonic\\\",\\\"bpm\\\":100}\",\"status\":\"木质弹珠轨道静悄悄。放一颗弹珠，听音条响起来。\"},\"after\":{\"snapshot\":\"{\\\"takes\\\":1,\\\"notes\\\":0,\\\"last\\\":0,\\\"scale\\\":\\\"pentatonic\\\",\\\"bpm\\\":100}\",\"status\":\"三颗弹珠出发——第 1 次录制\",\"saved\":\"1\",\"audio\":\"1\"},\"changed\":true}"
+    },
+    {
+      "name": "marble-records · 刘海/底部安全区仿真（top=47 / bottom=34 / left=12 / right=12）：顶栏与工作区内边距让位、预览无溢出、主按钮 ≥44×44",
+      "ok": true,
+      "detail": "{\"supported\":true,\"topbarH\":240,\"padTop\":\"55px\",\"wsPadLeft\":\"12px\",\"iframeW\":390,\"iframeSW\":390,\"docOverflow\":false,\"workbenchOverflow\":false,\"primaryMin44\":true}"
+    },
+    {
+      "name": "marble-records · 4× CPU + Fast 3G 节流：从导航到 Curio 预览 __sfApp.ready 可交互 ≤5000ms",
+      "ok": true,
+      "detail": "wall=2733ms"
+    },
+    {
+      "name": "ant-trails · phone-320x568 小屏手机 320×568 @2x（iPhone SE 1 代）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":177,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "ant-trails · phone-375x667 手机 375×667 @2x（iPhone SE 2/3）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":177,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "ant-trails · phone-390x844 手机 390×844 @3x（iPhone 14/15）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":177,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "ant-trails · phone-430x932 大屏手机 430×932 @3x（iPhone 15 Pro Max）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":177,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "ant-trails · phone-landscape-844x390 手机横屏 844×390 @3x（iPhone 14 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":177,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "ant-trails · tablet-768x1024 平板竖屏 768×1024 @2x（iPad）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":177,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "ant-trails · tablet-1024x768 平板横屏 1024×768 @2x（iPad 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":177,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "ant-trails · desktop-1440x900 桌面 1440×900 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":177,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "ant-trails · desktop-1920x1080 宽屏桌面 1920×1080 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":177,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "ant-trails · 手机 390×844 CDP 真实触控点击主按钮「逻辑 336×44 / 显示 297×39」→ 命中主按钮且状态/快照变化或写入",
+      "ok": true,
+      "detail": "{\"pos\":{\"x\":195,\"y\":226,\"bx\":27,\"by\":177,\"bw\":336,\"bh\":44,\"shownW\":297,\"shownH\":39,\"scaleX\":0.8829,\"scaleY\":0.8829,\"hitId\":\"primaryBtn\",\"hitInPrimary\":true,\"fw\":344,\"fh\":745,\"vw\":390,\"vh\":844},\"inside\":true,\"tapped\":true,\"before\":{\"snapshot\":\"{\\\"delivered\\\":0,\\\"feeds\\\":0,\\\"tool\\\":\\\"wall\\\",\\\"ants\\\":120,\\\"foodCells\\\":65,\\\"nest\\\":{\\\"x\\\":10.5,\\\"y\\\":36.5}}\",\"status\":\"蚁群正在醒来。选一支画笔，或者先撒点食物。\"},\"after\":{\"snapshot\":\"{\\\"delivered\\\":0,\\\"feeds\\\":1,\\\"tool\\\":\\\"wall\\\",\\\"ants\\\":120,\\\"foodCells\\\":100,\\\"nest\\\":{\\\"x\\\":10.5,\\\"y\\\":36.5}}\",\"status\":\"天降食物 · 第 1 次投喂\",\"saved\":\"1\",\"audio\":\"\"},\"changed\":true}"
+    },
+    {
+      "name": "ant-trails · 刘海/底部安全区仿真（top=47 / bottom=34 / left=12 / right=12）：顶栏与工作区内边距让位、预览无溢出、主按钮 ≥44×44",
+      "ok": true,
+      "detail": "{\"supported\":true,\"topbarH\":240,\"padTop\":\"55px\",\"wsPadLeft\":\"12px\",\"iframeW\":390,\"iframeSW\":390,\"docOverflow\":false,\"workbenchOverflow\":false,\"primaryMin44\":true}"
+    },
+    {
+      "name": "ant-trails · 4× CPU + Fast 3G 节流：从导航到 Curio 预览 __sfApp.ready 可交互 ≤5000ms",
+      "ok": true,
+      "detail": "wall=2773ms"
+    },
+    {
+      "name": "cymatics-sand · phone-320x568 小屏手机 320×568 @2x（iPhone SE 1 代）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "cymatics-sand · phone-375x667 手机 375×667 @2x（iPhone SE 2/3）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "cymatics-sand · phone-390x844 手机 390×844 @3x（iPhone 14/15）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "cymatics-sand · phone-430x932 大屏手机 430×932 @3x（iPhone 15 Pro Max）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "cymatics-sand · phone-landscape-844x390 手机横屏 844×390 @3x（iPhone 14 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "cymatics-sand · tablet-768x1024 平板竖屏 768×1024 @2x（iPad）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "cymatics-sand · tablet-1024x768 平板横屏 1024×768 @2x（iPad 横屏）：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "cymatics-sand · desktop-1440x900 桌面 1440×900 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "cymatics-sand · desktop-1920x1080 宽屏桌面 1920×1080 @1x：预览 __sfApp.ready、无横向溢出、主按钮 ≥44×44、0 异常",
+      "ok": true,
+      "detail": "{\"ok\":true,\"iframeW\":390,\"iframeSW\":390,\"primary\":{\"x\":27,\"y\":111,\"w\":336,\"h\":44},\"primaryMin44\":true,\"docOverflow\":false,\"workbenchOverflow\":false,\"exceptions\":0,\"consoleErrors\":0}"
+    },
+    {
+      "name": "cymatics-sand · 手机 390×844 CDP 真实触控点击主按钮「逻辑 336×44 / 显示 297×39」→ 命中主按钮且状态/快照变化或写入",
+      "ok": true,
+      "detail": "{\"pos\":{\"x\":195,\"y\":167,\"bx\":27,\"by\":111,\"bw\":336,\"bh\":44,\"shownW\":297,\"shownH\":39,\"scaleX\":0.8829,\"scaleY\":0.8829,\"hitId\":\"primaryBtn\",\"hitInPrimary\":true,\"fw\":344,\"fh\":745,\"vw\":390,\"vh\":844},\"inside\":true,\"tapped\":true,\"before\":{\"snapshot\":\"{\\\"strikes\\\":0,\\\"freq\\\":432,\\\"amp\\\":70,\\\"drive\\\":\\\"center\\\",\\\"mode\\\":\\\"2:5\\\",\\\"grains\\\":1400}\",\"status\":\"金属板很安静。敲一下，等沙粒自己排好队。\"},\"after\":{\"snapshot\":\"{\\\"strikes\\\":1,\\\"freq\\\":432,\\\"amp\\\":70,\\\"drive\\\":\\\"center\\\",\\\"mode\\\":\\\"2:5\\\",\\\"grains\\\":1400}\",\"status\":\"敲击 432 Hz · 第 1 次共振\",\"saved\":\"1\",\"audio\":\"1\"},\"changed\":true}"
+    },
+    {
+      "name": "cymatics-sand · 刘海/底部安全区仿真（top=47 / bottom=34 / left=12 / right=12）：顶栏与工作区内边距让位、预览无溢出、主按钮 ≥44×44",
+      "ok": true,
+      "detail": "{\"supported\":true,\"topbarH\":240,\"padTop\":\"55px\",\"wsPadLeft\":\"12px\",\"iframeW\":390,\"iframeSW\":390,\"docOverflow\":false,\"workbenchOverflow\":false,\"primaryMin44\":true}"
+    },
+    {
+      "name": "cymatics-sand · 4× CPU + Fast 3G 节流：从导航到 Curio 预览 __sfApp.ready 可交互 ≤5000ms",
+      "ok": true,
+      "detail": "wall=2745ms"
+    },
+    {
+      "name": "Curio standalone paper-theater：--app 独立窗口 display-mode=standalone、manifest 已链接、__sfApp.ready、Service Worker 接管并激活、0 异常",
+      "ok": true,
+      "detail": "{\"standalone\":true,\"browser\":false,\"appReady\":true,\"swController\":true,\"swActive\":true,\"manifestHref\":\"http://127.0.0.1:53753/paper-theater/manifest.webmanifest\",\"themeColor\":\"#c4561f\",\"exc\":0,\"cerr\":0}"
+    },
+    {
+      "name": "Curio standalone sound-garden：--app 独立窗口 display-mode=standalone、manifest 已链接、__sfApp.ready、Service Worker 接管并激活、0 异常",
+      "ok": true,
+      "detail": "{\"standalone\":true,\"browser\":false,\"appReady\":true,\"swController\":true,\"swActive\":true,\"manifestHref\":\"http://127.0.0.1:53753/sound-garden/manifest.webmanifest\",\"themeColor\":\"#c4561f\",\"exc\":0,\"cerr\":0}"
+    },
+    {
+      "name": "Curio standalone hanzi-autopsy：--app 独立窗口 display-mode=standalone、manifest 已链接、__sfApp.ready、Service Worker 接管并激活、0 异常",
+      "ok": true,
+      "detail": "{\"standalone\":true,\"browser\":false,\"appReady\":true,\"swController\":true,\"swActive\":true,\"manifestHref\":\"http://127.0.0.1:53753/hanzi-autopsy/manifest.webmanifest\",\"themeColor\":\"#c4561f\",\"exc\":0,\"cerr\":0}"
+    },
+    {
+      "name": "Curio standalone chord-compass：--app 独立窗口 display-mode=standalone、manifest 已链接、__sfApp.ready、Service Worker 接管并激活、0 异常",
+      "ok": true,
+      "detail": "{\"standalone\":true,\"browser\":false,\"appReady\":true,\"swController\":true,\"swActive\":true,\"manifestHref\":\"http://127.0.0.1:53753/chord-compass/manifest.webmanifest\",\"themeColor\":\"#c4561f\",\"exc\":0,\"cerr\":0}"
+    },
+    {
+      "name": "Curio standalone type-walk：--app 独立窗口 display-mode=standalone、manifest 已链接、__sfApp.ready、Service Worker 接管并激活、0 异常",
+      "ok": true,
+      "detail": "{\"standalone\":true,\"browser\":false,\"appReady\":true,\"swController\":true,\"swActive\":true,\"manifestHref\":\"http://127.0.0.1:53753/type-walk/manifest.webmanifest\",\"themeColor\":\"#c4561f\",\"exc\":0,\"cerr\":0}"
+    },
+    {
+      "name": "Curio standalone marble-records：--app 独立窗口 display-mode=standalone、manifest 已链接、__sfApp.ready、Service Worker 接管并激活、0 异常",
+      "ok": true,
+      "detail": "{\"standalone\":true,\"browser\":false,\"appReady\":true,\"swController\":true,\"swActive\":true,\"manifestHref\":\"http://127.0.0.1:53753/marble-records/manifest.webmanifest\",\"themeColor\":\"#c4561f\",\"exc\":0,\"cerr\":0}"
+    },
+    {
+      "name": "Curio standalone ant-trails：--app 独立窗口 display-mode=standalone、manifest 已链接、__sfApp.ready、Service Worker 接管并激活、0 异常",
+      "ok": true,
+      "detail": "{\"standalone\":true,\"browser\":false,\"appReady\":true,\"swController\":true,\"swActive\":true,\"manifestHref\":\"http://127.0.0.1:53753/ant-trails/manifest.webmanifest\",\"themeColor\":\"#c4561f\",\"exc\":0,\"cerr\":0}"
+    },
+    {
+      "name": "Curio standalone cymatics-sand：--app 独立窗口 display-mode=standalone、manifest 已链接、__sfApp.ready、Service Worker 接管并激活、0 异常",
+      "ok": true,
+      "detail": "{\"standalone\":true,\"browser\":false,\"appReady\":true,\"swController\":true,\"swActive\":true,\"manifestHref\":\"http://127.0.0.1:53753/cymatics-sand/manifest.webmanifest\",\"themeColor\":\"#c4561f\",\"exc\":0,\"cerr\":0}"
+    }
+  ],
+  "baseUrl": "http://127.0.0.1:5195/",
+  "browser": "Edg/159.0.4402.78",
+  "workbenchConsole": {
+    "exceptions": [],
+    "consoleErrors": []
+  },
+  "finishedAt": "2027-01-01T16:06:01.330Z",
+  "total": 104,
+  "passed": 104,
+  "failed": 0
+}

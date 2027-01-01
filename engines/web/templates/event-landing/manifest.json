@@ -7,11 +7,28 @@
   "summary": "无需后端的活动落地页：主视觉、实时倒计时、时间地点、双语议程、报名按钮与分享封面海报导出，全部集中在一个可离线打开的单文件里。",
   "summaryEn": "A backend-free event landing page: key visual, live countdown, date and venue, bilingual agenda, call-to-action and share-poster PNG export — all inside one offline-ready HTML file.",
   "appFamily": "marketing",
-  "capabilities": ["offline", "pwa", "share-link", "image-export"],
-  "tags": ["活动", "落地页", "报名", "发布会", "营销", "event", "landing", "launch"],
+  "capabilities": [
+    "offline",
+    "pwa",
+    "share-link",
+    "image-export"
+  ],
+  "tags": [
+    "活动",
+    "落地页",
+    "报名",
+    "发布会",
+    "营销",
+    "event",
+    "landing",
+    "launch"
+  ],
   "glyph": "✦",
-  "tone": ["#ff8f6b", "#f9c74f"],
-  "version": "0.3.0-beta.1",
+  "tone": [
+    "#ff8f6b",
+    "#f9c74f"
+  ],
+  "version": "0.7.0",
   "license": {
     "code": "MIT",
     "assets": "程序化原创（CC0-1.0）：背景、光斑与海报全部由浏览器实时绘制，不使用任何外部素材。",
@@ -56,9 +73,21 @@
       "labelEn": "Layout",
       "default": "spotlight",
       "choices": [
-        { "value": "spotlight", "label": "聚焦", "labelEn": "Spotlight" },
-        { "value": "split", "label": "分栏", "labelEn": "Split" },
-        { "value": "minimal", "label": "极简", "labelEn": "Minimal" }
+        {
+          "value": "spotlight",
+          "label": "聚焦",
+          "labelEn": "Spotlight"
+        },
+        {
+          "value": "split",
+          "label": "分栏",
+          "labelEn": "Split"
+        },
+        {
+          "value": "minimal",
+          "label": "极简",
+          "labelEn": "Minimal"
+        }
       ]
     },
     {

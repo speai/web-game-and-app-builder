@@ -1,0 +1,88 @@
+{
+  "slug": "echo-cave",
+  "title": "回声洞穴",
+  "titleEn": "Echo Cave",
+  "tagline": "全黑的洞里，你只能靠一声回声记住路",
+  "taglineEn": "In a pitch-black cave, one echo is all you get to remember the way",
+  "summary": "点击发出脉冲，波纹会短暂照亮石壁、果子与出口；靠记忆与方向键/屏幕按钮走出洞穴，无需声音也能玩，可导出洞穴地图明信片。",
+  "summaryEn": "Click to send a pulse that briefly lights walls, berries and the exit. Find your way out by memory with keys or on-screen controls (no sound needed) and export a cave postcard.",
+  "appFamily": "play",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage",
+    "share-link"
+  ],
+  "tags": [
+    "洞穴",
+    "回声",
+    "探索",
+    "echo",
+    "cave",
+    "memory"
+  ],
+  "glyph": "◎",
+  "tone": [
+    "#0f172a",
+    "#60a5fa"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "A",
+  "flagship": true,
+  "season": 4,
+  "takeaway": "一张回声洞穴明信片",
+  "takeawayEn": "An Echo Cave postcard",
+  "options": [
+    {
+      "key": "layout",
+      "kind": "choice",
+      "label": "洞穴地图",
+      "labelEn": "Cave layout",
+      "default": "spiral",
+      "choices": [
+        {
+          "value": "spiral",
+          "label": "回旋洞",
+          "labelEn": "Spiral"
+        },
+        {
+          "value": "fork",
+          "label": "岔路洞",
+          "labelEn": "Fork"
+        },
+        {
+          "value": "lake",
+          "label": "地下湖",
+          "labelEn": "Underground lake"
+        }
+      ]
+    },
+    {
+      "key": "pulseRadius",
+      "kind": "range",
+      "label": "回声半径",
+      "labelEn": "Echo radius",
+      "default": 55,
+      "min": 35,
+      "max": 80,
+      "step": 5,
+      "unit": "%",
+      "unitEn": "%"
+    },
+    {
+      "key": "showMapHint",
+      "kind": "toggle",
+      "label": "显示罗盘方向",
+      "labelEn": "Show compass hint",
+      "default": true
+    }
+  ]
+}

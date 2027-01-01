@@ -1,0 +1,96 @@
+{
+  "slug": "measure-zoo",
+  "title": "量词动物园",
+  "titleEn": "Measure-Word Zoo",
+  "tagline": "一只猫、一峰骆驼、一尾鱼：量词用错，动物会抗议",
+  "taglineEn": "One cat, one camel, one fish: wrong classifiers make animals protest",
+  "summary": "选动物与数量，答对量词才能把它请进园区；动物会按量词变化表情，可攒出一张 Zoo 门票 PNG 或分享链接。",
+  "summaryEn": "Pick an animal and quantity, choose the right Chinese measure word to welcome it in. Animals react, and you can collect a Zoo ticket PNG or share link.",
+  "appFamily": "learning",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage",
+    "share-link"
+  ],
+  "tags": [
+    "量词",
+    "动物",
+    "中文",
+    "measure word",
+    "zoo",
+    "quiz"
+  ],
+  "glyph": "☺",
+  "tone": [
+    "#fb923c",
+    "#bef264"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 2,
+  "takeaway": "一张量词动物园门票",
+  "takeawayEn": "A measure-word zoo ticket",
+  "options": [
+    {
+      "key": "animal",
+      "kind": "choice",
+      "label": "默认动物",
+      "labelEn": "Default animal",
+      "default": "cat",
+      "choices": [
+        {
+          "value": "cat",
+          "label": "猫",
+          "labelEn": "Cat"
+        },
+        {
+          "value": "horse",
+          "label": "马",
+          "labelEn": "Horse"
+        },
+        {
+          "value": "fish",
+          "label": "鱼",
+          "labelEn": "Fish"
+        },
+        {
+          "value": "camel",
+          "label": "骆驼",
+          "labelEn": "Camel"
+        },
+        {
+          "value": "bird",
+          "label": "鸟",
+          "labelEn": "Bird"
+        }
+      ]
+    },
+    {
+      "key": "count",
+      "kind": "range",
+      "label": "数量",
+      "labelEn": "Count",
+      "default": 1,
+      "min": 1,
+      "max": 9,
+      "step": 1
+    },
+    {
+      "key": "cjk",
+      "kind": "toggle",
+      "label": "显示汉字提示",
+      "labelEn": "Show Hanzi hints",
+      "default": true
+    }
+  ]
+}

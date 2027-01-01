@@ -1,0 +1,99 @@
+{
+  "slug": "memory-palace",
+  "title": "记忆宫殿建造师",
+  "titleEn": "Memory Palace Builder",
+  "tagline": "把十个词挂进六间房，再闭眼走一遍",
+  "taglineEn": "Hang ten words in six rooms, then walk them blind",
+  "summary": "在六间房里摆放图标与词条，生成一条穿越房间的记忆路线；随后隐藏词条进行回访测试，可导出宫殿图与卡片。",
+  "summaryEn": "Place icons and words across six rooms, generate a memory route, then hide the labels and take a recall walk. Export the palace image.",
+  "appFamily": "learning",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage"
+  ],
+  "tags": [
+    "记忆",
+    "宫殿",
+    "学习",
+    "memory",
+    "palace",
+    "recall"
+  ],
+  "glyph": "⌗",
+  "tone": [
+    "#c4b5fd",
+    "#67e8f9"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "A",
+  "flagship": false,
+  "season": 2,
+  "takeaway": "一张记忆宫殿图",
+  "takeawayEn": "A memory palace image",
+  "options": [
+    {
+      "key": "items",
+      "kind": "list",
+      "label": "记忆词条（每行一个）",
+      "labelEn": "Memory items (one per line)",
+      "default": [
+        "钥匙",
+        "鲸鱼",
+        "灯塔",
+        "橘子",
+        "月亮",
+        "梯子"
+      ],
+      "maxItems": 12,
+      "maxLength": 16,
+      "defaultEn": [
+        "Key",
+        "Whale",
+        "Lighthouse",
+        "Orange",
+        "Moon",
+        "Ladder"
+      ]
+    },
+    {
+      "key": "theme",
+      "kind": "choice",
+      "label": "宫殿风格",
+      "labelEn": "Palace style",
+      "default": "attic",
+      "choices": [
+        {
+          "value": "attic",
+          "label": "阁楼",
+          "labelEn": "Attic"
+        },
+        {
+          "value": "museum",
+          "label": "博物馆",
+          "labelEn": "Museum"
+        },
+        {
+          "value": "garden",
+          "label": "温室",
+          "labelEn": "Greenhouse"
+        }
+      ]
+    },
+    {
+      "key": "hide",
+      "kind": "toggle",
+      "label": "先隐藏词条",
+      "labelEn": "Start hidden",
+      "default": false
+    }
+  ]
+}

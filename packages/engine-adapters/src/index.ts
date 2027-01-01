@@ -13,7 +13,7 @@ export * from './asset-urls';
 export { AdapterRegistry, createAdapterRegistry, type EngineRegistration } from './registry';
 export { createAdapter2d, brandIdFor2d, toRuntimeConfig2d, LIMITS_2D, clearRuntimeCache2d, type KeyArtAsset, type TextureAsset, type BgmAsset } from './engine2d';
 export { createAdapter3d, toGameConfig3d, clearBundleCache3d } from './engine3d';
-export { createAdapterWeb, webAppId, toWebAppConfig, LIMITS_WEB, WEB_CAPABILITIES, WEB_THEMES, WEB_MANIFESTS, webCapabilityLabel, type WebAppConfig, type WebManifest } from './engineweb';
+export { createAdapterWeb, webAppId, toWebAppConfig, manifestOfEntry, LIMITS_WEB, WEB_CAPABILITIES, WEB_THEMES, webCapabilityLabel, type WebAppConfig, type WebManifest } from './engineweb';
 export { fetchGameSpec, fetchAssetCatalog } from './gamespec';
 
 /**

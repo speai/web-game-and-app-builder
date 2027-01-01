@@ -1,0 +1,91 @@
+{
+  "slug": "weathering-type",
+  "title": "风化字厂",
+  "titleEn": "Weathering Type Foundry",
+  "tagline": "让一场雨，把字吹出缺角与锈迹",
+  "taglineEn": "Let rain chip and rust the letters over time",
+  "summary": "输入文字、选择风化方式（雨、风、锈、苔），逐轮让字体边缘被侵蚀与附着；可保存与导出一张风化字样 PNG。",
+  "summaryEn": "Enter text, choose weathering (rain, wind, rust, moss) and advance erosion round by round. Save and export a weathered type specimen PNG.",
+  "appFamily": "generator",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage"
+  ],
+  "tags": [
+    "字体",
+    "风化",
+    "生成",
+    "weathering",
+    "type",
+    "texture"
+  ],
+  "glyph": "▒",
+  "tone": [
+    "#94a3b8",
+    "#fbbf24"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "A",
+  "flagship": false,
+  "season": 3,
+  "takeaway": "一张风化字样 PNG",
+  "takeawayEn": "A weathered type specimen PNG",
+  "options": [
+    {
+      "key": "text",
+      "kind": "text",
+      "label": "要风化的字",
+      "labelEn": "Text to weather",
+      "default": "SHIGURE",
+      "maxLength": 12
+    },
+    {
+      "key": "weather",
+      "kind": "choice",
+      "label": "风化方式",
+      "labelEn": "Weathering",
+      "default": "rain",
+      "choices": [
+        {
+          "value": "rain",
+          "label": "雨蚀",
+          "labelEn": "Rain"
+        },
+        {
+          "value": "wind",
+          "label": "风磨",
+          "labelEn": "Wind"
+        },
+        {
+          "value": "rust",
+          "label": "铁锈",
+          "labelEn": "Rust"
+        },
+        {
+          "value": "moss",
+          "label": "青苔",
+          "labelEn": "Moss"
+        }
+      ]
+    },
+    {
+      "key": "rounds",
+      "kind": "range",
+      "label": "风化轮数",
+      "labelEn": "Rounds",
+      "default": 12,
+      "min": 4,
+      "max": 24,
+      "step": 2
+    }
+  ]
+}

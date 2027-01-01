@@ -1,0 +1,71 @@
+{
+  "slug": "kaleido",
+  "title": "万花筒工坊",
+  "titleEn": "Kaleido Workshop",
+  "tagline": "随手画一笔，镜子把它变成一朵花",
+  "taglineEn": "Draw one stroke; mirrors turn it into a flower",
+  "summary": "在画布上拖动落笔，图形会按 6/8/12 重径向对称复制；颜色与笔触可调，一键保存 PNG 万花筒。",
+  "summaryEn": "Drag to paint and every stroke mirrors across 6, 8 or 12 radial sectors. Adjust colors and brush, then save a kaleidoscope PNG.",
+  "appFamily": "creative",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage"
+  ],
+  "tags": [
+    "万花筒",
+    "对称",
+    "绘图",
+    "kaleidoscope",
+    "draw",
+    "symmetry"
+  ],
+  "glyph": "❖",
+  "tone": [
+    "#e879f9",
+    "#22d3ee"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 3,
+  "takeaway": "一张万花筒 PNG",
+  "takeawayEn": "A kaleidoscope PNG",
+  "options": [
+    {
+      "key": "sectors",
+      "kind": "range",
+      "label": "对称瓣数",
+      "labelEn": "Mirror sectors",
+      "default": 8,
+      "min": 4,
+      "max": 16,
+      "step": 2
+    },
+    {
+      "key": "brush",
+      "kind": "range",
+      "label": "笔触粗细",
+      "labelEn": "Brush size",
+      "default": 6,
+      "min": 1,
+      "max": 16,
+      "step": 1
+    },
+    {
+      "key": "ink",
+      "kind": "color",
+      "label": "起始笔色",
+      "labelEn": "Starting ink",
+      "default": "#f0abfc"
+    }
+  ]
+}

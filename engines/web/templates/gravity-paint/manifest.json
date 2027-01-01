@@ -1,0 +1,92 @@
+{
+  "slug": "gravity-paint",
+  "title": "重力画室",
+  "titleEn": "Gravity Paint",
+  "tagline": "把颜色挤在画布上方，让重力替你画",
+  "taglineEn": "Squeeze color onto the canvas and let gravity paint",
+  "summary": "在画布上方点击或拖动挤出颜料，颜料团会受重力下落并留下堆叠色带；可清空重来并导出 PNG。",
+  "summaryEn": "Click or drag along the top to squeeze paint blobs that fall and leave stacked color bands. Clear and export PNG.",
+  "appFamily": "sim",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage"
+  ],
+  "tags": [
+    "重力",
+    "颜料",
+    "生成",
+    "gravity",
+    "paint",
+    "simulation"
+  ],
+  "glyph": "≋",
+  "tone": [
+    "#fb7185",
+    "#38bdf8"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "A",
+  "flagship": false,
+  "season": 4,
+  "takeaway": "一张重力流彩 PNG",
+  "takeawayEn": "A gravity paint PNG",
+  "options": [
+    {
+      "key": "palette",
+      "kind": "choice",
+      "label": "颜料盘",
+      "labelEn": "Palette",
+      "default": "candy",
+      "choices": [
+        {
+          "value": "candy",
+          "label": "糖果",
+          "labelEn": "Candy"
+        },
+        {
+          "value": "ocean",
+          "label": "海洋",
+          "labelEn": "Ocean"
+        },
+        {
+          "value": "ember",
+          "label": "余烬",
+          "labelEn": "Ember"
+        }
+      ]
+    },
+    {
+      "key": "viscosity",
+      "kind": "range",
+      "label": "黏稠度",
+      "labelEn": "Viscosity",
+      "default": 55,
+      "min": 20,
+      "max": 90,
+      "step": 5,
+      "unit": "%",
+      "unitEn": "%"
+    },
+    {
+      "key": "gravity",
+      "kind": "range",
+      "label": "重力",
+      "labelEn": "Gravity",
+      "default": 65,
+      "min": 30,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "unitEn": "%"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "startedAt": "2027-01-01T15:44:28.236Z",
+  "baseUrl": "http://127.0.0.1:5194/",
+  "checks": [
+    {
+      "name": "color-palette → monster-tailor：右侧出现「应用接力」按钮",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "monster-tailor：点击后被选中并进入预览",
+      "ok": true,
+      "detail": "selected=web:monster-tailor"
+    },
+    {
+      "name": "monster-tailor：载荷写入 sfweb:relay 并通过 schema/大小校验（v=1 · from=color-palette · kind=color · ≤4 KB）",
+      "ok": true,
+      "detail": "bytes=98 tokenLen=131 payload={\"v\":1,\"from\":\"color-palette\",\"kind\":\"color\",\"data\":{\"baseColor\":\"#5b8def\",\"harmony\":\"analogous\"}}"
+    },
+    {
+      "name": "monster-tailor：目标配置按映射真实变化（body=#5b8def（color-palette 默认主色））",
+      "ok": true,
+      "detail": "got=\"#5b8def\" want=\"#5b8def\""
+    },
+    {
+      "name": "monster-tailor：预览重新 ready 且无校验错误",
+      "ok": true,
+      "detail": "ready|应用实时预览"
+    },
+    {
+      "name": "sound-garden → marble-records：右侧出现「应用接力」按钮",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "marble-records：点击后被选中并进入预览",
+      "ok": true,
+      "detail": "selected=web:marble-records"
+    },
+    {
+      "name": "marble-records：载荷写入 sfweb:relay 并通过 schema/大小校验（v=1 · from=sound-garden · kind=sound · ≤4 KB）",
+      "ok": true,
+      "detail": "bytes=80 tokenLen=107 payload={\"v\":1,\"from\":\"sound-garden\",\"kind\":\"sound\",\"data\":{\"scale\":\"minor\",\"tempo\":96}}"
+    },
+    {
+      "name": "marble-records：目标配置按映射真实变化（bpm=95（tempo 96 → 70–140/5 档）· scale=minor）",
+      "ok": true,
+      "detail": "got=\"95|minor\" want=\"95|minor\""
+    },
+    {
+      "name": "marble-records：预览重新 ready 且无校验错误",
+      "ok": true,
+      "detail": "ready|应用实时预览"
+    },
+    {
+      "name": "sound-garden → beat-blocks：右侧出现「应用接力」按钮",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "beat-blocks：点击后被选中并进入预览",
+      "ok": true,
+      "detail": "selected=web:beat-blocks"
+    },
+    {
+      "name": "beat-blocks：载荷写入 sfweb:relay 并通过 schema/大小校验（v=1 · from=sound-garden · kind=sound · ≤4 KB）",
+      "ok": true,
+      "detail": "bytes=85 tokenLen=114 payload={\"v\":1,\"from\":\"sound-garden\",\"kind\":\"sound\",\"data\":{\"scale\":\"pentatonic\",\"tempo\":96}}"
+    },
+    {
+      "name": "beat-blocks：目标配置按映射真实变化（bpm=96（tempo 96 → 70–150/2 档））",
+      "ok": true,
+      "detail": "got=\"96\" want=\"96\""
+    },
+    {
+      "name": "beat-blocks：预览重新 ready 且无校验错误",
+      "ok": true,
+      "detail": "ready|应用实时预览"
+    },
+    {
+      "name": "flashcards → memory-palace：右侧出现「应用接力」按钮",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "memory-palace：点击后被选中并进入预览",
+      "ok": true,
+      "detail": "selected=web:memory-palace"
+    },
+    {
+      "name": "memory-palace：载荷写入 sfweb:relay 并通过 schema/大小校验（v=1 · from=flashcards · kind=deck · ≤4 KB）",
+      "ok": true,
+      "detail": "bytes=63 tokenLen=84 payload={\"v\":1,\"from\":\"flashcards\",\"kind\":\"deck\",\"data\":{\"deck\":\"web\"}}"
+    },
+    {
+      "name": "memory-palace：目标配置按映射真实变化（items=web 牌组 6 个词）",
+      "ok": true,
+      "detail": "got=\"标签\\n样式表\\n脚本\\n链接\\n按钮\\n表单\" want=\"标签\\n样式表\\n脚本\\n链接\\n按钮\\n表单\""
+    },
+    {
+      "name": "memory-palace：预览重新 ready 且无校验错误",
+      "ok": true,
+      "detail": "ready|应用实时预览"
+    },
+    {
+      "name": "mood-weather → today-cinema：右侧出现「应用接力」按钮",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "today-cinema：点击后被选中并进入预览",
+      "ok": true,
+      "detail": "selected=web:today-cinema"
+    },
+    {
+      "name": "today-cinema：载荷写入 sfweb:relay 并通过 schema/大小校验（v=1 · from=mood-weather · kind=mood · ≤4 KB）",
+      "ok": true,
+      "detail": "bytes=83 tokenLen=111 payload={\"v\":1,\"from\":\"mood-weather\",\"kind\":\"mood\",\"data\":{\"mood\":\"cloudy\",\"intensity\":55}}"
+    },
+    {
+      "name": "today-cinema：目标配置按映射真实变化（mood=soft（cloudy → soft））",
+      "ok": true,
+      "detail": "got=\"soft\" want=\"soft\""
+    },
+    {
+      "name": "today-cinema：预览重新 ready 且无校验错误",
+      "ok": true,
+      "detail": "ready|应用实时预览"
+    },
+    {
+      "name": "countdown → invitation：右侧出现「应用接力」按钮",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "invitation：点击后被选中并进入预览",
+      "ok": true,
+      "detail": "selected=web:invitation"
+    },
+    {
+      "name": "invitation：载荷写入 sfweb:relay 并通过 schema/大小校验（v=1 · from=countdown · kind=date · ≤4 KB）",
+      "ok": true,
+      "detail": "bytes=102 tokenLen=136 payload={\"v\":1,\"from\":\"countdown\",\"kind\":\"date\",\"data\":{\"label\":\"Launch Day\",\"targetDate\":\"2027-12-31T23:59\"}}"
+    },
+    {
+      "name": "invitation：目标配置按映射真实变化（eventDate=2027-12-31T23:59 · message=诚挚邀请：Launch Day）",
+      "ok": true,
+      "detail": "got=\"2027-12-31T23:59|诚挚邀请：Launch Day\" want=\"2027-12-31T23:59|诚挚邀请：Launch Day\""
+    },
+    {
+      "name": "invitation：预览重新 ready 且无校验错误",
+      "ok": true,
+      "detail": "ready|应用实时预览"
+    },
+    {
+      "name": "接力探针全程零未捕获异常 / 零控制台错误",
+      "ok": true,
+      "detail": "ex=0 ce=0"
+    }
+  ],
+  "browser": "Edg/159.0.4402.78",
+  "console": {
+    "exceptions": [],
+    "consoleErrors": []
+  },
+  "finishedAt": "2027-01-01T15:44:35.043Z",
+  "total": 31,
+  "passed": 31,
+  "failed": 0
+}

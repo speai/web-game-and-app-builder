@@ -1,10 +1,10 @@
 {
-  "startedAt": "2027-01-01T13:18:09.858Z",
+  "startedAt": "2027-01-01T15:45:40.923Z",
   "checks": [
     {
-      "name": "工作台启动：标题 + 155 模板库（游戏 143 / 应用 12）+ 顶部游戏/应用一级标签 + 左侧 全部/2D/3D 筛选 + 默认选中 2d:2048",
+      "name": "工作台启动：标题 + 203 模板库（游戏 143 / 应用 60）+ 顶部游戏/应用一级标签 + 左侧 全部/2D/3D 筛选 + 默认选中 2d:2048",
       "ok": true,
-      "detail": "SpecForge — Web Game & App Builder · 造游工坊 | 游戏 143 / 应用 12 | 全部游戏 143 / 2D 123 / 3D 旗舰 20"
+      "detail": "SpecForge — Web Game & App Builder · 造游工坊 | 游戏 143 / 应用 60 | 全部游戏 143 / 2D 123 / 3D 旗舰 20"
     },
     {
       "name": "阶段 C 制作档案：2D 2d:2048 弹窗展示 8 节点（全 verified，含 AI 主视觉 + L2 底纹 + 跨引擎复用 BGM）/ 3 门禁 / 4 条未验证声明 / 10 个事实源",
@@ -19,7 +19,7 @@
     {
       "name": "2D 2d:2048 预览就绪（srcdoc 同源单文件，奶油皮肤，内联 AI 主视觉 + 跨引擎复用 BGM + 署名；模板库缩略图 123 张主视觉；素材档位 4 卡）",
       "ok": true,
-      "detail": "2086.8KB | 已更新 21:18:11 · 2.04 MB | 图 123 · 皮肤预览 6 · 档位 4"
+      "detail": "2086.8KB | 已更新 23:45:42 · 2.04 MB | 图 123 · 皮肤预览 6 · 档位 4"
     },
     {
       "name": "2D 改皮肤（午夜）+ 改名称 + 改 5×5：预览重出且校验通过",
@@ -54,12 +54,12 @@
     {
       "name": "3D 筛选：20 个旗舰 + 16 题材分类 chip",
       "ok": true,
-      "detail": "20 / 143 个游戏 chips=17"
+      "detail": "20 / 143 个游戏 chips=17 rt=3d prim=全部游戏 143 / 2D 123 / 3D 旗舰 20"
     },
     {
       "name": "3D 3d:lane-runner iframe 预览就绪：白标运行时 ready + 模板 lane-runner",
       "ok": true,
-      "detail": "车道疾跑 · 暮色霓虹 · 极速追尾跑酷 | 3D 旗舰已载入 21:18:16"
+      "detail": "车道疾跑 · 暮色霓虹 · 极速追尾跑酷 | 3D 旗舰已载入 23:45:46"
     },
     {
       "name": "阶段 C 制作档案：3D lane-runner 弹窗含 20 节点（全 verified，含四槽位过场视频）/ 10 门禁（全过或未回放）/ 12 模型 / 4 条未验证声明",
@@ -184,7 +184,7 @@
     {
       "name": "页面零未捕获异常、零控制台错误",
       "ok": true,
-      "detail": "exceptions=0 consoleErrors=0 loadingFailed=3"
+      "detail": "exceptions=0 consoleErrors=0 loadingFailed=1"
     }
   ],
   "downloads": {
@@ -210,7 +210,7 @@
     },
     "3d-static": {
       "file": "lane-runner-7032944f-static.zip",
-      "bytes": 4503776,
+      "bytes": 4503778,
       "files": 57
     },
     "asset-image": {
@@ -233,12 +233,10 @@
     "exceptions": [],
     "consoleErrors": [],
     "loadingFailed": [
-      "net::ERR_ABORTED Document",
-      "net::ERR_ABORTED Media",
-      "net::ERR_ABORTED Media"
+      "net::ERR_ABORTED Document"
     ]
   },
   "browser": "Edg/159.0.4402.78",
-  "finishedAt": "2027-01-01T13:18:29.157Z",
+  "finishedAt": "2027-01-01T15:45:59.521Z",
   "ok": true
 }

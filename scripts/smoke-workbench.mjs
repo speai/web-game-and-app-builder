@@ -101,7 +101,7 @@ try {
     const page = await openPage(conn, 'about:blank', { width: 1440, height: 900, deviceScaleFactor: 1, buckets });
 
     await page.goto(baseUrl);
-    await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '155'", 25000, 'workbench ready');
+    await page.waitFor("document.body.dataset.ready === '1' && document.body.dataset.catalogCount === '203'", 25000, 'workbench ready');
     const boot = await page.evalJson(`(() => ({
       title: document.title,
       cards: document.querySelectorAll('#template-list .tpl-card').length,
@@ -113,7 +113,7 @@ try {
       inspectorId: document.querySelector('.insp-id')?.textContent,
       devices: document.querySelectorAll('[data-device-mode]').length,
     }))()`);
-    add('工作台启动：标题 + 155 模板库（游戏 143 / 应用 12）+ 顶部游戏/应用一级标签 + 左侧 全部/2D/3D 筛选 + 默认选中 2d:2048', boot.cards === 143 && boot.libraryCount.startsWith('143 / 143') && boot.kindTabs.length === 2 && boot.kindTabs[0].includes('143') && boot.kindTabs[1].includes('12') && boot.primaryChips.length === 3 && boot.primaryChips[0].includes('143') && boot.primaryChips[1].includes('123') && boot.primaryChips[2].includes('20') && boot.activeKind === 'games' && boot.selected === '2d:2048' && boot.inspectorId === '2d:2048', `${boot.title} | ${boot.kindTabs.join(' / ')} | ${boot.primaryChips.join(' / ')}`);
+    add('工作台启动：标题 + 203 模板库（游戏 143 / 应用 60）+ 顶部游戏/应用一级标签 + 左侧 全部/2D/3D 筛选 + 默认选中 2d:2048', boot.cards === 143 && boot.libraryCount.startsWith('143 / 143') && boot.kindTabs.length === 2 && boot.kindTabs[0].includes('143') && boot.kindTabs[1].includes('60') && boot.primaryChips.length === 3 && boot.primaryChips[0].includes('143') && boot.primaryChips[1].includes('123') && boot.primaryChips[2].includes('20') && boot.activeKind === 'games' && boot.selected === '2d:2048' && boot.inspectorId === '2d:2048', `${boot.title} | ${boot.kindTabs.join(' / ')} | ${boot.primaryChips.join(' / ')}`);
 
     // 阶段 C：GameSpec 制作档案（2D 2d:2048）——异步读取 + 弹窗全览
     await page.waitFor("document.body.dataset.specState === 'ready' && Number(document.body.dataset.specNodes) >= 6", 15000, '2D GameSpec ready');
@@ -253,8 +253,8 @@ try {
     // 切 3D：筛选 + 选择 lane-runner + iframe 预览（白标运行时 ready）
     await page.evaluate("document.querySelector('.kind-tab[data-kind=\"games\"]').click(); document.querySelector('#primary-filter [data-runtime=\"3d\"]').click(); true");
     await sleep(250);
-    const filter3d = await page.evalJson(`(() => ({ cards: document.querySelectorAll('#template-list .tpl-card').length, chips: document.querySelectorAll('#category-bar .cat-chip').length, count: document.querySelector('#library-count').textContent }))()`);
-    add('3D 筛选：20 个旗舰 + 16 题材分类 chip', filter3d.cards === 20 && filter3d.chips === 17, `${filter3d.count} chips=${filter3d.chips}`);
+    const filter3d = await page.evalJson(`(() => ({ cards: document.querySelectorAll('#template-list .tpl-card').length, chips: document.querySelectorAll('#category-bar .cat-chip').length, count: document.querySelector('#library-count').textContent, rt: document.body.dataset.runtimeFilter, prim: Array.from(document.querySelectorAll('#primary-filter .primary-chip')).map((b) => b.textContent.replace(/\\s+/g, ' ').trim()) }))()`);
+    add('3D 筛选：20 个旗舰 + 16 题材分类 chip', filter3d.cards === 20 && filter3d.chips === 17, `${filter3d.count} chips=${filter3d.chips} rt=${filter3d.rt} prim=${(filter3d.prim || []).join(' / ')}`);
     await page.evaluate("document.querySelector('[data-entry-id=\"3d:lane-runner\"]').click(); true");
     await page.waitFor("document.body.dataset.selectedId === '3d:lane-runner' && (document.querySelector('#preview-frame').src || '').includes('/forge-assets/3d/games/lane-runner/index.html?preview=1')", 15000, '3D 预览发起');
     await page.waitFor("(() => { const w = document.querySelector('#preview-frame')?.contentWindow; return !!(w && w.__laneRunner && w.__laneRunner.ready === true); })()", 60000, '3D 白标运行时 ready');

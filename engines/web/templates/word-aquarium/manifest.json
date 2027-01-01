@@ -1,0 +1,86 @@
+{
+  "slug": "word-aquarium",
+  "title": "词海水族馆",
+  "titleEn": "Word Aquarium",
+  "tagline": "把词语放进水里，它们会游成鱼群",
+  "taglineEn": "Drop words into water and watch them swim as fish",
+  "summary": "输入词语，每个词会按字符哈希长成一条字母鱼；可以投喂、种水草、翻图鉴，把整缸鱼带走成 PNG、词库 JSON 或分享链接。",
+  "summaryEn": "Each word becomes a letter-fish shaped by its own hash. Feed them, plant kelp, browse the field guide and take the tank home as PNG, word-library JSON or a share link.",
+  "appFamily": "play",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "json-export",
+    "file-import",
+    "storage",
+    "share-link"
+  ],
+  "tags": [
+    "词语",
+    "水族馆",
+    "鱼群",
+    "word",
+    "aquarium",
+    "fish"
+  ],
+  "glyph": "◈",
+  "tone": [
+    "#38bdf8",
+    "#2dd4bf"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "B",
+  "flagship": true,
+  "season": 1,
+  "takeaway": "一张水族馆图 + 词库 JSON",
+  "takeawayEn": "Aquarium PNG + word-library JSON",
+  "options": [
+    {
+      "key": "words",
+      "kind": "list",
+      "label": "鱼群词表（每行一个）",
+      "labelEn": "Fish words (one per line)",
+      "default": [
+        "月光的背面",
+        "会飞的鲸",
+        "凌晨三点",
+        "纸做的海",
+        "慢速流星"
+      ],
+      "maxItems": 16,
+      "maxLength": 24,
+      "defaultEn": [
+        "Moonlight's Far Side",
+        "The Flying Whale",
+        "3 A.M.",
+        "A Sea of Paper",
+        "Slow Shooting Star"
+      ]
+    },
+    {
+      "key": "feed",
+      "kind": "range",
+      "label": "默认鱼食量",
+      "labelEn": "Default feed",
+      "default": 3,
+      "min": 1,
+      "max": 6,
+      "step": 1
+    },
+    {
+      "key": "tone",
+      "kind": "color",
+      "label": "海水主色",
+      "labelEn": "Water color",
+      "default": "#0ea5e9"
+    }
+  ]
+}

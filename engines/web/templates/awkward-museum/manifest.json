@@ -1,0 +1,86 @@
+{
+  "slug": "awkward-museum",
+  "title": "社死博物馆",
+  "titleEn": "Museum of Awkward Moments",
+  "tagline": "把尴尬瞬间装裱起来，它就没那么尴尬了",
+  "taglineEn": "Frame an awkward moment and it loses its grip",
+  "summary": "写下一件小尴尬，选展厅和年份，生成带展签、策展人按语的博物馆藏品卡；可保存并通过链接分享，默认脱敏。",
+  "summaryEn": "Write a small awkward moment, pick a gallery and year, and generate a museum label with curator notes. Save or share a redacted link.",
+  "appFamily": "ritual",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage",
+    "share-link"
+  ],
+  "tags": [
+    "社死",
+    "博物馆",
+    "幽默",
+    "awkward",
+    "museum",
+    "fictional"
+  ],
+  "glyph": "▧",
+  "tone": [
+    "#fda4af",
+    "#c4b5fd"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 2,
+  "takeaway": "一张展品标签 PNG",
+  "takeawayEn": "A museum label PNG",
+  "options": [
+    {
+      "key": "story",
+      "kind": "textarea",
+      "label": "尴尬瞬间",
+      "labelEn": "Awkward moment",
+      "default": "在电梯里对陌生人喊了一声“妈”。",
+      "maxLength": 220,
+      "defaultEn": "Called a stranger “Mom” in the elevator."
+    },
+    {
+      "key": "hall",
+      "kind": "choice",
+      "label": "展厅",
+      "labelEn": "Gallery",
+      "default": "daily",
+      "choices": [
+        {
+          "value": "daily",
+          "label": "日常失误厅",
+          "labelEn": "Daily Mishaps"
+        },
+        {
+          "value": "public",
+          "label": "公共场合厅",
+          "labelEn": "Public Places"
+        },
+        {
+          "value": "digital",
+          "label": "互联网考古厅",
+          "labelEn": "Internet Relics"
+        }
+      ]
+    },
+    {
+      "key": "year",
+      "kind": "text",
+      "label": "年份",
+      "labelEn": "Year",
+      "default": "2026",
+      "maxLength": 8
+    }
+  ]
+}

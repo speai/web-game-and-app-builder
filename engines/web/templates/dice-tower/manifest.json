@@ -1,0 +1,93 @@
+{
+  "slug": "dice-tower",
+  "title": "骰子塔",
+  "titleEn": "Dice Tower",
+  "tagline": "把今天的选择叠成一座摇摇欲坠的塔",
+  "taglineEn": "Stack today’s choices into a wobbling tower",
+  "summary": "选骰子数量与面数，掷出后按点数一层层叠塔；历史记录会保存你的“塔高纪录”，塔身可导出一张结构图。",
+  "summaryEn": "Choose dice count and sides, roll and stack the results into a tower. A local record keeps your tallest tower, and you can export the structure as an image.",
+  "appFamily": "tool",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "audio",
+    "image-export",
+    "storage"
+  ],
+  "tags": [
+    "骰子",
+    "随机",
+    "决策",
+    "dice",
+    "random",
+    "tower"
+  ],
+  "glyph": "⚄",
+  "tone": [
+    "#fbbf24",
+    "#fb923c"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "A",
+  "flagship": false,
+  "season": 1,
+  "takeaway": "一张骰子塔结构图",
+  "takeawayEn": "A dice-tower structure image",
+  "options": [
+    {
+      "key": "dice",
+      "kind": "range",
+      "label": "骰子数量",
+      "labelEn": "Dice count",
+      "default": 5,
+      "min": 3,
+      "max": 8,
+      "step": 1
+    },
+    {
+      "key": "sides",
+      "kind": "choice",
+      "label": "骰子面数",
+      "labelEn": "Dice sides",
+      "default": "d6",
+      "choices": [
+        {
+          "value": "d6",
+          "label": "六面骰",
+          "labelEn": "d6"
+        },
+        {
+          "value": "d8",
+          "label": "八面骰",
+          "labelEn": "d8"
+        },
+        {
+          "value": "d12",
+          "label": "十二面骰",
+          "labelEn": "d12"
+        },
+        {
+          "value": "d20",
+          "label": "二十面骰",
+          "labelEn": "d20"
+        }
+      ]
+    },
+    {
+      "key": "question",
+      "kind": "text",
+      "label": "待决定的问题",
+      "labelEn": "Question to decide",
+      "default": "今晚吃什么？",
+      "maxLength": 40,
+      "defaultEn": "What’s for dinner tonight?"
+    }
+  ]
+}

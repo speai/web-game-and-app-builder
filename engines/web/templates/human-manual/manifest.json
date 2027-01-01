@@ -1,0 +1,120 @@
+{
+  "slug": "human-manual",
+  "title": "人类使用说明书",
+  "titleEn": "Human Owner’s Manual",
+  "tagline": "给一个人类写一页正经又离谱的说明书",
+  "taglineEn": "A deadpan manual for one very human human",
+  "summary": "选型号、填名称、挑几条“出厂特性”，生成一页带安全警告、保养建议与故障排查的纸质说明书；支持 PNG 与可打印 PDF。",
+  "summaryEn": "Pick a model, name the human and choose factory traits to produce a paper manual with warnings, care tips and troubleshooting. Export PNG or a print-ready PDF.",
+  "appFamily": "showcase",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "storage",
+    "print"
+  ],
+  "tags": [
+    "说明书",
+    "人类",
+    "幽默",
+    "manual",
+    "human",
+    "fictional"
+  ],
+  "glyph": "☰",
+  "tone": [
+    "#fde68a",
+    "#fca5a5"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "B",
+  "flagship": false,
+  "season": 1,
+  "takeaway": "人类使用说明书 PNG / PDF",
+  "takeawayEn": "Owner’s manual PNG/PDF",
+  "options": [
+    {
+      "key": "owner",
+      "kind": "text",
+      "label": "人类名称",
+      "labelEn": "Human name",
+      "default": "小陈",
+      "maxLength": 20,
+      "defaultEn": "Xiao Chen"
+    },
+    {
+      "key": "model",
+      "kind": "choice",
+      "label": "型号",
+      "labelEn": "Model",
+      "default": "night-owl",
+      "choices": [
+        {
+          "value": "night-owl",
+          "label": "夜猫型 N-7",
+          "labelEn": "Night Owl N-7"
+        },
+        {
+          "value": "sunny",
+          "label": "晨光型 S-2",
+          "labelEn": "Sunny S-2"
+        },
+        {
+          "value": "snack",
+          "label": "零食驱动型 E-9",
+          "labelEn": "Snack-powered E-9"
+        }
+      ]
+    },
+    {
+      "key": "traits",
+      "kind": "select-multi",
+      "label": "出厂特性",
+      "labelEn": "Factory traits",
+      "default": [
+        "overthinking",
+        "naps",
+        "snacks"
+      ],
+      "choices": [
+        {
+          "value": "overthinking",
+          "label": "爱想太多",
+          "labelEn": "Overthinking"
+        },
+        {
+          "value": "naps",
+          "label": "随时待机",
+          "labelEn": "Instant naps"
+        },
+        {
+          "value": "snacks",
+          "label": "零食续航",
+          "labelEn": "Snack powered"
+        },
+        {
+          "value": "plants",
+          "label": "会和植物说话",
+          "labelEn": "Talks to plants"
+        }
+      ]
+    },
+    {
+      "key": "note",
+      "kind": "textarea",
+      "label": "特别警告",
+      "labelEn": "Special warning",
+      "default": "请勿在凌晨两点打开购物软件。",
+      "maxLength": 140,
+      "defaultEn": "Do not open shopping apps at 2 a.m."
+    }
+  ]
+}

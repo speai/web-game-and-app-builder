@@ -1,0 +1,93 @@
+{
+  "slug": "beat-blocks",
+  "title": "节拍积木",
+  "titleEn": "Beat Blocks",
+  "tagline": "四层积木叠一叠，鼓点就来了",
+  "taglineEn": "Stack four rows of blocks and there is your beat",
+  "summary": "在 4×8 步进格上点亮底鼓、军鼓、踩镲与合成音色，实时循环播放并导出 4 小节 WAV；格子状态自动保存。",
+  "summaryEn": "Light up kick, snare, hat and synth steps on a 4×8 grid, play the loop live and export a 4-bar WAV. Your pattern autosaves.",
+  "appFamily": "play",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "audio",
+    "audio-export",
+    "storage"
+  ],
+  "tags": [
+    "节拍",
+    "鼓机",
+    "音乐",
+    "beat",
+    "sequencer",
+    "blocks"
+  ],
+  "glyph": "▚",
+  "tone": [
+    "#22d3ee",
+    "#f472b6"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "clever",
+  "difficulty": "A",
+  "flagship": false,
+  "season": 3,
+  "takeaway": "一段 4 小节节拍 WAV",
+  "takeawayEn": "A 4-bar beat WAV",
+  "options": [
+    {
+      "key": "bpm",
+      "kind": "range",
+      "label": "速度",
+      "labelEn": "Tempo",
+      "default": 104,
+      "min": 70,
+      "max": 150,
+      "step": 2,
+      "unit": "BPM",
+      "unitEn": "BPM"
+    },
+    {
+      "key": "kit",
+      "kind": "choice",
+      "label": "鼓组",
+      "labelEn": "Kit",
+      "default": "lofi",
+      "choices": [
+        {
+          "value": "lofi",
+          "label": "低保真",
+          "labelEn": "Lo-fi"
+        },
+        {
+          "value": "electro",
+          "label": "电子",
+          "labelEn": "Electro"
+        },
+        {
+          "value": "toy",
+          "label": "玩具",
+          "labelEn": "Toy"
+        }
+      ]
+    },
+    {
+      "key": "swing",
+      "kind": "range",
+      "label": "摇摆",
+      "labelEn": "Swing",
+      "default": 10,
+      "min": 0,
+      "max": 40,
+      "step": 5,
+      "unit": "%",
+      "unitEn": "%"
+    }
+  ]
+}

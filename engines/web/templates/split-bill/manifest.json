@@ -7,11 +7,28 @@
   "summary": "一个清爽的分账应用：输入总额、小费比例与人数，自动计算每人应付金额，支持向上取整、成员改名、本地保存与 CSV 明细导出。",
   "summaryEn": "A clean bill splitter: enter the total, tip percentage and headcount to see each person's share instantly, with optional round-up, editable names, local persistence and CSV export.",
   "appFamily": "data",
-  "capabilities": ["offline", "pwa", "storage", "csv-export"],
-  "tags": ["分账", "AA", "预算", "账单", "split", "bill", "budget", "tip"],
+  "capabilities": [
+    "offline",
+    "pwa",
+    "storage",
+    "csv-export"
+  ],
+  "tags": [
+    "分账",
+    "AA",
+    "预算",
+    "账单",
+    "split",
+    "bill",
+    "budget",
+    "tip"
+  ],
   "glyph": "⊘",
-  "tone": ["#f59e0b", "#ef4444"],
-  "version": "0.3.0-beta.1",
+  "tone": [
+    "#f59e0b",
+    "#ef4444"
+  ],
+  "version": "0.7.0",
   "license": {
     "code": "MIT",
     "assets": "程序化原创（CC0-1.0）：全部界面与图形由浏览器实时生成，不使用任何外部素材或远程资源。",
@@ -26,9 +43,21 @@
       "labelEn": "Currency",
       "default": "cny",
       "choices": [
-        { "value": "cny", "label": "人民币 ¥", "labelEn": "CNY ¥" },
-        { "value": "usd", "label": "美元 $", "labelEn": "USD $" },
-        { "value": "eur", "label": "欧元 €", "labelEn": "EUR €" }
+        {
+          "value": "cny",
+          "label": "人民币 ¥",
+          "labelEn": "CNY ¥"
+        },
+        {
+          "value": "usd",
+          "label": "美元 $",
+          "labelEn": "USD $"
+        },
+        {
+          "value": "eur",
+          "label": "欧元 €",
+          "labelEn": "EUR €"
+        }
       ]
     },
     {

@@ -1,0 +1,87 @@
+{
+  "slug": "paper-theater",
+  "title": "纸片剧场",
+  "titleEn": "Paper Theater",
+  "tagline": "三张纸片，六秒钟的一出小戏",
+  "taglineEn": "Three paper cutouts, one six-second play",
+  "summary": "拖动纸片角色并打关键帧，灯光与幕布会跟着走；可录 6 秒 WebM，也能导出海报与场景 JSON（不支持录制时自动降级为三张关键帧）。",
+  "summaryEn": "Drag paper actors and set keyframes while lights and curtains follow. Record a 6-second WebM, or export a poster and scene JSON with a keyframe fallback.",
+  "appFamily": "play",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "json-export",
+    "json-import",
+    "storage",
+    "webm-export"
+  ],
+  "tags": [
+    "纸偶",
+    "动画",
+    "剧场",
+    "paper",
+    "theater",
+    "animation"
+  ],
+  "glyph": "⌂",
+  "tone": [
+    "#fb7185",
+    "#fbbf24"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "S",
+  "flagship": true,
+  "season": 1,
+  "takeaway": "一段 6 秒纸偶戏 WebM + 海报 + 场景 JSON",
+  "takeawayEn": "6-second WebM + poster + scene JSON",
+  "options": [
+    {
+      "key": "playTitle",
+      "kind": "text",
+      "label": "剧目名",
+      "labelEn": "Play title",
+      "default": "月台与纸月亮",
+      "maxLength": 32,
+      "defaultEn": "The Platform and the Paper Moon"
+    },
+    {
+      "key": "paperTone",
+      "kind": "color",
+      "label": "纸片主色",
+      "labelEn": "Paper tint",
+      "default": "#f4d8a8"
+    },
+    {
+      "key": "curtain",
+      "kind": "choice",
+      "label": "幕布",
+      "labelEn": "Curtain",
+      "default": "crimson",
+      "choices": [
+        {
+          "value": "crimson",
+          "label": "绛红",
+          "labelEn": "Crimson"
+        },
+        {
+          "value": "midnight",
+          "label": "夜蓝",
+          "labelEn": "Midnight"
+        },
+        {
+          "value": "moss",
+          "label": "苔绿",
+          "labelEn": "Moss"
+        }
+      ]
+    }
+  ]
+}

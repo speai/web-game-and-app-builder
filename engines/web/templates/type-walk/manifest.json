@@ -1,0 +1,74 @@
+{
+  "slug": "type-walk",
+  "title": "字在散步",
+  "titleEn": "Type Walk",
+  "tagline": "让每个字长出小短腿，排着队走起来",
+  "taglineEn": "Give every letter little legs and send them walking",
+  "summary": "输入一句话，每个字会长出程序化的腿与眼睛，按自己的节奏排成一队；可录 5 秒 WebM、导出海报 PNG 与编排 JSON（录制不可用时降级关键帧）。",
+  "summaryEn": "Enter a line of text; each glyph grows procedural legs and eyes and walks in its own rhythm. Record a 5-second WebM, or export poster PNG and choreography JSON with keyframe fallback.",
+  "appFamily": "creative",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "image-export",
+    "json-export",
+    "storage",
+    "webm-export"
+  ],
+  "tags": [
+    "文字",
+    "动画",
+    "角色",
+    "type",
+    "walk",
+    "animation"
+  ],
+  "glyph": "彳",
+  "tone": [
+    "#fbbf24",
+    "#34d399"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "S",
+  "flagship": true,
+  "season": 3,
+  "takeaway": "一段 5 秒字在散步 WebM + 海报 PNG + 编排 JSON",
+  "takeawayEn": "5-second WebM + poster PNG + choreography JSON",
+  "options": [
+    {
+      "key": "text",
+      "kind": "text",
+      "label": "散步的字",
+      "labelEn": "Walking text",
+      "default": "今天也慢慢走",
+      "maxLength": 18,
+      "defaultEn": "Slow walk today"
+    },
+    {
+      "key": "walkSpeed",
+      "kind": "range",
+      "label": "步速",
+      "labelEn": "Walking speed",
+      "default": 45,
+      "min": 15,
+      "max": 90,
+      "step": 5,
+      "unit": "%",
+      "unitEn": "%"
+    },
+    {
+      "key": "ink",
+      "kind": "color",
+      "label": "字色",
+      "labelEn": "Ink color",
+      "default": "#fef3c7"
+    }
+  ]
+}

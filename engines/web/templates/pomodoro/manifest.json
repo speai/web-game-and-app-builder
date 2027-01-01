@@ -7,11 +7,27 @@
   "summary": "一个安静、可靠的番茄工作法计时器：专注与休息自动轮换，长休息间隔可调，提示音在本地合成，进度保存在浏览器里。",
   "summaryEn": "A calm, dependable Pomodoro timer with automatic focus and break cycles, configurable long-break rounds, locally synthesized chimes and progress stored in your browser.",
   "appFamily": "tool",
-  "capabilities": ["offline", "pwa", "audio", "storage"],
-  "tags": ["专注", "计时", "番茄工作法", "习惯", "focus", "timer", "productivity"],
+  "capabilities": [
+    "offline",
+    "pwa",
+    "audio",
+    "storage"
+  ],
+  "tags": [
+    "专注",
+    "计时",
+    "番茄工作法",
+    "习惯",
+    "focus",
+    "timer",
+    "productivity"
+  ],
   "glyph": "◷",
-  "tone": ["#ff7a59", "#ffd166"],
-  "version": "0.3.0-beta.1",
+  "tone": [
+    "#ff7a59",
+    "#ffd166"
+  ],
+  "version": "0.7.0",
   "license": {
     "code": "MIT",
     "assets": "程序化原创（CC0-1.0）：全部界面、图形与提示音由浏览器实时生成，不使用任何外部素材或远程资源。",
@@ -91,9 +107,21 @@
       "labelEn": "Chime tone",
       "default": "bell",
       "choices": [
-        { "value": "bell", "label": "钟声", "labelEn": "Bell" },
-        { "value": "soft", "label": "柔和", "labelEn": "Soft" },
-        { "value": "digital", "label": "电子音", "labelEn": "Digital" }
+        {
+          "value": "bell",
+          "label": "钟声",
+          "labelEn": "Bell"
+        },
+        {
+          "value": "soft",
+          "label": "柔和",
+          "labelEn": "Soft"
+        },
+        {
+          "value": "digital",
+          "label": "电子音",
+          "labelEn": "Digital"
+        }
       ]
     },
     {

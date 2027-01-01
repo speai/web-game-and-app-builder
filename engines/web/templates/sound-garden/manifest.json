@@ -1,0 +1,101 @@
+{
+  "slug": "sound-garden",
+  "title": "声音花园",
+  "titleEn": "Sound Garden",
+  "tagline": "种下音符，长出一小段旋律",
+  "taglineEn": "Plant notes and grow a tiny melody",
+  "summary": "在方格花园里点下音符种子，看它们长成会发光的花；一键把花园的 8 小节循环合成 WAV，并带走花园图与种子链接。",
+  "summaryEn": "Plant note seeds in a grid garden, watch them bloom into glowing flowers, then render the 8-bar loop to WAV and take home a garden image and seed link.",
+  "appFamily": "play",
+  "capabilities": [
+    "offline",
+    "pwa",
+    "audio",
+    "audio-export",
+    "image-export",
+    "storage",
+    "share-link"
+  ],
+  "tags": [
+    "音乐",
+    "花园",
+    "生成",
+    "声音",
+    "music",
+    "garden",
+    "loop"
+  ],
+  "glyph": "✿",
+  "tone": [
+    "#7dd3fc",
+    "#86efac"
+  ],
+  "version": "0.7.0",
+  "license": {
+    "code": "MIT",
+    "assets": "程序化原创：Canvas / SVG / DOM 代码绘制 + WebAudio 合成，无外部素材（CC0-1.0）。",
+    "assetsEn": "Procedural originals: Canvas / SVG / DOM drawing + WebAudio synthesis, no external assets (CC0-1.0).",
+    "models": []
+  },
+  "curioType": "whimsy",
+  "difficulty": "A",
+  "flagship": true,
+  "season": 1,
+  "takeaway": "一段 8 小节旋律 WAV + 花园图",
+  "takeawayEn": "8-bar melody WAV + garden image",
+  "options": [
+    {
+      "key": "scale",
+      "kind": "choice",
+      "label": "音阶",
+      "labelEn": "Scale",
+      "default": "pentatonic",
+      "choices": [
+        {
+          "value": "pentatonic",
+          "label": "五声音阶",
+          "labelEn": "Pentatonic"
+        },
+        {
+          "value": "major",
+          "label": "大调",
+          "labelEn": "Major"
+        },
+        {
+          "value": "minor",
+          "label": "小调",
+          "labelEn": "Minor"
+        }
+      ]
+    },
+    {
+      "key": "tempo",
+      "kind": "range",
+      "label": "速度",
+      "labelEn": "Tempo",
+      "default": 96,
+      "min": 60,
+      "max": 144,
+      "step": 4,
+      "unit": "BPM",
+      "unitEn": "BPM"
+    },
+    {
+      "key": "gridSize",
+      "kind": "range",
+      "label": "花园边长",
+      "labelEn": "Garden side",
+      "default": 5,
+      "min": 4,
+      "max": 7,
+      "step": 1
+    },
+    {
+      "key": "bg",
+      "kind": "color",
+      "label": "夜色底色",
+      "labelEn": "Night color",
+      "default": "#101a2c"
+    }
+  ]
+}

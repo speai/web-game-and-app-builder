@@ -14,11 +14,38 @@ export type EngineId = string;
 
 /** 应用工坊一级分类：游戏是一种应用，其余为非游戏应用。 */
 export type AppKind = 'game' | 'app';
-/** 应用家族：game 仅用于游戏；其余 7 类用于 Web 应用（工具 / 学习 / 活动与营销 / 展示 / 创意生活 / 数据 / 生成器）。 */
-export type AppFamily = 'game' | 'tool' | 'learning' | 'marketing' | 'showcase' | 'creative' | 'data' | 'generator';
+/** 应用家族：game 仅用于游戏；其余 10 类用于 Web 应用（工具 / 学习 / 活动与营销 / 展示 / 创意生活 / 数据 / 生成器 + 奇趣互动 / 生活仪式 / 模拟沙盘）。 */
+export type AppFamily =
+  | 'game'
+  | 'tool'
+  | 'learning'
+  | 'marketing'
+  | 'showcase'
+  | 'creative'
+  | 'data'
+  | 'generator'
+  | 'play'
+  | 'ritual'
+  | 'sim';
+
+/** 跨引擎配置值：Web 应用新增列表 / 多选后允许 string[]。 */
+export type OptionValue = string | number | boolean | string[];
+export type WebOptionKind =
+  | 'choice'
+  | 'toggle'
+  | 'number'
+  | 'text'
+  | 'textarea'
+  | 'range'
+  | 'color'
+  | 'date'
+  | 'list'
+  | 'time'
+  | 'url'
+  | 'select-multi';
 
 export interface CatalogChoice {
-  value: string | number;
+  value: string;
   label: string;
   labelEn?: string;
   note?: string;
@@ -26,21 +53,24 @@ export interface CatalogChoice {
 
 export interface CatalogOption {
   key: string;
-  kind: 'choice' | 'toggle' | 'number' | 'text';
+  kind: WebOptionKind;
   label: string;
   labelEn?: string;
   help?: string;
   helpEn?: string;
-  default: string | number | boolean;
+  default: OptionValue;
+  /** 英文模式的默认值（缺省回落 default；文本/列表类避免英文界面残留中文） */
+  defaultEn?: OptionValue;
   choices?: CatalogChoice[];
-  /** number：范围 / 步长 / 单位（unit 为中文，unitEn 为英文） */
+  /** number / range：范围 / 步长 / 单位（unit 为中文，unitEn 为英文） */
   min?: number;
   max?: number;
   step?: number;
   unit?: string;
   unitEn?: string;
-  /** text：最大长度 */
+  /** text / textarea：最大长度；list：最多条目数 */
   maxLength?: number;
+  maxItems?: number;
 }
 
 export interface CatalogArtGlyph {
@@ -63,8 +93,15 @@ export interface CatalogEntry {
   order: number;
   /** 一级分类：游戏 / 应用（旧目录缺省时按 engine 推断：2d/3d → game，其余 → app）。 */
   appKind?: AppKind;
-  /** 应用家族；游戏为 game，Web 应用为 tool/learning/marketing/showcase/creative/data/generator。 */
+  /** 应用家族；游戏为 game，Web 应用为 10 类非游戏家族。 */
   appFamily?: AppFamily;
+  /** 奇趣实验室属性：奇想 / 巧用、难度、招牌、季、带走物。 */
+  curioType?: 'whimsy' | 'clever';
+  difficulty?: 'S' | 'A' | 'B';
+  flagship?: boolean;
+  season?: 1 | 2 | 3 | 4;
+  takeaway?: string;
+  takeawayEn?: string;
   /** 应用能力声明（仅 Web 应用使用），如 offline / pwa / audio / storage / share-link / image-export / csv-export。 */
   capabilities?: string[];
   title: string;
@@ -88,7 +125,7 @@ export interface CatalogEntry {
   previewMode?: string;
   defaults?: { theme: string; stylePack: string; accent: string; brand: { name: string; subtitle: string } };
   webZipMb?: number;
-  license?: { code: string; assets: string; models: string[] };
+  license?: { code: string; assets: string; assetsEn?: string; models: string[] };
   engineMeta?: Record<string, unknown>;
 }
 
@@ -131,8 +168,8 @@ export interface EngineConfig {
   accent?: string;
   /** 3D 调色预设；2D 无 */
   stylePack?: string;
-  /** 玩法选项：2D 全部为字符串取值；3D 可能是 string / number / boolean */
-  options: Record<string, string | number | boolean>;
+  /** 玩法选项：2D 全部为字符串取值；3D 可能是 string / number / boolean；Web 另含 string[]（list / select-multi） */
+  options: Record<string, OptionValue>;
   /** 2D 素材档位（3D 无；缺省按 standard 处理，旧配置兼容） */
   assetMode?: AssetMode2d;
   /** 导出语言（2D 会写入 html lang / manifest lang；缺省按中文兼容） */
