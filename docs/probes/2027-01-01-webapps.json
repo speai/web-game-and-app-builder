@@ -1,5 +1,5 @@
 {
-  "startedAt": "2027-01-01T09:57:54.360Z",
+  "startedAt": "2027-01-01T10:10:43.093Z",
   "baseUrl": "http://127.0.0.1:5193/",
   "apps": {
     "pomodoro": {
@@ -249,7 +249,7 @@
         "title": "闪卡记忆",
         "lang": "zh-CN",
         "h1": 1,
-        "bodyLen": 206,
+        "bodyLen": 194,
         "overflow": {
           "iw": 390,
           "ih": 844,
@@ -270,14 +270,14 @@
         "hasMarker": true
       },
       "interaction": {
-        "front0": "是什么让 PWA 成为渐进式 Web 应用？",
+        "front0": "Web Audio API 能做什么？",
         "pressed0": "false",
         "pressed1": "true",
-        "backText": "可安装、可离线、具备应用体验，同时保留 Web 的本质。",
+        "backText": "在浏览器里合成、路由、处理与播放音频。",
         "mastery1": "1 / 12",
-        "front1": "HTTP GET 请求做什么？",
+        "front1": "localStorage 的数据能保存多久？",
         "note1": "2 / 12",
-        "frontBack": "是什么让 PWA 成为渐进式 Web 应用？",
+        "frontBack": "Web Audio API 能做什么？",
         "noteShuffle": "1 / 12",
         "masteryReset": "0 / 12",
         "dailyReset": "0 / 10"
@@ -331,7 +331,7 @@
           "sw": 390,
           "sh": 844,
           "title": "闪卡记忆",
-          "textLen": 181,
+          "textLen": 206,
           "h1": "闪卡记忆",
           "crash": ""
         },
@@ -341,7 +341,7 @@
           "sw": 768,
           "sh": 1024,
           "title": "闪卡记忆",
-          "textLen": 191,
+          "textLen": 194,
           "h1": "闪卡记忆",
           "crash": ""
         },
@@ -351,7 +351,7 @@
           "sw": 1440,
           "sh": 900,
           "title": "闪卡记忆",
-          "textLen": 211,
+          "textLen": 194,
           "h1": "闪卡记忆",
           "crash": ""
         }
@@ -414,14 +414,14 @@
         },
         "pwa": {
           "file": "sf-event-landing-3be8c2-pwa.zip",
-          "bytes": 52735,
-          "reported": 52735,
+          "bytes": 52778,
+          "reported": 52778,
           "entries": 7
         },
         "static": {
           "file": "sf-event-landing-3be8c2-static.zip",
-          "bytes": 51223,
-          "reported": 51223,
+          "bytes": 51266,
+          "reported": 51266,
           "entries": 6
         }
       },
@@ -645,14 +645,14 @@
         },
         "pwa": {
           "file": "sf-cover-studio-faac51-pwa.zip",
-          "bytes": 42567,
-          "reported": 42567,
+          "bytes": 42557,
+          "reported": 42557,
           "entries": 7
         },
         "static": {
           "file": "sf-cover-studio-faac51-static.zip",
-          "bytes": 41056,
-          "reported": 41056,
+          "bytes": 41046,
+          "reported": 41046,
           "entries": 6
         }
       },
@@ -805,7 +805,7 @@
     {
       "name": "闪卡记忆交互：翻面 aria-pressed=true → 标记认识掌握度 1/12 且自动进入下一张 → 上一张返回 → 洗牌 → 重置归零 0/12 与今日 0/10",
       "ok": true,
-      "detail": "{\"front0\":\"是什么让 PWA 成为渐进式 Web 应用？\",\"pressed0\":\"false\",\"pressed1\":\"true\",\"backText\":\"可安装、可离线、具备应用体验，同时保留 Web 的本质。\",\"mastery1\":\"1 / 12\",\"front1\":\"HTTP GET 请求做什么？\",\"note1\":\"2 / 12\",\"frontBack\":\"是什么让 PWA 成为渐进式 Web 应用？\",\"noteShuffle\":\"1 / 12\",\"masteryReset\":\"0 / 12\",\"dailyReset\":\"0 / 10\"}"
+      "detail": "{\"front0\":\"Web Audio API 能做什么？\",\"pressed0\":\"false\",\"pressed1\":\"true\",\"backText\":\"在浏览器里合成、路由、处理与播放音频。\",\"mastery1\":\"1 / 12\",\"front1\":\"localStorage 的数据能保存多久？\",\"note1\":\"2 / 12\",\"frontBack\":\"Web Audio API 能做什么？\",\"noteShuffle\":\"1 / 12\",\"masteryReset\":\"0 / 12\",\"dailyReset\":\"0 / 10\"}"
     },
     {
       "name": "闪卡记忆 CSV 导出：真实下载 13 行（表头 + 12 张卡）、UTF-8 BOM、含 mastered 列、提示“卡组已导出为 CSV”",
@@ -840,7 +840,7 @@
     {
       "name": "flashcards 导出单文件离线 file:// 三视口（390×844 / 768×1024 / 1440×900）：无横向溢出、标题与正文渲染、无崩溃文案、0 异常",
       "ok": true,
-      "detail": "{\"390\":{\"iw\":390,\"ih\":844,\"sw\":390,\"sh\":844,\"title\":\"闪卡记忆\",\"textLen\":181,\"h1\":\"闪卡记忆\",\"crash\":\"\"},\"768\":{\"iw\":768,\"ih\":1024,\"sw\":768,\"sh\":1024,\"title\":\"闪卡记忆\",\"textLen\":191,\"h1\":\"闪卡记忆\",\"crash\":\"\"},\"1440\":{\"iw\":1440,\"ih\":900,\"sw\":1440,\"sh\":900,\"title\":\"闪卡记忆\",\"textLen\":211,\"h1\":\"闪卡记忆\",\"crash\":\"\"}} ex=0 ce=0"
+      "detail": "{\"390\":{\"iw\":390,\"ih\":844,\"sw\":390,\"sh\":844,\"title\":\"闪卡记忆\",\"textLen\":206,\"h1\":\"闪卡记忆\",\"crash\":\"\"},\"768\":{\"iw\":768,\"ih\":1024,\"sw\":768,\"sh\":1024,\"title\":\"闪卡记忆\",\"textLen\":194,\"h1\":\"闪卡记忆\",\"crash\":\"\"},\"1440\":{\"iw\":1440,\"ih\":900,\"sw\":1440,\"sh\":900,\"title\":\"闪卡记忆\",\"textLen\":194,\"h1\":\"闪卡记忆\",\"crash\":\"\"}} ex=0 ce=0"
     },
     {
       "name": "flashcards 全程 0 未捕获异常 / 0 控制台错误",
@@ -885,7 +885,7 @@
     {
       "name": "event-landing 静态站点包 ZIP：index/manifest/双图标/README/ATTRIBUTION、无 sw.js；index 不注册 Service Worker",
       "ok": true,
-      "detail": "sf-event-landing-3be8c2-static.zip 50.0KB · 6 文件"
+      "detail": "sf-event-landing-3be8c2-static.zip 50.1KB · 6 文件"
     },
     {
       "name": "event-landing 英文模式（?lang=en）：应用 html lang=en、标题/署名英文，应用内 / 舞台 / 配置面板 / 模板列表 0 中文残留",
@@ -1023,7 +1023,7 @@
     "exceptions": [],
     "consoleErrors": []
   },
-  "finishedAt": "2027-01-01T09:58:54.322Z",
+  "finishedAt": "2027-01-01T10:11:35.166Z",
   "total": 62,
   "passed": 62,
   "failed": 0

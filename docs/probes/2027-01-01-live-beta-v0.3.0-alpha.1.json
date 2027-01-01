@@ -1,0 +1,48 @@
+{
+  "site": "https://forge.specul.com/",
+  "version": "v0.3.0-alpha.1",
+  "checks": [
+    {
+      "name": "线上英文启动：html lang=en / Beta 徽标 / v0.3.0-alpha.1 页脚",
+      "ok": true,
+      "detail": "Beta | Beta · v0.3.0-alpha.1 | https://forge.specul.com/assets/index-CLETHQ1T.js"
+    },
+    {
+      "name": "顶栏四控件英文标签就绪",
+      "ok": true,
+      "detail": "btn-fullscreen:Fullscreen | btn-sound:UI sound: on (click to mute) | btn-theme:Switch to light theme | btn-lang:Switch to Chinese"
+    },
+    {
+      "name": "一级标签：Games 143 / Apps 6",
+      "ok": true,
+      "detail": "[{\"kind\":\"games\",\"text\":\"Games 143\",\"hidden\":false},{\"kind\":\"apps\",\"text\":\"Apps 6\",\"hidden\":false}]"
+    },
+    {
+      "name": "线上应用标签：6 个 Web 应用 + 8 个一级分类（全应用 + 7 family）",
+      "ok": true,
+      "detail": "6 / 6 apps | web:pomodoro,web:unit-converter,web:flashcards,web:event-landing,web:white-noise,web:cover-studio"
+    },
+    {
+      "name": "线上英文 3D 预览：LANE DASH · v0.19.0 / CHOOSE A MODE 全英文",
+      "ok": true,
+      "detail": "lang=en | BEST\n0\n中文\n♪\n⛶\n⚙\nThree lanes. Three worlds. One run.\nLane Dash\nLANE DASH · v0.19.0\nCHOOSE A MODE\nEndless Dash\nBEST 0\nSpeed keeps climbing. Run till the neon ends"
+    },
+    {
+      "name": "线上英文 3D 页面可见文本 0 中文残留",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "线上全程零未捕获异常 / 零控制台错误",
+      "ok": true,
+      "detail": "{\"exceptions\":0,\"consoleErrors\":0,\"loadingFailed\":1}"
+    }
+  ],
+  "console": {
+    "exceptions": 0,
+    "consoleErrors": 0,
+    "loadingFailed": 1
+  },
+  "passed": 7,
+  "total": 7
+}

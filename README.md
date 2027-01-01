@@ -127,7 +127,7 @@ npm run smoke:workbench
 
 - **应用工坊工作台改版已落地**（`docs/07` Phase A–E）：149 条目录（2D 123 + 3D 20 + Web 应用 6）、`engines/web` + 6 个 Web 试点应用、顶部 `游戏 / 应用` 一级切换、左侧两级筛选与能力面板、URL / localStorage 兼容迁移、英文 0 中文残留、明暗主题与 390 / 768 / 1440 响应式。
 - **自动门禁全绿**：`typecheck` 通过；`npm test` 目录 18/18 + vitest 93/93；`catalog:check` 149 / `gamespec:check` 143 / `assetforge:check` 1,455；`probe:workbench-ia` **42/42**；`probe:webapps` **62/62**；`smoke:workbench` **37/37**（Vite preview 与本地静态站 `dist-site/` 各一次）；`probe:beta` **25/25**；`audit:en` **70 步 0 findings**；`audit:bundle` **PASS**（入口 268.9 KB gzip / JS 合计 302.1 KB gzip）；`audit-workbench` **0 findings**。报告与截图在 `docs/probes/`。
-- **文档与版本**：`package.json` / `engines/web` / `SITE_VERSION` 统一 `0.3.0-alpha.1`；`docs/06` 路线图、`docs/07` 详细计划与实施结果、`docs/05` 发布记录、本 README 与 `HANDOFF` 已同步；站点静态站构建通过（4,036 文件 / 772.29 MiB）。
+- **版本与发布**：`package.json` / `package-lock.json` / `engines/web` / `SITE_VERSION` 统一 `0.3.0-alpha.1`；`docs/06` 路线图、`docs/07` 详细计划与实施结果、`docs/05` §8 发布记录、本 README 与 `HANDOFF` 已同步；站点静态站构建通过（4,036 文件 / 772.29 MiB）。公开快照提交 `38105ef` 已部署线上（Actions run `53123452442` 成功），线上复验：smoke **37/37**、英文专项 **7/7**、线上 Web 应用全量探针 **62/62**。
 - **历史基线**：第六轮收口与公开发布记录见 [`docs/04-全量核验报告-2026-12-31.md`](docs/04-全量核验报告-2026-12-31.md)、[`docs/05-公开发布与上线-2027-01-01.md`](docs/05-公开发布与上线-2027-01-01.md)。
 
 ### 未验证边界（如实保留）

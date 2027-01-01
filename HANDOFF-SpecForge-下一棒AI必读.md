@@ -31,7 +31,7 @@ SpecForge（造游工坊）以单仓公开主仓 **`speai/web-game-and-app-build
 - 应用工坊工作台改版 Phase A–E：149 条目录（143 游戏 + 6 Web 应用）、`engines/web` + `engineweb.ts`、顶部游戏/应用 + 左侧两级筛选 + 能力面板、URL/localStorage 兼容、2D/3D GameSpec 英文层（143 份，4,451 KB）、英文审计 70 步 0 残留、Beta 25/25、IA 42/42、Web 应用 62/62、smoke 37/37、`audit:bundle` PASS、`audit-workbench` 0 findings。
 - 第六轮收口：根 `fbfab17`、3D `db8bbe2`（3D 独立仓历史；源码已快照进公开仓）；2D 0.34.0 的 48 项 dirty 在本轮仍原样保留、不提交。
 - 素材：1,455 件 / 293.32 MiB（CC BY 949 / CC0 506）；游戏 GameSpec 143 份；80 条 Wan2.2 过场视频；3D Studio 7 项外观槽位全 20 模板。
-- 本地静态站点 `dist-site/` 构建通过（4,036 文件 / 772.29 MiB，`site-build.json` 已含 `webApps: 6`）并 37/37 冒烟通过（`docs/probes/2027-01-01-site-smoke-local-v0.3.0-alpha.1.json`）；线上复验记录见 `docs/05-公开发布与上线-2027-01-01.md` §8 与 `docs/probes/2027-01-01-live-beta-v0.3.0-alpha.1.json`。
+- 本地静态站点 `dist-site/` 构建通过（4,036 文件 / 772.29 MiB，`site-build.json` 已含 `webApps: 6`）并 37/37 冒烟通过（`docs/probes/2027-01-01-site-smoke-local-v0.3.0-alpha.1.json`）；公开快照提交 `38105ef` 已部署线上（Actions run `53123452442` 成功），线上 smoke 37/37、英文专项 7/7、线上 Web 应用 62/62，记录见 `docs/05` §8 与 `docs/probes/2027-01-01-{live-beta,webapps-live,site-smoke-live}-v0.3.0-alpha.1.json`。
 
 ## 4. 仍未验证 / 待办
 

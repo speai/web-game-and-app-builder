@@ -59,11 +59,15 @@ async function waitDownload(dir, filename, timeoutMs = 30000) {
   throw new Error(`下载超时：${filename}（目录：${(await fsp.readdir(dir).catch(() => [])).join(', ') || '空'}）`);
 }
 
-const server = await preview({
-  configFile: path.join(REPO_ROOT, 'apps', 'workbench', 'vite.config.ts'),
-  preview: { host: '127.0.0.1', port: 5193, strictPort: false, open: false },
-});
-const baseUrl = server.resolvedUrls?.local?.[0] ?? 'http://127.0.0.1:5193/';
+let server = null;
+let baseUrl = process.env.SITE_URL ? process.env.SITE_URL.replace(/\/?$/, '/') : '';
+if (!baseUrl) {
+  server = await preview({
+    configFile: path.join(REPO_ROOT, 'apps', 'workbench', 'vite.config.ts'),
+    preview: { host: '127.0.0.1', port: 5193, strictPort: false, open: false },
+  });
+  baseUrl = server.resolvedUrls?.local?.[0] ?? 'http://127.0.0.1:5193/';
+}
 const report = { startedAt: new Date().toISOString(), baseUrl, apps: {}, checks: [] };
 
 const INTERACTIONS = {
@@ -472,7 +476,7 @@ try {
   failed += 1;
   add('Web 应用探针未抛异常', false, err instanceof Error ? (err.stack ?? err.message) : String(err));
 } finally {
-  await server.close();
+  if (server) await server.close();
 }
 
 report.finishedAt = new Date().toISOString();
